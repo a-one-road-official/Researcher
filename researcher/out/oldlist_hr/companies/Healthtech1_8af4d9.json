@@ -1,0 +1,717 @@
+{
+ "name": "Healthtech1",
+ "aliases": [],
+ "context": "旧営業リスト｜Healthcare Administration Automation｜未接触",
+ "researched_at": "2026-12-01T09:05:48.257549+00:00",
+ "official_url": "https://www.healthtech1.uk/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bookable Search helps your practice be found for the first time, helping you grow in line with your clinical capacity.",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "🔓 One door to access all of primary care",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "Care Navigation is built-in, patients recommended and educated about the right care, resources are protected. It’s better for patients and better for practices.",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "With crystal clear consent, quarterly limits, and a prompt to stay registered to protect continuity, you can trust Bookable Search to protect your patients.",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "🦺 Guardrails to protect continuity.",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "👍 Give patients preference",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "24.1% of patients were unregistered and 59.5% were new to the area, where previous GP was over 2 miles away",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "⭐ Better for practices,",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "⭐ Better for practices, better for patients.",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "Streatham High Practice and Regional Medical Director, Operose Health",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "New patient at Carpenters Medical Practice",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "Practice Manager, Begg Practice",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "✅ No setup, training or license fees",
+    "url": "https://www.healthtech1.uk/bookable",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing - Healthtech-1",
+    "url": "https://www.healthtech1.uk/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "See how we worked out pricing",
+    "url": "https://www.healthtech1.uk/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "✅ No setup, training or license fees",
+    "url": "https://www.healthtech1.uk/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "If you're a group of practices, federation, or an ICB, we'd love to discuss how we can work together to help you achieve economy of scale.",
+    "url": "https://www.healthtech1.uk/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every day, we receive messages from practices about the impact on their staff and patients.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Working with your team has definitely been one of the highlights of my job here at the practice. I am so grateful to Healthtech-1 for creating something that has really improved the quality of my work life.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "It's an extremely time saving and efficient service… Since signing up with Healthtech-1 in September we have not had any delays or backlog of registrations to get onto the clinical system (which is something we experienced before). It has saved the practice so much time that we have been able to reallocate a member of staff on one whole day per week to alternative tasks!",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "I'm really impressed with the outcome, we're saving so much admin time.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Not having to plan processing new patient registrations in our rota for the patient services team is a huge relief - everyone is loving it!!!",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Abbey Medical Practice",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Working with Healthtech-1 has enabled the most positive, quick and effective digital enhancement Bicester Health Centre has enabled to date! As a practice we are now registering practices at a greater rate and have freed up our patient coordinators to concentrate on other tasks.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "We had our first 2 automated registrations come through this morning, I must say I am thoroughly impressed.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "The information provided has been really comprehensive and makes the DPIA process so much easier.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "NHS Humber & North Yorkshire ICB",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "After setup, we were expecting to go live the week after. However, pleasantly surprised to be live the very next day!",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "We have piloted automation of the patient registration process in 108 practices, and during the evaluation period, 92% of their 64,000 patient registrations were fully automated, saving an estimated 16,000 hours of staff time at an estimated cost saving of over £240,000 for general practices. At 3 days saved on average per registration, we have saved patients 530 years of waiting for care.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Ashfields Primary Care Centre",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Our experience with Healthtech-1 for the benefit of other practices has been excellent.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "It has absolutely streamlined our registrations during our busiest period of the year and released staff time for other more productive work.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "We would strongly recommend this product.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "In our first 4 weeks, 98% of registrations have been automated. In summary, a raving success for us! Very glad we took this step as a practice.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Farnham Dene Medical Practice",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "I cannot thank you enough for your brilliant product and congratulate you on how you have been able, so successfully, to develop this! 👏 It really is helping us to gain huge efficiencies and so directly improve patient care. You should give yourselves and your team a real pat on the back.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Brandon Medical Practice",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "With this much simpler registration process, our list size has significantly increased and we were able to give our staff a 10% payrise this year.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "I am popular with my Care Navigator Supervisor - hoorah. I have been sharing the news with others and maybe try and get some other Practices to take this up.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Pocklington Group Practice",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "I’d just like to reiterate my thanks to you all and the wider team for what you have done for us, and in fact for other GP practices.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "As some of you may know we are now the only practice in our small little town, Chard. Ariel Healthcare were born in October 2022 when two neighbouring practices merged following a longstanding working relationship. Ariel Healthcare then absorbed patients from a practice closure in February 2023, which now makes us the second largest practice in Somerset with just under 21,000 patients.",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   },
+   {
+    "quote": "We automate repetitive processes for healthcare systems and we're starting with the most famous: the NHS. Because we believe not all heroes wear capes, they wear NHS lanyards.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Healthtech-1 was born. Our name is actually a codename for what was supposed to be a short project for Pete and Raj to help Raj's parent's GP practice with tech during the COVID pandemic.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "In just months, we grew to a team of five and had automated 25,000 new patient registrations. We began working across boroughs and ICBs to support GP practice staff and secured funding from Innovate UK.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "We reached 40 practices at the beginning of 2023 and by the end of the year, with now 10 people on the team, we were automating for over 400 - that's 10% of the nation's registrations every week.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "We embarked on a journey to bring the world's best tech and talent home to help fix the NHS from San Francisco at Y Combinator. And we took to the stage at our first Best Practice Show to launch our second automation.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "We ended the year having reached 17% of GP practices in England and registered 1.1 million patients.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "We began the year launching our third automation, Automated GP2GP Filing, for EMIS practices.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "We became a team of 26 and set our sights on improving access to primary care for patients. The year ended with us speaking in Parliament and being voted Digital Solutions Provider of the Year by GP practices for the second year in a row.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Serving 26% of England's GP practices, we're all in on building Bookable - bending technology, policy, and people to create a healthcare system where all appointments are transparent and instantly bookable.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Two of the NHS’s most senior clinical leaders help us build products that work for patients, and for the people who care for them.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "🩺 30 years as a frontline GP",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "📘 Wrote the Fuller Stocktake, the 2022 national review of primary care",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor Erika Denton",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Policy & Privacy",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founding Product Engineer",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founding Content Marketer",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're powered by our principles",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Whenever we design a new feature or write an email, our principles guide us.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Central and West Warrington PCN",
+    "url": "https://www.healthtech1.uk/stories",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Whenever we design a new feature or write an email, our principles guide us.",
+    "url": "https://www.healthtech1.uk/about",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Healthtech 1 - LinkedIn 日本 — ウェブサイト https://www.healthtech1.uk/ Healthtech 1の外部リンク 業種 ソフトウェア開発 会社規模 社員 11 - 50名 本社 London、England 種類 非上場企業 創立 2021 専門分野 Patient Triage、Digital Transformation、Digital Marketing、Web...",
+    "url": "https://jp.linkedin.com/company/healthtech-1",
+    "pass": 3
+   },
+   {
+    "quote": "healthTECH JAPAN Yokohama 2026 - TradeFairDates24 Top HealthTech Companies in Japan · November 2026 | F6ShealthTECH JAPAN 2026 | メディカルエキスポナビhealthTECH JAPAN 2026 October Yokohama - cantonfair.netBioJapan / 再生医療JAPAN / healthTECH JAPANTop Healthtech Startups in Japan · StartupBlinkHealthtech 1 | LinkedIn — It serves as an interface between industry, science, and government, creating new value not o",
+    "url": "https://www.tradefairdates.com/healthTECH-JAPAN-M3877/Yokohama.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Healthtech 1 - LinkedIn Website https://www.healthtech1.uk/ Industry Software Development Company size 11-50 employees Headquarters London, England",
+    "url": "https://www.linkedin.com/company/healthtech-1",
+    "pass": 3
+   },
+   {
+    "quote": "Raj Paul - Co-founder, CEO at Healthtech-1 (YC S23) NHS ...Sarah Ho - Founder’s office at Healthtech-1 (YC23) | We’re ...HealthTech - LinkedInHealthTECH Resources, Inc. - LinkedInHealthTech, LLC - LinkedIn Jan 30, 2016 · Co-founder, CEO at Healthtech-1 (YC S23) NHS Clinical Entrepreneur 💙 We’re hiring! · On a mission to unlock access to the NHS 💙 · Experience: Healthtech 1 · Education: Y Combinato",
+    "url": "https://uk.linkedin.com/in/rajkumarkohli",
+    "pass": 3
+   },
+   {
+    "quote": "Sarah Ho - Founder’s office at Healthtech-1 (YC23) | We’re ...HealthTech - LinkedInHealthTECH Resources, Inc. - LinkedInHealthTech, LLC - LinkedIn Nov 18, 2017 · healthtech1.uk/handbook —— 🚀 8th fastest-growing startup in the UK & Ireland 🏆 Digital Solutions Provider of the Year 2024 and 2025 ⭐️ Backed by Y Combinator and Innovate UK 💙 Supported by NHS... HealthTech | 6,034 followers on LinkedIn. ",
+    "url": "https://uk.linkedin.com/in/sarah-ho-3420ab153",
+    "pass": 3
+   },
+   {
+    "quote": "Raj Paul - Co-founder, CEO at Healthtech-1 (YC S23) NHS ...About - Healthtech-1Healthtech 1 CEO, Founder, Key Executive Team, Board of ...HEALTHTECH 1 LTD people - Find and update company information ...Sarah Ho - Founder’s office at Healthtech-1 (YC23) | We’re ...阿部由人@矢野経済ヘルステック/医療ICT担当｜noteHealthtech 1 - LinkedIn Jan 30, 2016 · Co-founder, CEO at Healthtech-1 (YC S23) NHS Clinical Entrepreneur 💙",
+    "url": "https://uk.linkedin.com/in/rajkumarkohli",
+    "pass": 3
+   },
+   {
+    "quote": "Sarah Ho - Founder’s office at Healthtech-1 (YC23) | We’re ...阿部由人@矢野経済ヘルステック/医療ICT担当｜noteHealthtech 1 - LinkedIn Nov 18, 2017 · healthtech1.uk/handbook —— 🚀 8th fastest-growing startup in the UK & Ireland 🏆 Digital Solutions Provider of the Year 2024 and 2025 ⭐️ Backed by Y Combinator and Innovate UK 💙 Supported by NHS... 矢野経済研究所でヘルステックや医療ICT等の調査担当｜個人（野良）のnoteです（弊部署公式noteもあります！）｜法学士→公共経済修士(専門職)→教",
+    "url": "https://uk.linkedin.com/in/sarah-ho-3420ab153",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Healthtech-1 Community - Facebook sneak peeks at what we're working on next. We'll be developing the future of healthcare technology together. 🚀 To find out more about Healthtech-1, visit www. healthtech1.uk.",
+    "url": "https://www.facebook.com/groups/healthtech1community/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.healthtech1.uk/bookable",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.healthtech1.uk/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.healthtech1.uk/stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.healthtech1.uk/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.healthtech1.uk/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/healthtech-1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hmiyao.com/jp/insights/japan-medical-dx-healthtech-market-entry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/healthtech-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aitimes.media/press/20151/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://neautech.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tradefairdates.com/healthTECH-JAPAN-M3877/Yokohama.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.f6s.com/companies/healthtech/japan/co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medical.exponavi.jp/exhibitions/healthtech-japan-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cantonfair.net/event/7991-healthtech-japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fastercapital.com/content/Healthtech-success-stories-and-case-studies--Building-a-Healthtech-Brand--Lessons-from-Top-Players.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.health-tech.us/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/top-content/innovation/innovation-case-studies/healthtech-case-study-examples/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hcltech.com/case-studies/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/healthtech-1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/rajkumarkohli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/sarah-ho-3420ab153",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/healthtech1community/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/rajkumarkohli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/sarah-ho-3420ab153",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/healthtech-1",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Healthtech1 日本 導入",
+   "results": [
+    "https://jp.linkedin.com/company/healthtech-1",
+    "https://hmiyao.com/jp/insights/japan-medical-dx-healthtech-market-entry/",
+    "https://huntscreens.com/ja/products/healthtech-1",
+    "https://aitimes.media/press/20151/",
+    "https://healthcare-tech.co.jp/",
+    "https://medical.exponavi.jp/exhibitions/healthtech-japan-2026/",
+    "https://www.itreview.jp/labo/archives/20549"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Healthtech1 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://neautech.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.healthtech1.uk/about",
+    "https://www.healthtech1.uk/bookable",
+    "https://www.shibataintech.co.jp/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.daiichisankyo-hc.co.jp/company/data/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Healthtech1 Japan",
+   "results": [
+    "https://www.tradefairdates.com/healthTECH-JAPAN-M3877/Yokohama.html",
+    "https://www.f6s.com/companies/healthtech/japan/co",
+    "https://medical.exponavi.jp/exhibitions/healthtech-japan-2026/",
+    "https://www.cantonfair.net/event/7991-healthtech-japan",
+    "https://www.startupblink.com/top-startups/japan/healthtech",
+    "https://jcd-expo.jp/jp/",
+    "https://jp.linkedin.com/company/healthtech-1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Healthtech1 manufacturing customer case study",
+   "results": [
+    "https://fastercapital.com/content/Healthtech-success-stories-and-case-studies--Building-a-Healthtech-Brand--Lessons-from-Top-Players.html",
+    "https://www.health-tech.us/case-studies/",
+    "https://www.linkedin.com/top-content/innovation/innovation-case-studies/healthtech-case-study-examples/",
+    "https://www.hcltech.com/case-studies/manufacturing",
+    "https://fastercapital.com/content/Healthtech-success-stories-and-case-studies--Scaling-Up--Lessons-from-a-Healthtech-Company-s-Journey.html",
+    "https://healthtechdigital.com/case-studies/",
+    "https://www.ubiquity.com/resources/case-studies/case-study-healthtech-innovator-gains-operational-edge-with-actionable-insights"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Healthtech1 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Healthtech1 founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Healthtech1",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/health_tech2011",
+    "https://note.com/mic_official/n/n61983dd429ca?hl=en",
+    "https://note.com/tomoya_okado/n/n51bf03644b5b?hl=en",
+    "https://note.com/nishima_pharma/n/n9a4565c69b03?hl=en",
+    "https://note.com/ytoku/n/n6b5da787dceb?hl=en",
+    "https://note.com/linkage_pr/n/nf4f98b885093",
+    "https://note.com/winracingclub"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Healthtech1",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Healthtech1",
+   "results": [
+    "https://www.linkedin.com/company/healthtech-1",
+    "https://www.linkedin.com/company/healthtech-inc-/",
+    "https://uk.linkedin.com/in/rajkumarkohli",
+    "https://uk.linkedin.com/in/sarah-ho-3420ab153",
+    "https://www.linkedin.com/company/healthtech-management-services",
+    "https://www.linkedin.com/company/healthtech-llc",
+    "https://www.linkedin.com/company/healthtech-resources-inc-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Healthtech1",
+   "results": [
+    "https://www.facebook.com/groups/healthtech1community/",
+    "https://www.facebook.com/healthtechintl/",
+    "https://www.facebook.com/us.healthtech/",
+    "https://www.facebook.com/p/Texas-HealthTech-Institute-61556169214808/",
+    "https://www.facebook.com/healthtechacademy/",
+    "https://www.facebook.com/healthtechGhanalimited/",
+    "https://www.facebook.com/thinkhts/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Healthtech1 note 社長",
+   "results": [
+    "https://uk.linkedin.com/in/rajkumarkohli",
+    "https://uk.linkedin.com/in/sarah-ho-3420ab153",
+    "https://note.com/yri_healthtech",
+    "https://www.linkedin.com/company/healthtech-1",
+    "https://www.healthtech1.uk/about",
+    "https://www.cbinsights.com/company/healthtech-1/people",
+    "https://find-and-update.company-information.service.gov.uk/company/13524762/officers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Healthtech1 X 投稿",
+   "results": [
+    "https://github.com/healthtech1",
+    "https://x.com/rajpkohli",
+    "https://x.com/healthtech_1",
+    "https://hub.ht1.uk/",
+    "https://www.healthtech1.uk/about",
+    "https://healthtech1.substack.com/about",
+    "https://github.com/vanjapupavac/healthtech-1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

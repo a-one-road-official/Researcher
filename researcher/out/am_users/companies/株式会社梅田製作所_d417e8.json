@@ -1,0 +1,711 @@
+{
+ "name": "株式会社梅田製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:52:21.827870+00:00",
+ "official_url": "http://www.umedass.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒372-0056 群馬県伊勢崎市喜多町97-5 TEL 0270-25-1814 FAX 0270-24-5065 E-Mail info@umedass.jp Web ホームページはこちら",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒372-0056 群馬県伊勢崎市喜多町97-5",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒372-0056 群馬県伊勢崎市喜多町97-5",
+    "url": "https://umedass.jp/factoryequipment/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒372-0056 群馬県伊勢崎市喜多町97-5",
+    "url": "https://umedass.jp/accessform/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "日乃出事業部",
+    "value": "〒372-0022 群馬県伊勢崎市日乃出町473-3 TEL 0270-75-4788 FAX 0270-75-6003 E-Mail info@umedass.jp",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "食品事業部 梅田屋",
+    "value": "〒372-0048 群馬県伊勢崎市大手町6-8 TEL 0270-25-1470 FAX 0270-24-5065 E-Mail umeda@umedass.jp Web ホームページはこちら SNS Facebookはこちら",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "新規試作開発、ＦＡ、専用機、省力機、ポンプ、 各種治具設計製作、バス機械部品、 酸素カプセル製造、健康機器、クーラー部品、 レーザー加工、溶接、板金、単品、量産、 ボルト1本からあらゆる機械加工、装置製作に対応致します。 単品、試作加工でもNC旋盤、MC加工もOK！ 製缶、アルゴン溶接等も社内対応できます。 開発、機械、設備加工のコンビニエンスストアです。",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先（敬称略）",
+    "value": "・サンデン株式会社・ナイガイ株式会社 ・㈱イシダテクニカルサービス・桐生工業株式会社 ・プラス株式会社・株式会社マルナカ・山崎製パン株式会社 ・島田工業株式会社・リスパック株式会社・株式会社ＩＨＩ原動機 ・サンワファブテック株式会社・株式会社よしもと ・㈱ＪＲ東日本リテールネット・株式会社印南製作所。 その他数十社",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "20名（男性11名、女性2名、パート7名）",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "「マグポン」は、マグネシウム溶湯を700℃という高温下で気密性を保ちながら駆動させるという無理難題をクリアした優れものです",
+    "url": "https://umedass.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社梅田製作所 – 株式会社梅田製作所 – 群馬県伊勢崎市 新規開発、試作、FA、専用機、省力機、治具設計製作、量産、あらゆる機械加工、装置製作にお応え、単品、試作、NCL、MC加工、製缶、アルゴン溶接も社内対応",
+    "url": "https://umedass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新規開発、試作、FA、専用機、省力機、治具設計製作、量産、あらゆる機械加工、装置製作にお応え、単品、試作、NCL、MC加工、製缶、アルゴン溶接も社内対応",
+    "url": "https://umedass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新規試作開発、ＦＡ、専用機、省力機、ポンプ、",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー加工、溶接、板金、単品、量産、",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "単品、試作加工でもNC旋盤、MC加工もOK！",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 新規試作開発、ＦＡ、専用機、省力機、ポンプ、各種治具設計製作、バス機械部品、",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "酸素カプセル・ルーム製造、健康機器、クーラー部品、レーザー加工、溶接、板金、単品、量産、",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "単品、試作加工でもNC旋盤、MC加工もOK！",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "迅速対応、多品種小ロットを得意とする、梅田製作所の営業品目をご紹介いたします",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社梅田製作所 – 株式会社梅田製作所 – 群馬県伊勢崎市 新規開発、試作、FA、専用機、省力機、治具設計製作、量産、あらゆる機械加工、装置製作にお応え、単品、試作、NCL、MC加工、製缶、アルゴン溶接も社内対応",
+    "url": "https://umedass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新規開発、試作、FA、専用機、省力機、治具設計製作、量産、あらゆる機械加工、装置製作にお応え、単品、試作、NCL、MC加工、製缶、アルゴン溶接も社内対応",
+    "url": "https://umedass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種治具設計製作、バス機械部品、",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "手動30t 金型6個",
+    "url": "https://umedass.jp/factoryequipment/",
+    "pass": 1
+   },
+   {
+    "quote": "○自動車でお越しの場合（伊勢崎駅を目指してください",
+    "url": "https://umedass.jp/accessform/",
+    "pass": 1
+   },
+   {
+    "quote": "北関東自動車道駒形インターチェンジを降りて伊勢崎方面に向かい、オートレース場東の信号を左折、左手に伊勢崎商業高校と石井病院を過ぎて最初の信号を右折、伊勢崎駅の北西に位置します",
+    "url": "https://umedass.jp/accessform/",
+    "pass": 1
+   },
+   {
+    "quote": "33 2 ﾎｲｽﾄ 500Kg ｷﾄｰ 1 2 精密治具中削盤 JUDIC 7A 三井精機",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "34 2 ﾊﾝﾄﾞﾘﾌﾀｰ 500Kg、350Kg - 2 1 精密治具研削盤 4GB 三井精機",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "35 1 ﾌｫｰｸﾘﾌﾄ 1.8ton ﾄﾖﾀ 3 2 治具ﾌﾗｲｽ盤 KFL 100×250 牧野ﾌﾗｲｽ",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "手動30t 金型6個",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事業内容 新規試作開発、ＦＡ、専用機、省力機、ポンプ、各種治具設計製作、バス機械部品、",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "北関東自動車道駒形゗ンターチェンジを降りて",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "​梅田製作所は金属表面処理技術で精密機器・自動車・医療機器・光学製品など生活に欠かせない分野に採用され、明日の日本の未来を支えます",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社梅田製作所は、アルマイト加工・めっき加工をはじめとする金属表面処理において、精密機器・自動車・医療機器・光学製品など幅広い分野に指示されております",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "モノづくりを通じて精密機器・自動車・医療機器・光学製品など、様ざまな分野で世の中を豊かにする技術を支える梅田製作所では、お客様、社会、そして自身も豊かにしていけるスタッフを募集しています",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "現在では、精密機器・自動車・医療機器・光学製品など、さまざまな分野において当社の製品をご採用いただいており、金属表面処理において高い品質と信頼をお届けできるよう、日々技術の研鑽に努めております",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ぐんま新技術・新製品開発推進補助金交付決定",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ホルミシス酸素カプセルが、ぐんま新技術・新製品開発推進補助金交付決定",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "柔肌剛勇ストレッチロープが、ぐんま新技術・新製品開発推進補助金交付決定",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "​梅田製作所は金属表面処理技術で精密機器・自動車・医療機器・光学製品など生活に欠かせない分野に採用され、明日の日本の未来を支えます",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社梅田製作所は、アルマイト加工・めっき加工をはじめとする金属表面処理において、精密機器・自動車・医療機器・光学製品など幅広い分野に指示されております",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "わたしたちは、さらに「スピードとDX」を掛け合わせ、めっき業界から元気な日本の製造業を支え、お客様にはご満足いただける製品を提供し続けます",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "迅速対応、多品種小ロットを得意とする、梅田製作所の営業品目をご紹介いたします",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "モノづくりを通じて精密機器・自動車・医療機器・光学製品など、様ざまな分野で世の中を豊かにする技術を支える梅田製作所では、お客様、社会、そして自身も豊かにしていけるスタッフを募集しています",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "現在では、精密機器・自動車・医療機器・光学製品など、さまざまな分野において当社の製品をご採用いただいており、金属表面処理において高い品質と信頼をお届けできるよう、日々技術の研鑽に努めております",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "三多摩地域では先駆けて六価クロムを使用しない亜鉛めっきを導入するなど、環境負荷の低減に取り組み、RoHS指令やグリーン調達に対応した製品づくりを目指しております",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "これからも私たちは、「めっきの技術」を通じて日本の製造業の活力を支え、お客様にご満足いただける製品を提供し続けることで、社会の一員としての責任を果たしてまいります",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "アルミの表面処理（アルマイト加工とネームプレート）を主たる営業品目として有限会社梅田製作所を設立",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、お客様に信頼される高品質な製品を作り、提供し、「 顧客満足度の向上 」を絶えず目指します",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "2. お客様の期待に応え、常に品質を最優先とした製品づくりを目指します",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/89115/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail. info@umedass.jp",
+    "url": "https://umedass.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail. info@umedass.jp",
+    "url": "https://umedass.jp/factoryequipment/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail. info@umedass.jp",
+    "url": "https://umedass.jp/accessform/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail info@umedass.jp URL http://umedass.jp",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "＜梅田屋＞ E-Mail umeda@umedass.jp URL http://www.isesaki-yeg/monja/",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プロダクト E-Mail hhp@umedass.jp https://www.facebook.com/HormesisHP/",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "詳しくは、お問い合わせをお願いいたします",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社梅田製作所 東京都 武蔵村山市",
+    "url": "https://ja.nc-net.or.jp/company/89115/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/89115/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/89115/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/89115/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2 1 CAD/CAM ｱﾏﾀﾞ",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "31 1 CAD/CAM - ﾌｧｽｺﾑ 39 1 ﾄﾗｯｸ 2ton ﾜｲﾄﾞﾛﾝｸﾞﾎﾞﾃﾞｨｰ ﾄﾖﾀ",
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "営業時間 AM 8：00～PM 17：00",
+    "url": "https://www.umeda-ss.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社梅田製作所 – 株式会社梅田製作所 – 群馬県伊勢崎市 新規開発... — -梅田製作所- 新規開発、試作、FA、専用機、省力機、治具設計製作、量産、あらゆる機械加工、装置製作にお応え、単品、試作、NCL、MC加工、製缶、アルゴン溶接も社内対応",
+    "url": "https://umedass.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社梅田製作所 | 金属表面処理 — 株式会社梅田製作所は東京都武蔵村山市に所在し、アルマイト加工・めっき加工をはじめ、金属表面処理のスペシャリストとして高品質な技術・サービスに「スピード」という付加価値を創造し、様々な業種のお客様からご好評をいただいております。",
+    "url": "https://www.umeda-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "表面処理のトータルコーディネート！梅田製作所 梅田製作所 | イプロ... — 迅速対応・多品種小ロット・環境配慮・表面処理をトータルコーディネート！ 株式会社梅田製作所は、アルマイト加工から始まり、めっき、短納期、 大型重量、多様な表面処理に対応している会社です。",
+    "url": "https://mono.ipros.com/product/detail/2000328089/",
+    "pass": 3
+   },
+   {
+    "quote": "設備紹介 | 株式会社梅田製作所 — 株式会社梅田製作所は東京都武蔵村山市に所在し、アルマイト加工・めっき加工をはじめ、金属表面処理のスペシャリストとして高品質な技術・サービスに「スピード」という付加価値を創造し、様々な業種のお客様からご好評をいただいております。",
+    "url": "https://www.umeda-ss.co.jp/facility",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社梅田製作所企業情報 | 株式会社梅田製作所会社概要 | 株式会社ウメダ株式会社梅田製作所 – 株式会社梅田製作所 – 群馬県伊勢崎市 新規開発...㈱梅田製作所｜製造業をお探しなら、いせさきものづくりネット会社概要 - 梅田製材所 — 株式会社梅田製作所 - 群馬県伊勢崎市 新規開発、試作、FA、専用機、省力機、治具設計製作、量産、あらゆる機械加工、装置製作にお応え、単品、試作、NCL、MC加工、製缶、アルゴン溶接も社内対応 株式会社梅田製作所は東京都武蔵村山市に所在し、アルマイト加工・めっき加工をはじめ、金属表面処理のスペシャリストとして高品質な技術・サービスに「スピード」という付加価値を創造し、様々な業種のお客様からご好評をいただいております。 1977年 (昭和52年)3月1日 梅田製作所 創設 1984年 (昭和59年)4月1日 有限会社梅田製作所 1991年",
+    "url": "https://umedass.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 株式会社梅田製作所 — 株式会社梅田製作所は東京都武蔵村山市に所在し、アルマイト加工・めっき加工をはじめ、金属表面処理のスペシャリストとして高品質な技術・サービスに「スピード」という付加価値を創造し、様々な業種のお客様からご好評をいただいております。",
+    "url": "https://www.umeda-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社ウメダ — 1977年 (昭和52年)3月1日 梅田製作所 創設 1984年 (昭和59年)4月1日 有限会社梅田製作所 1991年 (平成3年)5月1日 株式会社ウメダ",
+    "url": "https://www.k-umeda.co.jp/services",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 株式会社梅田製作所 — 株式会社梅田製作所は東京都武蔵村山市に所在し、アルマイト加工・めっき加工をはじめ、金属表面処理のスペシャリストとして高品質な技術・サービスに「スピード」という付加価値を創造し、様々な業種のお客様からご好評をいただいております。",
+    "url": "https://www.umeda-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社梅田製作所 東京都 武蔵村山市 — サービスについて 会員サービスについて ホームページ制作 動画制作 メディア・リサーチ事業 メールマガジンの配信停止 NCネットワークについて 企業サイト 会社案内 NCネットワークが目指すもの 採用情報 会社案内 特定商取引に基づく表記 広告掲載 個人 ...",
+    "url": "https://ja.nc-net.or.jp/company/89115/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "真中 繁夫 - 株式会社梅田製作所 - 営業 | LinkedIn東京で株式会社梅田製作所が生活支援員【即日勤務OK】を募集中 | Link...株式会社梅田製作所 hiring サービス管理責任者【即日勤務OK】 in Tok...6 株式会社梅田製作所 Jobs in Worldwide - LinkedInZofia Canlas - Presidential Commission for the Urban Poor ...MIBFA - LinkedInDr. Stefan M. Toth – Senior Compliance Officer | LinkedIn 株式会社梅田製作所 - 営業 · 職歴: 株式会社梅田製作所 · 場所: 東京都 · LinkedInのつながり2人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで真中 繁夫さんの",
+    "url": "https://jp.linkedin.com/in/繁夫-真中-344b966a",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社梅田製作所 hiring サービス管理責任者【即日勤務OK】 in Tok... 8 months ago Be among the first 25 applicants See who 株式会社梅田製作所 has hired for this role 大阪府大阪市北区でサービス管理責任者を募集中！ 実務未経験大 ...",
+    "url": "https://www.linkedin.com/jobs/view/サービス管理責任者【即日勤務ok】-at-株式会社梅田製作所-4161343288",
+    "pass": 3
+   },
+   {
+    "quote": "6 株式会社梅田製作所 Jobs in Worldwide - LinkedIn Today's top 6 株式会社梅田製作所 jobs in Worldwide. Leverage your professional network, and get hired. New 株式会社梅田製作所 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/株式会社梅田製作所-jobs-worldwide",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社梅田製作所 | Musashimurayama-shi Tokyo株式会社 梅田製作所 | Musashimurayama-shi Tokyo株式会社 梅田製作所 | Musashimurayama-shi Tokyo梅田製作所株式会社梅田製作所株式会社 梅田制作 | Hyuga-shi Miyazaki - Facebook株式会社梅田製作所 - こんにちは。梅田製作所です！... | Facebook Jul 27, 2026 · 先週の話が続きます。 東京武蔵村山ロータリークラブの会員として、市内に ある株式会社梅田製作所さんの工場を見学させていた だきました。 アルマイト加工やめっき加工など、金属表面処理を手 がける、ものづくりの現場を拝見。 株式会社 梅田製作所, Musashimurayama. Industrial Company Intro Page · Indus",
+    "url": "https://www.facebook.com/umeda.ss/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 梅田製作所 | Musashimurayama-shi Tokyo 株式会社 梅田製作所, Musashimurayama. Industrial Company Intro Page · Industrial Company Musashimurayama-shi, Tokyo, Japan +81 42-560-7371 umeda-ss.co.jp",
+    "url": "https://www.facebook.com/people/株式会社-梅田製作所/100069862126731/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 梅田製作所 | Musashimurayama-shi Tokyo 株式会社 梅田製作所, Musashimurayama. Industrial Company Details Page · Industrial Company umeda-ss.co.jp",
+    "url": "https://www.facebook.com/株式会社-梅田製作所-535771619827988/",
+    "pass": 3
+   },
+   {
+    "quote": "梅田製作所 梅田製作所 ... 梅田製作所",
+    "url": "https://www.facebook.com/梅田製作所-409982112447038/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://umedass.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://umedass.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://umedass.jp/factoryequipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://umedass.jp/accessform/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://umedass.jp/wp-content/uploads/2021/05/202105annai.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://umetetsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://umedass.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umeda-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umeda-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://umedass.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umeda-ss.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umeda-ss.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umeda-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/89115/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/繁夫-真中-344b966a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/view/サービス管理責任者【即日勤務ok】-at-株式会社梅田製作所-4161343288",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/株式会社梅田製作所-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/umeda.ss/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社-梅田製作所/100069862126731/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-梅田製作所-535771619827988/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/梅田製作所-409982112447038/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "梅田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://umetetsu.co.jp/",
+    "https://umedass.jp/",
+    "https://www.umeda-ss.co.jp/",
+    "https://mono.ipros.com/product/detail/2000328089/",
+    "https://www.umeda-ss.co.jp/facility",
+    "https://kouno-ss.com/small-lot/",
+    "https://umeda-electric.com/cms/index.php/business/our-project-one"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "梅田製作所 会社概要 事業内容",
+   "results": [
+    "https://www.umeda-ss.co.jp/",
+    "https://umedass.jp/profile/",
+    "https://www.umeda-ss.co.jp/company",
+    "https://www.k-umeda.co.jp/services",
+    "https://umedass.jp/",
+    "https://www.isesaki-monodukuri.jp/pages/221/",
+    "https://umedaseizai.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "梅田製作所 お問い合わせ メール",
+   "results": [
+    "https://www.umeda-ss.co.jp/contact",
+    "https://www.umeda-ss.co.jp/",
+    "https://ja.nc-net.or.jp/company/89115/inquiry/",
+    "https://www.maesei.co.jp/contact-us/",
+    "https://masada-j.co.jp/contact/",
+    "https://maedamfg.co.jp/contact/",
+    "https://www.umetani.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 梅田製作所",
+   "results": [
+    "https://note.com/",
+    "https://note.com/shiratani123/n/ncb1375d10bd4",
+    "https://note.com/ume_tech/n/ne0a26bca6594",
+    "https://tales.note.com/",
+    "https://note.com/rina_2522/n/ndcc5b434ada6",
+    "https://note.com/double_official/n/n44b7ca928177",
+    "https://note.com/tomoyasu_machi/n/nd1bddfddd35e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 梅田製作所",
+   "results": [
+    "https://x.com/kawaiumeda",
+    "https://x.com/kut_umetetsu",
+    "https://x.com/maikeru_iroiro/status/2069609603739099450",
+    "https://x.com/maikeru_iroiro/status/2074080429137924146",
+    "https://x.com/maikeru_iroiro/status/2083504124801478659",
+    "https://x.com/maikeru_iroiro/status/2091087813169324284",
+    "https://x.com/nagasawa_umeda/status/1873642091013869644"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 梅田製作所",
+   "results": [
+    "https://jp.linkedin.com/in/繁夫-真中-344b966a",
+    "https://www.linkedin.com/jobs/view/サービス管理責任者【即日勤務ok】-at-株式会社梅田製作所-4161343288",
+    "https://www.linkedin.com/jobs/株式会社梅田製作所-jobs-worldwide",
+    "https://ph.linkedin.com/in/mediazofiacanlas",
+    "https://za.linkedin.com/company/mibfa",
+    "https://ch.linkedin.com/in/dr-stefan-m-toth-2520481ba",
+    "https://jp.linkedin.com/jobs/view/生活支援員【即日勤務ok】-at-株式会社梅田製作所-4413190828"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 梅田製作所",
+   "results": [
+    "https://www.facebook.com/umeda.ss/",
+    "https://www.facebook.com/people/株式会社-梅田製作所/100069862126731/",
+    "https://www.facebook.com/株式会社-梅田製作所-535771619827988/",
+    "https://www.facebook.com/梅田製作所-409982112447038/",
+    "https://www.facebook.com/株式会社梅田製作所-1719337798317707/",
+    "https://www.facebook.com/umeda.ss/posts/こんにちは梅田製作所です最近更新が遅れていると感じていたらいつの間にか１２月に入ってしまいました下記の通り年末年始の予定表をご案内させていただきます営業最終週は/569957305137546/",
+    "https://www.facebook.com/p/株式会社-梅田制作-100083617684107/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "梅田製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.umeda-ss.co.jp/company",
+    "https://www.nikkan.co.jp/articles/view/645483",
+    "https://compalyze.co.jp/company/8012801008675",
+    "https://www.umeda-ss.co.jp/",
+    "https://note.com/3104_umeda",
+    "https://note.com/shiratani123/n/ncb1375d10bd4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "梅田製作所 X 投稿",
+   "results": [
+    "https://x.com/haruka_umeda/status/2127025540343501304",
+    "https://x.com/netatank",
+    "https://x.com/miyu_cs0913/status/2117569469082157205",
+    "https://search.yahoo.co.jp/realtime/search/梅田/",
+    "https://x.com/netatank/status/2076614376598200699",
+    "https://x.com/maikeru_iroiro/status/2069609603739099450",
+    "https://x.com/pu6wi/status/2127645582340821291"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部16頁・検索9回）"
+ }
+}

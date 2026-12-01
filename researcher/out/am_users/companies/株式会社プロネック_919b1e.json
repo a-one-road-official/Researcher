@@ -1,0 +1,839 @@
+{
+ "name": "株式会社プロネック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:37:56.011874+00:00",
+ "official_url": "http://www.pronec-j.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "30年以上コイルの製造実績があり、その経験から製品毎に異なる品質要求に対して様々な対策を行っています",
+    "url": "http://pronec-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリエチレン製品・包装資材・包装機械・生活雑貨の製造販売",
+    "url": "https://pronec-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "課題 当社の一部生産ラインでは、24時間稼働が求められるラインが存在し、製品品質を維持するために一定の温度条件を保つ必要がありました",
+    "url": "https://pronec-j.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "課題 手作業による製造プロセスで月数十万個の製品を安定的に生産するのが課題となっていました",
+    "url": "https://pronec-j.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様との製品仕様の取り決めや提案、新規顧客の開拓",
+    "url": "https://pronec-j.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "RFIDコイル関連製品および各種空芯コイル製品の生産能力向上のため、タイ工場にて自社製空芯コイル巻線機を10台追加導入いたしました",
+    "url": "https://pronec-j.co.jp/news/%E3%80%90%E8%A8%AD%E5%82%99%E5%B0%8E%E5%85%A5%E3%80%91rfid%E3%82%B3%E3%82%A4%E3%83%AB%E5%AF%BE%E5%BF%9C-%E8%87%AA%E7%A4%BE%E8%A3%BD%E7%A9%BA%E8%8A%AF%E3%82%B3%E3%82%A4%E3%83%AB%E5%B7%BB%E7%B7%9A/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、RFID用空芯コイルをはじめとした高精度コイル製品の量産対応力をさらに強化し、短納期・安定供給体制の拡充を実現しております",
+    "url": "https://pronec-j.co.jp/news/%E3%80%90%E8%A8%AD%E5%82%99%E5%B0%8E%E5%85%A5%E3%80%91rfid%E3%82%B3%E3%82%A4%E3%83%AB%E5%AF%BE%E5%BF%9C-%E8%87%AA%E7%A4%BE%E8%A3%BD%E7%A9%BA%E8%8A%AF%E3%82%B3%E3%82%A4%E3%83%AB%E5%B7%BB%E7%B7%9A/",
+    "pass": 1
+   },
+   {
+    "quote": "リニアモーター用および各種コイル製品のオーバーモールド品の生産能力向上のため、タイ工場にて30t竪型成型機を1台追加導入いたしました",
+    "url": "https://pronec-j.co.jp/news/30t-molding-mc/",
+    "pass": 1
+   },
+   {
+    "quote": "※冶具に付着する半田ボール (製品への付着を防止)",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "はその形状から巻線の難易度が高く、整列巻き（レイヤー巻き）の精度が製品の品質を大きく左右します",
+    "url": "https://pronec-j.co.jp/case/coil-alignment-test/",
+    "pass": 1
+   },
+   {
+    "quote": "この精度低下はコイルの品質に影響を与え、最終製品の信頼性低下につながる可能性があります",
+    "url": "https://pronec-j.co.jp/case/winding-machine-calibration/",
+    "pass": 1
+   },
+   {
+    "quote": "機械精度を維持することで、コイルの一貫性と品質が向上し、最終製品の信頼性も高まります",
+    "url": "https://pronec-j.co.jp/case/winding-machine-calibration/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、自社技術チームによる校正とオーバーホールを通じて、お客様の信頼に応える製品を提供しています",
+    "url": "https://pronec-j.co.jp/case/winding-machine-calibration/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の一部生産ラインでは、24時間稼働が求められるラインが存在し、製品品質を維持するために一定の温度条件を保つ必要がありました",
+    "url": "https://pronec-j.co.jp/case/packaged-ac/",
+    "pass": 1
+   },
+   {
+    "quote": "パッケージエアコンでも必要な温度条件を安定的に維持し、製品の品質に影響を与えることなく、効率的な温度管理が可能となりました",
+    "url": "https://pronec-j.co.jp/case/packaged-ac/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品から量産品に設計変更するだけでなく、初めから量産化を見込んだ設計にすることで、より最終形態に近い状態で御社の製品をテストすることができるでしょう",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "コイルが要となるような製品では、小ロットでも量産品同等のコイルを使った製品開発が可能です",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより御社の製品の最終的な量産機に近い状態で試作段階からのテストが可能となります",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "生産体制の調整から導体の仕入れに至るまで、御社に安定的な供給ができるよう、また歩留まりが高い製品になるようPRONECの技術を活用してください",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "製品はデジタルカメラ用VCMコイル、無線充電用コイル、医療機器用オーバーモールドコイル、車載部品など多岐にわたり、少量サンプルから月産数百万個の大量生産まで柔軟に対応します",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、お客様の多様なニーズに応じた高精度なコイル製品を提供しています",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(28)",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   },
+   {
+    "quote": "アジアを中心に世界中に製品供給ができる体制を整えております",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   },
+   {
+    "quote": "30年以上コイルの製造実績があり、その経験から製品毎に異なる品質要求に対して様々な対策を行っています",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (28)",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "http://pronec-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "タイ工場を拠点に、試作から本生産まで一貫対応",
+    "url": "http://pronec-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "数点の開発試作品から月産数百万個の大量生産までお客様のニーズに合わせた生産体制を構築いたします",
+    "url": "http://pronec-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "事例 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "タイ工場・設備 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "タイ工場（PRONEC CO., LTD.）は、敷地17,600㎡・工場面積9,600㎡を有し、試作から量産まで柔軟に対応できる生産ラインを備えています",
+    "url": "https://pronec-j.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "図面作成（CAD）、シーケンサプログラム、試作対応",
+    "url": "https://pronec-j.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "【設備導入】RFIDコイル対応 自社製空芯コイル巻線機を10台追加導入 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/news/%E3%80%90%E8%A8%AD%E5%82%99%E5%B0%8E%E5%85%A5%E3%80%91rfid%E3%82%B3%E3%82%A4%E3%83%AB%E5%AF%BE%E5%BF%9C-%E8%87%AA%E7%A4%BE%E8%A3%BD%E7%A9%BA%E8%8A%AF%E3%82%B3%E3%82%A4%E3%83%AB%E5%B7%BB%E7%B7%9A/",
+    "pass": 1
+   },
+   {
+    "quote": "【設備導入】30t竪型成型機 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/news/30t-molding-mc/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、タイ工場での横型・竪型成型機の保有台数は合計8台となり、試作から量産まで、より柔軟な生産対応が可能となりました",
+    "url": "https://pronec-j.co.jp/news/30t-molding-mc/",
+    "pass": 1
+   },
+   {
+    "quote": "【工程改善事例】リッツ線の半田不良・寸法超過を解決！半田ボール・引出線潰れの対策を解説 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "整列巻きの限界に挑戦！自社製巻線機による空芯コイルの検証事例 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/case/coil-alignment-test/",
+    "pass": 1
+   },
+   {
+    "quote": "まとめ：高精度巻線で試作/本製造の課題を解決",
+    "url": "https://pronec-j.co.jp/case/coil-alignment-test/",
+    "pass": 1
+   },
+   {
+    "quote": "均一な融着と生産効率向上：ダブルヒーター巻線の採用例 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/case/coil-quality-double-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "巻線機の定期校正で実現する高品質コイルと安定生産 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/case/winding-machine-calibration/",
+    "pass": 1
+   },
+   {
+    "quote": "省エネと効率化を両立：パッケージエアコンで24時間稼動ラインを最適化 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/case/packaged-ac/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から小ロットまで量産を見込んだ設計が可能 - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から小ロット、大量生産まで対応できるスケーラビリティを備えているのがPRONECです",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合は、治具の製作やライン組みなどのイニシャルコストがかかるため、量産に比べるとコストがかかりますが、御社の求める性能や形状など、あらゆる要求にお応えできる製造設備があり、経験豊富なエンジニアやオペレーターが多数在籍しています",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品から量産品に設計変更するだけでなく、初めから量産化を見込んだ設計にすることで、より最終形態に近い状態で御社の製品をテストすることができるでしょう",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "コイルが要となるような製品では、小ロットでも量産品同等のコイルを使った製品開発が可能です",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "あるいはコイルの形状や巻き数など、いくつか試作してみて実際にデータを取って試験したい場合などでもPRONECにご相談ください",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "少量でも量産品に近いもの、量産化に向けた形状や製造手順など、量産化の生産技術の知識と経験が多数あるので、試作や小ロットの生産段階から、量産を見込んだ設計・製造方法などをフィードバックできます",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより御社の製品の最終的な量産機に近い状態で試作段階からのテストが可能となります",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "このように今は試作で小ロットだが、将来的に量産を考えているという場合は、ぜひ当社のノウハウをご活用ください",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "製品はデジタルカメラ用VCMコイル、無線充電用コイル、医療機器用オーバーモールドコイル、車載部品など多岐にわたり、少量サンプルから月産数百万個の大量生産まで柔軟に対応します",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "生産設備の自社設計から精密巻線、半田、プレス、検査、樹脂成形までの一貫生産体制により、試作から量産まで日本基準の品質で柔軟に対応します",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "数点の開発試作品から月産数百万個の大量生産までお客様のニーズに合わせた生産体制を構築いたします",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "巻線機、治具の開発力",
+    "url": "http://pronec-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械（ロボット、搬送機器）",
+    "url": "http://pronec-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電気器具製造、プラスチック成形・各種印刷、基板組立・ハーネス組立、金型設計・製造販売",
+    "url": "https://pronec-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "巻線治具のコーティング改善による品質と生産性の向上",
+    "url": "https://pronec-j.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "課題 線径の太いリッツ線を使用するコイルの巻線工程において、治具に融着層が付着する問題が発生していました",
+    "url": "https://pronec-j.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "【対策1】半田工程改善｜治具活用と二段階プロセス",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "→ 専用治具で指定半田範囲以外の箇所をカバーし、飛散を防止",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "【対策2】引出線カット工程改善｜専用治具と自動化設備",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "→ 専用のカット設備と治具を導入し、引出線を固定した状態で自動カット",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "治具にコイルをセット➡スイッチを押す➡カットが完了",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "治具で固定し、適切な方法でカットすることで、切断面を潰さず、真円に近い形状でのカットが可能となり、寸法超過の問題を解消しました",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "つまり、工程改善の鍵は「治具」と「自動化」による品質の安定化でした",
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの場合は、治具の製作やライン組みなどのイニシャルコストがかかるため、量産に比べるとコストがかかりますが、御社の求める性能や形状など、あらゆる要求にお応えできる製造設備があり、経験豊富なエンジニアやオペレーターが多数在籍しています",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "当社のタイ工場は、約1,000万個/月を製造できる生産設備を備え、量産化するための導体や治具、ボビンやあらゆる生産技術を備えています",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "その分野も幅広く、巻線用の治具の制作、量産化のための製造技術、あらゆる電線の調達、樹脂モールドのノウハウなどさまざまです",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "これまでに製造してきた分野も、家電やRFIDをはじめ無線充電や自動車部品、さらには医療機器やカメラ部品などと幅広く、経験豊富です",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "また巻線機の治具もほとんど自社内で行っています",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "それは安定供給できる導体をはじめ、生産性を高める設計、製造技術、治具や金型、生産機械の設定値に至ります",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "製品はデジタルカメラ用VCMコイル、無線充電用コイル、医療機器用オーバーモールドコイル、車載部品など多岐にわたり、少量サンプルから月産数百万個の大量生産まで柔軟に対応します",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器 / 輸送機器電装品 / 電子部品",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "【巻線機、治具の開発力・安定した品質・柔軟な生産体制】たくさんの日常をコイルで支えています",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   },
+   {
+    "quote": "■巻線機、治具の開発力",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "合成樹脂配線部品製造（プラスチック成形加工）",
+    "url": "https://pronec-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日精樹脂工業 ST20-R5V",
+    "url": "https://pronec-j.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "日精樹脂工業 ST20-5V",
+    "url": "https://pronec-j.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "日精樹脂工業 TNS-30R3S5V",
+    "url": "https://pronec-j.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "日精樹脂工業 TNS-50R3S5V",
+    "url": "https://pronec-j.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "その分野も幅広く、巻線用の治具の制作、量産化のための製造技術、あらゆる電線の調達、樹脂モールドのノウハウなどさまざまです",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂成形機やモールドも同じ敷地内で行っているので一貫生産が可能です",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の生産拠点はタイにあり、当社製の巻線機や日本製の樹脂成型機などの生産機械を導入し、現地の優秀なエンジニアにより、安定した性能、安定した精度、安定したコイルを供給できる体制になっています",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "生産設備の自社設計から精密巻線、半田、プレス、検査、樹脂成形までの一貫生産体制により、試作から量産まで日本基準の品質で柔軟に対応します",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "高性能コイルボビンに欠かせない樹脂の選び方",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3/51 Moo8 Lamlukka Road, Ladsawai, Lamlukka, Pathumthani 12150",
+    "url": "https://pronec-j.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作 から 小ロット まで量産を見込んだ設計が可能 - プロネック — 試作 から 小ロット まで量産を見込んだ設計が可能 - プロネック 株式会社プロネック https://pronec-j.co.jp > 未分類",
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 各種コイル製造、試作から量産まで一貫対応 — 会社概要 - 各種コイル製造、試作から量産まで一貫対応 株式会社プロネック https://pronec-j.co.jp > company",
+    "url": "https://pronec-j.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【 会社 紹介】株式 会社プロネック | PRONEC CO., LTD. — 【 会社 紹介】株式 会社プロネック | PRONEC CO., LTD. thai.emidas.com https://thai.emidas.com > PRONEC CO., LTD. > カタログ",
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "pass": 3
+   },
+   {
+    "quote": "プロネック | 企業 情報 - イプロス ものづくり — プロネック | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社プロネック - 匠堂 — 株式 会社プロネック - 匠堂 匠堂 https://takumido.co.jp > グループ会社紹介",
+    "url": "https://takumido.co.jp/group/pronec/",
+    "pass": 3
+   },
+   {
+    "quote": "【 プロネック 】公式WEBサイトをリニューアル｜英語版 ... — 【 プロネック 】公式WEBサイトをリニューアル｜英語版 ... PR TIMES https://prtimes.jp > 商品サービス",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000140866.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 各種コイル製造、試作から量産まで一貫対応 — お問い合わせ - 各種コイル製造、試作から量産まで一貫対応 株式会社プロネック https://pronec-j.co.jp > contact",
+    "url": "https://pronec-j.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 各種コイル製造、試作から量産まで一貫対応 | 株式会社プロネック",
+    "url": "https://pronec-j.co.jp/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://pronec-j.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/news/%E3%80%90%E8%A8%AD%E5%82%99%E5%B0%8E%E5%85%A5%E3%80%91rfid%E3%82%B3%E3%82%A4%E3%83%AB%E5%AF%BE%E5%BF%9C-%E8%87%AA%E7%A4%BE%E8%A3%BD%E7%A9%BA%E8%8A%AF%E3%82%B3%E3%82%A4%E3%83%AB%E5%B7%BB%E7%B7%9A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/news/30t-molding-mc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/case/litz-wire-solder-cut/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/case/coil-alignment-test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/case/coil-quality-double-heater/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/case/winding-machine-calibration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/case/packaged-ac/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://pronec-j.co.jp/wp-content/uploads/products_mv_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://pronec-j.co.jp/wp-content/uploads/company_mv_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2006441/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proface.com/ja/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.pg.com/contact-us/cr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "プロネック 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.protech-japan.jp/products/resin/small-lot-resin.html",
+    "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.xeffect.com/small/",
+    "https://pronec-j.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "プロネック 会社概要 事業内容",
+   "results": [
+    "https://pronec-j.co.jp/company/",
+    "https://thai.emidas.com/ja/pronec/catalog/1627",
+    "https://mono.ipros.com/company/detail/2006441/",
+    "https://takumido.co.jp/group/pronec/",
+    "https://prtimes.jp/main/html/rd/p/000000003.000140866.html",
+    "https://bangkokcp.com/corporateinfo/pronec-co-ltd/",
+    "https://pronec-j.co.jp/recruit/",
+    "https://www.buffett-code.com/company/dvfgcyhzz9/",
+    "https://mono.ipros.com/product/detail/2000771105/",
+    "https://pronec-j.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "プロネック お問い合わせ メール",
+   "results": [
+    "https://pronec-j.co.jp/contact/",
+    "https://www.proface.com/ja/contact",
+    "https://jp.pg.com/contact-us/cr/",
+    "https://corp.netprotections.com/contact/",
+    "https://www.prospec.co.jp/support/mail/support.html",
+    "https://www.protek.co.jp/mail/mail.html",
+    "http://www.nex-co.jp/mailform_pro2/toiawase.html",
+    "https://www.shopjapan.co.jp/guide/consultation/",
+    "https://protech.co.jp/contact/",
+    "https://pronac.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com プロネック",
+   "results": [
+    "https://note.com/yffcyeshead/n/nc83c5d47a0d5",
+    "https://note.com/plnra/n/n34d7b4132f9f",
+    "https://note.com/fukujipaisen/n/n50b0e7a5eaa8",
+    "https://note.com/jaga_farm/n/nd5d71c766058",
+    "https://note.com/nemhiyo/n/n5f4fc6128e2d",
+    "https://note.com/tokium_nishihira/n/ne81a4bf676b4",
+    "https://note.com/akausa28/n/n30058fc39e36",
+    "https://note.com/nosubstance/n/nea54b907bdbb",
+    "https://note.com/csek/n/n75cabaf422cd",
+    "https://note.com/kamu51/n/nbcab470faf0a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com プロネック",
+   "results": [
+    "https://x.com/workouteating/status/2086429745751953419",
+    "https://x.com/REONPOCKET_JP/status/1935921451468795938",
+    "https://x.com/GibsonJapan/status/2125893841949516274",
+    "https://x.com/neo900/status/2121115328583479541",
+    "https://x.com/jamisonhensley/status/2087199421528248416",
+    "https://x.com/Rydeen/status/2079099497851093465",
+    "https://x.com/macs_design/status/1692511942794215734",
+    "https://x.com/y_coreforce/status/2013814951337697341",
+    "https://x.com/DAZN_JPN/status/1776195062986121417",
+    "https://x.com/viturejp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com プロネック",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E3%82%88%E3%81%86%E3%81%B8%E3%81%84/%E3%81%84%E3%81%A8%E3%81%86/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Youhei/Itou",
+    "https://th.linkedin.com/in/jeong-jeawoo-570b571ab",
+    "https://www.linkedin.com/posts/engineering-and-technology-institute-groningen-575969208_fly-like-an-owl-train-like-a-pro-our-activity-7444289822841556993-UnHQ",
+    "https://www.linkedin.com/company/pro-performance-therapy",
+    "https://www.linkedin.com/company/pro-athlete-community-pac",
+    "https://www.linkedin.com/in/michael-nikfar-8611572b6",
+    "https://jp.linkedin.com/pub/dir/Youhei/+/jp-7675-%E5%9F%BC%E7%8E%89%E7%9C%8C",
+    "https://uk.linkedin.com/company/publicisprob2b",
+    "https://jp.linkedin.com/in/ito-yohei-b5825779"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com プロネック",
+   "results": [
+    "https://www.facebook.com/nonstopdogwear/videos/fit-matters-especially-for-racing-heres-how-to-size-the-neck-correctly-on-the-fr/2114926259906357/",
+    "https://www.facebook.com/viturejp/videos/viture-pro%E3%83%8D%E3%83%83%E3%82%AF%E3%83%90%E3%83%B3%E3%83%89%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E5%8B%95%E7%94%BB%E5%9F%BA%E6%9C%AC%E7%B7%A8%E5%85%AC%E9%96%8B%E4%B8%AD%E3%81%A7%E3%81%99%E6%8E%A5%E7%B6%9A%E6%96%B9%E6%B3%95%E3%82%84%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95%E3%81%AA%E3%81%A9%E7%B0%A1%E5%8D%98%E3%81%AA%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%9C%E3%81%B2%E3%81%8A%E6%89%8B%E5%85%83%E3%81%AE%E3%83%8D%E3%83%83%E3%82%AF%E3%83%90%E3%83%B3%E3%83%89%E3%81%A7%E6%9C%80%E5%85%88%E7%AB%AF%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1%E4%BD%93%E9%A8%93/759995416599217/",
+    "https://www.facebook.com/SandraDaukshtaTattoo/posts/neck-tattoo-for-my-wonderful-client-some-parts-are-covered-up-world-famous-tatto/1631266311697675/",
+    "https://www.facebook.com/abc7chicago/posts/lions-all-pro-lb-jack-campbell-remains-hospitalized-with-a-neck-injury/1594388626056764/",
+    "https://www.facebook.com/100057687390438/videos/pc1-e-pro-neck-profile/1621253576300764/",
+    "https://www.facebook.com/ktmusa/posts/eli-tomac-will-sit-out-the-upcoming-rounds-of-ama-pro-motocross-while-recovering/1439435401556296/",
+    "https://www.facebook.com/groups/enyanovagoguitars/posts/1295540856013675/",
+    "https://www.facebook.com/Clarins/videos/extra-firming-neck-d%C3%A9collet%C3%A9-powered-by-collagen3-technology-and-pro-elastin-inn/2286987538731911/",
+    "https://www.facebook.com/TauroProLine/videos/experience-full-control-and-comfort-the-tauro-pro-line-hands-free-dryer-featurin/25089933807268923/",
+    "https://www.facebook.com/p/プロ-ネック-100077220166054/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "プロネック note 社長",
+   "results": [
+    "https://note.com/progrit",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/progrit/m/m48072a5e0263",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "プロネック X 投稿",
+   "results": [
+    "https://help.x.com/ja/using-x/how-to-use-postdeck",
+    "https://www.youtube.com/watch?v=1O4UO4qWE2Q",
+    "https://xpost-pro.com/",
+    "https://pro-x.co.jp/",
+    "https://yogibo.jp/products/wlnpx?srsltid=AY6E96099XQUptqu9c43-MqC9QXa8ho8yJkZzIfx90Wfk8wdUVbRTLlq",
+    "https://www.youtube.com/watch?v=gvbCoPOjdwA",
+    "https://www.proxinc.co.jp/",
+    "https://tecstaff.jp/2026-04-28_reon-pocket-pro-plus-neckband-restart.html",
+    "https://pronec-j.co.jp/",
+    "https://x.com/viturejp/status/2106393299074584911"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部9頁・検索9回）"
+ }
+}

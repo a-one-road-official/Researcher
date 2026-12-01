@@ -1,0 +1,381 @@
+{
+ "name": "有限会社アイディー技研",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T08:40:50.833673+00:00",
+ "official_url": "http://www.idgiken.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品に対しての御質問、お問い合わせ",
+    "url": "http://www.idgiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品、売れ筋商品などお勧め商品のご案内です",
+    "url": "http://www.idgiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "手動機、自動機、半自動など使用目的にあわせ設計製作いたします、オリジナル製品だけでなく、ＯＥＭ、部分製作など幅広く対応致します",
+    "url": "http://www.idgiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「 製品が出来るまで 」や日常の様子などアップしていきます",
+    "url": "http://www.idgiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社アイディー技研 取扱製品総合カタログ アイディー技研 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000261736/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社アイディー技研 取扱製品総合カタログ",
+    "url": "https://mono.ipros.com/product/detail/2000261736/",
+    "pass": 3
+   },
+   {
+    "quote": "当社製品は全てオーダーメイド、かゆい所に手が届く専用設計となっています",
+    "url": "https://mono.ipros.com/product/detail/2000261736/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (26)",
+    "url": "https://mono.ipros.com/product/detail/2000261736/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(26)",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   },
+   {
+    "quote": "当社製品は全てオーダーメイド、かゆい所に手が届く専用設計となっています",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   },
+   {
+    "quote": "また、長年培った技術をもとに、オリジナル商品（クリーンベンチ、洗浄装置など）もラインナップしており、近年では板金加工のみならず、設計、組み立てを含むご依頼にも対応しております",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (26)",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社アイディー技研 取扱製品総合カタログ",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   },
+   {
+    "quote": "製品に対しての御質問、お問い合わせ",
+    "url": "http://idgiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新製品、売れ筋商品などお勧め商品のご案内です",
+    "url": "http://idgiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "手動機、自動機、半自動など使用目的にあわせ設計製作いたします、オリジナル製品だけでなく、ＯＥＭ、部分製作など幅広く対応致します",
+    "url": "http://idgiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「 製品が出来るまで 」や日常の様子などアップしていきます",
+    "url": "http://idgiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/idgiken/company",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社アイディー技研の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/idgiken/company",
+    "pass": 3
+   },
+   {
+    "quote": "棚に入る製品の寸法に合わせて製作するので無駄がありません、扉も作業内容にあわせて、横スライド、観音開き、跳ね上げ等選べます",
+    "url": "https://www.atengineer.com/pr/idgiken/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "製品に対しての御質問、お問い合わせ",
+    "url": "http://www.idgiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に対しての御質問、お問い合わせ",
+    "url": "http://idgiken.co.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社製品は全てオーダーメイド、かゆい所に手が届く専用設計となっています",
+    "url": "https://mono.ipros.com/product/detail/2000261736/",
+    "pass": 3
+   },
+   {
+    "quote": "当社製品は全てオーダーメイド、かゆい所に手が届く専用設計となっています",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "分野も、医療、半導体、精密機器など多方面で御利用いただいております",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社アイディー技研 取扱製品総合カタログ | イプロスものづくり — さまざまなクリーン機器製品をご紹介！ 本カタログは、主に板金加工、機械加工、各種組み立て、板金設計、装置設計、 オリジナル商品製造・販売を行っている、有限会社アイディー技研の 総合カタログです。",
+    "url": "https://mono.ipros.com/product/detail/2000261736/",
+    "pass": 3
+   },
+   {
+    "quote": "アイディー技研 | 企業情報 | イプロスものづくり — Jun 21, 2016 · アイディー技研の会社概要 - 当社製品は全てオーダーメイド、かゆい所に手が届く専用設計となっています。 また、オリジナル商品だけではなく、OEM生産、部品生産、組み立て、装置改良、メンテなど様々なご依頼に対応します。",
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "pass": 3
+   },
+   {
+    "quote": "アイディー技研のホームページ — 製品に対しての御質問、お問い合わせ。 また各種加工の御相談はこちらまで。 クリーンベンチ、クリーンブースなどオリジナル商品のお見積りは、下記フォームより進みください。",
+    "url": "http://idgiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社アイディー技研 - 会社概要 — 有限会社アイディー技研の製品・技術・サービス クリ−ンベンチ こんな機能が付いたクリ−ンベンチがほしい、装置を組込めるように設計したい、そんな悩みに最適な自由設計 クリ−ンブ−ス 一般的な仕様も、もちろんOK。",
+    "url": "https://www.atengineer.com/pr/idgiken/company",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.idgiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://idgiken.co.jp/sub1.htm",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.idgiken.co.jp/bt1_kaisya-gaiyo_off.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000261736/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://idgiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/idgiken/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/287896/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ide-j.com/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://idgiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.iyogiken.com/contents/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.id-1.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイディー技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/2000261736/",
+    "https://mono.ipros.com/company/detail/287896/",
+    "http://idgiken.co.jp/",
+    "https://a-giken.jp/prototype/",
+    "https://a-giken.jp/prototype-page-up/",
+    "https://denken-ih.com/trial/",
+    "http://www.higiken.com/products/prototype/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイディー技研 会社概要 事業内容",
+   "results": [
+    "https://www.atengineer.com/pr/idgiken/company",
+    "https://mono.ipros.com/company/detail/287896/",
+    "https://www.ide-j.com/business",
+    "https://id-id.jp/company.html",
+    "https://www.a-i-d.co.jp/company/profile",
+    "http://idgiken.co.jp/",
+    "https://www.ideagiken.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイディー技研 お問い合わせ メール",
+   "results": [
+    "http://idgiken.co.jp/",
+    "http://www.iyogiken.com/contents/contact.html",
+    "https://www.id-1.co.jp/contact/",
+    "https://www.ide-j.com/contact",
+    "https://www.id-id.jp/contact.php",
+    "https://www.ids-it.co.jp/?page_id=153",
+    "https://ittech.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイディー技研",
+   "results": [
+    "https://note.com/idrinc/all",
+    "https://note.com/idrinc",
+    "https://note.com/juicy_yeti3168/n/n697554ceb3b0",
+    "https://note.com/fancy_ixia612/n/ne5e2f918e0ae",
+    "https://note.com/super_phlox114/n/n1f89cb9410bd",
+    "https://note.com/rikei_m_ai/n/n91639854b0c2",
+    "https://note.com/kkk_jp/n/n7f4439ca03a2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイディー技研",
+   "results": [
+    "https://x.com/id_tech_co_ltd",
+    "https://x.com/IDIY_ENGLISH",
+    "https://x.com/DP_idy",
+    "https://x.com/idarts_jp",
+    "https://x.com/HIGIKEN",
+    "https://x.com/IDS_AWScareer",
+    "https://x.com/idnet821"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイディー技研",
+   "results": [
+    "https://jp.linkedin.com/showcase/idiy/",
+    "https://www.linkedin.com/company/id.me",
+    "https://ar.linkedin.com/company/agencia-nacional-de-promoción-de-la-investigación-el-desarrollo-tecnológico-y-la-innovación",
+    "https://au.linkedin.com/company/ianddstudio",
+    "https://jp.linkedin.com/company/（株）アイディーエス",
+    "https://www.linkedin.com/company/i-d-i-corporation-official",
+    "https://uk.linkedin.com/company/i_d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイディー技研",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アイディー技研 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/idrinc/m/m47e5994afd6d",
+    "https://compalyze.co.jp/company/1030002035081",
+    "http://idgiken.co.jp/",
+    "https://note.com/idrinc/n/nc2354ab55d4a",
+    "https://www.ids.co.jp/company/officer/index.html",
+    "http://ideagiken.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイディー技研 X 投稿",
+   "results": [
+    "https://airi-shikoku1.jugem.jp/?eid=1434",
+    "https://cleanroom-infomation.com/clean-room-company/id/",
+    "http://idgiken.co.jp/",
+    "https://x.com/hashtag/アイディー",
+    "https://x.com/DP_idy",
+    "https://idiy.biz/",
+    "https://idiy.biz/introductions/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）"
+ }
+}

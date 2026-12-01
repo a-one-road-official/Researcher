@@ -1,0 +1,392 @@
+{
+ "name": "Aomni",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T09:05:04.954829+00:00",
+ "official_url": "https://www.aomni.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "a full product, live",
+    "url": "https://heybento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Already use one of these? Connect it to Bento and it gets the best AI models, web search, voice, video and 3D, and 3,000+ apps like Gmail, Slack and Notion. One subscription, no API keys to collect.",
+    "url": "https://heybento.ai/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://heybento.ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/MapQuest",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mapquest.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mapquest.com/directions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://search.mapquest.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://xdaforums.com/c/google-pixel-3.8236/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xdaforums.com/f/galaxy-note-8-0-tablet-android-development.2247/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xdaforums.com/f/google-pixel-7-pro.12609/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xdaforums.com/c/oneplus-8t.11579/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/us-en/shop/cat/laptops",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/ca-en/shop/listings/laptops?segment=business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/my-en/shop/laptops-by-brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/in-en/shop/listings/laptops?subbrand=omen-by-hp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdhub4u.boo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thehdhub4u.top/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdhub4u.cs.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdhub.gen.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?app=desktop&v=-M-VxlRBbcc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?app=desktop&v=KrqiZePx81s",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://music.youtube.com/watch?v=-M-VxlRBbcc&list=PLyQv2FYuEFD0pK2UfHpmATntmRymTZwU9",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://music.youtube.com/watch?v=-i3pk9TJ7Iw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.city-data.com/restaurants/MI/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city-data.com/forum/mobile-area/915741-remembering-mobile-60s-80s-15.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city-data.com/forum/connecticut/1249807-does-anyone-remember-these-old-stores-54.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city-data.com/forum/food-drink/2999690-whats-happened-golden-delicious-apples.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aomni 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/MapQuest",
+    "https://www.mapquest.com/",
+    "https://www.mapquest.com/directions",
+    "https://search.mapquest.com/",
+    "https://hello.mapquest.com/",
+    "https://a.tiles.mapquest.com/",
+    "https://www.youtube.com/watch?v=pDmXQ_7G6Jg",
+    "https://www.netflix.com/",
+    "https://about.netflix.com/sustainability",
+    "https://about.netflix.com/news/net-zero-nature-our-climate-commitment"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Aomni 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://xdaforums.com/c/google-pixel-3.8236/",
+    "https://xdaforums.com/f/galaxy-note-8-0-tablet-android-development.2247/",
+    "https://xdaforums.com/f/google-pixel-7-pro.12609/",
+    "https://xdaforums.com/c/oneplus-8t.11579/",
+    "https://xdaforums.com/t/oppo-a31-cph2015-rooting.4118275/",
+    "https://xdaforums.com/c/google-pixel-4a.10249/",
+    "https://xdaforums.com/f/google-pixel-8-pro.12801/",
+    "https://xdaforums.com/tags/espanol/",
+    "https://xdaforums.com/c/xda-community-apps.3092/",
+    "https://xdaforums.com/t/rom-10-lineageos-17-1-official.4089775/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Aomni Japan",
+   "results": [
+    "https://www.hp.com/us-en/shop/cat/laptops",
+    "https://www.hp.com/ca-en/shop/listings/laptops?segment=business",
+    "https://www.hp.com/my-en/shop/laptops-by-brand",
+    "https://www.hp.com/in-en/shop/listings/laptops?subbrand=omen-by-hp",
+    "https://www.hp.com/gb-en/shop/listings/laptops?segment=gaming",
+    "https://www.hp.com/us-en/shop/vwa/Laptops/segm=Home",
+    "https://www.hp.com/my-en/shop/laptops-tablets.html",
+    "https://www.hp.com/ca-en/shop/black-friday",
+    "https://www.hp.com/us-en/shop/vwa/Laptops/segm=Business",
+    "https://www.hp.com/gb-en/shop/listings/laptops?subbrand=hp-z-book"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Aomni manufacturing customer case study",
+   "results": [
+    "https://hdhub4u.boo/",
+    "https://thehdhub4u.top/",
+    "https://hdhub4u.cs.in/",
+    "https://hdhub.gen.in/",
+    "https://hdhub4u.gay/",
+    "https://hdhub4uofficial.com/",
+    "https://moviesanywhere.com/collection/4kuhdmovies",
+    "https://www.slashgear.com/1271563/custom-gaming-pc-builders-ranked-worst-best/",
+    "http://brandchoose.com/compare/prebuilt-pc/cyberpowerpc/velocity-micro",
+    "https://forums.pcgamer.com/threads/which-prebuilt-company-should-i-go-with.140197/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Aomni white label OR reseller OR partner program",
+   "results": [
+    "https://m.youtube.com/watch?v=-M-VxlRBbcc",
+    "https://m.youtube.com/watch?v=KrqiZePx81s",
+    "https://music.youtube.com/watch?v=-M-VxlRBbcc&list=PLyQv2FYuEFD0pK2UfHpmATntmRymTZwU9",
+    "https://music.youtube.com/watch?v=-i3pk9TJ7Iw",
+    "https://www.facebook.com/steve.baldwin.656365/videos/war-pigs-live-samantha-fish-wkarl-denson-1112026-belly-up-solana-beach-ca/1071347505876929/",
+    "https://www.facebook.com/jerrystophat/videos/samantha-fish-war-pigs/910690737432390/",
+    "https://www.instagram.com/reel/DgDe_qkKTjV/",
+    "https://www.tiktok.com/@rm2static/video/7709582176567758110",
+    "https://www.tiktok.com/@rockandrollplace/video/7161562680581475589",
+    "https://www.listal.com/video/10761092"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aomni founded funding employees revenue",
+   "results": [
+    "https://www.city-data.com/restaurants/MI/",
+    "https://www.city-data.com/forum/mobile-area/915741-remembering-mobile-60s-80s-15.html",
+    "https://www.city-data.com/forum/connecticut/1249807-does-anyone-remember-these-old-stores-54.html",
+    "https://www.city-data.com/forum/food-drink/2999690-whats-happened-golden-delicious-apples.html",
+    "https://www.city-data.com/forum/denver/329347-denver-1960s-1970s-memory-lane-40.html",
+    "https://www.city-data.com/forum/cincinnati/260718-anybody-remember-these-restaurants-16.html",
+    "https://www.city-data.com/restaurants-index/New-Jersey.html",
+    "https://www.city-data.com/",
+    "https://www.city-data.com/restaurants/NJ/",
+    "https://www.city-data.com/forum/miami/508882-south-florida-night-life-memories-4.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:note.com Aomni",
+   "results": [
+    "https://en.wikipedia.org/wiki/CNET",
+    "https://www.cnet.com/reviews/",
+    "https://www.cnet.com/best/",
+    "https://www.cnet.com/",
+    "https://download.cnet.com/",
+    "https://download.cnet.com/windows/",
+    "https://www.cnet.com/latest/",
+    "https://translate.google.co.in/details",
+    "https://translate.google.co.in/",
+    "https://mdot.ms.gov/applications/mpl/Home/ViewPDF?filter=\"HVAC+helper\"+\"Baptist+Health+South+Florida\"+\"1+billion+members\"+location"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Aomni",
+   "results": [
+    "https://au.linkedin.com/in/jensen-harris-775007194",
+    "https://ca.linkedin.com/in/heidiharrisjensen",
+    "https://www.linkedin.com/in/jensenharris",
+    "https://www.linkedin.com/in/jensenharris314",
+    "https://uk.linkedin.com/in/jensen-harris-951350421",
+    "https://uk.linkedin.com/in/jensen-harris-890a61151",
+    "https://au.linkedin.com/in/jen-harris-b005763b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aomni",
+   "results": [
+    "https://aapc.geniussis.com/learner/dashboard",
+    "https://www.aapc.com/login.aspx",
+    "https://www-stage.aapc.com/sso-landing/loginAzure.aspx?action=signin",
+    "https://www.aapc.com/",
+    "https://www.aapc.com/support/codify-by-aapc",
+    "https://www.aapc.com/training/student-login.aspx",
+    "https://www.aapc.com/membership/membership-benefits",
+    "https://merchandise.aapc.com/account/login",
+    "https://aapc.geniussis.com/PublicWelcome.aspx?AffiliateID=US1RP3",
+    "https://theaapc.org/member-login/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Aomni",
+   "results": [
+    "https://community.meesho.com/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/login",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/",
+    "https://myaccount.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Aomni note 社長",
+   "results": [
+    "https://web.whatsapp.com/",
+    "https://www.whatsapp.com/",
+    "https://wa.me/",
+    "https://blog.whatsapp.com/whats-app-web",
+    "https://www.whatsapp.com/download",
+    "https://chromewebstore.google.com/detail/privacy-extension-for-wha/jbojhlhhggfmmkpefknmbdhlaghehini",
+    "https://secure.dor.wa.gov/home/Login",
+    "https://en.wikipedia.org/wiki/Lymph",
+    "https://my.clevelandclinic.org/health/body/25209-lymph",
+    "https://biologyinsights.com/lym-on-a-blood-test-what-high-or-low-levels-mean/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 24
+  },
+  {
+   "query": "Aomni X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

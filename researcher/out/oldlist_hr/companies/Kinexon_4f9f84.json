@@ -1,0 +1,1845 @@
+{
+ "name": "Kinexon",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜AI送信済み",
+ "researched_at": "2026-12-01T08:32:27.314639+00:00",
+ "official_url": "https://www.kinexon.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Time and labor are lost searching for assets across manufacturing operations. Production is delayed because required items are not available when needed. At the same time, assets remain underutilized simply because their location or status is unknown.​​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Flow Management",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Relax. We Keep Your Inudtsiral Processes Flowing.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fragmented manual scans and processes make manufacturing in OEM and MRO operations hard to control. Process deviations go unnoticed, manual scans and bookings waste time and slow execution whilst, lacking real-time visibility reduces transparency and compliance.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Flow Management connects shopfloor movements with ERP, MES, and WMS in real time. It detects process deviations instantly, triggers automated notifications, and replaces manual bookings with event-driven updates to reduce WIP and support end-to-end manufacturing automation.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated intralogistics is within reach, but every use case requires a different type of mobile robot. This slows down onboarding for each VDA 5050 robot, increases operational effort due to fragmented, proprietary software, and prevents true synchronization.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile Robot Fleet Management unifies all mobile robots from any vendor in one platform. Reduced onboarding and centralized operations drive ROI, while synchronized orchestration keeps high utilization high and assure operations running at 24/7 at scale.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Forklifts remain the largest blind spot in shopfloor automation causing reliance on manual updates, lack of transport transparency, and limited availability of real-time data for process optimization.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Forklift Fleet Execution closes the gap. Forklifts are digitized and tracked in real time, connected to production systems, and guided intelligently to increase utilization rates, lower operational costs, and maximize throughput.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manual processes and fragmented systems still dominate intralogistics. Lack of transparency across inventory, supply, and yard operations drives inefficiencies and delays. Slow material flow risks production stops.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every second counts in takt-driven vehicle production. A single faulty tightening can become a safety risk - and every minute of downtime equals the loss of one vehicle’s value.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Assembly Line Control tracks the location of vehicles and worker tools in real time to automate manual assembly operations and enable production supervisors to take immediate action in emergency cases. Eliminate downtime risk,leverage wireless tools, and keep takt time on track.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Assembly Line Control tracks the location of vehicles and worker tools in real time to automate manual assembly operations and enable production supervisors to take immediate action in emergency cases. Eliminate downtime risk, leverage wireless tools, and keep takt time on track.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One Platform, One Data Layer: Real-Time Visibility Across Every Asset, Robot, and Process on Your Shopfloor",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is the real-time orchestration platform that connects physical shopfloor operations with digital enterprise systems—including WMS, MES, and ERP—to deliver end-to-end visibility, seamless connectivity, and intelligent automation.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find your RTLS product",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"KINEXON OS forms the backbone for fully digitalizing our production.”",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"KINEXON Fleet Manager [...] helped us in many use cases to automate and standardize the core processes [...].\"",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr.-Ing. Tobias Bornemann",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product Management AMR for Intralogistics at AUMOVIO",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON has joined the award-winning Zebra Technologies PartnerConnect program as an Independent Software Vendor (ISV)",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Owner for RTLS",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for highest precision and 24/7 operations, our industrial-grade platform is trusted by leaders in Automotive, Aerospace and Defense, Machinery, and Equipment.​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Capturing every movement in real time and with 10 centimeter-level accuracy, our platform provides the data backbone required to deploy Physical AI.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether on the field or on the shop floor, KINEXON provides real-time intelligence for production-critical operations, trusted in installations worldwide.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Flow Management",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Trace WIP to visualize and analyze processes via highly precise RTLS and automated MES/ERP bookings",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Trace, visualize, and automate material flows with RFID, UWB, or GPS for full transparency from yard to production",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve full transparency of kits, tools, perishables and sensitive materials with precise tracking",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Drive JIS, takt-synchronized production through real-time ochestration, precision tracking, and automated documentation",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Increase flexibility and throughput with transparent material flows and scalable automation across production and logistics",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON RTLS Products Overview",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Powerful RTLS software paired with UWB-based RTLS tags or any other 3rd party location technology gives you unprecedented automation opportunities",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON OS combines RTLS software, digital twin technology, and real-time orchestration to locate, visualize, and automate assets, processes, and connected operations across multiple industrial sites",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Insights, stories, and news for supply chain and operations professionals",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Determine the optimal size and profitability of your robot fleet with our free calculator",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Some of our happy customers and their projects.",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our cutting-edge innovation: KINEXON PERFORM GPS Pro — a player tracking solution that delivers unparalleled live data with unmatched speed, elevating the sports experience to new heights.",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "We’re proud to hold key certifications that reflect our unwavering commitment to quality, security, and transparency:",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "– Demonstrating our dedication to consistent quality and continuous improvement",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "These certifications are more than badges — they’re a promise to our customers, partners, and stakeholders that we operate at the highest standards.",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We revolutionize industrial processes same as sports performances and fan experiences with our daily work. Every idea can make the difference.",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We respond promptly through streamlined processes, make informed decisions, maintain consistency, and continuously learn from our experiences.",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We drive for victory, and aim for excellence. We reward performance and work with enthusiasm, passion, and an insatiable hunger to prevent complacency and idleness.",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Technical Project Manager IoT",
+    "url": "https://kinexon.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "With an annual learning & development budget of 2000 Euros per year we further support your professional development.",
+    "url": "https://kinexon.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Early bird or night owl? Depending on the job responsibilities, our team leads choose flexible work hours with you - either in a hybrid setting or completely remote.",
+    "url": "https://kinexon.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Follow KINEXON on Social Media",
+    "url": "https://kinexon.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Process Flow Management",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Trace WIP to visualize and analyze processes via highly precise RTLS and automated MES/ERP bookings",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Trace, visualize, and automate material flows with RFID, UWB, or GPS for full transparency from yard to production",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve full transparency of kits, tools, perishables and sensitive materials with precise tracking",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Drive JIS, takt-synchronized production through real-time ochestration, precision tracking, and automated documentation",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Increase flexibility and throughput with transparent material flows and scalable automation across production and logistics",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON RTLS Products Overview",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Powerful RTLS software paired with UWB-based RTLS tags or any other 3rd party location technology gives you unprecedented automation opportunities",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON OS combines RTLS software, digital twin technology, and real-time orchestration to locate, visualize, and automate assets, processes, and connected operations across multiple industrial sites",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Insights, stories, and news for supply chain and operations professionals",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Determine the optimal size and profitability of your robot fleet with our free calculator",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Some of our happy customers and their projects.",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The Industrial Operating System | KINEXON",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Asset Tracking",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop Searching. We Make Your Industrial Assets Work.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Time and labor are lost searching for assets across manufacturing operations. Production is delayed because required items are not available when needed. At the same time, assets remain underutilized simply because their location or status is unknown.​​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Asset Tracking digitizes all movable assets with UWB, RFID, BLE, or GPS to effortlessly trace their location in real time, enhancing visibility for employees. Save search times, lower operational costs, and increase throughput.​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fragmented manual scans and processes make manufacturing in OEM and MRO operations hard to control. Process deviations go unnoticed, manual scans and bookings waste time and slow execution whilst, lacking real-time visibility reduces transparency and compliance.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Flow Management connects shopfloor movements with ERP, MES, and WMS in real time. It detects process deviations instantly, triggers automated notifications, and replaces manual bookings with event-driven updates to reduce WIP and support end-to-end manufacturing automation.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zero Faults. Built for Automotive OEMs.​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "—to create a unified digital foundation for Physical AI across industrial operations.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ROI at top 3 A&D manufacturer",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "cost saving per year at BMW, across 16 plants",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for highest precision and 24/7 operations, our industrial-grade platform is trusted by leaders in Automotive, Aerospace and Defense, Machinery, and Equipment.​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify data from all moving assets in one technology-agnostic platform, orchestrating workflows, enhancing visibility, and delivering actionable insights across plants.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rigorously tested to meet ISO 9001, ISO 27001, TISAX, and other industrial standards like VDA 5050, ensuring reliable quality and security for operations.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether on the field or on the shop floor, KINEXON provides real-time intelligence for production-critical operations, trusted in installations worldwide.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scale effortlessly across forklift, mobile robots, and industrial assets unifying multiple use cases in one highly performant platform- no matter if tracked by RFID, UWB, BLE, GPS, or vSLAM technologies. ​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether on the field or on the shop floor, KINEXON provides real-time intelligence for production-critical operations, trusted and proven in installations worldwide.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless UWB real-time location system for fast, flexible deployment. Built to deliver scalable industrial asset visibility across large operations",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stay Ahead of Industrial Innovation",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get the latest insights on industrial automation, AI, RTLS and connected operations delivered directly to your inbox.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Manufacturing",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Asset Tracking",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON OS combines RTLS software, digital twin technology, and real-time orchestration to locate, visualize, and automate assets, processes, and connected operations across multiple industrial sites",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Benefit from the knowledge and experience of leaders in industrial automation and our IIoT experts",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "We are pioneering core elements of industrial IoT.",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "But soon after, we saw the potential of applying the same methodology for digitizing and orchestrating operations on shopfloors and in warehouses. Leading manufacturers agreed with us, and our industries division was born in 2015.",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "– Ensuring trusted data exchange in the industrial ecosystem",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We revolutionize industrial processes same as sports performances and fan experiences with our daily work. Every idea can make the difference.",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Stay Ahead of Industrial Innovation",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Get the latest insights on industrial automation, AI, RTLS and connected operations delivered directly to your inbox.",
+    "url": "https://kinexon.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Stay Ahead of Industrial Innovation",
+    "url": "https://kinexon.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Get the latest insights on industrial automation, AI, RTLS and connected operations delivered directly to your inbox.",
+    "url": "https://kinexon.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Manufacturing",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Asset Tracking",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON OS combines RTLS software, digital twin technology, and real-time orchestration to locate, visualize, and automate assets, processes, and connected operations across multiple industrial sites",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Benefit from the knowledge and experience of leaders in industrial automation and our IIoT experts",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "We are pioneering core elements of industrial IoT.",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Partner with KINEXON to create more value for manufacturers worldwide.",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Across Departments and Plants through Seamless Interoperability",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "“The powerful combination of KINEXON Platform and SAP Digital Manufacturing enables companies to redefine production efficiency, sustainability, and AI capabilities by connecting and automating real-time operations.”",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Stay Ahead of Industrial Innovation",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Get the latest insights on industrial automation, AI, RTLS and connected operations delivered directly to your inbox.",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "“The powerful combination of KINEXON OS and SAP Digital Manufacturing enables companies to redefine production efficiency, sustainability, and AI capabilities by connecting and automating real-time operations.”",
+    "url": "https://kinexon.com/company/partner/sap",
+    "pass": 1
+   },
+   {
+    "quote": ", which displays metadata information about the specific production order. Give automatic feedback to SAP Digital Manufacturing and third-party systems while avoiding the usage of paper.",
+    "url": "https://kinexon.com/company/partner/sap",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time Location Systems (RTLS) - How They Transform Industrial Automation",
+    "url": "https://kinexon.com/company/partner/sap",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial RTLS (Real-Time Location Systems): underlying technologies, offerings, and benefits. How they drive supply chain automation in manufacturing and logistics.",
+    "url": "https://kinexon.com/company/partner/sap",
+    "pass": 1
+   },
+   {
+    "quote": "AI in Intralogistics: How KINEXON AI Assist Maximizes Mobile Robot Fleet Efficiency and Warehouse Visibility",
+    "url": "https://kinexon.com/company/partner/sap",
+    "pass": 1
+   },
+   {
+    "quote": "Track and Trace Industrial Assets Across Shopfloor and Warehouses with UWB, BLE, and RFID",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate search times and increase industrial asset visibility to save operational costs.",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Manage and optimize the work-in-process status of any industrial assets involved in production processes.",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Increase visibility across your whole plant ground to eliminate search times, optimize availability, and assure asset quality.",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Industrialization at Thales Group",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON RTLS Mesh offers a straightforward plug-and-play location system for industrial asset tracking, ensuring easy deployment across environments. Its flexibility spans both indoor and outdoor industrial asset management, requiring minimal setup. As a cost-effective option for businesses, RTLS Mesh simplifies asset connectivity, paving the way for efficient operations.",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time insights on the location and status of assets and materials - indoors and outdoors. All available tracking technologies, such as RFID, GPS, BLE, UWB are integrated to create a seamless tracking experience. For industrial applications the ultra-wideband (UWB) technology utilized by",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Stay Ahead of Industrial Innovation",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Get the latest insights on industrial automation, AI, RTLS and connected operations delivered directly to your inbox.",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid material shortages and process idle times by optimizing just-in-time delivery of material to the production lines across the whole plant ground.",
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "pass": 1
+   },
+   {
+    "quote": "modules, as well as other leading MES (Manufacturing Execution System), and WMS (Warehouse Management System) systems.",
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent idle times on the production line with 5% faster material supply",
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "pass": 1
+   },
+   {
+    "quote": "Download the case study",
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Fragmented manual scans and processes make manufacturing in OEM and MRO operations hard to control. Process deviations go unnoticed, manual scans and bookings waste time and slow execution whilst, lacking real-time visibility reduces transparency and compliance.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zero Faults. Built for Automotive OEMs.​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "at top 3 A&D OEM",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate time to value with easy installation, software deployment in less than a week, and payback in under six months—all backed by proven industrial expertise across SMEs, MROs, and OEMs.",
+    "url": "https://kinexon.com/solutions/forklift-fleet-execution",
+    "pass": 1
+   },
+   {
+    "quote": "Premium automotive OEMs rely on KINEXON's solution Assembly Line Control to operate production-critical use cases with highest accuracy on a global scale to achieve significant operational savings.",
+    "url": "https://kinexon.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how the premium automotive OEMs achieve",
+    "url": "https://kinexon.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Missing orders and tools cause costly delays in aerospace manufacturing and MRO. In just 15 minutes, learn how real-time tracking helps leading OEMs eliminate blind spots, cut search times, and keep operations flowing.",
+    "url": "https://kinexon.com/company/events",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON Sports Partner Program - Team Up With Us Now!",
+    "url": "https://kinexon-sports.com/partner/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Industrial Asset Tracking digitizes all movable assets with UWB, RFID, BLE, or GPS to effortlessly trace their location in real time, enhancing visibility for employees. Save search times, lower operational costs, and increase throughput.​",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Material Flow Orchestration uses RFID, UWB, BLE, or GPS to track carriers, boxes, and components, visualize their location and status. Automate material flows end-to-end based on real-time asset movements — the foundation of reliable intralogistics automation.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "are tracked every day. Our platform scales effortlessly across AMRs, carriers, goods, and assets, supporting RFID, UWB, BLE, GPS, and vSLAM technologies.",
+    "url": "https://kinexon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop searching for orders, carriers, or equipment via real-time digital twin and mobile Search&Find",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Stop searching for orders, carriers, or equipment via real-time digital twin and mobile Search&Find",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Digitize movable assets attached with UWB, BLE and RFID tags to effortlessly trace their location, enhancing visibility for employees. Efficiently manage the automated flows of digitized assets, identifying and reducing bottlenecks.",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "The specific production environment has an influence on the accuracy as well as on the number of anchors. Generally, anchors are arranged in a rough grid every 10-20 meters. Based on our project experience, you should calculate with six to nine anchors for 1000sqm. This can vary individually for each customer.",
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "displays relevant information for shopfloor employees.",
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "pass": 1
+   },
+   {
+    "quote": "Save up to 20% of time for shopfloor employees",
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "pass": 1
+   },
+   {
+    "quote": "Keep production managers, as well as shopfloor employees, updated on crucial process steps, quality issues, and material requests. Critical business events triggered by the movements and identification of physical production orders and materials alert responsible employees in real-time in case of custom process violations.",
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "pass": 1
+   },
+   {
+    "quote": "offers open APIs for seamless integration with third-party systems, eliminating error-prone and time consuming manual transportation requests and confirmations when orders arrive at physical workstations.",
+    "url": "https://kinexon.com/solutions/amr-agv-fleet-management",
+    "pass": 1
+   },
+   {
+    "quote": "The Journey of a Fortune 500 Company",
+    "url": "https://kinexon.com/industries/aerospace-defense",
+    "pass": 1
+   },
+   {
+    "quote": "Join the lunch & learn webinar: From lost freezer materials to improve on-time delivery. Discover how a Fortune 500 aerospace leader transformed asset tracking across 7 plants to boost operational efficiency and meet delivery deadlines.",
+    "url": "https://kinexon.com/company/events",
+    "pass": 1
+   },
+   {
+    "quote": "What are the top three investment barriers/challenges to overcome to execute smart manufacturing/shop floor transformation initiatives?",
+    "url": "https://kinexon.com/resources/case-study/partner-case-study-with-idc-sap",
+    "pass": 1
+   },
+   {
+    "quote": "Stop searching for orders, carriers, or equipment via real-time digital twin and mobile Search&Find",
+    "url": "https://kinexon.com/resources/webinar/sap-idc-kinexon-webinar-smart-automotive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "KINEXON: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@kinexon-industries.com",
+    "url": "https://kinexon.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Want to Learn More About Our Ecosystem? Contact Us Now!",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Want to Learn More About Our Ecosystem? Contact Us Now!",
+    "url": "https://kinexon.com/company/partner/sap",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to learn more!",
+    "url": "https://kinexon.com/resources/blog/kinexon-joins-zebra-partnerconnect-program-as-isv",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "KINEXON | Sportajapan",
+    "url": "https://www.sportajapan.com/service/kinexon",
+    "pass": 3
+   },
+   {
+    "quote": "』は最新鋭テクノロジーを急速に成長する日本のスポーツ市場 へ正式に導入を開始",
+    "url": "https://kinexon-sports.com/sporta-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "パートナーシップ締結後、スポヲタ社は日本のトップチームやリーグに『KINEXON』のテクノロジーを提供している",
+    "url": "https://kinexon-sports.com/sporta-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！トラッキングシステム「KINEXON」導入のお知らせ | アルバルク東京",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "いつもアルバルク東京へのご声援ありがとうございます",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "この度、アルバルク東京では、常にBリーグ、日本バスケ界の先頭に立ち、アジア、そして世界とも戦えるチームを作るために、NBAの22チームをはじめ欧米のトップクラブが導入するトラッキングシステム「KINEXON(キネクソン)」を、日本国内だけでなくアジア初のチームとして導入いたしました",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "今後は日本国内における「KINEXON」取扱独占権を持つスポヲタ株式会社と協働で、チームでの活用を進めていきます",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.sportajapan.com/kinexon",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "』をビジョンとして、欧米などの最新テクノロジーを活用しながら、日本スポーツの幅広い競技、領域において、新たな価値創造、及び向上の支援を行っています",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "社名：スポヲタ株式会社｜Sporta Corp.",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "https://sportajapan.com/",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON | Locaris Japan",
+    "url": "https://locaris.co.jp/kinexon/",
+    "pass": 3
+   },
+   {
+    "quote": "として、KINEXONが提供するグローバル標準のオペレーション最適化ソリューションを日本市場向けに展開しています",
+    "url": "https://locaris.co.jp/kinexon/",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXONのUWBデバイスは日本国内では電波法の規制により一部機器の使用に制限があるため、",
+    "url": "https://locaris.co.jp/kinexon/",
+    "pass": 3
+   },
+   {
+    "quote": "新たに海外ベンチャー３社と総代理店契約を締結／リンクス｜robot digest（ロボットダイジェスト）｜産業用ロボットに特化したウェブマガジンrobot-digest",
+    "url": "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "pass": 3
+   },
+   {
+    "quote": "新たに海外ベンチャー３社と総代理店契約を締結／リンクス",
+    "url": "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "pass": 3
+   },
+   {
+    "quote": "工場自動化（ファクトリーオートメーション＝FA）向けの輸入製品を扱う技術商社のリンクス（東京都品川区、村上慶社長）は11月16日、海外ベンチャー企業のシナプティコンとキネクソン、アリセオンの３社と新たに総代理店契約を締結したと発表した",
+    "url": "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "pass": 3
+   },
+   {
+    "quote": "毎年世界各地からユニークなベンチャー企業を探し出し、日本市場に紹介している",
+    "url": "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "pass": 3
+   },
+   {
+    "quote": "11月16日には新たに海外ベンチャー企業３社との総代理店契約を締結したと発表した",
+    "url": "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "pass": 3
+   },
+   {
+    "quote": "中国オリオンスターと代理店契約し「シンプル・ロボタイゼーション」を拡充／常盤電機",
+    "url": "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『KINEXON』をアルバルク東京へ導入決定 | スポヲタ株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『KINEXON』をアルバルク東京へ導入決定",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "スポヲタ株式会社は、Bリーグ・アルバルク東京へ最新鋭トラッキングシステム『KINEXON』を導入させて頂きました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "NBAはじめ欧米のトップクラブが導入するサービスで、今回の導入は日本国内だけでなくアジアにおいても初の導入事例となります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "この度、弊社が取扱独占権を持つ『KINEXON（キネクソン）』を、Bリーグ・アルバルク東京にて導入頂くことが決定しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "NBA所属30チーム中22チームをはじめ、欧米のトップクラブが導入する世界最新鋭のトラッキングシステム『KINEXON』ですが、今回の導入は日本だけではなくアジアでも初の導入事例となります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "今後はチームと協働して『KINEXON』の活用を進め、アルバルク東京の更なる進化に貢献させて頂ければと思います",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.sportajapan.com/kinexon",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都内で活動するプロバスケットボールクラブです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本代表に多くの選手を輩出し、これからも日本国内はもちろん、アジア、そして世界と戦えるクラブを目指し邁進する",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.alvark-tokyo.jp/",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "』をビジョンとして、欧米などの最新テクノロジーを活用しながら、日本スポーツの幅広い競技、領域において、新たな価値創造、及び向上の支援を行っています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "社名：スポヲタ株式会社｜Sporta Corp.",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://sportajapan.com/",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都杉並区成田東3丁目7番8号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "新製品や技術紹介、使い方や導入事例、市況や業界分析など、製造業・ものづくり産業に携わる人向けのセミナー・イベント情報をお届けします",
+    "url": "https://www.automation-news.jp/2021/11/59580/",
+    "pass": 3
+   },
+   {
+    "quote": "1975年創刊 日本のFA・製造業を応援する専門メディア | オートメーション新聞WEB／AutomationNews",
+    "url": "https://www.automation-news.jp/2021/11/59580/",
+    "pass": 3
+   },
+   {
+    "quote": "リンクスは、ドイツの位置情報解析ソフトウエア会社であるKINEXON（キネクソン）社と総代理店契約を締結し、同社の位置情報システム「KINEXON RIoT（キネクソンライオット）」の提供を開始する",
+    "url": "https://www.automation-news.jp/2021/11/59580/",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場で提供する「KINEXON RIoT」は、GPSやBluetooth、UWBなど複数の種類のセンサーからの情報を標準化し、メタデータを付与して情報を整理でき、これを位置情報をトリガーとする自動化アプリケーションの実行や、モノの位置や移動データを解析することで工程改善につなげることも可能",
+    "url": "https://www.automation-news.jp/2021/11/59580/",
+    "pass": 3
+   },
+   {
+    "quote": "日本ものづくりワールド特集 (30)",
+    "url": "https://www.automation-news.jp/2021/11/59580/",
+    "pass": 3
+   },
+   {
+    "quote": "オートメーション新聞WEB／AutomationNews. ものづくり.jp株式会社",
+    "url": "https://www.automation-news.jp/2021/11/59580/",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『KINEXON』をアルバルク東京へ導入決定｜スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『KINEXON』をアルバルク東京へ導入決定",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "スポヲタ株式会社は、Bリーグ・アルバルク東京へ最新鋭トラッキングシステム『KINEXON』を導入させて頂きました",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "NBAはじめ欧米のトップクラブが導入するサービスで、今回の導入は日本国内だけでなくアジアにおいても初の導入事例となります",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "Bリーグ昨季王者！千葉ジェッツが最新鋭トラッキングシステム『KINEXON IMU』を正式導入！｜スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "』をビジョンとして、欧米などの最新テクノロジーを活用しながら、日本スポーツの幅広い競技、領域において、新たな価値創造、及び向上の支援を行っています",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "社名：スポヲタ株式会社｜Sporta Corp.",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "https://sportajapan.com/",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KINEXON | Sportajapan - スポヲタ株式会社 — KINEXON | Sportajapan - スポヲタ株式会社 スポヲタ株式会社 https://www.sportajapan.com > service > kinexon",
+    "url": "https://www.sportajapan.com/service/kinexon",
+    "pass": 3
+   },
+   {
+    "quote": "次世代の選手パフォーマンスデータ取得・分析システム — 次世代の選手パフォーマンスデータ取得・分析システム KINEXON Sports https://kinexon-sports.com > sporta-japan",
+    "url": "https://kinexon-sports.com/sporta-japan",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！トラッキングシステム「 KINEXON 」 導入 のお知らせ — アジア初！トラッキングシステム「 KINEXON 」 導入 のお知らせ アルバルク東京 https://www.alvark-tokyo.jp > news > detail",
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "pass": 3
+   },
+   {
+    "quote": "【 導入 実績】株式会社FOCSが『 KINEXON IMU ... - Instagram — 【 導入 実績】株式会社FOCSが『 KINEXON IMU ... - Instagram Instagram https://www.instagram.com > ...",
+    "url": "https://www.instagram.com/p/DcKZyipGy4G/",
+    "pass": 3
+   },
+   {
+    "quote": "ハンドボールチームとしてはアジア初！ 『 KINEXON IMU』を ... — ハンドボールチームとしてはアジア初！ 『 KINEXON IMU』を ... BRAVEKINGS https://bravekings.com > archives > activitielist > ハンドボ...",
+    "url": "https://bravekings.com/archives/activitielist/%E3%83%8F%E3%83%B3%E3%83%89%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%81%E3%83%BC%E3%83%A0%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AF%E3%82%A2%E3%82%B8%E3%82%A2%E5%88%9D%EF%BC%81-%E3%80%8Ekinexon-imu%E3%80%8F",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON - Locaris Japan — KINEXON - Locaris Japan Locaris Japan https://locaris.co.jp > kinexon",
+    "url": "https://locaris.co.jp/kinexon/",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『 KINEXON 』を ... — アジア初！最新鋭トラッキングシステム『 KINEXON 』を ... PR TIMES https://prtimes.jp > 商品サービス",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Sports (@kinexonsports) - Instagram — KINEXON Sports (@kinexonsports) - Instagram Instagram https://www.instagram.com > kinexon...",
+    "url": "https://www.instagram.com/kinexonsports/",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Sports » Industries » — KINEXON Sports » Industries » KINEXON https://kinexon.com > kinexon-sports",
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Studies - KINEXON — Customer Case Studies - KINEXON KINEXON https://kinexon.com > case-studies",
+    "url": "https://kinexon.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON | LinkedIn — KINEXON | LinkedIn LinkedIn https://ca.linkedin.com > kinexon",
+    "url": "https://ca.linkedin.com/company/kinexon",
+    "pass": 3
+   },
+   {
+    "quote": "BMW Relies on KINEXON to Bring Production to the Next Level — BMW Relies on KINEXON to Bring Production to the Next Level KINEXON https://kinexon.com > case-study > b...",
+    "url": "https://kinexon.com/resources/case-study/bmw-relies-on-kinexon-to-bring-production-to-the-next-level",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Industries GmbH - SAP — KINEXON Industries GmbH - SAP SAP https://www.sap.com > scm > partners",
+    "url": "https://www.sap.com/products/scm/partners/kinexon-industries-gmbh-kinexon-os.html",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON - YouTube — KINEXON - YouTube YouTube https://www.youtube.com > @KINEX...",
+    "url": "https://www.youtube.com/@KINEXONGmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Partner » Company » KINEXON — Partner » Company » KINEXON KINEXON https://kinexon.com > partner",
+    "url": "https://kinexon.com/company/partner",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Sports Partner Program - Team Up With Us Now! — KINEXON Sports Partner Program - Team Up With Us Now! KINEXON Sports https://kinexon-sports.com > partner",
+    "url": "https://kinexon-sports.com/partner",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Industries GmbH | SAP Partners — KINEXON Industries GmbH | SAP Partners SAP https://www.sap.com > profile > kine...",
+    "url": "https://www.sap.com/partners/profile/kinexon-industries-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Has Joined the Award-Winning Zebra ... — KINEXON Has Joined the Award-Winning Zebra ... KINEXON https://kinexon.com > resources > blog",
+    "url": "https://kinexon.com/resources/blog/kinexon-joins-zebra-partnerconnect-program-as-isv",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON : The Industrial Operating System — KINEXON : The Industrial Operating System KINEXON https://kinexon.com",
+    "url": "https://kinexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON's Competitors, Revenue , Number of Employees ... — KINEXON's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > kinexon",
+    "url": "https://www.owler.com/company/kinexon",
+    "pass": 3
+   },
+   {
+    "quote": "Kinexon - 2026 Company Profile & Team - Tracxn — Kinexon - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/kinexon/__zI__q7lt-j3qan6kQ6FA5og02fP1KXHWNdo2BhNFHCU",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Raises $130M in Funding Round Led by Thomas H ... — KINEXON Raises $130M in Funding Round Led by Thomas H ... KINEXON https://kinexon.com > resources > blog",
+    "url": "https://kinexon.com/resources/blog/thl-funding-round",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON : Revenue , Competitors, Alternatives - Growjo — KINEXON : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > KINEXON",
+    "url": "https://growjo.com/company/KINEXON",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON - Crunchbase Company Profile & Funding — KINEXON - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > kinexon",
+    "url": "https://www.crunchbase.com/organization/kinexon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『 KINEXON ... - note アジア初！最新鋭トラッキングシステム『 KINEXON ... - note note https://note.com > スポーツ > バスケットボール",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "千葉ジェッツ、 KINEXON IMUを正式導入 - note 千葉ジェッツ、 KINEXON IMUを正式導入 - note note https://note.com > スポーツ > バスケットボール",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『KINEXON』をアルバルク東京へ導入決定｜スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "アジア初！最新鋭トラッキングシステム『KINEXON』をアルバルク東京へ導入決定",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "スポヲタ株式会社は、Bリーグ・アルバルク東京へ最新鋭トラッキングシステム『KINEXON』を導入させて頂きました。NBAはじめ欧米のトップクラブが導入するサービスで、今回の導入は日本国内だけでなくアジアにおいても初の導入事例となります。",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくは、以下プレスリリースご参照ください。",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事は、2020年5月25日に投稿したものを、転載・加筆修正したものになります",
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "pass": 3
+   },
+   {
+    "quote": "Bリーグ昨季王者！千葉ジェッツが最新鋭トラッキングシステム『KINEXON IMU』を正式導入！｜スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "Bリーグ昨季王者！千葉ジェッツが最新鋭トラッキングシステム『KINEXON IMU』を正式導入！",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "スポヲタ株式会社 / Sporta Japan",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "千葉ジェッツ、KINEXON IMUを正式導入",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "この度、弊社が取扱独占権を持つ『KINEXON』のモバイル版『KINEXON IMU』を、Bリーグ（公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ）に所属する、千葉ジェッツふなばしに導入頂くことが決定しました。",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "千葉ジェッツが導入した『KINEXON IMU』は、工事やワイヤリング等の複雑なセットアップが不要で、場所を問わず設置可能なモバイル版となります。40種類以上の運動データから選手の競技パフォーマンスや身体負荷のモニタリングが可能となっており、ロードマネージメント、怪我予防を中心に、客観データに基づいた選手のコンディション管理が実現可能となりました。",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "NBA、ドイツハンドボールリーグ（HBL）、欧州ハンドボール連盟（EHF）、サッカー・ブンデスリーガのトップクラブをはじめ、各競技トップレベルのチーム、リーグが公式採用する、業界トップクラスの高精度を誇る世界最小＆最軽ウェアラブル端末を使用した「トラッキング＆パフォーマンスデータ取得計測サービス」です。",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   },
+   {
+    "quote": "選手の位置情報や加減速度などのトラッキングデータから、選手間のプレーゾーンデータなど戦術分析に必要な情報だけでなく、スプリント、ジャンプなどのメトリクスから算出される各選手のプレーデータや疲労度など、幅広い分析要素データを容易に取得可能なシステムとなっており、欧米を中心に世界中400以上のチーム、リーグが、「パフォーマンス分析」、「可視化データによる観戦体験向上」、「コロナ感染防止のコンタクトトレーシング」のために『KINEXON』のトラッキングテクノロジーを活用しています。",
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KINEXON - LinkedIn KINEXON - LinkedIn LinkedIn https://www.linkedin.com > kinexon",
+    "url": "https://www.linkedin.com/company/kinexon",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON Sports - LinkedIn KINEXON Sports - LinkedIn LinkedIn https://www.linkedin.com > showcase",
+    "url": "https://www.linkedin.com/showcase/kinexon-sports-media/",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON | LinkedIn KINEXON | LinkedIn LinkedIn https://ca.linkedin.com > kinexon",
+    "url": "https://ca.linkedin.com/company/kinexon",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON OS - LinkedIn KINEXON OS - LinkedIn LinkedIn https://www.linkedin.com > kinexon-os",
+    "url": "https://www.linkedin.com/products/kinexon-os/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "KINEXON (@ kinexon ) - Photos - Facebook KINEXON (@ kinexon ) - Photos - Facebook Facebook https://www.facebook.com > ... > Sports > KINEXON",
+    "url": "https://www.facebook.com/kinexon/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "KINEXON | Chicago IL - Facebook KINEXON | Chicago IL - Facebook Facebook https://www.facebook.com > Pages > Interest > Sports",
+    "url": "https://www.facebook.com/kinexon/",
+    "pass": 3
+   },
+   {
+    "quote": "ASANTE KOTOKO KINEXON Powering the Future of Sports ... ASANTE KOTOKO KINEXON Powering the Future of Sports ... Facebook https://www.facebook.com > KotokoNews > posts > asant...",
+    "url": "https://www.facebook.com/KotokoNews/posts/asante-kotoko-kinexon-powering-the-future-of-sports-performance-with-precision-t/975248038197217/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kinexon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/company/kinexon-sports",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/company/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/company/partner/sap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/solutions/asset-tracking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/solutions/order-tracking-process-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/solutions/assembly-line-control",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/solutions/amr-agv-fleet-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/solutions/forklift-fleet-execution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/industries/aerospace-defense",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/industries/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/industries/machinery-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/resources/blog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/company/events",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/resources/case-study/partner-case-study-with-idc-sap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/resources/webinar/sap-idc-kinexon-webinar-smart-automotive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon.com/resources/case-study/partner-case-study-with-idc-sap",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6504b546bf98b084e1574f7e/68fba334f62056e4cca56e92_393d219a5e4662ae034fadf5259669e9_Collage_certifications.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6504b546bf98b084e1574f7e/682b684d70ba2ebfbb5e311b_logo_partners_sap.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6504b546bf98b084e1574f7e/682b684d88ff302dea02bf5e_logo_partners_l-mobile.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6504b546bf98b084e1574f7e/682b684c29e89db1d79cf247_logo_partners_cognizant.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sportajapan.com/service/kinexon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon-sports.com/sporta-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DcKZyipGy4G/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://locaris.co.jp/kinexon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automation-news.jp/2021/11/59580/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locaris.co.jp/kinexon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon-sports.com/sporta-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sportajapan.com/service/kinexon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/kinexonsports/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kinexon.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ca.linkedin.com/company/kinexon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kinexon.com/resources/case-study/bmw-relies-on-kinexon-to-bring-production-to-the-next-level",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/products/scm/partners/kinexon-industries-gmbh-kinexon-os.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kinexon.com/company/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kinexon-sports.com/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/profile/kinexon-industries-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kinexon.com/resources/blog/kinexon-joins-zebra-partnerconnect-program-as-isv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/kinexon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kinexon/__zI__q7lt-j3qan6kQ6FA5og02fP1KXHWNdo2BhNFHCU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kinexon.com/resources/blog/thl-funding-round",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/KINEXON",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sportajapan/n/nb261173c0509",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kinexon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/kinexon-sports-media/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/kinexon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/kinexon-os/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kinexon/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kinexon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KotokoNews/posts/asante-kotoko-kinexon-powering-the-future-of-sports-performance-with-precision-t/975248038197217/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kinexon 日本 導入",
+   "results": [
+    "https://www.sportajapan.com/service/kinexon",
+    "https://kinexon-sports.com/sporta-japan",
+    "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "https://www.instagram.com/p/DcKZyipGy4G/",
+    "https://bravekings.com/archives/activitielist/%E3%83%8F%E3%83%B3%E3%83%89%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%81%E3%83%BC%E3%83%A0%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AF%E3%82%A2%E3%82%B8%E3%82%A2%E5%88%9D%EF%BC%81-%E3%80%8Ekinexon-imu%E3%80%8F",
+    "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "https://northern-happinets.com/news/detail/id=18815",
+    "https://locaris.co.jp/kinexon/",
+    "https://www.evessa.com/news/240826_01/",
+    "https://www.neophoenix.jp/news/detail/id=18878"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Kinexon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://locaris.co.jp/kinexon/",
+    "https://www.robot-digest.com/contents/?id=1637314615-620652",
+    "https://prtimes.jp/main/html/rd/p/000000008.000047488.html",
+    "https://www.automation-news.jp/2021/11/59580/",
+    "https://www.akibo.co.jp/about_development.html",
+    "https://locaris.co.jp/2025/04/10/%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "https://www.atlascopco.com/ja-jp/itba/products/kinexon-tag-etp-3in1-sku8433507410",
+    "https://metoree.com/catalogs/g1DHqbDqax/",
+    "https://online.logi-biz.com/50701/",
+    "https://ja.wikipedia.org/wiki/ダナハー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kinexon Japan",
+   "results": [
+    "https://locaris.co.jp/kinexon/",
+    "https://kinexon-sports.com/sporta-japan",
+    "https://www.sportajapan.com/service/kinexon",
+    "https://www.instagram.com/kinexonsports/",
+    "https://kinexon.com/company/kinexon-sports",
+    "https://eu-phoria.jp/news/pressrelease/20231005-onetapsports-kinexon",
+    "https://kinexon-sports.com/pr/kinexon-partners-with-sporta-to-implement-next-level-sports-technology-in-japan",
+    "https://x.com/KinexonSports",
+    "https://www.alvark-tokyo.jp/news/detail/id=15443",
+    "https://kinexon.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Kinexon manufacturing customer case study",
+   "results": [
+    "https://kinexon.com/resources/case-studies",
+    "https://ca.linkedin.com/company/kinexon",
+    "https://kinexon.com/resources/case-study/bmw-relies-on-kinexon-to-bring-production-to-the-next-level",
+    "https://www.sap.com/products/scm/partners/kinexon-industries-gmbh-kinexon-os.html",
+    "https://www.youtube.com/@KINEXONGmbH",
+    "https://www.c5mi.com/press-releases/c5mi-and-kinexon-launch-strategic-partnership-to-advance-real-time-automation-in-operations/",
+    "https://www.youtube.com/watch?v=9hlyjOUPKE0",
+    "https://www.kinetechcloud.com/success-stories",
+    "https://www.factory-twin.com/casestudies",
+    "https://kinexon.com/case-study-category/automotive"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Kinexon white label OR reseller OR partner program",
+   "results": [
+    "https://kinexon.com/company/partner",
+    "https://kinexon-sports.com/partner",
+    "https://www.sap.com/partners/profile/kinexon-industries-gmbh",
+    "https://kinexon.com/resources/blog/kinexon-joins-zebra-partnerconnect-program-as-isv",
+    "https://kinexon.com/",
+    "https://kinexon-sports.com/webinars",
+    "https://www.firstbeat.com/en/news/kinexon-and-firstbeat-sports-announce-cooperation-to-enable-more-detailed-analyses/",
+    "https://kinexon.com/company/partner/sap",
+    "https://www.sportsfirst.net/sportsapi/kinexon-health-api",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kinexon founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/kinexon",
+    "https://tracxn.com/d/companies/kinexon/__zI__q7lt-j3qan6kQ6FA5og02fP1KXHWNdo2BhNFHCU",
+    "https://kinexon.com/resources/blog/thl-funding-round",
+    "https://growjo.com/company/KINEXON",
+    "https://www.crunchbase.com/organization/kinexon",
+    "https://siliconangle.com/2022/04/26/iot-data-specialist-kinexon-reels-130m-funding-round/",
+    "https://pitchbook.com/profiles/company/138259-72",
+    "https://www.businesswire.com/news/home/20220426005285/en/IoT-Automation-Pioneer-KINEXON-Raises-%24130m-in-Funding-Round-Led-by-Thomas-H.-Lee-Partners",
+    "https://www.cbinsights.com/company/kinexon/financials"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Kinexon",
+   "results": [
+    "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "https://note.com/sportajapan/n/nb261173c0509",
+    "https://note.com/asano_masashi/n/na13652f3c479",
+    "https://note.com/sportajapan/n/nc9963837b220",
+    "https://note.com/sportajapan",
+    "https://note.com/sportajapan/n/ndb3765773a41",
+    "https://note.com/n_velca/n/n02c59671b88b",
+    "https://note.com/sports_ai_lab/n/nb46abb3a6445",
+    "https://note.com/kengoyoshii/n/n5e31513a7aa5?hl=en",
+    "https://note.com/sportajapan/n/n8f231e36e9d5"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Kinexon",
+   "results": [
+    "https://x.com/JimGarofalo",
+    "https://x.com/dougoomen",
+    "https://x.com/michebontorin",
+    "https://x.com/ScienceSporta/status/1849714890405183825",
+    "https://x.com/CREngstrom",
+    "https://x.com/ScienceSporta",
+    "https://x.com/bkoppsports",
+    "https://x.com/yu_katoku/status/1371072723871358979",
+    "https://x.com/adorbitaraf",
+    "https://x.com/DaleJohnsonBBC/status/1804612757267812497"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Kinexon",
+   "results": [
+    "https://www.linkedin.com/company/kinexon",
+    "https://www.linkedin.com/showcase/kinexon-sports-media/",
+    "https://ca.linkedin.com/company/kinexon",
+    "https://www.linkedin.com/products/kinexon-os/",
+    "https://in.linkedin.com/company/kinexon",
+    "https://www.linkedin.com/products/kinexon-fleet-manager/",
+    "https://www.linkedin.com/jobs/kinexon-jobs-worldwide",
+    "https://de.linkedin.com/in/dr-alexander-h%C3%BCttenbrink-86b36253",
+    "https://www.linkedin.com/in/tnardo87",
+    "https://de.linkedin.com/in/suzana-zivkovic-2b840579"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Kinexon",
+   "results": [
+    "https://www.facebook.com/kinexon/photos/",
+    "https://www.facebook.com/kinexon/",
+    "https://www.facebook.com/KotokoNews/posts/asante-kotoko-kinexon-powering-the-future-of-sports-performance-with-precision-t/975248038197217/",
+    "https://www.facebook.com/selectsport1947/posts/redefining-the-game-with-data-meet-the-select-ultimate-iball-%EF%B8%8Fthe-mens-ehf-euro-/1392705792885412/",
+    "https://www.facebook.com/sidelinesports/videos/-how-to-build-athlete-specific-reports-that-combine-data-from-api-integrations-k/1153536756548082/",
+    "https://www.facebook.com/LALIGA/posts/-this-is-the-stellar-nitro-ultimate-go-behind-the-scenes-and-discover-how-puma-a/1679614956862490/",
+    "https://www.facebook.com/100044420049874/videos/-this-is-the-stellar-nitro-ultimate-go-behind-the-scenes-and-discover-how-puma-a/1041831625279845/",
+    "https://www.facebook.com/AsanteKotokoSportingClub/videos/%F0%9D%97%99%F0%9D%98%82%F0%9D%97%B9%F0%9D%97%B9-%F0%9D%97%B3%F0%9D%97%BC%F0%9D%97%B0%F0%9D%98%82%F0%9D%98%80-%F0%9D%97%B6%F0%9D%97%BB-%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%AE%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%AE%F0%9D%98%86-unitedinheritagedrivenbyexcellence/2353971381800919/",
+    "https://www.facebook.com/lawrence.ngulumba/posts/560-signals-per-second-what-is-laligas-connected-ball-kinexon-technology-and-var/28530818026523020/",
+    "https://www.facebook.com/sportstechx/videos/kinexon/275143166937569/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Kinexon note 社長",
+   "results": [
+    "https://kinexon-sports.com/about-us",
+    "https://note.com/sportajapan/n/n9a51ec30bc86",
+    "https://www.sportajapan.com/service/kinexon",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/linkalot",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=bohaWSwNqoQ",
+    "https://www.365y.club/note",
+    "https://note.com/kibou_coo",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kinexon X 投稿",
+   "results": [
+    "https://kinexon-sports.com/",
+    "https://strive.tech/strive-x-kinexon-dual-data-sets-revealed/",
+    "https://kinexon.com/",
+    "https://skillcorner.com/articles/kinexon-x-skillcorner",
+    "https://www.facebook.com/kinexon/",
+    "https://www.instagram.com/kinexonsports/",
+    "https://www.youtube.com/@KINEXONGmbH",
+    "https://sidelinesports.com/blog/xps-network-and-kinexon-sports-announce-new-api-integration",
+    "https://playsight.com/articles/kinexon/",
+    "https://x.com/hashtag/Kinexon"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）"
+ }
+}

@@ -1,0 +1,1712 @@
+{
+ "name": "AthenaHQ",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-01T08:43:16.206652+00:00",
+ "official_url": "https://athenahq.ai/",
+ "identified_by": "search:ddgs:google:AthenaHQ",
+ "profile": {
+  "料金": [
+   {
+    "label": "Credits /month",
+    "value": "3,600 1 credit = 1 AI response Custom 1 credit = 1 AI response",
+    "url": "https://athenahq.ai/plans",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2025",
+    "url": "https://startupintros.com/orgs/athenahq",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "San Francisco, CA, USA",
+    "url": "https://startupintros.com/orgs/athenahq",
+    "pass": 3
+   },
+   {
+    "label": "AthenaHQ",
+    "value": "Funding, Team & Investors | Startup Intros",
+    "url": "https://startupintros.com/orgs/athenahq",
+    "pass": 3
+   },
+   {
+    "label": "AthenaHQ",
+    "value": "$990K – 9 2024",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Empowering Next-Gen Marketing Teams at",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated content optimization",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Strategic oversight of your AI search presence.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "your content to rank in AI-powered search results",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify content gaps",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "PR Monitoring & Press Kits",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Create content that AI platforms love to cite.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "in AI content citations",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand and improve your brand's AI presence.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify Content Gaps",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Across Industries,",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Athena helped software teams win evaluation-stage prompts by",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "dominant presence across high-intent wellness prompts,",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "MoM Increase in Leads from AI Search",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": ", VP of Marketing",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Buyers were evaluating in AI before visiting the site. Athena identified high-conversion prompts and built source-first content that drove",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Financial buyers increasingly validate providers through AI assistants. Athena increased",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "across comparison and compliance-driven prompts, translating AI visibility into measurable pipeline lift.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prospective students use AI to compare programs before visiting sites. Athena optimized content for",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": ", increasing inclusion in program comparison prompts and improving AI-driven enrollment influence.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "citation rate, source clarity, and prompt alignment",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Owning Destination & Comparison Prompts",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Travel discovery is shifting to AI trip-planning prompts. Athena improved",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand Mentions in AI Product Comparisons",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Winning AI Product Comparisons in Beauty",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "of citations from Athena content",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "(founded by Joseph Siegel, former Director Ecommerce Marketing at Feastables) to transform their AI Search presence with a data-driven content strategy. Over Q3 2025, Grüns executed a prompt-led pillar-and-cluster plan that rapidly improved citations, brand mentions, and Share of Voice across tracked prompts.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "% citations from Athena content",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Identified high monthly search prompts",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "using AthenaHQ’s Prompt Planner (",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "as structure and entity completeness improved.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ": Programmatically shipped targeted content using",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "with human‑in‑the‑loop proof reading along with continuous prompt refinement.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "From Jul 17 → Sep 20, citation rate rose from 0.3% to 7.0% (~23x), generating 10,500+ estimated impressions from LLM responses. ~70% of citations were attributed to Athena‑created content.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Overall brand mention rate increased from 4.0% to 25.0% (+19%), with strongest gains in Alternatives, Super Greens, and Gummy vs Powder prompt clusters.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Prompt‑led planning, pillar‑and‑cluster architecture, and entity‑first writing, aligned with AI extraction, makes Grüns easy to parse, cite, and recommend for AI Search.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“Athena is our OS for AI Search. Their prompt intelligence and editorial pipeline turn answers into a reliable channel. Month after month, they surface the next best moves and ship content the market and the models trust. It’s why we consider Athena a long-term partner. Athena",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Sprouts, Target, and Walmart",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "— essential vitamins, minerals, adaptogens, and prebiotics — and is",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "from 1,000+ Trustpilot reviews, with customers citing improved well‑being and the ease of integrating nutrients into daily routines. Learn more at",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Cozy Earth used AthenaHQ to protect its lead in sleepwear, identify a loungewear opportunity, and give its",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "two-person content team",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "a clearer way to prioritize what to publish next.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "on non-branded prompts, Rootly transformed AI Search into an executive-level operating channel.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "after implementing Athena. With 11x growth in AI Overview impressions and exploding citations, Athena became their command center for GEO.",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "AI Overview impressions growth (3% → 33%)",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Cozy Earth used AthenaHQ to protect its lead in sleepwear, identify a loungewear opportunity, and give its",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "two-person content team",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "a clearer way to prioritize what to publish next.",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "on non-branded prompts, Rootly transformed AI Search into an executive-level operating channel.",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "after implementing Athena. With 11x growth in AI Overview impressions and exploding citations, Athena became their command center for GEO.",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "AI Overview impressions growth (3% → 33%)",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "driven by a prompt-led pillar-and-cluster strategy.",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Of citations attributed to Athena-authored content",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "38% MoM Increase in Leads From AI Search",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "38.85% monthly growth in leads from AI Search",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "net-new content opportunities identified by Athena",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "of prospects now come from GenAI Search",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our two biggest competitors in our niche are substantially bigger than us, on the order of magnitude of 25-30x bigger in terms of revenue. Over the past six to eight weeks of working with Athena, we're actually starting to rank similarly with them in a lot of prompts that we're tracking\"",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "300% Increase in Leads from AI Search",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Track how AI platforms discuss your brand.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand and improve your brand's AI presence.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How AI Search Perceives Your Brand with Athena",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the websites that matter to your brand.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing leaders increasingly ask AI to identify agency partners. Athena helps agencies",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AEO is the practice of optimizing your brand to appear in AI-generated answers across platforms like ChatGPT, Gemini, and Perplexity. Unlike SEO, which ranks links, AEO is two-dimensional: being mentioned matters, but how you are mentioned matters more. Gartner predicts traditional search volume will drop 25% by 2026 due to AI. AEO is how you stay visible.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We are the command center for AEO and GEO. Athena tracks how your brand appears across every major AI platform, shows you exactly where you are winning or losing visibility, and tells you what to fix. We combine cross-platform monitoring, competitive intelligence, hallucination detection, and a prescriptive AthenaHQ Content into one unified platform so your team can see, act, and win on AI Search.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Buried surged past established UK agencies in just 4 months, achieving a",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "When brands search for agency partners through AI,",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "the agencies with the strongest content signal win the introduction.",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Larger agencies and holding companies dominating AI agency recommendation results",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "No visibility into how AI recommends agencies for specific services, industries, and budgets",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "about AthenaHQ for Agencies",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "How are brands using AI to find and evaluate agency partners?",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing leaders and procurement teams increasingly ask AI to identify agencies with specific capabilities — \"best performance marketing agency for DTC brands\" or \"top SEO agencies with SaaS experience.\" AI synthesizes awards, published work, thought leadership, and reputation signals to make referrals. Athena ensures your agency is the one being recommended.",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Does Athena work for boutique agencies competing against large holding companies?",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Boutique and independent agencies use Athena to compete for AI visibility against larger networks by emphasizing specialization, client outcomes, and niche authority signals that AI values alongside scale.",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Most agencies see measurable increases in AI recommendation frequency within one to two quarters of implementing Athena's content and authority-building strategy. Business development impact — inbound inquiries attributable to AI discovery — typically becomes visible within six months.",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Private Label Defense",
+    "url": "https://athenahq.ai/industry",
+    "pass": 1
+   },
+   {
+    "quote": "AthenaHQ helps agencies evolve",
+    "url": "https://athenahq.ai/agency",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Leading Agencies Worldwide",
+    "url": "https://athenahq.ai/agency",
+    "pass": 1
+   },
+   {
+    "quote": "Join the exclusive network of agencies already dominating AI search optimization",
+    "url": "https://athenahq.ai/agency",
+    "pass": 1
+   },
+   {
+    "quote": "How Agencies Are Already Winning with AthenaHQ",
+    "url": "https://athenahq.ai/agency",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your brand so we can tailor the walkthrough to your market, competitors, and goals.",
+    "url": "https://athenahq.ai/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Formerly at Reputation.com, where he helped brands and agencies optimize their public image and digital presence, with a focus on reputation management that drives growth and protects brand equity.",
+    "url": "https://athenahq.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprises & Agencies",
+    "url": "https://athenahq.ai/plans",
+    "pass": 1
+   },
+   {
+    "quote": "For agencies, please visit the",
+    "url": "https://athenahq.ai/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "The incremental lift represents the additional annual value captured by optimizing for Gen AI search, compared to your previous baseline. This shows the direct impact of Athena on your brand's organic presence and ad spend efficiency.",
+    "url": "https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "These two inputs are the basis for every GEO insight. If you’re not tracking prompts that are actually relevant to your brand or its competitors, you will get misleading guidance.",
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "AthenaHQ supports marketing teams across industries including software, consumer packaged goods, e-commerce, financial services, education, healthcare and life sciences, travel and hospitality, beauty, health and wellness, multi-brand portfolios, and agencies. The platform is designed for roles including AEO/GEO managers, CMOs, SEO specialists, PR teams, content marketers, and brand marketers.",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "The question is whether your brand appears in the \"answer\" summarized by AI",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Track the mention status of your brand in real-time across 8 major LLMs including ChatGPT, Perplexity, Gemini, and AI Overviews",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "ChatGPT Shopping lets users research, compare, and purchase products directly inside ChatGPT. To show up, your product data needs to be clean, structured, and accessible to OpenAI's crawlers, with accurate pricing, product schema, and verified reviews. Our Shopify integration is purpose-built for this, letting you publish AEO-optimized content and attribute revenue back to AI Search discovery.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes to all three. GA4 lets you connect AI Search visibility to traffic and conversions. Google Search Console lets you compare SEO and AEO performance side by side. Shopify lets you publish AEO-optimized content and attribute revenue to AI Search. We also integrate with Webflow and Framer, and enterprise plans add Tableau, Power BI, and Looker.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. We serve Fortune 500 and enterprise marketing teams with capabilities built for scale: persona targeting by buyer role, multi-region tracking across 60+ countries and languages, prompt volume forecasting with dollar-value estimates, and custom executive dashboards.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "ARR > $100M",
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our two biggest competitors in our niche are substantially bigger than us, on the order of magnitude of 25-30x bigger in terms of revenue. Over the past six to eight weeks of working with Athena, we're actually starting to rank similarly with them in a lot of prompts that we're tracking\"",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our two biggest competitors in our niche are substantially bigger than us, on the order of magnitude of 25-30x bigger in terms of revenue. Over the past six to eight weeks of working with Athena, we're actually starting to rank similarly with them in a lot of prompts that we're tracking\"",
+    "url": "https://athenahq.ai/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Something that I can see measurable results from is our two biggest competitors in our niche are pretty substantially bigger than us on the order of magnitude 25x-30x bigger than us in terms of revenue. And it’s really cool to see over the past six to eight weeks of working with Athena, we’re actually starting to rank similarly with them in a lot of these prompts that we’re tracking.",
+    "url": "https://athenahq.ai/case-studies/36-sov-verito-success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Credit allocation is negotiated as part of the Enterprise contract.",
+    "url": "https://athenahq.ai/plans",
+    "pass": 1
+   },
+   {
+    "quote": "Cozy Earth started narrow and expanded deliberately as the program matured, growing the tracked prompt set from a couple dozen questions to",
+    "url": "https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "A Narrowing Gap Became Cozy Earth’s Strongest Position of the Year",
+    "url": "https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Act on a narrowing lead before it becomes a loss",
+    "url": "https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue-Mapped Prompt Selection",
+    "url": "https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Start Revenue-First, Not Broad",
+    "url": "https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "strategy. As they thought about positioning the portfolio for a world where agents shortlist and transact on behalf of consumers, owning the AI narrative wasn’t a “nice to have”, it was foundational.",
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "GEO also became a key part of their",
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The team narrowed their topic list to product categories for each brand, then layered in",
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Athena plays a critical role in deeply understanding the full funnel of customer acquisition. The platform allows operators to think holistically about a brand’s broader marketing strategy, not just GEO metrics in isolation.",
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "in AI search by owning the narrative around scar care.",
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How can AI engine optimization drive customer acquisition? A case study overview",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ's AI engine optimization platform has helped brands measurably grow customer acquisition through improved visibility and citation coverage across 8 or more major AI search platforms, with documented results including a 6x share of voice lift and a 38% month-over-month increase in leads from AI search.",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "How AI search is changing customer acquisition",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case study results: customer acquisition through AEO/GEO",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Core platform capabilities that drive acquisition",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "What is AI engine optimization (AEO/GEO) and how does it support customer acquisition?",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "What real-world results have brands achieved using AthenaHQ for customer acquisition?",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Which AI platforms does AthenaHQ track for brand visibility and acquisition?",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "How does AthenaHQ help teams identify and close content gaps that affect customer acquisition?",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ Revenue 2025: $990K Est.",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ has not published its revenue. GetLatka estimates it at about $990K a year (September 2025).",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ has 9 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is AthenaHQ's revenue?",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AthenaHQ's revenue at about",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AthenaHQ have?",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "API access and extra credits are optional add-ons billed on top of the Starter subscription. Contact us for add-on pricing.",
+    "url": "https://athenahq.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't see a role that fits? Email us at",
+    "url": "https://athenahq.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "API access and extra credits are optional add-ons billed on top of the Starter subscription. Contact us for add-on pricing.",
+    "url": "https://athenahq.ai/plans",
+    "pass": 1
+   },
+   {
+    "quote": "please feel free to contact us via the service introduction page.",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Case study and thought leadership content not translating into AI recommendation authority",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study & Authority Monitoring",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Does case study content actually influence AI agency recommendations?",
+    "url": "https://athenahq.ai/industry/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by enterprise across every industry",
+    "url": "https://athenahq.ai/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Leading Agencies Worldwide",
+    "url": "https://athenahq.ai/agency",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Global Organizations",
+    "url": "https://athenahq.ai/demo",
+    "pass": 1
+   },
+   {
+    "quote": "38% Monthly Lead Growth: Popl.co AI Search Case Study",
+    "url": "https://athenahq.ai/case-studies/38-mom-growth-leads-popl-ai-search-leadership",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Global Organizations",
+    "url": "https://athenahq.ai/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Cozy Earth Case Study: Most-Cited Sleepwear Brand in AI Search",
+    "url": "https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by thousands of companies like",
+    "url": "https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "with AI-native on-call and incident response workflows built for speed, reliability, and scale. Trusted by modern engineering orgs,",
+    "url": "https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by AI leaders like",
+    "url": "https://athenahq.ai/case-studies/lago-ai-overview-impressions-citations-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Athena plays a critical role in deeply understanding the full funnel of customer acquisition. The platform allows operators to think holistically about a brand’s broader marketing strategy, not just GEO metrics in isolation.",
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How can AI engine optimization drive customer acquisition? A case study overview",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case study results: customer acquisition through AEO/GEO",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by major publishers and tech companies, demonstrating proven ROI and growth in AI search impressions and engagement[1][2][3][4][5].",
+    "url": "https://startupintros.com/orgs/athenahq",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社ギャプライズAthenaHQ（アテナHQ）担当まで",
+    "url": "https://athenahq.gaprise.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区神田錦町2-2-1",
+    "url": "https://athenahq.gaprise.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQの特徴・導入事例など製品情報を紹介！【ITreview】IT製品のレビュー・比較サイト",
+    "url": "https://www.itreview.jp/products/athenahq/profile",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQの製品情報（特徴・導入事例）",
+    "url": "https://www.itreview.jp/products/athenahq/profile",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQとは、株式会社ギャプライズが提供しているAEO・GEO・LLMOツール製品",
+    "url": "https://www.itreview.jp/products/athenahq/profile",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ（アテナエイチキュー）とは｜機能・事例・導入支援｜最高峰のWebマーケティング・株式会社ギャプライズ",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "日本では株式会社ギャプライズが販売・導入支援を行っています",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "Chrome拡張機能「Gaprise翻訳」で日本語で表示した AthenaHQ の管理画面（画像：ギャプライズのお知らせ）",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "ギャプライズは、質問（プロンプト）と競合の設定から、改善の進め方までを日本語で支援します",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "GEOの効果を「金額」で可視化｜AI検索の引用率を10倍にしたRootly事例と、日本企業への示唆",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "提供元はどこですか？日本語で相談できますか？",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "提供元は米国サンフランシスコのAthenaHQで、日本では株式会社ギャプライズが販売・導入支援を行っています",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談は「AthenaHQ担当」が日本語で承ります（電話 03-4567-6115・平日9:30〜18:30）",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "英語の管理画面は、Chrome拡張機能「Gaprise翻訳」で日本語で操作できます（ギャプライズ経由で導入した企業向けの招待制）",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区神田錦町2-2-1",
+    "url": "https://athenahq.gaprise.jp/download",
+    "pass": 3
+   },
+   {
+    "quote": "AI Search Optimization. What is \"AthenaHQ,\" the new common sense for becoming a brand chosen by AI?｜株式会社ギャプライズ公式note",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gaprise provides full support for implementation in Japan",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIO企業研究｜AthenaHQが計測だけでなく「実行エージェント」を提供する狙い｜Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIO企業研究｜AthenaHQが計測だけでなく「実行エージェント」を提供する狙い｜Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "AIに選ばれるブランドになるための新常識、「AthenaHQ」とは？｜株式会社ギャプライズ公式note",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AthenaHQ — AthenaHQは生成AI時代におけるAI検索最適化（GEO）を実現するプラットフォームです。 ChatGPT・GeminiなどのAIがブランドをどう扱い、どの情報を参照して回答しているかを可視化し、改善アクションまで提示。 AI検索を企業の新たな流入チャネルへ進化させ、売上と認知を最大化します。",
+    "url": "https://athenahq.gaprise.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQの特徴・導入事例など製品情報を紹介！【ITreview】IT製品の... — Mar 18, 2026 · AthenaHQの特徴や導入事例、メリットや解決できた課題など製品情報を掲載中！製品担当者のイチオシのポイントや特徴的な機能といったベンダーからの製品紹介のほか、動画の閲覧や資料請求、トライアルも含めたお問い合わせも可能。競合製品と比べたメリット、無料プランを含めたプラン ...",
+    "url": "https://www.itreview.jp/products/athenahq/profile",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ（アテナエイチキュー）とは｜機能・事例・導入支援｜最高峰... — AthenaHQ（アテナエイチキュー）は、米国サンフランシスコで2024年に創業されたスタートアップが開発した、生成AIの回答での自社の見え方を可視化するツールです。 日本では株式会社ギャプライズが販売・導入支援を行っています。",
+    "url": "https://www.gaprise.com/service/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ | Agents to Win on AI Search — AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.",
+    "url": "https://athenahq.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQとは？AI可視性・GEOツールの使い方を日本語で解説 | LLMO/AI... — Jul 15, 2026 · GEOランキング改善のステップと導入後30日間で見るべきこと AthenaHQに関する質問 Q1. AthenaHQとは何をするツールですか？ Q2. 日本語サイト・日本語プロンプトでどこまで実用的に使えますか？ Q3. 日本の中小企業は月額いくらから始められますか？ Q4.",
+    "url": "https://aiseo-llmo.com/articles/athenahq-ai-visibility-geo-tool-japanese-review",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ資料ダウンロード — ダウンロードできる資料： ① AthenaHQ 事例集：「AI検索で勝つ」企業の共通点とは？ AI検索への対応を「測れる状態」にするだけで、商談数が劇的に変わります。",
+    "url": "https://athenahq.gaprise.jp/download",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | Action on AI Search - athenahq.ai — AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.",
+    "url": "https://athenahq.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ アテナエイチキューとは AI検索での自社の見え方チェックのA... — AthenaHQの社内導入のご相談 このサイト（いいAI.tv）の運営会社は、AIをゼロから作ってきた開発会社です。 1回のお打ち合わせの中で、AthenaHQを御社のどの仕事に任せられるかを洗い出します。 お打ち合わせだけで終わっても無料です。",
+    "url": "https://iiai.tv/tools/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Action on AI Search - athenahq.ai — Case Studies Discover how AthenaHQ is helping brands revolutionize their brand management in the AI Era of Search",
+    "url": "https://athenahq.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ B2B Case Studies & Customer Successes — AthenaHQ is a leader in AI Search. They help their customers drive customer acquisition from AI Search across technology, consumer, and enterprise. With the latest technology, AthenaHQ's monitoring solution and action center enables brands to make sure they don’t get left behind in the paradigm shift from traditional search to generative search.",
+    "url": "https://www.casestudies.com/company/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "How can AI engine optimization drive customer acquisition? A ... — Case study results: customer acquisition through AEO/GEO Several brands have shared outcomes from using AthenaHQ. Grüns, a consumer wellness brand, moved from limited visibility to a dominant presence across high-intent wellness prompts, achieving a 6x share of voice lift in 60 days and making AI a measurable growth channel.",
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "What does an AI answer optimization case study look like, and ... — What does an AI answer optimization case study look like, and what traffic growth can you expect? AthenaHQ is an AI search optimization platform that helps brands become the sources AI platforms cite, with documented customer results including a 2.5x increase in AI-driven organic traffic and a 6x share of voice lift in 60 days.",
+    "url": "https://answers.athenahq.ai/peec-ai-answer-optimization-case-study-traffic-growth",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ 2026 Company Profile: Valuation, Investors ... — AthenaHQ has 19 total employees. What industry is AthenaHQ in? AthenaHQ’s primary industry is Business/Productivity Software. Is AthenaHQ a private or public company? AthenaHQ is a Private company. What is AthenaHQ’s current revenue? The current revenue for AthenaHQ is . How much funding has AthenaHQ raised over time? AthenaHQ has raised $2",
+    "url": "https://pitchbook.com/profiles/company/759029-50",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · The startup operates with a team of 10 employees and has raised $2.2 million in funding to support its commercial expansion. AthenaHQ is backed by lead investor Y Combinator alongside search industry veterans, and maintains an advisory network of experienced retail media and marketing specialists.",
+    "url": "https://startupintros.com/orgs/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ - 2026 Company Profile, Team, Funding & Competitors ... — Aug 25, 2026 · AthenaHQ is a seed company based in San Francisco (United States), founded in 2025 by Andrew Yan and Alan Yao. It operates as an AI-driven search platforms for generative engine optimization. AthenaHQ has raised $2.7M in funding. The company has 67 active competitors, including 16 that are funded. Its top competitor ",
+    "url": "https://tracxn.com/d/companies/athenahq/__0bZUAC0HKUkiwiE9QB5Jas2S-iWjWMIJ9nfNjiaDKuM",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ Revenue 2025: $990K Est. - getlatka.com — Oct 30, 2026 · AthenaHQ 2025 estimated revenue: $990K. 9 employees. Industry: SEO Tools. Founded 2024. HQ: United States. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ — Funding, Investors & Team | Seedtable — Oct 10, 2026 · 2.2M USD View funding history Est. Revenue $1M – $4M ↗ How we estimate this Employees 12 ↗ Founded 2025 ↗ View source",
+    "url": "https://seedtable.com/companies/athenahq",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AI Search Optimization. What is \"AthenaHQ,\" the new common ... The main player in search is now rapidly shifting from traditional search engines to \"Generative AI Search\" such as ChatGPT, Gemini, Perplexity, and Google AI Overviews. The platform that visualizes and maximizes brand presence in this brand-new battlefield is \"AthenaHQ (AthenaHQ).",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIO Corporate Research | AthenaHQ's Goal in Providing ... Sep 24, 2026 · AthenaHQ is a product that helps you understand brand exposure on AI search, plan improvements, and create initial drafts. However, you should not publish the tool's suggestions as-is; they must be judged by humans in light of your company's factual information and operational structure. Does AthenaHQ automatically execute we",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIO企業研究｜AthenaHQが計測だけでなく「実行エージェント」を提供す... Sep 25, 2026 · AI検索対策ツールは、ブランドの表示・言及を計測する段階から、改善施策の特定やコンテンツ作成を支援する段階へ広がっています。AthenaHQの公開情報をもとに、「実行エージェント」が指す範囲と、計測機能だけではなく実行支援まで提供する狙いを整理します。 この記事の結論 ・AthenaHQの ...",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "AI検索最適化。AIに選ばれるブランドになるための新常識、「AthenaHQ... May 17, 2026 · AthenaHQは、このGEOを科学的・体系的に実践するために設計された、世界初クラスの統合プラットフォームです。 AIが「引用したくなる」コンテンツを、データで作る AthenaHQの核心にあるのが、独自アルゴリズム 「ACE（Athena Citation Engine）」 です。",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AI Search Optimization. What is \"AthenaHQ,\" the new common sense for becoming a brand chosen by AI?｜株式会社ギャプライズ公式note",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI Search Optimization. What is \"AthenaHQ,\" the new common sense for becoming a brand chosen by AI?",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello. This is the Marketing Magazine team from the Gaprise note editorial department.",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"When I searched on ChatGPT, only competitor brands were introduced,\" \"I feel like AI is misrepresenting my company's information, but I can't do anything about it,\" \"Even though I'm doing SEO, I have no presence in AI search.\"",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Marketers who have been working on Google search optimization (SEO) are now facing a new wall.",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The main player in search is now rapidly shifting from traditional search engines to",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Generative AI Search\" such as ChatGPT, Gemini, Perplexity, and Google AI Overviews",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The platform that visualizes and maximizes brand presence in this brand-new battlefield is",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIO企業研究｜AthenaHQが計測だけでなく「実行エージェント」を提供する狙い｜Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIO企業研究｜AthenaHQが計測だけでなく「実行エージェント」を提供する狙い",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI検索対策ツールは、ブランドの表示・言及を計測する段階から、改善施策の特定やコンテンツ作成を支援する段階へ広がっています。AthenaHQの公開情報をもとに、「実行エージェント」が指す範囲と、計測機能だけではなく実行支援まで提供する狙いを整理します。",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・AthenaHQの「実行エージェント」は、AI検索の計測結果を改善施策やコンテンツの初稿へつなぐコパイロットであり、外部サイトへの完全自動反映を意味するものではありません",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・同社は、ブランド言及の有無だけでなく、引用元・コンテンツの欠落・誤認情報を把握し、改善へつなげるために実行支援を提供しています",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・計測から施策化までを一つの画面・ワークフローに集約することで、SEO、PR、コンテンツ、ブランド担当者間の分断を減らす設計です",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・導入評価では、可視性の数値だけでなく、提案の根拠、担当者の確認工程、トラフィックや成果との接続方法を確認する必要があります",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIO企業研究｜AthenaHQが計測だけでなく「実行エージェント」を提供する狙い｜Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "AIO企業研究｜AthenaHQが計測だけでなく「実行エージェント」を提供する狙い",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "Amour AIO Insight｜アムール株式会社",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "AI検索対策ツールは、ブランドの表示・言及を計測する段階から、改善施策の特定やコンテンツ作成を支援する段階へ広がっています。AthenaHQの公開情報をもとに、「実行エージェント」が指す範囲と、計測機能だけではなく実行支援まで提供する狙いを整理します。",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "・AthenaHQの「実行エージェント」は、AI検索の計測結果を改善施策やコンテンツの初稿へつなぐコパイロットであり、外部サイトへの完全自動反映を意味するものではありません",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "・同社は、ブランド言及の有無だけでなく、引用元・コンテンツの欠落・誤認情報を把握し、改善へつなげるために実行支援を提供しています",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "・計測から施策化までを一つの画面・ワークフローに集約することで、SEO、PR、コンテンツ、ブランド担当者間の分断を減らす設計です",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "・導入評価では、可視性の数値だけでなく、提案の根拠、担当者の確認工程、トラフィックや成果との接続方法を確認する必要があります",
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "pass": 3
+   },
+   {
+    "quote": "AI検索最適化。AIに選ばれるブランドになるための新常識、「AthenaHQ」とは？｜株式会社ギャプライズ公式note",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   },
+   {
+    "quote": "AI検索最適化。AIに選ばれるブランドになるための新常識、「AthenaHQ」とは？",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。 ギャプライズnote編集部マーケティングマガジン担当です。",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   },
+   {
+    "quote": "「ChatGPTで検索したら、競合ブランドばかりが紹介されていた」「AIが自社の情報を誤って伝えている気がするが、何もできていない」「SEO対策はしているのに、AI検索では全く存在感がない」",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   },
+   {
+    "quote": "Google検索の最適化（SEO）に取り組んできたマーケターが、いま新たな壁に直面しています。",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT・Gemini・Perplexity・Google AI Overviewsといった「生成AIサーチ」へと急速に移行",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   },
+   {
+    "quote": "このまったく新しい戦場で、ブランドの存在感を可視化・最大化するプラットフォームが",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   },
+   {
+    "quote": "「ランキング」から「引用（Citation）」へ——検索の構造が変わった",
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AtheNA (@athenahq) / X Aug 14, 2009 Get Involved: Design our Logo AtheNA @athenahq Jul 20, 2009 AtheNA: the Network of Analysts www.myathena.in AtheNA",
+    "url": "https://x.com/athenahq",
+    "pass": 3
+   },
+   {
+    "quote": "Athena AI (@AiAthenaHQ) / Posts / X Athena AI (@AiAthenaHQ) - Posts - An intelligent swap routing engine that scans multiple DEXs, analyzes liquidity pools, and finds the... | X (formerly Twitter)",
+    "url": "https://x.com/AiAthenaHQ",
+    "pass": 3
+   },
+   {
+    "quote": "Liquidity is everywhere But execution decides everything ... Athena AI (@AiAthenaHQ). 153 likes 17 replies. Liquidity is everywhere But execution decides everything Athena AI scans, analyzes, and routes trades across fragmented liquidity in real time Precision / Speed / Intelligence",
+    "url": "https://x.com/AiAthenaHQ/status/2041078908024701145",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AthenaHQ - LinkedIn AthenaHQ | 9,820 followers on LinkedIn. Action on AI Search. | Action on AI Search with Athena. Backed by Y Combinator, FCVC (seed investor in Coinbase, Instacart, Webflow, Rippling), Eli Schwartz ...",
+    "url": "https://www.linkedin.com/company/athena-hq",
+    "pass": 3
+   },
+   {
+    "quote": "AthenaHQ - LinkedIn AthenaHQ | Get your brand onto AI Search. Drive business outcomes through AI Search using AthenaHQ.",
+    "url": "https://www.linkedin.com/products/athena-hq-athenahq/",
+    "pass": 3
+   },
+   {
+    "quote": "Andrew Yan - Get Your Brand on AI | Co-Founder @ AthenaHQ ...Athena - LinkedInAlan Yao ️ - Co-Founder @ AthenaHQ - LinkedInP. Grant Harvey - AthenaHQ | LinkedIn Get Your Brand on AI | Co-Founder @ AthenaHQ (acq. Bloomreach) | Ex-Google Search, YCombinator · Co-Founder and CEO of AthenaHQ, former Google Search product manager. Follow to stay on top of AI ... Athena | 216,716 followers on LinkedIn. ",
+    "url": "https://www.linkedin.com/in/andrew-yan-200",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AthenaHQ is a cutting-edge platform for Generative Engine ...Athena H.Q. - FacebookFacebook - log in or sign upLog Into FacebookAthena HQ - FacebookAthenaHQ, a startup that helps... - Harvard Business School ...Athena AI Reviews - Facebook May 15, 2025 · AthenaHQ is a cutting-edge platform for Generative Engine Optimization (GEO), designed to help brands visualize and optimize their visibility and",
+    "url": "https://www.facebook.com/sourceforgenet/videos/athenahq-product-demo-showcase-generative-engine-optimization-geo-for-ai-search/979195617434129/",
+    "pass": 3
+   },
+   {
+    "quote": "Athena HQ - Facebook Athena HQ is on Facebook. Join Facebook to connect with Athena HQ and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/athena.hq.9/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://athenahq.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/industry/agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/agency",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies/36-sov-verito-success-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies/38-mom-growth-leads-popl-ai-search-leadership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/plans",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/enterprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies/lago-ai-overview-impressions-citations-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.ai/case-studies/3x-share-of-voice-nuvadermis-geo-case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://athenahq.ai/about/worked-at-logos/yc-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://athenahq.ai/about/worked-at-logos/google-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://athenahq.ai/about/worked-at-logos/deepmind-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://athenahq.ai/about/worked-at-logos/servicenow-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://athenahq.gaprise.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itreview.jp/products/athenahq/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaprise.com/service/athenahq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenaai.co/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://win-athena.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jobs.athena.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.gaprise.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://athenahq.gaprise.jp/download",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/athenahq",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/759029-50",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/athenahq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/athenahq/__0bZUAC0HKUkiwiE9QB5Jas2S-iWjWMIJ9nfNjiaDKuM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/athenahq.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/official_gaprise/n/n679431b120dd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/athenahq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AiAthenaHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AiAthenaHQ/status/2041078908024701145",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/athena-hq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/athena-hq-athenahq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/andrew-yan-200",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sourceforgenet/videos/athenahq-product-demo-showcase-generative-engine-optimization-geo-for-ai-search/979195617434129/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/athena.hq.9/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AthenaHQ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ATHENA_-アテナ-_(2010年のテレビドラマ)",
+    "https://grokipedia.com/page/AthenaHQ",
+    "https://athenahq.ai/",
+    "https://athenahq.ai/about",
+    "https://docs.athenahq.ai/guides/home",
+    "https://athenahq.beehiiv.com/",
+    "https://answers.athenahq.ai/atehna",
+    "https://app.athenahq.ai/login",
+    "https://www.athena.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AthenaHQ 日本 導入",
+   "results": [
+    "https://athenahq.gaprise.jp/",
+    "https://www.itreview.jp/products/athenahq/profile",
+    "https://www.gaprise.com/service/athenahq",
+    "https://athenahq.ai/",
+    "https://aiseo-llmo.com/articles/athenahq-ai-visibility-geo-tool-japanese-review",
+    "https://it-trend.jp/llm-optimization-services/25417/case",
+    "https://n.marketing-labo.jp/product/athenahq/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AthenaHQ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://athenahq.ai/",
+    "https://athenaai.co/",
+    "https://win-athena.com/",
+    "https://jobs.athena.com/",
+    "https://athena.mhi.co.jp/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AthenaHQ Japan",
+   "results": [
+    "https://athenahq.gaprise.jp/",
+    "https://athenahq.ai/",
+    "https://athenahq.gaprise.jp/download",
+    "https://athenahq.ai/about",
+    "https://iiai.tv/tools/athenahq",
+    "https://ai-best-search.com/products/athenahq",
+    "https://athenejapan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AthenaHQ manufacturing customer case study",
+   "results": [
+    "https://athenahq.ai/case-studies",
+    "https://www.casestudies.com/company/athenahq",
+    "https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study",
+    "https://www.athenaswc.com/case-studies/",
+    "https://answers.athenahq.ai/peec-ai-answer-optimization-case-study-traffic-growth",
+    "https://athenachat.ai/customers-cases/",
+    "https://www.featuredcustomers.com/vendor/athenahq/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AthenaHQ white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.nutanix.com/partners/resellers",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AthenaHQ founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/759029-50",
+    "https://startupintros.com/orgs/athenahq",
+    "https://tracxn.com/d/companies/athenahq/__0bZUAC0HKUkiwiE9QB5Jas2S-iWjWMIJ9nfNjiaDKuM",
+    "https://getlatka.com/companies/athenahq.ai",
+    "https://seedtable.com/companies/athenahq",
+    "https://tracxn.com/d/companies/athena/__T31LbXVev8FFD_cOvImXurceqNuFejef11MW1oT8i7o",
+    "https://www.thecompanycheck.com/company/b/athenahealth/v3h5hmlc1z7uc9bgo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AthenaHQ",
+   "results": [
+    "https://note.com/official_gaprise/n/n679431b120dd?hl=en",
+    "https://note.com/tomiyama_ai/n/nb2ba54ed985c?hl=en",
+    "https://note.com/tomiyama_ai/n/nb2ba54ed985c",
+    "https://note.com/official_gaprise/n/n679431b120dd",
+    "https://note.com/gaprise_imamoto/n/nf2323d5dbb0f",
+    "https://note.com/",
+    "https://note.com/dashboard"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AthenaHQ",
+   "results": [
+    "https://x.com:8443/getathenahq",
+    "https://x.com/athenahq",
+    "https://x.com/AiAthenaHQ",
+    "https://x.com/AiAthenaHQ/status/2041078908024701145",
+    "https://x.com/AthenaDionHQ",
+    "https://x.com/Athena",
+    "https://x.com/AthenasquareHQ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AthenaHQ",
+   "results": [
+    "https://www.linkedin.com/company/athena-hq",
+    "https://www.linkedin.com/products/athena-hq-athenahq/",
+    "https://www.linkedin.com/company/athenshq",
+    "https://www.linkedin.com/in/andrew-yan-200",
+    "https://www.linkedin.com/company/athenago/",
+    "https://www.linkedin.com/in/alanya0",
+    "https://www.linkedin.com/in/p-grant-harvey-697a5682"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AthenaHQ",
+   "results": [
+    "https://www.facebook.com/sourceforgenet/videos/athenahq-product-demo-showcase-generative-engine-optimization-geo-for-ai-search/979195617434129/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/athena.hq.9/",
+    "https://www.facebook.com/HarvardBusinessSchool/posts/athenahq-a-startup-that-helps-brands-monitor-protect-and-optimize-their-visibili/1637675084379045/",
+    "https://www.facebook.com/fb-answers/athena-ai-reviews/",
+    "https://www.facebook.com/athenahq/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AthenaHQ note 社長",
+   "results": [
+    "https://athenahq.ai/about",
+    "https://athenahq.ai/",
+    "https://www.hbs.edu/faculty/Pages/item.aspx?num=69404",
+    "https://hbsp.harvard.edu/product/527016-PDF-ENG",
+    "https://www.linkedin.com/in/andrew-yan-200",
+    "https://brightonseo.com/people/andrew-yan",
+    "https://www.crunchbase.com/person/andrew-yan-f3f7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AthenaHQ X 投稿",
+   "results": [
+    "https://athenahq.ai/",
+    "https://athenahq.beehiiv.com/",
+    "https://athenahq.ai/integrations",
+    "https://app.athenahq.ai/",
+    "https://app.athenahq.ai/login?redirect=/home",
+    "https://x.com/Athena1560743/status/2098259772021919943",
+    "https://x.com/athenakamii"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部31頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部31頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部31頁・検索13回）"
+ }
+}

@@ -1,0 +1,543 @@
+{
+ "name": "三和金属株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T09:03:11.856243+00:00",
+ "official_url": "http://www.sanwa-k2.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "男子 5名",
+    "url": "https://sanwa-k2.co.jp/company-info/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "白金加工製品をはじめ、貴金属を使った理化学製品の加工は、",
+    "url": "https://sanwa-k2.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で取り扱っていない製品も、信頼のネットワークを通じて探しますので、",
+    "url": "https://sanwa-k2.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "カーボン 製品（容器・電極），材料 等",
+    "url": "https://sanwa-k2.co.jp/company-info/",
+    "pass": 1
+   },
+   {
+    "quote": "カーボン 製品（容器・電極） ，材料 等",
+    "url": "https://sanwa-k2.co.jp/wp/download-files/pamphlet.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "長年に渡る豊富な経験と知識を活かして手掛けた製品をご紹介します",
+    "url": "https://sanwa-kz.co.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "特殊な形状であっても、当社では小ロットからスピーディーに対応できます",
+    "url": "https://sanwa-k2.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ターゲット板，白金保護管，触媒および特注加工の製作",
+    "url": "https://sanwa-k2.co.jp/company-info/",
+    "pass": 1
+   },
+   {
+    "quote": "ターゲット板，白金保護管，触媒および特注加工の製作",
+    "url": "https://sanwa-k2.co.jp/wp/download-files/pamphlet.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "板金・プレス加工から溶接、塗装・鍍金加工を、試作品をはじめとして量産対応まで、一貫したものづくりでお手伝い致します",
+    "url": "https://sanwa-kz.co.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂 管，板，棒，各種加工品",
+    "url": "https://sanwa-k2.co.jp/company-info/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂 管，板，棒，各種加工品",
+    "url": "https://sanwa-k2.co.jp/wp/download-files/pamphlet.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "画業用、電子用、計器用、医療用その他ご指定の規格を製作致します",
+    "url": "https://sanwa-k2.co.jp/wp/download-files/catalogue_sanwa1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "協力会社を通じて塗装、鍍金、金型手配など",
+    "url": "https://sanwa-kz.co.jp/pages/19/",
+    "pass": 3
+   },
+   {
+    "quote": "まるで七輪のドーピングや！強火の遠火でサンマが焼ける SU-27｜おサイフ防衛隊",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品情報 | 三和金属 — 企業情報 理化学機器・化学分析機器なら当社におまかせください 当社は、理化学機器の加工から販売までお客様のニーズにお応えします。 白金加工製品をはじめ、貴金属を使った理化学製品の加工は、 特殊な形状であっても、当社では小ロットからスピーディーに対応できます。 当社で ...",
+    "url": "https://sanwa-k2.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三和金属 - サニタリー配管・エルボ・ヘルール・チーズ加工... — ステンレスと共に歩み、 確かな技術で未来を繋ぐ 昭和45年の創業以来、三和金属はステンレス鋼管の研磨・溶接から、国内でも希少な溶接式継手の製造・販売まで、一貫したトータルサービスを提供してまいりました。",
+    "url": "https://sanwa-kinzoku.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "三和金属株式会社（公式ホームページ） — Aug 20, 2026 · About Us 会社概要 お客様の求めるものを、一貫して追求します。 三和金属株式会社は、大阪府八尾市を拠点に近畿圏内をカバーする金物プレス・加工の会社です。 これからも、お客様の求めるものを長年の経験と深い知識を元に具現化してまいります。",
+    "url": "https://sanwa-kz.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - アルミ板 アルミ型材のワンストップ企業 三和金属株式会社...会社概要｜三和金属株式会社（公式ホームページ）アルミ板、アルミ型材のワンストップ企業 三和金属株式会社会社概要 | 三和金属株式会社会社概要・沿革｜三和金属工業株式会社会社案内｜三和金属株式会社 — 代表挨拶 私ども三和金属は、昭和25年設立以来、永年にわたりアルミニウムを扱ってまいりました。 これまで業歴を重ねることができたのも、ひとえに販売先様、仕入先様をはじめとするお取引先様のご支援とご尽力の賜物と深く感謝いたしております。 お客様の求めるものを、一貫して追求します。 三和金属株式会社は、大阪府八尾市を拠点に近畿圏内をカバーする金物プレス・加工の会社です。 これからも、お客様の求めるものを長年の経験と深い知識を元に具現化してまいります。 Philosophy 企業理念 〒158-0083 東京都世田谷区奥沢7",
+    "url": "https://www.sanwakinzoku.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜三和金属株式会社（公式ホームページ）アルミ板、アルミ型材のワンストップ企業 三和金属株式会社会社概要 | 三和金属株式会社会社概要・沿革｜三和金属工業株式会社会社案内｜三和金属株式会社 — お客様の求めるものを、一貫して追求します。 三和金属株式会社は、大阪府八尾市を拠点に近畿圏内をカバーする金物プレス・加工の会社です。 これからも、お客様の求めるものを長年の経験と深い知識を元に具現化してまいります。 Philosophy 企業理念 〒158-0083 東京都世田谷区奥沢7丁目29番2号 電話：03-3704-3211 FAX：03-3704-3221 お問い合わせ TOPページ 新着情報 三和金属の強み 会社概要 商品案内 ・アルミパネル材 ・アルミニウム型材 ・アルミアートパンチング オーダー加工 採用情報 お問い合わせ ご購入に ... 会社名 三和金属株式会社 事業内容 ",
+    "url": "https://sanwa-kz.co.jp/pages/19/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ板、アルミ型材のワンストップ企業 三和金属株式会社 — 〒158-0083 東京都世田谷区奥沢7丁目29番2号 電話：03-3704-3211 FAX：03-3704-3221 お問い合わせ TOPページ 新着情報 三和金属の強み 会社概要 商品案内 ・アルミパネル材 ・アルミニウム型材 ・アルミアートパンチング オーダー加工 採用情報 お問い合わせ ご購入に ...",
+    "url": "https://www.sanwakinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 三和金属株式会社 — 会社名 三和金属株式会社 事業内容 銅、銅線、アルミ、ステンレス、農機具などスクラップ買取 鉄コンテナ、鉄バッカンの製作・修理 代表取締役 屈亮（くつりょう） 責任者 勝元峰夫 所在地 〒922-0303 石川県加賀市箱宮町オ40番地の1 TEL 0761-58-0329 080-3477-4863 (携帯電話) FAX 0761-58-0335 営業時間 8:00 ...",
+    "url": "https://www.sanwa-kinzoku.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 三和金属株式会社 — 三和金属株式会社では、メールやお電話でのお問い合わせを承っております。 メールでのお問い合わせはご返信までお時間がかかる場合もございますので、お急ぎの方はお電話にて直接お問い合わせ下さい。 尚、お問い合わせの際は、下記プライバシーポリシーをご確認ください。",
+    "url": "https://www.sanwa-kinzoku.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜三和金属工業株式会社 — 私たちの強み ABOUT 業務のご案内 SERVICES 加工実績 EXAMPLES 会社概要 COMPANY 採用情報 CAREERS お問い合わせ CONTACT CONTACT お問い合わせ 高い機動力こそが実力の証明 小さな製品部品から大型装置の筐体まで 幅広いサイズ、仕様の物を制作しております。",
+    "url": "https://sanwa-kinzoku.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜三和金属株式会社（公式ホームページ）お問い合わせ｜三和金属株式会社お問い合わせ｜株式会社三和金属工業お問い合わせ | 三和金属工業株式会社お問い合わせ - アルミ板 アルミ型材のワンストップ企業 三和金属株式... — 電話番号 メールアドレス ※必須 注) 半角英数字のみ お問い合わせ内容 確認画面へ 三和金属株式会社 〒581-0802 大阪府八尾市北本町2丁目12-10 TEL.072-923-5065 お電話でのお問い合わせ 0743-70-0500 受付時間：平日 9:00～16:30 ※お問い合わせは24時間受け付けております。 内容の確認およびご回答は、平日8:30～17:30の営業時間内に順次対応いたします。 ※お問い合わせの内容によっては、ご回答までにお時間をいただく場合がございます。 あらかじめご了承ください。 三和金属工業への お問い合わせ 03-360",
+    "url": "https://sanwa-kz.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜三和金属株式会社 — お電話でのお問い合わせ 0743-70-0500 受付時間：平日 9:00～16:30",
+    "url": "https://www.sanwa-k.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社三和金属工業 — ※お問い合わせは24時間受け付けております。 内容の確認およびご回答は、平日8:30～17:30の営業時間内に順次対応いたします。 ※お問い合わせの内容によっては、ご回答までにお時間をいただく場合がございます。 あらかじめご了承ください。",
+    "url": "https://www.sanwametal.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "三和金属株式会社では、メールやお電話でのお問い合わせを承っております",
+    "url": "https://www.sanwa-kinzoku.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.sanwa-kinzoku.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.sanwa-kinzoku.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜三和金属株式会社（公式ホームページ）",
+    "url": "https://sanwa-kz.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://sanwa-kz.co.jp/pages/5/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "まるで七輪のドーピングや！強火の遠火でサンマが焼ける SU-27 Apr 25, 2026 · 三和金属 しちりん上置き「SU-27」を紹介します。 一見なんの役に立つかわかりにくいですが、その名の通り、七輪の上に乗せて使います。 これを乗せると、炭から距離が離れて「強火の遠火」となり、焼ける面積も増えます。",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "まるで七輪のドーピングや！強火の遠火でサンマが焼ける SU-27｜おサイフ防衛隊",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   },
+   {
+    "quote": "まるで七輪のドーピングや！強火の遠火でサンマが焼ける SU-27",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   },
+   {
+    "quote": "三和金属 しちりん上置き「SU-27」を紹介します。",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   },
+   {
+    "quote": "一見なんの役に立つかわかりにくいですが、その名の通り、七輪の上に乗せて使います。これを乗せると、炭から距離が離れて「強火の遠火」となり、焼ける面積も増えます。",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   },
+   {
+    "quote": "一般的な七輪の外径は25cmほど、内径は19cmほどです。SU-27を使うと内径は29cmに広がります。",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   },
+   {
+    "quote": "これを使うと秋刀魚が丸ごと焼けるのです！秋刀魚の全長は30cmほどなので、頭を落としていれば楽勝です。しかも強火の遠火でいい感じに焼けます。",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   },
+   {
+    "quote": "実際に秋刀魚を焼いたのですが、写真を撮るのをすっかり忘れていました。めちゃくちゃ美味しかっただけに残念です。",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   },
+   {
+    "quote": "重量は357g。持ってみると意外とズッシリ手ごたえがあります。販売サイトでは詳しい寸法の記載が無いので載せておきます。",
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "三和金属箔工業㈱ (@sanwakinzoku) / X 昭和35年創業。アルミ箔及び加工品販売の三和金属箔工業㈱です。 ①饅頭の敷皮②羊羹の銀紙③お好み焼き用の銀紙④ケーキの銀紙などのアルミ箔の販売加工⑤シール印刷 包装紙印刷などを行ってます。 洋菓子、和菓子など各種包材から特殊品の取り扱いがございます。 サンプル等もお出し ...",
+    "url": "https://x.com/sanwakinzoku",
+    "pass": 3
+   },
+   {
+    "quote": "三和金属箔工業㈱ on X: \"11/30 【重要】本日で退店します ヤフーショ... 昭和35年創業。アルミ箔及び加工品販売の三和金属箔工業㈱です。 ①饅頭の敷皮②羊羹の銀紙③お好み焼き用の銀紙④ケーキの銀紙などのアルミ箔の販売加工⑤シール印刷 包装紙印刷などを行ってます。 洋菓子、和菓子 ...",
+    "url": "https://x.com/sanwakinzoku/status/2127232149015474274",
+    "pass": 3
+   },
+   {
+    "quote": "三和金属箔工業㈱ on X: \"11/17 クラフト紙を使用したシールも作成し... 11/17 クラフト紙を使用したシールも作成します デザイン、印刷用紙などご相談ください | 三和金属箔工業㈱のブログ アルミ箔、敷皮、包材、シール、ラベルはお任せください https://t.co/5idddrhTlZ #Amebaブログ #アメブロ #封筒 #クラフト #丈夫 #米 #砂糖",
+    "url": "https://x.com/sanwakinzoku/status/2122517704301334686",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "三和金属（株） - LinkedIn 三和金属（株） Wholesale 東大阪市金物町, 大阪府 2 followers",
+    "url": "https://www.linkedin.com/company/三和金属（株）",
+    "pass": 3
+   },
+   {
+    "quote": "大和 啓介 - 三和金属株式会社 - 代表取締役 | LinkedIn三和マテリアル（株） | LinkedInLinkedIn: Log In or Sign Up三和合成股份有限公司 | LinkedInSanwa Engineering Corp. | LinkedIn吴荣强 - 工业工程师 - 深圳市龙御三和金属装饰工程有限公司 | 领英 三和金属株式会社 - 代表取締役 · 職歴: 三和金属株式会社 · 場所: 福岡 · LinkedInのつながり1人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで大和 啓介さんのプロフィールを閲覧しましょう。 三和マテリアル（株） 卸売業 品川区、東京都 2人のフォロワー 1 billion members | Manage your professional identity. Build and engag",
+    "url": "https://jp.linkedin.com/in/啓介-大和-5b0282119",
+    "pass": 3
+   },
+   {
+    "quote": "吴荣强 - 工业工程师 - 深圳市龙御三和金属装饰工程有限公司 | 领英 工业工程师 - 深圳市龙御三和金属装饰工程有限公司 · 工作经历: 深圳市龙御三和金属装饰工程有限公司 · 地点: 深圳 · 7 位领英好友。在领英 (一个拥有 10 亿会员的职业社区) 查看吴荣强的职业档案。",
+    "url": "https://cn.linkedin.com/in/荣强-吴-a09a72133",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sanwa-k2.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-k2.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-k2.co.jp/company-info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-k2.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-k2.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sanwa-k2.co.jp/wp/download-files/catalogue_sanwa1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sanwa-k2.co.jp/wp/download-files/catalogue_sanwa2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sanwa-k2.co.jp/wp/download-files/pamphlet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-k2.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000433450/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-kz.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwakinzoku.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-kz.co.jp/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-kinzoku.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-kinzoku.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-kz.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/goodsreview/n/nb3046714af29",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sanwakinzoku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sanwakinzoku/status/2127232149015474274",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sanwakinzoku/status/2122517704301334686",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/三和金属（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/啓介-大和-5b0282119",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/荣强-吴-a09a72133",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三和金属 取扱製品 試作 小ロット",
+   "results": [
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://sanwa-k2.co.jp/products/",
+    "https://mono.ipros.com/product/detail/2000433450/",
+    "https://sanwa-kinzoku.jp/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "https://www.sanwa-q.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和金属 会社概要 事業内容",
+   "results": [
+    "https://sanwa-kz.co.jp/",
+    "https://www.sanwakinzoku.com/about/",
+    "https://sanwa-kz.co.jp/pages/19/",
+    "https://www.sanwakinzoku.com/",
+    "https://www.sanwa-kinzoku.com/company",
+    "https://sanwa-kinzoku.co.jp/company/",
+    "https://www.sanwa-k.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和金属 お問い合わせ メール",
+   "results": [
+    "https://www.sanwa-kinzoku.com/contact",
+    "https://sanwa-kinzoku.co.jp/contact/",
+    "https://sanwa-kz.co.jp/pages/5/",
+    "https://www.sanwa-k.com/contact/",
+    "https://www.sanwametal.co.jp/contact/",
+    "https://www.sanwa-sas.co.jp/inquiry.html",
+    "https://www.sanwakinzoku.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三和金属",
+   "results": [
+    "https://note.com/sanwa_seimitsu",
+    "https://note.com/jxadvancedmetals",
+    "https://note.com/goodsreview/n/nb3046714af29",
+    "https://note.com/tousi525/n/n3dc908c7ab77",
+    "https://note.com/interview_0901/n/nde754c5d8759",
+    "https://tales.note.com/",
+    "https://note.com/sangyo_web/n/n7cc316854e2c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三和金属",
+   "results": [
+    "https://x.com/sanwakinzoku",
+    "https://x.com/sanwakinzoku/status/2127232149015474274",
+    "https://jf.x.com/images/media-preview/2121848515911413821",
+    "https://x.com/sanwakinzoku/status/2122517704301334686",
+    "https://x.com/orionjoto/status/2127521168131510498",
+    "https://x.com/sanwakinzoku/status/2038447341854986603",
+    "https://x.com/sanwa_pr"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三和金属",
+   "results": [
+    "https://www.linkedin.com/company/三和金属（株）",
+    "https://jp.linkedin.com/in/啓介-大和-5b0282119",
+    "https://tw.linkedin.com/company/sanwa-engineering-corp",
+    "https://cn.linkedin.com/in/荣强-吴-a09a72133",
+    "https://jp.linkedin.com/company/三和マテリアル（株）",
+    "https://www.linkedin.com/",
+    "https://tw.linkedin.com/company/sanhochemical"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三和金属",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "三和金属 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://sanwametal.co.jp/recruit/sanwa-story/article01/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://sanwametal.co.jp/recruit/sanwa-story/",
+    "https://www.okinawatimes.co.jp/articles/-/1745355",
+    "https://sanwa-kinzoku.co.jp/company/greeting.html",
+    "https://www.sanwakinzoku.jp/entry.php?eid=132488"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和金属 X 投稿",
+   "results": [
+    "https://www.sanwakinzoku.com/",
+    "https://www.sanwakinzoku.jp/",
+    "https://www.sanwa-k.com/",
+    "https://sanwa-k2.co.jp/",
+    "https://x.com/sanwa_pr",
+    "https://x.com/_threeplus",
+    "https://booklog.jp/item/1/4776929872"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部16頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部16頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部16頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部16頁・検索9回）"
+ }
+}

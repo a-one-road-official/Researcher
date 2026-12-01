@@ -8,28 +8,8 @@
  ],
  "context": "取り方",
  "kind": "market",
- "researched_at": "2026-11-09T20:16:02.892352+00:00",
+ "researched_at": "2026-12-01T08:35:12.476099+00:00",
  "evidence": {
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。 Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 Feb 7, 2026 · Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura」について、主な特徴や使い方、実際の検証結果を紹介しています。",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura ...",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "tokens are content. Similarly, Weninger et al. [36]’s CETR method",
@@ -1012,94 +992,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "検索結果の抜粋": [
-   {
-    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Defuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder... — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置",
-    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Webページの本文抽出 (主要コンテンツ抽出) - Notes - 64p.orgDefuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリ — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置い",
-    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。 Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura」について、主な特徴や使い方、実際の検証結果を紹介しています。",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。 Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています [1]。",
-    "url": "https://nititech.jp/blog/trafilatura-content-extraction/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura ...",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webページの本文抽出 (主要コンテンツ抽出) - Notes - 64p.orgウェブページ内の階層構造を考慮した本文抽出技術ブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置いてます。 モデルは",
-    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています[1]。 RAGやテキストマイニングの前処理として有用です。 1.…",
-    "url": "https://nititech.jp/blog/trafilatura-content-extraction/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方ブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder...Trafilaturaで記事本文をAIの資料にする｜広告・コメントの除外と欠落...Defuddle — ウェブページ本文抽出ライブラリ — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置いてます。 ",
-    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "SNS・note（note・本文）": [
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方｜NITI Technology",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "RAGやテキストマイニングの前処理としても有用な「Trafilatura」について、主な特徴や使い方、実際の検証結果を紹介しています。",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "https://nititech.jp/blog/nf614a498b089/",
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "plexity, one has to estimate it. To show that such an estimation is",
@@ -1198,34 +1090,16 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
    {
-    "quote": "有料部分では、導入から抽出、設定の比較、欄外の欠落の発見、題名と日付の照合、資料の保存、人による採用確認まで進めます",
-    "url": "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方｜N... 【Webスクレイピングを効率化するTrafilatura】 HTMLの「ノイズ」を自動で除去し、記事の本文だけを高精度に抽出するPythonツール「Trafilatura」をご存知ですか？",
+    "url": "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています",
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDF-converted pages, scanned-document OCR outputs, and academic preprints served as HTML tend to have unusual DOM structures. Extractors trained on the distribution of general news sites may perform poorly on these, either hallucinating structure (including headers and footers from the PDF rendering layer) or failing to extract anything.",
-    "url": "https://praveentn.live/learn/concepts/text-extraction-and-boilerplate-removal",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "https://readability.readthedocs.io/_/downloads/en/latest/pdf/",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "using a Neural Sequence Labeling Model. https://arxiv.org/pdf/2004.14294",
-    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方｜N... 【Webスクレイピングを効率化するTrafilatura】 HTMLの「ノイズ」を自動で除去し、記事の本文だけを高精度に抽出するPythonツール「Trafilatura」をご存知ですか？ 主な特徴： ・ナビゲーションバーや広告などを自動削除 ・タイトル、著者、日付などのメタデータも同時取得 ・複数の出力形式（JSON ...",
+    "url": "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
@@ -1316,16 +1190,142 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
+  "検索結果の抜粋": [
    {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方｜N... 【Webスクレイピングを効率化するTrafilatura】 HTMLの「ノイズ」を自動で除去し、記事の本文だけを高精度に抽出するPythonツール「Trafilatura」をご存知ですか？",
-    "url": "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Defuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder... — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置",
+    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Webページの本文抽出 (主要コンテンツ抽出) - Notes - 64p.orgDefuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリ — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置い",
+    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。 Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方｜N... 【Webスクレイピングを効率化するTrafilatura】 HTMLの「ノイズ」を自動で除去し、記事の本文だけを高精度に抽出するPythonツール「Trafilatura」をご存知ですか？ 主な特徴： ・ナビゲーションバーや広告などを自動削除 ・タイトル、著者、日付などのメタデータも同時取得 ・複数の出力形式（JSON ...",
-    "url": "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura」について、主な特徴や使い方、実際の検証結果を紹介しています。",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。 Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています [1]。",
+    "url": "https://nititech.jp/blog/trafilatura-content-extraction/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura ...",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webページの本文抽出 (主要コンテンツ抽出) - Notes - 64p.orgウェブページ内の階層構造を考慮した本文抽出技術ブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置いてます。 モデルは",
+    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 — Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています[1]。 RAGやテキストマイニングの前処理として有用です。 1.…",
+    "url": "https://nititech.jp/blog/trafilatura-content-extraction/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方ブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder...Trafilaturaで記事本文をAIの資料にする｜広告・コメントの除外と欠落...Defuddle — ウェブページ本文抽出ライブラリ — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置いてます。 ",
+    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。 Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 Feb 7, 2026 · Webページからナビゲーションバーや広告などのノイズを除去し、 本文を高精度に抽出すること に特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura」について、主な特徴や使い方、実際の検証結果を紹介しています。",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方 Feb 7, 2026 · 「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、本文を高精度に抽出することに特化しています。 RAGやテキストマイニングの前処理としても有用な「Trafilatura ...",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方｜NITI Technology",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「Trafilatura」は、Web上のテキストを収集・抽出するために設計されたPythonパッケージおよびコマンドラインツールです。Webページからナビゲーションバーや広告などのノイズを除去し、",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "RAGやテキストマイニングの前処理としても有用な「Trafilatura」について、主な特徴や使い方、実際の検証結果を紹介しています。",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "https://nititech.jp/blog/nf614a498b089/",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "有料部分では、導入から抽出、設定の比較、欄外の欠落の発見、題名と日付の照合、資料の保存、人による採用確認まで進めます",
+    "url": "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています",
+    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDF-converted pages, scanned-document OCR outputs, and academic preprints served as HTML tend to have unusual DOM structures. Extractors trained on the distribution of general news sites may perform poorly on these, either hallucinating structure (including headers and footers from the PDF rendering layer) or failing to extract anything.",
+    "url": "https://praveentn.live/learn/concepts/text-extraction-and-boilerplate-removal",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "https://readability.readthedocs.io/_/downloads/en/latest/pdf/",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "using a Neural Sequence Labeling Model. https://arxiv.org/pdf/2004.14294",
+    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
@@ -1334,6 +1334,26 @@
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/vast_cosmos500/n/n37d6c17388ca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zenkok/n/ndd9acda2e800",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/vast_cosmos500/n/nfc3ee4cea095",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/unikoukokun/n/n7e0a8e5fc4f3",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/55clotho/n/n816d179b53ec",
     "status": "ok",
@@ -1345,62 +1365,102 @@
     "method": "browser"
    },
    {
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
+    "url": "https://note.com/stellar_guide/n/n40c36d77bdb3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/todoonada/n/ne5b21886eec0",
+    "url": "https://note.com/kira_ai_lab/n/n0c9d01a4cb9e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/onatah/n/n096c6d139f64",
+    "url": "https://note.com/text_sakura/n/n74bfb8f360fc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/just_mole7809/n/nfd1b213e4fd8",
+    "url": "https://qiita.com/tomorrow56/items/0deaa1429cdaf1c658db",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "url": "https://note.com/bokannya/n/n9fcff0c6facb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://64p.org/notes/html-content-extraction.html",
+    "url": "https://biz.moneyforward.com/work-efficiency/basic/19685/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://it-trend.jp/textmining/article/124-0019",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://nititech.jp/blog/trafilatura-content-extraction/",
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ai-deck.app/ja/blog/defuddle/",
+    "url": "https://jp.edanz.com/services/letter-edit-manuscript-check",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://53able.github.io/docs-site/docs/defuddle.html",
+    "url": "https://jreadability.net/jwriter/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "url": "https://qiita.com/YushiYamamoto/items/bc295c7ec066ca0854f9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jstage.jst.go.jp/article/pjsai/JSAI2011/0/JSAI2011_3F35/_pdf/-char/ja",
+    "url": "https://textmining.userlocal.jp/questions",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://arxiv.org/pdf/2605.21097",
+    "url": "https://data.wingarc.com/text-mining-17884",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-viz-lab.com/textanalytics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siteengine.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/takemuratadamasa/misc/27474876",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.acceluniverse.com/blog/developers/2020/02/post-45.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.neo-m.jp/column/contents-marketing_003_article-check",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.osti.gov/servlets/purl/2429881",
     "status": "ok",
     "method": "pdf"
    },
@@ -1410,39 +1470,24 @@
     "method": "http"
    },
    {
-    "url": "https://dl.acm.org/doi/10.1145/3539618.3591920",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://downloads.webis.de/publications/slides/bevendorff_2023b.pdf",
+    "url": "https://www.scitepress.org/Papers/2023/121620/121620.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "status": "ok",
-    "method": "http"
+    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "status": "http_502",
+    "method": "pdf"
    },
    {
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/niti_technology/n/nf614a498b089",
-    "status": "ok",
-    "method": "http"
+    "url": "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -1450,197 +1495,234 @@
   {
    "query": "ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方） site:note.com",
    "results": [
+    "https://note.com/vast_cosmos500/n/n37d6c17388ca",
+    "https://note.com/zenkok/n/ndd9acda2e800",
+    "https://note.com/vast_cosmos500/n/nfc3ee4cea095",
+    "https://note.com/unikoukokun/n/n7e0a8e5fc4f3",
     "https://note.com/55clotho/n/n816d179b53ec",
     "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
     "https://note.com/niti_technology/n/nf614a498b089",
     "https://note.com/todoonada/n/ne5b21886eec0",
     "https://note.com/onatah/n/n096c6d139f64",
-    "https://note.com/just_mole7809/n/nfd1b213e4fd8",
-    "https://note.com/ai_hexwrench/n/nb44e7016604f"
+    "https://note.com/just_mole7809/n/nfd1b213e4fd8"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 11
   },
   {
    "query": "ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方） note",
    "results": [
-    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "https://64p.org/notes/html-content-extraction.html",
-    "https://note.com/55clotho/n/n816d179b53ec",
-    "https://note.com/niti_technology/n/nf614a498b089",
-    "https://nititech.jp/blog/trafilatura-content-extraction/",
-    "https://ai-deck.app/ja/blog/defuddle/",
-    "https://53able.github.io/docs-site/docs/defuddle.html"
+    "https://note.com/stellar_guide/n/n40c36d77bdb3",
+    "https://note.com/kira_ai_lab/n/n0c9d01a4cb9e",
+    "https://note.com/text_sakura/n/n74bfb8f360fc",
+    "https://qiita.com/tomorrow56/items/0deaa1429cdaf1c658db",
+    "https://note.com/bokannya/n/n9fcff0c6facb",
+    "https://biz.moneyforward.com/work-efficiency/basic/19685/",
+    "https://jp.edanz.com/services/letter-edit-manuscript-check",
+    "https://www.watch.impress.co.jp/docs/news/1480286.html",
+    "https://note.com/loyal_gnu2078/n/n899b7d4d9052",
+    "https://note.com/55clotho/n/n816d179b53ec"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方） やり方",
    "results": [
-    "https://note.com/55clotho/n/n816d179b53ec",
-    "https://note.com/niti_technology/n/nf614a498b089",
-    "https://nititech.jp/blog/trafilatura-content-extraction/",
-    "https://thunderbit.com/ja/blog/trafilatura-review",
-    "https://53able.github.io/docs-site/docs/defuddle.html",
-    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "https://www.jstage.jst.go.jp/article/pjsai/JSAI2011/0/JSAI2011_3F35/_pdf/-char/ja"
+    "https://it-trend.jp/textmining/article/124-0019",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://jp.edanz.com/services/letter-edit-manuscript-check",
+    "https://jreadability.net/jwriter/",
+    "https://qiita.com/YushiYamamoto/items/bc295c7ec066ca0854f9",
+    "https://textmining.userlocal.jp/questions",
+    "https://researchmap.jp/takemuratadamasa/misc/27474876",
+    "https://docs.aws.amazon.com/ja_jp/sagemaker/latest/dg/canvas-scoring.html",
+    "https://www1.tmd.ac.jp/kenkyuu/tmdu-research/tool/",
+    "https://qiita.com/gitmeshi/items/df777bd66186576d2bc8"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方） 事例",
    "results": [
-    "https://note.com/55clotho/n/n816d179b53ec",
-    "https://www.jstage.jst.go.jp/article/pjsai/JSAI2011/0/JSAI2011_3F35/_pdf/-char/ja",
-    "https://note.com/niti_technology/n/nf614a498b089",
-    "https://nititech.jp/blog/trafilatura-content-extraction/",
-    "https://thunderbit.com/ja/blog/trafilatura-review",
-    "https://53able.github.io/docs-site/docs/defuddle.html",
-    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57"
+    "https://it-trend.jp/textmining/article/124-0019",
+    "https://data.wingarc.com/text-mining-17884",
+    "https://data-viz-lab.com/textanalytics",
+    "https://www.siteengine.co.jp/",
+    "https://researchmap.jp/takemuratadamasa/misc/27474876",
+    "https://www.acceluniverse.com/blog/developers/2020/02/post-45.html",
+    "https://corp.neo-m.jp/column/contents-marketing_003_article-check",
+    "https://jp.edanz.com/blog/qol96",
+    "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/19c125e9-35c5-48ba-a63f-f817bce95715/e03a8092/20240510_resources_ai_r5mainresults.pdf",
+    "https://qiita.com/gitmeshi/items/df777bd66186576d2bc8"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "web main text extraction boilerplate removal evaluation precision recall",
    "results": [
-    "https://arxiv.org/pdf/2605.21097",
-    "https://github.com/Murrough-Foley/web-content-extraction-benchmark",
-    "https://dl.acm.org/doi/10.1145/3539618.3591920",
     "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
-    "https://downloads.webis.de/publications/slides/bevendorff_2023b.pdf",
-    "https://health-nlp.com/files/pubs/ecir18a.pdf",
-    "https://www.emergentmind.com/topics/mainwebbench"
+    "https://www.osti.gov/servlets/purl/2429881",
+    "https://github.com/Murrough-Foley/web-content-extraction-benchmark",
+    "https://www.scitepress.org/Papers/2023/121620/121620.pdf",
+    "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "https://huggingface.co/datasets/murrough-foley/web-content-extraction-benchmark",
+    "https://dl.acm.org/doi/10.1145/3539618.3591920",
+    "https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf",
+    "https://stackoverflow.com/questions/1783653/computing-precision-and-recall-in-named-entity-recognition"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:note.com ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方）",
    "results": [
+    "https://note.com/vast_cosmos500/n/n37d6c17388ca",
+    "https://note.com/nonb0716/n/n368fd19cf874",
+    "https://note.com/webtsundoku/n/n7a64c4b93f97",
+    "https://note.com/tsukukame/n/n2f2408564e70",
+    "https://note.com/misaki_ai_work/n/ncf3719c7972c",
+    "https://note.com/unikoukokun/n/n7e0a8e5fc4f3",
     "https://note.com/55clotho/n/n816d179b53ec",
     "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
     "https://note.com/niti_technology/n/nf614a498b089",
-    "https://note.com/todoonada/n/ne5b21886eec0",
-    "https://note.com/ai_hexwrench/n/nb44e7016604f",
-    "https://note.com/onatah/n/n096c6d139f64",
-    "https://note.com/stamp_/n/nd9ab3d346f58"
+    "https://note.com/todoonada/n/ne5b21886eec0"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "site:x.com ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方）",
    "results": [
-    "https://x.com/MGT_maccha/article/2073014053153480914",
-    "https://x.com/sora_biz/status/2058901946845815092",
-    "https://x.com/ai_hacks_akira/status/2110720390805024957",
-    "https://x.com/sora_biz/status/2058790063476244893",
-    "https://x.com/masahirochaen/status/2068850221078225260",
-    "https://x.com/Byakuyadou_ksk/status/2118579237519237536",
-    "https://x.com/narukun_ai/status/2063727810418794620"
+    "https://x.com/MakeAI_CEO/article/2084991158426755538",
+    "https://x.com/fujikawa/status/2124659544953696489",
+    "https://x.com/curryNOprince/article/2094393166040547479",
+    "https://x.com/MakeAI_CEO/article/2077774187863978101",
+    "https://x.com/noel_ai_lab/status/2072554321926148201"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 5
   },
   {
    "query": "site:linkedin.com ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方）",
    "results": [
-    "https://www.linkedin.com/company/beforecompany",
-    "https://in.linkedin.com/company/mastek",
-    "https://www.linkedin.com/jobs/book-editor-jobs",
-    "https://jp.linkedin.com/jobs/view/japanese-web-search-evaluator-ウェブ検索結果品質評価者-at-welo-data-4366699583",
+    "https://www.linkedin.com/help/recruiter/answer/a1480504?lang=ja-JP",
     "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "https://jp.linkedin.com/pulse/understanding-osint-2025-tools-techniques-every-analyst-okorobie-1xkff?tl=ja",
+    "https://www.linkedin.com/jobs/view/search-quality-rater-japanese-ウェブ検索結果品質評価者【在宅-フリーランス-英語を活かせる】-日本在住の方-at-welocalize-3492472557",
+    "https://jp.linkedin.com/jobs/view/search-quality-rater-japanese-ウェブ検索結果品質評価者【在宅-フリーランス-英語を活かせる】-日本在住の方-at-welocalize-3328137937",
     "https://jp.linkedin.com/jobs/web-search-evaluator-jobs",
     "https://jp.linkedin.com/pulse/googleのリンク評価を読み解くリーズナブルサーファーモデルから考えるseo設計-剛-柏崎-nddqc"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方）",
    "results": [
-    "https://www.facebook.com/p/内外教育ウェブ-61579929791362/",
+    "https://www.facebook.com/ebisol/videos/%E4%BA%88%E7%B4%84%E3%82%92%E5%A2%97%E3%82%84%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E3%81%8A%E8%80%83%E3%81%88%E3%81%AE%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E6%96%B9%E5%BF%85%E8%A6%8B%E3%81%84%E3%81%84%E3%81%AD%E3%82%92%E4%BA%88%E7%B4%84%E3%81%AB%E5%A4%89%E3%81%88%E3%82%8Binstagram%E3%81%8B%E3%82%89%E3%81%AE%E4%BA%88%E7%B4%84%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%A2%97%E3%82%84%E3%81%99%E5%85%A8%E5%9B%BD15000%E5%BA%97%E8%88%97%E3%81%8C%E5%B0%8E%E5%85%A5%E4%B8%AD%E9%A3%B2%E9%A3%9F%E5%BA%97%E5%90%91%E3%81%91%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0eb/1875065699746303/",
+    "https://www.facebook.com/media/set/?set=oa.351370858610341",
+    "https://www.facebook.com/shukan.bunshun.official/",
     "https://www.facebook.com/waca.jp/photos/ウェブ解析士認定試験公式テキスト2026第17版pdf版発売しました生成ai関連など最新の状況に対応するため内容を大幅に改訂しています-主な変更点生成ai関連を/1387957500007623/",
+    "https://www.facebook.com/yoko.tanaka.75470/posts/最近fb離れしている原因tlやリール動画に蔓延するai関連の広告やaiで作った画像や文章を目にすることかわいい動画を作って遊ぶとかは除外そして仕事の場面では明ら/27660004630355738/",
+    "https://www.facebook.com/iwatenp/posts/岩手日報ホームページで菊池雄星文化プロジェクト第54回岩手読書感想文コンクールの入賞作品の原文をご覧いただけます岩手読書感想文コンクール-菊池雄星/4624668654253253/",
     "https://www.facebook.com/NRICPT/posts/保存科学第59号令和元年度版2020年3月発行がウェブ公開されました-報文報告資料あわせて11件が掲載されています報文湿度制御温風処理における殺虫効果判定法の開/2889571664474822/",
-    "https://www.facebook.com/ajinomoto.co.jp/posts/失敗も評価する社内表彰味の素グループの味の素agf株式会社にagfチャレンジアワードという社内表彰制度について聞いてきました️-社内表彰と聞くと成果や数字での評/851550407526877/",
-    "https://www.facebook.com/Deloitte.Japan/posts/ウェブ更新情報ストレス関連情報マクロ経済リスク情報提供サービスフォワードルッキングな視点に基づく経営管理体制構築のために企業の経営者や財務企画部門が必要とする漠/1500685406681198/",
-    "https://www.facebook.com/Microsoft365Japan/videos/-word表からテキストを抽出表を解除してテキストのみの状態にしたいでも表を選択し削除するとテキストも消えてしまうと悩んだことはありませんか実は表の罫線を瞬時に/509216454871278/",
-    "https://www.facebook.com/kyoikugijutsu/posts/通知表特集評価のポイントや所見文の書き方多様な状況下にある先生方に少しでも合う方法を選んでいただけるよういろいろな視点から通知表に関する記事を提案していますht/714431145883020/"
+    "https://www.facebook.com/groups/242837743605027/posts/1514838749738247/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方） note 社長",
    "results": [
-    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "https://64p.org/notes/html-content-extraction.html",
-    "https://note.com/55clotho/n/n816d179b53ec",
-    "https://note.com/niti_technology/n/nf614a498b089",
-    "https://ai-deck.app/ja/blog/defuddle/",
-    "https://nititech.jp/blog/trafilatura-content-extraction/",
-    "https://53able.github.io/docs-site/docs/defuddle.html"
+    "https://note.com/pokemimi/n/nc4b6cfd25f67",
+    "https://note.com/kira_ai_lab/n/n0c9d01a4cb9e",
+    "https://note.com/loyal_gnu2078/n/n899b7d4d9052",
+    "https://note.com/bokannya/n/n9fcff0c6facb",
+    "https://www.watch.impress.co.jp/docs/news/1480286.html",
+    "https://group.nec/global/ja/",
+    "https://jp.edanz.com/blog/qol96",
+    "https://qiita.com/YushiYamamoto/items/bc295c7ec066ca0854f9",
+    "https://note.com/happy_impala205/n/n17c03af02217",
+    "https://64p.org/notes/html-content-extraction.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方） X 投稿",
    "results": [
-    "https://note.com/55clotho/n/n816d179b53ec",
-    "https://note.com/niti_technology/n/nf614a498b089",
-    "https://thunderbit.com/ja/blog/trafilatura-review",
-    "https://nititech.jp/blog/trafilatura-content-extraction/",
-    "https://thunderbit.com/ja/blog/extract-text-from-website",
-    "https://nodakoubou.net/extractarticle.html",
-    "https://easegis.jp/blog/article-extractor/"
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://db-event.jpn.org/deim2016/papers/77.pdf",
+    "https://qiita.com/YushiYamamoto/items/bc295c7ec066ca0854f9",
+    "https://www.cl.ecei.tohoku.ac.jp/resources/twitter_target_review/",
+    "https://jp.edanz.com/services/letter-edit-manuscript-check",
+    "https://note.com/chatgpt4graph/n/n65c556bfebd1",
+    "https://www1.tmd.ac.jp/kenkyuu/tmdu-research/tool/",
+    "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews?hl=ja",
+    "https://zenn.dev/yukih/articles/edf1c3207e61b5",
+    "https://qiita.com/gitmeshi/items/df777bd66186576d2bc8"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "web main text extraction boilerplate removal evaluation precision recall site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/posts/martijn-schouten_day-19-document-parsing-and-ingestion-activity-7462041839056011265-2jzd",
+    "https://www.linkedin.com/posts/sidmanchkanti_pulse-ultra-2-is-live-our-highest-accuracy-activity-7452395479142785024-hxq2",
+    "https://www.linkedin.com/posts/andrey-kutuzov-b53a1318b_hplt-datasets-v2-activity-7247252150282555394-nBwt",
+    "https://www.linkedin.com/pulse/how-llm-tools-actually-read-your-website-joe-robson-v4gge",
+    "https://www.linkedin.com/in/vietrov",
+    "https://www.linkedin.com/pulse/building-high-accuracy-rag-chatbot-5000-complex-pdfs-text-akash-singh-e08ic",
+    "https://www.linkedin.com/posts/chris-long-marketing_must-read-seo-this-free-dataset-taps-into-activity-7419725201913044992-YlkR",
+    "https://www.linkedin.com/pulse/document-parsing-rag-comprehensive-guide-understand-skugan-venkatesan-nt0bc",
+    "https://www.linkedin.com/posts/prashanth-kannadaguli-74298319_genai-indicnlp-kannadaai-activity-7430453660125577216-CBeG",
+    "https://www.linkedin.com/posts/sanand0_my-tools-in-data-science-course-is-available-activity-7422424019657781249-QpHd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {
-  "検索結果の抜粋": [
-   {
-    "quote": "スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Webページの本文抽出 (主要コンテンツ抽出) - Notes - 64p.orgDefuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリ — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置い",
-    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ]
- },
- "runs": 16,
+ "new_this_run": {},
+ "runs": 17,
  "first_researched_at": "2026-11-05T22:11:28.747705+00:00"
 }

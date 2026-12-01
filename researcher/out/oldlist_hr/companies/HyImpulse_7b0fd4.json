@@ -1,0 +1,820 @@
+{
+ "name": "HyImpulse",
+ "aliases": [],
+ "context": "旧営業リスト｜Aerospace / Advanced Manufacturing｜未接触",
+ "researched_at": "2026-12-01T08:52:59.070707+00:00",
+ "official_url": "https://hyimpulse.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "\"The HyImpulse paraffin propulsion is nothing less than a revolution in rocketry with global and historic impact!\"",
+    "url": "https://hyimpulse.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Suborbital launch services with SR75 are capable of launching payloads of up to 250kg into an altitude of 200km.",
+    "url": "https://hyimpulse.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital launch services with SL1, our disruptive small launcher, are initially able to transport payloads of up to 600kg into Low-Earth Orbit.",
+    "url": "https://hyimpulse.de/",
+    "pass": 1
+   },
+   {
+    "quote": "In-space mobility services with HyMOVE are capable to move, host and deploy payloads of up to 400kg powered by state of the art propulsion solutions.",
+    "url": "https://hyimpulse.de/",
+    "pass": 1
+   },
+   {
+    "quote": "We push boundaries with breakthrough hybrid propulsion technology, pioneering safer fuels and advanced systems that open new possibilities for space access.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2010 he has been working at the DLR Institute of Space Propulsion and restarted activities on hybrid rocket propulsion and advanced hybrid rocket fuels.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "From 2012 to 2016 he was project manager of the HyEnD hybrid sounding rocket project at the University of Stuttgart. He is pushing HyImpulse's propulsion and rocket development with his long experience in project management, international network, and deep knowledge.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Working on different rocket systems like recovery systems, hybrid propulsion systems, airframes, he has gained a lot of experience in the field of sounding rockets.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "For HyImpulse Konstantin is managing the testing, launch and production operations as COO.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "He has been working on hybrid rocket propulsion and rocket lightweight structures since then.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Ulrich is the CTO of HyImpulse, leading the technical development of our products and services.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Start of the basic research on a disruptive technology: hybrid rocket engine with paraffin as propellant.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Project Manager SL1",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Putting all elements together in a combined plan to achieve our mission. Interacting with all departments to understand their progress and issues.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Even when building a high level plan of our development is my main task, I like to occasionally use a soldering iron to solve a problem.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "I establish manufacturing quality systems, engineering processes, and operational frameworks that enable HyImpulse to scale with consistency, quality, and operational excellence. Leading transformational initiatives and embedding engineering rigor into everyday operations are central to my work.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "I enjoy aligning people, processes, and technology to solve complex challenges. Seeing ideas evolve into sustainable improvements and measurable outcomes is the most rewarding part of my role.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Outside of work, I practice Bharatanatyam and have maintained a daily yoga practice for more than six years.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "I work as an industrial mechanic in the workshop, where I perform various tasks, such as assembling and manufacturing different rocket components, as well as assisting with the winding of carbon-fiber and fiberglass parts. One of my main responsibilities is the production and casting of paraffin.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "What I like about my job is that I'm involved in every step of the manufacturing process, so that in the end I can witness how something we've created with our own hands becomes a huge success.Being able to dive into all aspects of developping an orbital class rocket.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "I am better at remembering faces than names. I am surprisingly good at staying calm in very stressful situations.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Engineer by profession, commuter by heart. By now, I could drive the A6 between Mannheim and Neuenstadt with my eyes closed - but I decide not to.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "On 3 May 2024, we successfully launched our SR75 suborbital rocket from the Koonibba Test Range in South Australia, marking a major milestone for our hybrid propulsion technology.",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "Propulsion: Paraffin/LOX",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "This template was born from a belief that design should lead with strategy. Our team blends brand architects, UX specialists, content experts, and growth minds—all collaborating toward measurable results. Every project is a journey shaped by passion and purpose. We don’t just adapt to change—we create it.",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "accommodate customer preference",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "explore our innovative products.",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "Suborbital launch services with SR75 are capable of launching payloads of up to 250kg into an altitude of 200km.",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital launch services with SL1, our disruptive small launcher, are initially able to transport payloads of up to 600kg into Low-Earth Orbit.",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "In-space mobility services with HyMOVE are capable to move, host and deploy payloads of up to 400kg powered by state of the art propulsion solutions.",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "\"HyImpulse Technologies GmbH is a spin-off of the DLR without DLR holding any equity shares or any other participation in HyImpulse Technologies GmbH´s company assets and develops innovative and safe hybrid propulsion technologies for low cost small satellite launcher.\"",
+    "url": "https://hyimpulse.de/launch-with-us",
+    "pass": 1
+   },
+   {
+    "quote": "\"The HyImpulse paraffin propulsion is nothing less than a revolution in rocketry with global and historic impact!\"",
+    "url": "https://www.hyimpulse.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Suborbital launch services with SR75 are capable of launching payloads of up to 250kg into an altitude of 200km.",
+    "url": "https://www.hyimpulse.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital launch services with SL1, our disruptive small launcher, are initially able to transport payloads of up to 600kg into Low-Earth Orbit.",
+    "url": "https://www.hyimpulse.de/",
+    "pass": 3
+   },
+   {
+    "quote": "In-space mobility services with HyMOVE are capable to move, host and deploy payloads of up to 400kg powered by state of the art propulsion solutions.",
+    "url": "https://www.hyimpulse.de/",
+    "pass": 3
+   },
+   {
+    "quote": "We push boundaries with breakthrough hybrid propulsion technology, pioneering safer fuels and advanced systems that open new possibilities for space access.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2010 he has been working at the DLR Institute of Space Propulsion and restarted activities on hybrid rocket propulsion and advanced hybrid rocket fuels.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "From 2012 to 2016 he was project manager of the HyEnD hybrid sounding rocket project at the University of Stuttgart. He is pushing HyImpulse's propulsion and rocket development with his long experience in project management, international network, and deep knowledge.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Working on different rocket systems like recovery systems, hybrid propulsion systems, airframes, he has gained a lot of experience in the field of sounding rockets.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "For HyImpulse Konstantin is managing the testing, launch and production operations as COO.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "He has been working on hybrid rocket propulsion and rocket lightweight structures since then.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Ulrich is the CTO of HyImpulse, leading the technical development of our products and services.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Start of the basic research on a disruptive technology: hybrid rocket engine with paraffin as propellant.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Project Manager SL1",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Putting all elements together in a combined plan to achieve our mission. Interacting with all departments to understand their progress and issues.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Even when building a high level plan of our development is my main task, I like to occasionally use a soldering iron to solve a problem.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I establish manufacturing quality systems, engineering processes, and operational frameworks that enable HyImpulse to scale with consistency, quality, and operational excellence. Leading transformational initiatives and embedding engineering rigor into everyday operations are central to my work.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I enjoy aligning people, processes, and technology to solve complex challenges. Seeing ideas evolve into sustainable improvements and measurable outcomes is the most rewarding part of my role.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Outside of work, I practice Bharatanatyam and have maintained a daily yoga practice for more than six years.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I work as an industrial mechanic in the workshop, where I perform various tasks, such as assembling and manufacturing different rocket components, as well as assisting with the winding of carbon-fiber and fiberglass parts. One of my main responsibilities is the production and casting of paraffin.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "What I like about my job is that I'm involved in every step of the manufacturing process, so that in the end I can witness how something we've created with our own hands becomes a huge success.Being able to dive into all aspects of developping an orbital class rocket.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I am better at remembering faces than names. I am surprisingly good at staying calm in very stressful situations.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Engineer by profession, commuter by heart. By now, I could drive the A6 between Mannheim and Neuenstadt with my eyes closed - but I decide not to.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.",
+    "url": "https://hyimpulse.de/",
+    "pass": 1
+   },
+   {
+    "quote": "HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "I enjoy aligning people, processes, and technology to solve complex challenges. Seeing ideas evolve into sustainable improvements and measurable outcomes is the most rewarding part of my role.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.",
+    "url": "https://www.hyimpulse.de/",
+    "pass": 3
+   },
+   {
+    "quote": "HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I enjoy aligning people, processes, and technology to solve complex challenges. Seeing ideas evolve into sustainable improvements and measurable outcomes is the most rewarding part of my role.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Christian earned a PhD in Aerospace Engineering from the University of Stuttgart in 2019 and diploma in 2013. Since 2012 he had been actively involved in developing, building and launching hybrid sounding rockets.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "From 2014 to 2018, he has been working at the German Aerospace Center on system analysis of rocket vehicles with a special focus on hybrid rocket systems, sounding rockets, launch vehicles and lunar landers.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Mario received his PhD in Aerospace engineering from the University of Stuttgart in 2015 and diploma in 2010.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Konstantin earned a diploma in Aerospace engineering from the University of Stuttgart in 2014.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Ulrich earned a diploma in Aerospace engineering from the University of Stuttgart in 2014.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "I establish manufacturing quality systems, engineering processes, and operational frameworks that enable HyImpulse to scale with consistency, quality, and operational excellence. Leading transformational initiatives and embedding engineering rigor into everyday operations are central to my work.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "I work as an industrial mechanic in the workshop, where I perform various tasks, such as assembling and manufacturing different rocket components, as well as assisting with the winding of carbon-fiber and fiberglass parts. One of my main responsibilities is the production and casting of paraffin.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "What I like about my job is that I'm involved in every step of the manufacturing process, so that in the end I can witness how something we've created with our own hands becomes a huge success.Being able to dive into all aspects of developping an orbital class rocket.",
+    "url": "https://hyimpulse.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Christian earned a PhD in Aerospace Engineering from the University of Stuttgart in 2019 and diploma in 2013. Since 2012 he had been actively involved in developing, building and launching hybrid sounding rockets.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "From 2014 to 2018, he has been working at the German Aerospace Center on system analysis of rocket vehicles with a special focus on hybrid rocket systems, sounding rockets, launch vehicles and lunar landers.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Mario received his PhD in Aerospace engineering from the University of Stuttgart in 2015 and diploma in 2010.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Konstantin earned a diploma in Aerospace engineering from the University of Stuttgart in 2014.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Ulrich earned a diploma in Aerospace engineering from the University of Stuttgart in 2014.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I establish manufacturing quality systems, engineering processes, and operational frameworks that enable HyImpulse to scale with consistency, quality, and operational excellence. Leading transformational initiatives and embedding engineering rigor into everyday operations are central to my work.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "I work as an industrial mechanic in the workshop, where I perform various tasks, such as assembling and manufacturing different rocket components, as well as assisting with the winding of carbon-fiber and fiberglass parts. One of my main responsibilities is the production and casting of paraffin.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "What I like about my job is that I'm involved in every step of the manufacturing process, so that in the end I can witness how something we've created with our own hands becomes a huge success.Being able to dive into all aspects of developping an orbital class rocket.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HyImpulse - Wikipedia — HyImpulse is a German private space launch enterprise headquartered in Neuenstadt am Kocher and developing a small launch vehicle designed around hybrid-propellant rockets. The company is a DLR spinoff founded in 2018 out of the chemical propulsion center of the German space agency's Lampoldshausen facility. [1] .",
+    "url": "https://en.wikipedia.org/wiki/HyImpulse",
+    "pass": 3
+   },
+   {
+    "quote": "HyImpulse – Wikipedia — HyImpulse ... HyImpulse Technologies, kurz HyImpulse, ist ein deutsches Raumfahrtunternehmen mit Sitz in Neuenstadt am Kocher, das Raketen mit Hybridantrieb entwickelt.",
+    "url": "https://de.wikipedia.org/wiki/HyImpulse",
+    "pass": 3
+   },
+   {
+    "quote": "HyImpulse — HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.",
+    "url": "https://www.hyimpulse.de/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - HyImpulse — HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.",
+    "url": "https://www.hyimpulse.de/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "HyImpulse Technologies GmbH - DLR — HyImpulse Technologies GmbH is an aerospace company based in Neuenstadt am Kocher, in the south of Germany. It was founded in March 2018 and is a privately financed spin-off from the German Aerospace Center (DLR), Institute of Space Propulsion, in Lampoldshausen.",
+    "url": "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hyimpulse.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyimpulse.de/blog/hyimpulse-secures-key-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyimpulse.de/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyimpulse.de/launch-with-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyimpulse.de/slider-home/hybrid-rocket-motors",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hyimpulse.de/blog/orbital-vehicle-hymove",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/68d9eca8cb056cd80ecb9bb1/68d9eca8cb056cd80ecb9c8e_687494c865636069d20d320a_4.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/HyImpulse",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyimpulse.de/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HyImpulse 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://www.hyimpulse.de/career",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HyImpulse 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://www.hyimpulse.de/career",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HyImpulse Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://www.hyimpulse.de/career",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HyImpulse manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HyImpulse white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://www.hyimpulse.de/career",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HyImpulse founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://www.hyimpulse.de/career",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com HyImpulse",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/career",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com HyImpulse",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/career",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com HyImpulse",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/career",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com HyImpulse",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/career",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HyImpulse note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://www.hyimpulse.de/career",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HyImpulse X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/HyImpulse",
+    "https://de.wikipedia.org/wiki/HyImpulse",
+    "https://www.hyimpulse.de/",
+    "https://www.hyimpulse.de/about-us",
+    "https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "https://www.facebook.com/HyImpulse/",
+    "https://www.hyimpulse.de/our-technology",
+    "https://www.linkedin.com/company/hyimpulse",
+    "https://www.hyimpulse.de/career",
+    "https://hyimpulse.de/hymove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

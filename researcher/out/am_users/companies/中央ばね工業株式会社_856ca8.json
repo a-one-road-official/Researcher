@@ -1,0 +1,620 @@
+{
+ "name": "中央ばね工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:04:31.447343+00:00",
+ "official_url": "http://www.chuobane.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "千葉県柏市高田1116-29",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 千葉県 柏市 [地図を見る] 担当者 前田　あや",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 井上 広次",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "25名",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場建物",
+    "value": "敷地2436m2, 建物1847m2",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "各種精密ばね設計・製造・販売, 圧縮コイルばね, 引張コイルばね, ねじりコイルばね, 薄板ばね, ワイヤーフォーミング加工, 各種線ばね",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年間売上高",
+    "value": "30,000 万円 エミダス会員番号 53955",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "また、試作・小ロットから量産まで、お客様のご要望に合わせて柔軟に対応いたします",
+    "url": "https://www.chuobane.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型レス試作から量産まで、あらゆるニーズにお応えする中央ばねの技術力をご紹介します",
+    "url": "https://www.chuobane.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から大量生産まで細やかに対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット〜大ロットまでの量産対応まで、",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・小ロットの製作だけでなく、仕様変更や形状変更の際の製作に",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型レス試作から量産まで、あらゆるニーズにお応えする中央ばねの技術力をご紹介します",
+    "url": "https://www.chuobane.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "時代の流れとともに多様なニーズに対応し、自動車、住宅機器、筆記具、医療機器など、幅広い分野のお客様に製品を提供しております",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弱電気器, 家庭電化製品, OA関連機器, 自動車関連機器, 医療機器, 精密機械機器, 農業資材関連, 住宅関連機器, 鉄砲機関連部品, 小型モーター, 玩具部品, 文房具関係部品, 雑貨製品, 防衛装備品関係, 原子力・放射線機器関連",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車 住宅金物 医療機器 筆記具 など様々な分野の",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "自社にてプレス金型、フォーミングマシン用金型、機械ツール、",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "このマシンは製品毎の金型製作の必要がなく、イニシャルコストがかかりません♪",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車分野での量産経験もあり【FMEA】【FTA】【QC工程表】【",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介 | 精密ばね専門メーカー｜中央ばね工業株式会社",
+    "url": "https://www.chuobane.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "時代の流れとともに多様なニーズに対応し、自動車、住宅機器、筆記具、医療機器など、幅広い分野のお客様に製品を提供しております",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも、お客様の課題解決につながる高付加価値な製品を通じて、社会に貢献するとともに、社員一人ひとりが誇りを持って働ける、そんな会社であり続けたいと考えております",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは品質管理を徹底し、信頼される製品を作ります",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弱電気器, 家庭電化製品, OA関連機器, 自動車関連機器, 医療機器, 精密機械機器, 農業資材関連, 住宅関連機器, 鉄砲機関連部品, 小型モーター, 玩具部品, 文房具関係部品, 雑貨製品, 防衛装備品関係, 原子力・放射線機器関連",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も、より良い製品づくりと技術の向上に取り組んでまいります！",
+    "url": "https://www.chuobane.co.jp/news/2026%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E2%98%86/",
+    "pass": 1
+   },
+   {
+    "quote": "中央ばね工業は創業以来、精密ばねメーカーとして数多くの製品を手がけ、特に線径1.0mm前後の圧縮ばねやねじりばね、電池ばねを得意とし、長年にわたり培ったノウハウは多様な産業ニーズに応える礎となってます",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "検査用冶具などあらゆる加工が可能であるため、製品を生産する設備にとらわれず、",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "その時代の流れの中でさまざまなニーズにより各業種のお客様へ製品を提供し現在に至っております",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にとって価値のある製品を提供することにより、",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "今後もお客様の課題解決につながる、付加価値の高い製品を提供することで社会に貢献してまいります",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "ばね製品を組み込んだアッセンブリー（組立）いたします",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "このマシンは製品毎の金型製作の必要がなく、イニシャルコストがかかりません♪",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "受注から製品出荷に至るまでの品質保証業務を明確にするための、厳しい品質管理規定があります",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属産業新聞 「加工機 [SF-1A][DZ-3A]や対応可能な特殊材質」 弊社記事掲載",
+    "url": "https://www.chuobane.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304WPB",
+    "url": "https://www.chuobane.co.jp/works/sus-wire-processing-hook/",
+    "pass": 1
+   },
+   {
+    "quote": "中間座巻 チタン合金Φ1.0㎜ 圧縮ばね 中間座巻とは…",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "カラーばね 樹脂コーディングばね 耐薬品用ばね 中央ばね工業㈱",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "チタン合金ばね 陽極酸化発色 カラフルばね カラーばね 中央ばね工業㈱",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "中間座巻 チタン合金Φ1...",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "チタン・タングステン・プラチナ・アルミ合金等の異素材ばね加工",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "ばねの材質選びから、仕様や設計上の問題点など、様々なご相談を承っております",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "プラチナ、チタン、タングステン、アルミ合金、樹脂コーティング材などの特殊材加工や",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "プラチナ・チタン合金・Niチタン・タングステン・銅銀合金・",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "『ばね×カラー（チタンばね・アルミ合金ばね）』",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "『ばね×新素材（ハステロイ・Niチタン）』",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密ばね専門メーカー｜中央ばね工業株式会社 — 当社はばねの加工だけにとどまらず、素材選定から仕様や形状のご提案、さらに梱包方法までトータルサポート。 また、試作・小ロットから量産まで、お客様のご要望に合わせて柔軟に対応いたします。",
+    "url": "https://www.chuobane.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作対応 | 精密ばね専門メーカー｜中央ばね工業株式会社 — 数点から小ロットの試作歓迎!!金型レスで対応可能!! 当社ではNCフォーミング加工を導入しているため、基本的な形状の場合、金型レスで試作成型が可能です。 金型が必要ない場合はコスト削減・納期短縮が可能となり、迅速に対応することが出来ます。",
+    "url": "https://www.chuobane.co.jp/flow/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "精密ばね・圧縮ばね・ねじりばね・端子製造の中央ばね工業｜千葉県柏... — 材料選びからご提案させていただきます。 試作や小ロット、量産まで対応可能です。 医療、自動車、建築金物、筆記具まで様々な業界のばね加工をしておりますので、ばねでお困りの事がございましたら、是非一度ご相談ください。",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "中央ばね工業の製品・サービス一覧｜イプロスものづくり — Aug 17, 2023 · 人の暮らしに欠かすことのできない 小さな力持ちを皆様のもとへ･･･ 「中央ばね工業株式会社」は医療をはじめとする、 航空・鉄道・自動車・建築設備・文具など、 多岐にわたる分野に向けて製品を供給しております。",
+    "url": "https://mono.ipros.com/company/detail/119602/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密ばね専門メーカー｜中央ばね工業株式会社 — 千葉県柏市にある精密ばねメーカー [中央ばね工業株式会社] です。 私たちは1970年の創業以来、幅広い業種のお客様の使用用途や使用環境に合わせた最適なばねをご提供しています。",
+    "url": "https://www.chuobane.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "中央ばね工業株式会社 会社案内 - 中央ばね工業株式会社 — 中央ばね工業株式会社 〒277-0861 千葉県柏市高田1116-29 TEL：04-7145-2811 FAX：04-7145-6800 精密ばね専門メーカー｜中央ばね工業株式会社",
+    "url": "https://chuobane.mrc-lp.com/company-information-all/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 中央ばね工業株式会社 — 千葉県柏市の柏三勢工業団地内にある 精密ばね製造メーカー【中央ばね工業株式会社】です。 当社は1970年創業以来、国内の産業の成長とともに精密ばね加工を一貫して行ってまいりました。",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   },
+   {
+    "quote": "精密ばね・圧縮ばね・ねじりばね・端子製造の中央ばね工業｜千葉県柏... — 中央ばね工業は創業以来、精密ばねメーカーとして数多くの製品を手がけ、特に線径1.0mm前後の圧縮ばねやねじりばね、電池ばねを得意とし、長年にわたり培ったノウハウは多様な産業ニーズに応える礎となってます",
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密ばね専門メーカー｜中央ばね工業株式会社 — 〒277-0861 千葉県柏市高田1116番地29 TEL 04-7145-2811 / FAX 04-7145-6800 営業時間 8:30 ~ 17:30 Google Map TOP 技術紹介 製作実績 設備紹介 会社情報 新着情報 採用情報 お問い合わせ 2025 @ Chuobane Inc.",
+    "url": "https://www.chuobane.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 中央ばね工業株式会社 — 中央ばね工業株式会社 〒277-0861 千葉県柏市高田1116-29 TEL：04-7145-2811 FAX：04-7145-6800 精密ばね専門メーカー｜中央ばね工業株式会社",
+    "url": "https://chuobane.mrc-lp.com/inquiry-form/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容のご確認 | 精密ばね専門メーカー｜中央ばね工業株式... — 〒277-0861 千葉県柏市高田1116番地29 TEL 04-7145-2811 / FAX 04-7145-6800 営業時間 8:30 ~ 17:30 Google Map TOP 技術紹介 製作実績 設備紹介 会社情報 新着情報 採用情報 お問い合わせ 2025 @ Chuobane Inc.",
+    "url": "https://www.chuobane.co.jp/contact-check/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "】【JAMPのAISシート】などの帳票も対応可能です",
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "1,000+中央ばね工業株式会社 Jobs in Worldwide - LinkedIn Today's top 1,000+ 中央ばね工業株式会社 jobs in Worldwide. Leverage your professional network, and get hired. New 中央ばね工業株式会社 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/中央ばね工業株式会社-jobs-worldwide",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "中央ばね工業株式会社 - Facebook Dec 3, 2025 · こんにちは😊 千葉県柏市にある精密ばねメーカー【 #中央ばね工業株式会社 】です ( •ᴗ• )/ 日々、線径φ0.03～φ3.0㎜のばね材を #圧縮コイルばね や #トーションばね ・ #線加工 ・ #引張りコイルばね などのバネ成形をしています♪ ちなみに……ばねを ...",
+    "url": "https://www.facebook.com/p/中央ばね工業株式会社-100063612939406/",
+    "pass": 3
+   },
+   {
+    "quote": "中央ばね工業株式会社 - Facebook Dec 3, 2025 · 中央ばね工業株式会社です🐷 本日は【中小企業 新ものづくり・新サービス展】2 日目に出展しております🎵 ニッケルチタン合金ばねやハステロイばね・微細ばね をお手に取ってご覧ください🔍 会期：2024年12月4日〜12月6日 時間：10:00〜17:00 ※12月6日は16:00 ...",
+    "url": "https://www.facebook.com/people/中央ばね工業株式会社/100063612939406/",
+    "pass": 3
+   },
+   {
+    "quote": "中央ばね工業 - Facebook 中央ばね工業",
+    "url": "https://www.facebook.com/中央ばね工業-257034008091723/",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは 中央ばね工業株式会社 ... - Facebook Dec 4, 2024 · こんにちは😃 中央ばね工業株式会社です🐷 本日は【中小企業 新ものづくり・新サービス展】2日目に出展しております🎵 ニッケルチタン合金ばねやハステロイばね・微細ばねをお手に取ってご覧ください🔍 会期：2024年12月4日〜12月6日 時間：10:00〜17:00 ...",
+    "url": "https://www.facebook.com/story.php/?story_fbid=3841972406117043&id=100063612939406",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chuobane.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/works/sus-wire-processing-hook/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/works/platinum-ultra-fine-wire/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/news/2026%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E2%98%86/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/facility/aq325l/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuobane.co.jp/news/2026%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E2%98%86/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.chuobane.co.jp/wp/wp-content/themes/chuoubanev3/img/top/productNews_worker-team.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/53955/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuobane.mrc-lp.com/company-information-all/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuobane.mrc-lp.com/company-information3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuobane.mrc-lp.com/inquiry-form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/中央ばね工業株式会社-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/中央ばね工業株式会社-100063612939406/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/中央ばね工業株式会社/100063612939406/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/中央ばね工業-257034008091723/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/story.php/?story_fbid=3841972406117043&id=100063612939406",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中央ばね工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.chuobane.co.jp/",
+    "https://www.chuobane.co.jp/flow/prototype/",
+    "https://ja.nc-net.or.jp/company/53955/",
+    "https://mono.ipros.com/company/detail/119602/category/",
+    "https://www.bane-shisaku.com/",
+    "https://chuobane.mrc-lp.com/mcs8/",
+    "https://ja.nc-net.or.jp/company/53955/product/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ばね工業 会社概要 事業内容",
+   "results": [
+    "https://www.chuobane.co.jp/",
+    "https://chuobane.mrc-lp.com/company-information-all/",
+    "https://chuobane.mrc-lp.com/company-information3/",
+    "https://chuyo.tcp.jp/overview.htm",
+    "https://ja.nc-net.or.jp/company/53955/",
+    "https://www.chuobane.co.jp/company/",
+    "https://www.sanse.or.jp/ksw/wp-content/themes/ksanse/pdf/06.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ばね工業 お問い合わせ メール",
+   "results": [
+    "https://www.chuobane.co.jp/contact/",
+    "https://chuobane.mrc-lp.com/inquiry-form/",
+    "https://www.chuobane.co.jp/contact-check/",
+    "https://ja.nc-net.or.jp/company/53955/inquiry/input/",
+    "https://www.tokubane.co.jp/contact/",
+    "https://chuobane.mrc-lp.com/difficult-processing2026-after/",
+    "https://www.chuokatan.co.jp/contact/entry.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 中央ばね工業",
+   "results": [
+    "https://note.com/retirererer/n/n2066f79098fd",
+    "https://note.com/tatsuya_sabato/n/n6c3281872359",
+    "https://note.com/sankituushin/n/n131990decc8d",
+    "https://tales.note.com/ruiqua",
+    "https://tales.note.com/prime_salvia9183/wbp28flq5xigf",
+    "https://note.com/kabutabi2000/n/n84e20a2398f2",
+    "https://note.com/hsp_kazu/n/n7c1ccd42a31e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 中央ばね工業",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/fhk2014_kk/status/2127549544716227014",
+    "https://x.com/fhk2014_kk/status/2121029681315230073",
+    "https://x.com/yume657/status/2071953355690442834",
+    "https://x.com/Chuocar_himeji",
+    "https://x.com/miyagawa_spring",
+    "https://x.com/fhk2014_kk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中央ばね工業",
+   "results": [
+    "https://www.linkedin.com/jobs/中央ばね工業株式会社-jobs-worldwide",
+    "https://jp.linkedin.com/company/tokaispring",
+    "https://uk.linkedin.com/in/joe-durante-b2a5b615",
+    "https://za.linkedin.com/company/mibfa",
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/company/小松ばね工業株式会社",
+    "https://jp.linkedin.com/in/komatsubane/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 中央ばね工業",
+   "results": [
+    "https://www.facebook.com/p/中央ばね工業株式会社-100063612939406/",
+    "https://www.facebook.com/people/中央ばね工業株式会社/100063612939406/",
+    "https://www.facebook.com/中央ばね工業-257034008091723/",
+    "https://www.facebook.com/story.php/?story_fbid=3841972406117043&id=100063612939406",
+    "https://www.facebook.com/reel/1214571333041727/",
+    "https://www.facebook.com/100063612939406/posts/こんにちは中央ばね工業-の前田です昨日はwbcで日本優勝という輝かしい結果に大興奮でしたね優勝おめでとうございますたくさんの感動をありがとうございますさて今回の/674707694659656/",
+    "https://www.facebook.com/100063612939406/posts/こんにちは-中央ばね工業-の前田ですだいぶ暖かくなってきましたね庭に沈丁花の花がが咲きとてもいい香りがしていたのでばねと並べて撮ってみましたこちらのばねは材質り/665566092240483/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ばね工業 note 社長",
+   "results": [
+    "https://www.chuobane.co.jp/",
+    "https://ja.nc-net.or.jp/knowledge/mag/honest/41.html",
+    "https://chuobane.mrc-lp.com/company-information3/",
+    "https://chuobane.mrc-lp.com/1st-anniversary-celebration/",
+    "https://www.neji-bane.jp/news/20240212_03_03",
+    "https://www.chuobane.co.jp/img/news/20240326.pdf",
+    "https://note.com/tsugiyuki_toppa/n/n6dd7ea88d761"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ばね工業 X 投稿",
+   "results": [
+    "https://www.chuobane.co.jp/",
+    "https://chuobane.mrc-lp.com/",
+    "https://www.instagram.com/reel/C7QAv7YywdF/",
+    "https://www.instagram.com/p/C6-NIXuPrFL/",
+    "https://www.chuobane.co.jp/works/",
+    "https://www.facebook.com/中央ばね工業株式会社-113012280095029/videos/こんにちは中央ばね工業-営業部の笠原ですかなり久しぶりの更新になってしまいましたまたちょこちょこ弊社の最新情報などを更新していこうと思いますさて今回投稿したこの/595807808482138/",
+    "https://x.com/yume657/status/2071953355690442834"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部9頁・検索9回）"
+ }
+}

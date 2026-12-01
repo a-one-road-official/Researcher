@@ -1,0 +1,597 @@
+{
+ "name": "株式会社リョーワ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T08:51:27.179336+00:00",
+ "official_url": "http://www.r-ryowa.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒340-0811 埼玉県八潮市二丁目1112番地9",
+    "url": "http://www.r-ryowa.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "埼玉県八潮市大字二丁目1112-9",
+    "url": "http://www.r-ryowa.co.jp/corporation.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ゴムと金属のインサート加硫接着成形、食糧品・医療機器用ゴム成形",
+    "url": "http://www.r-ryowa.co.jp/corporation.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "ゴムプレス成型工場",
+    "value": "ミキシングロール機",
+    "url": "http://www.r-ryowa.co.jp/equipment.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社リョーワでは、金属を金型へインサートしてゴムの一体加硫接着を行い強固な接着力を確保しております",
+    "url": "http://www.r-ryowa.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムと金属のインサート加硫接着成形、食糧品・医療機器用ゴム成形",
+    "url": "http://www.r-ryowa.co.jp/corporation.html",
+    "pass": 1
+   },
+   {
+    "quote": "加硫接着とは金属表面にプライマーを被膜してプライマー表面にゴム用接着剤を塗布後に生ゴムと同時に金属を金型内部へ充填し加熱する事で化学反応を起し分子どうしが架橋し強い衝撃にも耐えうる強度が得られます",
+    "url": "http://www.r-ryowa.co.jp/vulcanized_rubber.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "当社は、製品の市場実績が重要であることを認識し、お客様に信頼、安心されるべく社員一人一人が努力し、社会の変化に柔軟かつ大胆に対応、貢献できる会社を目指して努力を続けてまいります",
+    "url": "http://www.r-ryowa.co.jp/corporation.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品やサービスに関するお問合せは、こちらからお願いいたします",
+    "url": "https://r-ryowa-co-jp.prm-ssl.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社では、さまざまな金属などと色々なゴム材質との加硫接着を行っております",
+    "url": "http://www.r-ryowa.co.jp/vulcanized_rubber.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質記号 材質名称 配合名 J I S記号",
+    "url": "http://www.r-ryowa.co.jp/pdf/zairyo_list.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "○ ＊お願い 使用状況によりゴム物性に変化が生じる為、量産ご使用前に試作等で十分ご確認ください",
+    "url": "http://www.r-ryowa.co.jp/pdf/zairyo_list.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社リョーワ ｜ 生産工程 — 加硫チャートに合否判定基準を乗せ規格内で合格 2.材料裁断 材料名確認・仕込み量確認・カット寸法確認",
+    "url": "http://www.r-ryowa.co.jp/process.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社リョウワ 公式サイト ｜長野県茅野市にある パッケージ基板専... — 株式会社リョーワ（RYOWA）は、COB基板の生産を主とし、全生産量の80％以上を半導体向け基板を占めております。 世界のアッセンブリーメーカー様より高い評価をいただき、更に技術優れた製品を開発し、生産しております。",
+    "url": "https://www.ryowacoltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社リョーワ ｜ 会社概要リョウワについて 会社概要 | 株式会社RYOWA会社概要 ｜ 株式会社リョーワ会社概要｜株式会社菱和株式会社リョーワ ｜ 事業紹介油圧のプロ集団「油圧の事はリョーワに聞け」会社概要｜株式会社リョーワ — 会社概要 ごあいさつ 近年、情報文化がまさに世界規模で進化拡大されています。 そのすばらしさを人類すべてが甘受出来、大きなうねりと変化を起こしあらゆる産業へと波及しいろいろな分野への技術革新をもたらしています。 株式会社リョーワ（RYOWA）は、COB基板の生産を主とし、全生産量の80％以上を半導体向け基板を占めております。 世界のアッセンブリーメーカー様より高い評価をいただき、更に技術優れた製品を開発し、生産しております。 油圧機器の修理や油圧装置の総合メンテナンスや油圧配管工事、油圧ユニットの設計製作、AI外観検査装置、AI画像処理は ... 菱和につい",
+    "url": "http://www.r-ryowa.co.jp/corporation.html",
+    "pass": 3
+   },
+   {
+    "quote": "リョウワについて 会社概要 | 株式会社RYOWA — 株式会社リョーワ（RYOWA）は、COB基板の生産を主とし、全生産量の80％以上を半導体向け基板を占めております。 世界のアッセンブリーメーカー様より高い評価をいただき、更に技術優れた製品を開発し、生産しております。",
+    "url": "https://ryowacoltd.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社菱和株式会社リョーワ ｜ 事業紹介油圧のプロ集団「油圧の事はリョーワに聞け」会社概要｜株式会社リョーワ — 菱和について 取扱製品 代表メッセージ・理念 会社概要 沿革 組織図 販売ネットワーク 採用情報 ネットストア 解説資料 プライバシーポリシー リンクについて ©2010 RYOWA CORPORATION All Rights Reserved. 個人情報保護方針 サイトマップ Copyright ryowa Inc. All Rights Reserved. Jul 14, 2025 · 株式会社リョーワの6本の柱と油圧装置技術に対するプライド 株式会社リョーワは、油圧装置に無くてはならない「6つの柱」で成り立っています。 しかし、「6つの柱」の1つ1つを取ってみれば当社より優れた会社はあると思います。 レンガの特徴と工事内容 レンガの特徴やメリット、種類、積み",
+    "url": "https://www.ryouwa.com/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "油圧のプロ集団「油圧の事はリョーワに聞け」 — Jul 14, 2025 · 株式会社リョーワの6本の柱と油圧装置技術に対するプライド 株式会社リョーワは、油圧装置に無くてはならない「6つの柱」で成り立っています。 しかし、「6つの柱」の1つ1つを取ってみれば当社より優れた会社はあると思います。",
+    "url": "https://e-ryowa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 株式会社リョーワ — 油圧機器の修理や油圧装置の総合メンテナンスや油圧配管工事、油圧ユニットの設計製作、AI外観検査装置、AI画像処理は ...",
+    "url": "https://e-ryowa.com/page1.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社リョーワ ｜ お問合せ — 電話番号 ※半角入力 FAX ※半角入力 メールアドレス ※ ※半角入力 お問合せ内容 ※",
+    "url": "https://r-ryowa-co-jp.prm-ssl.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社アイコットリョーワ — 弊社に興味を持っていただきありがとうございます。 商談やサービスのご利用については、下記フォームまたはお電話にてお気軽にお問い合わせください。 お客様窓口（土日祝を除く、10:00〜17:00） 0572-26-8118 ※掛け間違いには十分にご注意ください。",
+    "url": "https://www.ic-ryowa.com/contact_us/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - タイルメーカー直販【アイコットリョーワ】公式ネット... — お問い合わせ 当店に対するご意見ご感想、お問い合わせなど、こちらのフォームよりお気軽にお尋ねください。 ※サンプルのご請求はこちらのフォームでは受け付けておりません。",
+    "url": "https://ic-ryowa.shop-pro.jp/customer/inquiries/new",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 株式会社アイコットリョーワ",
+    "url": "https://www.ic-ryowa.com/contact_us/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "〈アイコットリョーワ Octo〉｜coo-koo Jun 7, 2025 · アイコットリョーワさん、すごいですね！ もっといろいろな人に いろいろな良いものを知ってもらって、 自分でも使ってみたいと思うものを、 これからも発信できたらと思います☺ 今日も皆様の笑顔があふれる楽しい日になりますように。",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "写真で振り返る「Ballet Muses-バレエの美神2023-」｜光藍社公式note Jan 29, 2024 · 写真：Yuki Horiguchi ボリショイ・バレエのライジングスター、アリョーナ・コワリョーワは、世界から注目を浴びるきっかけとなった作品「ジュエルズ」より”ダイヤモンド”を披露。 長身を活かした優雅な舞はダイヤモンドの輝きを越えるまばゆさ。",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "タイルデッキに最適な600角タイルの選び方とおすすめメーカー｜外構ナ... Jan 12, 2025 · おすすめメーカーと特徴 600角タイルは大判サイズで高級感があり、名古屋モザイク、LIXIL、アイコットリョーワが特に推奨されるメーカーです。 名古屋モザイク ラヴィータ：自然石風の質感とナチュラルな色合いが特徴。",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "〈アイコットリョーワ Octo〉｜coo-koo",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "この時期に一番困るのが、【服装】なんですよね。",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "最近お客様のご依頼で、リビングの雑貨を選んだり、",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "一緒に観葉植物屋さんを巡ったりしています。",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、意外と【鉢カバー】を一緒に置いているお店って少ないな",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "そして【鉢カバー】といえばこれはおしゃれ！と思った",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "一目見た時から、これいい！となりましたね～",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "意外とコンクリート調の鉢カバーを購入しようと思うと、",
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "pass": 3
+   },
+   {
+    "quote": "写真で振り返る「Ballet Muses-バレエの美神2023-」｜光藍社公式note",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "写真で振り返る「Ballet Muses-バレエの美神2023-」",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "2023年11月22日～25日まで、東京・大阪にて開催された「Ballet Muses-バレエの美神2023-」。世界各国から今をときめく新進気鋭のダンサーと完成された美を体現するダンサーが集い、この世のものとは思えぬ美しい踊りを披露してくれました。",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの記事では、「Ballet Muses-バレエの美神2023-」公演写真をいくつかご紹介します✨",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "ジョージ・バランシン振付「ジュエルズ」より”ダイヤモンド”",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "アリョーナ･コワリョーワ＆ザンダー･パリッシュ",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "ボリショイ・バレエのライジングスター、アリョーナ・コワリョーワは、世界から注目を浴びるきっかけとなった作品「ジュエルズ」より”ダイヤモンド”を披露。長身を活かした優雅な舞はダイヤモンドの輝きを越えるまばゆさ。",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "ギャレット・スミス振付「Ghost Light」",
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "pass": 3
+   },
+   {
+    "quote": "タイルデッキに最適な600角タイルの選び方とおすすめメーカー｜外構ナビ｜プロが教える庭作りの秘訣",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   },
+   {
+    "quote": "タイルデッキに最適な600角タイルの選び方とおすすめメーカー",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   },
+   {
+    "quote": "タイルデッキは庭やテラスの雰囲気を一新するアイテムとして人気で、特に600角タイルが注目されています。本記事では、その選び方やおすすめメーカー、さらにメリット・デメリットについて詳しく解説します。",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   },
+   {
+    "quote": "タイルデッキ600角メーカーのおすすめは？プロがメリット・デメリットを徹底比較",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   },
+   {
+    "quote": "600角タイルは大判サイズで高級感があり、名古屋モザイク、LIXIL、アイコットリョーワが特に推奨されるメーカーです。",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   },
+   {
+    "quote": "：自然石風の質感とナチュラルな色合いが特徴。価格は5,800円/㎡と手頃ながら高級感を演出でき、プロからも最もおすすめとされます。",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   },
+   {
+    "quote": "：モダンで直線的なデザイン。シンプルな中に洗練された印象を与えます。",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   },
+   {
+    "quote": "：個性的なカラーバリエーションと耐久性が魅力。落ち着いた雰囲気を求める方に適しています。",
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ゆらぎ”を床に取り込むアイコットリョーワの湿式タイル】 アイコット... Jul 5 【“ゆらぎ”を床に取り込むアイコットリョーワの湿式タイル】 アイコットリョーワから新しく発売される湿式タイル「/f（エフ）」は、規則性と不規則性が調和した自然界のリズム「1/fゆらぎ」が宿るシリーズです。 詳しい製品概要はリンクから",
+    "url": "https://x.com/tecture1/status/2073982238262280606",
+    "pass": 3
+   },
+   {
+    "quote": "在庫品のご紹介 #タイル #アイコットリョーワ #マディソン #300角 84... #アイコットリョーワ #マディソン #300角 84・86・87・88・D の5色在庫しています マディソン icot-home.com/products/madis… 弊社では外装床用としてオススメしています #ICOTRYOWA #原口建材店 #熊本 #玉名 #建材 #サッシ #左官材 #住宅設備機器 #金物 #エクステリア 💬 0 ...",
+    "url": "https://x.com/haraguchikenzai/status/1341527586619322368",
+    "pass": 3
+   },
+   {
+    "quote": "田中 裕弓 (@tanakahiroyumi) / X 福岡県京都郡で油圧メンテナンス会社を営んでいます。 ちなみに福岡に京都があったっけ?と思った方、京都と書いて「みやこ」と読みます。 地名って難しいですよね。 ちなみに会社の名前は「株式会社 リョーワ」。 ぜひホームページも見てくださいね。",
+    "url": "https://x.com/tanakahiroyumi",
+    "pass": 3
+   },
+   {
+    "quote": "【相模原情報】毎日発信 さくら on X: \"【閉店情報】 相模原市南区相... 【閉店情報】 相模原市南区相模台 リョーワ青果店さん ローソンの前のお買い得な八百屋さんです。 5/20閉店だそうです🥲🥗🥬🍅🥦 2:59 PM · May 9, 2026 · 2,536 Views",
+    "url": "https://x.com/sakurasagami415/status/2053127601150107968",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アイコットリョーワ/ Icotryowa - FacebookIcot Ryowa - Facebook株式会社 リョーワ - Facebook株式会社リョーワ - Facebook株式会社アイコットリョーワ/ Icotryowa added... - 株式会社アイコッ...玄関前の大壁が特徴的な個人邸。... - 株式会社アイコットリョーワ/ I... Sep 13, 2022 · る情熱を感じ、身の引き締まる思いを持ちました。 タイルのより良い未来のため頑張るぞ！ 街並みに焼き物の強さと美しさを。 #タイル#タイル職人#TAKA兄#モザイクタイルの街多治見#工場見学#アイコットリョーワ#千葉からありがとう#てすっ Feb 25, 2019 · ☞nakao@ic-ryowa.com .#tiles#showroom#exterior#interior#walltiles#flo",
+    "url": "https://www.facebook.com/icotryowatiles/",
+    "pass": 3
+   },
+   {
+    "quote": "Icot Ryowa - Facebook Feb 25, 2019 · ☞nakao@ic-ryowa.com .#tiles#showroom#exterior#interior#walltiles#floortiles#tajimi#japan#icotryowa#happynewyear#2019 #タイル#外装#内装#ショールーム#アイコットリョーワ#多治見#日本#あけましておめでとうございます @ アイコットリョーワ 大薮工場 Kurt Cheung 1 Icot Ryowa 7y · Public",
+    "url": "https://www.facebook.com/p/Icot-Ryowa-100069836280630/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 リョーワ - Facebook May 14, 2023 · 株式会社 リョーワ. 8 likes. Local business Details Page · Local business 株式会社 リョーワ updated their cover",
+    "url": "https://www.facebook.com/p/株式会社-リョーワ-100070059013882/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社リョーワ - Facebook 4/24 第1回リョーワ&かね萬合同 新入社員研修がスタート！ 今日は田中社長が「ビジョンを語ろう」をテーマにレクチャー&ワークです。 私が一番ワクワクしています。 (^^)",
+    "url": "https://www.facebook.com/pages/株式会社リョーワ/112478982256161/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.r-ryowa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.r-ryowa.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.r-ryowa.co.jp/corporation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.r-ryowa.co.jp/vulcanized_rubber.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.r-ryowa.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.r-ryowa.co.jp/pdf/zairyo_list.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.anazawa.co.jp/2026/07/20/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ryowacoltd.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ryouwa.com/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://r-ryowa-co-jp.prm-ssl.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ic-ryowa.com/contact_us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rimowa.com/jp/ja/contactus",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cookoo/n/n60962215e064",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/koransha/n/n890447ddb7ec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tecture1/status/2073982238262280606",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/haraguchikenzai/status/1341527586619322368",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tanakahiroyumi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sakurasagami415/status/2053127601150107968",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/icotryowatiles/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Icot-Ryowa-100069836280630/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社-リョーワ-100070059013882/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/株式会社リョーワ/112478982256161/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "リョーワ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.anazawa.co.jp/2026/07/20/small-lot/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "http://www.r-ryowa.co.jp/process.html",
+    "https://www.ryowacoltd.co.jp/",
+    "https://www.ryouwa.com/product/",
+    "https://www.ryowacoltd.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リョーワ 会社概要 事業内容",
+   "results": [
+    "http://www.r-ryowa.co.jp/corporation.html",
+    "https://ryowacoltd.co.jp/company/",
+    "https://www.ryouwa.com/overview/",
+    "https://e-ryowa.com/",
+    "https://e-ryowa.com/page1.html",
+    "http://www.r-ryowa.co.jp/business.html",
+    "https://www.kensetumap.com/company/74040/profile.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リョーワ お問い合わせ メール",
+   "results": [
+    "https://r-ryowa-co-jp.prm-ssl.jp/contact.html",
+    "https://www.ic-ryowa.com/contact_us/",
+    "https://www.rimowa.com/jp/ja/contactus",
+    "https://ic-ryowa.shop-pro.jp/customer/inquiries/new",
+    "https://ic-ryowa.com/pb/ask/ask_form/",
+    "https://ryowacoltd.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:note.com リョーワ",
+   "results": [
+    "https://note.com/cookoo/n/n60962215e064",
+    "https://note.com/koransha/n/n890447ddb7ec",
+    "https://note.com/",
+    "https://note.com/gaikonavi/n/n466bb73bbcd4",
+    "https://tales.note.com/",
+    "https://note.com/idol_man_center/n/n7df632a0f6f9",
+    "https://note.com/korean_idol/n/n88cde0809340"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com リョーワ",
+   "results": [
+    "https://x.com/tecture1/status/2073982238262280606",
+    "https://x.com/haraguchikenzai/status/1341527586619322368",
+    "https://x.com/tanakahiroyumi",
+    "https://x.com/sakurasagami415/status/2053127601150107968",
+    "https://x.com/VuQX4q3R3HGrfvh",
+    "https://x.com/Ninano032219/status/2057080153831080022",
+    "https://x.com/tecture1/status/2041856585157263652"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com リョーワ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com リョーワ",
+   "results": [
+    "https://www.facebook.com/icotryowatiles/",
+    "https://www.facebook.com/p/Icot-Ryowa-100069836280630/",
+    "https://www.facebook.com/p/株式会社-リョーワ-100070059013882/",
+    "https://www.facebook.com/pages/株式会社リョーワ/112478982256161/",
+    "https://www.facebook.com/icotryowatiles/photos/a.827839497551401/1058674071134608/",
+    "https://www.facebook.com/icotryowatiles/posts/玄関前の大壁が特徴的な個人邸外観のポイントとなる大壁部分にタイルを使った上品なスタイル玄関前のプライバシーを確保しつつも設けたルーバーが採光と前面の解放感を演出/1690303827971626/",
+    "https://www.facebook.com/p/株式会社-リョウワ-100085417120473/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リョーワ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "リョーワ X 投稿",
+   "results": [
+    "https://www.instagram.com/p/DR4YkviCeiM/",
+    "https://e-ryowa.com/",
+    "https://e-ryowa.com/ai/",
+    "https://www.instagram.com/p/DSKaIGZDA2C/",
+    "https://x.com/kurokawabind3rd/status/2126273836127768713",
+    "https://x.com/Valeria_Resleri/status/2125878202161918211",
+    "https://search.yahoo.co.jp/realtime/search/＃リョナ動画/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部19頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部19頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部19頁・検索9回）"
+ }
+}

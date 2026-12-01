@@ -1,0 +1,546 @@
+{
+ "name": "Alemhealth",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T09:16:00.186680+00:00",
+ "official_url": "https://www.alemhealth.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Unify your entire radiology ecosystem on one platform. AlemHealth delivers the clinical, operational, and diagnostic insights that scale your practice and drive better care.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior history indicates",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Diagnostic-quality DICOM viewer certified for clinical use worldwide, featuring MPR and 3D.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand utilization rates, referral patterns, radiologist workloads, and SLA performance in real-time. Gain the visibility you need to optimize your entire imaging operation.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud-based PACS with FDA-approved viewer, unlimited storage, and real-time collaboration.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Distribute the signed report instantly to patients and referring physicians, or print locally with your custom letterhead.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MRI Brain w/o Contrast (Stroke Protocol)",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Plug-and-play gateway that uploads images from any modality to the cloud — with built-in 4G failover and battery backup.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-volume cloud uploads",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading compression algorithms",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simple, Transparent Pricing",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "25 study uploads per month",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Web FDA-Approved DICOM Viewer",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ideal for Growing Practices and Mid-Volume Sites",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlimited Study Uploads",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One-time prior image transfer",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All Pro features, plus:",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated AlemHub Enterprise Device",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "On-premises FDA-approved DICOM Viewer",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior images and report continuous transfer",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Included free with Pro & Enterprise tiers.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop overpaying for rigid on-premise servers and unpredictable cloud egress fees. Calculate your total data footprint and see how much you can save with AlemHealth's unlimited storage.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No. We believe in 100% transparent pricing. Unlike legacy cloud providers, AlemHealth does not charge hidden data egress fees to view or download your own studies. Standard onboarding is included, though highly complex custom legacy integrations may require a bespoke implementation plan.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "If you are on the Pro or Enterprise tier, your local AlemBox or AlemHub acts as an edge gateway. Your modalities can continue sending studies to the local device without interruption. Once your connection is restored, it will automatically and securely sync everything to the cloud.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Our platform is built on modern interoperability standards. With our Pro and Enterprise tiers, we support bi-directional HL7, FHIR, and API integrations to seamlessly sync orders, patient demographics, and finalized reports with your existing systems.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We decided to build a platform that thrives where others fail. By combining edge-computing hardware with a lightning-fast, zero-footprint cloud PACS and deeply integrated workflow AI, we created a system that is as resilient in a rural clinic as it is powerful in a tier-1 research hospital.",
+    "url": "https://alemhealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The principles that drive our engineering, our operations, and our vision for the future of healthcare.",
+    "url": "https://alemhealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Uncompromising Excellence",
+    "url": "https://alemhealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Share a little about your current processes below. Our experts will review it and get back to you within one business day with how we can help.",
+    "url": "https://alemhealth.com/about",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White-label the referral portal with your clinic's logo and domain.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Everything you need for modern teleradiology — from image acquisition to AI-powered reporting and analytics.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From image acquisition to reporting — AlemBox and AlemHub connect your facility to the cloud.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. For large imaging networks and hospital groups, we offer custom multi-year agreements with volume-based pricing, dedicated account management, and priority feature development. Enterprise contracts also include custom SLAs, on-site training, and flexible billing arrangements tailored to your organization's procurement process.",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, AlemHealth connects millions of patients to a global network of top-tier radiologists, tearing down the geographic barriers to life-saving diagnostic care.",
+    "url": "https://alemhealth.com/about",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Dedicated Email Support Channel",
+    "url": "https://alemhealth.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We are a globally distributed team of engineers, doctors, and operators. If you're passionate about using technology to solve massive healthcare challenges, we want to hear from you.",
+    "url": "https://alemhealth.com/about",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://alemhealth.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://alemhealth.com/about",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://alemhealth.com/booking",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mgronline.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blox-fruits.fandom.com/wiki/Manager",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/manager",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/techsupport/comments/c3c0lb/twitter_and_phub_sites_wont_properly_load_on_my/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/nsfwasmr/comments/14onlwl/mamamoldova_yunya_removed_phub_videos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://forums.digitalpoint.com/forums/services.60/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/user/John-Lemon-Phub/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cafef.vn/nam-2021-gui-tien-tiet-kiem-ngan-hang-nao-lai-suat-cao-20210106073012244.chn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m.tinnhanhchungkhoan.vn/lai-suat-tiet-kiem-bat-tang-cuoi-nam-2021-post287981.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thitruongtaichinhtiente.vn/lai-suat-tiet-kiem-thang-1-2021-tai-mot-so-ngan-hang-32997.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vietnamnet.vn/lai-suat-ngan-hang-se-ra-sao-trong-nam-2021-709974.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/smnjc/status/2111891376254185813",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/smnjc/status/2116127882279858310",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/smnjc/status/2097261090715451853",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/smnjc/status/1494392471979274241",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stackoverflow.com/questions/387942/google-street-view-url",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/earth/thread/224737111/create-a-connection-to-google-maps?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stackoverflow.com/questions/17290256/get-google-map-link-with-latitude-longitude",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://support.google.com/mymaps/answer/3024454?hl=fr&co=GENIE.Platform=Desktop",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Alemhealth 日本 導入",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Management",
+    "https://mgronline.com/",
+    "https://blox-fruits.fandom.com/wiki/Manager",
+    "https://www.merriam-webster.com/dictionary/manager",
+    "https://www.manager.io/",
+    "https://adsmanager.facebook.com/adsmanager/",
+    "https://dictionary.cambridge.org/dictionary/english/manager",
+    "https://www.indeed.com/q-Manager-jobs.html",
+    "https://apps.microsoft.com/detail/9pm860492szd",
+    "https://www.thebalancemoney.com/what-is-a-manager-2276096"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Alemhealth 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.reddit.com/r/techsupport/comments/c3c0lb/twitter_and_phub_sites_wont_properly_load_on_my/",
+    "https://www.reddit.com/r/nsfwasmr/comments/14onlwl/mamamoldova_yunya_removed_phub_videos/",
+    "https://forums.digitalpoint.com/forums/services.60/",
+    "https://www.reddit.com/user/John-Lemon-Phub/",
+    "https://www.reddit.com/r/BaddieWithAFatty/",
+    "https://www.reddit.com/r/SummertimeSaga/",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Alemhealth Japan",
+   "results": [
+    "https://m.cafef.vn/nam-2021-gui-tien-tiet-kiem-ngan-hang-nao-lai-suat-cao-20210106073012244.chn",
+    "https://m.tinnhanhchungkhoan.vn/lai-suat-tiet-kiem-bat-tang-cuoi-nam-2021-post287981.html",
+    "https://thitruongtaichinhtiente.vn/lai-suat-tiet-kiem-thang-1-2021-tai-mot-so-ngan-hang-32997.html",
+    "https://vietnamnet.vn/lai-suat-ngan-hang-se-ra-sao-trong-nam-2021-709974.html",
+    "https://kinhtechungkhoan.vn/so-sanh-lai-suat-cac-ngan-hang-ky-han-1-nam-moi-nhat-thang-8-2021-1052422.html",
+    "https://vietnammoi.vn/so-sanh-lai-suat-ngan-hang-ky-han-1-nam-moi-nhat-thang-12-2021-2021121518323598.htm",
+    "https://thitruongtaichinhtiente.vn/lai-suat-tiet-kiem-thang-12-2021-duy-tri-mat-bang-thap-38252.html",
+    "https://openstock.vn/so-sanh-lai-suat-cac-ngan-hang-ky-han-1-nam-moi-nhat-thang-10-2021/",
+    "https://baomoi.com/lai-suat-tiet-kiem-ngan-hang-thang-4-2021-cao-nhat-o-muc-7-1-nam-c38395489.epi",
+    "https://onlinebank.com.vn/blog/top-10-ngan-hang-gui-tiet-kiem-lai-suat-tot-nhat-2021/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Alemhealth manufacturing customer case study",
+   "results": [
+    "https://x.com/smnjc/status/2111891376254185813",
+    "https://x.com/smnjc/status/2116127882279858310",
+    "https://x.com/smnjc/status/2097261090715451853",
+    "https://x.com/smnjc/status/1494392471979274241",
+    "https://x.com/smnjc/status/2096189899909034179",
+    "https://x.com/smnjc/status/2103570967041552509",
+    "https://x.com/smnjc/status/2105964830964298167",
+    "https://x.com/smnjc/status/1531298305484914689",
+    "https://x.com/smnjc/status/2118455055510601983/history",
+    "https://x.com/smnjc/status/2103152591416725587"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Alemhealth white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alemhealth founded funding employees revenue",
+   "results": [
+    "https://stackoverflow.com/questions/387942/google-street-view-url",
+    "https://support.google.com/earth/thread/224737111/create-a-connection-to-google-maps?hl=en",
+    "https://stackoverflow.com/questions/17290256/get-google-map-link-with-latitude-longitude",
+    "https://support.google.com/mymaps/answer/3024454?hl=fr&co=GENIE.Platform=Desktop",
+    "https://stackoverflow.com/questions/3212550/google-geocoding-api-request-denied",
+    "https://stackoverflow.com/questions/1771879/url-for-multiple-markers-in-google-maps",
+    "https://stackoverflow.com/questions/12615104/how-to-use-google-maps-without-api-key",
+    "https://stackoverflow.com/questions/15042283/current-location-google-maps-link-to-directions",
+    "https://stackoverflow.com/questions/1300838/how-to-convert-an-address-into-a-google-maps-link-not-map",
+    "https://stackoverflow.com/questions/2660201/what-parameters-should-i-use-in-a-google-maps-url-to-go-to-a-lat-lon"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:note.com Alemhealth",
+   "results": [
+    "https://qr.netflix.com/browse/genre/839338",
+    "https://ir.netflix.net/home/default.aspx",
+    "https://apps.microsoft.com/detail/9wzdncrfj3tj",
+    "https://about.netflix.com/new-to-watch",
+    "https://www.netflix.com/",
+    "https://www.netflix.com/us/login/browse",
+    "https://play.google.com/store/apps/details?id=com.netflix.mediaclient&hl=en-US",
+    "https://help.netflix.com/en/node/24926",
+    "https://www.netflix.com/gb",
+    "https://help.netflix.com/en/node/41049"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com Alemhealth",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Alemhealth",
+   "results": [
+    "https://developers.facebook.com/products/facebook-login/",
+    "https://www.facebook.com/help/createaccount/",
+    "https://l.facebook.com/facebook/",
+    "https://www.facebook.com/",
+    "https://apps.facebook.com/r.php/",
+    "https://secure.facebook.com/login.php/",
+    "https://apps.facebook.com/help/android-app/185285184853471/",
+    "https://upload.facebook.com/login/",
+    "https://ads.facebook.com/",
+    "https://upload.facebook.com/help/login/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com Alemhealth",
+   "results": [
+    "https://www.xnxx.com/search/pepek",
+    "https://www.xnxx.com/search/vagina+besar",
+    "https://www.xnxx.com/search/perawan",
+    "https://www.xnxx20.com/search/pepek+besar",
+    "https://www.ashleyfurniture.com/",
+    "https://www.wayfair.com/",
+    "https://www.macys.com/shop/home/furniture-mattress?id=29391",
+    "https://www.ikea.com/us/en/",
+    "https://stores.ashleyfurniture.com/",
+    "https://www.crateandbarrel.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Alemhealth note 社長",
+   "results": [
+    "https://www.loteriasyapuestas.es/es/resultados/primitiva",
+    "https://www.laprimitiva.info/",
+    "https://www.loteriasyapuestas.es/es/la-primitiva.",
+    "https://www.loteriasyapuestas.es/en/resultados/primitiva",
+    "https://www.loteriasyapuestas.es/es/resultados/primitiva/comprobar",
+    "https://www.combinacionganadora.com/primitiva/",
+    "https://lawebdelaprimitiva.com/",
+    "https://www.primitiva.org.es/",
+    "https://www.loteriasyapuestas.es/en/la-primitiva",
+    "https://www.loteriasyapuestas.es/es/la-primitiva/resultados"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Alemhealth X 投稿",
+   "results": [
+    "https://www.tripadvisor.com/Hotels-g60763-zfn7102352-New_York_City_New_York-Hotels.html",
+    "https://www.booking.com/district/us/new-york/midtown.html",
+    "https://www.hilton.com/en/hotels/nycnhhh-new-york-hilton-midtown/",
+    "https://www.cntraveler.com/gallery/best-hotels-in-midtown-manhattan",
+    "https://www.marriott.com/en-us/hotels/nycmx-the-london-a-luxury-collection-hotel-new-york-city/overview/",
+    "https://www.timeout.com/newyork/hotels/best-hotels-in-midtown-nyc",
+    "https://www.hotel57.com/",
+    "https://newyorkerhotel.com/",
+    "https://www.expedia.com/Midtown-New-York-Hotels.0-n6203489-0.Travel-Guide-Filter-Hotels",
+    "https://www.thehotelguru.com/best-hotels/united-states-of-america/new-york-midtown-and-uptown"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

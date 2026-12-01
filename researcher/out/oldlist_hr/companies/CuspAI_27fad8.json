@@ -1,0 +1,1613 @@
+{
+ "name": "CuspAI",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Software / AI｜未接触",
+ "researched_at": "2026-12-01T09:09:35.688905+00:00",
+ "official_url": "https://cusp.ai/",
+ "identified_by": "search:ddgs:google:CuspAI",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$130,000,000",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "United Kingdom",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2024",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A global ecosystem of pioneering industrial teams and laboratories with leading data and technology providers",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Vice President of Hyperscale and HPC,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re proud to be longstanding partners with CuspAI and now founding members of the AI Materials Foundry ecosystem. Our open source frontier models for materials science research will enable more teams to tackle previously intractable challenges, more precisely and more quickly than before.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Vice President, AI Research and Head of FAIR,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "By combining CuspAI’s AI capabilities with Applied Materials’ deep expertise in semiconductor process technology, we look forward to dramatically compressing the time it takes to move from concept to viable new materials and unlocking innovation that benefits our customers and the semiconductor industry.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Executive Vice President & Head of Global Strategy Office,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our collaboration with CuspAI has shown the real impact AI can have on materials discovery – screening vast molecular spaces and delivering viable candidates in a fraction of the time. As a founding member of the AI Materials Foundry, Kemira is excited to build on this momentum to accelerate innovation and develop more sustainable materials solutions for water-intensive industries.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Executive Vice President Research and Innovation,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Director, Executive Vice President, Chief Technology Officer,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Vice President & General Manager, Corporate Innovation Division,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that Physical AI and AI for Science will be key to solving society’s most pressing challenges. Advances in materials innovation are essential for breakthroughs in energy, sustainability, next-generation computing, and life sciences. We are excited to join the AI Materials Foundry and help accelerate discovery through the convergence of AI, data, compute, and scientific expertise.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Acting Director, Product R&D Division, Technology Unit,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A solid data foundation is crucial for the application of AI in materials research. We are very proud to be able to deliver exactly that with ICSD, a high-quality product in this field.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Joining the AI Materials Foundry is an exciting opportunity to be at the forefront of materials discovery through bringing together scientific expertise, talent, data, computing and AI, to deliver real-world solutions to pressing global challenges.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Senior Vice President and Chief AI and Data Analytics Officer,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Executive Vice President and Chief Technical Officer,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Senior Vice President and Chief Technology Officer,",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "novel candidate materials",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "high-fidelity properties",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "to a production-ready result",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Geoffrey Hinton",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Susumu Kitagawa",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Kristin Persson",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Distinguished Professor in Materials Science and Engineering",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "CuspAI was founded in 2024 by Dr. Chad Edwards and Prof. Max Welling to build the AI system for materials discovery. Through its AI Materials Foundry - a global network of over 45 partners, including NVIDIA and Meta - the company is accelerating breakthrough discoveries in semiconductors, energy, and climate.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "NEA（New Enterprise Associates）・Temasek（シンガポール政府系）",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": ": CuspAI以外にもMaterials Project（Berkeley）、DeepMind GNoME等の取り組みを把握する",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "iPhone 18 Pro、画面設計を刷新や2nm「A20 Pro」採用へ 注目の改良点6つ",
+    "url": "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "pass": 3
+   },
+   {
+    "quote": "MacBookが買いやすい局面に Airと一部Proは値引き、Neoは599ドルから",
+    "url": "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI is a frontier AI company pioneering the discovery of breakthrough materials to power human progress. Built by the most cited founding group in the world, the company is ushering in the on-demand materials era.",
+    "url": "https://www.nea.com/portfolio/cuspai",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI reads the newsletters and podcasts in your field and hands you the few things worth knowing. When you want to build something, it turns your goal into a plan: the tools, the costs and the steps.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "of professionals say what they need most is guidance on which skills to learn.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "LinkedIn and Censuswide, more than 20,000 professionals in 11 countries",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Watch the cursor go through each one, or press a step to jump to it. Every frame is a screenshot of the app.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Each step from start to finish, with a free tool on the left and a paid one on the right. Every tool shows its real price.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Real prices and free-plan limits on every tool",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "A playbook you can print",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Save the plan as an A4 PDF: the tools you picked, the steps in order, and the exact links and commands. Included on Starter and Pro.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2025, 77% of the demand for AI upskilling in India came from industries outside technology.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Wants a way to find leads that the whole team will use.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Wants to learn AI video without leaving the current job.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Prices are in US dollars. Paid plans open when the app launches.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Common goals, like building a website or starting a newsletter, have a plan built in, so it opens straight away. On Pro, the plan is written for your exact goal by Claude, an AI model made by Anthropic.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI uses proprietary AI models to revolutionize materials discovery, with potential to reduce time and cost significantly",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "Vice President and Head of New Business Strategy Group of Hyundai Motor Group",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "This strategic alliance represents Hyundai Motor Group’s commitment to leveraging breakthrough technologies to accelerate materials innovation and maintain its leadership in the rapidly evolving mobility landscape.",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "Global PR Strategy & Planning · Hyundai Motor Company",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "More information about Hyundai Motor and its products can be found at:",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "Hyundai Motor and Kia Present Smart Manufacturing Technologies and SDF Vision at E-FOREST TECH DAY 2026",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "Hyundai Motor Group Presents Future Mobility Vision, Electrification and Hydrogen Technologies at Aachen Colloquium 2026",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI raised $450M at a $2.6B valuation to invent materials on demand. Its first proof point is PFAS: 20 AI-designed candidates to strip forever chemicals from drinking water, delivered in six months. The open question for investors: does a designed molecule survive contact with real water?",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Its first proof point: generative AI designed 20 candidate materials to strip PFAS \"forever chemicals\" from drinking water, in six months",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "The pitch fits in one line. Specify the properties you need, and the machine returns chemical compositions that can actually be built, with a synthesis route and a lab that can make them.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Co-founder Max Welling, a University of Amsterdam professor who co-invented the variational autoencoder that underpins modern generative design, puts the ambition plainly. \"My dream is that we'll be able to stand in the world and point at certain devices or equipment and say 'that is powered by our materials.'\"",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI's platform, MIRA, inverts the workflow. A partner types in the property target: conductivity, thermal tolerance, water stability. The model generates candidate molecules, then routes the winners to a lab that can synthesize them. The company says the loop runs ten times faster than conventional R&D.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "The customer list reads like a semiconductor industry roll call: ASML, Meta, Samsung, Hyundai. In July CuspAI also announced the AI Materials Foundry, a coalition of more than 45 companies and labs. NVIDIA, Meta, Henkel, Applied Materials, Tokyo Electron and Lam Research are in. Data, compute and lab capacity pool under one roof.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "If we don't make progress fast, the next 50 years of industrial progress will be constrained by a single challenge: the world needs materials that don't yet exist.— Chad Edwards, co-founder and CEO, CuspAI",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": ". The PFAS work takes the same approach at a harder target: chemistry that breaks the molecule down instead of containing it.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemira challenged us with finding new solutions to one of the most pressing environmental problems of our time, and in six months our partnership delivered.— Chad Edwards, co-founder and CEO, CuspAI",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemira's CEO Antti Salminen calls it \"a credible path toward a next-generation PFAS remediation product.\" Read that word carefully.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "A global ecosystem of pioneering industrial teams and laboratories with leading data and technology providers",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "As AI transforms the physical world, new materials will open up new frontiers across semiconductors, energy and advanced manufacturing. The AI Materials Foundry brings NVIDIA accelerated computing infrastructure together with world-class chemistry and materials expertise to help power the next generation of materials discovery.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Fujifilm is pleased to join the AI Materials Foundry initiative as a founding member. We believe that advanced AI technologies developed by CuspAI can further accelerate the development of next-generation materials and help address complex industrial challenges. We look forward to contributing to the shaping of a new model for innovation in materials R&D.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The pace of innovation in advanced electronics is closely tied to how quickly new materials can be discovered, developed, and commercialized. We are pleased to join the AI Materials Foundry and collaborate with leaders across materials science, semiconductor manufacturing, and AI to accelerate innovation and help enable the breakthroughs that will shape the future of electronics.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "3M has a long history of turning material science into real-world solutions. As a founding member of the AI Materials Foundry, we aim to accelerate how new materials are discovered and scaled - bringing together AI, data, advanced manufacturing, and global expertise to unlock the next wave of innovation.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Hyundai Motor and Kia Present Smart Manufacturing Technologies and SDF Vision at E-FOREST TECH DAY 2026",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "If we don't make progress fast, the next 50 years of industrial progress will be constrained by a single challenge: the world needs materials that don't yet exist.— Chad Edwards, co-founder and CEO, CuspAI",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "These 20 candidates are still designs. None has yet spent a year inside a municipal water plant.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "This is where the caution begins. A structure that works in simulation is not a product. AI-designed chemistry has a short history and familiar failure modes: molecules the model loves but synthesis cannot make, stability that evaporates outside the test tube, cost curves that never reach the plant.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "And there are non-AI routes to the same problem. Claros Technologies raised $55 million in July to scale ultraviolet PFAS destruction in industrial facilities, no generative model involved. SBIR-funded teams are engineering dehalogenase enzymes to break carbon-fluorine bonds directly, and an iGEM team of high schoolers ran their own LLM-designed PFAS-degrading enzyme to a bioRxiv preprint in 2024.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "The money is flowing because the regulatory clock is loud. Minnesota is spending hundreds of millions on groundwater cleanup. Manufacturers face mounting liability. Whoever ships a PFAS solution that is selective, stable and cheap will own a market regulators have just created.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "The next 18 months separate the thesis from the product. Can MIRA compress research cycles from years to months across 45 partners at once? Or does AI materials discovery repeat the oldest pattern in technology: the gap between what the model promises and what the plant proves?",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "世界中のCompute、Data、Lab、Industrial ExpertiseをOrchestrateするNetwork型のMaterials AIを作ろうとしている",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "世界中のCompute、Data、Lab、Industrial ExpertiseをOrchestrateするNetwork型のMaterials AIを作ろうとしている",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "世界中のCompute、Data、Lab、Industrial ExpertiseをOrchestrateするNetwork型のMaterials AIを作ろうとしている",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Headquartered in Cambridge, UK, the company operates globally across London, Amsterdam, Berlin, Tokyo, Singapore, and the United States. Its advisory board includes Nobel Laureate, Geoffrey Hinton; former President and CTO of ASML, Martin van den Brink; and AMD Board Member & Chairman of Lam Research, Abhi Talwalkar.",
+    "url": "https://cusp.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "CuspAI 1億ドル調達｜分子AI検索エンジンの衝撃 ｜ 株式会社Uravation",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業・化学企業にとって、R&D費用削減と開発速度向上の新たな選択肢になりうる",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、CuspAIの技術と可能性、そして日本の製造業・化学企業への影響を解説します",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業への影響 — 製造業・化学業界が動くべき理由",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "今、日本企業が検討すべきアクション",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAIに日本企業は関わっていますか？",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月に始まった「AI Materials Foundry」には日本企業も加わっています",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI公式サイトには、富士フイルム、三井化学、レゾナック、東京エレクトロン、キオクシア、ソフトバンクのコメントが創設パートナーの声として掲載されています（2026年9月30日時点）",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "先行する欧米・韓国企業がCuspAIのようなツールを武器に開発速度を上げる中、日本企業が従来の「職人技・経験則ベースの研究」だけで戦い続けることは難しくなります",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "はい、CuspAIが2026年7月に立ち上げた「AI Materials Foundry」に日本企業が参加しています",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Uravation 代表取締役CEO／生成AIエバンジェリスト",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "〒113-0033 東京都文京区本郷6丁目25番14号",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "新材料をAIで探索するCuspAI、4億5,000万ドル調達 東京エレクトロンなど45社超と材料開発網構築",
+    "url": "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "pass": 3
+   },
+   {
+    "quote": "創設メンバーにはNVIDIA、Meta、Samsung、Hyundai Motor Group、Applied Materials、東京エレクトロンなどが含まれる",
+    "url": "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "pass": 3
+   },
+   {
+    "quote": "日本からも東京エレクトロン、富士フイルム、キオクシア、レゾナックなどが参加しており、AIによる材料探索を半導体や化学製品の開発へつなげる体制を構築する",
+    "url": "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "pass": 3
+   },
+   {
+    "quote": "なかでも日本では、東京エレクトロンや富士フイルムなどが創設メンバーに加わっており、半導体製造装置や電子材料、化学分野での応用が期待される",
+    "url": "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンスドテクノロジーX株式会社 代表取締役",
+    "url": "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "pass": 3
+   },
+   {
+    "quote": "LG CNS、AI新素材連合に参画 CuspAI基盤の日本国内導入・運用支援",
+    "url": "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内では、同プラットフォームの導入・運用を担い、半導体や化学、エネルギー分野の企業によるAXを支援する",
+    "url": "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "pass": 3
+   },
+   {
+    "quote": "LG CNSは今後、CuspAIプラットフォームの日本国内導入と運用を担う",
+    "url": "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "pass": 3
+   },
+   {
+    "quote": "The customer list reads like a semiconductor industry roll call: ASML, Meta, Samsung, Hyundai. In July CuspAI also announced the AI Materials Foundry, a coalition of more than 45 companies and labs. NVIDIA, Meta, Henkel, Applied Materials, Tokyo Electron and Lam Research are in. Data, compute and lab capacity pool under one roof.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "FoundryにはNVIDIA、Meta、Applied Materials、Tokyo Electron、Lam Research、Samsung、Hyundai、Mitsui Chemicals、Resonac、Shimadzu、SoftBankなど45を超える企業・研究機関が参加する",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第14章 日本企業の参加",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第36章 日本企業にとってCuspAIは脅威ではなく「外部研究OS」になり得る",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAIの人員は、ケンブリッジ、アムステルダム、ベルリン、東京、米国に分散し、2026年にはシンガポールに新しい拠点を設けた",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "東京に人員を置いていることは、日本の材料・半導体産業を重要な相手とみていることを示す",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI Materials Foundryの参加企業には日本企業が目立つ",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン、三井化学、レゾナック、島津製作所、ソフトバンクなどが名を連ね、キオクシアの関係者のコメントも掲載されている",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本は材料、計測、半導体製造装置に強い",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAIから見れば、日本は単なる市場ではなく、実験による検証と産業のデータを供給する重要な地域になる",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業にとって大切なのは、CuspAIを海外のAIベンダーとして見るのではなく、自社の失敗データ、工程の条件、量産の知見のどこまでを連合に渡し、どの知的財産を社内に残すかを先に決めることである",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Foundryの参加企業には、Lam Research、Applied Materials、東京エレクトロン、島津製作所といった半導体製造装置と分析機器の企業が並ぶ",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本は半導体材料、フォトレジスト、電子材料薬品、セラミックス、炭素材料、測定ment 装置で世界的に強い",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "むしろ日本企業が弱い部分、つまり複数事業部を横断したデータ統合、大規模なGenerative 探索、世界の実験室との高速な検証、ソフトウェアとしての研究の作業の流れを外部から補う道具になり得る",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業は「共有して探索を速くするデータ」と「自社だけに残す工程データ」を最初から分ける必要がある",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン、三井化学、富士フイルム、レゾナック、島津製作所など日本勢がFoundryへ参加する意味は、AI導入そのものよりも、材料R&Dの分業構造をどう作り替えるかにある",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "FoundryにはNVIDIA、Meta、Applied Materials、Tokyo Electron、Lam Research、Samsung、Hyundai、Mitsui Chemicals、Resonac、Shimadzu、SoftBankなど45を超える企業・研究機関が参加する",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "第14章 日本企業の参加",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "第36章 日本企業にとってCuspAIは脅威ではなく「外部研究OS」になり得る",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAIの人員は、ケンブリッジ、アムステルダム、ベルリン、東京、米国に分散し、2026年にはシンガポールに新しい拠点を設けた",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "東京に人員を置いていることは、日本の材料・半導体産業を重要な相手とみていることを示す",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "AI Materials Foundryの参加企業には日本企業が目立つ",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン、三井化学、レゾナック、島津製作所、ソフトバンクなどが名を連ね、キオクシアの関係者のコメントも掲載されている",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "日本は材料、計測、半導体製造装置に強い",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAIから見れば、日本は単なる市場ではなく、実験による検証と産業のデータを供給する重要な地域になる",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業にとって大切なのは、CuspAIを海外のAIベンダーとして見るのではなく、自社の失敗データ、工程の条件、量産の知見のどこまでを連合に渡し、どの知的財産を社内に残すかを先に決めることである",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "Foundryの参加企業には、Lam Research、Applied Materials、東京エレクトロン、島津製作所といった半導体製造装置と分析機器の企業が並ぶ",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "日本は半導体材料、フォトレジスト、電子材料薬品、セラミックス、炭素材料、測定ment 装置で世界的に強い",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "むしろ日本企業が弱い部分、つまり複数事業部を横断したデータ統合、大規模なGenerative 探索、世界の実験室との高速な検証、ソフトウェアとしての研究の作業の流れを外部から補う道具になり得る",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業は「共有して探索を速くするデータ」と「自社だけに残す工程データ」を最初から分ける必要がある",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン、三井化学、富士フイルム、レゾナック、島津製作所など日本勢がFoundryへ参加する意味は、AI導入そのものよりも、材料R&Dの分業構造をどう作り替えるかにある",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "FoundryにはNVIDIA、Meta、Applied Materials、Tokyo Electron、Lam Research、Samsung、Hyundai、Mitsui Chemicals、Resonac、Shimadzu、SoftBankなど45を超える企業・研究機関が参加する",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "第14章 日本企業の参加",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "第36章 日本企業にとってCuspAIは脅威ではなく「外部研究OS」になり得る",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAIの人員は、ケンブリッジ、アムステルダム、ベルリン、東京、米国に分散し、2026年にはシンガポールに新しい拠点を設けた",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "東京に人員を置いていることは、日本の材料・半導体産業を重要な相手とみていることを示す",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "AI Materials Foundryの参加企業には日本企業が目立つ",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン、三井化学、レゾナック、島津製作所、ソフトバンクなどが名を連ね、キオクシアの関係者のコメントも掲載されている",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "日本は材料、計測、半導体製造装置に強い",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CuspAI 1億ドル調達｜分子AI検索エンジンの衝撃 ｜ 株式会社Uravation — Apr 11, 2026 · CuspAIが2025年9月にSeries Aで1億ドルを調達。AIで新素材・新分子を最大10倍速で探すプラットフォームの仕組みと、2026年7月のSeries B（4.5億ドル）までを解説。",
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "新材料をAIで探索するCuspAI、4億5,000万ドル調達 東京エレクトロンな... — Jul 27, 2026 · AIで新材料を探索する英CuspAIがシリーズBで4億5,000万ドルを調達。東京エレクトロンや富士フイルムなど45社超とAI Materials Foundryを立ち上げ、半導体・電池・環境材料の開発を加速する。",
+    "url": "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "pass": 3
+   },
+   {
+    "quote": "LG CNS、AI新素材連合に参画 CuspAI基盤の日本国内導入・運用支援 — Jul 27, 2026 · LG CNSは、英CuspAIが主導する新素材開発連合「AI Materials Foundry」に創設メンバーとして参加する。日本国内では半導体や化学、エネルギー企業向けにプラットフォームの導入・運用を支援する。",
+    "url": "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI | AI-powered materials discovery — CuspAI’s mission is to unlock breakthrough materials needed for human progress, across semiconductors, energy and climate. Our AI powers the AI Materials Foundry, a global network of pioneering industry, lab and data partners.",
+    "url": "https://cusp.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "新素材発見AIプラットフォームを展開するCuspAIが1億ドル超えを調達 ... — Oct 24, 2025 · CuspAIはAIによるマテリアルズディスカバリー（新素材発見）を推進する英国発スタートアップ。ユーザーが求める特性を入力すると、AIが合成可能な素材候補を生成・評価し、発見速度を最大10倍に向上させる。自動車、半導体、エネルギー、気候テッ",
+    "url": "https://www.atx-research.co.jp/contents/CuspAI-securing-our-100m-series-a-to-revolutionise-materials-discovery-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI - nea.com — CuspAI is a frontier AI company pioneering the discovery of breakthrough materials to power human progress. Built by the most cited founding group in the world, the company is ushering in the on-demand materials era.",
+    "url": "https://www.nea.com/portfolio/cuspai",
+    "pass": 3
+   },
+   {
+    "quote": "Tsuguo Morisato - General Manager, Solution Engineering ...CuspAI - LinkedInCuspAI (@cusp_ai) / X — General Manager, Solution Engineering, Japan · 職歴: CuspAI · 学歴: Tohoku University · 場所: 東京 · LinkedInのつながり500人以上。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTsuguo Morisatoさんのプロフィールを閲覧しましょう。 CuspAI | 32,300 followers on LinkedIn. Pioneering breakthrough materials to accelerate human progress. | While na",
+    "url": "https://jp.linkedin.com/in/tsuguo-morisato-238071a",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI | AI-powered materials discovery — CuspAI was founded in 2024 by Dr. Chad Edwards and Prof. Max Welling to build the AI system for materials discovery. Through its AI Materials Foundry - a global network of over 45 partners, including NVIDIA and Meta - the company is accelerating breakthrough discoveries in semiconductors, energy, and climate.",
+    "url": "https://cusp.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI: know what's moving, build what's next — CuspAI gives you a two-minute daily brief on the fields you follow, and turns what you want to build into a plan with the tools, the costs and the steps. Coming soon to iPhone and Android.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Hyundai Motor Group and CuspAI Partner to Accelerate Material ... — Nov 6, 2025 · Hyundai Motor Group announced a strategic partnership with CuspAI to accelerate the development of innovative materials through AI technology.",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "Inside CuspAI: the startup betting generative AI can design ... — Sep 3, 2026 · The forever-chemical case Kemira, a Finnish water-treatment company with €2.8 billion in annual revenue, gave CuspAI its clearest test. In May the two announced the first commercial partnership to apply generative AI end-to-end to PFAS remediation material design.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI raises $450m for AI materials testing network | Magica — Jul 20, 2026 · CuspAI has raised a $450 million Series B at a $2.6 billion valuation and launched a materials-discovery partner network. Its evidence of industrial progress is a PFAS project that has selected candidates for further testing, leaving synthesis, performance and deployment as the central proof points.",
+    "url": "https://magica.com/news/cuspai-450m-series-b-materials-foundry",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI Revenue, Funding & Valuation - prospeo.io — CuspAI has revenue of $3,593,310, estimated valuation of $11,500,000, $130,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI – Company Insights & Financial Strength – 2026 — The company competes with 5 similar businesses in its market segment. After securing Series B funding, CuspAI grew headcount by 10%. CuspAI is a Artificial Intelligence (AI) company headquartered in Cambridge. The company raised $660M over 3 separate funding rounds. The 77-person team generates $97.3K per employee in revenue. CuspAI is a rela",
+    "url": "https://compworth.com/company/cusp-ai",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI - 2026 Company Profile, Team, Funding & Competitors ...CuspAI 2026 Company Profile: Valuation, Funding & Investors ...CuspAI – Performance Metrics & Competitor Intelligence – 2026CuspAI Information - RocketReachCuspAI - Products, Competitors, Financials, Employees ... — Oct 23, 2026 · CuspAI is a series B company based in Cambridge (United Kingdom), founded in 2024 by Max Welling. It operat",
+    "url": "https://tracxn.com/d/companies/cuspai/__fFAMavfS1JAwd4MqcKa5TqADuEhqE75siMmCW9Yzuc4",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI 2026 Company Profile: Valuation, Funding & Investors ...CuspAI – Performance Metrics & Competitor Intelligence – 2026CuspAI Information - RocketReachCuspAI - Products, Competitors, Financials, Employees ... — Information on valuation, funding, cap tables, investors, and executives for CuspAI. Use the PitchBook Platform to explore the full profile. Discover CuspAI's estimated revenue, valuat",
+    "url": "https://pitchbook.com/profiles/company/606299-50",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI – Performance Metrics & Competitor Intelligence – 2026 — Discover CuspAI's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/cuspai",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "of employees in India use generative AI at work every week, the highest rate measured anywhere. Only 36% of employees worldwide feel adequately trained for it.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "people who subscribe to news newsletters don't read most of what arrives.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "That question now carries a $2.6 billion valuation. CuspAI, a Cambridge-based startup founded in 2024, closed a $450 million Series B in July with Kleiner Perkins and NEA leading and Jeff Bezos's Bezos Expeditions participating. Co-founder Chad Edwards, a chemist who helped grow Quantinuum, was named to this year's TIME100 AI list.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemira, a Finnish water-treatment company with €2.8 billion in annual revenue, gave CuspAI its clearest test. In May the two announced the first commercial partnership to apply generative AI end-to-end to PFAS remediation material design.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Edwards and Welling reportedly turned down a billion-dollar acquisition offer months into the company's life. \"We know that we're building a generational company,\" Edwards told Northzone. \"To let that go into somebody else's hands or in a different direction would have felt very premature.\"",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Founder profile covering the founding story, the declined acquisition offer, and the Hyundai, Meta and Kemira partnerships.",
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At CuspAI",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of CuspAI?",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does CuspAI have?",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "One email, on the day it opens. Free to try, and you don't need a tech background.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "We are finishing the app now. Join the waitlist and we will email you once, on the day it opens.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Does CuspAI read my email?",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Leave your name and email. We will write to you once, when CuspAI is ready to download.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "One email from us, and that is all. You can ask us to delete your details at any time.",
+    "url": "https://www.cuspai.io/",
+    "pass": 3
+   },
+   {
+    "quote": "We do not collect email addresses.",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Part 9 | CuspAI—20 Companies to Truly Watch in AI for Science Sep 16, 2026 · CuspAI has placed itself in a cycle of solving the demand for semiconductors created by AI through AI-driven material development. It is a transformation from a climate technology company to a company that solves the physical constraints of AI data centers.",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第9回｜CuspAI――AI for Scienceで本当に追うべき20社 Sep 17, 2026 · 4.5億ドルSeries B、評価額26億ドル！AI Materials Foundryで半導体・エネルギー材料を再設計する 半導体の性能競争は、トランジスタだけでは決まらない。Interconnect、Dielectric、Photoresist、Packaging、Thermal Material、Battery、Display。AI時代の計算能力を制約するものの多くは材料である。CuspAIが狙うのは、その ...",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "AIが物理世界を書き換える。素材検索エンジン CuspAI Jul 23, 2026 · AIが発見・開発した素材が商用化された際、その売上の一部（ロイヤリティ）を受け取る これは、顧客にとっては初期の開発リスクを抑えられ、CuspAIにとっては将来の「大ヒット素材」から莫大なリターン（アップサイド）を得られるWin-Winの仕組みです 。",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "제9회｜CuspAI――AI for Science에서 반드시 주목해야 할 20개 기업 제1장 CuspAI의 현재 위치 CuspAI는 원하는 성질을 지정하면 이를 충족하는 새로운 소재 후보를 AI가 설계하는 회사이다. 2024년 창업 후 2년 만에 기업 가치 26억 달러에 도달했으며, AI 소재 분야에서 매우 빠른 속도로 대규모 자본을 모은 기업 중 하나이다.",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "第9回｜CuspAI――AI for Scienceで本当に追うべき20社｜香川友志",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第9回｜CuspAI――AI for Scienceで本当に追うべき20社",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4.5億ドルSeries B、評価額26億ドル！AI Materials Foundryで半導体・エネルギー材料を再設計する",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の性能競争は、トランジスタだけでは決まらない。Interconnect、Dielectric、Photoresist、Packaging、Thermal Material、Battery、Display。AI時代の計算能力を制約するものの多くは材料である。CuspAIが狙うのは、その材料探索を「欲しい物性から逆算して生成する」Inverse Designへ変えることだ。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月、CuspAIは4.5億ドルのSeries Bを26億ドル評価で調達し、同時にAI Materials Foundryを立ち上げた。FoundryにはNVIDIA、Meta、Applied Materials、Tokyo Electron、Lam Research、Samsung、Hyundai、Mitsui Chemicals、Resonac、Shimadzu、SoftBankなど45を超える企業・研究機関が参加する。MIRAを中心に、生成、Simulation、Synthesis Planning、Experimental Validationまでを一つのNetworkで回そうとしている。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ここで重要なのは、CuspAIが巨大な自社Lab一社で勝とうとしていないことだ。世界中のCompute、Data、Lab、Industrial ExpertiseをOrchestrateするNetwork型のMaterials AIを作ろうとしている。資本とPartner数は既に巨大だが、商用量産まで到達した材料の公開実績はまだ限られる。本稿では、26億ドル評価の期待とPhysical Validationの現実を分けて読み解く。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第3章 Max Wellingという研究者",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第6章 逆設計（Inverse Design）という考え方",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第9回｜CuspAI――AI for Scienceで本当に追うべき20社｜香川友志",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "第9回｜CuspAI――AI for Scienceで本当に追うべき20社",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "4.5億ドルSeries B、評価額26億ドル！AI Materials Foundryで半導体・エネルギー材料を再設計する",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の性能競争は、トランジスタだけでは決まらない。Interconnect、Dielectric、Photoresist、Packaging、Thermal Material、Battery、Display。AI時代の計算能力を制約するものの多くは材料である。CuspAIが狙うのは、その材料探索を「欲しい物性から逆算して生成する」Inverse Designへ変えることだ。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月、CuspAIは4.5億ドルのSeries Bを26億ドル評価で調達し、同時にAI Materials Foundryを立ち上げた。FoundryにはNVIDIA、Meta、Applied Materials、Tokyo Electron、Lam Research、Samsung、Hyundai、Mitsui Chemicals、Resonac、Shimadzu、SoftBankなど45を超える企業・研究機関が参加する。MIRAを中心に、生成、Simulation、Synthesis Planning、Experimental Validationまでを一つのNetworkで回そうとしている。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "ここで重要なのは、CuspAIが巨大な自社Lab一社で勝とうとしていないことだ。世界中のCompute、Data、Lab、Industrial ExpertiseをOrchestrateするNetwork型のMaterials AIを作ろうとしている。資本とPartner数は既に巨大だが、商用量産まで到達した材料の公開実績はまだ限られる。本稿では、26億ドル評価の期待とPhysical Validationの現実を分けて読み解く。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "第3章 Max Wellingという研究者",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "第6章 逆設計（Inverse Design）という考え方",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "pass": 3
+   },
+   {
+    "quote": "AIが物理世界を書き換える。素材検索エンジン CuspAI｜tyo",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "AIが物理世界を書き換える。素材検索エンジン CuspAI",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "China China China, Substack & Pangram Fight Slop, Is It Bleak to Lock In, Search Fund Fairy Tale",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": ", co-founder and CEO of",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.crunchbase.com/person/chad-edwards-e839",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "最近、「AIの進化」というと、流暢に会話するチャットボットや、美しい画像を生成するツールばかりを思い浮かべていませんか？",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "しかし今、私たちの目に見えない「物理世界」の裏側で、途方もない革命が静かに、そして猛烈なスピードで進行しています。 それが「素材の検索エンジン」という全く新しいアプローチです 。",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "が、ジェフ・ベゾス関連のファンド（Bezos Expeditions）やクライナー・パーキンスなどから4億5,000万ドルの資金調達を行い、26億ドルの評価額をつけました 。 彼らが熱狂的に支持されている理由は、AIを使って「人類の文明のボトルネック」を物理レベルで突破しようとしているからです 。",
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "pass": 3
+   },
+   {
+    "quote": "第9回｜CuspAI――AI for Scienceで本当に追うべき20社｜香川友志",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "第9回｜CuspAI――AI for Scienceで本当に追うべき20社",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "4.5億ドルSeries B、評価額26億ドル！AI Materials Foundryで半導体・エネルギー材料を再設計する",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の性能競争は、トランジスタだけでは決まらない。Interconnect、Dielectric、Photoresist、Packaging、Thermal Material、Battery、Display。AI時代の計算能力を制約するものの多くは材料である。CuspAIが狙うのは、その材料探索を「欲しい物性から逆算して生成する」Inverse Designへ変えることだ。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月、CuspAIは4.5億ドルのSeries Bを26億ドル評価で調達し、同時にAI Materials Foundryを立ち上げた。FoundryにはNVIDIA、Meta、Applied Materials、Tokyo Electron、Lam Research、Samsung、Hyundai、Mitsui Chemicals、Resonac、Shimadzu、SoftBankなど45を超える企業・研究機関が参加する。MIRAを中心に、生成、Simulation、Synthesis Planning、Experimental Validationまでを一つのNetworkで回そうとしている。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "ここで重要なのは、CuspAIが巨大な自社Lab一社で勝とうとしていないことだ。世界中のCompute、Data、Lab、Industrial ExpertiseをOrchestrateするNetwork型のMaterials AIを作ろうとしている。資本とPartner数は既に巨大だが、商用量産まで到達した材料の公開実績はまだ限られる。本稿では、26億ドル評価の期待とPhysical Validationの現実を分けて読み解く。",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "第3章 Max Wellingという研究者",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "第6章 逆設計（Inverse Design）という考え方",
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CuspAI (@cusp_ai) / X CuspAI co-founder & CEO Chad Edwards has been named on this year’s TIME100 AI list. Discovering materials to power clean energy & next-gen compute takes bold leadership, congrats @ac_edwards_1!",
+    "url": "https://x.com/cusp_ai",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI Raises $450M at $2.6B Valuation for AI Materials ... Founded in 2024 by CEO Chad Edwards and CTO Max Welling, Cambridge-based CuspAI uses generative AI to design novel materials, easing reliance on rare minerals like ruthenium in semiconductors. The $450 million Series B, co-led by Kleiner Perkins and NEA with backers including Jeff Bezos and Nvidia, pushes total funding over $650 million a",
+    "url": "https://x.com/i/trending/2079128031294054683",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI on X: \"Welcome Simon Bouton, our new COO! Simon will ... CuspAI on X: \"Welcome Simon Bouton, our new COO! 🚀 Simon will lead operations as we take AI-designed materials from discovery to real-world use. He joins from @GoogleDeepMind. \"I've seen first-hand how AI can transform a field of science. AlphaFold changed what biologists thought was possible, and I believe materials are next.\" – Simo",
+    "url": "https://x.com/cusp_ai/status/2127425222198362417",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing CuspAI’s AI Materials Foundry. We’re launching a ... CuspAI (@cusp_ai). 21 likes 4 replies. Introducing CuspAI’s AI Materials Foundry. We’re launching a global network to fundamentally accelerate how we discover and design the physical building blocks of our world.",
+    "url": "https://x.com/cusp_ai/status/2079087597872087068",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing CuspAI’s AI Materials Foundry. We’re launching a ... Jul 20, 2026 · CuspAI (@cusp_ai). 21 likes 4 replies. Introducing CuspAI’s AI Materials Foundry. We’re launching a global network to fundamentally accelerate how we discover and design the physical building blocks of our world.",
+    "url": "https://x.com/cusp_ai/status/2079087597872087068",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CuspAI - LinkedIn CuspAI | 32,300 followers on LinkedIn. Pioneering breakthrough materials to accelerate human progress. | While nature took billions of years to perfect molecules, we are harnessing AI to unlock ...",
+    "url": "https://www.linkedin.com/company/cusp-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "CuspAI: Jobs | LinkedIn CuspAI | 30,452 followers on LinkedIn. Pioneering breakthrough materials to accelerate human progress. | While nature took billions of years to perfect molecules, we are harnessing AI to unlock ...",
+    "url": "https://www.linkedin.com/company/cusp-ai/jobs/",
+    "pass": 3
+   },
+   {
+    "quote": "Max Welling - CuspAI | LinkedIn⚛️ James Girling - CuspAI - LinkedInProduct Marketing Lead at CuspAI — London, England, United ...Jingxi Yew - CuspAI | LinkedInMarkus Hoffmann – CuspAI | LinkedIn I am currently a full professor and research chair in machine learning at the University… · Ervaring: CuspAI · Locatie: Amsterdam · 500+ connecties op LinkedIn. Bekijk het profiel van Max Welling op Linked",
+    "url": "https://nl.linkedin.com/in/max-welling-4a783910",
+    "pass": 3
+   },
+   {
+    "quote": "⚛️ James Girling - CuspAI - LinkedInProduct Marketing Lead at CuspAI — London, England, United ...Jingxi Yew - CuspAI | LinkedInMarkus Hoffmann – CuspAI | LinkedIn Hi, I'm James 👋 I help seed, PE &amp; VC-funded startups build operational foundations… · Experience: CuspAI · Location: Woodbridge · 500+ connections on LinkedIn. View ⚛️ 🤖 James Girling’s profile on LinkedIn, a professional community ",
+    "url": "https://uk.linkedin.com/in/jamesgirling",
+    "pass": 3
+   },
+   {
+    "quote": "Tsuguo Morisato - General Manager, Solution Engineering ...CuspAI | AI-powered materials discoveryCuspAI Org Chart + Executive Team - The Official BoardCuspAI Management Team | Org Chart - RocketReach General Manager, Solution Engineering, Japan · 職歴: CuspAI · 学歴: Tohoku University · 場所: 東京 · LinkedInのつながり500人以上。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTsuguo Morisatoさんのプロフィールを閲覧しましょう。 CuspAI’s mis",
+    "url": "https://jp.linkedin.com/in/tsuguo-morisato-238071a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CuspAI Launches AI... - Mogultech International Ltd. | Facebook Jul 22, 2026 · CuspAI Launches AI Materials Foundry with NVIDIA, Meta, and Samsung UK-based materials discovery startup CuspAI has unveiled its AI Materials Foundry initiative, aiming to accelerate the discovery...",
+    "url": "https://www.facebook.com/mogultech.ltd/posts/cuspai-launches-ai-materials-foundry-with-nvidia-meta-and-samsunguk-based-materi/1024153390514314/",
+    "pass": 3
+   },
+   {
+    "quote": "Synbiobeta - CuspAI has unveiled the AI Materials Foundry ... Jul 26, 2026 · CuspAI has unveiled the AI Materials Foundry, a global consortium featuring over 45 founding members including NVIDIA, Meta, and Samsung, aimed at accelerating material innovation in semiconductors,...",
+    "url": "https://www.facebook.com/SynBioBeta/posts/cuspai-has-unveiled-the-ai-materials-foundry-a-global-consortium-featuring-over-/1664553225672942/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cusp.ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/OpenAI",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://patentscope.wipo.int/search/ja/search.jsf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/contact-us/companyinfo",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cosplay",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nea.com/portfolio/cuspai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cuspai.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexi.fund/cuspai-generative-materials-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nebius.com/nebius-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/cuspai-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/cusp-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cuspai/__fFAMavfS1JAwd4MqcKa5TqADuEhqE75siMmCW9Yzuc4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/606299-50",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cusp_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/trending/2079128031294054683",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cusp_ai/status/2127425222198362417",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cusp_ai/status/2079087597872087068",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cusp-ai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cusp-ai/jobs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/max-welling-4a783910",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/jamesgirling",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mogultech.ltd/posts/cuspai-launches-ai-materials-foundry-with-nvidia-meta-and-samsunguk-based-materi/1024153390514314/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SynBioBeta/posts/cuspai-has-unveiled-the-ai-materials-foundry-a-global-consortium-featuring-over-/1664553225672942/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/tsuguo-morisato-238071a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cusp_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cusp_ai/status/2079087597872087068",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CuspAI",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Curtain_call_(Kis-My-Ft2の曲)",
+    "https://cusp.ai/",
+    "https://www.cuspai.io/",
+    "https://github.com/Cusp-AI/",
+    "https://www.linkedin.com/company/cusp-ai/",
+    "https://www.ft.com/content/5c2ae092-14af-4bd1-8e3d-8996755cba6a?syn-25a6b1a6=1",
+    "https://www.businesswire.com/news/home/20260716196996/en/CuspAI-Launches-AI-Materials-Foundry-a-Global-Network-to-Accelerate-Breakthrough-Discoveries",
+    "https://www.theguardian.com/technology/2026/jul/20/jeff-bezos-uk-government-invest-in-2bn-british-startup-cuspai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CuspAI 日本 導入",
+   "results": [
+    "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b",
+    "https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms",
+    "https://cusp.ai/",
+    "https://www.atx-research.co.jp/contents/CuspAI-securing-our-100m-series-a-to-revolutionise-materials-discovery-with-ai",
+    "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "https://jp.mitsuichemicals.com/jp/release/2026/2026_0728/index.htm"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CuspAI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/OpenAI",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://patentscope.wipo.int/search/ja/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.ipsen.com/japan/会社/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://westarpos.com/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://taimen-eigyo.com/words/so-dairiten/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CuspAI Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Cosplay",
+    "https://cusp.ai/",
+    "https://uravation.com/media/cuspai-series-a-ai-materials-discovery/",
+    "https://www.nea.com/portfolio/cuspai",
+    "https://jp.linkedin.com/in/tsuguo-morisato-238071a",
+    "https://www.linkedin.com/company/cusp-ai/",
+    "https://x.com/cusp_ai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CuspAI manufacturing customer case study",
+   "results": [
+    "https://cusp.ai/",
+    "https://www.cuspai.io/",
+    "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052",
+    "https://nexi.fund/cuspai-generative-materials-2026/",
+    "https://magica.com/news/cuspai-450m-series-b-materials-foundry",
+    "https://aimagazine.com/news/cuspais-ai-materials-foundry-agentic-material-discovery",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CuspAI white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.arista.com/en/partner/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CuspAI founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/cuspai-revenue",
+    "https://compworth.com/company/cusp-ai",
+    "https://tracxn.com/d/companies/cuspai/__fFAMavfS1JAwd4MqcKa5TqADuEhqE75siMmCW9Yzuc4",
+    "https://pitchbook.com/profiles/company/606299-50",
+    "https://compworth.com/company/cuspai",
+    "https://rocketreach.co/cuspai-profile_b6d66df9c750f902",
+    "https://www.cbinsights.com/company/cuspai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CuspAI",
+   "results": [
+    "https://note.com/kagawatomo/n/nd66337bd5b61?hl=en",
+    "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "https://note.com/humble_dog9839/n/n7dffe2cd60d0",
+    "https://note.com/kagawatomo/n/nd66337bd5b61?hl=ko",
+    "https://note.com/dashboard",
+    "https://note.com/thornhill/n/n30eafcb77eab",
+    "https://note.com/suits_ceo/n/n429efb1a3965"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CuspAI",
+   "results": [
+    "https://x.com/cusp_ai",
+    "https://x.com/i/trending/2079128031294054683",
+    "https://x.com/cusp_ai/status/2127425222198362417",
+    "https://x.com/cusp_ai/status/2079087597872087068",
+    "https://x.com/cusp_ai/status/2047365535021854877",
+    "https://x.com/cusp_ai/status/2079224634042384731",
+    "https://x.com/cusp_ai/status/2047365326002598152"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CuspAI",
+   "results": [
+    "https://www.linkedin.com/company/cusp-ai/",
+    "https://www.linkedin.com/company/cusp-ai/jobs/",
+    "https://nl.linkedin.com/in/max-welling-4a783910",
+    "https://uk.linkedin.com/in/jamesgirling",
+    "https://uk.linkedin.com/jobs/view/product-marketing-lead-at-cuspai-4489608235",
+    "https://sg.linkedin.com/in/jingxi-yew-16a84685",
+    "https://de.linkedin.com/in/-markushoffmann"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CuspAI",
+   "results": [
+    "https://www.facebook.com/mogultech.ltd/posts/cuspai-launches-ai-materials-foundry-with-nvidia-meta-and-samsunguk-based-materi/1024153390514314/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/SynBioBeta/posts/cuspai-has-unveiled-the-ai-materials-foundry-a-global-consortium-featuring-over-/1664553225672942/",
+    "https://www.facebook.com/cuspa.es/",
+    "https://www.facebook.com/CUSPAcornellspaassociation/",
+    "https://www.facebook.com/OurCUSPA/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CuspAI note 社長",
+   "results": [
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/kagawatomo/n/nd66337bd5b61",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://jp.linkedin.com/in/tsuguo-morisato-238071a",
+    "https://cusp.ai/",
+    "https://www.theofficialboard.com/org-chart/cuspai",
+    "https://rocketreach.co/cuspai-management_b6d66df9c750f902"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CuspAI X 投稿",
+   "results": [
+    "https://x.com/cusp_ai",
+    "https://cusp.ai/",
+    "https://x.com/cusp_ai/status/2079087597872087068",
+    "https://cusp.haodxi.cn/",
+    "https://github.com/Cusp-AI/",
+    "https://www.youtube.com/@CuspAI",
+    "https://huggingface.co/CuspAI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）"
+ }
+}

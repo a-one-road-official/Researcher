@@ -1,0 +1,721 @@
+{
+ "name": "株式会社瀬戸内クラフト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:34:14.511009+00:00",
+ "official_url": "http://laserwelding.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "横田　深",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "岡山工場　　〒701-4247　岡山県瀬戸内市邑久町下笠加602-5 久留米工場　〒839-0812　福岡県久留米市山川安居野3丁目5番42号　103 Precision Laser　(プレシジョンレーザー)",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "2名",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "アルミ、銅、チタン t=0.3mm接合",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS＋銅＋チタン接合 SUSパイプ＋鉄線接合 アルミパイプ＋SUS線接合",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※金型の大きさ・重量・材質によって価格は変動します",
+    "url": "https://laserwelding.co.jp/laser/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "YAGレーザー溶接・出張レーザー溶接・金型補修のことならお任せください（岡山・兵庫・広島・山陰・四国・山口:全国区対応しています",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ金型でも細かく調整をしながら溶接を進めることで納品後の不具合を無くします",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型保全の経験から、後工程のやりやすい溶接を心がけています",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アルファ社製ＡＬＭ250（250W機）レーザー溶接機にて大物金型、部品等肉盛対応させて頂きます",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "前段階にて金型と指示書のチェックを自分の目で必ず確認を行い、溶接作業に取りかかります",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型入子のリブ形状先端部分をレーザー溶接で肉盛補修",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品の機械加工時の食込み跡をレーザー溶接で肉盛補修",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "重量80Kgの金型部品の形状のエッジ部分をレーザー溶接",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "SKH-51で製作された金型入子をレーザー溶接で肉盛して形状変更",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型入子のギヤ形状歯の先端エッジ部をレーザー溶接で肉盛補修",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型入子の溝形状部分をレーザー溶接で肉盛し埋める溝形状肉盛",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型入子のかじり部分をレーザー溶接で肉盛補修 かじり傷部分肉盛",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型入子の円周内角部分/キー溝底部分をレーザー溶接 円周隅肉、キー溝底部肉盛",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型入子のトンネルゲート先端部分をレーザー溶接で肉盛補修 トンネルゲート先端部肉盛",
+    "url": "https://laserwelding.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大手家電会社様、各種電子、電気部品製造会社様、自動車部品製造会社様、医療機器製造会社様、各種ノズル部品製造会社様、射出成形金型、プレス金型、ダイカスト金型、粉末冶金金型製造会社様、プラスチック射出成形部品製造会社様、各種精密部品、試作部品製造会社様、一般個人様、他",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "オムロン岡山（株）、松下電器産業（株）にて金型保全、修理、射出成形業務を約15年間担当",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型仕上作業 治工具仕上作業 機械組立作業 射出成形作業",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成形用金型製作作業 平面研削盤作業 フライス盤作業",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "3年後、オムロン岡山で金型に出会う",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "松下電器産業本社の金型工場で金型の基礎を叩きこまれる",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私が金型に興味を持ったのは小さい頃から模型やプラモデル、ラジコンが好きだったからです",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小学校の時に漫画で金型や、金型を作る機械が有ることを知りました",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "大きな転機になったのは松下電器産業（現パナソニック）の金型工場での長期実習でした",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型のメンテナンスをしながら、肉盛補修と言うメンテナンスの方法が有ることを知り、",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そのまま独立をして、と思っていましたが金型の補修溶接以外の溶接の事は高校の時に経験したことしか無く、他溶接の基本の習得をしなければと思い、ポリテクセンターでアーク溶接、ガス溶接、半自動溶接等を学びました",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その精度の高さに驚愕し「これからの金型補修溶接はレーザーだ！」と確信して、借金をしドイツ製のレーザー溶接機を導入しました",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そうこうしているうちにレーザー溶接による肉盛補修というのは金型業界や機械加工業界に浸透して行きまして、同業者も出始めて来ます",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、更なる溶接時間の短縮の為に自社で治具を制作するなど、他所では苦労するであろう溶接を簡単に出来るように務めています",
+    "url": "https://laserwelding.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "※金型の大きさ・重量・材質によって価格は変動します",
+    "url": "https://laserwelding.co.jp/laser/",
+    "pass": 1
+   },
+   {
+    "quote": "大型金型、ツール、ハウジング、大型機械部品に適しています",
+    "url": "https://laserwelding.co.jp/laser/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体レーザ 波長655nm クラス2",
+    "url": "https://laserwelding.co.jp/laser/equipment.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "大手家電会社様、各種電子、電気部品製造会社様、自動車部品製造会社様、医療機器製造会社様、各種ノズル部品製造会社様、射出成形金型、プレス金型、ダイカスト金型、粉末冶金金型製造会社様、プラスチック射出成形部品製造会社様、各種精密部品、試作部品製造会社様、一般個人様、他",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "https://www.instagram.com/laserwelding/",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "大手家電会社様、各種電子、電気部品製造会社様、自動車部品製造会社様、医療機器製造会社様、各種ノズル部品製造会社様、射出成形金型、プレス金型、ダイカスト金型、粉末冶金金型製造会社様、プラスチック射出成形部品製造会社様、各種精密部品、試作部品製造会社様、一般個人様、他",
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "瀬戸内クラフト 株式 会社 ｜ 会社 案内 — 瀬戸内クラフト 株式 会社 ｜ 会社 案内 瀬戸内クラフト株式会社 https://setouchi-craft.co.jp > company",
+    "url": "https://setouchi-craft.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社瀬戸内クラフト （岡山県瀬戸内市）の企業 情報 — 株式 会社瀬戸内クラフト （岡山県瀬戸内市）の企業 情報 企業クリップ https://clip-corporation.com > ... > 企業詳細",
+    "url": "https://clip-corporation.com/company-matching/company-details/?corporate_number=3260001021982",
+    "pass": 3
+   },
+   {
+    "quote": "瀬戸内クラフト 株式 会社 の企業 情報 | バフェット・コード — 瀬戸内クラフト 株式 会社 の企業 情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/7qc69gjr23/",
+    "pass": 3
+   },
+   {
+    "quote": "瀬戸内クラフト 株式 会社 - 広島県・その他乗り物業界の企業 情報 — 瀬戸内クラフト 株式 会社 - 広島県・その他乗り物業界の企業 情報 Baseconnect https://baseconnect.in > companies",
+    "url": "https://baseconnect.in/companies/c40d0b1e-f6da-4c62-a506-b236df8563f9",
+    "pass": 3
+   },
+   {
+    "quote": "瀬戸内クラフト | 企業 情報 | イプロスものづくり — 瀬戸内クラフト | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 造船・重機",
+    "url": "https://mono.ipros.com/company/detail/2080861/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 瀬戸内クラフトレモネード — お問い合わせ - 瀬戸内クラフトレモネード setouchi-lemonade.com https://www.setouchi-lemonade.com > contact",
+    "url": "https://www.setouchi-lemonade.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ フォーム - 瀬戸内クラフト株式会社 — お問い合わせ フォーム - 瀬戸内クラフト株式会社 瀬戸内クラフト株式会社 https://setouchi-craft.co.jp > inquiry",
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社瀬戸内クラフト — お問い合わせ - 株式会社瀬戸内クラフト 株式会社瀬戸内クラフト https://laserwelding.co.jp > contact",
+    "url": "https://laserwelding.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "瀬戸内クラフトレモネード | お問い合わせ",
+    "url": "https://www.setouchi-lemonade.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "以下に該当するお問い合わせも下記フォームよりお願いします",
+    "url": "https://www.setouchi-lemonade.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "​OEM、製造委託、商品開発に関するお問い合わせ",
+    "url": "https://www.setouchi-lemonade.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "瀬戸内クラフト株式会社｜お問い合わせ‐お問い合わせフォーム",
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "この度は、当社へのお問い合わせ",
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "ご提供いただいた個人情報は、お問い合わせへの対応、採用情報の提供、採用に関する連絡以外の目的では一切利用致しません",
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "正常に送信が完了すると、ご登録いただいたメールアドレスに確認用の自動返信メッセージが届きます",
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "Mail：info@setouchi-craft.co.jp",
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【PR】 瀬戸内クラフト （株） 大阪万博でも注目されるFC ... 【PR】 瀬戸内クラフト （株） 大阪万博でも注目されるFC ... note https://note.com > 科学・テクノロジー > 土木・建築",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【ＰＲ】瀬戸内クラフト（株） 大阪万博でも注目されるＦＣ船「まほろば」建造 「全て手作業で溶接している」｜ARC MASTERS（アークマスターズ）",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   },
+   {
+    "quote": "【ＰＲ】瀬戸内クラフト（株） 大阪万博でも注目されるＦＣ船「まほろば」建造 「全て手作業で溶接している」",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   },
+   {
+    "quote": "ARC MASTERS（アークマスターズ）",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   },
+   {
+    "quote": "２０２５大阪・関西万博への海上アクセスを担う燃料電池（ＦＣ）船として大きな話題を呼んだ「まほろば」。",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   },
+   {
+    "quote": "全長３３メートルのアルミ船の溶接は、全て溶接士による手作業で行われた。使用した部材の板厚は２・５－２０ミリ。主に６×２４メートルのアルミ板をレーザで切断し、プレス機で曲げた後、ミグ溶接で施工した。",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   },
+   {
+    "quote": "「まほろば」を建造した瀬戸内クラフト（広島県尾道市、川口洋社長）はアルミ船に特化した造船会社。名村造船所を通じて建造可否の打診があり、「未来に向けて海の上を走る神獣」をコンセプトにした山本卓身氏のデザインをもとに工期と費用の見積りを出したのち、受注が決まった。",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   },
+   {
+    "quote": "特別な溶接工法は使用していないが、曲線が多いデザインであるため、狭あい部の溶接が多くみられた。",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   },
+   {
+    "quote": "また、デザイン重視で設計されているため骨組みを隠す化粧板の太鼓張りが多く、「とにかく手間がかかった」と同社営業室長の川口新太郎氏は建造当時を振り返る。建造に携わった現場作業者は「板張りが一番しんどかった」との感想を話した。",
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "️      ×3｜レーザー溶接工｜LaserWelding｜ 瀬戸内クラフト 代表 ️      ×3｜レーザー溶接工｜LaserWelding｜ 瀬戸内クラフト 代表 X https://x.com > laserwelder",
+    "url": "https://x.com/laserwelder",
+    "pass": 3
+   },
+   {
+    "quote": "SiKiTO CAFE メニュー 瀬戸内クラフト レモネードソーダ ... - X SiKiTO CAFE メニュー 瀬戸内クラフト レモネードソーダ ... - X X https://x.com > @sikito_official",
+    "url": "https://x.com/sikito_official/status/2060694713955721494",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "瀬戸内クラフト 株式会社 | Onomichi-shi Hiroshima - Facebook 瀬戸内クラフト 株式会社 | Onomichi-shi Hiroshima - Facebook Facebook https://www.facebook.com > setouchi",
+    "url": "https://www.facebook.com/setouchi.craft/",
+    "pass": 3
+   },
+   {
+    "quote": "レーザー溶接の株式会社 瀬戸内クラフト | Setochi-shi Okayama レーザー溶接の株式会社 瀬戸内クラフト | Setochi-shi Okayama Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/laserwelding.setocra/",
+    "pass": 3
+   },
+   {
+    "quote": "瀬戸内クラフト レモネード | Hatsukaichi-shi Hiroshima 瀬戸内クラフト レモネード | Hatsukaichi-shi Hiroshima Facebook https://www.facebook.com > ... > Restaurant",
+    "url": "https://www.facebook.com/p/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%AC%E3%83%A2%E3%83%8D%E3%83%BC%E3%83%89-100063547056358/",
+    "pass": 3
+   },
+   {
+    "quote": "レーザー溶接の株式会社 瀬戸内クラフト on Reels - Facebook レーザー溶接の株式会社 瀬戸内クラフト on Reels - Facebook Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/laserwelding.setocra/videos/2072266100215800/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://laserwelding.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laserwelding.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laserwelding.co.jp/company/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laserwelding.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laserwelding.co.jp/laser/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laserwelding.co.jp/laser/sibo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laserwelding.co.jp/laser/equipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://laserwelding.co.jp/top/img/box03_list_btn.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://setouchi-craft.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clip-corporation.com/company-matching/company-details/?corporate_number=3260001021982",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/7qc69gjr23/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.setouchi-lemonade.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://setouchi-craft.co.jp/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/laserwelder",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sikito_official/status/2060694713955721494",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/setouchi.craft/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/laserwelding.setocra/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%AC%E3%83%A2%E3%83%8D%E3%83%BC%E3%83%89-100063547056358/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/laserwelding.setocra/videos/2072266100215800/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/setouchi.craft/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "瀬戸内クラフト 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://www.xeffect.com/small/",
+    "https://www.gkn.co.jp/business/mold/",
+    "https://mono.ipros.com/cg2/%E7%9C%9F%E7%A9%BA%E6%B3%A8%E5%9E%8B/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://ja.wikipedia.org/wiki/瀬戸内クラフト"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "瀬戸内クラフト 会社概要 事業内容",
+   "results": [
+    "https://setouchi-craft.co.jp/company.html",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=3260001021982",
+    "https://www.buffett-code.com/company/7qc69gjr23/",
+    "https://baseconnect.in/companies/c40d0b1e-f6da-4c62-a506-b236df8563f9",
+    "https://mono.ipros.com/company/detail/2080861/",
+    "https://setouchi-craft.co.jp/entry.html",
+    "https://funecone.com/sponsors/business-introduction/43065/",
+    "https://doda.jp/DodaFront/View/Company/j_id__00003698003/",
+    "https://laserwelding.co.jp/company/outline.html",
+    "https://ja.wikipedia.org/wiki/瀬戸内クラフト"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "瀬戸内クラフト お問い合わせ メール",
+   "results": [
+    "https://www.setouchi-lemonade.com/contact",
+    "https://setouchi-craft.co.jp/inquiry.html",
+    "https://laserwelding.co.jp/contact/",
+    "https://setouchidistillery.com/craftgin_setouchi/contact/",
+    "https://crafthotel-setouchi.com/glamping/g68287/official/law/",
+    "https://setouchi-bc.co.jp/contact",
+    "https://setouchi-artfest.jp/contact/general/",
+    "https://s-cruise.jp/contact/",
+    "https://www.sempuku-miyakeya.com/view/news/20221205114718?srsltid=AY6E96377IH1t1ArsdOszrN1Fq_hAUIjhurM5HfXhehvxUhDL9HounOw",
+    "http://laserwelding.co.jp/contact/index.cgi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 瀬戸内クラフト",
+   "results": [
+    "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "https://note.com/prime_cat8744/n/n2544a4433246",
+    "https://note.com/kotsu_gyakuretz/n/n2d9fa5270f97",
+    "https://note.com/dive_ir_151a/n/na9a9c5ea242a",
+    "https://note.com/curiosity_cat/n/n24c8de4036f8",
+    "https://note.com/ofuneninorou/n/nea57b208d355",
+    "https://note.com/honda_tadatoki/n/n9f16bbe13cfc",
+    "https://note.com/tag/%E6%9B%B2%E7%B7%9A%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "https://note.com/iichi/n/nd7509b035a29",
+    "https://note.com/multihuman_222/n/n34d1976597c7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 瀬戸内クラフト",
+   "results": [
+    "https://x.com/laserwelder",
+    "https://x.com/Kaiji_Press/status/2059987455596790188",
+    "https://x.com/sikito_official/status/2060694713955721494",
+    "https://x.com/BRJapan/status/2120773595739591001",
+    "https://x.com/akijikure/status/2039900692203360441",
+    "https://x.com/SG_service_kyo/status/2096429238958362899",
+    "https://x.com/laserwelder/status/2120321261066940656",
+    "https://x.com/setonaikaikisen/status/2039966341755716002",
+    "https://x.com/laserwelder/with_replies",
+    "https://x.com/laserwelder/status/2120758688789201400"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 瀬戸内クラフト",
+   "results": [
+    "https://jp.linkedin.com/in/kouhei-okazaki-815397257",
+    "https://jp.linkedin.com/in/hiroyuki-fukasawa-80249796",
+    "https://jp.linkedin.com/in/hiro0510",
+    "https://jp.linkedin.com/in/%E4%B8%88%E5%B0%8B-%E9%BB%92%E7%94%B0-752948252",
+    "https://jp.linkedin.com/in/toshiaki-karahasihi",
+    "https://jp.linkedin.com/in/toshikimiyauchi1",
+    "https://jp.linkedin.com/in/erilaunch",
+    "https://jp.linkedin.com/in/%E7%BF%94%E5%A4%AA-%E7%94%B0%E4%B8%AD-161285281",
+    "https://jp.linkedin.com/in/takeshi-sawano"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 瀬戸内クラフト",
+   "results": [
+    "https://www.facebook.com/setouchi.craft/",
+    "https://www.facebook.com/laserwelding.setocra/",
+    "https://www.facebook.com/p/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%AC%E3%83%A2%E3%83%8D%E3%83%BC%E3%83%89-100063547056358/",
+    "https://www.facebook.com/laserwelding.setocra/videos/2072266100215800/",
+    "https://www.facebook.com/setouchi.craft/posts/%E5%85%88%E6%97%A5%E7%84%A1%E4%BA%8B%E3%81%AB%E5%BC%95%E6%B8%A1%E3%81%97%E3%81%8C%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%80%AC%E6%88%B8%E5%86%85%E3%81%AE%E9%AD%85%E5%8A%9B%E3%82%92%E7%99%BA%E4%BF%A1%E3%81%99%E3%81%B9%E3%81%8F%E3%82%B7%E3%83%BC%E3%82%B9%E3%83%94%E3%82%AB-%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E5%BB%BA%E9%80%A0%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B7%E3%83%BC%E3%82%B9%E3%83%94%E3%82%AB-%E7%80%AC%E6%88%B8%E5%86%85%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A7%98%E3%81%8C%E9%81%8B%E8%A1%8C%E3%81%99%E3%82%8B%E3%82%B7%E3%83%BC%E3%82%B9%E3%83%94%E3%82%AB-%E7%9A%86%E6%A7%98%E3%81%A9%E3%81%86%E3%81%9E%E3%81%94%E6%9C%9F%E5%BE%85%E3%81%97%E3%81%A6/1209137339456405/",
+    "https://www.facebook.com/OlaBossa/posts/%E6%9C%AC%E6%97%A5%E3%82%82%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%82%B8%E3%83%B3-%E6%AE%8B%E3%82%8A%E3%82%8F%E3%81%9A%E3%81%8B%E3%81%A7%E3%81%99-%E3%81%A8%E6%92%AE%E3%82%8A%E5%BF%98%E3%82%8C%E3%81%9F-%E5%BA%83%E5%B3%B6%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86%E3%81%AE%E9%B0%AF%E5%88%BA%E8%BA%AB%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E6%98%AF%E9%9D%9E-%E3%83%AF%E3%82%A4%E3%83%B3%E3%81%A8%E8%8A%B1%E5%AD%90%E3%81%AE%E9%85%92%E5%A0%B4%E3%82%81%E3%81%97%E3%82%AA%E3%83%A9%E3%83%9C%E3%83%83%E3%82%B5/1593195696144406/",
+    "https://www.facebook.com/miyajimaguchimarche/posts/11%E6%9C%888%E6%97%A5%E3%81%BF%E3%82%84%E3%81%98%E3%81%BE%E3%81%90%E3%81%A1%E3%81%BF%E3%82%84%E3%81%98%E3%81%BE%E3%81%97%E3%82%87%E3%81%86%E3%81%A6%E3%82%93%E3%81%8C%E3%81%84%E3%81%9D%E3%81%9E%E3%82%8D%E3%81%82%E3%82%8B%E3%81%8D%E5%AE%AE%E5%B3%B6%E5%8F%A3%E5%8F%82%E5%8A%A0%E5%BA%97%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B__%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%AC%E3%83%A2%E3%83%8D%E3%83%BC%E3%83%89%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%AC%E3%83%A2%E3%83%8D%E3%83%BC%E3%83%88%E3%82%99-%E5%AE%AE%E5%B3%B6%E5%8F%A3%E3%83%9B%E3%83%83%E3%83%88%E3%81%AE%E3%82%8A%E3%82%93%E3%81%94%E3%83%AC%E3%83%A2%E3%83%B3o/1523939576428760/",
+    "https://www.facebook.com/textete.official/posts/summer-%E5%A4%8F%E3%81%AB%E9%A3%9F%E3%81%B9%E3%81%9F%E3%81%84%E8%B4%88%E3%82%8A%E3%81%9F%E3%81%84-%E6%96%B0%E5%85%A5%E8%8D%B7-%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%82%AB%E3%83%AC%E3%83%BC-%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%A7%E3%81%99-%E4%BA%BA%E6%B0%97%E3%81%AE%E3%83%90%E3%82%BF%E3%83%BC%E3%83%81%E3%82%AD%E3%83%B3%E3%82%84%E3%82%AD%E3%83%BC%E3%83%9E%E3%82%AB%E3%83%AC%E3%83%BC%E3%81%AE%E4%BB%96%E3%81%AB-%E3%83%AB%E3%83%B3%E3%83%80%E3%83%B3%E3%83%9F%E3%83%BC%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AA%E3%83%BC%E3%81%AA%E3%81%A9-%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E3%81%AE%E3%81%8D/760881259374392/",
+    "https://www.facebook.com/setonaikaikisen/posts/%E6%9C%AC%E6%97%A5%E3%81%AF%E5%90%91%E5%B3%B6%E3%81%AE%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E6%A7%98%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%82%B7%E3%83%BC%E3%82%B9%E3%83%94%E3%82%AB%E3%81%AE%E5%8F%8D%E8%BB%A2%E5%BC%8F%E3%81%8C%E8%A1%8C%E3%81%AA%E3%82%8F%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%B1%8B%E5%86%85%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%AE%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E8%88%B9%E6%AE%BB%E5%8F%8D%E8%BB%A2%E3%81%AF%E5%A4%A7%E8%BF%AB%E5%8A%9B%E7%84%A1%E4%BA%8B%E3%81%AB%E5%B7%A5%E7%A8%8B%E3%82%92%E7%B5%82%E4%BA%86%E3%81%97%E4%BB%8A%E5%BA%A6%E3%81%AF%E8%88%B9%E4%BD%93%E4%B8%8A%E9%83%A8%E3%82%92%E5%BB%BA%E9%80%A0%E3%81%97%E3%81%A6%E5%8F%82/2503679919737284/",
+    "https://www.facebook.com/p/瀬戸内クラフトレモネード-100063547056358/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "瀬戸内クラフト note 社長",
+   "results": [
+    "https://note.com/arcmasters/n/nf5cec2a3f51b",
+    "https://setouchi-craft.co.jp/",
+    "https://note.com/setouchi_sakana/n/nc71c345e55b3",
+    "https://www.youtube.com/watch?v=-pd4V_y6c1c",
+    "https://syukatsu-kaigi.jp/companies/19154",
+    "https://note.com/lolll/n/n1b05af53f885",
+    "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88",
+    "https://www.facebook.com/setouchi.craft/",
+    "https://ja.wikipedia.org/wiki/瀬戸内クラフト",
+    "https://www.kaijipress.com/person/logbook/2025/09/195886/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "瀬戸内クラフト X 投稿",
+   "results": [
+    "https://setouchi-craft.co.jp/",
+    "https://x.com/fujimi_me/status/1935604785451012250",
+    "https://glampicks.jp/article/a84285/",
+    "https://www.facebook.com/setouchi.craft/",
+    "https://syukatsu-kaigi.jp/companies/19154/word_mouths",
+    "https://www.instagram.com/setouchi.craft.ship.yard/",
+    "https://www.instagram.com/reel/DU5ZXyBgdau/",
+    "https://hs-plus.jp/project/7224/",
+    "https://x.com/laserwelder/with_replies",
+    "https://x.com/laserwelder"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部17頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部17頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部17頁・検索9回）"
+ }
+}

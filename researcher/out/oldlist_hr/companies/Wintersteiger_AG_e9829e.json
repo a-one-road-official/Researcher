@@ -1,0 +1,1160 @@
+{
+ "name": "Wintersteiger AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T08:52:27.297422+00:00",
+ "official_url": "https://wintersteiger.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Explore our product lines",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Putting meaningful work together with groundbreaking technology: How can we produce food more efficiently? How can we make better use of resources? How will we shape the future of work, leisure, and mobility? WINTERSTEIGER solutions provide answers to the key questions of our time.",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Five divisions and a wide range of job profiles offer opportunities for personal growth. Whether you’re pursuing an apprenticeship, a technical career, or a management track, at WINTERSTEIGER you can take on responsibility, make your own ideas count, and build on your strengths. Continuing education and lifelong learning are also a given.",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Young Mechanical Engineering Professionals Begin Their Careers at WINTERSTEIGER",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "System solutions for the production of tomorrow",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "technology into a seamless systems approach for modern production.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "WINTERSTEIGER Solutions brings together modern technologies and applications into a seamless solution approach for industrial manufacturing. The focus is on precise cutting technologies, intelligent automation, and digital systems for process monitoring and quality assurance.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Connect processes efficiently",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Automation links machines, material flow, and data into seamless production systems. This reduces manual intervention and stabilizes processing operations.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "With NativeVision, WINTERSTEIGER detects and classifies wood defects on the production line and transmits the results directly to the line for repair, sorting, or rejection.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Automated surface repair reduces waste and increases product quality. Using TRC technology (Timber Repair & Cosmetics), defects are detected instantly and corrected directly within the process.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Precision from the very start",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Maximum material yield begins with the first cut. Thin-cutting, contour cutting, and log breakdown deliver precise results and minimal cutting losses.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "The requirements placed on manufacturing processes differ significantly depending on the material and application. WINTERSTEIGER Solutions therefore develops specialized solutions that ensure reliable, precise, and economical processing of different materials.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Millions of defects. One operator. How Pfeifer made its production viable for the future.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Up to 3× longer service life, significantly less dust: how TILLY optimized production",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Two TRC BOARD ORs, Eleven Years of Partnership: Why Veno Wood Flooring Has Doubled Its Use of This Proven Solution.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Two processes combined, one week to production: how Tarkett improved workplace safety",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Faster. Quieter. More precise. How Pohlcon took its formwork tube manufacturing to a new level with the PSM 2500",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Resawing, automation, and quality assurance from a single source — no interface problems, no friction between trades.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Fast response times, worldwide network, remote diagnostics. System availability as a promise — not an add-on.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Every solution begins with a process analysis. We understand your production before we propose a machine.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "From 2D floor-plan design to 3D layout simulation — we plan your production line before the first screw is turned.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Preventive and reactive maintenance with documented service records — for predictable operational reliability.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "On-site or remote operator training — for maximum self-sufficiency of your production teams.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "After several years of operation, the Dutch oak flooring specialist has installed a second TRC BOARD OR—to increase capacity, stabilize processes, and perform wood repairs with minimal reliance on error-prone manual labor.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Veno Wood Flooring is a family-owned business based in Drachten (Friesland) with over 25 years of experience in manufacturing oak flooring. From sawing and drying to surface finishing, the entire process takes place in-house. Veno takes a pragmatic, “no-nonsense” approach, focuses on long-term partnerships, and ships worldwide.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2015, Veno has been producing its top layers using WINTERSTEIGER’s DSB Twinhead 4 XM thin-cutting technology. For wood repair, Veno relies on the TRC BOARD OR with organic filler. The first system has proven its worth and was operating at full capacity. Some of the repairs continued to be done by hand.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Some of the defects in the wood were still repaired by hand—a task prone to errors.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to premium hardwood flooring, reliability, precision, and stability in the manufacturing process are key to the final result.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "In early 2026, WINTERSTEIGER Solutions commissioned a second TRC BOARD OR at Veno. Rather than introducing new technology, Veno doubled the number of units of the solution that had proven itself in its own production. This made it possible to largely replace error-prone manual repair work.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Greater capacity, stable processes",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "The second TRC BOARD OR expands repair capacity and further stabilizes existing processes.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "The first system has proven to be reliable and precise in operation—which served as the basis for the second investment.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Veno has expanded its wood repair capacity not with new technology, but with a solution that has proven itself in its own operations. Two TRC BOARD OR machines provide greater capacity and more stable processes, largely replacing error-prone manual repairs—while maintaining consistently high quality for premium oak flooring.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Machines, production lines, and integrated manufacturing systems",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Combination of mechanical engineering, software, and digital process expertise",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient, stable, and scalable production processes",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Our products & solutions",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "At WINTERSTEIGER Solutions we always look at manufacturing processes as a whole. We do not view ourselves as just a supplier, but as a partner who is on board from the very beginning, sharing responsibility and helping to plan and design.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Technological solutions are developed through collaboration. That is why WINTERSTEIGER Solutions operates a strong global network of sites, sales partners, and personal contacts. This allows us to respond quickly from the initial inquiry through to the implementation of individual projects.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Technologies are constantly evolving – and so are the requirements for modern production processes. WINTERSTEIGER Solutions issues regular updates on developments, projects, trade shows, and events.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative technologies can only be created if you have enthusiastic people with the right expertise. WINTERSTEIGER Solutions offers a wide range of opportunities for specialists, young professionals, and experienced experts. If you're passionate about shaping the future of industrial manufacturing, you'll find exciting career opportunities with us in an international environment.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have any questions about our product range? Our team will be happy to assist you!",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "WINTERSTEIGER developed the first thin-cutting frame saw back in 1970, thereby setting new standards in industrial wood processing. The aim of this technology was to use wood as efficiently as possible and minimize material loss through extremely narrow kerfs.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "A process of continuous further development helped to produce a technology that sets a global benchmark.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Further development of the DSG 150 thin-cutting frame saw for producing engineered flooring and pencils",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Start of production of carbide-tipped saw blades for thin-cutting systems",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: thin-cutting saw blades with 0.7 mm cutting kerf",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: TRC Easy Plus. Entry-level machine for fully automatic timber repairs",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: DSB Compact 310. Enter the world of precision thin-cutting!",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: DSB Singlehead NG XM",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: TRC Manufactory",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: TRC 1500",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: TRC Preclean fully automated pre-cleaning system",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product launch frame saw blades: DSG Prime/DSG Prime Scraper",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: mechanical top layer measurement",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: DSB Twinhead Pro XM thin-cutting band saw",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: TRC Woodpatch fully automated wood patching system",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: CX control unit – a state-of-the-art machine control unit for SERRA log band saws",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "WINTERSTEIGER Group | Machinery & Plant Engineering",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "At WINTERSTEIGER, it’s about more than just single parts: complete machines and plants are built from components we manufacture ourselves. This makes the results of our work tangible – from the very first part to the ready-to-use solution, which is later deployed all around the world.",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "WINTERSTEIGER Opens State-of-the-Art Small Parts Warehouse in Ried",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial manufacturing solutions for wood, composite & more",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "We create industrial manufacturing solutions for wood, composite, and high-performance materials: WINTERSTEIGER Solutions combines",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Wood industry, aerospace, automotive, furniture industry, wind energy, construction & more",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "WINTERSTEIGER Solutions brings together modern technologies and applications into a seamless solution approach for industrial manufacturing. The focus is on precise cutting technologies, intelligent automation, and digital systems for process monitoring and quality assurance.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "With NativeVision, WINTERSTEIGER detects and classifies wood defects on the production line and transmits the results directly to the line for repair, sorting, or rejection.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "The requirements placed on manufacturing processes differ significantly depending on the material and application. WINTERSTEIGER Solutions therefore develops specialized solutions that ensure reliable, precise, and economical processing of different materials.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace, defense, marine, wind energy",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Construction, cold-chain logistics, industrial insulation",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical engineering, aerospace, mobility",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical engineering, electrical engineering, vehicle manufacturing",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Faster. Quieter. More precise. How Pohlcon took its formwork tube manufacturing to a new level with the PSM 2500",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "From 2D floor-plan design to 3D layout simulation — we plan your production line before the first screw is turned.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your manufacturing challenge — we'll show you the right solution.",
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Veno Wood Flooring – TRC Surface Repair | WINTERSTEIGER",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Veno Wood Flooring is a family-owned business based in Drachten (Friesland) with over 25 years of experience in manufacturing oak flooring. From sawing and drying to surface finishing, the entire process takes place in-house. Veno takes a pragmatic, “no-nonsense” approach, focuses on long-term partnerships, and ships worldwide.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to premium hardwood flooring, reliability, precision, and stability in the manufacturing process are key to the final result.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "pass": 1
+   },
+   {
+    "quote": "Technological expertise for industrial manufacturing worldwide",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier of automation solutions, plant engineering services, and industrial manufacturing technology",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Machines, production lines, and integrated manufacturing systems",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial manufacturing in various sectors",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "At WINTERSTEIGER Solutions we always look at manufacturing processes as a whole. We do not view ourselves as just a supplier, but as a partner who is on board from the very beginning, sharing responsibility and helping to plan and design.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "As the CEO of WINTERSTEIGER Solutions, Andreas Doubrava believes in technologies that offer real added value in everyday industrial applications and can easily be integrated into existing systems. Along with his team, he has brought together expertise in cutting, automation, and Machine Vision to create a range of integrated solutions.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative technologies can only be created if you have enthusiastic people with the right expertise. WINTERSTEIGER Solutions offers a wide range of opportunities for specialists, young professionals, and experienced experts. If you're passionate about shaping the future of industrial manufacturing, you'll find exciting career opportunities with us in an international environment.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "WINTERSTEIGER developed the first thin-cutting frame saw back in 1970, thereby setting new standards in industrial wood processing. The aim of this technology was to use wood as efficiently as possible and minimize material loss through extremely narrow kerfs.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Completion of the new saw factory in Arnstadt, Thuringia",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Product innovation: TRC Manufactory",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Technology innovations, customer success stories, and trade show highlights: WINTERSTEIGER Solutions News keeps you up to date with the very latest from the wood and materials industry. Find out about the developments transforming industrial processing and how our solutions are making a measurable difference around the world.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/news/news",
+    "pass": 1
+   },
+   {
+    "quote": "NativeVision: AI-Powered Quality Control Directly on the Production Line",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/news/news",
+    "pass": 1
+   },
+   {
+    "quote": "Scanning, patching, and thin-cutting in a single production line for manufacturing multilayer boards",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/news/news",
+    "pass": 1
+   },
+   {
+    "quote": "Are trends and news inspiring you to make changes? Transform your plant or business with WINTERSTEIGER!",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/news/news",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial metals processing",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "For automotive manufacturers",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "Cost-effective metals processing, reproducible results, efficient integration into existing production lines",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "Fully automated, integrated production lines powered by robotics and material handling systems",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers also benefit from:",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous automation and plant integration",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive, mechanical engineering, and component supply industries all benefit from precise and automated metal processing.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "What are the key requirements in industrial metal processing?",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "pass": 1
+   },
+   {
+    "quote": "Pohlcon Case Study: Precise Formwork Tube Manufacturing with PSM 2500 | WINTERSTEIGER",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "pass": 1
+   },
+   {
+    "quote": "Faster. Quieter. More precise. How Pohlcon took its formwork tube manufacturing to a new level with the PSM 2500",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "pass": 1
+   },
+   {
+    "quote": "Pohlcon GmbH optimizes formwork tube prefabrication at its Klettgau plant with the PSM 2500 from HEMA for faster, quieter, and more precise results.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "pass": 1
+   },
+   {
+    "quote": "The PSM 2500 contour cutting machine impressed with its short lead time and a price-performance ratio that could withstand any comparison. The plant was deliberately repositioned on installation, which not only optimized machine operation, but also improved the entire material flow in the prefabrication area.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "pass": 1
+   },
+   {
+    "quote": "Team Lead Formwork Tubes, Klettgau Plant, Pohlcon GmbH",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "pass": 1
+   },
+   {
+    "quote": "Our application experts will show you the right cutting solution for your production line.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "pass": 1
+   },
+   {
+    "quote": "Furniture manufacturers",
+    "url": "https://www.wintersteiger.com/solutions/en-US/solutions-products/timber-repair-cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "The WINTERSTEIGER product solutions for wood surface repair are suitable for a range of requirements and production volumes. From compact systems for flexible repair processes to industrial systems for large-format wood products, our portfolio has the right system for every application.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/solutions-products/timber-repair-cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "One project implemented for a European flooring manufacturer demonstrates how production processes can be revolutionized using TRC technology. Veno Wood Flooring boosted its automated repair coverage from around 30 % to almost 100 %. At the same time, it was able to dispense entirely with the usual drying time, enabling immediate downstream processing of components.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/solutions-products/timber-repair-cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "TRC systems analyze wood surfaces in real time using industrial image processing. This analysis forms the basis for a precise and reproducible repair.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/solutions-products/timber-repair-cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "Plant planning for continuous processes",
+    "url": "https://www.wintersteiger.com/solutions/en-US/solutions-products/timber-repair-cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial wood and timber processing",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "pass": 1
+   },
+   {
+    "quote": "For furniture manufacturers",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "pass": 1
+   },
+   {
+    "quote": "Wood types and their requirements in industrial processing",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "pass": 1
+   },
+   {
+    "quote": "Reference project: Industrial wood processing in practice",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "pass": 1
+   },
+   {
+    "quote": "One project for an industrial client demonstrates how efficiency and quality in wood processing can be strategically increased. Tilly Holzindustrie GmbH optimized its thin-cutting process using customized WINTERSTEIGER products. Precise cuts, less waste, and an integrated Timber Repair & Cosmetics (TRC) system resulted in more stable production and better results.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "pass": 1
+   },
+   {
+    "quote": "WINTERSTEIGER Solutions products are particularly relevant for flooring, furniture, and glued wood manufacturers who prioritize low kerfs, clean surfaces, and cost-effective cutting processes.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "pass": 1
+   },
+   {
+    "quote": "What is particularly important in industrial wood processing?",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial softwood processing",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/softwood",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "WINTERSTEIGER Strengthens Its International Sports Business Through an Acquisition",
+    "url": "https://www.wintersteiger.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "WINTERSTEIGER developed the first thin-cutting frame saw back in 1970, thereby setting new standards in industrial wood processing. The aim of this technology was to use wood as efficiently as possible and minimize material loss through extremely narrow kerfs.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "Acquisition of BANHOLZER GmbH, Germany",
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "pass": 1
+   },
+   {
+    "quote": "The PSM 2500 is significantly quieter. The new deduster is noticeably more effective at removing fine particles – a direct win for employees working at the cutter station.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "pass": 1
+   },
+   {
+    "quote": "The WINTERSTEIGER thin-cutting technology guarantees precise cutting and careful splitting of softwood. Extremely narrow kerfs help to increase the material yield and produce smooth surfaces for lamellas, panels, and other wooden components.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/softwood",
+    "pass": 1
+   },
+   {
+    "quote": "The material yield can be increased using thin-cutting technology. Narrow kerfs reduce the material loss and enable efficient softwood processing.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/softwood",
+    "pass": 1
+   },
+   {
+    "quote": "Hardwood can be cut precisely and split efficiently using WINTERSTEIGER thin-cutting technology. Narrow kerfs increase the lamella yield and create high-quality surfaces, even with dense types of wood and demanding solid wood.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/hardwood",
+    "pass": 1
+   },
+   {
+    "quote": "Narrow kerfs, stable machine concepts, and precise process guidance are required for high-quality results. Thin-cutting technology is particularly suitable here.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/hardwood",
+    "pass": 1
+   },
+   {
+    "quote": "Balsa wood can be cut carefully and precisely using WINTERSTEIGER thin-cutting technology. Narrow kerfs, low-vibration machine concepts, and controlled tool pressure create clean cuts in ultra-light wood.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/balsa-wood",
+    "pass": 1
+   },
+   {
+    "quote": "Narrow kerfs, low-vibration machines, and controlled tool pressure are required to achieve high-quality results. Thin-cutting technology is ideal for this.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/balsa-wood",
+    "pass": 1
+   },
+   {
+    "quote": "Precise cutting, narrow kerf, ready-to-glue surfaces",
+    "url": "https://www.wintersteiger.com/solutions/en-US/applications-technology/cutting/thin-cutting",
+    "pass": 1
+   },
+   {
+    "quote": "Thin-cutting frame saws are specially designed to ensure maximum use of the material. They enable a narrow kerf, precise cutting, and a consistently high level of quality in lamella production.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/applications-technology/cutting/thin-cutting",
+    "pass": 1
+   },
+   {
+    "quote": "Thin-cutting is a cutting method with a particularly narrow kerf. The aim is to minimize material losses and gain more usable product from the raw material, whether that is wood, insulation, or composites.",
+    "url": "https://www.wintersteiger.com/solutions/en-US/applications-technology/cutting/thin-cutting",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "WINTERSTEIGER Holding AG - advantageaustria.org — Wintersteiger AG is a world market leader with its SEEDMECH, SPORTS and WOODTECH business fields. The company supplies 130 countries from its headquarters in Ried im Innkreis, Upper Austria, its 16 subsidiaries and 60 representative offices.",
+    "url": "https://www.advantageaustria.org/jp/company/en/wintersteiger-ag",
+    "pass": 3
+   },
+   {
+    "quote": "WINTERSTEIGER Revenue, Funding & Valuation - prospeo.ioWintersteiger - Facts & FiguresWINTERSTEIGER AG Information - RocketReachWintersteiger AG Information - RocketReachWintersteiger - Overview, News & Similar companies - ZoomInfoWintersteiger - Wikipedia — WINTERSTEIGER is an international machinery and plant engineering group founded in Austria in 1953. WINTERSTEIGER INC is the United States su",
+    "url": "https://prospeo.io/c/wintersteiger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "WINTERSTEIGER AG Information - RocketReachWintersteiger AG Information - RocketReachWintersteiger - Overview, News & Similar companies - ZoomInfoWintersteiger - Wikipedia — WINTERSTEIGER AG is a Machinery Manufacturing, Industrial Machinery & Equipment, and Recreational Goods company located in Ried Im Innkreis, Upper Austria with $173.4 million in revenue and 293 employees. Find top employees, co",
+    "url": "https://rocketreach.co/wintersteiger-ag-profile_b5c7f4f6f42e0db6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "WINTERSTEIGER Schweiz - LinkedIn WINTERSTEIGER AG is an international machinery and plant engineering group. Founded in 1953, it has gradually established itself as a leading provider of innovative solutions for customers in...",
+    "url": "https://www.linkedin.com/company/wintersteiger-schweiz-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Martin Augustin – WINTERSTEIGER AG | LinkedInLEHRAUSBILDUNG - Metallbearbeitung m/w/x bei WINTERSTEIGER ...WINTERSTEIGER France - LinkedInSandro Gruber – General Manager WINTERSTEIGER Schweiz AG ... Berufserfahrung: WINTERSTEIGER AG · Ausbildung: HTBLA Leonding · Ort: Lohnsburg am Kobernaußerwald · 113 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Martin Augustin Martin Augustin... Feb 24, ",
+    "url": "https://at.linkedin.com/in/martin-augustin-a06b7a217",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "WINTERSTEIGER Group | Ried im Innkreis - FacebookWINTERSTEIGER Sports - FacebookWintersteiger AG - FacebookWINTERSTEIGER North America | Salt Lake City UT - FacebookWINTERSTEIGER Dry & Protect | Altach - FacebookWINTERSTEIGER Sägen GmbH - FacebookChristoph M. Wintersteiger - Facebook Oct 29, 2026 · Driven by passion. 🎿💚 What happens when the Upper Austrian ski community comes together at WINTERSTE",
+    "url": "https://www.facebook.com/wintersteigergroup/",
+    "pass": 3
+   },
+   {
+    "quote": "WINTERSTEIGER Sports - FacebookWintersteiger AG - FacebookWINTERSTEIGER North America | Salt Lake City UT - FacebookWINTERSTEIGER Dry & Protect | Altach - FacebookWINTERSTEIGER Sägen GmbH - FacebookChristoph M. Wintersteiger - Facebook Nov 15, 2026 · This one means a lot to us 🏆 On 15 October in Beijing, WINTERSTEIGER was named a winner of the 2026 Aurora Award at the International Winter Sports E",
+    "url": "https://www.facebook.com/wintersteiger.sports/",
+    "pass": 3
+   },
+   {
+    "quote": "Wintersteiger AG - Facebook Wintersteiger AG",
+    "url": "https://www.facebook.com/Wintersteiger-AG-234864690380596/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wintersteiger.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/veno-wood-flooring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/news/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/about-us/news/trade-shows-events",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/metals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/solutions-products/timber-repair-cosmetics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/softwood",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/hardwood",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/materials/wood/balsa-wood",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/applications-technology/cutting/thin-cutting",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://tattokyo.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/en/company/global-presence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantageaustria.org/jp/company/ja/wintersteiger-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wintersteiger",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tattokyo.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/solutions/en-US/references",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xplm.com/customer-stories/wintersteiger/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/haiilo/case-study/how-wintersteiger-delivered-a-cultural-revolution-through-employee-advocacy-with-haiilo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.wintersteiger.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wintersteiger",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/wintersteiger",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/wintersteiger-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wintersteiger.com/en/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/wintersteiger-schweiz-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/in/martin-augustin-a06b7a217",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wintersteigergroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wintersteiger.sports/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Wintersteiger-AG-234864690380596/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wintersteiger AG 日本 導入",
+   "results": [
+    "http://tattokyo.com/",
+    "https://www.wintersteiger.com/en",
+    "https://www.wintersteiger.com/en/company/global-presence",
+    "https://www.advantageaustria.org/jp/company/ja/wintersteiger-ag",
+    "https://www.steprental.jp/tune-up/",
+    "https://www.parkercorp.co.jp/contents/production/mach/catalog-category/global/wintersteiger/",
+    "https://machineryline.jp/-/sharpening-machines/Wintersteiger--c2654tm8950"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wintersteiger AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wintersteiger AG Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Wintersteiger",
+    "https://www.wintersteiger.com/en",
+    "https://www.wintersteiger.com/de",
+    "http://tattokyo.com/",
+    "https://www.advantageaustria.org/jp/company/en/wintersteiger-ag",
+    "https://www.dnb.com/business-directory/company-profiles.wintersteiger_ag.469fcb0d02d1902f1443b85b161951d5.html",
+    "https://www.advantageaustria.org/jp/company/ja/wintersteiger-ag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wintersteiger AG manufacturing customer case study",
+   "results": [
+    "https://www.wintersteiger.com/solutions/en-US/references",
+    "https://xplm.com/customer-stories/wintersteiger/",
+    "https://www.casestudies.com/company/haiilo/case-study/how-wintersteiger-delivered-a-cultural-revolution-through-employee-advocacy-with-haiilo",
+    "https://www.wintersteiger.com/en",
+    "https://haiilo.com/customer-stories/wintersteiger",
+    "https://www.wintersteiger.cn/solutions/en-US/references/pfeifer-group",
+    "https://www.linkedin.com/showcase/wintersteiger-solutions/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wintersteiger AG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.target.com/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wintersteiger AG founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Wintersteiger",
+    "https://compworth.com/company/wintersteiger",
+    "https://prospeo.io/c/wintersteiger-revenue",
+    "https://www.wintersteiger.com/us/Group/About-Us/Facts-and-Figures",
+    "https://rocketreach.co/wintersteiger-ag-profile_b5c7f4f6f42e0db6",
+    "https://rocketreach.co/wintersteiger-ag-profile_b54ceecdf684e515",
+    "https://www.zoominfo.com/c/wintersteiger/55918710"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Wintersteiger AG",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/nobhori/n/na5470d891196"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Wintersteiger AG",
+   "results": [
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x",
+    "https://x.com/humilliatedTina",
+    "https://x.com/Rainmaker1973/status/2112668934847815798"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Wintersteiger AG",
+   "results": [
+    "https://www.linkedin.com/company/wintersteigergroup",
+    "https://www.linkedin.com/company/wintersteiger-schweiz-ag",
+    "https://ca.linkedin.com/company/wintersteiger-inc",
+    "https://at.linkedin.com/in/martin-augustin-a06b7a217",
+    "https://at.linkedin.com/jobs/view/lehrausbildung-metallbearbeitung-m-w-x-at-wintersteiger-llc-4374552806",
+    "https://fr.linkedin.com/company/wintersteiger-france",
+    "https://ch.linkedin.com/in/sandro-gruber-473273b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Wintersteiger AG",
+   "results": [
+    "https://www.facebook.com/wintersteigergroup/",
+    "https://www.facebook.com/wintersteiger.sports/",
+    "https://www.facebook.com/Wintersteiger-AG-234864690380596/",
+    "https://www.facebook.com/wintersteigernorthamerica/",
+    "https://www.facebook.com/wintersteiger.dryprotect/",
+    "https://www.facebook.com/wintersteigersaegengmbh/",
+    "https://www.facebook.com/Wintersteiger/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wintersteiger AG note 社長",
+   "results": [
+    "https://www.wintersteiger.com/en/company/about-us",
+    "https://www.theofficialboard.com/org-chart/wintersteiger",
+    "https://www.wintersteiger.com/us/Group/About-Us/Facts-and-Figures",
+    "https://rocketreach.co/wintersteiger-ag-management_b5c7f4f6f42e0db6",
+    "https://top-leader.at/people/wintersteiger-praesentiert-neuen-ceo/",
+    "https://www.cbinsights.com/company/wintersteiger/people",
+    "https://note.com/studie_morii"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wintersteiger AG X 投稿",
+   "results": [
+    "https://www.wintersteiger.com/en",
+    "https://x.com/hashtag/wintersteiger",
+    "https://www.wintersteiger.com/en/company/about-us",
+    "https://www.wintersteiger.cn/zh/集团公司/新闻/最新新闻",
+    "https://patents.justia.com/assignee/wintersteiger-ag",
+    "http://tattokyo.com/",
+    "https://x.com/f_wintersberger/status/2126971933761982644"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

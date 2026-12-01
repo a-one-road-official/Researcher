@@ -1,0 +1,1419 @@
+{
+ "name": "有限会社ユニバーサル",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:53:10.336339+00:00",
+ "official_url": "http://www.universal-tech.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "入江 陵太郎",
+    "url": "http://universal-tech.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "入江 陵太郎",
+    "url": "https://universal-tech.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "たとえ新素材であっても材料の組成からある程度の類似材質を特定し、その切削条件から調整することで最適な切削加工を実現することが可能です",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "該当の材質の加工実績があるか無いかで切削に取り掛かるスピードに差がでます",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサルでは、リスクを恐れず常日頃から新しい材質に挑戦しています",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "対応材質も、アルミニウム合金等の一般的なものからチタン、マグネシウム、ハステロイ、インコネル等 他社で敬遠されがちな材質にも対応しております",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "日本では金型補修材として利用されていますが、それ以外にはあまり馴染みの無い材質です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "海外ではロケットやミサイル、航空機といった分野で使われている材質です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "チタン・インコネル等の難削材は切削効率が悪いため、複雑形状品の場合、AM材にてある程度の形状を作った上で追加工を行うほうが安価に仕上がる可能性があります",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属アレルギー反応が少ない材質として、サージカルチタン（医療用チタン）は注目度が上がってきています",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "対応材質も、アルミニウム合金等の一般的なものからチタン、マグネシウム、ハステロイ、インコネル等 他社で敬遠されがちな材質にも対応しております",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "日本では金型補修材として利用されていますが、それ以外にはあまり馴染みの無い材質です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "海外ではロケットやミサイル、航空機といった分野で使われている材質です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "チタン・インコネル等の難削材は切削効率が悪いため、複雑形状品の場合、AM材にてある程度の形状を作った上で追加工を行うほうが安価に仕上がる可能性があります",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属アレルギー反応が少ない材質として、サージカルチタン（医療用チタン）は注目度が上がってきています",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "たとえ新素材であっても材料の組成からある程度の類似材質を特定し、その切削条件から調整することで最適な切削加工を実現することが可能です",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "該当の材質の加工実績があるか無いかで切削に取り掛かるスピードに差がでます",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサルでは、リスクを恐れず常日頃から新しい材質に挑戦しています",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "研究開発者に寄り添う金属試作加工業者｜ユニバーサル",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社ユニバーサル では、自動車産業から航空機部品、宇宙開発事業に至るまで、様々な業種の研究開発機関に必要とされる試作品を、高精度・短納期で請け負っております",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工によるインペラ、AM材からの追加工等、複雑形状の試作品を最も得意としています",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、５軸マシニングセンター・複合旋盤での複雑形状の試作品加工を行っております",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "1.試作品加工事業",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作品加工の60％は同時5軸加工を要する加工品です",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "ハステロイ、インコネルに代表される難削材の多品種少量生産の切削加工",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "QC工程表等による品質管理体制で主にエネルギー産業向けの 多品種少量加工を行っています",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "特に試作業界では、治具等を必要とせず、すぐに製造に取りかかれることから、複雑形状品の小ロット製作に向いております",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサルは試作に特化していることから、以前からAM材の追加工のご依頼を頂いています",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "鉄系の試作品にはマルエージング鋼を使用します",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "それに伴いAM材による試作も増加傾向にあります",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・航空・宇宙産業の研究開発を、高精度・短納期の試作加工で支える",
+    "url": "http://universal-tech.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "顧客・産業・社会の変化を正確に捉え、試作加工の高い技術力でその期待に応える組織であり続ける",
+    "url": "http://universal-tech.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "・試作、開発分野の部品が主です",
+    "url": "http://universal-tech.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "金属試作切削のベストパートナー｜短納期・高精度・高品質を追求",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "様々な業種の研究開発機関に必要とされる試作品を、高精度・短納期にて対応しています",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・短納期を実現する試作加工の秘訣をご紹介します",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "試作に5軸加工機を",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "同時5軸切削加工に経験とノウハウあり！試作切削のユニバーサル",
+    "url": "http://universal-tech.jp/5jiku",
+    "pass": 1
+   },
+   {
+    "quote": "縦型の取り回しの良さを活かし、弊社では主に単品加工、極少ロット品に使用しています",
+    "url": "http://universal-tech.jp/5jiku",
+    "pass": 1
+   },
+   {
+    "quote": "パレットチェンジャーも装備していますので少量多品種の生産に適しています",
+    "url": "http://universal-tech.jp/5jiku",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、５軸マシニングセンター・複合旋盤での複雑形状の試作品加工を行っております",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "1.試作品加工事業",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作品加工の60％は同時5軸加工を要する加工品です",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "ハステロイ、インコネルに代表される難削材の多品種少量生産の切削加工",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "QC工程表等による品質管理体制で主にエネルギー産業向けの 多品種少量加工を行っています",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "特に試作業界では、治具等を必要とせず、すぐに製造に取りかかれることから、複雑形状品の小ロット製作に向いております",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサルは試作に特化していることから、以前からAM材の追加工のご依頼を頂いています",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "鉄系の試作品にはマルエージング鋼を使用します",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "それに伴いAM材による試作も増加傾向にあります",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・航空・宇宙産業の研究開発を、高精度・短納期の試作加工で支える",
+    "url": "https://universal-tech.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "顧客・産業・社会の変化を正確に捉え、試作加工の高い技術力でその期待に応える組織であり続ける",
+    "url": "https://universal-tech.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "・試作、開発分野の部品が主です",
+    "url": "https://universal-tech.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "金属試作切削のベストパートナー｜短納期・高精度・高品質を追求",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "様々な業種の研究開発機関に必要とされる試作品を、高精度・短納期にて対応しています",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・短納期を実現する試作加工の秘訣をご紹介します",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "試作に5軸加工機を",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "同時5軸切削加工に経験とノウハウあり！試作切削のユニバーサル",
+    "url": "https://universal-tech.jp/5jiku",
+    "pass": 1
+   },
+   {
+    "quote": "縦型の取り回しの良さを活かし、弊社では主に単品加工、極少ロット品に使用しています",
+    "url": "https://universal-tech.jp/5jiku",
+    "pass": 1
+   },
+   {
+    "quote": "パレットチェンジャーも装備していますので少量多品種の生産に適しています",
+    "url": "https://universal-tech.jp/5jiku",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発者に寄り添う金属試作加工業者｜ユニバーサル",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ユニバーサル では、自動車産業から航空機部品、宇宙開発事業に至るまで、様々な業種の研究開発機関に必要とされる試作品を、高精度・短納期で請け負っております",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "5軸加工によるインペラ、AM材からの追加工等、複雑形状の試作品を最も得意としています",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "有限会社ユニバーサル では、自動車産業から航空機部品、宇宙開発事業に至るまで、様々な業種の研究開発機関に必要とされる試作品を、高精度・短納期で請け負っております",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特に試作業界では、治具等を必要とせず、すぐに製造に取りかかれることから、複雑形状品の小ロット製作に向いております",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "日本では金型補修材として利用されていますが、それ以外にはあまり馴染みの無い材質です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "海外ではロケットやミサイル、航空機といった分野で使われている材質です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属アレルギー反応が少ない材質として、サージカルチタン（医療用チタン）は注目度が上がってきています",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・航空・宇宙産業の研究開発を、高精度・短納期の試作加工で支える",
+    "url": "http://universal-tech.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな金属の精密部品（自動車、レース部品、ロボット、航空機、医療機器、光学検査機器など）を",
+    "url": "http://universal-tech.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社ユニバーサルでは、自動車産業から航空機部品、宇宙開発事業に至るまで、",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "3軸加工で必要だった特殊工具や専用治具が不要になり、加工時間の短縮やコスト削減に繋がります",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "特に試作業界では、治具等を必要とせず、すぐに製造に取りかかれることから、複雑形状品の小ロット製作に向いております",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "日本では金型補修材として利用されていますが、それ以外にはあまり馴染みの無い材質です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "海外ではロケットやミサイル、航空機といった分野で使われている材質です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属アレルギー反応が少ない材質として、サージカルチタン（医療用チタン）は注目度が上がってきています",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・航空・宇宙産業の研究開発を、高精度・短納期の試作加工で支える",
+    "url": "https://universal-tech.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな金属の精密部品（自動車、レース部品、ロボット、航空機、医療機器、光学検査機器など）を",
+    "url": "https://universal-tech.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社ユニバーサルでは、自動車産業から航空機部品、宇宙開発事業に至るまで、",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "3軸加工で必要だった特殊工具や専用治具が不要になり、加工時間の短縮やコスト削減に繋がります",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社ユニバーサル では、自動車産業から航空機部品、宇宙開発事業に至るまで、様々な業種の研究開発機関に必要とされる試作品を、高精度・短納期で請け負っております",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一般貨物自動車運送事業、特定貨物自動車運送事業並びに貨物軽自動車運送事業等運送に関する事業",
+    "url": "http://universal-group.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車販売店や修理工場などの兼業代理店について、利益相反の管理を強化",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AM材2次加工",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工によるインペラ、AM材からの追加工等、複雑形状の試作品を最も得意としています",
+    "url": "http://universal-tech.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3.AM材（アディティブマニファクチャリング）への2次加工",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造品への2次加工技術の転用として、AM材への2次加工を行っています",
+    "url": "http://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "AM材(金属積層材）の切削加工に経験とノウハウ！ユニバーサル",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "アディティブマニュファクチャリング（AM）とは？",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "アディティブマニュファクチャリングとは金属を加熱やUV硬化、溶射により積層・堆積させることでさまざまな形状を作り出す加⼯⽅法です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "「⾦属3Dプリント」や「⾦属積層造形」とも呼ばれています",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "AM（アディティブマニュファクチャリング）と切削の組み合わせにより、物理的に切削工具が入らない複雑形状の加工（インペラ等）、複数部品を組み合わせた一体成形品による部品点数削減が可能になります",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "様々な業界でAMによる製品が注目されており、市場が急成長しています",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属AM材は製品により造形条件、高度、空孔率などの材料特性に与える影響が不明瞭です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサルは多くのAM材にノウハウと加工実績",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサルは試作に特化していることから、以前からAM材の追加工のご依頼を頂いています",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "チタン・インコネル等の難削材は切削効率が悪いため、複雑形状品の場合、AM材にてある程度の形状を作った上で追加工を行うほうが安価に仕上がる可能性があります",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "それに伴いAM材による試作も増加傾向にあります",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "2種のCADCAMソフトを使い分ける",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "加工形態に合わせて2種類のCADCAMソフトを使い分けて、必要精度を最短納期で実現しています",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "（3軸 FeatureCAM／5軸 Hypermill）",
+    "url": "http://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "3.AM材（アディティブマニファクチャリング）への2次加工",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造品への2次加工技術の転用として、AM材への2次加工を行っています",
+    "url": "https://universal-tech.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "AM材(金属積層材）の切削加工に経験とノウハウ！ユニバーサル",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "アディティブマニュファクチャリング（AM）とは？",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "アディティブマニュファクチャリングとは金属を加熱やUV硬化、溶射により積層・堆積させることでさまざまな形状を作り出す加⼯⽅法です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "「⾦属3Dプリント」や「⾦属積層造形」とも呼ばれています",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "AM（アディティブマニュファクチャリング）と切削の組み合わせにより、物理的に切削工具が入らない複雑形状の加工（インペラ等）、複数部品を組み合わせた一体成形品による部品点数削減が可能になります",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "様々な業界でAMによる製品が注目されており、市場が急成長しています",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属AM材は製品により造形条件、高度、空孔率などの材料特性に与える影響が不明瞭です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサルは多くのAM材にノウハウと加工実績",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサルは試作に特化していることから、以前からAM材の追加工のご依頼を頂いています",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "チタン・インコネル等の難削材は切削効率が悪いため、複雑形状品の場合、AM材にてある程度の形状を作った上で追加工を行うほうが安価に仕上がる可能性があります",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "それに伴いAM材による試作も増加傾向にあります",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "2種のCADCAMソフトを使い分ける",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "加工形態に合わせて2種類のCADCAMソフトを使い分けて、必要精度を最短納期で実現しています",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "（3軸 FeatureCAM／5軸 Hypermill）",
+    "url": "https://universal-tech.jp/prototype",
+    "pass": 1
+   },
+   {
+    "quote": "AM材2次加工",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "5軸加工によるインペラ、AM材からの追加工等、複雑形状の試作品を最も得意としています",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京商工会議所 (A member of The Tokyo Chamber Of Commerce And Industry)",
+    "url": "https://www.ubtc.space/about",
+    "pass": 3
+   },
+   {
+    "quote": "Optomaプロジェクター、Dynamic ProjectionのMirrorHead、Xpandの3Dメガネなどを取り扱い、",
+    "url": "https://www.ubtc.space/about",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.amt-law.com/asset/pdf/bulletins2_pdf/260306.pdf",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "様々な業界でAMによる製品が注目されており、市場が急成長しています",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属AM材は製品により造形条件、高度、空孔率などの材料特性に与える影響が不明瞭です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、材料特性が製品によって異なるため、機械加工時の加工条件には経験とノウハウが必要となります",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "http://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "様々な業界でAMによる製品が注目されており、市場が急成長しています",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "金属AM材は製品により造形条件、高度、空孔率などの材料特性に与える影響が不明瞭です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、材料特性が製品によって異なるため、機械加工時の加工条件には経験とノウハウが必要となります",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "また、鋳物の追加工にも通ずる一品物の加工を得意としているため、製品の材質、形状、特性に合わせたAM材の追加工が可能です",
+    "url": "https://universal-tech.jp/am-material",
+    "pass": 1
+   },
+   {
+    "quote": "製品の販売から技術支援、システム構築まで幅広いサービスを提供しています",
+    "url": "https://www.ubtc.space/about",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Excel、メール",
+    "url": "http://universal-tech.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "Excel、メール",
+    "url": "https://universal-tech.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社ユニバーサル・スタジオ",
+    "url": "https://universal-studio.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "迷惑メール設定をされている方は、ドメイン「@universal-studio.jp」からの自動返信が届きますように設定後に送信をお願い致します",
+    "url": "https://universal-studio.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユニバーサルへのご連絡・ご質問・ご意見・お問い合わせは、下記をご利用ください",
+    "url": "https://j-uc.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせフォームの入力項目がわかりやすい",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせフォームが長すぎたり、入力エラーの説明がわかりにくかったりすると、ユーザーは途中であきらめます",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、問い合わせフォームを考えてみましょう",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、「サービス内容」「導入事例」「料金について」「よくある質問」「お問い合わせ」のように、何が書かれているか想像しやすい言葉にするだけで、使いやすさは大きく変わります",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "アクセス解析を見て、どのページで離脱しているのか、問い合わせフォームまで進んでいるのか、スマートフォンのユーザーが使いにくそうにしていないかを確認します",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "研究開発者に寄り添う金属試作加工業者｜ユニバーサル — 高品質・短納期・安心の試作加工品 ユニバーサルの得意領域 難形状の挑戦で獲得した 独自ノウハウによる高精度仕上げ 難形状加工 短納期小ロットの試作加工 受注～納品まで 平均納期7日間 特殊材加工の圧倒的な 経験と技術 多種多様な材質対応",
+    "url": "https://universal-tech.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "コイルの試作サービス（小ロット対応・量産も可） 日本ユニバーサル電... — 「コイル試作の駆け込み寺」 組立・巻線の事なら何でも御相談ください。 電気機器、通信機器に使用される各種コイル、アンテナ等、広範囲に渡る巻線を実現させます。 多種少量から量産まで（試作10日間）対応いたします。 こんなコイル、巻線がほしい、出来るのかなと思われた方、 組立 ...",
+    "url": "https://mono.ipros.com/product/detail/40351001/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユニバーサル — 会社概要 株式会社ユニバーサルは、東京都台東区台東二丁目5番11号に登記され、令和6年6月24日に設立されました。 代表取締役 加藤裕章のリーダーシップのもと、確かな技術と信頼を武器に、各業界で多岐にわたる事業を展開しております。",
+    "url": "http://universal-group.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・事業内容 | ユニバーサル・ビジネス・テクノロジー（UBTC） — ユニバーサル・ビジネス・テクノロジー株式会社（UBTC）の会社概要と事業紹介。業務用ブックスキャナー、マイクロフィルム電子化、プロジェクター、3D映像機器、花火制御システムを取り扱い、販売から技術支援、保守、ソフトウェア開発まで対応しています。",
+    "url": "https://www.ubtc.space/about",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – ユニバーサルライフ株式会社事業内容 – 株式会社ユニバーサル会社概要 – ユニバーサルホールディングス会社概要 | 株式会社ユニバーサル - JUC会社概要｜入院セットやリネンサプライのユニバーサルサービスグルー... — 【バリュー】 1．公平: お客様にとって最適な保険商品を公正に提案し、信頼を築く。 2．共創: お客様、保険会社、社員、株主と協力し、共に成長し、共に成功する。 3．貢献: 社会に対して責任を持ち、持続可能な発展に貢献する活動を積極的に推進する。 〒465-0011 名古屋市名東区山の手2丁目1203-2 TEL:052-715-3252 地域社会とともに 歩むこと 福祉・健康・食・暮らしに関わる事業を通じて、地域社会に安心とにぎわいを届けることを使命としています。地域に暮らす人々の声に耳を傾け、変化に応じた価値を提供しながら、地域とともに成長し続ける存在",
+    "url": "https://www.universal-life.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社ユニバーサル - JUC — それぞれの内容はお客様へ公開しており、生産工場や加工先につきましてもお客様から監査や訪問の要望をいただきました際は弊社担当社員による現地アテンドにも対応しております。 会社概要 ... 物流倉庫 所在地 〒300-1259 茨城県つくば市稲荷原1-518 TEL. 029 ...",
+    "url": "https://j-uc.co.jp/about-2",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜入院セットやリネンサプライのユニバーサルサービスグルー... — 会社概要 株式会社ユニバーサルサービス ... 株式会社ユニバーサルサービス東京 ... アクセス 株式会社ユニバーサルサービス 大阪環状線「大正」駅下車 徒歩5分 〒556-0027 大阪市浪速区木津川1-1-14 USビル TEL：06-6568-8800 / FAX：06-6568-8801 GoogleMAPで見る",
+    "url": "https://universal-service.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社ユニバーサル・スタジオ — お問い合わせ Contact すべての項目を入力して送信をして下さい。 送信が完了しますと自動返信が届きます。 迷惑メール設定をされている方は、ドメイン「@universal-studio.jp」からの自動返信が届きますように設定後に送信をお願い致します。",
+    "url": "https://universal-studio.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社ユニバーサル — 株式会社ユニバーサル (JUC)へのご連絡・ご質問・ご意見・お問い合わせは、お電話・メールまたはページ内のお問い合わせフォームをご利用ください。内容を確認させていただきました後、担当者よりご連絡させていただきます。",
+    "url": "https://j-uc.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ユニバーサル株式会社 — メールでのお問い合わせ universalhdg@gmail.com 24時間受付 2営業日以内に返信いたします",
+    "url": "https://universalhdg.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社ユニバーサル — フォーム内容を送信後24時間経過してもメールの返信がない場合はメールアドレスが間違っているか、または何らかの障害によりメールが届いてない場合がございます。 お手数ですが再度ご送信下さい。",
+    "url": "https://www.universal-japan.com/?page_id=74",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ユニバーサル — 必須 会社名 所属部署 必須 お名前 必須 メールアドレス 必須 電話番号 郵便番号 住所 必須 お問い合わせ内容 添付ファイル ※複数ファイルの場合、ZIPファイルにてお願いいたします。",
+    "url": "https://universal-tech.jp/kakou-soudan",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "金融庁がユニバーサルライフに立ち入り検査 「支社の別法人化」は社保... Oct 16, 2026 · 金融庁が、大阪市に本社を置く保険代理店ユニバーサルライフに立ち入り検査に入っていたことが、2026年10月16日に明らかになりました。生命保険と損害保険を合わせて30社超の商品を扱い、全国に約140の支社を展開する、いわゆる「乗合代理店」です。焦点は、支社を別の法人として運営する ...",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "【ユニバーサルイベント検定】公式テキスト全範囲の出るとこだけ ×300... Oct 3, 2026 · ユニバーサルイベント検定は、50問中35問以上の正解で合格できます 2026年度のユニバーサルイベント検定は、CBT方式の選択式50問で、試験時間は60分です。 配点は1問2点の100点満点で、 70点以上を得点すること が合格基準とされています。",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "【7つの視点で解説】ユニバーサルデザインとは？Webサイト制作で誤解... Jul 21, 2026 · 「ユニバーサルデザインとは、結局どんな意味なのか？」と聞かれたとき、なんとなく「誰にでもやさしいデザイン」「高齢者や障がいのある人向けの配慮」と答える方は多いかもしれません。 もちろん、その理解は間違いではありません。 しかし、Webサイト制作の現場では、この言葉が少し ...",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "身の回りのユニバーサルデザイン〜お金編〜｜ajike丨UX Design Nov 7, 2024 · 以前「身の回りのユニバーサルデザイン〜ボードゲーム編〜」で身の回りのユニバーサルデザインについてご紹介させていただきました。 記事の反響が大きかったので、今回はユニバーサルデザイン〜お金編〜として日本と世界のお金に施されたユニバーサルデザインについてまとめていき ...",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "金融庁がユニバーサルライフに立ち入り検査 「支社の別法人化」は社保逃れか、急成長する保険代理店ビジネスの死角｜宮野宏樹",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "金融庁がユニバーサルライフに立ち入り検査 「支社の別法人化」は社保逃れか、急成長する保険代理店ビジネスの死角",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "金融庁が、大阪市に本社を置く保険代理店ユニバーサルライフに立ち入り検査に入っていたことが、2026年10月16日に明らかになりました。生命保険と損害保険を合わせて30社超の商品を扱い、全国に約140の支社を展開する、いわゆる「乗合代理店」です。焦点は、支社を別の法人として運営する仕組みと、そこに流れる報酬の実態です。保険業法が禁じる「保険募集の再委託」にあたらないか、そして社会保険料の負担を不当に抑えていなかったか。この2つの疑いが報じられています。",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、報じられている事実を整理したうえで、「支社の別法人化」がなぜ問題になり得るのかを、保険業法と社会保険の両面からかみ砕いて解説します。あわせて、昨秋に続く2社目となる今回の検査が、保険代理店業界全体にとって何を意味するのかを考えます。なお、本稿執筆時点で、検査の結果や行政処分の有無、同社の見解は公表されていません。以下はあくまで報道ベースの「疑い」であり、違法と確定したものではない点を、最初にお断りしておきます。",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "2026年10月16日、日本経済新聞電子版と東洋経済オンラインが相次いで、金融庁によるユニバーサルライフへの立ち入り検査を報じました。報道の要点は次のとおりです。",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "金融庁（東洋経済の報道では近畿財務局とともに）が、保険代理店ユニバーサルライフ（大阪市）に立ち入り検査に入っていた",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "検査では、支社を別法人として運営する仕組みや、報酬の支払いの実態を調べている",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "保険業法で認められていない保険募集業務の再委託などを通じて、社会保険料の負担を抑えていた可能性がある",
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "pass": 3
+   },
+   {
+    "quote": "【ユニバーサルイベント検定】公式テキスト全範囲の出るとこだけ○×300問！2026年度版｜直前ノート",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "【ユニバーサルイベント検定】公式テキスト全範囲の出るとこだけ○×300問！2026年度版",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサルイベント検定の勉強を一通り終えても、補助犬を連れた来場者への対応、手話通訳・字幕・文字情報による情報保障、緊急時の避難支援など、似た配慮が並ぶところで迷うことはありませんか？",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "支援の対象・手段・本人への確認の有無を入れ替えた文章について、正しいか間違っているかを繰り返し判断することで減らせます。",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、公式テキスト『いま、求められるユニバーサルイベント』の試験範囲をもとに、",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度の実施情報に対応した2026年度版です。",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "※最下部のボタンからPDFを購入後、1分で解き始められます。",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "全300問（PDF76ページ）で、試験直前に公式テキストの全範囲を解き直せる",
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "pass": 3
+   },
+   {
+    "quote": "【7つの視点で解説】ユニバーサルデザインとは？Webサイト制作で誤解の多いIT用語をやさしく整理｜株式会社クロト | webマーケティング、システム開発、web制作などで約20年",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "【7つの視点で解説】ユニバーサルデザインとは？Webサイト制作で誤解の多いIT用語をやさしく整理",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社クロト | webマーケティング、システム開発、web制作などで約20年",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "「ユニバーサルデザインとは、結局どんな意味なのか？」と聞かれたとき、なんとなく「誰にでもやさしいデザイン」「高齢者や障がいのある人向けの配慮」と答える方は多いかもしれません。",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、その理解は間違いではありません。",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、Webサイト制作の現場では、この言葉が少しあいまいに使われすぎていることがあります。",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、文字を大きくすること、色を見やすくすること、スマートフォンで見られるようにすることだけを「ユニバーサルデザイン」と考えてしまうケースです。",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "本来、ユニバーサルデザインとは、年齢、性別、身体的な特徴、ITへの慣れ、不慣れに関係なく、できるだけ多くの人が使いやすい状態を目指す考え方です。",
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "pass": 3
+   },
+   {
+    "quote": "身の回りのユニバーサルデザイン〜お金編〜｜ajike丨UX Design",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   },
+   {
+    "quote": "以前「身の回りのユニバーサルデザイン〜ボードゲーム編〜」で身の回りのユニバーサルデザインについてご紹介させていただきました。",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   },
+   {
+    "quote": "記事の反響が大きかったので、今回はユニバーサルデザイン〜お金編〜として日本と世界のお金に施されたユニバーサルデザインについてまとめていきたいと思います！",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサルデザインとは、年齢、性別、文化の違い、障害の有無によらず、誰にとってもわかりやすく、使いやすい設計のことを指します。",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   },
+   {
+    "quote": "普段何気なく使用しているお金もユニバーサルデザインが考えられていることを知っていますか？",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   },
+   {
+    "quote": "いろんな人が利用する世界中のお金は、「誰にとってもわかりやすい・使いやすい」様々な工夫が施されています。",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   },
+   {
+    "quote": "ロービジョンの方でも紙幣を識別できるよう、触ってわかる工夫が世界の紙幣に施されています。",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   },
+   {
+    "quote": "旧紙幣は識別マークは全て表面の右下と左下にあり、よく触って確かめないと分からないようになっていました。",
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ユニバーサルAC (@universal_ac777) / X ユニバーサルエンターテインメントアスリートクラブの公式アカウントです。大会結果・予定、選手の声など、様々な情報を配信します。原則返信は致しません。お問い合わせは公式HPから宜しくお願いします。",
+    "url": "https://x.com/universal_ac777",
+    "pass": 3
+   },
+   {
+    "quote": "NBCユニバーサル公式 (@NBCUniversal_jp) / X NBCユニバーサルの公式アカウントです。ユニバーサル作品に関する公式グッズやコンテンツの最新情報をお届けします。 ブルーレイ・DVD情報は@happinet_pをご覧ください。",
+    "url": "https://x.com/NBCUniversal_jp",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサル・ピクチャーズ公式 (@universal_eiga) / X ユニバーサル・ピクチャーズ公式アカウントです。 新作映画の最新情報をお届けします！ #ディスクロージャーデイ #バイオレント・ナイト2 #ココメロンザムービー #ノット・アローン",
+    "url": "https://x.com/universal_eiga",
+    "pass": 3
+   },
+   {
+    "quote": "邦楽Legends | ユニバーサル ミュージック (@UNIVERSAL_USM) / X 邦楽Legends | ユニバーサル ミュージック @UNIVERSAL_USM Apr 1 #高中正義 、海外でブレイク中 サブスク再生の9割超が海外、10～20代中心に支持拡大 | オリコンニュース（ORICON NEWS） @oricon 高中正義、海外でブレイク中 サブスク再生の9割超が海外、10〜20代中心に支持 ...",
+    "url": "https://x.com/UNIVERSAL_USM",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサル・スタジオ・ジャパン公式 (@USJ_Official) / X イベント＆キャンペーンなど様々な情報をお届け パークの一日をもっと楽しく、そして、皆さんの日常にも、超元気💪を届けられるよう投稿します💬 #USJ ※原則DMへの返信は行っておりませんので、ご了承ください ユニバーサル・スタジオ・ジャパン/USJ",
+    "url": "https://x.com/USJ_Official",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサル・スタジオ・ジャパン公式 on X: \" この投稿をリポストで... Jun 18, 2026 · 応募方法： ユニバーサル・スタジオ・ジャパン公式Xアカウントをフォローし、上記投稿をリポストで応募完了！ 今年だけの最高の思い出をみんなでつくろう 詳しくはこちら 25周年“Discover U!!!”",
+    "url": "https://x.com/USJ_Official/status/2067442180692513137",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ユニバーサル・スタジオ・ジャパン / Universal Studios Japan (USJ)ユニバーサル・ピクチャーズ - FacebookFacebookHounds Town Orlando - Universal Private Group | FacebookBeta Marine, Universal And Kubota Marine Engine GroupDell Universal Docking Station with charger NEW ... - Facebook株式会社ユニバーサル - Facebook ユニバーサル・スタジオ・ジャパン / Universal Studios Japan (USJ), Osaka. 451,391 followers · 2,879 talking about this · 1,881,398 were here. ユニ",
+    "url": "https://www.facebook.com/UniversalStudiosJapan/",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサル・ピクチャーズ - FacebookFacebookHounds Town Orlando - Universal Private Group | FacebookBeta Marine, Universal And Kubota Marine Engine GroupDell Universal Docking Station with charger NEW ... - Facebook株式会社ユニバーサル - Facebook ユニバーサル・ピクチャーズ. 33,193,242 followers · 10 talking about this. ユニバーサル・ピクチャーズ公式Facebookページです。 新作映画の情報をお届けします。 Log into Facebook to connect with friends, family, and people you kn",
+    "url": "https://www.facebook.com/universal.eiga/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユニバーサル - Facebook Sep 6, 2025 · 株式会社ユニバーサル. 64 likes · 1 talking about this. 介護保険住宅改修工事・介護リフォーム・増改築工事・リフォーム・リノ",
+    "url": "https://www.facebook.com/universal20141001/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://universal-tech.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/kakou-soudan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/am-material",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/facility",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/prototype",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/5jiku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/am-material",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-tech.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/kakou-soudan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/kakou-soudan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/am-material",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/facility",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/prototype",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-tech.jp/5jiku",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://universal-tech.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://universal-group.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ubtc.space/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.universal-life.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universal-studio.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j-uc.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universalhdg.com/contact.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/55clotho/n/n123472d07ff7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ajike/n/n2ba9cf058b05",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/universal_ac777",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NBCUniversal_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/universal_eiga",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/UNIVERSAL_USM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/UniversalStudiosJapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/universal.eiga/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/universal20141001/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/USJ_Official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/USJ_Official/status/2067442180692513137",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NBCUniversal_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ユニバーサル 取扱製品 試作 小ロット",
+   "results": [
+    "https://universal-tech.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.few.co.jp/small-lot/",
+    "https://kouno-ss.com/small-lot/",
+    "https://mono.ipros.com/product/detail/40351001/",
+    "https://mono.ipros.com/product/detail/40351002/",
+    "https://www.universe-kk.co.jp/extrusion/oem/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル 会社概要 事業内容",
+   "results": [
+    "http://universal-group.jp/",
+    "https://www.ubtc.space/about",
+    "https://www.universal-life.co.jp/company/",
+    "https://j-uc.co.jp/about-2",
+    "https://universal-service.co.jp/company/",
+    "https://www.universal-japan.com/?page_id=240",
+    "https://universal-hd.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル お問い合わせ メール",
+   "results": [
+    "https://universal-studio.jp/contact/",
+    "https://j-uc.co.jp/contact",
+    "https://universalhdg.com/contact.html",
+    "https://www.universal-japan.com/?page_id=74",
+    "https://universal-tech.jp/kakou-soudan",
+    "https://www.usj.co.jp/web/ja/jp/contact-us",
+    "https://s.usj.co.jp/inquiries/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ユニバーサル",
+   "results": [
+    "https://note.com/hirokimiyano/n/n8c46d323d71c",
+    "https://note.com/chokuzen_note/n/n0ce9a1400cfa",
+    "https://note.com/55clotho/n/n123472d07ff7",
+    "https://note.com/ajike/n/n2ba9cf058b05",
+    "https://note.com/fine_donkey5326/n/n402cc08be6ca",
+    "https://note.com/artoday/n/n911ba9feeb10",
+    "https://note.com/matsukawa_design/n/nbce94ef5cff3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ユニバーサル",
+   "results": [
+    "https://x.com/universal_ac777",
+    "https://x.com/NBCUniversal_jp",
+    "https://x.com/universal_eiga",
+    "https://x.com/UNIVERSAL_USM",
+    "https://x.com/USJ_Official",
+    "https://x.com/umusicjapan",
+    "https://x.com/UNIVERSAL_INTER"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ユニバーサル",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ユニバーサル",
+   "results": [
+    "https://www.facebook.com/UniversalStudiosJapan/",
+    "https://www.facebook.com/universal.eiga/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/universal20141001/",
+    "https://business.facebook.com/groups/437988160961723/",
+    "https://l.facebook.com/marketplace/item/1066192406066157/",
+    "https://business.facebook.com/groups/1524603147834321/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.universal-music.co.jp/n/nae2ba01825ea",
+    "https://www.itmedia.co.jp/business/articles/2611/02/news026.html",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.universal-music.co.jp/m/mc32156660cc4",
+    "https://note.com/legit_pipit4683/n/n819d44e2b66e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル X 投稿",
+   "results": [
+    "https://x.com/USJ_Official",
+    "https://x.com/USJ_Official/status/2067442180692513137",
+    "https://x.com/NBCUniversal_jp",
+    "https://search.yahoo.co.jp/realtime/search/ユニバーサルスタジオジャパン/",
+    "https://x.com/uni_horror/status/2114914998904578521",
+    "https://x.com/USJ_Official/status/2096070864504824090",
+    "https://search.yahoo.co.jp/realtime/search/usj/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部23頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部23頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部23頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部23頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部23頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部23頁・検索9回）"
+ }
+}

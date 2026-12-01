@@ -1,0 +1,887 @@
+{
+ "name": "株式会社協和テクニカ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:06:56.520564+00:00",
+ "official_url": "https://www.kyowa-tech.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "埼玉県熊谷市小江川2121",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "埼玉県熊谷市小江川2121",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒360-0103 埼玉県熊谷市小江川２１２１",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "106名",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "106名",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "８０名",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "自動車部品・産業機関連製品　建築資材　精密電子金属部品 試作/開発　プレス金型設計製作・販売、各種治具設計製作・販売",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "自動車部品・産業機関連製品・建築資材　精密電子金属部品 試作/開発　プレス金型設計製作・販売、各種治具設計製作・販売",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年商",
+    "value": "20億円",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "label": "年商",
+    "value": "20億円",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場",
+    "value": "敷地・建物（延）面積 ２１，５１５㎡ 敷地 ２０，６１９㎡ 主要建物 工場 ５棟 ５，３４２㎡ 倉庫 ３棟 １，３９９㎡ 事務所 １棟 ３１４㎡ 福利厚生施設 3棟 ５３０㎡",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "label": "工場",
+    "value": "敷地・建物（延）面積 ２１，５１５㎡ 敷地 ２０，６１９㎡ 主要建物 工場 ５棟 ５，３４２㎡ 倉庫 ３棟 １，３９９㎡ 事務所 １棟 ３１４㎡ 福利厚生施設 3棟 ５３０㎡",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主取引先 ※順不同",
+    "value": "自動車部品：しげる工業㈱　㈱タチエス　 ㈱ベステックスキョーエイ　 ヒルタ工業㈱　　東プレ㈱　自動車精工㈱ 産機部品　：しげる工業㈱ 電子部品　：東プレ㈱ 建築資材　：三晃金属工業㈱",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "label": "主取引先 ※順不同",
+    "value": "自動車部品：しげる工業㈱ 　㈱ベステックスキョーエイ　ヒルタ工業㈱ 東プレ㈱  自動車精工㈱ 産機部品　：しげる工業㈱ 電子部品　：東プレ㈱ 建築資材　：三晃金属工業㈱",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "しげる工業株式会社　　株式会社タチエス 株式会社ベステックスキョーエイ　　東プレ株式会社 三晃金属工業株式会社　　自動車精工株式会社",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "清水　総一郎",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、締結工程、組立の一貫製造でお客様にお届けする事により社会貢献を続ける企業です",
+    "url": "https://kyowa-tech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "日々生み出されるものづくりへの高い探求心が、より良い製品の誕生に繋がっています",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "多様な形状、小ロット対応、現行品の改良から大ロット製品まで、機械と人の手による高度な加工技術によりお客様の「欲しい」を実現させます",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動化設備は、作業効率、品質、生産性の向上など様々な側面から改良を重ね、製品の品質、安定供給に大きく貢献しております",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではこのように溶接設備と技術を駆使し、さまざまな製品の加工が可能です",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "順送工程で加工ができない製品をタンデムプレスで加工します",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 - 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、組立の一貫製造で",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "大ロット製品も自社構想設備で、高品質、省人化を実現しお客様への安定供給をお約束致します",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・産業機関連製品 建築資材 精密電子金属部品",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、組立の一貫製造で良品をお客様にお届けすることにより社会貢献を続ける企業であります",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "「深セン公華金属製品有限公司」の設立を開始",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "「深セン公華金属製品有限公司」工場増築完成",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、自動車部品や産業機械、精密電子製品において、試作・開発から最終組立まで一貫製造することで、お客様の課題解決に貢献しています",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、自動車 建設機械用金属製品の試作・共同開発から、",
+    "url": "https://kyowa-tech.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車と精密電子製品において、試作/開発から、金型作製、プレス加工、各種溶接、組立の一貫製造で良品をお客様にお届けすることにより社会貢献を続ける企業であります",
+    "url": "https://www.kyowa-tech.com/recruit/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "順送工程で加工ができない製品をタンデムプレスで加工します",
+    "url": "https://www.kyowa-tech.com/recruit/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・産業機関連製品・建築資材 精密電子金属部品",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発から金型作製、プレス加工、溶接、組立までを一貫生産し、ここで生まれた製品は全世界で使用される自動車、建設機械などに搭載されています",
+    "url": "https://www.kyowa-tech.com/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は品質至上に徹し、お客様の信頼と満足を得る製品を提供する為に、常に信頼度向上と競争力の強化を図り全社一丸となり鋭意努力しています",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、締結工程、組立の一貫製造でお客様にお届けする事により社会貢献を続ける企業です",
+    "url": "https://kyowa-tech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "構想・設計段階から、金型製作・試作・量産まで",
+    "url": "https://kyowa-tech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "多様な形状、小ロット対応、現行品の改良から大ロット製品まで、機械と人の手による高度な加工技術によりお客様の「欲しい」を実現させます",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "・「小ロット」でも必要な数だけ短納期で柔軟に対応してくれた",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、組立の一貫製造で",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "多様な形状、小ロット対応、現行品の改良もお気軽にご相談下さい",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作/開発 プレス金型設計製作・販売、各種治具設計製作・販売",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、組立の一貫製造で良品をお客様にお届けすることにより社会貢献を続ける企業であります",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、自動車部品や産業機械、精密電子製品において、試作・開発から最終組立まで一貫製造することで、お客様の課題解決に貢献しています",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、自動車 建設機械用金属製品の試作・共同開発から、",
+    "url": "https://kyowa-tech.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発から金型作製、",
+    "url": "https://www.kyowa-tech.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車と精密電子製品において、試作/開発から、金型作製、プレス加工、各種溶接、組立の一貫製造で良品をお客様にお届けすることにより社会貢献を続ける企業であります",
+    "url": "https://www.kyowa-tech.com/recruit/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作/開発 プレス金型設計製作・販売、各種治具設計製作・販売",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発から金型作製、プレス加工、溶接、組立までを一貫生産し、ここで生まれた製品は全世界で使用される自動車、建設機械などに搭載されています",
+    "url": "https://www.kyowa-tech.com/recruit/about.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社協和テクニカ｜金属加工・金型製作・精密測定 - 埼玉県熊谷市、金属加工を中心に展開する株式会社協和テクニカのWebサイトです",
+    "url": "https://kyowa-tech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、締結工程、組立の一貫製造でお客様にお届けする事により社会貢献を続ける企業です",
+    "url": "https://kyowa-tech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "構想・設計段階から、金型製作・試作・量産まで",
+    "url": "https://kyowa-tech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の保管場所、足りていますか？",
+    "url": "https://kyowa-tech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 - 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "信頼のおける協力金型メーカーと共に、短工期にて、ハイクオリティかつ迅速な対応の実現を可能にしております",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "スポット溶接ロボット、アーク溶接を自動化することで、少人数での生産体制を構築し、コスト削減と安定した品質を確保しています",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "品質、生産性を考慮し、経験に基づいた溶接治具を製作、販売いたします",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型制作・設計にお困りの方いらっしゃいませんか？",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社で設計〜製作だから高精度の金型を素早く納品することができます",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "打ち合わせた内容を元に、金型設計者が設計図を作成",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "屋外金型棚にお困りの方いらっしゃいませんか？",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "製造現場の環境改善をサポートする屋外金型棚を提供しています",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "「金型が倉庫を圧迫している」「保管スペースを確保したい」といった",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 - 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、組立の一貫製造で",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "協和テクニカでは、自動車用のシートフレームを高度な加工技術で提供しております",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 - 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・産業機関連製品 建築資材 精密電子金属部品",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作/開発 プレス金型設計製作・販売、各種治具設計製作・販売",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品：しげる工業㈱ ㈱タチエス ㈱ベステックスキョーエイ ヒルタ工業㈱ 東プレ㈱ 自動車精工㈱",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、組立の一貫製造で良品をお客様にお届けすることにより社会貢献を続ける企業であります",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "T.C計画スタ－トに依り技術部門の強化、及び金型設備の増強とNC化を企画する",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "一貫型連続溶接ロボットシステムを構築、稼働開始",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、自動車部品や産業機械、精密電子製品において、試作・開発から最終組立まで一貫製造することで、お客様の課題解決に貢献しています",
+    "url": "https://kyowa-tech.com/info.html",
+    "pass": 1
+   },
+   {
+    "quote": "数字で見る協和テクニカ - 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、自動車 建設機械用金属製品の試作・共同開発から、",
+    "url": "https://kyowa-tech.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型・治具作製、プレス加工、各種溶接、締結工程、組立の一貫製造で良品をお客様にお届けする事で社会貢献を続ける企業です",
+    "url": "https://kyowa-tech.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発から金型作製、",
+    "url": "https://www.kyowa-tech.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界で使用される自動車、建設機械",
+    "url": "https://www.kyowa-tech.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "- 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/jizokukeizoku.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社協和テクニカ 自動車のシ－トフレ－ム 金属パ－ツを供給するグロ－バル・カンパニー",
+    "url": "https://kyowa-tech.com/jizokukeizoku.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の保管場所、足りていますか？",
+    "url": "https://kyowa-tech.com/jizokukeizoku.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車と精密電子製品において、試作/開発から、金型作製、プレス加工、各種溶接、組立の一貫製造で良品をお客様にお届けすることにより社会貢献を続ける企業であります",
+    "url": "https://www.kyowa-tech.com/recruit/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "2台1組のロボットアームで、治具内に成型されている鉄材を一気に溶接",
+    "url": "https://www.kyowa-tech.com/recruit/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "協和テクニカでは、従来からの金属部品加工のみならず、パンチングメタルを使用した部品の製作、金型の製作、制作物の三次元測定業務など多彩に提供しています",
+    "url": "https://www.kyowa-tech.com/recruit/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・産業機関連製品・建築資材 精密電子金属部品",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作/開発 プレス金型設計製作・販売、各種治具設計製作・販売",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品：しげる工業㈱ ㈱ベステックスキョーエイ ヒルタ工業㈱",
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "協和テクニカは、自動車のシートフレームやインパネ構成部品を中心としたものづくり企業です",
+    "url": "https://www.kyowa-tech.com/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発から金型作製、プレス加工、溶接、組立までを一貫生産し、ここで生まれた製品は全世界で使用される自動車、建設機械などに搭載されています",
+    "url": "https://www.kyowa-tech.com/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、ＯＡ機器部品、建設関連部材等の金属プレス加工、及び 各種プレス金型設計製作・各種治具設計製作・ロボット各種溶接",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   },
+   {
+    "quote": "主に自動車用重要保安部品の金型製造、及び金属プレス加工から最新鋭 ロボットと自社設計治具による高品質、高精度、高効率なＣＯ",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社協和テクニカ 自動車のシ－トフレ－ム 金属パ－ツを供給するグロ－バル・カンパニー",
+    "url": "https://kyowa-tech.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社協和テクニカ｜金属加工・金型製作・精密測定 - 埼玉県熊谷市... — 埼玉県熊谷市、金属加工を中心に展開する株式会社協和テクニカのWebサイトです。",
+    "url": "https://kyowa-tech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品一覧 - 株式会社協和テクニカ｜金属加工・金型製作・精密測定 — PRODUCT 製品一覧 弊社は自動車部品、産業機械用金属製品を、試作・共同開発から、金型・治具作製、プレス加工、各種溶接、組立の一貫製造で 良品をお客様にお届けすることにより社会貢献を続ける企業であります。",
+    "url": "https://kyowa-tech.com/pro.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 株式会社協和テクニカ｜金属加工・金型製作・精密測定 — BUSINESS 事業内容 協和テクニカは、生産性向上のための道具としてDXを積極的に取り入れております 工程内の単調な仕事や重労働を自動化することで、作業者負担を減らし、付加価値の高い仕事に注力しています。",
+    "url": "https://kyowa-tech.com/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社協和テクニカ｜金属加工・金型製作・精密測定 - 埼玉県熊谷市... — 株式会社協和テクニカ 埼玉県熊谷市小江川2121 電話：048-536-1633（代） FAX：048-536-5447 事業内容 設計・開発担当者の方へ 溶接 プレス 治具 3Dスキャナ測定器 金型制作・設計 屋外金型棚制作・設計 主要設備 数字で見る協和テクニカ ビジネスパートナー募集",
+    "url": "https://kyowa-tech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社協和テクニカ - kumatetsu.jp企業情報 ｜ 特殊印刷・光る印刷・ラミコート・ホログラムなら協和テ...会社概要 | 株式会社 協和テクノロジー会社概要 | 電気柵など鳥獣害対策なら協和テクノ株式会社会社概要 – 株式会社協和 — 株式会社協和テクニカの公式サイトです。製品情報やサービス内容をご覧いただけます。 埼玉県戸田市の表面加工会社・協和テックの企業情報ページ。特許技術「LCコート」を生んだ創業30余年の挑戦、企業理念・事業内容・会社概要・沿革・サステナビリティの取り組みをご紹介します。 日本語 English Home ホーム About Us 会社概要 Project 主な実績一覧 Recruit 採用情報 Contact お問合せ 弊社は、昭和44年に開業し、トランス・電子部品の製造を行ってまいりましたが、時代の移り変わりと共に、事業内容も少しずつ変化し、19",
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社協和テクニカ｜金属加工・金型製作・精密測定 — 株式会社協和テクニカ 埼玉県熊谷市小江川2121 電話：048-536-1633（代） FAX：048-536-5447 事業内容 設計・開発担当者の方へ 溶接 プレス 治具 3Dスキャナ測定器 金型制作・設計 屋外金型棚制作・設計 主要設備 数字で見る協和テクニカ ビジネスパートナー募集",
+    "url": "https://kyowa-tech.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社協和テクニカル — Information 〒252-1125 神奈川県綾瀬市吉岡東2丁目3番地3号 TEL : 0467-76-6922 FAX : 0467-78-7839 Menu トップページ 事業内容ページ 会社概要ページ 主要設備ページ アクセスページ お問い合わせページ Maps and Contact",
+    "url": "http://www.mail-kyowa-tec.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜協和テクニカ採用サイト — 埼玉県熊谷市、金属加工を中心に展開する株式会社協和テクニカのWebサイトです。",
+    "url": "https://kyowa-tech.com/recruit/contact.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社協和テクニカ｜金属加工・金型製作・精密測定",
+    "url": "https://kyowa-tech.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社協和テクニカ | Kumagaya-shi Saitama - Facebook Sep 17, 2020 · 株式会社協和テクニカ, Kumagaya-shi. 1 like. 自動車と精密電子製品において、試作/開発から、金型作製、プレス加工、",
+    "url": "https://www.facebook.com/kyowatech/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社協和テクニカ - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/株式会社協和テクニカ-148583832480349/",
+    "pass": 3
+   },
+   {
+    "quote": "I Smart Technologies - Facebook Oct 26, 2025 · たします。 ①協和テクニカ様工場見学 iXacsを使い倒しているユーザー様の工場をご覧い ただけます。 大好評につき、第2回が開催決定！ ”パクリ大歓迎！ 協和テクニカのノウハウを持ち帰っ てください\"とのコメントもいただいております！",
+    "url": "https://www.facebook.com/I-Smart-Technologies-787846324724275/",
+    "pass": 3
+   },
+   {
+    "quote": "I Smart Technologies - Facebook Aug 6, 2026 · ①協和テクニカ様工場見学 iXacsを使い倒しているユーザー様の工場をご覧い ただけます。 大好評につき、第2回が開催決定！ ”パクリ大歓迎！ 協和テクニカのノウハウを持ち帰っ てください\"とのコメントもいただいております！",
+    "url": "https://www.facebook.com/p/I-Smart-Technologies-100063554861392/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kyowa-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/pro.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/jizokukeizoku.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.com/recruit/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.com/recruit/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.com/recruit/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.com/recruit/newgraduate.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.com/recruit/experience.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.com/recruit/staff.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kyowa-tech.com/recruit/img/comp_title.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyowa-tech.com/cms/wp-content/themes/theme019/img/main3_p1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyowa-tech.com/cms/wp-content/themes/theme019/img/main3_p4.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kyowa-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mixercoltd.com/production-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kumatetsu.jp/k3/k3.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowa-tech.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.mail-kyowa-tec.co.jp/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyowa-tech.co.jp/contact/form.html?ref=contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kyowatech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社協和テクニカ-148583832480349/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/I-Smart-Technologies-787846324724275/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/I-Smart-Technologies-100063554861392/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "協和テクニカ 取扱製品 試作 小ロット",
+   "results": [
+    "https://kyowa-tech.com/",
+    "https://mixercoltd.com/production-system/",
+    "https://morpha.co.jp/work/precision/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kyowa-tech.com/pro.html",
+    "https://technica.jp/content/bankin",
+    "https://www.moharatechnica.co.jp/strength/support/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "協和テクニカ 会社概要 事業内容",
+   "results": [
+    "https://kyowa-tech.com/business.html",
+    "https://kyowa-tech.com/",
+    "http://www.kumatetsu.jp/k3/k3.htm",
+    "https://www.kyowatech.co.jp/about/",
+    "https://www.kyowatecno.jp/company/",
+    "https://www.kyj.co.jp/aboutus/",
+    "https://www.kyowa-tech.co.jp/aboutus/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "協和テクニカ お問い合わせ メール",
+   "results": [
+    "https://kyowa-tech.com/contact.html",
+    "http://www.mail-kyowa-tec.co.jp/inquiry.html",
+    "https://www.kyowa-tech.co.jp/contact/form.html?ref=contact",
+    "https://kyowa-tech.com/recruit/contact.html",
+    "https://kyowajpn.co.jp/contact/",
+    "https://www.kyowatecno.jp/contact/",
+    "http://kyowa-tech.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 協和テクニカ",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dacovasystems/n/n95917c53aea5",
+    "https://note.com/dacovasystems/n/n398ebe5cc9f2",
+    "https://note.com/rerere_workar/n/n2e458087f467",
+    "https://note.com/toyo_magazine/n/n446378fab10c",
+    "https://note.com/tetraaviation/n/nf0da0008d9e4",
+    "https://note.com/givegift/n/na6f2a7d556c9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 協和テクニカ",
+   "results": [
+    "https://x.com/tecnica_photo/status/2043140698409721950",
+    "https://x.com/technicamc",
+    "https://x.com/tech2co_tech2ca",
+    "https://x.com/facekyowa",
+    "https://x.com/kyowa_hyponica",
+    "https://x.com/kyowa_kiko",
+    "https://x.com/kahoparts/status/2068902491186761733"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 協和テクニカ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 協和テクニカ",
+   "results": [
+    "https://www.facebook.com/kyowatech/",
+    "https://www.facebook.com/株式会社協和テクニカ-148583832480349/",
+    "https://www.facebook.com/I-Smart-Technologies-787846324724275/",
+    "https://www.facebook.com/p/I-Smart-Technologies-100063554861392/",
+    "https://www.facebook.com/kyowatech/posts/105537824636015/",
+    "https://www.facebook.com/p/旭鉄工株式会社-100071653911568/",
+    "https://www.facebook.com/100071653911568/posts/本日は現在参加者募集中の工場見学についてご案内いたします①協和テクニカ様工場見学-ixacsを使い倒しているユーザー様の工場をご覧いただけます大好評につき第2回/555216643543461/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "協和テクニカ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://yokotablog.com/sadaaki-kato-profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "協和テクニカ X 投稿",
+   "results": [
+    "https://kyowa-tech.com/",
+    "https://kyowa-tech.com/dx.html",
+    "https://www.instagram.com/kyowatech1957/",
+    "https://www.instagram.com/p/DQeBMPMEqfJ/",
+    "https://www.istc.co.jp/ixacs-case",
+    "https://x.com/technicamc/status/2121846059244888527",
+    "https://x.com/technicamc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取扱材料": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部13頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部13頁・検索9回）"
+ }
+}

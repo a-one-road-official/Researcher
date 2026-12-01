@@ -8,9 +8,99 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-09T20:13:06.507555+00:00",
+ "researched_at": "2026-12-01T08:32:27.671148+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "Yes, depending on the method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Person and company names should not use identical matching rules because the way they are written and saved in systems varies significantly. For instance, person-name matching may require nickname dictionaries, phonetic methods, and culturally appropriate normalization. Company-name matching frequently requires legal-suffix removal, token comparison, and known business aliases.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Fuzzy matching algorithms measure similarity in different ways. Some count character edits, while others compare tokens, pronunciation, or term frequency. The appropriate method depends on the type of variation in the data.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Token-based methods compare words or groups of characters instead of treating the entire value as one continuous string.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A longstanding method primarily designed for English surnames.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Phonetic methods can identify variations such as “Smith” and “Smyth,” but they should not be used as the only matching signal. Different people may have names that produce the same phonetic code, and performance can vary across languages and naming conventions.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Semantic vector matching is not a traditional fuzzy string-matching algorithm. It is a complementary method that may be useful for long product descriptions, document matching, or multilingual text. Names, identifiers, and structured customer records generally still require character, phonetic, token, and field-level comparisons.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Choose a Fuzzy Matching Algorithm",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Suitable starting method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Metaphone, NYSIIS, or another phonetic method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multiple field-specific methods combined with rules or probabilistic scoring",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A person-name field might use Jaro-Winkler and a phonetic method, while an address field uses token and n-gram comparisons. Email addresses, phone numbers, and account identifiers may require exact or specially normalized comparisons.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Probabilistic record linkage is not itself a fuzzy string algorithm. It is a framework for combining evidence from several fields. Fuzzy similarity scores can serve as inputs to that framework alongside exact agreements, missing-value handling, and contradictory evidence. See",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Validate candidate algorithms using labeled matches and non-matches from the actual dataset. Generic benchmarks cannot determine which method will produce the best precision and recall for a particular organization.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Build a Reliable Fuzzy Matching Workflow",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "名寄せシステム開発の進め方/やり方/流れや方法/手法/工程/手順 - ブログ｜株式会社ripla",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
@@ -560,6 +650,96 @@
   ],
   "実例": [
    {
+    "quote": "What Is Fuzzy Matching? How It Works, Algorithms, and Examples",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Standardize case, punctuation, spacing, abbreviations, and field formats so superficial differences do not distort the comparison.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "For example, a high name-similarity score may not be sufficient when two customers share a common name. Agreement on address, email, phone number, date of birth, or another attribute provides stronger evidence.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "There is no universal score that guarantees a correct match. Thresholds must be tested against labeled examples from the organization’s own data.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "by the Social Security Administration (SSA) and the Department of Transportation (DOT) revealed more than 3200 cases of pilots misusing their Social Security Numbers to claim disability benefits.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This case, though more than two decades old, is a great example of what fuzzy matching can do and why it matters in real-world business scenarios involving data. Without fuzzy logic, many risky or fraudulent patterns would remain unidentified.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A similar name should not automatically cause records to be merged because two people can have the exact same name but not have any other information that matches. Supporting attributes such as address, email, phone number, date of birth, tax identifier, or account information should also be evaluated. For additional examples, see the guide to",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "measures the minimum number of insertions, deletions, and substitutions needed to transform one value into another. For example, changing “Jon” to “John” requires inserting one character.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "divides a value into overlapping character sequences. For example, the bigrams in “DATA” include “DA,” “AT,” and “TA.” Two values with many shared n-grams receive a higher similarity score.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Phonetic algorithms encode words according to how they sound. Common examples include:",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Requires training examples and implementation work",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Normalizing case, whitespace, and punctuation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Convert all text to upper or lower case.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Example comparison method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "These weights are only an example. The appropriate values depend on field reliability, uniqueness, missing-data patterns, and the cost of an incorrect match.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
     "quote": "業務担当者が正解ラベルを付け、結果と照合します",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
@@ -934,6 +1114,24 @@
   ],
   "突き合わせ・推定": [
    {
+    "quote": "Keep a separate holdout set that was not used to configure algorithms, weights, or thresholds. This provides a more realistic estimate of performance on unseen records.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Produces an overly optimistic performance estimate",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "No. Fuzzy matching measures similarity between values. Probabilistic matching combines evidence from several fields to estimate whether complete records belong to the same entity. Fuzzy scores can be used as inputs within a probabilistic or rule-based record-matching workflow.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
     "quote": "データ棚卸しから始め、判定を正解例で検証し、段階的に移行して定着させます",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
@@ -1090,7 +1288,123 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The most common mistake is jumping to algorithm configuration without understanding the data. Profile every source to identify completeness rates, format patterns, and duplicate distributions, because this step takes days while skipping it costs weeks of rework.",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "本記事では、名寄せロジックの基本構造から、企業・個人・ECデータ別のキー設計、アルゴリズムの選び方、Excelや専用ツールを使った実装手順、そして運用でよく起きる失敗とその回避策まで、実務に直結する内容を順に整理しています",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せの実装経験がある担当者でも、同じ失敗パターンに繰り返し陥ることがあります",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここでは代表的な4つの失敗パターンを、発生原因・影響・回避策のセットで整理します",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗1：クレンジング不足のままマッチングを実行し精度が出ない",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗2：キー設定が甘く誤統合（false positive）が発生する",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗3：個人情報の誤統合によるプライバシーリスク",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗4：一度きりの名寄せで終わり新規データの重複が再発する",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この記事では、名寄せロジックを構成するキー・判定ルール・アルゴリズムの3要素から始まり、データ種別ごとのキー設計、アルゴリズムの選び方、4ステップの実装手順、そして運用でよく起きる失敗パターンまでを整理しました",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "人の注意力ではなく、引き継げる仕組みで品質を保つことが重要です",
+    "url": "https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "入力項目を必要な範囲に絞り、正規化、候補抽出、監査までを連携させると、担当者の注意力に依存しにくい運用になります",
+    "url": "https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Mistakes & Troubleshooting",
+    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "matching pairs within each block. To avoid selection bias, we add",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "Libraries are appropriate when a technical team needs complete control over the matching logic and can build the surrounding workflow. A dedicated platform becomes more useful when teams also need profiling, standardization, candidate generation, field weighting, match review, audit trails, and controlled record consolidation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Programming libraries can support custom fuzzy matching applications. When matching becomes a repeatable business process, teams may also need profiling, standardization, field-specific rules, review workflows, audit trails, and controlled record consolidation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Data profiling, cleansing, and standardization.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
@@ -1295,116 +1609,18 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The most common mistake is jumping to algorithm configuration without understanding the data. Profile every source to identify completeness rates, format patterns, and duplicate distributions, because this step takes days while skipping it costs weeks of rework.",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本記事では、名寄せロジックの基本構造から、企業・個人・ECデータ別のキー設計、アルゴリズムの選び方、Excelや専用ツールを使った実装手順、そして運用でよく起きる失敗とその回避策まで、実務に直結する内容を順に整理しています",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "名寄せの実装経験がある担当者でも、同じ失敗パターンに繰り返し陥ることがあります",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここでは代表的な4つの失敗パターンを、発生原因・影響・回避策のセットで整理します",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗1：クレンジング不足のままマッチングを実行し精度が出ない",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗2：キー設定が甘く誤統合（false positive）が発生する",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗3：個人情報の誤統合によるプライバシーリスク",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗4：一度きりの名寄せで終わり新規データの重複が再発する",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この記事では、名寄せロジックを構成するキー・判定ルール・アルゴリズムの3要素から始まり、データ種別ごとのキー設計、アルゴリズムの選び方、4ステップの実装手順、そして運用でよく起きる失敗パターンまでを整理しました",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "人の注意力ではなく、引き継げる仕組みで品質を保つことが重要です",
-    "url": "https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "入力項目を必要な範囲に絞り、正規化、候補抽出、監査までを連携させると、担当者の注意力に依存しにくい運用になります",
-    "url": "https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Mistakes & Troubleshooting",
-    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "matching pairs within each block. To avoid selection bias, we add",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/ai_komon/n/n9b96b57f965c",
+    "url": "https://note.com/xxiv_/n/nffa74649861a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/famous_auklet634/n/n2dc0db47a808",
+    "url": "https://note.com/anomaly_inc/n/nf8efabc04d11",
     "status": "ok",
     "method": "http"
    },
@@ -1414,7 +1630,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/atstream/n/na4971a88118f",
+    "url": "https://note.com/anomaly_inc/n/n97a5977ecc26",
     "status": "ok",
     "method": "http"
    },
@@ -1424,22 +1640,27 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/tender_clam9623/n/n5116d5a7bd28",
+    "url": "https://note.com/tender_clam9623/n/n9688b0e5c705",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://blog.convibase.jp/key-management/",
+    "url": "https://note.com/cashless_expert/n/n6de389134ee1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mamorio.biz/issue-key",
+    "url": "https://note.com/tag/%E9%8D%B5%E5%B1%8B",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://cabimatch.avnz.co.jp/case/case02.html",
+    "url": "https://www.reddit.com/r/lockpicking/comments/mk0drg/keyedalike_padlocks_are_they_a_terrible_idea/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tagmatch.avnz.co.jp/blog/key-management/",
     "status": "ok",
     "method": "http"
    },
@@ -1449,62 +1670,32 @@
     "method": "http"
    },
    {
+    "url": "https://www2.ebase-jp.com/ebase_conference_partner/DispDetail_Case_eB_BOOK.do?itemID=t000100005461&volumeName=00018",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://blog.convibase.jp/key-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://traka.total-link.jp/230612/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/inclinq/n/n31fdecac0b20",
+    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ssl.com/ja/%E8%A8%98%E4%BA%8B/%E9%8D%B5%E7%AE%A1%E7%90%86%E3%81%AE%E3%83%99%E3%82%B9%E3%83%88%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B9%E3%80%81%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AA%E3%82%AC%E3%82%A4%E3%83%89/",
+    "url": "https://www.astrolab.co.jp/bihinkanri/column/importance-and-effective-method-of-managing-keys/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.itscom.co.jp/forbiz/column/office-environment/16365/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sls.co.jp/kagizaru/other/post91130/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.behint-dx.com/storage-item/key-management.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tokyo-jimushosagashi.com/column/management/121/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bqey.com/column/archives/84",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://usonar.co.jp/blog/b_1935.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://soul-evolution-company.jp/keychecker/key-management/",
+    "url": "https://sogyotecho.jp/office-kagi/",
     "status": "ok",
     "method": "http"
    },
@@ -1514,14 +1705,39 @@
     "method": "http"
    },
    {
+    "url": "https://soul-evolution-company.jp/keychecker/key-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bilmen-hub.com/blog/cleaning-key-security-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cabimatch.avnz.co.jp/case/case02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://immunooncology.bms.com/onsen/masutaakiitoha-36873/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mamorio.biz/issue-key",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://amperity.com/blog/three-commonly-overlooked-challenges-in-entity-matching-and-how-were-overcoming-them",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://milanjovanovic.tech/blog/ef-core-composite-keys",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://arxiv.org/html/2607.26298v1",
@@ -1534,13 +1750,18 @@
     "method": "http"
    },
    {
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://easymorph.com/blog/5-most-common-mistakes-in-data-joins",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
-    "status": "ok",
+    "url": "https://quizlet.com/95269104/chapter-3-relational-database-model-flash-cards/",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -1549,51 +1770,49 @@
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） site:note.com",
    "results": [
-    "https://note.com/ai_komon/n/n9b96b57f965c",
-    "https://note.com/famous_auklet634/n/n2dc0db47a808",
+    "https://note.com/xxiv_/n/nffa74649861a",
+    "https://note.com/anomaly_inc/n/nf8efabc04d11",
     "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/atstream/n/na4971a88118f",
+    "https://note.com/anomaly_inc/n/n97a5977ecc26",
     "https://note.com/ai_scout_jp/n/na264a18ce645",
-    "https://note.com/tender_clam9623/n/n5116d5a7bd28",
-    "https://note.com/ponhinata/n/n38d28a97b1f4"
+    "https://note.com/tender_clam9623/n/n9688b0e5c705",
+    "https://note.com/sakustock/n/ne0054a63615f"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） note",
    "results": [
-    "https://blog.convibase.jp/key-management/",
-    "https://mamorio.biz/issue-key",
-    "https://cabimatch.avnz.co.jp/case/case02.html",
+    "https://note.com/cashless_expert/n/n6de389134ee1",
+    "https://note.com/tag/%E9%8D%B5%E5%B1%8B",
+    "https://www.youtube.com/watch?v=Ip44hqQxeB4",
+    "https://www.reddit.com/r/lockpicking/comments/mk0drg/keyedalike_padlocks_are_they_a_terrible_idea/?tl=ja",
+    "https://tagmatch.avnz.co.jp/blog/key-management/",
     "https://note.com/tonton_security/n/n14a22580d56d",
-    "https://traka.total-link.jp/230612/",
-    "https://note.com/inclinq/n/n31fdecac0b20",
-    "https://www.youtube.com/watch?v=dBB_yeV-DM8",
-    "https://khsaoki.com/sparekey-002/",
-    "https://note.com/unikoukokun/n/n3cc822ac2f05",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
+    "https://www2.ebase-jp.com/ebase_conference_partner/DispDetail_Case_eB_BOOK.do?volumeName=00018&itemID=t000100005461",
+    "https://substack.com/@naturesales/note/c-391990999",
+    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） やり方",
    "results": [
     "https://blog.convibase.jp/key-management/",
-    "https://www.ssl.com/ja/%E8%A8%98%E4%BA%8B/%E9%8D%B5%E7%AE%A1%E7%90%86%E3%81%AE%E3%83%99%E3%82%B9%E3%83%88%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B9%E3%80%81%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AA%E3%82%AC%E3%82%A4%E3%83%89/",
-    "https://www.itscom.co.jp/forbiz/column/office-environment/16365/",
     "https://traka.total-link.jp/230612/",
-    "https://mamorio.biz/issue-key",
-    "https://sls.co.jp/kagizaru/other/post91130/",
-    "https://www.behint-dx.com/storage-item/key-management.html",
-    "https://www.tokyo-jimushosagashi.com/column/management/121/",
-    "https://bqey.com/column/archives/84",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://www.astrolab.co.jp/bihinkanri/column/importance-and-effective-method-of-managing-keys/",
+    "https://sogyotecho.jp/office-kagi/",
+    "https://www.youtube.com/watch?v=IoN3IrJesOc",
+    "https://khsaoki.com/sparekey-002/",
+    "https://kagiyakeyrescue.com/trivia/post_13588/",
+    "https://rescue-service24.net/key/column/973/",
     "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
    ],
    "engines": [
@@ -1605,33 +1824,35 @@
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） 事例",
    "results": [
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "https://usonar.co.jp/blog/b_1935.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
     "https://blog.convibase.jp/key-management/",
     "https://soul-evolution-company.jp/keychecker/key-management/",
-    "https://mamorio.biz/issue-key",
-    "https://khsaoki.com/sparekey-002/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "https://bilmen-hub.com/blog/cleaning-key-security-management",
     "https://cabimatch.avnz.co.jp/case/case02.html",
-    "https://www.itscom.co.jp/forbiz/column/office-environment/16365/"
+    "https://khsaoki.com/sparekey-002/",
+    "https://immunooncology.bms.com/onsen/masutaakiitoha-36873/",
+    "https://mamorio.biz/issue-key",
+    "https://rescue-service24.net/key/column/973/",
+    "https://www.issoh.co.jp/column/details/18983/"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 15
   },
   {
    "query": "entity matching key profiling missing rate composite key false merge",
    "results": [
     "https://amperity.com/blog/three-commonly-overlooked-challenges-in-entity-matching-and-how-were-overcoming-them",
-    "https://milanjovanovic.tech/blog/ef-core-composite-keys",
     "https://arxiv.org/html/2607.26298v1",
     "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "https://dataladder.com/fuzzy-matching-101/",
     "https://easymorph.com/blog/5-most-common-mistakes-in-data-joins",
-    "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
-    "https://learn.microsoft.com/en-us/ef/core/modeling/keys",
-    "https://semarchy.com/blog/data-matching-explained/",
-    "https://deepkit.io/en/documentation/orm/composite-primary-key",
+    "https://quizlet.com/95269104/chapter-3-relational-database-model-flash-cards/",
+    "https://medium.com/@adnanmasood/a-pragmatic-cdos-field-guide-to-data-quality-part-2-where-it-breaks-a-field-taxonomy-of-551ff3b7d5a8",
+    "https://matchlogic.io/resources/data-matching-guide",
+    "https://mikro-orm.io/docs/composite-keys",
     "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas"
    ],
    "engines": [
@@ -1643,13 +1864,13 @@
   {
    "query": "site:note.com 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）",
    "results": [
-    "https://note.com/ai_komon/n/n9b96b57f965c",
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://note.com/anomaly_inc/n/n97a5977ecc26",
+    "https://note.com/xxiv_/n/nffa74649861a",
+    "https://note.com/anomaly_inc/n/nf8efabc04d11",
     "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/tender_clam9623/n/n5116d5a7bd28",
-    "https://note.com/ponhinata/n/n38d28a97b1f4"
+    "https://note.com/anomaly_inc/n/n97a5977ecc26",
+    "https://note.com/atstream/n/n4b6dd8a1e381",
+    "https://note.com/ai_scout_jp/n/na264a18ce645",
+    "https://note.com/sakustock/n/ne0054a63615f"
    ],
    "engines": [
     "ddgs:google"
@@ -1659,31 +1880,32 @@
   {
    "query": "site:x.com 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）",
    "results": [
+    "https://x.com/cv_usk/status/2126932414836646275",
     "https://x.com/codelabjp",
     "https://x.com/kotoha_ai_auto/status/2087399771057361310",
-    "https://x.com/boss_sec_labo/status/2114236798163669191",
     "https://x.com/boss_sec_labo/status/2111657313614573684",
-    "https://x.com/wren_fukushima/status/2112775798281367773",
-    "https://x.com/boss_sec_labo/status/2112385872066920625",
-    "https://x.com/MyTechBlogJP/status/2108086381390266677",
-    "https://x.com/ai_shihan/status/2112320962670756172"
+    "https://x.com/boss_sec_labo/status/2114236798163669191",
+    "https://x.com/boss_sec_labo/status/2112896734502539563",
+    "https://x.com/issoh_co_jp/status/2121076490532229163",
+    "https://x.com/STomoya_todo/status/2123225111176327231",
+    "https://x.com/wren_fukushima/status/2112775798281367773"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 9
   },
   {
    "query": "site:linkedin.com 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）",
    "results": [
-    "https://www.linkedin.com/login-cap",
+    "https://www.linkedin.com/in/ilya-sutskever",
+    "https://in.linkedin.com/in/varunmayya",
+    "https://in.linkedin.com/company/investment-exchange",
+    "https://www.linkedin.com/company/atco-group",
     "https://jp.linkedin.com/posts/takahiko-nishida-35899838_取引先の一覧を2つのシステムで突き合わせる前に確かめる4点を公開する-claude-activity-7493199656081096705-zUpz",
-    "https://jp.linkedin.com/posts/高井-翔平-313547287_業務棚卸しの重要性と進め方-ai活用を成功させるための鍵は最新のitスキルではなく-activity-7475480348139679744-dB7Q",
     "https://jp.linkedin.com/posts/優貴乃-岩﨑-9a2798353_ai導入前の業務棚卸しシート-activity-7473600460126412800-uzHg",
-    "https://jp.linkedin.com/posts/清悟-中村-6952563ba_単独愛知の町工場から棚卸しもrpaも消えたgemini活用4事例が衝撃-activity-7511219977451147265-Tftt",
-    "https://jp.linkedin.com/pulse/346連載-兵力で勝てないなら頭で勝つ-vol2偵察なくして作戦なし-ai導入の前に業務の棚卸しから始めよ-忍-渡辺-3cgjc",
-    "https://jp.linkedin.com/posts/高井-翔平-313547287_aiが使われない理由は性能ではない-aiを導入したけれど現場で全く使われなくなった-activity-7460260052055035905-LFJv"
+    "https://jp.linkedin.com/posts/高井-翔平-313547287_業務棚卸しの重要性と進め方-ai活用を成功させるための鍵は最新のitスキルではなく-activity-7475480348139679744-dB7Q"
    ],
    "engines": [
     "ddgs:google"
@@ -1695,11 +1917,11 @@
    "results": [
     "https://www.facebook.com/mynumber.funsan/posts/分散化でなく名寄せキーロガー盗用画面同期も国が大丈夫ですと言うのは詭弁です一体どういう言い訳をしているのでしょうかシリアル番号だけでは個人の情報にアクセスできま/588864446795501/",
     "https://www.facebook.com/NipponSoftOfficial/photos/ma合併後の顧客データの統合でお困りではありませんかmaにともなうシステム統合ではデータの品質整合性の壁名寄せの難しさといった課題をいかに解決していくかが顧客デ/122278510886231505/",
-    "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
     "https://www.facebook.com/story.php/?story_fbid=1211807907615758&id=100063596796246",
-    "https://www.facebook.com/asteriawarp/posts/asteria-warp-tips-紹介-条件分岐編branchstartコンポーネントを使った条件分岐を動画で解説キクちゃんことキクチがちょっと偉そうにしてま/4310092612417051/",
-    "https://www.facebook.com/meow0217/posts/闇の力を秘めし鍵よ真の姿を我の前に示せ契約のもとさくらが命じるレリーズ隱藏著黑暗力量的鑰匙啊在我面前顯示你真正的力量跟你定下約定的小櫻命令你封印解除封印兩年的照/793883736095426/",
-    "https://www.facebook.com/gensendo/videos/この時期が今年もやってきました-棚卸しという名の地獄-薬備品消耗品えこんなにあるのこれどこいった去年こんなにあったっけ数字と現実の間で繰り広げられる年に一度の大/1950667868949389/"
+    "https://www.facebook.com/chancezzz/videos/父親の骨を拾う前に判を押せ遺産の通帳も手切れ金として俺がもらう-家の鍵も替えたわお骨を抱いたらそのまま電車/938303658764364/",
+    "https://www.facebook.com/groups/jinjizu/posts/38900324842900126/",
+    "https://www.facebook.com/gensendo/videos/この時期が今年もやってきました-棚卸しという名の地獄-薬備品消耗品えこんなにあるのこれどこいった去年こんなにあったっけ数字と現実の間で繰り広げられる年に一度の大/1950667868949389/",
+    "https://www.facebook.com/qpress.arai3/videos/社長その契約やめる方法まで決めていますか137の後日談です月額契約の棚卸しはできたのに解約できたのは6分の1だけ止められなかったのは申告期限とデータと名義のせい/1789861335633198/"
    ],
    "engines": [
     "ddgs:bing"
@@ -1710,55 +1932,50 @@
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） note 社長",
    "results": [
     "https://blog.convibase.jp/key-management/",
-    "https://note.com/sainokunimansion/n/ndcc3da56bd2c",
-    "https://mamorio.biz/issue-key",
-    "https://note.com/itjigsaw_puzzle/n/n03ed4fbfe5cf",
+    "https://note.com/cashless_expert/n/n6de389134ee1",
+    "https://note.com/tag/%E9%8D%B5%E5%B1%8B",
     "https://traka.total-link.jp/230612/",
-    "https://www.pentasecurity.co.jp/pentapro/entry/encryption-key-ex",
-    "https://www.youtube.com/watch?v=dBB_yeV-DM8",
-    "https://www.asahi-ko-san.co.jp/ichiplus/case/case-2997/",
+    "https://rescue-service24.net/key/column/973/",
     "https://khsaoki.com/sparekey-002/",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
+    "https://www.reddit.com/r/CleaningTips/comments/1ljifog/help_me_organize_thousands_of_keys_for_my_job/?tl=ja",
+    "https://www.kinkoya.jp/article/keybox/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 8
   },
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） X 投稿",
    "results": [
+    "https://x.com/izukan01/status/2114963556005302625",
+    "https://www.reddit.com/r/Database/comments/qcgqt7/are_composite_primary_keys_bad_practice/?tl=ja",
+    "https://www.youtube.com/watch?v=IoN3IrJesOc",
     "https://blog.convibase.jp/key-management/",
-    "https://mamorio.biz/blog/keys",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://khsaoki.com/sparekey-002/",
+    "https://rescue-service24.net/key/column/973/",
     "https://www.dtc.co.jp/blog/juuyoubutu_kanri_dx",
-    "https://www.youtube.com/watch?v=9Pg4nPOUApI",
-    "https://www.youtube.com/watch?v=VxpCqMlHUbg",
-    "https://www.kinkoya.jp/article/keybox/",
-    "https://khwayz.jp/media/system/2020/07/01/key-root-haiso/",
-    "https://www.key-link.co.jp/column2/merit-locker-key.html",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
+    "https://www.italki.com/ja/group-class/topic-detail/1127702094"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "entity matching key profiling missing rate composite key false merge site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/amobi-onovo-ph-d-global-health-pgdip-data-science-mph-epidemiology-135a1025_evidencelab-dataquality-deduplication-activity-7518326608022196224-UNBT",
     "https://www.linkedin.com/in/mukuldesai",
-    "https://www.linkedin.com/posts/namanvyas21_dataquality-dataanalytics-dataengineering-activity-7515617557492527104-7lG-",
-    "https://www.linkedin.com/in/purvaspatel",
-    "https://pl.linkedin.com/in/olgun-aydin/en",
-    "https://www.linkedin.com/in/khantazim",
-    "https://www.linkedin.com/in/shubhamvyas7",
-    "https://www.linkedin.com/in/jigarj",
-    "https://gh.linkedin.com/in/lawrence-koomson-689774266",
-    "https://www.linkedin.com/in/graeham-ellerkamp",
-    "https://www.linkedin.com/pulse/bad-data-big-decisions-how-integrity-breakdowns-lead-andre-bnv7e"
+    "https://www.linkedin.com/posts/shubham-srivstv_a-senior-data-engineer-candidate-was-asked-activity-7410368930533449728-v8Ql",
+    "https://ch.linkedin.com/in/swtimmer",
+    "https://www.linkedin.com/in/aasimayazwani",
+    "https://www.linkedin.com/in/retentionadam",
+    "https://www.linkedin.com/posts/dataaiarchitect_databricks-medallionarchitecture-dataengineering-activity-7526165288208228352-2Xbx",
+    "https://www.linkedin.com/pulse/agents-consumers-andor-stewards-jeff-ignacio-vbj5c",
+    "https://www.linkedin.com/in/subratamaitra",
+    "https://www.linkedin.com/in/sebastiankohlmeier"
    ],
    "engines": [
     "ddgs:google",
@@ -1768,7 +1985,232 @@
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 18,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "Yes, depending on the method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Person and company names should not use identical matching rules because the way they are written and saved in systems varies significantly. For instance, person-name matching may require nickname dictionaries, phonetic methods, and culturally appropriate normalization. Company-name matching frequently requires legal-suffix removal, token comparison, and known business aliases.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Fuzzy matching algorithms measure similarity in different ways. Some count character edits, while others compare tokens, pronunciation, or term frequency. The appropriate method depends on the type of variation in the data.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Token-based methods compare words or groups of characters instead of treating the entire value as one continuous string.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A longstanding method primarily designed for English surnames.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Phonetic methods can identify variations such as “Smith” and “Smyth,” but they should not be used as the only matching signal. Different people may have names that produce the same phonetic code, and performance can vary across languages and naming conventions.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Semantic vector matching is not a traditional fuzzy string-matching algorithm. It is a complementary method that may be useful for long product descriptions, document matching, or multilingual text. Names, identifiers, and structured customer records generally still require character, phonetic, token, and field-level comparisons.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Choose a Fuzzy Matching Algorithm",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Suitable starting method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Metaphone, NYSIIS, or another phonetic method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Multiple field-specific methods combined with rules or probabilistic scoring",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A person-name field might use Jaro-Winkler and a phonetic method, while an address field uses token and n-gram comparisons. Email addresses, phone numbers, and account identifiers may require exact or specially normalized comparisons.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Probabilistic record linkage is not itself a fuzzy string algorithm. It is a framework for combining evidence from several fields. Fuzzy similarity scores can serve as inputs to that framework alongside exact agreements, missing-value handling, and contradictory evidence. See",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Validate candidate algorithms using labeled matches and non-matches from the actual dataset. Generic benchmarks cannot determine which method will produce the best precision and recall for a particular organization.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Build a Reliable Fuzzy Matching Workflow",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "What Is Fuzzy Matching? How It Works, Algorithms, and Examples",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Standardize case, punctuation, spacing, abbreviations, and field formats so superficial differences do not distort the comparison.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "For example, a high name-similarity score may not be sufficient when two customers share a common name. Agreement on address, email, phone number, date of birth, or another attribute provides stronger evidence.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "There is no universal score that guarantees a correct match. Thresholds must be tested against labeled examples from the organization’s own data.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "by the Social Security Administration (SSA) and the Department of Transportation (DOT) revealed more than 3200 cases of pilots misusing their Social Security Numbers to claim disability benefits.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This case, though more than two decades old, is a great example of what fuzzy matching can do and why it matters in real-world business scenarios involving data. Without fuzzy logic, many risky or fraudulent patterns would remain unidentified.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A similar name should not automatically cause records to be merged because two people can have the exact same name but not have any other information that matches. Supporting attributes such as address, email, phone number, date of birth, tax identifier, or account information should also be evaluated. For additional examples, see the guide to",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "measures the minimum number of insertions, deletions, and substitutions needed to transform one value into another. For example, changing “Jon” to “John” requires inserting one character.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "divides a value into overlapping character sequences. For example, the bigrams in “DATA” include “DA,” “AT,” and “TA.” Two values with many shared n-grams receive a higher similarity score.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Phonetic algorithms encode words according to how they sound. Common examples include:",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Requires training examples and implementation work",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Normalizing case, whitespace, and punctuation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Convert all text to upper or lower case.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Example comparison method",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "These weights are only an example. The appropriate values depend on field reliability, uniqueness, missing-data patterns, and the cost of an incorrect match.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Keep a separate holdout set that was not used to configure algorithms, weights, or thresholds. This provides a more realistic estimate of performance on unseen records.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Produces an overly optimistic performance estimate",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "No. Fuzzy matching measures similarity between values. Probabilistic matching combines evidence from several fields to estimate whether complete records belong to the same entity. Fuzzy scores can be used as inputs within a probabilistic or rule-based record-matching workflow.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Libraries are appropriate when a technical team needs complete control over the matching logic and can build the surrounding workflow. A dedicated platform becomes more useful when teams also need profiling, standardization, candidate generation, field weighting, match review, audit trails, and controlled record consolidation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Programming libraries can support custom fuzzy matching applications. When matching becomes a repeatable business process, teams may also need profiling, standardization, field-specific rules, review workflows, audit trails, and controlled record consolidation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Data profiling, cleansing, and standardization.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 19,
  "first_researched_at": "2026-11-05T17:50:35.263143+00:00"
 }

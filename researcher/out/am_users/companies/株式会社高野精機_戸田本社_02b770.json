@@ -1,0 +1,514 @@
+{
+ "name": "株式会社高野精機 戸田本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:34:35.208570+00:00",
+ "official_url": "http://www.takano-seiki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒335-0034 埼玉県戸田市笹目6-19-25",
+    "url": "http://www.takano-seiki.co.jp/ask.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社 〒335-0034 埼玉県戸田市笹目6-19-25 電話番号：048-421-8576 ／ FAX： 048-422-1314 福島工場 〒979-2321 福島県南相馬市鹿島区小島田字立谷47-2 電話番号：0244-46-5578 ／ FAX： 0244-46-5624",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 髙野優介",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密部品製造",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "光学／電子／電気応用部品／歯科医療器具／ダイビング用器具",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "本社工場150m2 ／ 福島工場1,000m2 ／ 福島第２工場2,500m2",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "カメラメーカー・レンズメーカー・空油圧装置メーカー 半導体製造装置部品メーカー・バルブメーカー",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "巣鴨信用金庫／七十七銀行／群馬銀行",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から小・中ロットまで品質、コスト、納期を最適化し、お客様のニーズに幅広く柔軟にお応えいたします",
+    "url": "http://www.takano-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "数点の試作から小ロット、中ロットまでお客様のご要望に柔軟に対応が可能です",
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から小・中ロットまで品質、コスト、納期を最適化し、",
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "光学・電子・電気応用部品・歯科医療器具・ダイビング用器具のことなら｜高野精機",
+    "url": "http://www.takano-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子部品・歯科医療器具・ダイビング用器具",
+    "url": "http://www.takano-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光学部品を中心に、電気応用部品、歯科医療器具部品など、高精度精密部品の製作を得意としています",
+    "url": "http://www.takano-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子・電気応用部品・歯科医療器具・ダイビング用器具のことなら｜株式会社高野精機",
+    "url": "http://www.takano-seiki.co.jp/ask.html",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子・電気応用部品・歯科医療器具・ダイビング用器具のことなら｜株式会社高野精機",
+    "url": "http://www.takano-seiki.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子部品・歯科医療器具・ダイビング用器具",
+    "url": "http://www.takano-seiki.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子・電気応用部品・歯科医療器具・ダイビング用器具のことなら｜株式会社高野精機",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "光学／電子／電気応用部品／歯科医療器具／ダイビング用器具",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置部品メーカー・バルブメーカー",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京外環自動車道 戸田ICより約5分",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 南相馬ICより約15分",
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子・電気応用部品・歯科医療器具・ダイビング用器具のことなら｜株式会社高野精機",
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他、電子部品、電気応用部品、歯科医療機器部品など寸法公差が厳しく、技術要求の高い製品にも積極的に取り組んでいます",
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子・電気応用部品・歯科医療器具・ダイビング用器具のことなら｜株式会社高野精機",
+    "url": "http://www.takano-seiki.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "光学・電子部品・歯科医療器具・ダイビング用器具は",
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社高野精機は、光学部品を中心に、電気応用部品、歯科医療器具部品",
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お客様が当社サイトをご利用される際、お問い合わせ・資料請求等の一部のページではお客様の個人情報（会社名・お名前・メールアドレス・住所・電話番号・FAX番号）をお伺いする項目がございます",
+    "url": "http://www.takano-seiki.co.jp/ask.html",
+    "pass": 1
+   },
+   {
+    "quote": "お伺いした情報は、お問い合わせの回答及びご依頼頂いたお客様へのサービス提供の目的にのみに使用致します",
+    "url": "http://www.takano-seiki.co.jp/ask.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "当社では、光学部品を中心に高精度な製品を数多く手掛けてきました",
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "中でもアルミを中心とする高精度かつ難形状の製品の製作実績が多く、お客様より高い評価をいただいております",
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他、電子部品、電気応用部品、歯科医療機器部品など寸法公差が厳しく、技術要求の高い製品にも積極的に取り組んでいます",
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "対応材質はアルミを中心に真鍮、銅、ステンレス、難削材等も対応可能です",
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CHAMP21",
+    "url": "http://www.takano-seiki.co.jp/equipment.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.takano-seiki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/ask.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/machining.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/007.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/008.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/009.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/010.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/011.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.takano-seiki.co.jp/img/products/s/012.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/9030001020465",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/9030001020465",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2047732/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/9030001020465",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "高野精機 戸田本社 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.takano-seiki.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2047732/",
+    "https://compalyze.co.jp/company/9030001020465",
+    "http://www.takano-seiki.co.jp/prototype.html",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://f-monodukuri.jp/search_detail.html?no=1427",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://mono.ipros.com/company/detail/2047732/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "高野精機 戸田本社 会社概要 事業内容",
+   "results": [
+    "http://www.takano-seiki.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2047732/",
+    "https://compalyze.co.jp/company/9030001020465",
+    "https://www.buffett-code.com/company/4iha9y9mem/",
+    "https://works.aqsh.co.jp/companies/9030001020465",
+    "https://f-monodukuri.jp/search_detail.html?no=1427",
+    "http://www.takano-seiki.co.jp/",
+    "https://cnavi.g-search.or.jp/detail/9030001020465.html",
+    "https://metoree.com/companies/8055/",
+    "https://mono.ipros.com/product/detail/2000344727/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "高野精機 戸田本社 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2047732/",
+    "http://www.takano-seiki.co.jp/ask.html",
+    "https://compalyze.co.jp/company/9030001020465",
+    "https://f-monodukuri.jp/search_detail.html?no=1427",
+    "http://www.takano-seiki.co.jp/company.html",
+    "https://www.takanoseiki.co.jp/",
+    "https://www.line.co.jp/inquiry/contact-product/",
+    "https://www.kantou-seiki.co.jp/contact",
+    "https://www.nippon-seiki.co.jp/contact/",
+    "https://takano-g.com/pages/74/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 高野精機 戸田本社",
+   "results": [
+    "https://note.com/cogito1961/n/ndca1feea8f44",
+    "https://note.com/clipcorporation/n/nd98b7a21782b",
+    "https://note.com/clipcorporation/n/n789dfc79b761",
+    "https://note.com/cogito1961/n/n871615003917",
+    "https://note.com/cogito1961/n/ne9b56899ec34",
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://note.com/clipcorporation/n/n6ab14eba9f24",
+    "https://note.com/clipcorporation/n/nee52a3a16393",
+    "https://note.com/clipcorporation/n/n75b5f26f6ad0",
+    "https://note.com/clipcorporation/n/na522faa48a5e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 高野精機 戸田本社",
+   "results": [
+    "https://x.com/nikkei_startup/status/2114667282991624626",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/aoni_official/status/2063221369563922719",
+    "https://x.com/todachuo_RC/status/1707645059447878031",
+    "https://x.com/toda_pr",
+    "https://x.com/todachuo_RC/status/1803338192076283955",
+    "https://x.com/tokyokenchiku/status/2047116616543134017"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 高野精機 戸田本社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 高野精機 戸田本社",
+   "results": [
+    "https://www.facebook.com/groups/2935998186488286/posts/25407115595616558/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/mitakaseiki.co.jp/about/",
+    "https://www.facebook.com/株式会社戸田精機-106754060761260/",
+    "https://www.facebook.com/mitakaseiki.co.jp/posts/130129328547603/",
+    "https://www.facebook.com/mitakaseiki.co.jp/posts/287843192776215/",
+    "https://www.facebook.com/mitakaseiki.co.jp/posts/130128415214361/",
+    "https://www.facebook.com/p/株式会社エイコー精機-100063533654907/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "高野精機 戸田本社 note 社長",
+   "results": [
+    "http://www.takano-seiki.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2047732/",
+    "https://compalyze.co.jp/company/9030001020465",
+    "https://f-monodukuri.jp/search_detail.html?no=1427",
+    "https://cnavi.g-search.or.jp/detail/9030001020465.html",
+    "https://www.takanoseiki.co.jp/Company_Data/Employee_referral.html",
+    "http://www.takano-seiki.co.jp/",
+    "https://note.com/takumi_right_b",
+    "https://note.com/medicalconsult",
+    "https://houjin.jp/c/9030001020465"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "高野精機 戸田本社 X 投稿",
+   "results": [
+    "http://www.takano-seiki.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2047732/",
+    "https://compalyze.co.jp/company/9030001020465",
+    "https://f-monodukuri.jp/search_detail.html?no=1427",
+    "http://www.takano-seiki.co.jp/",
+    "https://www.takanoseiki.co.jp/",
+    "https://x.com/Tokuyosi_Seiki",
+    "https://www.todaseiki.co.jp/",
+    "https://works.aqsh.co.jp/companies/9030001020465"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

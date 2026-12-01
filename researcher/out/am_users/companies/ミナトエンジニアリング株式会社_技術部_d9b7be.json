@@ -1,0 +1,298 @@
+{
+ "name": "ミナトエンジニアリング株式会社 技術部",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:50:43.350321+00:00",
+ "official_url": "http://www.mec-s.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒343-0042　埼玉県越谷市千間台東1丁目7-21",
+    "url": "https://mec-s.com/overview/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒343-0042 埼玉県越谷市千間台東1-7-21",
+    "url": "https://mec-s.com/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒340-0161 埼玉県幸手市千塚1332-1",
+    "url": "https://mec-s.com/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒018-0411 秋田県にかほ市院内字カナヤ16-2",
+    "url": "https://mec-s.com/access/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "幸手工場",
+    "value": "〒340-0161　埼玉県幸手市千塚1332-1",
+    "url": "https://mec-s.com/overview/",
+    "pass": 1
+   },
+   {
+    "label": "グループ会社",
+    "value": "〒018-0411 秋田未来株式会社 秋田県にかほ市院内カナヤ16-2",
+    "url": "https://mec-s.com/overview/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "設計、製作、据付、立会試運転調整 食品機械、リサイクルプラント、化学プラント、自動機 専用機、水処理配管、圧力容器、輸送機械、鉄骨構造物 試験機、実験装置、他　一般産業機械 人材派遣業、設計・製図技術者の養成、及びコンサルタント",
+    "url": "https://mec-s.com/overview/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "45名",
+    "url": "https://mec-s.com/overview/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新設工事や設備更新の際は短納期・低価格の当社製品を是非ご利用ください",
+    "url": "https://www.mec-s.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mec-s.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mec-s.com/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mec-s.com/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mec-s.com/achievement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/34568/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minatoeng.jimdofree.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mec-s.com/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minato-er.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minatoeng.jimdofree.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minato-er.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mec-s.com/contact-form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minato.cloud-line.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ミナトエンジニアリング 技術部 取扱製品 試作 小ロット",
+   "results": [
+    "https://mec-s.com/achievement/",
+    "https://mono.ipros.com/company/detail/34568/category/",
+    "https://minatoeng.jimdofree.com/",
+    "https://www.mec-s.com/",
+    "https://minatoeng.jimdofree.com/設計-製作/",
+    "https://mono.ipros.com/en/company/detail/34568/catalog/",
+    "https://www.minatogiken.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナトエンジニアリング 技術部 会社概要 事業内容",
+   "results": [
+    "https://mec-s.com/overview/",
+    "https://minato-er.jp/",
+    "https://minatoeng.jimdofree.com/会社概要/",
+    "https://www.minatoat.co.jp/corporate/",
+    "https://www.mec-s.com/",
+    "https://minato-er.jp/business/",
+    "https://minato.cloud-line.com/minato/business/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナトエンジニアリング 技術部 お問い合わせ メール",
+   "results": [
+    "https://minato-er.jp/contact/",
+    "https://mec-s.com/contact-form/",
+    "https://minato.cloud-line.com/contact/",
+    "https://minato-anshin.com/contact/",
+    "https://minatoeng.jimdofree.com/お問い合わせ/",
+    "https://minato-system-engineering.com/inquiry.html",
+    "https://www.atengineer.com/pr/s-mec/inquiry"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ミナトエンジニアリング 技術部",
+   "results": [
+    "https://note.com/mystar_group/n/n58937c965425",
+    "https://note.com/minato_systems",
+    "https://note.com/mystar_group/n/n9c460cac16fd",
+    "https://note.com/mystar_group/n/ndf3ec97ff9d8",
+    "https://note.com/mystar_group/n/n660e54a0d601",
+    "https://note.com/mystar_group/n/n2553fef3e840",
+    "https://note.com/mystar_group/n/n15697d0606e8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ミナトエンジニアリング 技術部",
+   "results": [
+    "https://x.com/tk_man718",
+    "https://x.com/MINATO_HOLDINGS",
+    "https://x.com/emiron_minato/status/2095516345752543264",
+    "https://x.com/MINATO_HOLDINGS/status/2108099333585592588",
+    "https://x.com/MinatoHoshikawa/status/2124148041133572133",
+    "https://x.com/sator_imaging/status/2126883525395931529",
+    "https://x.com/MinatoHoshikawa/status/2125214559548149942"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ミナトエンジニアリング 技術部",
+   "results": [
+    "https://jp.linkedin.com/in/toshiki-katada-574bb044a",
+    "https://jp.linkedin.com/in/順一-関口-5617a9272",
+    "https://www.linkedin.com/pub/dir/太郎/ねこ",
+    "https://www.linkedin.com/pub/dir/裕文/細川",
+    "https://ca.linkedin.com/",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://in.linkedin.com/in/ranjeevmalik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ミナトエンジニアリング 技術部",
+   "results": [
+    "https://www.facebook.com/MinatoElectronicsInc/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/minato3710ltd/",
+    "https://www.facebook.com/MinatoElectronicsInc/videos/今日の-ミナトピミナトホールディングスってどんな会社3分でわかる会社案内動画をご紹介しますミナトホールディングスグループはメモリーモジュールやデバイスプログラマ/1579445573283303/",
+    "https://www.facebook.com/jjss.co.jp/photos/ミナトアドバンストテクノロジーズ株式会社のwebサイトをリニューアルしましたこんなところでminatoは活躍するよ街の中家の中オフィスの中様々な場所でminat/693047559489535/",
+    "https://www.facebook.com/MinatoElectronicsInc/posts/神奈川県最大級の工業技術製品総合見本市テクニカルショウ-ヨコハマ-2019協力会社である協同電気研究所様のブースではミナトアドバンストテクノロジーズのデバイスプ/1370307463106681/",
+    "https://www.facebook.com/MinatoElectronicsInc/posts/10月1日会社分割による持株会社体制への移行が完了し技術製造子会社ミナトアドバンストテクノロジーズ株式会社が営業を開始いたしました同時にwebサイトをリニューア/1278868305583931/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナトエンジニアリング 技術部 note 社長",
+   "results": [
+    "https://minato.cloud-line.com/company/",
+    "https://mec-s.com/overview/",
+    "https://minato-er.jp/",
+    "https://www.ipros.com/en/company/detail/34568/",
+    "https://www.mec-s.com/",
+    "https://www.minato.co.jp/corporate/officer/",
+    "https://www.minato-system-engineering.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミナトエンジニアリング 技術部 X 投稿",
+   "results": [
+    "https://minato-er.jp/",
+    "https://mec-s.com/overview/",
+    "https://mono.ipros.com/company/detail/34568/",
+    "https://www.ipros.com/company/detail/34568/",
+    "https://www.mec-s.com/",
+    "https://x.com/drift_minato",
+    "https://x.com/ThePierJP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

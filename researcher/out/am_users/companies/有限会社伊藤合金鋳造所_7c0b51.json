@@ -1,0 +1,536 @@
+{
+ "name": "有限会社伊藤合金鋳造所",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T08:40:31.132930+00:00",
+ "official_url": "https://ito-goukin.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役　伊藤 潤",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地【本社】",
+    "value": "【本社】 〒350-0015　埼玉県川越市今泉493-2［ アクセスマップ ］ TEL：049-257-8470 / FAX：049-257-8471",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地【日高工場】",
+    "value": "【日高工場】 〒350-1211　埼玉県日高市森戸新田55-3［ アクセスマップ ］ TEL：042-978-9015 / FAX：042-978-9016",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "■建設機械部品　■ガスメーター各種部品　■光学機械部品　■医療用機器部品　■自動車部品 ■農機関連部品　■照明器具部品　■機械部品　■搬送機部品　■油圧機器部品　■産業用ロボット部品 ■真空機器部品　■食品機械部品",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "10名",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・アズビル金門白川株式会社 ・株式会社小堀製作所 ・アズビル株式会社 ・油研工業株式会社 ・いすゞ自動車エンジン販売株式会社 ・藤沢機器株式会社 ・三笠産業株式会社 ・有限会社十勝産業 ・精電舎電子工業株式会社 ・岩手製鐵株式会社",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "・川口信用金庫戸田支店 ・武蔵野銀行戸田支店 ・埼玉県信用金庫",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "量産に対応しており今後は小ロットにもご対応していきますので、お気軽にお問い合わせ・ご相談ください",
+    "url": "https://ito-goukin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品重量も100gの小ロットから100kg以上までと、幅広くご対応いたします",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "作成した試作品で問題が生じないかを精査いたします",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "合格判定の場合、量産体制に入りますが、否判定の場合はFLOW02へ戻り再度試作品をご用意、合否判定を行い、ご納得いただけるものを作成いたします",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種を小ロットから大量製品まで幅広い製品に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "量産に対応しており今後は小ロットにもご対応していきますので、お気軽にお問い合わせ・ご相談ください",
+    "url": "https://ito-goukin.co.jp/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介 | 有限会社伊藤合金鋳造所 ｜ アルミ合金鋳造",
+    "url": "https://ito-goukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではご満足頂ける製品づくりをモットーとしております",
+    "url": "https://ito-goukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "※機密契約の関係上、お見せできない製品実績が多数あります",
+    "url": "https://ito-goukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品重量も100gの小ロットから100kg以上までと、幅広くご対応いたします",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "造形 ⇒ 注湯 ⇒（製品）型の取り出しを経て、不要部分の切断、研磨加工（バリ取り）、ショット、熱処理を行い、製品を仕上げていきます",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 - 有限会社 伊藤合金鋳造所(愛知県稲沢市)",
+    "url": "https://ito-gokin.com/index.php?%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 3
+   },
+   {
+    "quote": "伊藤合金鋳造所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種を小ロットから大量製品まで幅広い製品に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■製品重量：100g～100Kg以上",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "■建設機械部品 ■光学機械部品 ■医療用機器部品 ■自動車部品 ■農機関連部品",
+    "url": "https://ito-goukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "■照明器具部品 ■半導体 ■油圧・空圧機器部品 ■ガスメーター各種部品",
+    "url": "https://ito-goukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "■建設機械部品 ■ガスメーター各種部品 ■光学機械部品 ■医療用機器部品 ■自動車部品",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "■農機関連部品 ■照明器具部品 ■機械部品 ■搬送機部品 ■油圧機器部品 ■産業用ロボット部品",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型鋳造（グラビティ）重力鋳造、砂型鋳造等の加工方法により高品質な鋳造品を製造いたします",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "として広く用いられ、金型、砂型ともに可能です",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "グラビティ金型鋳造、砂型鋳造、シェルモールド",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "■建設機械部品 ■光学機械部品 ■医療用機器部品 ■自動車部品 ■農機関連部品",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "■照明器具部品 ■半導体 ■油圧・空圧機器部品 ■ガスメーター各種部品",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "金型鋳造(グラビティ)重力鋳造、砂型鋳造等の加工方法により",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■加工方法：グラビティ金型鋳造、砂型鋳造、シェルモールド",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "※他材質につきましては、別途ご連絡ください",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "■加工材料：アルミ合金 ※その他材質もご相談ください",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "造形装置、溶解装置、仕上装置、運搬装置など各種機器を完備しております",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "造形 ⇒ 注湯 ⇒（製品）型の取り出しを経て、不要部分の切断、研磨加工（バリ取り）、ショット、熱処理を行い、製品を仕上げていきます",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アルミ合金鋳造 | 有限会社伊藤合金鋳造所 ｜ アルミ合金鋳造 — アルミ合金鋳造について ALUMINUM 多品種を小ロットから大量製品まで 幅広い製品に対応しております。 軽合金鋳物の鋳造は伊藤合金鋳造所にお任せください。 経験と高い技術力で、お客様に最適のご提案させていただきます。",
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 - 有限会社 伊藤合金鋳造所 (愛知県稲沢市) — 愛知県稲沢市の鋳造業、伊藤合金鋳造所。鉄道用・産業機械用ブラシホルダーをはじめ、一点ものから量産品まで様々なニーズに対応致します。お気軽にお問合せ下さい。",
+    "url": "https://ito-gokin.com/index.php?製品紹介",
+    "pass": 3
+   },
+   {
+    "quote": "伊藤合金鋳造所の製品・サービス一覧｜イプロスものづくり — Mar 19, 2024 · 多品種を小ロットから大量製品まで幅広い製品に対応しております 当社では、経験と高い技術力で、お客様に好適なご提案する アルミ合金鋳造を取り扱っております。 金型鋳造 (グラビティ)重力鋳造、砂型鋳造等の加工方法により 高品質な鋳造品を製造。 また、製作時のアドバイス、量産 ...",
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ合金鋳造サービス 伊藤合金鋳造所 | イプロスものづくり — 多品種を小ロットから大量製品まで幅広い製品に対応しております 当社では、経験と高い技術力で、お客様に好適なご提案する アルミ合金鋳造を取り扱っております。 金型鋳造 (グラビティ)重力鋳造、砂型鋳造等の加工方法により 高品質な鋳造品を製造。 また、製作時のアドバイス、量産 ...",
+    "url": "https://mono.ipros.com/product/detail/2001144349/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社伊藤合金鋳造所 ｜ アルミ合金鋳造 — 製品のご紹介 PRODUCT 軽合金鋳物鋳造、銅合金鋳物鋳造品の一例をご紹介します。 用途や品質をみながら最良のものをご提案させていただきますので、お気軽にご相談ください。",
+    "url": "https://ito-goukin.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 有限会社伊藤合金鋳造所 ｜ アルミ合金鋳造会社概要 - 有限会社 伊藤合金鋳造所 (愛知県稲沢市)会社概要│鋳物製品の変種変量生産でニーズに応える-株式会社伊藤鋳造...有限会社 伊藤合金鋳造所 (愛知県稲沢市)代表挨拶・会社概要・沿革 – 株式会社伊藤鋳造鉄工所有限会社伊藤合金鋳造所 | 加工会社ナビ — 有限会社伊藤合金鋳造所【日高工場】 〒350-1211 埼玉県日高市森戸新田55-3 アクセス方法：JR川越線「武蔵高萩駅」より車で10分 会社概要 名 称 有限会社 伊藤合金鋳造所 所 在 地 愛知県稲沢市日下部東町1－33 Tel： 0587－32－3234 Fax: 0587－32－3299 代 表 者 伊藤 東洋雄 創業年月日 昭和29年 9月29日 個人営業にて創業 平成 8年 7月 1日 有限会社に改組 営 業 種 目 非鉄金属合金鋳物 JIS規格青銅各種 純",
+    "url": "https://ito-goukin.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 有限会社 伊藤合金鋳造所 (愛知県稲沢市) — 会社概要 名 称 有限会社 伊藤合金鋳造所 所 在 地 愛知県稲沢市日下部東町1－33 Tel： 0587－32－3234 Fax: 0587－32－3299 代 表 者 伊藤 東洋雄 創業年月日 昭和29年 9月29日 個人営業にて創業 平成 8年 7月 1日 有限会社に改組 営 業 種 目 非鉄金属合金鋳物 JIS規格青銅各種 純錫・錫合金 各種ご相談に応じ ...",
+    "url": "https://ito-gokin.com/index.php?会社概要",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 伊藤合金鋳造所 (愛知県稲沢市) — FrontPage ご挨拶 弊社 伊藤合金鋳造所は、愛知県稲沢市にて創業し約65年となります。 小さな会社ではございますが、これまでコツコツと丁寧な仕事をモットーにやってまいりました。 その為、寸法精度や美麗な鋳肌、仕上げには定評を頂いております。",
+    "url": "https://ito-gokin.com/index.php?FrontPage",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社伊藤合金鋳造所 | 加工会社ナビ — 有限会社伊藤合金鋳造所の 概要 同社はアルミ鋳物鋳造を主力事業としています。建設機械部品、光学機械部品、医療用機器部品、自動車部品など、幅広い業界向けの鋳造品を製造しています。金型鋳造や砂型鋳造といった加工方法に対応し、多品種を小ロットから量産まで提供しています。お ...",
+    "url": "https://eigyo-mfg.com/service/navi/company/cbH7n84YjPXZ",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社伊藤合金鋳造所 ｜ アルミ合金鋳造 — お問い合わせ CONTACT お問い合わせは、お電話・FAX、メールフォームより承っております。 当社の事業内容に関するご質問やお見積り依頼など、お気軽にお問い合わせください。 お急ぎの方はお電話をご利用いただくとご案内がスムーズです。",
+    "url": "https://ito-goukin.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 有限会社 伊藤合金鋳造所 (愛知県稲沢市) — 愛知県稲沢市の鋳造業、伊藤合金鋳造所。鉄道用・産業機械用ブラシホルダーをはじめ、一点ものから量産品まで様々なニーズに対応致します。お気軽にお問合せ下さい。",
+    "url": "https://ito-gokin.com/index.php?お問合せ",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 伊藤鋳工株式会社お問い合わせ│伊藤鋳造株式会社 - ITO CAST有限会社伊藤合金鋳造所 ｜ アルミ合金鋳造お問い合わせ | 伊藤鋳工株式会社お問い合わせ｜伊藤機工株式会社 | 耐熱鋳鋼品・耐熱合金鋳造品・耐食... — メールでのお問い合わせは下記のフォームにお客様の情報を入力してください。 (平日24時間以内回答) お問い合わせ Contact お問い合わせフォーム ... プライバシーポリシー 伊藤鋳造株式会社（以下弊社）では、個人情報の取扱いに厳重な注意を払い、プライバシー保護を進めてまいります。 個人情報の考え方について 製品のご紹介 PRODUCT 軽合金鋳物鋳造、銅合金鋳物鋳造品の一例をご紹介します。 用途や品質をみながら最良のものをご提案させていただきますので、お気軽にご相談ください。 当社より送信確認のメールを送信させていただきました。 1時間以上経っ",
+    "url": "http://ito-chuko.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ│伊藤鋳造株式会社 - ITO CAST有限会社伊藤合金鋳造所 ｜ アルミ合金鋳造お問い合わせ | 伊藤鋳工株式会社お問い合わせ｜伊藤機工株式会社 | 耐熱鋳鋼品・耐熱合金鋳造品・耐食... — お問い合わせ Contact お問い合わせフォーム ... プライバシーポリシー 伊藤鋳造株式会社（以下弊社）では、個人情報の取扱いに厳重な注意を払い、プライバシー保護を進めてまいります。 個人情報の考え方について 製品のご紹介 PRODUCT 軽合金鋳物鋳造、銅合金鋳物鋳造品の一例をご紹介します。 用途や品質をみながら最良のものをご提案させていただきますので、お気軽にご相談ください。 当社より送信確認のメールを送信させていただきました。 1時間以上経ってもメールがない場合、正常にお問い合わせが送信されていない場合がございます。 その際にはお手数ですが、再度お問い合わせいただくか、お電",
+    "url": "http://www.itocast.co.jp/contact.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ito-goukin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/aluminum/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ito-goukin.co.jp/assets/img/common/gnav03_off.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/assets/img/product/img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/assets/img/product/img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/assets/img/top/product_img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/assets/img/top/product_img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ito-goukin.co.jp/assets/img/top/product_img03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ito-gokin.com/index.php?%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2113183/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ito-gokin.com/index.php?%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itofound.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ito-gokin.com/index.php?%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ito-chuko.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "伊藤合金鋳造所 取扱製品 試作 小ロット",
+   "results": [
+    "https://ito-goukin.co.jp/aluminum/",
+    "https://ito-gokin.com/index.php?製品紹介",
+    "https://mono.ipros.com/company/detail/2113183/category/",
+    "https://mono.ipros.com/product/detail/2001144349/",
+    "https://ito-goukin.co.jp/",
+    "https://ito-gokin.com/index.php?納入までの流れ",
+    "https://takaragoukin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "伊藤合金鋳造所 会社概要 事業内容",
+   "results": [
+    "https://ito-goukin.co.jp/company/",
+    "https://ito-gokin.com/index.php?会社概要",
+    "http://itofound.co.jp/company.html",
+    "https://ito-gokin.com/index.php?FrontPage",
+    "https://eigyo-mfg.com/service/navi/company/cbH7n84YjPXZ",
+    "https://ito-goukin.co.jp/",
+    "https://www.itofound.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "伊藤合金鋳造所 お問い合わせ メール",
+   "results": [
+    "https://ito-goukin.co.jp/contact/",
+    "https://ito-gokin.com/index.php?お問合せ",
+    "http://ito-chuko.co.jp/contact/",
+    "http://www.itocast.co.jp/contact.html",
+    "http://www.ito-chuko.co.jp/contact/complete.php",
+    "https://ito-goukin.co.jp/",
+    "https://itoh-kikoh.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 伊藤合金鋳造所",
+   "results": [
+    "https://note.com/kyowa_casting",
+    "https://note.com/ito_eng_note/n/n3f677a3217f0",
+    "https://note.com/kyowa_casting/n/n04843eb6f284",
+    "https://note.com/imaizumi_chuzou/n/n5529fb321fff",
+    "https://note.com/ito_eng_note/n/nfe3a8323ecba",
+    "https://note.com/kyowa_casting/n/n4c3dc137ef14",
+    "https://note.com/imaizumi_chuzou/n/n56e83b4820f6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 伊藤合金鋳造所",
+   "results": [
+    "https://jf.x.com/images/media-preview/2106739140847145156",
+    "https://x.com/Hoshinogoukin",
+    "https://x.com/mcmngg2025/status/2058870666573791680",
+    "https://x.com/nktk_nyc/status/2084082762395639865",
+    "https://x.com/ma_broker_9/status/2084086917117915159",
+    "https://x.com/hskettlebell",
+    "https://x.com/redipsjp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 伊藤合金鋳造所",
+   "results": [
+    "https://jp.linkedin.com/in/直輔-佐藤-00321427a",
+    "https://www.linkedin.com/pub/dir/幹/伊藤",
+    "https://www.linkedin.com/company/inductotherm-group-japan-ltd/",
+    "https://gb.linkedin.com/",
+    "https://jp.linkedin.com/posts/yukioshima11_茨城の伊藤鋳造maでアルミ技術継承常陽銀行系投資会社が仲立ち-日本経済新聞-activity-7490226107766697984-vR1E",
+    "https://hu.linkedin.com/in/judit-csenge-vizi",
+    "https://cz.linkedin.com/in/bartlomiej-zbigniew-bornus-663579133"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 伊藤合金鋳造所",
+   "results": [
+    "https://www.facebook.com/itoseisakusyo/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/itoshochuzo/about/",
+    "https://www.facebook.com/itogenchukosho/",
+    "https://www.facebook.com/pages/今井合金鋳造所/162564487497457/",
+    "https://www.facebook.com/伊藤鋳造鉄工所-239516149494398/",
+    "https://www.facebook.com/shibazakigoukin/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "伊藤合金鋳造所 note 社長",
+   "results": [
+    "https://ito-goukin.co.jp/company/",
+    "https://ito-gokin.com/index.php?会社概要",
+    "https://compalyze.co.jp/company/8030002023690",
+    "https://ito-gokin.com/index.php?FrontPage",
+    "https://ito-goukin.co.jp/",
+    "http://itofound.co.jp/company.html",
+    "https://inouegokin.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "伊藤合金鋳造所 X 投稿",
+   "results": [
+    "http://www.ito-gokin.com/index.php?会社概要",
+    "https://ito-gokin.com/index.php?FrontPage",
+    "https://www.instagram.com/itofoundry/",
+    "https://ito-goukin.co.jp/company/",
+    "https://ito-goukin.co.jp/",
+    "https://www.instagram.com/reel/Co9O91oqO3q/",
+    "https://inouegokin.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部6頁・検索9回）"
+ }
+}

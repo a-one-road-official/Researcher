@@ -1,0 +1,615 @@
+{
+ "name": "三洋ゴム工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:36:07.835296+00:00",
+ "official_url": "http://www.sanyo-rubber.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒114-0032　東京都北区中十条3-31-14",
+    "url": "http://www.sanyo-rubber.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "工場所在地",
+    "value": "〒334-0063　埼玉県川口市東本郷1-1-16",
+    "url": "http://www.sanyo-rubber.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "天然ゴム・各種合成ゴム精練加工 リボン出し・分出し・押出し加工、洗浄ゴム",
+    "url": "http://www.sanyo-rubber.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "大手タイヤメーカー・自動車部品メーカー他 (順不同・敬称略) ※自動車部品、Oリング、タイヤ、電線、電化製品、免震装置、安全靴、シール材、建機ホース、接着剤、医療、ゴムローラーほか",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ゴムの新製品開発・配合設計なら三洋ゴムにお任せください",
+    "url": "http://www.sanyo-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1951年の創業以来、半世紀以上にわたり配合設計や精練技術を蓄積し、様々な分野においてゴム製品を提供してまいりました",
+    "url": "http://www.sanyo-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "経験豊富なゴム精練のスペシャリストが、高機能・高性能な製品をお届けします",
+    "url": "http://www.sanyo-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社 B3標準バッヂ製品につきまして",
+    "url": "http://www.sanyo-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜三洋ゴム工業株式会社｜ゴム精練のスペシャリストが、貴社のお悩みを解決致します",
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜三洋ゴム工業株式会社は、ゴム精練のスペシャリストとして貴社のお悩みに最適なご提案を致します",
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "上記製品のベースポリマーはSBRで白色のMBです",
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "平素より弊社製品をご愛用頂き誠に有難うございます",
+    "url": "http://www.sanyo-rubber.co.jp/news/?p=2",
+    "pass": 1
+   },
+   {
+    "quote": "引き続き弊社製品をご愛願賜ります様、",
+    "url": "http://www.sanyo-rubber.co.jp/news/?p=2",
+    "pass": 1
+   },
+   {
+    "quote": "弊社 B3標準バッヂ製品につきまして",
+    "url": "http://www.sanyo-rubber.co.jp/news/?p=2",
+    "pass": 1
+   },
+   {
+    "quote": "今後も安定供給を最優先に努力してゆく所存ですので、引き続き弊社製品をご愛願賜ります様、",
+    "url": "http://www.sanyo-rubber.co.jp/news/?p=2",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "精錬技術を蓄積し、様々な分野においてゴム製品を提供してまいりました",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "解決し、経験豊富なゴム精練のスペシャリストが、高機能・高性能な製品を迅速にお届けします",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "一括生産によりコンパウンド製品の大幅な納期短縮・コストダウンが可能",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (0)",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "精錬技術を蓄積し、様々な分野においてゴム製品を提供してまいりました",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "解決し、経験豊富なゴム精練のスペシャリストが、高機能・高性能な製品を迅速にお届けします",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "一括生産によりコンパウンド製品の大幅な納期短縮・コストダウンが可能",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "※自動車部品、Oリング、タイヤ、電線、電化製品、免震装置、安全靴、シール材、建機ホース、接着剤、医療、ゴムローラーほか",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "▼ 金型洗浄ゴムBioMicelle（ビオミセル）",
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車 ： 各種ブーツ、各種ホース、防振部品",
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型洗浄ゴム BioMicelle（ビオミセル）",
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型洗浄ゴムとは、金型を取り外すことなく、汚れを付着させて金型を洗浄するためのゴムです",
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型洗浄ゴム“BioMicelle（ビオミセル）”の製造・販売開始",
+    "url": "http://www.sanyo-rubber.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "■リボン出し・分出し・天然ゴム素練り・金型洗浄ゴム",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、精密ゴム、水道関連、靴底、Oリング、パッキン、免震、鉄道軌道パッド他",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "■リボン出し・分出し・天然ゴム素練り・金型洗浄ゴム",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、精密ゴム、水道関連、靴底、Oリング、パッキン、免震、鉄道軌道パッド他",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "金型洗浄ゴム『BioMicelle(ビオミセル)』",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "※自動車部品、Oリング、タイヤ、電線、電化製品、免震装置、安全靴、シール材、建機ホース、接着剤、医療、ゴムローラーほか",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "休業中に頂戴したお問い合わせのメールにつきましては2020年8月17日以降の",
+    "url": "http://www.sanyo-rubber.co.jp/news/?p=2",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "大手練りメーカーでは難しい促入れ分出し、５５Lニーダーでの黒物小練り、および試作練対応も承ります",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "大手練りメーカーでは難しい５５Lニーダーでの黒物小練り、および試作練対応も承ります",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三洋ゴム工業 株式会社｜ゴム精練のスペシャリストが、貴社の ... — 三洋ゴム工業 株式会社｜ゴム精練のスペシャリストが、貴社の ... 三洋ゴム工業 http://www.sanyo-rubber.co.jp",
+    "url": "http://www.sanyo-rubber.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "三洋ゴム工業 | 企業情報 - イプロス — 三洋ゴム工業 | 企業情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他",
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "三洋ゴム工業 の技術力 - ゴム・パッキン — 三洋ゴム工業 の技術力 - ゴム・パッキン sanyo-gomu.com http://www.sanyo-gomu.com > strengths",
+    "url": "http://www.sanyo-gomu.com/strengths/",
+    "pass": 3
+   },
+   {
+    "quote": "三洋ゴム工業 株式会社 | 加工会社ナビ - 営業製作所 — 三洋ゴム工業 株式会社 | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 東京都の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/A0y3pM2WPv5O",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内｜ 三洋ゴム工業 株式 会社 ｜ゴム精練のスペシャリストが — 会社 案内｜ 三洋ゴム工業 株式 会社 ｜ゴム精練のスペシャリストが 三洋ゴム工業 http://www.sanyo-rubber.co.jp > company",
+    "url": "http://www.sanyo-rubber.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "三洋ゴム工業 株式会社の 会社概要 ・製品情報 - Metoree — 三洋ゴム工業 株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/15383/",
+    "pass": 3
+   },
+   {
+    "quote": "三洋ゴム工業 | 企業 情報 | イプロスものづくり — 三洋ゴム工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ゴム製品",
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "pass": 3
+   },
+   {
+    "quote": "【 三洋ゴム工業 株式 会社 】の採用サイト — 【 三洋ゴム工業 株式 会社 】の採用サイト arwrk.net https://arwrk.net > recruit > sanyo-rubber",
+    "url": "https://arwrk.net/recruit/sanyo-rubber/",
+    "pass": 3
+   },
+   {
+    "quote": "三洋ゴム工業 株式 会社 | 5011501001910 | Gビズインフォ — 三洋ゴム工業 株式 会社 | 5011501001910 | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5011501001910",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 三洋ゴム工業 株式会社 — お問い合わせ ｜ 三洋ゴム工業 株式会社 三洋ゴム工業 http://www.sanyo-rubber.co.jp > contact",
+    "url": "http://www.sanyo-rubber.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "【 三洋ゴム工業 株式会社】の採用サイト — 【 三洋ゴム工業 株式会社】の採用サイト arwrk.net https://arwrk.net > recruit > sanyo-rubber",
+    "url": "https://arwrk.net/recruit/sanyo-rubber/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sanyo-rubber.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/news/?p=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.sanyo-rubber.co.jp/company/images/MAP1209.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/company/images/20151215.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/common_img/mainnav01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/common_img/mainnav04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/business/images/title_main.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/common_img/btn_product_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/common_img/btn_company_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/images/title_main.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/images/img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/images/img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/images/img03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/images/img_products01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/images/img_products02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.sanyo-rubber.co.jp/products/images/img_products03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanyo-gomu.com/strengths/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/15383/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2112517/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2112517/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三洋ゴム工業 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.sanyo-rubber.co.jp/",
+    "https://www.ipros.com/company/detail/2112517/",
+    "http://www.sanyo-gomu.com/strengths/",
+    "https://eigyo-mfg.com/service/navi/company/A0y3pM2WPv5O",
+    "https://shinko56.com/",
+    "https://arwrk.net/recruit/sanyo-rubber/",
+    "https://metoree.com/companies/15383/",
+    "http://www.sanyo-rubber.co.jp/news/",
+    "https://www.onogomu.co.jp/advantage/",
+    "https://san-kk.co.jp/technical/item/test/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三洋ゴム工業 会社概要 事業内容",
+   "results": [
+    "http://www.sanyo-rubber.co.jp/company/",
+    "https://metoree.com/companies/15383/",
+    "https://mono.ipros.com/company/detail/2112517/",
+    "https://arwrk.net/recruit/sanyo-rubber/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5011501001910",
+    "https://eigyo-mfg.com/service/navi/company/A0y3pM2WPv5O",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000qamZ5",
+    "http://www.sanyo-gomu.com/company/",
+    "https://compalyze.co.jp/company/5011501001910",
+    "http://www.sanyo-rubber.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "三洋ゴム工業 お問い合わせ メール",
+   "results": [
+    "http://www.sanyo-rubber.co.jp/contact/",
+    "http://www.sanyo-rubber.co.jp/",
+    "https://www.ipros.com/company/detail/2112517/",
+    "https://eigyo-mfg.com/service/navi/company/A0y3pM2WPv5O",
+    "https://arwrk.net/recruit/sanyo-rubber/",
+    "https://baseconnect.in/companies/132a7482-1010-4d8c-9ae9-5a1245f5205e",
+    "https://ja.nc-net.or.jp/company/106072/equipment/",
+    "http://www.sanyo-gomu.com/company/",
+    "https://www.sanyo-chemical.co.jp/contact",
+    "http://www.sanyo-gomu.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 三洋ゴム工業",
+   "results": [
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://note.com/petenshoku/n/ncbb0a5e4e1ed",
+    "https://note.com/ke_to_/n/nd7120771cd89",
+    "https://note.com/tsubo_com_/n/n192b553ffe98",
+    "https://note.com/chiyo_w_kamino/n/n5b1ffba963d2",
+    "https://note.com/umaki11/n/nb1c2142d8d3f",
+    "https://note.com/tag/vm/investment_money/company-3176",
+    "https://note.com/wish11_11/n/nf6f11724b8a7",
+    "https://note.com/randd_management/n/n640be9a103c7",
+    "https://note.com/bccir_36/n/n18badb684d38"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 三洋ゴム工業",
+   "results": [
+    "https://x.com/gomutimesweb/status/2110627957433856454",
+    "https://x.com/sanyo_ssc",
+    "https://x.com/gomutimesweb",
+    "https://x.com/chemicaldailyad/status/2093121650883780864",
+    "https://x.com/sanyochemical/status/1916659645525213435",
+    "https://x.com/SANYOSHOKAI_LTD",
+    "https://x.com/patentresult",
+    "https://x.com/quickdisclosure/status/1955026599084245093",
+    "https://x.com/5Te6IA0NzW6JEYj/status/2120897782622114266",
+    "https://x.com/kabudev_gc/status/2114738566492479569"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 三洋ゴム工業",
+   "results": [
+    "https://jp.linkedin.com/in/%E8%AA%A0%E6%B2%BB-%E6%A8%AA%E7%94%B0-195a5a174",
+    "https://jp.linkedin.com/in/hiroki-takahashi-honda",
+    "https://www.linkedin.com/pub/dir/%E7%9C%9F%E6%B2%BB/+",
+    "https://jp.linkedin.com/in/%E7%9F%A5%E8%A6%8F-%E6%9D%91%E7%94%B0-33600a9a",
+    "https://jp.linkedin.com/in/%E7%90%86%E5%AD%90-%E6%A2%85%E6%9D%91-6aab25296",
+    "https://jp.linkedin.com/directory/companies/s-2",
+    "https://jp.linkedin.com/in/yusuke-s-57700374",
+    "https://jp.linkedin.com/pub/dir/Kouichi/+/jp-7670-%E5%89%8D%E6%A9%8B%E9%83%BD%E5%B8%82%E9%83%A8",
+    "https://jp.linkedin.com/in/eita-iyoshi-048164a9",
+    "https://jp.linkedin.com/in/%E4%BF%A1%E6%96%87-%E5%90%89%E7%94%B0-184567143"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 三洋ゴム工業",
+   "results": [
+    "https://www.facebook.com/sannopco/?locale=ja_JP",
+    "https://www.facebook.com/masatomo.hiromatsu/posts/28146400965043936/",
+    "https://www.facebook.com/photo.php?fbid=1103174319405133&set=a.132549529800955&type=3",
+    "https://www.facebook.com/Response.since1999/posts/%E3%83%80%E3%83%B3%E3%83%AD%E3%83%83%E3%83%97dunlop%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AF%E6%8C%81%E7%B6%9A%E5%8F%AF%E8%83%BD%E3%81%AA%E5%A4%A9%E7%84%B6%E3%82%B4%E3%83%A0%E8%AA%BF%E9%81%94%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%96%BD%E7%AD%96%E3%82%92%E5%88%9D%E3%82%81%E3%81%A6%E4%BD%93%E7%B3%BB%E7%9A%84%E3%81%AB%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%A8%E7%99%BA%E8%A1%A8%E3%81%97%E3%81%9F%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%A8%AA%E6%96%AD%E3%81%AE%E6%8C%81%E7%B6%9A%E5%8F%AF%E8%83%BD%E3%81%AA%E5%A4%A9%E7%84%B6%E3%82%B4%E3%83%A0snr%E9%83%A8%E4%BC%9A%E3%82%92%E6%A0%B8%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%82%92%E5%8A%A0/1519251240233902/",
+    "https://www.facebook.com/groups/550677083011635/posts/1948823379863658/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%89%E5%85%B1%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-100075810655447/",
+    "https://www.facebook.com/ewatari/videos/2579354375903193/",
+    "https://www.facebook.com/100091377267774/posts/lucio-fontana-spatial-concept-expectation-oil-painting-canvas-1155cm-89cm-1961-c/150794934643081/",
+    "https://www.facebook.com/TIIT.tottori/",
+    "https://www.facebook.com/100091377267774/posts/the-last-ukiyo-e-artist-yoshitoshi-tsukioka-ako-city-history-museum-kamikariya-a/324372217285351/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "三洋ゴム工業 note 社長",
+   "results": [
+    "https://sanyou-ind.co.jp/ceo/",
+    "https://gomuhouchi.com/business/7454/",
+    "https://note.com/sanyo_industry/n/nb22fbd9f4b06?hl=en",
+    "https://note.com/sanyo_industry/m/mfe7e378ffd3a",
+    "https://note.com/sanyo_industry/n/n3edcac9fbb03?hl=en",
+    "https://blog.sanyou-ind.co.jp/sanyo-matter/41828/",
+    "https://note.com/sanyo_industry/n/n704261649b53?hl=en",
+    "https://blog.sanyou-ind.co.jp/sanyo-matter/40975/",
+    "https://compalyze.co.jp/company/5011501001910",
+    "https://gomuhouchi.com/hr/5105/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三洋ゴム工業 X 投稿",
+   "results": [
+    "http://www.sanyo-rubber.co.jp/",
+    "https://arwrk.net/recruit/sanyo-rubber/",
+    "https://eigyo-mfg.com/service/navi/company/A0y3pM2WPv5O",
+    "http://www.sanyo-gomu.com/company/",
+    "https://www.ipros.com/company/detail/2112517/",
+    "https://www.gomutimes.co.jp/?p=98761",
+    "https://metoree.com/companies/15383/",
+    "https://gomuhouchi.com/business/7454/",
+    "https://ja.nc-net.or.jp/company/106072/equipment/",
+    "http://www.sanyo-rubber.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式7頁／PDF・画像14件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像14件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像14件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像14件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像14件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像14件／外部5頁・検索9回）"
+ }
+}

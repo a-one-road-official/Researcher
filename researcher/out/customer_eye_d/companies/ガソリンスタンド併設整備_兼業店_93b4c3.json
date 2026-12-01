@@ -1,0 +1,431 @@
+{
+ "name": "ガソリンスタンド併設整備・兼業店",
+ "en": "gas station with repair service",
+ "aliases": [
+  "SS兼業",
+  "整備併設"
+ ],
+ "context": "Dの重なり部分",
+ "kind": "market",
+ "researched_at": "2026-12-01T08:32:36.030057+00:00",
+ "evidence": {},
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.saspa.or.jp/statistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://equitybank.jp/column/1202/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://mobinowa.com/column/293/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/appli/public_offer/2025/0209_03.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hojokin-agent.jp/subsidy/536",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/appli/public_offer/2024/0124_02.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www8.cao.go.jp/kisei-kaikaku/suishin/meeting/bukai/20181127/181127bukai03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zz08/n/n2317fd8d61f7?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.com/news/efc15c80-d936-4e8e-adae-6022f3a2bfe2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japannews.yomiuri.co.jp/business/companies/20210818-39734/",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippon.com/en/articles/-/18587",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medium.com/japancurious/a-shining-example-of-japans-customer-service-e9c22e95a7d7",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "給油所数 推移 資源エネルギー庁 統計 SS数",
+   "results": [
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "http://www.paj.gr.jp/statis/about",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/sskasochi/",
+    "https://sanosemi.info/archives/214",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/230728-2.pdf",
+    "https://www.paj.gr.jp/statis/1013"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "自動車整備工場数 認証工場 指定工場 統計 整備振興会",
+   "results": [
+    "https://www.jaspa.or.jp/member/data/num_change.html",
+    "https://www.jaspa.or.jp/member/data/number.html",
+    "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "https://www.saspa.or.jp/statistics",
+    "https://www.gaspa.or.jp/pdf/auth/auth_ichiran.pdf",
+    "https://mieaspa.or.jp/factory/",
+    "https://car.ttc.ac.jp/columns/car-maintenance-shop-difference/",
+    "https://ams.or.jp/?p=3877",
+    "https://wwwtb.mlit.go.jp/shikoku/content/000344869.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ガソリンスタンド 経営者 インタビュー 後継者 廃業 課題",
+   "results": [
+    "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html",
+    "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "https://equitybank.jp/column/1202/",
+    "https://mrace.co.jp/story/story05/",
+    "https://www.tranbi.com/buy/list/division_successor/124/",
+    "https://www.diamondv.jp/article/ahdSyK48V7Uuk43kf3VzEf?",
+    "https://relay.town/entrustments/kyokusei",
+    "https://forval-shoukei.jp/ss_lp/column/ss-atotsugi-nashi.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "整備工場 経営 課題 整備士不足 設備投資 補助金",
+   "results": [
+    "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "https://mobinowa.com/column/293/",
+    "https://www.tokyo-kst.jp/shoryokuka-k09.html?srsltid=AY6E962FQn1QbdwGKgRkDIiA4taA-Dx3y4tToCFk5x0eSaDORDGe7WxR",
+    "https://inu-llc.co.jp/monohojo-automobile/",
+    "https://www.subsidyassociation.com/blog/categories/hojokin_syoryokuka",
+    "https://willshineoffice.com/4792/",
+    "https://rigid-consulting.com/column/【2026年最新】自動車整備工場の省力化に使える補/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ガソリンスタンド 設備 補助金 助成金 経産省",
+   "results": [
+    "https://www.enecho.meti.go.jp/appli/public_offer/2025/0209_03.html",
+    "https://hojokin-agent.jp/subsidy/536",
+    "https://www.enecho.meti.go.jp/appli/public_offer/2024/0124_02.html",
+    "https://www8.cao.go.jp/kisei-kaikaku/suishin/meeting/bukai/20181127/181127bukai03.pdf",
+    "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "https://www.enecho.meti.go.jp/appli/public_offer/2025/0204_02.html",
+    "https://www.asahi.com/articles/ASV8R13HGV8RULFA00FM.html",
+    "https://x.com/meti_NIPPON/status/2032486876788171148",
+    "https://www.southagency.co.jp/subsidies/subsidy/a0WJ200000CDGzMMAX",
+    "https://forval-shoukei.jp/ss_lp/column/hojokin-kanzen-guide.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "gas station with repair service Japan gas stations decline statistics auto repair shops number",
+   "results": [
+    "https://note.com/zz08/n/n2317fd8d61f7?hl=en",
+    "https://finance.biggo.com/news/efc15c80-d936-4e8e-adae-6022f3a2bfe2",
+    "https://japannews.yomiuri.co.jp/business/companies/20210818-39734/",
+    "https://www.nippon.com/en/articles/-/18587",
+    "https://medium.com/japancurious/a-shining-example-of-japans-customer-service-e9c22e95a7d7",
+    "https://www.jstage.jst.go.jp/article/abas/advpub/0/advpub_0220204a/_pdf",
+    "https://vocal.media/wheel/gasoline-just-lost-the-majority-the-repair-shop-already-knew",
+    "https://www.ibisworld.com/united-states/industry/gas-stations-with-convenience-stores/1062/",
+    "https://newsonjapan.com/article/150789.php",
+    "https://www.researchgate.net/publication/359692560_Emergent_strategies_for_gas_stations_to_survive_in_a_carbon-neutral_age_The_challenge_of_Yamahiro"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com ガソリンスタンド併設整備・兼業店",
+   "results": [
+    "https://note.com/nicoren_navi/n/nd2bf015eb771",
+    "https://note.com/takuya_no_log/n/n5941f68261a6",
+    "https://note.com/aikatsuyolab/n/n23a45f588aec?magazine_key=mcaad6d45f374",
+    "https://note.com/loyal_ivy9071/n/nf82faddd7de7",
+    "https://note.com/nobuto545/n/nc8c81242416c",
+    "https://note.com/roadside/n/nd634293791f9",
+    "https://note.com/roadside/n/n8ebe32e5780d",
+    "https://note.com/roadside/n/na7d2cd7b8e30",
+    "https://note.com/roadside/n/n6fb53b50a98e",
+    "https://note.com/roadside/n/n61d5c59667b2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com ガソリンスタンド併設整備・兼業店",
+   "results": [
+    "https://x.com/g_mariko_g",
+    "https://help.x.com/en/using-x",
+    "https://x.com/keepergiken/status/2034901345082515645",
+    "https://x.com/i/trending/2034533843290501146",
+    "https://x.com/Kamada3/status/2074209458885104019",
+    "https://x.com/kumamotonotice/status/1345674048097800194",
+    "https://x.com/ysfujisawa/status/2117411916914291000",
+    "https://x.com/STGR_RolePlay/status/2059575339467391401"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com ガソリンスタンド併設整備・兼業店",
+   "results": [
+    "https://www.linkedin.com/in/hillaryshepheard",
+    "https://www.linkedin.com/games/sumbreak/",
+    "https://id.linkedin.com/in/i-gede-satyananda-gautama-3429052ba",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://ro.linkedin.com/in/dan-dehenes-23579937",
+    "https://jp.linkedin.com/posts/funaisoken_トップページ-activity-7163716491228426240-2drc",
+    "https://jp.linkedin.com/posts/shigekiuchihashi_ガソリンスタンド-バッキーズ-activity-7083635104597626880-yXn0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ガソリンスタンド併設整備・兼業店",
+   "results": [
+    "https://www.facebook.com/carcon.jp/",
+    "https://www.facebook.com/carcon.jp/posts/-2023年のオープン店舗情報-2023年7月長野県松本市松本インターチェンジ近くにカーコンビニ倶楽部がオープンしておりますeneosウイング-松本インターts/878643410970826/",
+    "https://www.facebook.com/carcon.jp/posts/-2024年のオープン店舗情報-2024年2月山口県防府市にカーコンビニ倶楽部防府東サービスステーションがオープンしております防府東サービスステーションeneo/878648094303691/",
+    "https://www.facebook.com/nextjyounan/videos/ガソスタ併設中古車営業の1日実際どんな1日を過ごしているのかこの動画はパロディですーーーーーーーーーーーーーーーーーーーー私たちネクスト城南は福岡県に所在するガ/1401830128699820/",
+    "https://www.facebook.com/carcon.jp/posts/-オープン店舗情報-2025年5月1日千葉県千葉市緑区にカーコンビニ倶楽部-千葉誉田店金澤石油がオープンしました千葉誉田店金澤石油地域に密着した信頼と実績のガソ/1101926965309135/",
+    "https://www.facebook.com/carcon.jp/posts/新規オープン店舗情報2024年9月1日大阪府大阪市中央区に新しくカーコンビニ倶楽部-drdriveセルフ谷町ssがオープンしました店内は明るい受付フロアで待合室/1095755782592920/",
+    "https://www.facebook.com/akira.ohkawara.7/videos/タイのシーサケート県カンタララック昨年7月にカンボジアからの攻撃で被害を受けたガソリンスタンド併設のコンビニ今はしっかりと修復これから国境近くまで進んでみます/1399252548324833/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ガソリンスタンド併設整備・兼業店 note 社長",
+   "results": [
+    "https://note.com/seibii_official/n/naf25b6b32d44",
+    "https://forval-shoukei.jp/ss_lp/column/ss-heisetsu-taisei.html",
+    "https://www.youtube.com/watch?v=to3gCPnuu9w",
+    "https://note.com/k_note2026/n/nc17edbc27d61",
+    "https://www.seibikai.co.jp/archives/column/feature/7091",
+    "https://note.com/tag/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89",
+    "https://note.com/deft_duck8975/n/nd0e0e3d560b9",
+    "https://note.com/masa_kanda/n/n31affc1cfc4c",
+    "https://www.instagram.com/reel/DfeZRerP7iA/",
+    "https://note.com/yta_seibishi"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ガソリンスタンド併設整備・兼業店 X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=to3gCPnuu9w",
+    "https://www.seibikai.co.jp/archives/column/feature/7091",
+    "https://forval-shoukei.jp/ss_lp/column/ss-heisetsu-taisei.html",
+    "https://www.instagram.com/reel/DfW39lbSht0/",
+    "https://x.com/shimazin1105/reposts",
+    "https://www.youtube.com/watch?v=Nc9uSiP-CGY",
+    "https://wrench-shift.com/x-blog/",
+    "https://www.tiktok.com/@tireworldkanbest1/video/7483091392986713362",
+    "https://forval-shoukei.jp/ss_lp/column/gs-heisetsu-kyaku.html",
+    "https://seibishinavi.com/kyuyo/eneos-seibishi-kyuryo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "gas station with repair service site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/in/anoosh-broumand-9233a4ba",
+    "https://www.linkedin.com/company/mojo-petroleum",
+    "https://www.linkedin.com/posts/finn-auto_finngermanys-car-service-capital-activity-7419287730565709824-9mgL",
+    "https://www.linkedin.com/in/salvador-partinico-4b15a4bb",
+    "https://www.linkedin.com/company/tire-discounters-inc-",
+    "https://www.linkedin.com/in/bmwautonerd",
+    "https://www.linkedin.com/in/jeremy-short-b6858810",
+    "https://www.linkedin.com/posts/taylor-northeast_late-night-breakdown-taylor-northeast-has-activity-7449505799585992705-JqVT",
+    "https://www.linkedin.com/company/petroplus-elevate",
+    "https://www.linkedin.com/company/omnigas-systems"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "項目1_分母": "記載なし（読んだ30頁・検索13回）",
+  "項目2_払う困りごと": "記載なし（読んだ30頁・検索13回）",
+  "項目3_目の高さ": "記載なし（読んだ30頁・検索13回）",
+  "項目4_比較相手": "記載なし（読んだ30頁・検索13回）",
+  "項目5_選ばれない理由": "記載なし（読んだ30頁・検索13回）",
+  "項目6_聞いてくること": "記載なし（読んだ30頁・検索13回）",
+  "項目7_払う額": "記載なし（読んだ30頁・検索13回）",
+  "項目8_導入後の変化": "記載なし（読んだ30頁・検索13回）",
+  "項目9_決め方": "記載なし（読んだ30頁・検索13回）",
+  "項目D_業界の数字": "記載なし（読んだ30頁・検索13回）"
+ }
+}

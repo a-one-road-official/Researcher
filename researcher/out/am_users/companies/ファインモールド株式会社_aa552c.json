@@ -1,0 +1,831 @@
+{
+ "name": "ファインモールド株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:36:07.072210+00:00",
+ "official_url": "http://www.finemold.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "弊社は創立以来、精密な成形加工製品の生産を手掛けて参りました",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "今後も「ISO9001」や「ISO13485」等、品質マネジメントシステムの国際標準規格を有効的に運用し、更なる生産のハイサイクル化や品質の安定化に絶えず挑戦することで新興国との差別化を図り、協力会社様と共に市場が求める安値で高品質な製品の提供を心掛け、社会に貢献して参りたいと思っております",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "柔軟な発想でアイデアを駆使し、安全で優れた製品づくりができる会社",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "※「放射線測定器Fine-plot」はISO認証適用外製品です",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当初はカメラの機構部品、携帯電話の導光版や光学レンズ等を主力製品として生産して展開しておりましたが、生産拠点が新興諸国に移り、国内産業の空洞化が進む中、射出成形メーカーも厳しい環境にさらされ、消滅したり、M&Aで買収される等、劇的な世の中の変化にも直面致しました",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "又、生産協力会社とのネットワークも強化し、市場が求める安値で高品質な製品を一貫生産（塗装、印刷、組立等）できる体制も作り上げました",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "キックオフから5ヶ月間という短い期間で ISO9001認証を取得することができたのも、ISO推進委員を先頭に全社員が一丸となって、お客様に満足していただける安心で信頼される製品作りを目指し、品質向上のため日夜取り組んだ結果だと思います",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "最先端の技術を用いた安全かつ有用で高品質な製品の製造を行い、医療に貢献できるよう努めて参ります",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は常にお客様に満足して頂ける安全で信頼される製品を提供する為、品質改善計画に月々の活動目標を設定し、全社員一丸となって品質向上に努めています",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "試作用から量産用まで、製品仕様や用途に応じた各種金型の製作に対応しています",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "特級射出成形技能士が製品仕様や用途に応じて、最適な成形方法や工程設計をご提案します",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "確認後、量産体制に移行し製品を製造します",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "社名の由来は「ファイン」（精密な・素晴らしい）、モールド（樹脂・成形）と言う意味を持ちます",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、機械部品、電気、電子部品のような工業用途に耐える強度や強靭性・耐熱性を兼ね備えた高機能樹脂です",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、機械部品、電気、電子部品のような工業用途に耐える強度、強靭性、耐熱性を備えた高機能樹脂です",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "カメラの外観部品や機能部品、携帯電話の導光板や光学レンズ等の生産を手始めに、今ではＯＡ機器や保安機器、更に医療機器に至るまで、お客様のニーズに応じた幅広い分野の精密部品を生産し供給しております",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "現在では、お客様からの信頼度も高く、OA機器や通信機器、及び医療機器や車載機器等新分野への進出も果たし、安定した経営基盤を確保する事が出来ております",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "また、医療機器の品質マネジメントの国際標準規格であります『 ISO 13485 』の認証も取得いたしました",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "最先端の技術を用いた安全かつ有用で高品質な製品の製造を行い、医療に貢献できるよう努めて参ります",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、機械部品、電気、電子部品のような工業用途に耐える強度や強靭性・耐熱性を兼ね備えた高機能樹脂です",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、機械部品、電気、電子部品のような工業用途に耐える強度、強靭性、耐熱性を備えた高機能樹脂です",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "試作用から量産用まで、製品仕様や用途に応じた各種金型の製作に対応しています",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "豊富な経験で得たノウハウをもとに、精度と品質を重視した金型づくりを行っています",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はNGK(株)の金型事業の中核としてプラスチック成形用金型、タイヤ成形用金型の製造販売およびモールドベースなど金型機材の販売を主事業としている",
+    "url": "https://www.ngk-fine-molds.co.jp/info/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "が国内で初めてベリリウム銅合金の国産化に成功、その優れた特性を生かした「ベアロン金型」の製造販売を開始",
+    "url": "https://www.ngk-fine-molds.co.jp/info/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "金型事業部門から、販売部門を分離独立し、東京ベアロン(株)、大阪ベアロン(株)、名古屋ベアロン(株)を設立",
+    "url": "https://www.ngk-fine-molds.co.jp/info/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "金型事業部門から、金型設計、機械加工部門を分離独立し、NGKモールド(株)を設立",
+    "url": "https://www.ngk-fine-molds.co.jp/info/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "旧日本軍の航空機や軍用車両を得意とするメーカーです",
+    "url": "https://www.m-metro.co.jp/manufacturer/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BD%9C%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BC%88",
+    "pass": 3
+   },
+   {
+    "quote": "いま作っているプラモデルは『ファインモールド 1/72 航空自衛隊 F-4EJ』です",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "今回挑戦するのは「ファインモールド 1/72 航空自衛隊 F-4EJ」です",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作用から量産用まで、製品仕様や用途に応じた各種金型の製作に対応しています",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "打ち合わせから試作・評価、量産まで一貫した体制で対応します",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品を作成し、性能や品質の確認・評価を行います",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "模型工作室に「サボイアS.21試作戦闘飛行艇を作りたい！」と言うお客さんが来られて制作のお手伝いをさせていただきました",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせから量産まで、お客様のご要望に応じて各工程を丁寧に進めていきます",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ファインモールド株式会社",
+    "url": "https://finemold.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 案内 | ファインモールド 株式 会社 — 会社 案内 | ファインモールド 株式 会社 ファインモールド株式会社 https://finemold.jp > company",
+    "url": "https://finemold.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | ファインモールド 株式 会社 — 事業内容 | ファインモールド 株式 会社 ファインモールド株式会社 https://finemold.jp > activities",
+    "url": "https://finemold.jp/activities/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ・沿革 | 企業情報 | NGK ファインモールド 株式会社 — 会社概要 ・沿革 | 企業情報 | NGK ファインモールド 株式会社 NGKファインモールド株式会社 https://www.ngk-fine-molds.co.jp > info > outline",
+    "url": "https://www.ngk-fine-molds.co.jp/info/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "ファインモールド - Wikipedia — ファインモールド - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > ファインモールド",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89",
+    "pass": 3
+   },
+   {
+    "quote": "精密金型の ファインモールド会社概要 — 精密金型の ファインモールド会社概要 株式会社ユニオンパーツ工業 https://www.upnet.co.jp > profile",
+    "url": "https://www.upnet.co.jp/fm/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ファインモールド 株式会社 — お問い合わせ | ファインモールド 株式会社 ファインモールド株式会社 https://finemold.jp > contact",
+    "url": "https://finemold.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 ファインモールド （本社：愛知県豊橋市） — 有限会社 ファインモールド （本社：愛知県豊橋市） メトロ科学模型株式会社 https://www.m-metro.co.jp > manufacturer > ファインモー...",
+    "url": "https://www.m-metro.co.jp/manufacturer/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BD%9C%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BC%88",
+    "pass": 3
+   },
+   {
+    "quote": "(有) ファインモールド 製品情報 on X: \"急なことでご不便を ... — (有) ファインモールド 製品情報 on X: \"急なことでご不便を ... X https://x.com > @finemolds_news",
+    "url": "https://x.com/finemolds_news/status/2121131905290756371",
+    "pass": 3
+   },
+   {
+    "quote": "ファインモールド — ファインモールド ファインモールド https://www.finemolds.co.jp",
+    "url": "https://www.finemolds.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | NGK ファインモールド 株式会社 — お問い合わせ | NGK ファインモールド 株式会社 NGKファインモールド株式会社 https://www.ngk-fine-molds.co.jp > contact",
+    "url": "https://www.ngk-fine-molds.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "一歩前進で良しとする。： ファインモールド 1/72 F-4EJ （中 ... 一歩前進で良しとする。： ファインモールド 1/72 F-4EJ （中 ... note https://note.com > DIY > DIY全般",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "プレッシャーだと？： ファインモールド 1/72 F-4EJ （前編） プレッシャーだと？： ファインモールド 1/72 F-4EJ （前編） note https://note.com > ホビー > 模型・プラモデル",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "【制作記録】 ファインモールド 「タイガーモスとドーラ」 - note 【制作記録】 ファインモールド 「タイガーモスとドーラ」 - note note https://note.com > ホビー > 模型・プラモデル",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "【制作記録】 ファインモールド 「サボイアS.21F 原作版・後期 ... 【制作記録】 ファインモールド 「サボイアS.21F 原作版・後期 ... note https://note.com > ハンドメイド > 工作・クラフト",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "ﾌｧｲﾝﾓｰﾙﾄﾞ 1/72 F-4B VF-84”ｼﾞｮﾘｰﾛｼﾞｬｰｽ”｜大豆。。。 - note ﾌｧｲﾝﾓｰﾙﾄﾞ 1/72 F-4B VF-84”ｼﾞｮﾘｰﾛｼﾞｬｰｽ”｜大豆。。。 - note note https://note.com > ホビー > 模型・プラモデル",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "まずは、一歩前進で良しとする。：ファインモールド 1/72 F-4EJ （中編）｜積みプラで詰んだAKI",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "まずは、一歩前進で良しとする。：ファインモールド 1/72 F-4EJ （中編）",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "ご無沙汰しております。約2ヶ月ぶりのプラモデル制作に関するご報告です。いま作っているプラモデルは『ファインモールド 1/72 航空自衛隊 F-4EJ』です。",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "」と綴ったのですが、わりとマジもんの重荷だったようで「",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "」という自意識が勝ってしまい結果的に、何かと理由をつけては作業から逃げ、手が止まってしまう日々でした。",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、他のモデラーさんの展示会作品やnoteの制作記に触れるうちに、ようやく呪縛から解き放たれました。",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "……それに、純粋にnoteのネタが尽きてしまったという現実問題もあります（笑）。書くために作るしかないと、腹を括れたので再スタートです。",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "およそ2ヶ月間制作を中断していましたが、その間はパーツをドライブース内で保管していました。蓋を閉めておけばホコリを完璧にシャットアウトでき、破損のリスクもなく良好な状態をキープできました。",
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "pass": 3
+   },
+   {
+    "quote": "プ、プレッシャーだと？：ファインモールド 1/72 F-4EJ （前編）｜積みプラで詰んだAKI",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "プ、プレッシャーだと？：ファインモールド 1/72 F-4EJ （前編）",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "noteを始めてから丸二年達成できました。飽き性で浮気者の私が２年も続けられたのは、いつも読んで頂ける皆様のおかげです。ありがとうございます。",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "さて、気を引き締めてプラモデル制作を楽しみたいと思います。今回挑戦するのは「ファインモールド 1/72 航空自衛隊 F-4EJ」です。",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "ファインモールドのファントムは、今回で３機目の挑戦となります。細かいディテールや塗装・デカールは異なりますが、ほぼ同じプラモデルと言えます。そのため、以前制作した時の自分からどれだけ成長できたか確認もできます。ちょっとした",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "一度ではなく三度目のファントムです。完成後に以前の作品の方が素敵だったと思われたら辛い。そうなんですよね、今回は難しそうなプラモデルっていう言い訳ではなく、プレッシャーを感じながらの制作が最大のネック。",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "まずはパーツの確認です。説明書を確認しながら、パーツをランナーから切り離します。三度目ですから問題ありませんが、初心者や慣れていない方は",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "とか気にせず、素直に工程毎に作成される事をお勧めします。何個も作っていれば、自然と",
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "pass": 3
+   },
+   {
+    "quote": "【制作記録】ファインモールド「タイガーモスとドーラ」｜ホビーショップNerima Base - ネリマベース",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "【制作記録】ファインモールド「タイガーモスとドーラ」",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "ホビーショップNerima Base - ネリマベース",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "でファインモールドのジブリ系のプラモデルを入荷しました。このキット、ほんとに精細で模型制作本来の楽しみ方ができるキットだと思います。ただし難易度は…、結構高めですがそこは腕試し！",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "のサンプルとして作ってみようと思いました。そのうちの一つがこれ「タイガーモスとドーラ」です。",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "パーツはこれだけです。欄干とか１パーツでの形成だし、頭への鉄橋とかも1パーツでどうなってるんだってくらいのディテールです。隠れて見えなくなる台所やドーラの部屋、機関室まで全部あるってすごくないですか？！",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "ほんとちょっと変な力が入ったりすると折れそうなパーツを慎重に扱いながら仮組が完了です。",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "さてここから仕上げていきますよ！まず合わせ目消しですね。",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   },
+   {
+    "quote": "【制作記録】ファインモールド「サボイアS.21F 原作版・後期型 フォルゴーレ号」｜ホビーショップNerima Base - ネリマベース",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "【制作記録】ファインモールド「サボイアS.21F 原作版・後期型 フォルゴーレ号」",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "ホビーショップNerima Base - ネリマベース",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "模型工作室に「サボイアS.21試作戦闘飛行艇を作りたい！」と言うお客さんが来られて制作のお手伝いをさせていただきました。初めてのプラモデル制作でちょっと難易度高めのキットでしたが、ジブリへの愛が強く（笑）、筆塗装で満足いく仕上がりに。家族に自慢されたそうです。",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "と言うことで店長の青木も作ってみたくなりました！映画「紅の豚」版ではなく原作の「飛行艇時代」版のものを仕入れていたのでこちらを制作することに。",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "ファインモールドさんのキットは開ける時にちょっと緊張しますね。この壁は乗り越えられるのか！",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "少ないパーツながらも細かなディテール。早速取り掛かります！",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "説明書通りだとコックピットを塗装しながら。そして本体を「もなか」で接着して合わせ目を消します。組み立てには接着剤が必要です。ちゃんとガイドのジョイント穴もあるので組み立て自体は難しくなく、本体部分と羽根部分まで組み立てます。",
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "pass": 3
+   },
+   {
+    "quote": "ﾌｧｲﾝﾓｰﾙﾄﾞ 1/72 F-4B VF-84”ｼﾞｮﾘｰﾛｼﾞｬｰｽ”｜大豆。。。",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   },
+   {
+    "quote": "ﾌｧｲﾝﾓｰﾙﾄﾞ 1/72 F-4B VF-84”ｼﾞｮﾘｰﾛｼﾞｬｰｽ”",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   },
+   {
+    "quote": "ファインモールドの零戦を作ってから完成度の素晴らしさに惹かれてます。",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   },
+   {
+    "quote": "展示会でも今月発売のF-104J“栄光“のサンプルを置いてました。",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   },
+   {
+    "quote": "これが零戦と同じような作りでして…欲しい！",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   },
+   {
+    "quote": "けど色々と年末は厳しいんです、今年はムリ😑",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   },
+   {
+    "quote": "展示会にファインモールドの鈴木社長が来られてました。",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   },
+   {
+    "quote": "ファインモールドの卓に一つでも多く完成品が埋まる為に頑張って作りました。",
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "元の造形がいいんでしょうね、紛れもない「ドーラ」です！まるでアニメの中から出てきたような佇まいです",
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "(有) ファインモールド 製品情報 (@finemolds_news) / X (有) ファインモールド 製品情報 (@finemolds_news) / X X https://x.com > finemolds_news",
+    "url": "https://x.com/finemolds_news",
+    "pass": 3
+   },
+   {
+    "quote": "五式犬=(有) ファインモールド 公式 (@goshikiken) / X 五式犬=(有) ファインモールド 公式 (@goshikiken) / X X https://x.com > goshikiken",
+    "url": "https://x.com/goshikiken",
+    "pass": 3
+   },
+   {
+    "quote": "(有) ファインモールド 技術グループ (@finemolds_t) / X (有) ファインモールド 技術グループ (@finemolds_t) / X X https://x.com > finemolds_t",
+    "url": "https://x.com/finemolds_t",
+    "pass": 3
+   },
+   {
+    "quote": "(有) ファインモールド 製品情報 - X (有) ファインモールド 製品情報 - X X https://x.com > @finemolds_news",
+    "url": "https://x.com/finemolds_news/status/2127601076488839401",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社 ファインモールド - FineMolds Corporation - Facebook 有限会社 ファインモールド - FineMolds Corporation - Facebook Facebook https://www.facebook.com > finemolds.co.jp",
+    "url": "https://www.facebook.com/finemolds.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 ファインモールド - FineMolds Corporation - Facebook 有限会社 ファインモールド - FineMolds Corporation - Facebook Facebook https://www.facebook.com > finemolds.co.jp > photos",
+    "url": "https://www.facebook.com/finemolds.co.jp/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 ファインモールド -... - 有限会社 ... - Facebook 有限会社 ファインモールド -... - 有限会社 ... - Facebook Facebook https://www.facebook.com > finemolds.co.jp > photos",
+    "url": "https://www.facebook.com/finemolds.co.jp/photos/1670428551751914/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.finemold.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finemold.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finemold.jp/activities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-fine-molds.co.jp/info/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finemold.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-metro.co.jp/manufacturer/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BD%9C%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BC%88",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/finemolds_news/status/2121131905290756371",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tumipura/n/n36712b36b34e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nerimabase/n/nef31a70ec300",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nerimabase/n/nc5df4068a197",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/finemolds_news",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/goshikiken",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/finemolds_t",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/finemolds_news/status/2127601076488839401",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/finemolds.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/finemolds.co.jp/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/finemolds.co.jp/photos/1670428551751914/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tumipura/n/n1256b7e91873",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/finemolds_news",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ファインモールド 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://a-giken.co.jp/casting",
+    "https://finemolds.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインモールド 会社概要 事業内容",
+   "results": [
+    "https://finemold.jp/company/",
+    "https://finemold.jp/activities/",
+    "https://www.ngk-fine-molds.co.jp/info/outline/",
+    "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89",
+    "https://www.upnet.co.jp/fm/profile/",
+    "https://aichi-brand.pref.aichi.jp/corporate/auth-0050/",
+    "https://www.takeo.co.jp/service/finemold/",
+    "https://mono.ipros.com/company/detail/2071669/",
+    "https://compalyze.co.jp/company/9180302011157",
+    "https://ja.wikipedia.org/wiki/ファインモールド"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ファインモールド お問い合わせ メール",
+   "results": [
+    "https://finemold.jp/contact/",
+    "https://www.m-metro.co.jp/manufacturer/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BD%9C%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89%EF%BC%88",
+    "https://x.com/finemolds_news/status/2121131905290756371",
+    "https://www.finemolds.co.jp/",
+    "https://www.ngk-fine-molds.co.jp/contact/",
+    "https://www.shinkumi.jp/ssl/24421s/inquiry_mo/mailform.php",
+    "https://mono.ipros.com/company/detail/2071669/",
+    "https://www.facebook.com/finemolds.co.jp/?locale=ja_JP",
+    "https://shopping.finemolds.net/eshopdo/phone/phone.php?sid=ns92858&cid=ftmn&vmode=&ft_kcont=base1&vnt=n&gte=%E7%89%B9%E5%AE%9A%E5%95%86%E5%8F%96%E5%BC%95%E6%B3%95%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%8F%E8%A1%A8%E7%A4%BA",
+    "https://finemold.jp/contact/confirm/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ファインモールド",
+   "results": [
+    "https://note.com/tumipura/n/n36712b36b34e",
+    "https://note.com/tumipura/n/n1256b7e91873",
+    "https://note.com/nerimabase/n/nef31a70ec300",
+    "https://note.com/nerimabase/n/nc5df4068a197",
+    "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "https://note.com/dreamy_raven9362/n/n70d3ee5be2f2",
+    "https://note.com/harusaa_koubou/n/n6c948fc712ce",
+    "https://note.com/aojun_03/n/nf692ebbe1a6b",
+    "https://note.com/modelart_info/n/n321fc114c48f",
+    "https://note.com/harusaa_koubou/n/nadd5847cf4be"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com ファインモールド",
+   "results": [
+    "https://x.com/finemolds_news",
+    "https://x.com/goshikiken",
+    "https://x.com/finemolds_t",
+    "https://x.com/finemolds_news/status/2127601076488839401",
+    "https://x.com/finemolds_news/status/2085561583648784572",
+    "https://x.com/aerobase2/status/1872423009673503082",
+    "https://x.com/finemolds_news/status/1640674065563410433",
+    "https://x.com/finemolds_news/status/2114234072520401262",
+    "https://x.com/finemolds_news/status/2125107395324174768",
+    "https://x.com/finemolds_news/status/2123658095448690840"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com ファインモールド",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ファインモールド",
+   "results": [
+    "https://www.facebook.com/finemolds.co.jp/",
+    "https://www.facebook.com/finemolds.co.jp/photos/",
+    "https://www.facebook.com/finemolds.co.jp/photos/1718700383591397/",
+    "https://www.facebook.com/finemolds.co.jp/photos/1670428551751914/",
+    "https://www.facebook.com/100063543551887/photos/1286642943463812/",
+    "https://www.facebook.com/finemolds.co.jp/photos/1747081104086658/",
+    "https://www.facebook.com/finemolds.co.jp/photos/1377159294412176/",
+    "https://www.facebook.com/finemolds.co.jp/photos/1671468978314538/",
+    "https://www.facebook.com/finemolds.co.jp/posts/%E7%B7%8A%E6%80%A5%E7%99%BA%E8%A1%A8-%E6%96%B0%E8%A3%BD%E5%93%81%E5%AE%8C%E5%85%A8%E9%99%90%E5%AE%9A2027%E5%B9%B45%E6%9C%88%E5%87%BA%E8%8D%B7%E4%BA%88%E5%AE%9A-172-%E8%88%AA%E7%A9%BA%E8%87%AA%E8%A1%9B%E9%9A%8A-f-2b%E6%88%A6%E9%97%98%E6%A9%9F-%E7%AC%AC21%E9%A3%9B%E8%A1%8C%E9%9A%8A%E5%89%B5%E9%9A%8A50%E5%91%A8%E5%B9%B4-%E8%A8%98%E5%BF%B5%E5%A1%97%E8%A3%85%E6%A9%9F-21sq%E3%81%AF%E6%9D%B1%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9C%87%E7%81%BD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%B4%A5%E6%B3%A2%E3%81%AB%E3%82%88/1747095190751916/",
+    "https://www.facebook.com/finemolds.co.jp/photos/1741975751263860/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインモールド note 社長",
+   "results": [
+    "https://note.com/jolly_plover458/n/n841d4712bff0",
+    "https://note.com/tumipura/n/n1256b7e91873",
+    "https://note.com/modelart_info/n/nb41a03627a94",
+    "https://readyfor.jp/projects/Chi-Ha/announcements/363857",
+    "https://x.com/sadaaki",
+    "https://note.com/tumipura/n/n36712b36b34e",
+    "https://www.youtube.com/watch?v=GJvxSVY-4SM",
+    "https://www.finemolds.co.jp/",
+    "https://www.youtube.com/playlist?list=PLeX6DhjjKcUojYDwinUAwH5dvtOc2NnD3",
+    "https://finemolds.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ファインモールド X 投稿",
+   "results": [
+    "https://x.com/finemolds_news",
+    "https://www.reddit.com/r/modelmakers/comments/1ia1xps/148_fine_molds_xwing_the_first_model_of_2025/?tl=ja",
+    "https://souraku.jp/home/newpage79.html",
+    "https://ameblo.jp/non40life/entry-12634288160.html",
+    "http://shop-mokemoke.cocolog-nifty.com/blog/2015/11/172x11125-8d57.html",
+    "https://natsunoyonoyume70ss.exblog.jp/28609167/",
+    "https://www.amazon.co.jp/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89-1-48-STARWARS-X-%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0/dp/B000WOX6C8",
+    "https://x.com/finemolds_t",
+    "https://search.yahoo.co.jp/realtime/search/＃ファインモールド/",
+    "https://finemolds.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）"
+ }
+}

@@ -1,0 +1,781 @@
+{
+ "name": "株式会社山下工業所",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T08:35:43.071501+00:00",
+ "official_url": "http://www.yamashita-kogyosho.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代 表 者",
+    "value": "代表取締役　山下竜登（やましたたつと）",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所 在 地",
+    "value": "本社工場（精密板金、半導体製造装置部品） 〒744-0002　山口県下松市東海岸通り1番27 TEL：（0833）41-3333（代）／FAX：（0833）43-6914 第一工場（打ち出し、車両組み立て） 〒744-0002　山口県下松市東豊井122番5 TEL：（0833）45-5353（代）／FAX：（0833）45-5335",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "40名（男性29名、女性11名／2026年9月末現在）",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "鉄道車両部品の製造 先頭構体等の打ち出し板金、計器盤等の車両板金 半導体製造装置部品の製造 薄板精密板金",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "材料仕入先",
+    "value": "株式会社梅本商会、金井金属工業株式会社、菊浜工業株式会社、日立笠戸協同組合（50音順、敬称略）",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "山下工業所 新幹線の顔づくり50年 ハイテク製品を支える職人の会社 社会に役立つ板金加工会社",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "笠戸機械工業（現・日立交通テクノロジー）を窓口に完成車両メーカーへの製品納入を開始",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "田区の束成国際フォーラムである「新辿携・モノ作り中小企業全国フォーラム」で今阿の選走企業の製品などが紹介され、両社も出品する",
+    "url": "https://www.yamashita-kogyosho.com/media/2008/20080703.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の品質と納期の確かさに加え、",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "板金製品は、切断、穴あけ、曲げ、溶接、表面処理等の工程を経てお",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "・製品紹介(企業紹介サイト「イプロスものづくり」)",
+    "url": "https://www.yamashita-kogyosho.com/company/img/Kraftformer.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品に関する資料のダウンロードやお引き合いいただくことができます",
+    "url": "https://www.yamashita-kogyosho.com/company/img/Kraftformer.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "山下工業所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(13)",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "新幹線顔づくりで培った技術で、あなたの製品を創造します",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "新幹線車両の先頭構体など、複雑な曲面を持つ製品の製造で培った技術を活かし、内装・外装部品の製作にも対応いたします",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(13)",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   },
+   {
+    "quote": "新幹線部品製造技術の用途の拡大、特に、三次元曲面のある建築板金、産業用機械・設備関連等の新分野・製品への適用拡大を進めています",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (13)",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   },
+   {
+    "quote": "新たに加わりIT、DX製品、部品、設備、装置、計測製品など全10の専門技術展で",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "曲面デザインをもつ大小様々な板金品、見た目にもアートに近い美しい特注部品を打ち出し板金の技能を駆使しておつくりしております",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "職人がハンマーで金属板を打ち出して新幹線の試作巾から",
+    "url": "https://www.yamashita-kogyosho.com/media/2008/20080703.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "０系新幹線試作車両先頭構体の製造風",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "単品・少ロット、短納期対応など",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "少量・複雑形状も、打ち出し板金で美しく実現",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■少量の場合、機械加工や金型成形と比べ、専用金型が無いので、製造コストを削減できる",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1個からOK！金型不要で形状自由かつコストダウン",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1個からOK！金型不要で形状自由",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "打ち出し板金は、金型不要で少量生産に適しており、曲面や複雑な形状にも対応可能です",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "打ち出し板金なら、少量かつ形状自由にできるので検討したい",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作や小ロット生産にも対応でき、短納期を実現します",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "薄板板金部品を製造、単品・少ロット、短納期などの要請に対応",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元曲面で構成されるアートとも呼べるような、大小様々な単品、少量生産部品をプレス金型無しでつくりだす職人技が評価されています（ものづくり日本大賞、地域未来牽引企業）",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   },
+   {
+    "quote": "ポンチ絵から二次元、三次元CADデータでの受け渡し、三次元プリンターでのミニチュア造形、試作にも対応します",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "本社工場（精密板金、半導体製造装置部品）",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "本社工場増築（半導体）徳山税務署より優良申告法人として表敬（二回目）",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "日立製作所半導体製造装置部門（現・日立ハイテク）へ納入開始",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "分野で、詞社の打ち出し板金技術は加熱や山出川金型が必疫ないため牛咲性を人幅に向",
+    "url": "https://www.yamashita-kogyosho.com/media/2008/20080703.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "昭和５８年（１９８３） 以来、半導体製造装置に組み込まれる大小様々",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "○ブラケット、カバー、プレート等各種小部品",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "「半導体製造装置部品の精密板金の改善」（第二工場長）",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "●半導体製造装置部品、精密計測器筐体部品の製造",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "自動金型研磨機 AMADA TOGUⅢ 1",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "※鉄道、航空機、自動車、建築等に適用",
+    "url": "https://www.yamashita-kogyosho.com/company/img/Kraftformer.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■少量の場合、機械加工や金型成形と比べ、専用金型が無いので、製造コストを削減できる",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1個からOK！金型不要で形状自由かつコストダウン",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "打ち出し板金技術を用いることで、専用金型不要で、高精度な曲面加工を実現し、お客様のご要望にお応えすることができました",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1個からOK！金型不要で形状自由",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "打ち出し板金は、金型不要で少量生産に適しており、曲面や複雑な形状にも対応可能です",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接作業や専用の金型が不要のため工数・コストの削減が可能",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元曲面で構成されるアートとも呼べるような、大小様々な単品、少量生産部品をプレス金型無しでつくりだす職人技が評価されています（ものづくり日本大賞、地域未来牽引企業）",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社にて製造可能な加工サイズや材質別板厚につきましては、当案内に",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "材質 T X(最小) Y(最小) R(最小) L(長さ)",
+    "url": "https://www.yamashita-kogyosho.com/company/img/Kraftformer.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材質：ステンレス、アルミ、鉄 など",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "www.yamashita-kogyosho.com",
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "３次元CAD AMADA他 SheetWorks/SolidWorks 5 データ受領、部品設計",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "２次元CAD/CAM AMADA他 AP100/AUTOCAD 5 部品工作図作成",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "曲げ用CAM AMADA Dr.ABE BEND 1 ベンダー曲げ検証",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "CAM AMADA VPSS4ie Blank 2 部品板取り配置",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "プログラムサーバー AMADA ASIS100PCL 1",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "生産管理システム AMADA APC21 1",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "パンチレーザ複合加工機 AMADA LC2515C1AJ 1 4kw SUS6.0ｔ/SS6.0t/AL6.0ｔ",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "自動金型研磨機 AMADA TOGUⅢ 1",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "NCシャーリング AMADA DCT-2545 2 SUS3.0ｔ/SS4.5t/AL6.0ｔ",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "NCセットプレス AMADA SP-30Ⅱ 1 30ton / 460x1000",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "コーナーシャー AMADA CSHW220 3 SUS3.0ｔ/SS4.5t/AL6.0ｔ",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "鋸盤 AMADA H-250SA 1",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "コンターマシン AMADA V-400 2",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "NCベンダー AMADA FBDIII-8025NT 1 80ton / W 2500",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "AMADA HDS 8025NT 2 80ton / W 2500",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "AMADA HG 8025NT 1 80ton / W 2500",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "プレスブレーキ AMADA FBD3512LD 1 35ｔon / W1200",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "AMADA RG-35S 1 35ｔon",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "AMADA RG-25 2 25ｔon / W1200",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "油圧プレス AMADA SPH-30C 2 30ton",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "集塵機 AMANO 1",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "AMADA A-1050 2",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "AMADA 4 16段(4.8ton)",
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "pass": 2
+   },
+   {
+    "quote": "ポンチ絵から二次元、三次元CADデータでの受け渡し、三次元プリンターでのミニチュア造形、試作にも対応します",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "山下工業所 の 製品 ・サービス一覧｜イプロスものづくり — 山下工業所 の 製品 ・サービス一覧｜イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 株式会社山下工業所",
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金 | 株式会社 山下工業所 — 精密板金 | 株式会社 山下工業所 株式会社山下工業所 https://www.yamashita-kogyosho.com > precision",
+    "url": "https://www.yamashita-kogyosho.com/precision/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 山下工業所 | ものづくり技術百科 — 株式会社 山下工業所 | ものづくり技術百科 gijutsu-hyakka.com https://gijutsu-hyakka.com > yamashita-kogyosho",
+    "url": "https://gijutsu-hyakka.com/companies/yamashita-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 会社案内 | 株式会社 山下工業所 — 会社概要 - 会社案内 | 株式会社 山下工業所 株式会社山下工業所 https://www.yamashita-kogyosho.com > company > profile",
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "山下工業所 | 企業 情報 | イプロスものづくり — 山下工業所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   },
+   {
+    "quote": "くだまつものづくり女子就業推進 事業 者（株式 会社山下工業所 ） — くだまつものづくり女子就業推進 事業 者（株式 会社山下工業所 ） 山口県下松市ホームページ https://www.city.kudamatsu.lg.jp > sangyou > jigyoushou...",
+    "url": "https://www.city.kudamatsu.lg.jp/sangyou/jigyoushoukai_yamashitakougyousho.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社山下工業所 | ものづくり技術百科 — 株式 会社山下工業所 | ものづくり技術百科 gijutsu-hyakka.com https://gijutsu-hyakka.com > yamashita-kogyosho",
+    "url": "https://gijutsu-hyakka.com/companies/yamashita-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 会社概要 ・沿革・所有資格者一覧 — 会社案内 - 会社概要 ・沿革・所有資格者一覧 有限会社山下工業所 http://yamashita-kogyosho.co.jp > company",
+    "url": "http://yamashita-kogyosho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 山下工業所 — お問い合わせ - 有限会社 山下工業所 有限会社山下工業所 https://yamashita-kogyosho.co.jp > contact",
+    "url": "https://yamashita-kogyosho.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "よくあるご質問FAQ - 株式会社山下工業所 — よくあるご質問FAQ - 株式会社山下工業所 yamashitakgs.com https://yamashitakgs.com > faq",
+    "url": "https://yamashitakgs.com/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "山下工業所 | 企業情報 | イプロスものづくり — 山下工業所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "# 山下工業所 - Search / X # 山下工業所 - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E6%89%80",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yamashita-kogyosho.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/company/machinery.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.yamashita-kogyosho.com/media/2008/20080703.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/media/2014/20140927.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/company/img/brochure.pdf?01",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/media/2012/20120301.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/company/img/machinery.pdf?01",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yamashita-kogyosho.com/company/img/Kraftformer.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/335772/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamashita-kougyou.com/%E5%95%86%E5%93%81%E3%83%BB%E8%A3%BD%E9%80%A0/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/335772/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.kudamatsu.lg.jp/sangyou/jigyoushoukai_yamashitakougyousho.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamashita-kogyosho.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamashitakgs.com/faq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamashita-kogyo.co.jp/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E6%89%80",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "山下工業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/335772/category/",
+    "https://www.yamashita-kogyosho.com/precision/index.html",
+    "https://www.yamashita-kougyou.com/%E5%95%86%E5%93%81%E3%83%BB%E8%A3%BD%E9%80%A0/",
+    "https://gijutsu-hyakka.com/companies/yamashita-kogyosho/",
+    "https://mono.ipros.com/product/detail/2001501110/",
+    "https://www.yamashita-kogyosho.com/",
+    "https://www.yamashita-seisakusyo.co.jp/about",
+    "https://www.instagram.com/yamashita_factory/",
+    "https://mono.ipros.com/company/detail/335772/category/71473/",
+    "https://pr.mono.ipros.com/yamashita-net/product/detail/2000812461/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "山下工業所 会社概要 事業内容",
+   "results": [
+    "https://www.yamashita-kogyosho.com/company/profile.html",
+    "https://mono.ipros.com/company/detail/335772/",
+    "https://www.city.kudamatsu.lg.jp/sangyou/jigyoushoukai_yamashitakougyousho.html",
+    "https://gijutsu-hyakka.com/companies/yamashita-kogyosho/",
+    "http://yamashita-kogyosho.co.jp/company/",
+    "https://www.pref.yamaguchi.lg.jp/press/166442.html",
+    "https://compalyze.co.jp/company/2010601016433",
+    "https://www.sbic-wj.co.jp/outline/sort/23181/",
+    "https://www.nikkei.com/nkd/company/?nik_code=0052693",
+    "https://yamashita-kogyosho.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "山下工業所 お問い合わせ メール",
+   "results": [
+    "https://yamashita-kogyosho.co.jp/contact/",
+    "https://yamashitakgs.com/faq/",
+    "https://www.yamashita-kogyo.co.jp/inquiry.html",
+    "https://kyoto-yamashitakogyo.com/contact/",
+    "https://mono.ipros.com/company/detail/335772/",
+    "https://www.yamashita-kogyosho.com/cgi-bin/contact/index.cgi",
+    "https://www.yamashitakogyo.com/contact.php",
+    "https://www.yamashitaindustry.co.jp/privacy.html",
+    "https://www.pref.yamaguchi.lg.jp/soshiki/38/280227.html",
+    "http://yamashita-kogyosho.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 山下工業所",
+   "results": [
+    "https://note.com/lovely_donkey395/n/na8d8a8fa4137",
+    "https://note.com/takamaz/n/n8e8c70ed8b57",
+    "https://note.com/yamashita_ind/n/nb78359befd15",
+    "https://note.com/lovely_donkey395/n/nbb003af60f1d",
+    "https://note.com/dyresti/n/n74fcdb27e81f",
+    "https://note.com/yaandyu0423/n/nc4ba79b88164",
+    "https://note.com/shiny_spirea2461/n/ne7c8f95d456c",
+    "https://note.com/tnli/n/n59d31dac6981",
+    "https://note.com/campwithkids/n/n357e7ad74d13?hl=en",
+    "https://note.com/yamashita_ind"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 山下工業所",
+   "results": [
+    "https://x.com/masumin147/status/2093258128175530154",
+    "https://x.com/sugitetsu_info/status/2117938690244608221",
+    "https://x.com/hashtag/%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E6%89%80",
+    "https://x.com/AluminiumMania/status/2117944119196815532",
+    "https://x.com/Hosen_channel/status/1790744442611306815",
+    "https://x.com/EntertainingTR/status/2109970016007590054",
+    "https://x.com/ERvz9ef/status/1944310543936106518",
+    "https://x.com/oidemase_info/status/2118169566794899461",
+    "https://x.com/keiai0503/status/2002687297884717379",
+    "https://x.com/hashtag/山下工業所"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 山下工業所",
+   "results": [
+    "https://www.linkedin.com/posts/koken-usa_koken-kokentools-madeinjapan-activity-7462522660271312896-7JgV",
+    "https://www.linkedin.com/in/jennieho",
+    "https://www.linkedin.com/in/eric-hennings-9766713",
+    "https://www.linkedin.com/pub/dir/%E9%81%94%E4%B9%9F/%E5%B1%B1%E4%B8%8B",
+    "https://www.linkedin.com/pub/dir/Junji/Yamashita",
+    "https://www.linkedin.com/pub/dir/%E5%AE%88%E4%BA%BA/+",
+    "https://www.linkedin.com/company/koken-usa",
+    "https://www.linkedin.com/pub/dir/Satoshi/Yamashita",
+    "https://www.linkedin.com/in/jeff-perry-94390633",
+    "https://jp.linkedin.com/in/達也-山下-97b590234"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 山下工業所",
+   "results": [
+    "https://www.facebook.com/fukumi.hashimoto/posts/%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%81%AE%E9%A1%94%E3%81%AB%E3%81%82%E3%81%9F%E3%82%8B%E9%83%A8%E5%88%86%E3%82%92%E6%89%8B%E6%89%93%E3%81%A1%E3%81%A7%E3%82%B3%E3%83%84%E3%82%B3%E3%83%84%E3%81%99%E3%82%8B%E6%89%93%E3%81%A1%E5%87%BA%E3%81%97%E6%9D%BF%E9%87%91%E3%81%AE%E6%8A%80%E8%A1%93%E3%81%A7%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E5%8F%8B%E4%BA%BA%E3%81%AE%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E6%89%80-%E7%A7%81%E3%81%8C%E5%BE%97%E6%84%8F%E6%B0%97%E3%81%AB%E5%BC%BE%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E3%83%95%E3%83%AA%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%90%E3%82%A4%E3%82%AA%E3%83%AA%E3%83%B3%E3%82%82%E6%89%93%E3%81%A1%E5%87%BA%E3%81%97%E6%9D%BF%E9%87%91%E3%81%A7%E3%81%99%E4%BB%8A%E3%81%93%E3%81%AE%E6%8A%80/9984352791649015/",
+    "https://www.facebook.com/Jujudriverofficial/posts/%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A7%E9%96%8B%E5%82%AC%E4%B8%AD%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%B7%E3%83%A7%E3%83%BC%E3%81%AB%E3%81%A6%E3%81%94%E6%94%AF%E6%8F%B4%E9%A0%82%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E6%A7%98koken%E3%83%96%E3%83%BC%E3%82%B9%E3%81%AB%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E3%81%A7%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E6%99%82%E3%81%AE%E3%83%9E%E3%82%B7%E3%83%B3%E3%81%8C%E5%B1%95%E7%A4%BA%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84/1278219473862799/",
+    "https://www.facebook.com/p/%E7%A8%97%E7%94%B0%E8%8A%B3%E6%A8%B9-100008091690180/",
+    "https://www.facebook.com/fgsapporo/posts/%E9%9D%99%E5%B2%A1%E3%81%8C%E8%AA%87%E3%82%8B%E5%B7%A5%E5%85%B7%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E7%A0%94%E7%A9%B6%E6%89%80%E3%82%B3%E3%83%BC%E3%82%B1%E3%83%B3%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%83%96%E5%90%91%E3%81%91%E3%81%AB%E9%96%8B%E7%99%BA%E3%81%95%E3%82%8C%E3%81%9F%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89z-eal%E3%82%B8%E3%83%BC%E3%83%AB%E3%81%AE%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E6%B7%B7%E5%90%88%E3%82%BD%E3%82%B1%E3%83%83%E3%83%88%E3%82%BB%E3%83%83%E3%83%88%E3%83%9C%E3%83%AB%E3%83%88%E3%83%8A%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E4%BA%A4%E5%B7%AE%E3%81%8C/1534974911749679/",
+    "https://www.facebook.com/100054382905892/posts/%E3%81%8A%E7%96%B2%E3%82%8C%E6%A7%98%E3%81%A7%E3%81%99%E6%9C%89%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E7%B4%8D%E4%BC%9A%E3%81%A7%E3%81%99%E4%BB%8A%E5%B9%B4%E3%82%82%E7%84%A1%E4%BA%8B%E3%81%93%E3%81%AE%E6%97%A5%E3%82%92%E8%BF%8E%E3%81%88%E3%82%8B%E4%BA%8B%E3%81%8C%E5%87%BA%E6%9D%A5%E3%81%BE%E3%81%97%E3%81%9F%E6%9C%9D%E3%81%8B%E3%82%89%E5%BB%B6%E6%99%82%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%A61%E5%B9%B4%E9%96%93%E7%84%A1%E4%BA%8B%E8%B5%B0%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%9F%E7%A4%BE%E7%94%A8%E8%BB%8A%E3%81%AE%E6%B4%97%E8%BB%8A%E3%82%92%E8%A1%8C%E3%81%841%E5%B9%B4%E9%96%93%E9%A0%91%E5%BC%B5%E3%81%A3%E3%81%A6%E7%A8%BC%E5%83%8D%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%9F%E5%B7%A5%E5%A0%B4%E3%81%AB/902562706570320/",
+    "https://www.facebook.com/FACTORY.GEAR/posts/%EF%B8%8F%E3%82%AE%E3%82%A2%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF%EF%B8%8F%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%95%E3%82%93%E3%82%A4%E3%83%81%E3%82%AA%E3%82%B7%E5%95%86%E5%93%81%E7%AC%AC3%E5%BC%BE%EF%B8%8F%E3%83%89%E3%83%B3%E3%83%83%EF%B8%8F%E5%B1%B1%E4%B8%8B%E5%B7%A5%E6%A5%AD%E7%A0%94%E7%A9%B6%E6%89%80ips%E3%83%97%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BCipspliers_international-%E5%AE%A4%E6%9C%AC%E9%89%84%E5%B7%A5merry_nil/1086258280188630/",
+    "https://www.facebook.com/japan.maeki/posts/2024%E5%B9%B4%E3%81%AB%E3%83%9E%E3%82%A8%E3%82%AD%E3%83%8D%E3%83%83%E3%83%88%E3%82%B9%E3%83%88%E3%82%A2%E3%81%A7%E3%81%8A%E8%B2%B7%E3%81%84%E4%B8%8A%E3%81%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E4%BA%BA%E6%B0%97%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%92%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E5%BD%A2%E5%BC%8F%E3%81%A7%E3%81%94%E7%B4%B9%E4%BB%8B-%E7%AC%AC1%E4%BD%8D-%E3%83%9F%E3%83%AB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%BC-p-%E3%83%9F%E3%83%AB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%BC-%E7%AC%AC2%E4%BD%8D-%E3%82%A2%E3%82%B7%E3%83%83%E3%82%AF%E3%82%B9-p-%E3%82%A2/1106920714446769/",
+    "https://www.facebook.com/100016313778668/videos/-%E5%B7%A5%E5%85%B7%E5%9B%B3%E9%91%91-008-%E5%9B%BD%E7%94%A3%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E6%AF%94%E8%BC%83nepros-z-eal%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BCktc%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%B7%A5%E5%85%B7-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E5%90%8Dnepros%E3%83%8D%E3%83%97%E3%83%AD%E3%82%B9-%E5%9E%8B%E7%95%AAnbr390a-%E5%88%86%E9%A1%9E%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88%E3%83%8F%E3%83%B3/1458293093092530/",
+    "https://www.facebook.com/yoshinori.ichikawa.315/reels/",
+    "https://www.facebook.com/山下工業所-205313729574882/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "山下工業所 note 社長",
+   "results": [
+    "https://note.com/lovely_donkey395/n/na8d8a8fa4137",
+    "https://note.com/lovely_donkey395/n/nbb003af60f1d",
+    "https://note.com/yamashita_ind/n/nb78359befd15",
+    "https://note.com/yaandyu0423/n/nc4ba79b88164",
+    "https://yamashitakgs.com/staffblog/greeting/",
+    "https://www.nikkei.com/article/DGXZQOCC207KJ0Q6A120C2000000/",
+    "https://note.com/takamaz/n/n8e8c70ed8b57",
+    "https://note.com/shiny_spirea2461/n/ne7c8f95d456c",
+    "https://note.com/yamashita_ind",
+    "https://note.com/yamashita_ind/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "山下工業所 X 投稿",
+   "results": [
+    "https://www.yamashita-kogyosho.com/",
+    "https://www.youtube.com/watch?v=vWBiTdPcD9s",
+    "https://x.com/AluminiumMania/status/2117944119196815532",
+    "https://adeac.jp/kudamatsu-city/text-list/d100390/ht000260",
+    "https://www.pref.yamaguchi.lg.jp/press/166442.html",
+    "https://www.city.kudamatsu.lg.jp/sangyou/jigyoushoukai_yamashitakougyousho.html",
+    "https://www.instagram.com/yamashita_factory/",
+    "https://www.nikkei.com/article/DGXZQOCC207KJ0Q6A120C2000000/",
+    "https://www.ipros.com/company/detail/335772/",
+    "https://x.com/hashtag/山下工業所"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部8頁・検索9回）"
+ }
+}

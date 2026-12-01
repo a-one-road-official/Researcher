@@ -1,0 +1,2120 @@
+{
+ "name": "Ada",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:36:02.574200+00:00",
+ "official_url": "https://www.ada.cx",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "* 現時点のAsk Priceを元に算出した参考価格であり、実際の約定価格とは異なります",
+    "url": "https://www.sbivc.co.jp/services/crypto/ada",
+    "pass": 3
+   },
+   {
+    "quote": "カルダノでは「PoS：Proof of Stake」と呼ばれる、通貨の保有量に応じて報酬を獲得する確率が上昇する方式を採用しています",
+    "url": "https://www.sbivc.co.jp/services/crypto/ada",
+    "pass": 3
+   },
+   {
+    "quote": "金融サービスや分散型アプリケーション（DApps）の領域で大規模な利用を見込める設計思想を持ち、環境負荷の低いProof of Stake（PoS）型を採用している点も時流に合致している",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "Ouroboros（ウロボロス）という独自のProof of Stake方式",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "Ouroboros（ウロボロス）は、カルダノが採用するProof of Stakeの一種です",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "ビットコインやイーサリアムの初期段階では、膨大な電力を消費するProof of Work（PoW）が採用され、マイニング競争が激化していました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "大きな違いとしては、カルダノは初めからProof of Stakeで設計されており、学術的査読を重視した緻密なアプローチを採っていることが挙げられます",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Information Top",
+    "url": "https://www.adana.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Aquarium Products / Relative Products",
+    "url": "https://www.adana.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Living Products / Material",
+    "url": "https://www.adana.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "LIVING PRODUCTS / MATERIAL",
+    "url": "https://www.adana.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "E-Commerce Management Trainee Program",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnichannel Marketing",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Dynamic Content Personalisation",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnichannel Marketing Campaign & Journey Orchestration",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Make your Marketing Automation, Autonomous",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Recommendations & Content Personalization",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Dynamic Product Listing Pages",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Social Proof Optimize",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent Merchandising, Pricing & Assortment Planning",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Telco-led identity proofing to verify real people",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Unify customer intelligence and orchestrate journeys across channels so experiences feel personal at enterprise scale",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Unified customer view with predictive models, powering segmentation, propensity, churn signals, and next-best actions",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Structure, govern, and optimize data for AI, improving reliability, and enabling scalable automation",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Build, deploy, and manage AI solutions from custom ML models to agentic applications that solve real operational problems.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Coordinate trade, media, and ops across marketplaces and retail with real-time visibility into true channel profitability.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Secure onboarding, compliant journeys, and efficient acquisition powered by decision-grade intelligence and AI agents.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Improve access, engagement, and operational decisions with AI conversations, unified patient data, and intelligence.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Insights on turning data and AI into business impact covering personalization, customer experience, marketing performance, and digital commerce outcomes.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Holiday Email Marketing: Drive Engagement with Real-Time Content",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Connect with a network of practitioners and thought leaders in real-time. Register for our next events to stay ahead of trends in customer experience and data-driven innovation.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Revisit community-led events where leaders and practitioners share real-world insights on data, AI, customer experience, and business impact.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing customer case study videos",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "A collection of case study videos showcasing how our customers use their additive manufacturing systems and the applications in which they are applied:",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Case study video featuring INEOS TEAM UK T5 Mast Ball.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw is INEOS TEAM UK’s official precision measurement and additive manufacturing partner and has helped the team to optimise the design and manufacture of parts, such as the mast step, a structural component for the team's test boat.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering company Renishaw is working with new mountain bike brand Atherton Bikes to produce additively manufactured titanium lugs for the company's bike frames. The new brand was launched in January by the Atherton siblings, Gee, Rachel and Dan and co-founded by Piers Linney of Dragons' Den fame.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "The introductory bike range will be manufactured from carbon fibre tubing and lugs produced on a Renishaw multi-laser high productivity RenAM 500Q metal additive manufacturing (AM) system.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, worked with engine manufacturing company Cobra Aero to optimise its design processes for aircraft and motorcycle engines. After working with Renishaw to develop new manufacturing processes, Cobra Aero invested in the AM 400 system to increase its additive manufacturing (AM) capabilities.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "To optimise the design of its engine cylinders for motorcycles and aircrafts, Cobra Aero worked with Renishaw to gain expertise in AM. The company visited a Renishaw Additive Manufacturing Solutions Centre and collaborated with Renishaw engineers to use AM to improve the design of a cylinder for an unmanned aerial vehicle (UAV).",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Using AM technology allowed Cobra Aero to design a lattice structure to increase airflow easily and also allowed them to produce one solid, lightweight part.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering technologies company, Renishaw, recently collaborated with Domin Fluid Power to help the company maximise productivity when designing and manufacturing direct drive valves. Using metal additive manufacturing (AM) techniques, the company can now manufacture smaller, more efficient drives and reduce cycle times from five and a half hours to just one.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Domin collaborated with Renishaw to develop a new, stable, state-of-the-art technology suite for the fluid power sector. The company visited Renishaw's AM Solutions Centre in Stone, Staffordshire, UK, to develop their understanding of AM and understand how the technology could help them to produce highly efficient drives for customers.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering company, Renishaw, collaborated with two innovative technology companies to demonstrate the capability of metal additive manufacturing (AM) technology to produce lightweight titanium spinal implants that mimic the mechanical properties of bone.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Knust-Godwin is a precision machining company located in Katy, Texas. It specializes in large, complex parts for oil field instrumentation.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Watch the case study video to find out more about Knust-Godwins expanding AM capacity to handle not only research and development, but serial production as well.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "To strengthen the metal additive manufacturing (AM) industry, global engineering company Renishaw has collaborated with Sandvik Additive Manufacturing to supply the company with high productivity multi-laser RenAM 500Q systems, which will substantially increase Sandvik's printing capacity.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Working with ongoing support from Renishaw, the investment will complement Sandvik's existing printing technologies and strengthen its position in the growing additive manufacturing market. The two companies also intend to collaborate in areas like materials development, AM process technologies and post-processing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge uses Renishaw's additive manufacturing systems and software to help select a future-proof additive manufacturing system for flexible, high-quality end-use part production.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "TransFIORmers Moto2™ team benefit from metal a 3D printing technology",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Race winning Moto2 team TransFIORmers is using cutting edge additive manufacturing (metal 3D printing) technology in an unconventional front suspension system to gain a significant competitive advantage.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "See how pre-planned processes created a perfectly fitting implant with excellent surgical results.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Technical Leader Dr. Finlay Evans and his team raced to innovate special digital position sensors (encoders) for the Land Rover BAR race yacht. The solution enables the helmsman and crew to race the yacht with precise wing and rudder feedback whilst enabling the capture of high-quality performance data during development and training.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "E-Commerce Management Trainee Program",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnichannel Marketing",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Dynamic Content Personalisation",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnichannel Marketing Campaign & Journey Orchestration",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Make your Marketing Automation, Autonomous",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Recommendations & Content Personalization",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Dynamic Product Listing Pages",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ジェイピーワイエスシー（JPYSC）は日本円ではありません",
+    "url": "https://www.sbivc.co.jp/services/crypto/ada",
+    "pass": 3
+   },
+   {
+    "quote": "当社で所定の手続きを行ったうえで口座開設いただいた後、当該口座に日本円を入金いただき、カルダノの購入等お取引を始めることが可能です",
+    "url": "https://www.sbivc.co.jp/services/crypto/ada",
+    "pass": 3
+   },
+   {
+    "quote": "日本円での購入価格はカルダノの相場によって異なりますので、販売所でご確認ください",
+    "url": "https://www.sbivc.co.jp/services/crypto/ada",
+    "pass": 3
+   },
+   {
+    "quote": "\\日本円の入出金・仮想通貨の送金手数料無料！/",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "2024年10月には1,229,864,919.71USDT（日本円に換算して 1920 億円）の取引を行い、第1位となる",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年に公開され、日本では「エイダコイン」という呼称が広く定着しました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年9月に上場が始まり、当初は日本人向けに販売されたICOトークンとして知られました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "日本では「エイダコイン」という呼び名が独り歩きし、一時期「怪しいアルトコイン」とも噂されましたが、実際には長期の開発ロードマップに沿ってアップデートを繰り返している実用志向のプロジェクトです",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "エジンバラ大学や東京工業大学などの教育機関、各国政府や大手企業との共同プロジェクト",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "日本での取扱いが拡大したことで投資しやすくなり、今後も市場成長が見込まれます",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "以前は日本の投資家にとって海外取引所を経由して買うしかない状況でしたが、ここ数年で環境が大きく変わりました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "日本円の入出金・仮想通貨の送金手数料・売買手数料など、各種手数料が無料のGMOコイン",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内の取引所でエイダコインを購入する場合は、まずは",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "GMOコインに日本円を入金したら、右下のメニューから「取引所 現物レート」をタップします",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "エイダコインは2017年〜2018年にかけて一部の販売代理店がマルチ商法的な手法で勧誘していたケースがあり、それが「怪しい」「詐欺では」と疑われる原因になりました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA販売特約店 | アクアレビュー｜ADA正規代理店ネイチャーアクアリウムプロショップ",
+    "url": "https://www.aquarevue.jp/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA in Tokyo, Japan",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Minato-ku, Tokyo, Japan, 105-0001",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "I also post Mecharashi videos of the Taiwan and Japanese versions on YouTube, so please check those out as well.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "エイダコイン/ADAは、ICOや国内取引所への上場後、アップデートが遅く詐欺コインではないかと言われるほど疑われていました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年9月に上場が始まり、当初は日本人向けに販売されたICOトークンとして知られました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年の上場当初から注目を集め、2018年のバブル崩壊で大きく下落しました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "ADAは2021年8月にBITPOINTへ上場して以降、GMOコイン、SBI VCトレード、bitbankなど国内主要取引所の多くで取り扱いが始まっています",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱いに関しては、すでに国内主要取引所の多くで上場済みですが、今後さらに追加上場や金融商品化（ETFなど）が進む余地があるかもしれません",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年の上場当初は過熱気味のブームも相まって価格が乱高下し、一部では「やばいコイン」とも呼ばれてきました",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、長期にわたる開発の実績と国内外の取引所上場に伴う信頼度の向上により、現在では多くの投資家から「技術的ポテンシャルが高いプロジェクト」として認識されています",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "Algonomy (formerly RichRelevance and Manthan) is now part of ADA",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "about ADA's acquisition of Algonomy",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Verify real users with carrier-grade signals & multichannel verification delivered through a single API",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Secure onboarding, compliant journeys, and efficient acquisition powered by decision-grade intelligence and AI agents.",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA is the Data & AI Experience Company building decision-grade intelligence into the experiences that earn trust, move revenue, and scale growth",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Algonomy (formerly RichRelevance and Manthan) is now part of ADA",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "about ADA's acquisition of Algonomy",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Verify real users with carrier-grade signals & multichannel verification delivered through a single API",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Secure onboarding, compliant journeys, and efficient acquisition powered by decision-grade intelligence and AI agents.",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA is the Data & AI Experience Company building decision-grade intelligence into the experiences that earn trust, move revenue, and scale growth",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "How OCBC Securities reduced acquisition costs by 61% with full-funnel AI optimization",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "How Cycle & Carriage Achieved 3X Productivity and 50% Higher Engagement",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "How Cycle & Carriage Singapore turned WhatsApp into its main channel for events, test drives, and high-net-worth engagement​",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "How WhatsApp turned a collections process into a revenue recovery engine for a leading Malaysian credit leasing company",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Part of a multinational holding company,",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "let employees shop for products and services much faster, including on mobile devices. Requisitions go",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": ", part of the",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Your clients will appreciate taking care of compliance and web accessibility demands, which potentially increase the website’s traffic. With our services, you can help your clients meet ADA standards and WCAG 2.2 guidelines for web accessibility, in no time. This is a requirement by law and a growing business demand that comes with revenue benefits.",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "EqualWeb offers a focused set of web accessibility solutions that are trusted by tens of thousands of clients, from small businesses to nonprofits and Fortune 500s. The combination of powered AI technology, a fully customizable remediation strategy executed by our certified experts, and auditing tools make a cost-effective solution for the problem of web accessibility and compliance requirements.",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Skynet Technologies USA LLC provides a wide array of Partnership as per the specific demands of our clients across all industries.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Once application White label Accessibility Reseller program application is Submitted it may take 24 hours to get approved and you can get up to 30% discount on Widget listed prices.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Connect PBXs and UC platforms with carrier-grade SIP trunks for reliable voice service.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": ", we empower MSPs, IT service providers, and telecom agents to unlock new revenue streams by owning their brand, controlling their pricing, and delivering fully managed, enterprise-grade UCaaS and VoIP services — all without the hassle of infrastructure management.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "recurring revenue and higher margins (up to 70%)",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Voice Agents are now a core part of the Viirtue platform, not a third-party add-on. Partners can sell",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "$3.9 billion in combined annual revenue",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "under their own brand, maximize recurring revenue (MRR), and avoid the limitations of low-margin agent models.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA Revenue, Valuation, Funding & Investors | Multiples",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, Valuation, Funding & Investors",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA is valued at $550M as of November 2023. ADA revenue was $72M, as disclosed with its May 2021 round.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA's latest recorded revenue is $72M, as of its strategic investment round in May 2021. At a $260M valuation, that implies a 3.6x revenue multiple.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA revenue by funding round",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA revenue and valuation multiple by funding round",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "* Revenue (or ARR) figures are the values recorded alongside each funding round. Typically run-rate revenue at the time of the deal, or a reported LTM (last 12 months) revenue.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "Financial traction for ADA shows strong growth: revenue increased from JPY 5.0 billion (Apr-Sep 2020) to JPY 11.5 billion (Apr-Sep 2021), a 130% rise, with EBITDA rising from JPY 0.3 billion to JPY 0.08 billion over the same periods (figures calculated by SoftBank Corp. at Sep 30, 2021 exchange rate). This reflects rapid overseas expansion.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "Latest Acquisitions by",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "acquisitions and their M&A valuation multiples.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA competitors include listed companies like Rezolve AI, Vtex, Capillary Technologies India and Auction Technology Group, and private ones like Postscript and Contentstack.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "Is ADA publicly listed?",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "What is ADA's revenue?",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA's latest recorded revenue is $72M (May 2021).",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "What is ADA's revenue multiple?",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA's latest valuation implies a 3.6x revenue multiple ($260M valuation on $72M of revenue).",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "How many companies has ADA acquired?",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "ADA has acquired 5 companies, including",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "What was the largest acquisition by ADA?",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "The $20M acquisition of Awake Asia in June 2021 is the largest acquisition ADA has made to date.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "Postscript is an SMS and email retention marketing platform for e-commerce brands, mainly Shopify merchants. It lets brands segment customer lists and send personalized text messages to drive engagement and revenue. The company is based in Scottsdale, Arizona.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "CRMBonus is a sales acceleration platform launched in April 2018 in Sao Paulo, Brazil. The system boosts store revenues by 10 to 20 percent within 100 days using discounts under 2 percent effective cost, diluting fixed expenses via increased transactions. It manages loyalty programs, targeted promotions, and analytics for retail chains in Latin America.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "for over a year, which was eventually acquired by Meta.",
+    "url": "https://research.contrary.com/company/ada",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本 初！ ADA （エイダコイン）近日取扱い開始予定のお知らせ — 日本 初！ ADA （エイダコイン）近日取扱い開始予定のお知らせ bitpoint.co.jp https://www.bitpoint.co.jp > info > info-2021080301",
+    "url": "https://www.bitpoint.co.jp/news/info/info-2021080301/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA - アクアデザインアマノ — ADA - アクアデザインアマノ ADA - アクアデザインアマノ https://www.adana.co.jp",
+    "url": "https://www.adana.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "カルダノ（ ADA ）のチャート・価格（レート）・情報 — カルダノ（ ADA ）のチャート・価格（レート）・情報 SBI VCトレード https://www.sbivc.co.jp > services > crypto > ada",
+    "url": "https://www.sbivc.co.jp/services/crypto/ada",
+    "pass": 3
+   },
+   {
+    "quote": "エイダコイン/ ADA の将来性と今後について、今までの歴史や ... — エイダコイン/ ADA の将来性と今後について、今までの歴史や ... abc株式会社 https://abc-chain.com > ... > 国内上場銘柄",
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "【10分でわかる】Cardano（ ADA ）｜ 日本 から広がった ADA ... — 【10分でわかる】Cardano（ ADA ）｜ 日本 から広がった ADA ... HashHub Research https://hashhub-research.com > articles > 2025-10-10-car...",
+    "url": "https://hashhub-research.com/articles/2025-10-10-cardano-ada-now-future",
+    "pass": 3
+   },
+   {
+    "quote": "ADA Nature Aquarium - Aqua Design Amano Co., Ltd — ADA Nature Aquarium - Aqua Design Amano Co., Ltd Facebook https://www.facebook.com > ... > Brand > Pet Supplies",
+    "url": "https://www.facebook.com/AquaDesignAmano/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "ADA 販売特約店 | アクアレビュー｜ ADA 正規 代理店 ネイチャー ... — ADA 販売特約店 | アクアレビュー｜ ADA 正規 代理店 ネイチャー ... アクアレビュー https://www.aquarevue.jp > ada",
+    "url": "https://www.aquarevue.jp/ada/",
+    "pass": 3
+   },
+   {
+    "quote": "アクアデザインアマノ ADA (@ADA_Japan) / X — アクアデザインアマノ ADA (@ADA_Japan) / X X https://x.com > ADA_Japan",
+    "url": "https://x.com/ADA_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "ADA LAB | Aqua Design Amano Laboratory – ADA LABは ... — ADA LAB | Aqua Design Amano Laboratory – ADA LABは ... ADA LAB https://ada-laboratory.com",
+    "url": "https://ada-laboratory.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA - AQUA DESIGN AMANO — ADA - AQUA DESIGN AMANO ADA - アクアデザインアマノ https://www.adana.co.jp > ...",
+    "url": "https://www.adana.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Traveling to Japan . Has anyone been to the ADA showroom ... — Traveling to Japan . Has anyone been to the ADA showroom ... Reddit https://www.reddit.com > comments",
+    "url": "https://www.reddit.com/r/Aquascape/comments/1e8sovc/traveling_to_japan_has_anyone_been_to_the_ada/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA in Tokyo, Japan — ADA in Tokyo, Japan ADA Global https://adaglobal.com > location > ada...",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA - Worldwide Music Distribution & Services — ADA - Worldwide Music Distribution & Services ADA Music https://www.ada-music.com > ...",
+    "url": "https://www.ada-music.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "Our Work | Customer Stories & Outcomes - ADA Global — Our Work | Customer Stories & Outcomes - ADA Global ADA Global https://adaglobal.com > case-study",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Become a Partner - Ada's AI Agent — Become a Partner - Ada's AI Agent Ada CX https://www.ada.cx > become-a-partner",
+    "url": "https://www.ada.cx/become-a-partner/",
+    "pass": 3
+   },
+   {
+    "quote": "ADA Revenue , Valuation, Funding & Investors - Multiples.vc — ADA Revenue , Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "Report: Ada's Business Breakdown & Founding Story — Report: Ada's Business Breakdown & Founding Story contrary.com https://research.contrary.com > ada",
+    "url": "https://research.contrary.com/company/ada",
+    "pass": 3
+   },
+   {
+    "quote": "Ada - 2026 Company Profile & Team - Tracxn — Ada - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/ada/__dJ0F0kpkoLynQHtT_gOWT2k7zyUSYOX0Omxp2YK1XO8",
+    "pass": 3
+   },
+   {
+    "quote": "Ada's Competitors, Revenue , Number of Employees ... - Owler — Ada's Competitors, Revenue , Number of Employees ... - Owler Owler https://www.owler.com > ada4",
+    "url": "https://www.owler.com/company/ada4",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Holiday Email Marketing: Drive Engagement with Real-Time Content",
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "Holiday Email Marketing: Drive Engagement with Real-Time Content",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "If you meet one of the following criteria, contact us as soon as possible so we can begin growing, together",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Do the best for your clients and we will do the best for you. Contact us",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "To get started, contact us to discuss your needs and goals. We’ll provide a customized plan and support you through the integration process to ensure a seamless partnership.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "hello@skynettechnologies.com",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Send and receive faxes by email with secure, digital delivery.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "with integrated call routing, voicemail, IVR, local switching,",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "Postscript is an SMS and email retention marketing platform for e-commerce brands, mainly Shopify merchants. It lets brands segment customer lists and send personalized text messages to drive engagement and revenue. The company is based in Scottsdale, Arizona.",
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "pass": 3
+   },
+   {
+    "quote": "via SMS and Voice, and email integrations are also currently in the works. Both chatbot types also allow conversations to be",
+    "url": "https://research.contrary.com/company/ada",
+    "pass": 3
+   },
+   {
+    "quote": "to replace traditional call centers. These platforms often support common channels of communication, like phone calls, texts, emails, and web chats. In 2023, NICE, AWS, and Genesys were",
+    "url": "https://research.contrary.com/company/ada",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Additive manufacturing customer case study videos",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "A collection of case study videos showcasing how our customers use their additive manufacturing systems and the applications in which they are applied:",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "INEOS TEAM UK innovates structural components with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Case study video featuring INEOS TEAM UK T5 Mast Ball.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw is INEOS TEAM UK’s official precision measurement and additive manufacturing partner and has helped the team to optimise the design and manufacture of parts, such as the mast step, a structural component for the team's test boat.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Brunel University race ahead with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Atherton Bikes accelerates with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "The introductory bike range will be manufactured from carbon fibre tubing and lugs produced on a Renishaw multi-laser high productivity RenAM 500Q metal additive manufacturing (AM) system.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Metal additive manufacturing for UAV engine design optimisation",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, worked with engine manufacturing company Cobra Aero to optimise its design processes for aircraft and motorcycle engines. After working with Renishaw to develop new manufacturing processes, Cobra Aero invested in the AM 400 system to increase its additive manufacturing (AM) capabilities.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "To optimise the design of its engine cylinders for motorcycles and aircrafts, Cobra Aero worked with Renishaw to gain expertise in AM. The company visited a Renishaw Additive Manufacturing Solutions Centre and collaborated with Renishaw engineers to use AM to improve the design of a cylinder for an unmanned aerial vehicle (UAV).",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering technologies company, Renishaw, recently collaborated with Domin Fluid Power to help the company maximise productivity when designing and manufacturing direct drive valves. Using metal additive manufacturing (AM) techniques, the company can now manufacture smaller, more efficient drives and reduce cycle times from five and a half hours to just one.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlining additive manufacturing for spinal implants",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering company, Renishaw, collaborated with two innovative technology companies to demonstrate the capability of metal additive manufacturing (AM) technology to produce lightweight titanium spinal implants that mimic the mechanical properties of bone.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing in the oil and gas industry - A case study",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Watch the case study video to find out more about Knust-Godwins expanding AM capacity to handle not only research and development, but serial production as well.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Powering the future of metal additive manufacturing at Sandvik",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "To strengthen the metal additive manufacturing (AM) industry, global engineering company Renishaw has collaborated with Sandvik Additive Manufacturing to supply the company with high productivity multi-laser RenAM 500Q systems, which will substantially increase Sandvik's printing capacity.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Working with ongoing support from Renishaw, the investment will complement Sandvik's existing printing technologies and strengthen its position in the growing additive manufacturing market. The two companies also intend to collaborate in areas like materials development, AM process technologies and post-processing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge ventures out into metal additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge uses Renishaw's additive manufacturing systems and software to help select a future-proof additive manufacturing system for flexible, high-quality end-use part production.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Additively manufacturing titanium watch straps",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Additively manufacturing the world's fastest velocipede",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Find out how a group of Engineering students at the University of Liverpool have been using metal additive manufacturing to help build a hand cycle in an attempt to break the land speed record at Battle Mountain in Nevada, USA.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "Frazer Nash demonstrate a revolutionary way of speeding up the assembly of aircraft using metal additive manufacturing.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "pass": 3
+   },
+   {
+    "quote": "How PepsiCo Built AI-ready Data for Manufacturing Intelligence",
+    "url": "https://adaglobal.com/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing Case Studies",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "4 Industrial Manufacturing Case Studies",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing Case Study FAQs",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The case studies below show how four industrial manufacturers—Alcar Ruote, Construction Specialties,",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "No matter what they make, industrial manufacturers deal with common challenges, such as sharing data",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial manufacturers are moving to cloud-based applications with the latest features to overcome",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Such applications let industrial manufacturers improve operational efficiency, respond faster to",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Faster, better, more cost-effective. It’s the mantra of manufacturers that turn raw materials into",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "software applications. Let’s start with a manufacturer that believes “Swiss made” is more than a label.",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "1. Industrial Manufacturing Case Study: Alcar Ruote",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "automotive aftermarket. The Swiss manufacturer relies on technology to produce top-quality products at a",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "to manage key business processes: manufacturing, planning, order management, procurement, and",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Oracle platform lets Alcar Ruote analyze sensor data from shop floor devices, predict equipment",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "2. Industrial Manufacturing Case Study: Construction Specialties",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Industrial Manufacturing Case Study: Precision Group",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Group operates two manufacturing companies: Precision Dies & Tools and Precision Plastic",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "4. Industrial Manufacturing Case Study: ArcelorMittal",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "ArcelorMittal is the world’s leading steel and mining company, with primary manufacturing facilities in",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "16 countries and an industrial presence in 60. Formed when India’s Mittal Steel merged with Luxembourg’s",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "automotive, construction, mining, household appliances, and packaging.",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "standardize the process of staffing jobs globally, including positions as varied as factory worker,",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing, integrated with",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Oracle Fusion Cloud Manufacturing offers IoT capabilities that simplify shop floor scheduling and",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Oracle industrial manufacturing cloud infrastructure",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Data Warehouse and Oracle Analytics Cloud, lets manufacturing teams analyze data across application",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Tooling",
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Preparing Future Manufacturing",
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Keeping Rail Fleets Moving with Additive Manufacturing",
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "With production-like polypropylene performance, living hinges, and full-color graphics, PolyJet ToughONE™ transformed how J.L. Clark designs, tests, and validates packaging concepts before manufacturing",
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "See how Medical IP pairs AI segmentation with the Stratasys J750 to 3D print full-color organ models for surgical simulation and training. Read the case study.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Galilee Medical Center uses 3D printed dental anatomical models to standardize surgical simulation training for 60+ residents. Read the case study.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "EqualWeb offers a focused set of web accessibility solutions that are trusted by tens of thousands of clients, from small businesses to nonprofits and Fortune 500s. The combination of powered AI technology, a fully customizable remediation strategy executed by our certified experts, and auditing tools make a cost-effective solution for the problem of web accessibility and compliance requirements.",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "costly staffing agencies and prevented ArcelorMittal from creating the consistent branding needed to",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "job type inform when and how ArcelorMittal should use staffing agencies.",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The EqualWeb Partner Program - Partner With Us",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "The EqualWeb Partner Program",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "If you are in the business of web building, designing, and supporting people and organizations to improve their accessibility, we want to talk to you! We welcome agencies, resellers, freelancers, web developers, and others to commence a long, lasting, and mutually-beneficial partnership with us.",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label with customized",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Offer our expert-designed Auto AI Accessibility Widget to your clients with your own branding. Use our years of engineering expertise and collaboration with users with disabilities to provide an automated tool that remediates up to 95% of accessibility issues almost immediately. Add your own logo and links to share with your clients as your specialized offering.",
+    "url": "https://www.equalweb.com/about/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Partnership - Skynet Technologies USA LLC",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Development Service",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Web Development is not just a contract for us but it’s a trusted long-term partnership.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Skynet Technologies USA LLC is a reliable and trusted White Label Web development services provider based in USA. Our wide range of White Label development services includes website design, development, mobile app development, software development and more.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "We offer a unique opportunity to sell our web and mobile app development services under your brand name. We offer 100% while labelling services with strict NDA terms and guaranteed confidentiality. We do not showcase any of white label development projects in our portfolio and keep them completely confidential.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Our White Label Web Development services are available for start-ups, small to medium businesses, enterprises, corporates, web development agencies or firms and other IT-oriented businesses. We never contact your customers directly or indirectly unless otherwise requested.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you are looking for a one-time or ongoing white label services, we provide flexible white label development, hiring models. Hire Hourly, Monthly or Fixed cost-based developers based on your requirements.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Benefits of Building a White Label Partnership with Us",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Following are some of the top most benefits of building an White Label partnership with us.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "You would have complete ownership on project code, documents, forms and design communications with your brand name.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "We keep your secrets with us. We provide 100% white labelling service and can sign an NDA to protect your client information.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "No hidden cost and No long-term contracts. We provide flexible White Label development hiring model as Hourly, Monthly and Fixed cost based on your requirements.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Under the White Label Partnership, you can save time and cost on hiring your technical team, hardware or software investment and other management costs.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Let’s Become a Partner",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "100% white labelling services",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Accessibility Partnership for Agencies",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Looking for White label, Accessibility manual Audit, Manual ADA Remediation, VPAT / ACR, Accessibility training and White label consulting services.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Accessibility Widget White Label Partnership",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "We are open for Accessibility Widget country wide strategics and white label Partnership and our partners can earn up to 30% no investment required.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "What is a white label partnership?",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "A white label partnership allows you to offer services under your brand name while outsourcing the delivery of those services to a specialized provider, ensuring high-quality results without managing the operations yourself.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "How can a white label SEO company benefit my business?",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Partnering with a white label SEO company enables you to offer expert SEO services to your clients without needing in-house expertise, enhancing your service portfolio and client satisfaction.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Can I offer white label app development to my clients?",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, our white label app development services allow you to provide high-quality, custom mobile applications for various platforms, including iOS and Android, under your own brand.",
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Why Viirtue’s White Label Reseller Program Stands Above the Rest",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "If you’re comparing white label reseller programs, this guide will show you why Viirtue is more than a provider — we’re your growth partner.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "white label reseller program",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "If you compare white label reseller programs, this guide will show you why Viirtue is more than a provider — we’re your growth partner.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "What Is a White Label Reseller Program?",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "enables businesses to rebrand and resell a provider’s services as their own. In telecom and UCaaS, this typically means offering VoIP, SMS, fax, video, and collaboration tools under your own brand, while a platform like Viirtue powers everything behind the scenes.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "Who Is the Viirtue White Label Reseller Program For?",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "For a side-by-side look at how Viirtue stacks up against SkySwitch, Retell, Intermedia, and other platforms on the criteria that matter for resellers, see the",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "white label AI voice agent comparison for MSPs",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve built our platform and partner program around three pillars:",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "Most agent models offer 10–20% commission. Viirtue white label resellers typically earn",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "scalable white-label partner",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "What to Look for in a White Label Reseller Program",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "Final Thoughts on Choosing a White Label Reseller Program",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "under your own brand. Whether you’re moving away from the agent model or expanding your IT services, our white label reseller program is built to help you win long term.",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "FAQ: Viirtue’s White Label Reseller Program",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "What profit margins can I expect with Viirtue’s White Label Reseller Program?",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "Viirtue white label resellers typically earn",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "What features are included in Viirtue’s white label platform?",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "How does Viirtue support resellers during onboarding and beyond?",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "Because Viirtue handles the backend infrastructure, billing, integrations, and platform features, resellers can scale quickly without needing to build those themselves. The process is made easier by",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   },
+   {
+    "quote": "Deploy a Fully-Featured Class 5 Softswitch under your own branding",
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Mekara-shi Ada Days｜シェル - note Mekara-shi Ada Days｜シェル - note note https://note.com > ... > スマホゲーム",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4th Term ' Ada -Koda' (Chatting) Group Member Recruitment ... 4th Term ' Ada -Koda' (Chatting) Group Member Recruitment ... note https://note.com > ssk_yohei",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ADA クリアウォーターで生体が死ぬ！？｜詢 - note ADA クリアウォーターで生体が死ぬ！？｜詢 - note note https://note.com > ホビー > 釣り",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "加藤貞顕 - note 加藤貞顕 - note note https://note.com > sadaaki",
+    "url": "https://note.com/sadaaki",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Mekara-shi Ada Days｜シェル",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An ace pilot of the Stellar Alliance added in ver 2.3, and Rose Days' younger sister. She is also a super-compatible body.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Her job is a brawler, but Ada is completely different from other brawlers and fights mainly using command skills.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "She joined the ranks of tier 0 pilots the moment she was implemented. 3-dupe is recommended. She is a pilot you ideally want to aim for 5-dupes.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The three skills equipped are almost fixed, and no other skills are used.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A 3AP command skill, its usability is the same as Asuka's. The difference is that it allows for lock-on.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A skill for closing the distance with a 4-tile range when an attack cannot reach the enemy. Use it to destroy parts to re-act, or hit the head part to trigger re-action via her trait.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It also hits flying units, so use it to destroy helicopters or attack Bela in Bounty Mission 12: Under Shadow.",
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4th Term 'Ada-Koda' (Chatting) Group Member Recruitment! (Starting a 'Topic Relay')｜佐々木陽平",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4th Term 'Ada-Koda' (Chatting) Group Member Recruitment! (Starting a 'Topic Relay')",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Good morning. This is Yohei. Yesterday, I went out for drinks with my colleagues for the first time in a while.",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today, I am announcing the recruitment of members for the 'Ada-Koda' (Chatting) Group.",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is the 'Ada-Koda' Group?",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The 'Ada-Koda' Group is an online arithmetic and mathematics education circle that was launched following the 2023 Practical Lab (lesson research at Kazakoshi Gakuen). We gather online once a month to chat. While the chatting itself is quite relaxed, we want to manage it carefully, so we operate it like a project on a one-year or six-month basis.",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the first term, when we launched, we targeted junior high and high school mathematics teachers, bringing our respective practices to chat about. Since elementary school teachers and university professors also showed interest, we expanded the target to education-related professionals interested in arithmetic and mathematics education along the way. For the second term, we wanted to delve a bit d",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For the third term, we wanted to chat a bit more about practice, so we set the theme as 'Reflection via Photos'. However, while feeling the joy of chatting with practice at the center, I also felt the high hurdle of bringing in one's own practice. We don't intend to turn this into a community, but I thought that if there were members who could participate continuously during the term, the texture ",
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ADAクリアウォーターで生体が死ぬ！？｜詢",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "カネヒラ2匹とバラタナゴ1匹が☆になりました。",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "原因はADAクリアウォーターの使用により、エラに凝集剤が詰まり窒息状態になったことが想像できます。",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "本製品は藻類の原因のリン酸の除去と、凝集作用により濁りや黄ばみを急速に除去できるとあります。",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "なお、使用に対し正しく使用した場合、生体に害がないことを確認していますが、生体の病気や死亡および水草の枯れについては当社は責任を負いませんとあります。",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "ADAクリアウォーターはパキっとした綺麗な水になると有名ですが、その他にも苔の予防として使用している人が多いようで、",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "安易に使用しても大丈夫というような情報が散見されます",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   },
+   {
+    "quote": "ボクもその一人で、規定通りに使用しましたが、説明書に酸性の製品とあるなかで、同社のアルカリ性のブライティKの併用で効果が増すとあり、ちょっと引っかかるところがありました。",
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ADA National Network (@ADANational) / X ADA National Network (@ADANational) / X X https://x.com > ADANational",
+    "url": "https://x.com/ADANational",
+    "pass": 3
+   },
+   {
+    "quote": "Northeast ADA Center (@NortheastADA) / X Northeast ADA Center (@NortheastADA) / X X https://x.com > NortheastADA",
+    "url": "https://x.com/NortheastADA",
+    "pass": 3
+   },
+   {
+    "quote": "ADA (@AmerDentalAssn) / X ADA (@AmerDentalAssn) / X X https://x.com > AmerDentalAssn",
+    "url": "https://x.com/AmerDentalAssn",
+    "pass": 3
+   },
+   {
+    "quote": "Ada Palmer (@Ada_Palmer) / X Ada Palmer (@Ada_Palmer) / X X https://x.com > Ada_Palmer",
+    "url": "https://x.com/Ada_Palmer",
+    "pass": 3
+   },
+   {
+    "quote": "加藤 貞顕 (@sadaaki) / X 加藤 貞顕 (@sadaaki) / X X https://x.com > sadaaki",
+    "url": "https://x.com/sadaaki",
+    "pass": 3
+   },
+   {
+    "quote": "アクアデザインアマノ ADA (@ADA_Japan) / X アクアデザインアマノ ADA (@ADA_Japan) / X X https://x.com > ADA_Japan > all",
+    "url": "https://x.com/ADA_Japan/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ADA National Network | LinkedIn ADA National Network | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/ada-national-network",
+    "pass": 3
+   },
+   {
+    "quote": "How Ada Affects Employment Decisions - LinkedIn How Ada Affects Employment Decisions - LinkedIn LinkedIn https://www.linkedin.com > top-content",
+    "url": "https://www.linkedin.com/top-content/workplace-trends/neurodiversity-in-the-workplace/how-ada-affects-employment-decisions/",
+    "pass": 3
+   },
+   {
+    "quote": "Thirty-Six Years of the ADA : A Milestone, Not a Finish Line Thirty-Six Years of the ADA : A Milestone, Not a Finish Line LinkedIn https://www.linkedin.com > pulse > th...",
+    "url": "https://www.linkedin.com/pulse/thirty-six-years-ada-milestone-finish-line-american-logistics-co-xzrbc",
+    "pass": 3
+   },
+   {
+    "quote": "ADA Site Compliance - LinkedIn ADA Site Compliance - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/adasitecompliance",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ADA National Network (@adanetwork) - Facebook ADA National Network (@adanetwork) - Facebook Facebook https://www.facebook.com > adanetwork",
+    "url": "https://www.facebook.com/adanetwork/",
+    "pass": 3
+   },
+   {
+    "quote": "What does the ADA mean for our director at EIPD? \"To me, the ... What does the ADA mean for our director at EIPD? \"To me, the ... Facebook https://www.facebook.com > nc.eipd > posts > what-does-...",
+    "url": "https://www.facebook.com/nc.eipd/posts/what-does-the-ada-mean-for-our-director-at-eipd-to-me-the-ada-lends-guidance-and/122186527748311797/",
+    "pass": 3
+   },
+   {
+    "quote": "National ADA Symposium (@NationalADASymposium) National ADA Symposium (@NationalADASymposium) Facebook https://www.facebook.com > ... > Businesses > Education",
+    "url": "https://www.facebook.com/NationalADASymposium/",
+    "pass": 3
+   },
+   {
+    "quote": "City of Ada , OK – Government - Facebook City of Ada , OK – Government - Facebook Facebook https://www.facebook.com > CityofAdaOK",
+    "url": "https://www.facebook.com/CityofAdaOK/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ada.cx/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bitpoint.co.jp/news/info/info-2021080301/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.adana.co.jp/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbivc.co.jp/services/crypto/ada",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adana.co.jp/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/AquaDesignAmano/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.aquarevue.jp/ada/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ADA_Japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.adana.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/Aquascape/comments/1e8sovc/traveling_to_japan_has_anyone_been_to_the_ada/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adana.co.jp/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adaglobal.com/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.equalweb.com/about/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.skynettechnologies.com/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/ada-my",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://research.contrary.com/company/ada",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ada/__dJ0F0kpkoLynQHtT_gOWT2k7zyUSYOX0Omxp2YK1XO8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.owler.com/company/ada4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ADANational",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NortheastADA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AmerDentalAssn",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Ada_Palmer",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ada-national-network",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/top-content/workplace-trends/neurodiversity-in-the-workplace/how-ada-affects-employment-decisions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/thirty-six-years-ada-milestone-finish-line-american-logistics-co-xzrbc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/adasitecompliance",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/adanetwork/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nc.eipd/posts/what-does-the-ada-mean-for-our-director-at-eipd-to-me-the-ada-lends-guidance-and/122186527748311797/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NationalADASymposium/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CityofAdaOK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sadaaki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sadaaki",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ADA_Japan/all",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ada 日本 導入",
+   "results": [
+    "https://www.bitpoint.co.jp/news/info/info-2021080301/",
+    "https://www.adana.co.jp/",
+    "https://www.sbivc.co.jp/services/crypto/ada",
+    "https://abc-chain.com/crypto/column/domestic-listed/ada/",
+    "https://hashhub-research.com/articles/2025-10-10-cardano-ada-now-future",
+    "https://www.rakuten-wallet.co.jp/market/column/2026/0304ada/",
+    "https://www.glpjp.com/topics/press/707/",
+    "https://prtimes.jp/main/html/rd/p/000000088.000033609.html",
+    "https://adainfrastructure.com/ja-JP",
+    "https://ja.wikipedia.org/wiki/障害を持つアメリカ人法"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ada 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.adana.co.jp/",
+    "https://www.facebook.com/AquaDesignAmano/?locale=ja_JP",
+    "https://www.aquarevue.jp/ada/",
+    "https://x.com/ADA_Japan",
+    "https://ada-laboratory.com/",
+    "https://awards.brandingforum.org/brands/ada/",
+    "https://www.instagram.com/aqua_design_amano/",
+    "https://mizukusa-fin.com/style/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://ejje.weblio.jp/content/日本法人"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ada Japan",
+   "results": [
+    "https://www.adana.co.jp/en/",
+    "https://www.reddit.com/r/Aquascape/comments/1e8sovc/traveling_to_japan_has_anyone_been_to_the_ada/",
+    "https://adaglobal.com/location/ada-in-japan-tokyo/",
+    "https://www.adana.co.jp/",
+    "https://www.ada-music.com/jp",
+    "https://x.com/ADA_JPN",
+    "https://ja.wikipedia.org/wiki/All_Japan_Goith",
+    "https://adainfrastructure.com/ja-JP",
+    "https://www.adana.co.jp/en/contents/gallery/index.html",
+    "https://adainfrastructure.com/en-US/locations/asia-pacific"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Ada manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2",
+    "https://adaglobal.com/case-study/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://appliedmfg.com/case-studies/",
+    "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.insight.com/en_US/content-and-resources.html?tags=stream-type%3Acase-studies&tags=stream-partner%3Agoogle-cloud&offset=0&limit=10&year=&q=&language=en&pagePath=%2Fcontent%2Finsight-web%2Fen_US%2Fcontent-and-resources&searchPath=%2Fcontent%2Finsight-web%2Fen_US%2Fcontent-and-resources&srsltid=AY6E960m4-qQSI6jzXxj3AikLdgmQP0voL27Qt-CYFxBoShbGWlGJrP-",
+    "https://www.ada.cx/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ada white label OR reseller OR partner program",
+   "results": [
+    "https://www.equalweb.com/about/partners/",
+    "https://www.skynettechnologies.com/white-label-partnership",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.ada.cx/become-a-partner/",
+    "https://www.ada-music.com/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ada founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/ada-my",
+    "https://research.contrary.com/company/ada",
+    "https://tracxn.com/d/companies/ada/__dJ0F0kpkoLynQHtT_gOWT2k7zyUSYOX0Omxp2YK1XO8",
+    "https://www.owler.com/company/ada4",
+    "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/american-diabetes-association-fy25-financial-overview.html",
+    "https://6figr.com/company/ada",
+    "https://adanews.ada.org/ada-news/2025/july/ada-board-provides-information-on-finances-association-management-system/",
+    "https://www.crunchbase.com/organization/ada-support",
+    "http://associationforum.org/blogs/adam-natali/2018/10/17/increasing-non-dues-revenue",
+    "https://getlatka.com/companies/ada"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Ada",
+   "results": [
+    "https://note.com/boadgame_nobu/n/n172774bc6124?hl=en",
+    "https://note.com/alive_murre3591/n/n59eac68b82f5?hl=en",
+    "https://note.com/ssk_yohei/n/nb6e6de0d1acd?hl=en",
+    "https://note.com/lucky_acacia265/n/n3208804b5b15",
+    "https://note.com/npaka/n/n8f410f178f75?hl=en",
+    "https://note.com/artoday/n/n7a48667a8e58?hl=en",
+    "https://note.com/province/n/n19bcc422189b?hl=en",
+    "https://note.com/tag/ADA",
+    "https://note.com/pharma_insight/n/n52a9ef4b013f?hl=en",
+    "https://note.com/pharma_insight/n/n52a9ef4b013f"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Ada",
+   "results": [
+    "https://x.com/ADANational",
+    "https://x.com/NortheastADA",
+    "https://x.com/AmerDentalAssn",
+    "https://x.com/Ada_Palmer",
+    "https://x.com/search?q=%24ada&src=cashtag_click",
+    "https://x.com/AdaCoSheriff",
+    "https://x.com/ADAGreatPlains",
+    "https://x.com/Adita_Ferrer",
+    "https://x.com/Ada_Liebenau",
+    "https://x.com/adagreatlakes"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Ada",
+   "results": [
+    "https://www.linkedin.com/company/ada-national-network",
+    "https://www.linkedin.com/top-content/workplace-trends/neurodiversity-in-the-workplace/how-ada-affects-employment-decisions/",
+    "https://www.linkedin.com/pulse/thirty-six-years-ada-milestone-finish-line-american-logistics-co-xzrbc",
+    "https://www.linkedin.com/company/adasitecompliance",
+    "https://www.linkedin.com/pulse/celebrating-35-years-ada-state-compensation-insurance-fund-cfvic",
+    "https://www.linkedin.com/showcase/mid-atlantic-ada-center/",
+    "https://www.linkedin.com/pulse/ada-title-ii-clock-ticking-what-state-local-must-do-now-breitenfeldt-7ntvc",
+    "https://www.linkedin.com/pulse/celebrating-32-years-ada-david-kenny",
+    "https://www.linkedin.com/company/weareada/",
+    "https://www.linkedin.com/company/american-diabetes-association"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Ada",
+   "results": [
+    "https://www.facebook.com/adanetwork/",
+    "https://www.facebook.com/nc.eipd/posts/what-does-the-ada-mean-for-our-director-at-eipd-to-me-the-ada-lends-guidance-and/122186527748311797/",
+    "https://www.facebook.com/NationalADASymposium/",
+    "https://www.facebook.com/CityofAdaOK/",
+    "https://www.facebook.com/groups/1461099953992231/posts/7418627431572757/",
+    "https://www.facebook.com/maplevalleywa/posts/youre-invited-ada-transition-plan-open-house-we-will-be-hosting-a-public-open-ho/1147831837382030/",
+    "https://www.facebook.com/groups/higheredlearningcollective/posts/1644051829558842/",
+    "https://www.facebook.com/AmericanExperiencePBS/videos/the-capitol-crawl-change-not-charity-american-experience-pbs/539240445849447/",
+    "https://www.facebook.com/AmericanDentalAssociation/",
+    "https://business.facebook.com/groups/697838403923404/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ada note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/ai_shacho",
+    "https://diamond.jp/articles/-/388572",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/holy_nerine2106",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Ada X 投稿",
+   "results": [
+    "https://www.binance.com/ja/square/post/331160104859217",
+    "https://x.com/ADA_Japan/all",
+    "https://hokuto.app/post/R0wKTLEfFGmjmleJplHk",
+    "https://www.ada-x.org/en/",
+    "https://www.instagram.com/reel/DfMWOMUpzDM/",
+    "https://www.digitaltoday.co.kr/jp/view/111876/charles-hoskinson-list-ada-renewed-pressure-on-gemini-exchange",
+    "https://www.instagram.com/__ada.official__/",
+    "https://www.pixiv.net/tags/%E3%82%A8%E3%82%A4%E3%83%80/illustrations"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）"
+ }
+}

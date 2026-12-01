@@ -1,0 +1,1394 @@
+{
+ "name": "NanoGraf",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜AI送信済み",
+ "researched_at": "2026-12-01T08:35:39.273891+00:00",
+ "official_url": "https://nanograf.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "千葉県市原市五井海岸5-1",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2013年05月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ", powering everything from consumer electronics to electric vehicles. Over the past decade, however, energy density improvements have nearly plateaued, and incumbent battery technologies are unable to keep pace with consumer demand for ever-increasing range, power, and cycling stability.",
+    "url": "https://www.nanograf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Synthetic graphite pricing ($/KWh)",
+    "url": "https://www.nanograf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "4 Michigan battery projects awarded $355 million in federal funding",
+    "url": "https://www.nanograf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Feds announce $355M for 4 electric vehicle battery projects in Michigan",
+    "url": "https://www.nanograf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Receives First Production Order for Its Silicon Anode Batteries, Strengthening U.S. Battery Supply Chain for Key Department of Defense Contractor",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Begins Production at Scale to Provide Military with More Powerful, Resilient Batteries",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "April 30, 2024",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "South 8 Partners with NanoGraf on $6.4M U.S. Army Contract to Advance Domestic Lithium-ion Battery Production",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Awarded up to $15 Million Army Contract to Provide Lighter, Longer-Lasting Batteries to the Military",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf today announced the successful completion of UL1642 and IEC62133 certifications for its 3.8Ah 18650 cell, the world’s most energy-dense 18650 lithium-ion cell. With these final safety certifications complete, mass production of its silicon anode and silicon-enabled 18650 cell will begin in 2024.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Holds Ribbon Cutting for Midwest's First Advanced Silicon Anode Production Facility",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "Battery Startup NanoGraf Raises $65 Million Series B to Scale North American Production of Silicon Anode Products",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "Building the U.S. Battery Supply Chain - The Midwest's First Advanced Silicon Anode Production Facility",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Wins $1 Million Development Contract from United States Department of Defense to Produce Next-Generation Battery Technology for the U.S. Army",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "CHICAGO – June 10, 2021 (9am CT) – To help us better embrace our electric future, NanoGraf, an advanced battery material company, today announced it has enabled the highest energy density 18650 cylindrical lithium-ion cell in the world – one that provides a 28 percent longer run time than traditional cell chemistries.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "Samir is a tri-sector leader who has played executive roles in public, private and nonprofit sectors. He served in the U.S. government during the Obama administration; and prior to his work with Mayor Lori Lightfoot on economic development, Samir was the CEO of NanoGraf Technologies–an international company built around Northwestern battery technology.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers: 50% of new model sales will run on electric batteries by 2030. For context, electric vehicles accounted for only 2.2% of US light-vehicle registrations through May 2021, but the forecast is bright.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "In this episode Dr. Francis Wang, the Chief Executive Officer for NanoGraf Technologies, discusses the company's Si-Anode technology and value proposition, the complexity of battery design, the state of the lithium-ion battery market, the company’s strategy going forward, and so much more!",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Welcomes Former Samsung Battery Executive In Kim as SVP of Product Development",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf, an advanced battery material company, today announced Dr. In Kim has joined as its new SVP of Product Development. Dr. Kim will lead NanoGraf’s team of scientists, technologists, and engineers – overseeing the research and development arm of the company.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "CHICAGO, IL (May 21, 2019) – NanoGraf Corporation, a Chicago-based developer of advanced materials, announced today the appointment of Samir Mayekar as Chairman, Dr. Francis Wang as CEO, Steve Markscheid as President, and Gretchen Cannon as CFO.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Corporation launches with $4.5M to improve battery energy density by 50% for consumer electronics and electric vehicles",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "“NanoGraf’s new facility is proof that the innovation powering our future will come from right here in the mid-west.”",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Receives First Production Order for Its Silicon Anode Batteries, Strengthening U.S. Battery Supply Chain for Key Department of Defense Contractor",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Begins Production at Scale to Provide Military with More Powerful, Resilient Batteries",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "South 8 Partners with NanoGraf on $6.4M U.S. Army Contract to Advance Domestic Lithium-ion Battery Production",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Awarded up to $15 Million Army Contract to Provide Lighter, Longer-Lasting Batteries to the Military",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf today announced the successful completion of UL1642 and IEC62133 certifications for its 3.8Ah 18650 cell, the world’s most energy-dense 18650 lithium-ion cell. With these final safety certifications complete, mass production of its silicon anode and silicon-enabled 18650 cell will begin in 2024.",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Holds Ribbon Cutting for Midwest's First Advanced Silicon Anode Production Facility",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "Battery Startup NanoGraf Raises $65 Million Series B to Scale North American Production of Silicon Anode Products",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "Building the U.S. Battery Supply Chain - The Midwest's First Advanced Silicon Anode Production Facility",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Wins $1 Million Development Contract from United States Department of Defense to Produce Next-Generation Battery Technology for the U.S. Army",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "CHICAGO – June 10, 2021 (9am CT) – To help us better embrace our electric future, NanoGraf, an advanced battery material company, today announced it has enabled the highest energy density 18650 cylindrical lithium-ion cell in the world – one that provides a 28 percent longer run time than traditional cell chemistries.",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "Samir is a tri-sector leader who has played executive roles in public, private and nonprofit sectors. He served in the U.S. government during the Obama administration; and prior to his work with Mayor Lori Lightfoot on economic development, Samir was the CEO of NanoGraf Technologies–an international company built around Northwestern battery technology.",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers: 50% of new model sales will run on electric batteries by 2030. For context, electric vehicles accounted for only 2.2% of US light-vehicle registrations through May 2021, but the forecast is bright.",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "South 8 Partners with NanoGraf on $6.4M U.S. Army Contract to Advance Domestic Lithium-ion Battery Production — NanoGraf Corporation",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "South 8 Partners with NanoGraf on $6.4M U.S. Army Contract to Advance Domestic Lithium-ion Battery Production",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 30",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "SAN DIEGO, April 30, 2024 (BUSINESS WIRE)",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "to bolster domestic production of cylindrical lithium-ion batteries under the",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "South 8’s LiGas is a liquefied gas electrolyte that dramatically improves the energy performance, safety, charging speed, and cost of lithium-ion batteries. Applications include defense, aerospace, home and grid stationary storage, and electric vehicles. Using South 8’s LiGas technology, NanoGraf plans to prototype a high-energy, rugged, and scalable",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "design that promises to lighten the load for soldiers in the field and reduce supply chain risks through planned North American production.",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "The DIU’s FAStBat program issued the first of 10 awards in 2023, leveraging commercial technologies to standardize the development and procurement of materials and battery cells for common defense applications across domains such as soldier-portable systems, ground vehicles, and aviation. DIU's FAStBat effort also helps meet the",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "National Blueprint for Lithium Batteries 2021-2030",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "South 8 solves lithium-ion’s \"fire and ice\"™ problems with LiGas®, a patented liquefied gas electrolyte. LiGas reduces lithium-ion fire risk and operates from -60°C to +60°C, enabling clean battery power to more applications, environments and people. The San Diego-based company has been granted 26 patents across seven countries and jurisdictions. Learn more:",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "The U.S. faces unprecedented battery market demand and a highly problematic supply chain, resulting in an increased need for the onshoring of battery manufacturing facilities. In awarding NanoGraf this production contract, the U.S. Government is taking an important step towards a strong supply chain by scaling material production of the",
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "pass": 1
+   },
+   {
+    "quote": "“NanoGraf’s twin mission is to continually improve battery performance and to be a great partner for our customers across sectors, including government, automotive, and consumer electronics,” said Connor Hund, Chief Operating Officer. “This contract ensures continued improvements in battery performance and a more reliable supply chain as we bring our silicon-anode technology to scale.”",
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "pass": 1
+   },
+   {
+    "quote": "When our last newsletter came out the last week of July, I wrote that the electric vehicle (EV) market in the US was heating up, and this has certainly proven to be true in the past month.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers:",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With this gauntlet officially thrown down, many players will have to work together to meet President Biden’s ambitious goals. To get there by 2030, we must rapidly…",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Increase battery production capabilities for EVs.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Focus on developing battery and material production skill sets in the States.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Perhaps the most promising development in the month of August will support this mission. I’m referring, of course, to the",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "that the Senate passed on August 9th. This bill includes many measures – including heavy investment in the recharging infrastructure – necessary to get consumers to buy the electric vehicles the President wants to see moving through auto plants and sales lots around the country in the next nine years.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "While this bill is still making its way through the House of Representatives, all signs point to a greener future for American auto production.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With these historic plans in place, we also saw key players make big moves that bode well for component and infrastructure manufacturers. This heart of the developing story continues to be located here in the Midwest, where American manufacturers and labor are poised to shift their efforts to address the transportation and energy challenges, not just of the future, but of our present moment.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "In this episode Dr. Francis Wang, the Chief Executive Officer for NanoGraf Technologies, discusses the company's Si-Anode technology and value proposition, the complexity of battery design, the state of the lithium-ion battery market, the company’s strategy going forward, and so much more!",
+    "url": "https://www.nanograf.com/media?offset=1629992458233&category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Welcomes Former Samsung Battery Executive In Kim as SVP of Product Development",
+    "url": "https://www.nanograf.com/media?offset=1629992458233&category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf, an advanced battery material company, today announced Dr. In Kim has joined as its new SVP of Product Development. Dr. Kim will lead NanoGraf’s team of scientists, technologists, and engineers – overseeing the research and development arm of the company.",
+    "url": "https://www.nanograf.com/media?offset=1629992458233&category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "CHICAGO, IL (May 21, 2019) – NanoGraf Corporation, a Chicago-based developer of advanced materials, announced today the appointment of Samir Mayekar as Chairman, Dr. Francis Wang as CEO, Steve Markscheid as President, and Gretchen Cannon as CFO.",
+    "url": "https://www.nanograf.com/media?offset=1629992458233&category=Company+News",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Why There’s Hope for U.S. Factory Towns Laid Low by the ‘China Shock’",
+    "url": "https://www.nanograf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf aims to ‘usher in the next generation of electric vehicles’ with new Flint plant",
+    "url": "https://www.nanograf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The feds give NanoGraf $60M to build a huge EV battery materials factory in Michigan",
+    "url": "https://www.nanograf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. Department of Energy Awards NanoGraf $60 Million Under Bipartisan Infrastructure Law to Build One of the World’s Largest Silicon Anode Battery Material Factories in Flint, Michigan",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "$65M Series B funding comes soon after $10 million contract from the U.S. Government to develop the first large-volume silicon oxide anode manufacturing facility in the Midwest",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Wins Contract from U.S. Government to Develop First Large-Volume Advanced Silicon Anode Manufacturing Facility in the U.S.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "The Start of a New Phase in American Manufacturing",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers: 50% of new model sales will run on electric batteries by 2030. For context, electric vehicles accounted for only 2.2% of US light-vehicle registrations through May 2021, but the forecast is bright.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. Department of Energy Awards NanoGraf $60 Million Under Bipartisan Infrastructure Law to Build One of the World’s Largest Silicon Anode Battery Material Factories in Flint, Michigan",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "$65M Series B funding comes soon after $10 million contract from the U.S. Government to develop the first large-volume silicon oxide anode manufacturing facility in the Midwest",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Wins Contract from U.S. Government to Develop First Large-Volume Advanced Silicon Anode Manufacturing Facility in the U.S.",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "The Start of a New Phase in American Manufacturing",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers: 50% of new model sales will run on electric batteries by 2030. For context, electric vehicles accounted for only 2.2% of US light-vehicle registrations through May 2021, but the forecast is bright.",
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "South 8’s LiGas is a liquefied gas electrolyte that dramatically improves the energy performance, safety, charging speed, and cost of lithium-ion batteries. Applications include defense, aerospace, home and grid stationary storage, and electric vehicles. Using South 8’s LiGas technology, NanoGraf plans to prototype a high-energy, rugged, and scalable",
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Wins Contract from U.S. Government to Develop First Large-Volume Advanced Silicon Anode Manufacturing Facility in the U.S. — NanoGraf Corporation",
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Wins Contract from U.S. Government to Develop First Large-Volume Advanced Silicon Anode Manufacturing Facility in the U.S.",
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "pass": 1
+   },
+   {
+    "quote": "The U.S. faces unprecedented battery market demand and a highly problematic supply chain, resulting in an increased need for the onshoring of battery manufacturing facilities. In awarding NanoGraf this production contract, the U.S. Government is taking an important step towards a strong supply chain by scaling material production of the",
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "pass": 1
+   },
+   {
+    "quote": "“NanoGraf’s twin mission is to continually improve battery performance and to be a great partner for our customers across sectors, including government, automotive, and consumer electronics,” said Connor Hund, Chief Operating Officer. “This contract ensures continued improvements in battery performance and a more reliable supply chain as we bring our silicon-anode technology to scale.”",
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "pass": 1
+   },
+   {
+    "quote": "On being awarded this contract, NanoGraf will be moving to a new West Loop manufacturing facility in December and adding a large number of high technology operations and engineering jobs in the Chicago area.",
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "pass": 1
+   },
+   {
+    "quote": "The Start of a New Phase in American Manufacturing — NanoGraf Corporation",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The Start of a New Phase in American Manufacturing",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers:",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Develop the supply chain for battery manufacturing in the US.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "that the Senate passed on August 9th. This bill includes many measures – including heavy investment in the recharging infrastructure – necessary to get consumers to buy the electric vehicles the President wants to see moving through auto plants and sales lots around the country in the next nine years.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With these historic plans in place, we also saw key players make big moves that bode well for component and infrastructure manufacturers. This heart of the developing story continues to be located here in the Midwest, where American manufacturers and labor are poised to shift their efforts to address the transportation and energy challenges, not just of the future, but of our present moment.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. Department of Energy Awards NanoGraf $60 Million Under Bipartisan Infrastructure Law to Build One of the World’s Largest Silicon Anode Battery Material Factories in Flint, Michigan",
+    "url": "https://www.nanograf.com/media/category/Company%20News",
+    "pass": 1
+   },
+   {
+    "quote": "$65M Series B funding comes soon after $10 million contract from the U.S. Government to develop the first large-volume silicon oxide anode manufacturing facility in the Midwest",
+    "url": "https://www.nanograf.com/media/category/Company%20News",
+    "pass": 1
+   },
+   {
+    "quote": "NanoGraf Wins Contract from U.S. Government to Develop First Large-Volume Advanced Silicon Anode Manufacturing Facility in the U.S.",
+    "url": "https://www.nanograf.com/media/category/Company%20News",
+    "pass": 1
+   },
+   {
+    "quote": "The Start of a New Phase in American Manufacturing",
+    "url": "https://www.nanograf.com/media/category/Company%20News",
+    "pass": 1
+   },
+   {
+    "quote": "On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers: 50% of new model sales will run on electric batteries by 2030. For context, electric vehicles accounted for only 2.2% of US light-vehicle registrations through May 2021, but the forecast is bright.",
+    "url": "https://www.nanograf.com/media/category/Company%20News",
+    "pass": 1
+   },
+   {
+    "quote": "USABC（United States Advanced Battery Consortium；米国先進バッテリー協会）はUSCAR（United States Council for Automotive Research；米国自動車研究協議会）の子会社です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation has begun manufacturing in collaboration with a Japanese company — NanoGraf Corporation",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation, which develops materials for next-generation lithium-ion batteries, has begun manufacturing in collaboration with a Japanese company",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "(formerly SiNode Systems, Inc.), founded in Illinois, the U.S. in 2018, is a startup company spun out of a team working with Northwestern University and Argonne National Laboratory to develop materials for next-generation lithium-ion batteries. The company was established as a joint venture with JNC Corporation, a Japanese chemical manufacturer, who had invested in its predecessor company SiNode.",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "In summer 2019, NanoGraf began producing 10 tons of silicon-graphene anode materials annually at JNC's Chiba Ichihara Plant. The company plans to start mass production in 2021. The mass production will contribute not only to the company's supply within Japan but also to exports to the Asian region.",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "How NanoGraf's new factory positions Chicago to be a battery capital for the US — NanoGraf Corporation",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "How NanoGraf's new factory positions Chicago to be a battery capital for the US",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "The Chicago-headquartered battery startup held a ribbon-cutting Friday for its new 17,000-square-foot manufacturing facility in the West Loop.",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "It is the first large-volume silicon oxide manufacturing facility to be commissioned in North America and was made possible through a",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "Halimah Najieb-Locke, deputy assistant secretary of defense for industrial base resilience at the U.S. Department of Defense — where her role is to think through how to manage and mitigate risks in the supply chain — said companies like NanoGraf are vital for the nation's federal supply chain.",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "Lion Electric's first manufacturing facility outside of Canada",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "Battery Startup Opens Chicago Plant as US Seeks to Curb Reliance on China",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf brings clean energy manufacturing jobs to Flint - City of Flint",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf brings clean energy manufacturing jobs to Flint",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "The plant will produce enough material to supply 1.5 million EV batteries per year.",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "U.S. Department of Energy Awards NanoGraf $60 Million Under Bipartisan Infrastructure Law to Build One of the World’s Largest Silicon Anode Battery Material Factories in Flint, Michigan",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "U.S. Department of Energy’s Office of Manufacturing and Energy Supply Chains",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "under the Bipartisan Infrastructure Law (BIL) fund supporting new and expanded commercial-scale domestic battery manufacturing projects. Additional matching grant dollars may also become available to fund the project from the",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf will use the grant, in addition to its own capital, to retrofit an existing manufacturing facility in Flint, Michigan. At full capacity, the advanced production facility will produce 2,500 tons per year of NanoGraf’s proprietary silicon anode material – enough material to supply 1.5 million electric vehicles (EVs) per year.",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "“As a U.S.-based and U.S.-founded company, we’re committed to strengthening the domestic battery supply chain—and this factory is a big step forward,” said Francis Wang, CEO of NanoGraf. “Our expansion into Michigan will allow us to leap to larger scale production to meet national demands for high-performing EV batteries and consumer electronics.”",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "“This next stage of our growth further propels our position as a global leader in the race to electrification while also supporting communities at the local level by strengthening union relationships and building a skilled battery manufacturing workforce in the Midwest,” adds Wang.",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "The Flint factory is NanoGraf’s third battery material production facility and increases the company’s total manufacturing footprint to over 414,000 square feet. NanoGraf currently produces silicon anode material for the U.S. military out of two Chicago-based manufacturing facilities, including a",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "for the handsets used by soldiers in the field.",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "About DOE Office of Manufacturing and Energy Supply Chains",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "U.S. Department of Energy Awards NanoGraf $60 Million Under Bipartisan Infrastructure Law to Build One of the World’s Largest Silicon Anode Battery Material Factories in Flint, Michigan",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "In the past 20 years, I’ve never felt more excited to be a part of the American battery landscape. The popularity of electric vehicles (EVs) and other applications for batteries is skyrocketing.",
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "pass": 1
+   },
+   {
+    "quote": "In the past 20 years, I’ve never felt more excited to be a part of the American battery landscape. The popularity of electric vehicles (EVs) and other applications for batteries is skyrocketing.",
+    "url": "https://www.nanograf.com/media?offset=1629992458233&category=Company+News",
+    "pass": 1
+   },
+   {
+    "quote": "USABC（United States Advanced Battery Consortium；米国先進バッテリー協会）はUSCAR（United States Council for Automotive Research；米国自動車研究協議会）の子会社です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "pass": 3
+   },
+   {
+    "quote": "\"A big part of mitigation is making we sure that we at the DoD are ingesting innovation at the scale that it is happening in the commercial market,\" she said at the ribbon-cutting ceremony. \"NanoGraf is a success story for the American supply chain. Batteries and energy storage is one of the five areas that the Department of Defense found to be critical to our success on the battlefield.\"",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "said. “This means our community will receive the full benefits of this economic multiplier from day one, including increased tax revenue to support local infrastructure and service for Flint residents.”",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation IPO Timeline and Financing Details - Forge",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation IPO",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation IPO date and status",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation pre-IPO valuation and funding rounds",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation IPO news and media highlights",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "Independent IPO news coverage",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "Private companies exploring an IPO",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "See Tech IPO Calendar",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you have any questions or if you’d like to hear more about how NanoGraf’s work fits into this picture, please don’t hesitate to email us directly at contact@nanograf.com.",
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【企業情報（契約）】米NanoGraf社が軽量バッテリーに関し米陸軍と1,500万ドルの契約を獲得 - NSBT Japan",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2024/01/12 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/09/28 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2025/12/24 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/10/04 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2025/12/05 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2024/02/21 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/05/08 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/09/16 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/03/31 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2025/08/18 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/09/14 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2024/03/12 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2024/01/11 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/11/20 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/10/23 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2026/06/04 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "2024/06/18 NSBT Japan 編集部",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "日本を、世界を繋ぐ",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "©2026 Security Business Innovation Japan（SBIJ）",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "お客様は、NSBT Japanのメンバーシップを継続し、退会するまで更新後の料金が請求されることに同意したものとみなされます",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf製品は日本の千葉県市原市にある製造施設にてトンスケールで生産されています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGrafは米国イリノイ州シカゴ、同カリフォルニア州バーリンゲーム、日本の千葉県市原市にそれぞれ拠点を有しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "pass": 3
+   },
+   {
+    "quote": "負極材料の共同開発企業（米国）へ出資のお知らせ | ニュース一覧 | JNC株式会社",
+    "url": "https://www.jnc-corp.co.jp/news/2018/post-69.html",
+    "pass": 3
+   },
+   {
+    "quote": "ＪＮＣ株式会社(東京都千代田区、社長：後藤泰行)は、負極材料添加剤の共同開発先であるNanoGraf Corporation(法的所在地：アメリカ合衆国デラウェア州、CEO：Samir Mayekar、旧社名SiNode Systems, Inc.)へ250万USDの出資を致しました",
+    "url": "https://www.jnc-corp.co.jp/news/2018/post-69.html",
+    "pass": 3
+   },
+   {
+    "quote": "NTV、日本のロボティクス企業LOMBYに出資-セブンイレブン・ジャパンとの自動配送の社会実装を支援",
+    "url": "https://nabtesco-ventures.com/ja/nanograf/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation has begun manufacturing in collaboration with a Japanese company — NanoGraf Corporation",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation, which develops materials for next-generation lithium-ion batteries, has begun manufacturing in collaboration with a Japanese company",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "(formerly SiNode Systems, Inc.), founded in Illinois, the U.S. in 2018, is a startup company spun out of a team working with Northwestern University and Argonne National Laboratory to develop materials for next-generation lithium-ion batteries. The company was established as a joint venture with JNC Corporation, a Japanese chemical manufacturer, who had invested in its predecessor company SiNode.",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "In summer 2019, NanoGraf began producing 10 tons of silicon-graphene anode materials annually at JNC's Chiba Ichihara Plant. The company plans to start mass production in 2021. The mass production will contribute not only to the company's supply within Japan but also to exports to the Asian region.",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "Upon establishing its Japanese base, the JETRO",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "Invest Japan Business Support Center (IBSC)",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "in 2018 from Tokyo-based chemical company JNC, which develops liquid crystals, electronic components, silicon products and aroma chemicals, among other things. The deal allowed NanoGraf to enter into a joint venture with the investor and set up production facilities in Japan, expanding the company’s distribution channels and global footprint.",
+    "url": "https://www.nanograf.com/media/35gvi0c50uuwxrfukrfgo16ljz3s69",
+    "pass": 3
+   },
+   {
+    "quote": "To date, NanoGraf has raised nearly $22 million. The startup currently employs 23 people, 15 of which are in Chicago. The other eight are in Japan, the company said.",
+    "url": "https://www.nanograf.com/media/35gvi0c50uuwxrfukrfgo16ljz3s69",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "次世代リチウムイオン電池向け素材の開発を行う NanoGraf ... — 次世代リチウムイオン電池向け素材の開発を行う NanoGraf ... ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > 対日投資 > お知らせ > 2020年",
+    "url": "https://www.jetro.go.jp/invest/newsroom/2020/88d5937ffdb604b9.html",
+    "pass": 3
+   },
+   {
+    "quote": "【企業情報（契約）】米 NanoGraf 社が軽量バッテリーに関し ... — 【企業情報（契約）】米 NanoGraf 社が軽量バッテリーに関し ... NSBT Japan https://nsbt-japan.com > news",
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf - Nabtesco Technology Ventures — NanoGraf - Nabtesco Technology Ventures Nabtesco Technology Ventures https://nabtesco-ventures.com > nanograf",
+    "url": "https://nabtesco-ventures.com/ja/nanograf/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation has begun manufacturing in ... — NanoGraf Corporation has begun manufacturing in ... NanoGraf Corporation https://www.nanograf.com > media",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation, which develops materials for next ... — NanoGraf Corporation, which develops materials for next ... ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > ... > 2020",
+    "url": "https://www.jetro.go.jp/en/invest/newsroom/2020/3fc8527b8ab1342f.html",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation | Explore Advanced Battery Technology — NanoGraf Corporation | Explore Advanced Battery Technology NanoGraf Corporation https://www.nanograf.com",
+    "url": "https://www.nanograf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation - LinkedIn — NanoGraf Corporation - LinkedIn LinkedIn https://www.linkedin.com > nanograf",
+    "url": "https://www.linkedin.com/company/nanograf",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf : Quotes, Address, Contact - AZoNano — NanoGraf : Quotes, Address, Contact - AZoNano AZoNano https://www.azonano.com > suppliers",
+    "url": "https://www.azonano.com/suppliers.aspx?SupplierID=3494",
+    "pass": 3
+   },
+   {
+    "quote": "How NanoGraf's new factory positions Chicago to be a battery ... — How NanoGraf's new factory positions Chicago to be a battery ... NanoGraf Corporation https://www.nanograf.com > media",
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf brings clean energy manufacturing jobs to Flint — NanoGraf brings clean energy manufacturing jobs to Flint City of Flint https://www.cityofflint.com > nanogr...",
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf lands $1.65M grant from DoD to develop long ... — NanoGraf lands $1.65M grant from DoD to develop long ... NanoGraf Corporation https://www.nanograf.com > media",
+    "url": "https://www.nanograf.com/media/35gvi0c50uuwxrfukrfgo16ljz3s69",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation - Crunchbase Company Profile ... — NanoGraf Corporation - Crunchbase Company Profile ... Crunchbase https://www.crunchbase.com > sinode...",
+    "url": "https://www.crunchbase.com/organization/sinode-systems",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Corporation IPO Timeline and Financing Details — NanoGraf Corporation IPO Timeline and Financing Details Forge Global https://forgeglobal.com > nanograf-c...",
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf 2026 Company Profile: Valuation, Funding & Investors — NanoGraf 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/61948-54",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf's Competitors, Revenue , Number of Employees ... — NanoGraf's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > nanograf",
+    "url": "https://www.owler.com/company/nanograf",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "US government agencies join ‘world-wide race to capture the advanced battery market’",
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "NanoGraf Corporation - LinkedIn NanoGraf Corporation - LinkedIn LinkedIn https://www.linkedin.com > nanograf",
+    "url": "https://www.linkedin.com/company/nanograf",
+    "pass": 3
+   },
+   {
+    "quote": "NanoGraf Acquired by M2Graphite for Domestic Battery ... NanoGraf Acquired by M2Graphite for Domestic Battery ... LinkedIn https://www.linkedin.com > posts > v...",
+    "url": "https://www.linkedin.com/posts/volta-energy-technologies_monomyth-materials-broadens-us-anode-supply-activity-7460386743251349504-kI90",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "NanoGraf (@NanoGrafTech) - Facebook NanoGraf (@NanoGrafTech) - Facebook Facebook https://www.facebook.com > NanoGrafTech",
+    "url": "https://www.facebook.com/NanoGrafTech/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nanograf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/company-news-1-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media?category=Company+News",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media/nanograf-awarded-up-to-15-million-army-contract-to-provide-lighter-longer-lasting-batteries-to-the-military-lmgm8-rndxx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media/nanograf-wins-contract-from-us-government-to-develop-first-large-volume-advanced-silicon-anode-manufacturing-facility-in-the-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media?offset=1629992458233&category=Company+News",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media/category/Company%20News",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jetro.go.jp/invest/newsroom/2020/88d5937ffdb604b9.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jnc-corp.co.jp/news/2018/post-69.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nabtesco-ventures.com/ja/nanograf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/biz/areareports/2019/bc51dac586526ce0.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8420",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://myoridge.co.jp/distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/en/invest/newsroom/2020/3fc8527b8ab1342f.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanograf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanograf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://easysignage.com/digital-signage-software-partner-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanograf.com/media/35gvi0c50uuwxrfukrfgo16ljz3s69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sinode-systems",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/61948-54",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanograf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/volta-energy-technologies_monomyth-materials-broadens-us-anode-supply-activity-7460386743251349504-kI90",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NanoGrafTech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanograf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanograf",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NanoGraf 日本 導入",
+   "results": [
+    "https://www.jetro.go.jp/invest/newsroom/2020/88d5937ffdb604b9.html",
+    "https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201",
+    "https://prtimes.jp/main/html/rd/p/000000001.000047407.html",
+    "https://www.jnc-corp.co.jp/news/2018/post-69.html",
+    "https://www.youtube.com/watch?v=U0WWwLnlRws",
+    "https://techblitz.com/startup-interview/nanoramic/",
+    "https://special.nikkeibp.co.jp/atclh/NXT/25/thermofisher1212/",
+    "https://nsc.jp.nipponsanso.com/jp/news/detail.html?id=3313",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07330/",
+    "https://www.nanograf.com/media/jetro-japan-features-nanograf-as-key-midwest-innovator"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NanoGraf 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://nabtesco-ventures.com/ja/nanograf/",
+    "https://www.jetro.go.jp/biz/areareports/2019/bc51dac586526ce0.html",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8420",
+    "https://myoridge.co.jp/distributor/",
+    "https://www.zaikostore.com/zaikostore/maker?srsltid=AY6E961dd8mbPpCPa3bTAI-QQB0hK2sLvWK4RmnGBPXGrvYCl0Y_34PT",
+    "https://panatronic.co.jp/company/",
+    "https://www.sunplanet.co.jp/service/manufacturer/salesagent.html",
+    "https://careerforum.net/ja/company_list/3933/company_detail/",
+    "https://www.cosmobio.co.jp/agency/agency.asp",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NanoGraf Japan",
+   "results": [
+    "https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz",
+    "https://www.jetro.go.jp/en/invest/newsroom/2020/3fc8527b8ab1342f.html",
+    "https://www.nanograf.com/",
+    "https://www.linkedin.com/company/nanograf",
+    "https://www.azonano.com/suppliers.aspx?SupplierID=3494",
+    "https://www.graphene-info.com/nanograf-begins-production-scale-provide-military-better-batteries",
+    "https://www.crunchbase.com/organization/sinode-systems",
+    "https://nabtesco-ventures.com/ja/nanograf/",
+    "https://sossecinc.com/company/nanograf-corporation/",
+    "https://shop.nanografi.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NanoGraf manufacturing customer case study",
+   "results": [
+    "https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us",
+    "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.linkedin.com/company/nanograf",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E963nspv8C97BN2-X_LfPkzallfzgKEsqP2cWYtn3GB2pAASlrZZx",
+    "https://www.reddit.com/r/flint/comments/1fmekn8/ev_battery_materials_company_to_construct_new/",
+    "https://www.lumafield.com/case-studies",
+    "https://www.technexus.com/how-nanografs-battery-tech-is-powering-the-u-s-military/",
+    "https://www.nano-di.com/resources/case-studies",
+    "https://www.casestudies.com/customer/nanograf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NanoGraf white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://easysignage.com/digital-signage-software-partner-white-label/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.novisign.com/partners/",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://buildfire.com/white-label-software-services-resell-make-money/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NanoGraf founded funding employees revenue",
+   "results": [
+    "https://www.nanograf.com/media/35gvi0c50uuwxrfukrfgo16ljz3s69",
+    "https://www.crunchbase.com/organization/sinode-systems",
+    "https://forgeglobal.com/nanograf-corporation_ipo/",
+    "https://pitchbook.com/profiles/company/61948-54",
+    "https://www.owler.com/company/nanograf",
+    "https://equityzen.com/company/sinodesystems/",
+    "https://www.electrive.com/2023/02/15/nanograf-closes-multi-million-dollar-funding-round/",
+    "https://www.linkedin.com/company/nanograf",
+    "https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/",
+    "https://compworth.com/company/nanograf-corporation"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com NanoGraf",
+   "results": [
+    "https://note.com/rosy_donkey5348/n/n0b5388824c4b?hl=en",
+    "https://note.com/sheep_invest/n/n8f19143df169",
+    "https://note.com/azusuki/n/n75229fde16fc",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/suzuken0331/n/n0850e330d315",
+    "https://note.com/yk7yuki/n/n07588411a2fa",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com NanoGraf",
+   "results": [
+    "https://x.com/Cityof_Flint",
+    "https://x.com/search?q=Chip%20Breitenkamp",
+    "https://x.com/chicagosamir",
+    "https://x.com/Pete_CT",
+    "https://x.com/nanograf",
+    "https://x.com/business/status/1625532749128908807",
+    "https://x.com/iTechPost/status/1583266820412293120",
+    "https://x.com/ChargedEVs/status/2056492760686002187",
+    "https://x.com/",
+    "https://x.com/GT_Law/status/2062595342311293289"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com NanoGraf",
+   "results": [
+    "https://www.linkedin.com/company/nanograf",
+    "https://www.linkedin.com/posts/volta-energy-technologies_monomyth-materials-broadens-us-anode-supply-activity-7460386743251349504-kI90",
+    "https://www.linkedin.com/in/jia-he-26863371",
+    "https://www.linkedin.com/in/connor-hund",
+    "https://www.linkedin.com/posts/nanograf_were-thrilled-to-share-that-our-ceo-francis-activity-7138596125875339264--NC_",
+    "https://www.linkedin.com/posts/nigel-becknell_after-almost-4-amazing-years-at-nanograf-activity-7426690468106809344-eRoA",
+    "https://www.linkedin.com/in/markcparzych",
+    "https://www.linkedin.com/in/birkerts",
+    "https://www.linkedin.com/in/caryhayner",
+    "https://www.linkedin.com/in/joshua-lau-3ba00816"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com NanoGraf",
+   "results": [
+    "https://www.facebook.com/NanoGrafTech/",
+    "https://www.facebook.com/ioppublishing/posts/could-graphene-help-create-longer-lasting-more-sustainable-lithium-ion-batteries/1776143974515805/",
+    "https://www.facebook.com/GovPritzker/posts/great-news-illinois-were-being-recognized-again-on-the-global-stage-for-our-star/1699587748190944/",
+    "https://www.facebook.com/NanoIntegris/",
+    "https://www.facebook.com/Themech.mind/posts/graphene-based-batteries-are-an-active-area-of-research-because-graphene-has-exc/1546625450364659/",
+    "https://www.facebook.com/groups/764900721730022/posts/1885767939643289/",
+    "https://www.facebook.com/GovPritzker/posts/amrizes-official-new-headquarters-in-chicago-marks-a-major-investment-in-busines/1564218095061244/",
+    "https://www.facebook.com/groups/quantumbridging/posts/3744080925725761/",
+    "https://www.facebook.com/groups/1967769246841272/posts/4491588884459283/",
+    "https://www.facebook.com/people/Nanograf-Pvt-Ltd/61578813534789/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NanoGraf note 社長",
+   "results": [
+    "https://www.nanograf.com/",
+    "https://www.jetro.go.jp/en/invest/newsroom/2020/3fc8527b8ab1342f.html",
+    "https://www.linkedin.com/company/nanograf",
+    "https://www.graphene-info.com/nanografs-ceo-sheds-light-companys-latest-graphene-battery-materials-progress",
+    "https://www.technexus.com/companies/nanograf-corporation/",
+    "https://www.batterytechonline.com/battery-manufacturing/nanograf-s-silicon-anode-technology-powers-critical-defense-equipment",
+    "https://spectrum.ieee.org/nanograf-lithium-battery-silicon-anode",
+    "https://www.crunchbase.com/organization/sinode-systems",
+    "https://pitchbook.com/profiles/company/61948-54",
+    "https://www.nanograf.com/team/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NanoGraf X 投稿",
+   "results": [
+    "https://www.nanograf.com/",
+    "https://www.linkedin.com/company/nanograf",
+    "https://www.invo.northwestern.edu/innovation-commercialization/industry-partnership/startups/nanograf.html",
+    "https://www.azonano.com/suppliers.aspx?SupplierID=3494",
+    "https://milpwr.org/wp-content/uploads/2022/12/HELM-Nanograph-220725-MPSC-Briefing.pdf",
+    "https://spectrum.ieee.org/nanograf-lithium-battery-silicon-anode",
+    "https://www.nanograf.com/media",
+    "https://equityzen.com/company/sinodesystems/",
+    "https://www.graphene-info.com/nanograf-begins-production-scale-provide-military-better-batteries",
+    "https://x.com/nanograf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

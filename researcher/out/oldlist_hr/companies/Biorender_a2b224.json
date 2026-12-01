@@ -1,0 +1,1207 @@
+{
+ "name": "Biorender",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:42:36.108844+00:00",
+ "official_url": "https://www.biorender.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Or see plans and pricing",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A BioRender expert will reach out to set up a walkthrough for your team, with pricing for",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up free with your academic email and your student price will appear when you go to upgrade.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ex: Undergrad, Master's, PhD candidate",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From first figure to final presentation, all in one place",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze data, create graphs, and build figures alongside your team. Then, seamlessly turn them into posters, presentations, and more.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze and present your research data with automated data formatting and graphing.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on BioRender’s figure-building expertise, Leo plans the layout with you, builds from your approved sketch, and keeps every element editable.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Describe the edit you need and make precise changes to any icon or figure element, so your figures match your science.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BioRender speeds up decision and improves collaboration.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "15+ Nobel Prize",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "proposals that are easier to follow tend to earn stronger funding recommendations.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Grant Reviewer & Assistant Professor",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drag and drop Prism, CSV, or Excel files—variables detected automatically.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover beautiful, professional scientific templates",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Start making professional scientific figures today",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor of Psychology and Psychiatry, University of Pittsburgh",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Professor of Medicine, Harvard Medical School",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Professor for the Department of Melanoma Medical Oncology at University of Texas MD Anderson Cancer Center",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "CEO & Scientific Director of the Ludwig Institute for Cancer Research and Bloomberg Distinguished Professor of Cancer Medicine at Johns Hopkins",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "In Spring 2026, BioRender surveyed 1,063 active scientists, including 489 peer reviewers and 276 grant reviewers, about how they use AI and how much they trust it.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "While adoption is high (79% use at least one AI tool), trust is low: 81% of peer and grant reviewers trust AI-generated content less than work produced by humans.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "“There is a place for the responsible use of AI in science and scientific communication. But scientists are skeptical by nature. If we lose that fundamental quality in the Age of AI, are we still scientists? Or just unquestioning machine operators? For now, I often have unresolved reservations about authorship, rigor, validity, and originality when I see AI generated content.”",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Professor of Psychology, Psychiatry, and Clinical Translational Science, University of Pittsburgh",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "The problem is, grant and peer reviewers don’t trust these figures. When asked to rate trust in scientific figures, only 10% trust fully AI-generated figures, vs 74% trust fully human-created figures. Figures made with AI but edited by humans rated were trusted by 54% of scientists, suggesting researcher contributions improve AI credibility, but not to the level of fully human-made figures.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "“In science, every figure carries implications and the scientist is expected to own them. With AI-generated content, accountability becomes murky. For this reason, human supervision is needed in every piece of scientific content produced.”",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Most major journals prohibit, restrict, or at a minimum require very specific disclosure on AI figure generation, yet",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Mandatory labeling of AI-generated content",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Disclosure of synthetic content",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Reintroduced April 9, 2025. Would direct NIST to set detection and labeling standards for AI-generated content, and make removing provenance information from synthetic content an unlawful deceptive practice.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "They have a role as a starting point for brainstorming and exploration, but not as a finishing tool for publication-ready work. For researchers who want to protect their credibility and sidestep the complexity of disclosure requirements and evolving journal and funder policies, the simplest path is to avoid AI in scientific figures altogether.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "The best scientific tools are built with this in mind, giving researchers the ability to edit, refine, and apply their own judgment before the work is finalized. The data makes a strong case for this approach: trust scores climb from 2.03 to 3.49 out of 5 once a human has edited an AI-generated figure, closing roughly 70% of the gap with figures created without AI entirely.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "On August 2, 2026, the EU AI Act will make that expectation a legal requirement. Journals, publishers, and funding institutions are increasingly expecting authors to name the specific model or tool used, describe the extent of their oversight, and provide additional context about how AI contributed to the work.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "In practice, this is harder than it sounds: 63% of scientists in our survey could not locate their journal's AI policy. When in doubt, err on the side of caution and avoid AI-generated figures in your submission. BioRender tracks the latest in journal and grant agency policies on AI, and provides researchers resources for navigating confidently. Learn more about the latest policies by",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "“The presentation of scientific information requires a process of understanding, which no AI model can achieve. Someone who relies exclusively on AI-produced material and has not practiced the process manually is at risk for complacency and inattention to detail, two major contributors to scientific stagnation.”",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Start making professional scientific figures today",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "BioRender is a single platform for the whole R&D communication stack, from MoA figures, protocols, and graphs, to presentations, and investor updates. Consistent, adaptable, and secure.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Not everyone speaks the language of the bench. BioRender visuals work between teammates AND in a board presentation.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Insecure tools create risk and most software isn't built for proprietary research – unlike BioRender.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "When teams produce visuals in different styles, collaboration slows and decisions stall. BioRender ensures consistency.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Learning Engineer - Protein Engineering Lead",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Procurement, IT, and legal can all say yes",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Built to pass enterprise security review. Your research stays yours. Never used to train AI models. Most teams go live in 30 days; we handle the pilot, IT review, and setup.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "AI inputs and generated content are never used to train AI models",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "The commercial license available on Premium BioRender plans covers IND, NDA, BLA, and equivalent filings, as well as patents, publications, and internal business use. No other rights clearance is required per figure.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, BioRender is built for team use. Scientists share a common library, access the same templates, and work from consistent figures across R&D, regulatory, and medical affairs. Enterprise accounts add shared folders, admin controls, and org-wide brand standards.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "How does BioRender enterprise licensing work for pharma and biotech companies?",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise agreements cover unlimited users with centralized billing, admin controls, and usage reporting. Pricing is available on request — contact our team to discuss scope.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Does BioRender support SSO with Okta, Azure AD, and other enterprise identity providers?",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, BioRender supports SSO/SAML with Okta, Azure AD, and other major identity providers. Deprovisioning is automatic when users leave the organization.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "SOC2 Type II and NIST CSF. A full security overview and VPAT are available for procurement reviews — contact our team to request them.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, enterprise accounts include admin-console reporting on activity across teams, figure creation volume, and user access patterns.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Start making professional scientific figures today",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Use 50,000+ icons pre-vetted for acceptance by NIH and major grant agencies",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Start from templates built to be clear, precise, and visually consistent",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Version history so the right figure ends up in the submission, not a prior draft",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "proposals that are easier to follow tend to earn stronger funding recommendations. Clear, polished visuals,",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Grant Reviewer & Assistant Professor",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your figures into slides. Export to PPT or use BioRender's presentation templates.",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, BioRender's institutional license (the Institution plan) covers researchers, students, and staff across an entire university, department, or research institute. It includes sitewide logins or SSO, centralized management across multiple labs and teams, usage reporting, dedicated design and account support, onboarding seminars, and more.",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by over 4 million scientists and thousands of research institutions",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by all top 30 pharma",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“There is a place for the responsible use of AI in science and scientific communication. But scientists are skeptical by nature. If we lose that fundamental quality in the Age of AI, are we still scientists? Or just unquestioning machine operators? For now, I often have unresolved reservations about authorship, rigor, validity, and originality when I see AI generated content.”",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "The problem is, grant and peer reviewers don’t trust these figures. When asked to rate trust in scientific figures, only 10% trust fully AI-generated figures, vs 74% trust fully human-created figures. Figures made with AI but edited by humans rated were trusted by 54% of scientists, suggesting researcher contributions improve AI credibility, but not to the level of fully human-made figures.",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "Used by all top 30 pharma companies to communicate science. From bench to board room, create figures and graphs that move research forward.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 4 million scientists and thousands of research institutions",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by researchers at",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 4 million scientists and thousands of research institutions",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Tulane case study",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "Tulane Tripled NIH Funding with BioRender | Case Study",
+    "url": "https://www.biorender.com/case-study/tulane-university",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 4 million scientists and thousands of research institutions",
+    "url": "https://www.biorender.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Join us in building the next generation of AI-powered tools that help scientists work smarter, communicate ideas, and accelerate discovery. Already trusted by over 4 million scientists worldwide, we're just getting started.",
+    "url": "https://www.biorender.com/biorender-careers",
+    "pass": 1
+   },
+   {
+    "quote": "The platform has become deeply embedded in scientific workflows, used by PhD students creating research posters, pharma teams developing mechanism-of-action visualizations, and researchers preparing grant applications and publications.",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Quickly generate figures you can break apart into editable elements, including text, images, lines, arrows, and shapes, all without starting over.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“In science, every figure carries implications and the scientist is expected to own them. With AI-generated content, accountability becomes murky. For this reason, human supervision is needed in every piece of scientific content produced.”",
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "pass": 1
+   },
+   {
+    "quote": "“Attractive, legible figures are an essential part of communicating science.",
+    "url": "https://www.biorender.com/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Tulane University increased NIH funding by 3X, with BioRender as a key part of their research infrastructure",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "By standardizing high-quality visual communication across labs, Tulane enabled every researcher to strengthen their grant narratives and ensure their science is understood as intended.",
+    "url": "https://www.biorender.com/case-study/tulane-university",
+    "pass": 1
+   },
+   {
+    "quote": "If your team or organization decides to purchase a team subscription after you’ve already paid for an individual subscription, we will happily refund you for the remainder of your annual individual subscription. Please contact us to arrange a refund.",
+    "url": "https://www.biorender.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "BioRender | ライフサイエンス分野 イラスト作成 ツール ソフトウェア | 海外ソフトウェアの購入ならUNIPOS(ユニポス)",
+    "url": "https://www.unipos.net/products/biorender/",
+    "pass": 3
+   },
+   {
+    "quote": "関連リンク - https://www.unipos.net/find/product_item.php?id=37…",
+    "url": "https://mono.ipros.com/product/detail/2000738219/",
+    "pass": 3
+   },
+   {
+    "quote": "Most recently, in 2024, the company announced a $900 million valuation following an investment from Dimension Capital, positioning it as a unicorn-valued company. As a profitable company at that time, BioRender offered equity liquidity to over 100 employees, underscoring the company's strong financial position and commitment to employee ownership.",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender competitors include listed companies like Forward Industries and Lectra, and private ones like Collate, DNAnexus, David AI and Astromech.",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "Is BioRender publicly listed?",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "Forward Industries Inc is a provider of carrying and protective solutions. The company operates in two segments: design and digital assets. The design segment consists of two operating segments (IPS and Kablooe, which have been aggregated into one reportable segment) that provide a full spectrum of hardware and software product design and engineering services to customers predominantly.",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "Nagarro SE is a digital engineering company. The company offers digital product engineering, artificial intelligence and machine learning, cloud solutions, digital marketing, managed services, and others. The company's geographical segment includes North America, Central Europe, Rest of Europe, and Rest of World.",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Sign up free with your academic email and your student price will appear when you go to upgrade.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No more files scattered across emails and local drives.",
+    "url": "https://www.biorender.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us for an institutional quote →",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   },
+   {
+    "quote": "BioRender student plans are self-service. Sign up free with your student email address, explore the tools, and subscribe when you're ready.",
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "pass": 1
+   },
+   {
+    "quote": "Use your student email address to sign up, and your student discount will appear when you go to upgrade.",
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "pass": 1
+   },
+   {
+    "quote": "We're looking up whether your school has a BioRender plan. Either way, you'll get an email with your next step: joining your school's plan, or claiming your student discount.",
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up free with your academic email and your student price will appear when you go to upgrade.",
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up with an academic email address.",
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for a BioRender account using your academic email address, and select your current student role during sign up. When you go to upgrade your plan, your student pricing will appear automatically as an option. A personal credit card is required to activate the subscription.",
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up free with your academic email and your student price will appear when you check out.",
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "pass": 1
+   },
+   {
+    "quote": "You can use your credit card to pay for any plan. For any multi-user annual license, we also accept purchase orders (PO) and can invoice you annually; please contact us to request a PO or invoice purchase. Monthly subscriptions must be paid via credit card.",
+    "url": "https://www.biorender.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, we offer all students an extra discount. Sign up with your .edu or academic email and your special student price will appear when you go to upgrade. Student pricing is only available to individual students paying out of pocket. If your subscription fees are being reimbursed by your PI or lab, you must purchase an individual or lab plan.",
+    "url": "https://www.biorender.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "BioRender offers special pricing for verified undergrad students, contact us for more details. Undergrad student pricing is only available to individual students paying out of pocket. If your subscription fees are being reimbursed by your PI or lab, you must purchase an individual or lab plan.",
+    "url": "https://www.biorender.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "If your team or organization decides to purchase a team subscription after you’ve already paid for an individual subscription, we will happily refund you for the remainder of your annual individual subscription. Please contact us to arrange a refund.",
+    "url": "https://www.biorender.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "To sign up as a team, simply choose the “Industry team” plan when upgrading your account. Select the number of members you have on your team, purchase the subscription, and then invite others to join your BioRender team via email.",
+    "url": "https://www.biorender.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Use 50,000+ icons pre-vetted for acceptance by NIH and major grant agencies",
+    "url": "https://www.biorender.com/solutions/academia",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BioRender | ライフサイエンス分野 イラスト作成 ツール ... — BioRender | ライフサイエンス分野 イラスト作成 ツール ... unipos.net https://www.unipos.net > 製品 > 画像・映像・音響処理",
+    "url": "https://www.unipos.net/products/biorender/",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender へようこそ！ — BioRender へようこそ！ BioRender Help https://help.biorender.com > ja-jp > articles > 176054631...",
+    "url": "https://help.biorender.com/hc/ja-jp/articles/17605463137181-BioRender%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender ガイドへようこそ — BioRender ガイドへようこそ BioRender Help https://help.biorender.com > ja-jp > articles > 281844557...",
+    "url": "https://help.biorender.com/hc/ja-jp/articles/28184455705757-BioRender%E3%82%AC%E3%82%A4%E3%83%89%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender を使って生命科学研究の模式図を作成する - TogoTV — BioRender を使って生命科学研究の模式図を作成する - TogoTV TogoTV https://togotv.dbcls.jp > ...",
+    "url": "https://togotv.dbcls.jp/en/20190402.html",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender : Scientific Figure and Illustration Software — BioRender : Scientific Figure and Illustration Software BioRender.com https://www.biorender.com",
+    "url": "https://www.biorender.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BioTechnicalフォーラム [ Biorender の購入] — BioTechnicalフォーラム [ Biorender の購入] kenkyuu2.net http://www.kenkyuu2.net > biotechforum",
+    "url": "http://www.kenkyuu2.net/cgi-biotech2012/biotechforum.cgi?mode=view;Code=13065",
+    "pass": 3
+   },
+   {
+    "quote": "ライフサイエンス分野向けのイラストツール『 BioRender 』 — ライフサイエンス分野向けのイラストツール『 BioRender 』 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > サービス > 印刷/出版",
+    "url": "https://mono.ipros.com/product/detail/2000738219/",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender のベンダー情報 — BioRender のベンダー情報 BioRender Help https://help.biorender.com > ja-jp > articles > 176054299...",
+    "url": "https://help.biorender.com/hc/ja-jp/articles/17605429925277-BioRender%E3%81%AE%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E6%83%85%E5%A0%B1",
+    "pass": 3
+   },
+   {
+    "quote": "Sign In - BioRender App — Sign In - BioRender App BioRender.com https://app.biorender.com > signin",
+    "url": "https://app.biorender.com/signin",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to BioRender ! — Welcome to BioRender ! BioRender Help https://help.biorender.com > en-gb > articles > 17605463...",
+    "url": "https://help.biorender.com/hc/en-gb/articles/17605463137181-Welcome-to-BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender | HMS IT — BioRender | HMS IT HMS IT https://it.hms.harvard.edu > biorender",
+    "url": "https://it.hms.harvard.edu/service/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "Enhancing Scientific Communication at Luminex with BioRender — Enhancing Scientific Communication at Luminex with BioRender BioRender https://www.biorender.com > blog",
+    "url": "https://www.biorender.com/blog/unlocking-effective-communication-luminexs-adoption-of-biorender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender Careers — BioRender Careers BioRender.com https://www.biorender.com > biorend...",
+    "url": "https://www.biorender.com/biorender-careers?ashby_jid=16e024f3-5516-4219-8462-ecd64f007c8a",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender - LinkedIn — BioRender - LinkedIn LinkedIn https://ca.linkedin.com > biorender",
+    "url": "https://ca.linkedin.com/company/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "Types of Additive Manufacturing in 3D Printing - BioRender .com — Types of Additive Manufacturing in 3D Printing - BioRender .com BioRender.com https://www.biorender.com > template",
+    "url": "https://www.biorender.com/template/types-of-additive-manufacturing-in-3d-printing",
+    "pass": 3
+   },
+   {
+    "quote": "Rewarding Our Team as BioRender Hits $900M Valuation — Rewarding Our Team as BioRender Hits $900M Valuation BioRender.com https://www.biorender.com > blog > f...",
+    "url": "https://www.biorender.com/blog/funding-announcement",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender Valuation, Funding & Investors - Multiples.vc — BioRender Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender : Revenue , Competitors, Alternatives - Growjo — BioRender : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > BioRender",
+    "url": "https://growjo.com/company/BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender - 2026 Company Profile & Team - Tracxn — BioRender - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/biorender/__wR4JMG7dft46t3rQ6MEZoX0c94VSlFw2fGc1IqZ5WHg",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender Company Overview, Contact Details & Competitors — BioRender Company Overview, Contact Details & Competitors LeadIQ https://leadiq.com > biorender",
+    "url": "https://leadiq.com/c/biorender/5a9d9edf5500005f017dc339",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "テガラ株式会社は、全国の研究開発者様に向けた専門的な製品の調達販売や",
+    "url": "https://mono.ipros.com/product/detail/2000738219/",
+    "pass": 3
+   },
+   {
+    "quote": "スピードアップのためのお手伝いをし、ひいては日本および世界の",
+    "url": "https://mono.ipros.com/product/detail/2000738219/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "BioRender - X BioRender - X X https://x.com > BioRender",
+    "url": "https://x.com/BioRender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender on X BioRender on X X https://x.com > @BioRender",
+    "url": "https://x.com/BioRender/status/1549462128708517893",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Gandal on X: \" Biorender 2.0 for free https://t.co ... Michael Gandal on X: \" Biorender 2.0 for free https://t.co ... X https://x.com > @mikejg84",
+    "url": "https://x.com/mikejg84/status/2122069243885986282",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BioRender - LinkedIn BioRender - LinkedIn LinkedIn https://ca.linkedin.com > biorender",
+    "url": "https://ca.linkedin.com/company/biorender",
+    "pass": 3
+   },
+   {
+    "quote": "BioRender - LinkedIn BioRender - LinkedIn LinkedIn https://www.linkedin.com > biorender",
+    "url": "https://www.linkedin.com/products/biorender/",
+    "pass": 3
+   },
+   {
+    "quote": "Biorender Jobs in Worldwide (22,000+ Open Roles) | LinkedIn Biorender Jobs in Worldwide (22,000+ Open Roles) | LinkedIn LinkedIn https://www.linkedin.com > jobs > bi...",
+    "url": "https://www.linkedin.com/jobs/biorender-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Shiz Aoki - Co-founder & CEO at BioRender | LinkedIn Shiz Aoki - Co-founder & CEO at BioRender | LinkedIn LinkedIn https://ca.linkedin.com > shizukaaoki",
+    "url": "https://ca.linkedin.com/in/shizukaaoki",
+    "pass": 3
+   },
+   {
+    "quote": "Rewarding Our Team as BioRender Hits $900M Valuation Rewarding Our Team as BioRender Hits $900M Valuation LinkedIn https://www.linkedin.com > posts > sh...",
+    "url": "https://www.linkedin.com/posts/shizukaaoki_rewarding-our-team-as-biorender-hits-900m-activity-7407476525660332032-X6xf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BioRender - Facebook BioRender - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/BioRender/",
+    "pass": 3
+   },
+   {
+    "quote": "Biorender for Academic Use: Free Accounts, Features, and ... Biorender for Academic Use: Free Accounts, Features, and ... Facebook https://www.facebook.com > biorender-for-academic-use",
+    "url": "https://www.facebook.com/fb-answers/biorender-for-academic-use/",
+    "pass": 3
+   },
+   {
+    "quote": "Edit Grouped Icons in BioRender : Select and Modify Individual ... Edit Grouped Icons in BioRender : Select and Modify Individual ... Facebook https://www.facebook.com > ... > BioRender > Videos",
+    "url": "https://www.facebook.com/BioRender/videos/you-can-now-select-and-modify-individual-components-of-grouped-icons-in-biorende/556793391526702/",
+    "pass": 3
+   },
+   {
+    "quote": "Create Beautiful Diagrams in BioRender ! - Facebook Create Beautiful Diagrams in BioRender ! - Facebook Facebook https://www.facebook.com > ... > BioRender > Videos",
+    "url": "https://www.facebook.com/BioRender/videos/create-beautiful-diagrams-in-biorender/2005152416425748/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.biorender.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/case-study/trust-in-ai-report-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/solutions/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/solutions/academia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/solutions/student-plans",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/case-study/tulane-university",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biorender.com/biorender-careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.unipos.net/products/biorender/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.biorender.com/hc/ja-jp/articles/17605463137181-BioRender%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://help.biorender.com/hc/ja-jp/articles/28184455705757-BioRender%E3%82%AC%E3%82%A4%E3%83%89%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://togotv.dbcls.jp/en/20190402.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unipos.net/products/biorender/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kenkyuu2.net/cgi-biotech2012/biotechforum.cgi?mode=view;Code=13065",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000738219/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.biorender.com/hc/ja-jp/articles/17605429925277-BioRender%E3%81%AE%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://app.biorender.com/signin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.biorender.com/hc/en-gb/articles/17605463137181-Welcome-to-BioRender",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unipos.net/products/biorender/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ca.linkedin.com/company/biorender",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Dx1u4hsp2EVQ&q=EgQDKdKIGPyRutgGIjB7F_Zlt9n6lK3NlypehQt5YWfU57R55i10OMKJE9CRACCEP1_ef8Vc60lC3mB5Y98yAnJSWgFDYIvV8MrjotHLzgE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://customgpt.ai/white-label-saas-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/biorender",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/BioRender",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/biorender/__wR4JMG7dft46t3rQ6MEZoX0c94VSlFw2fGc1IqZ5WHg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BioRender",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BioRender/status/1549462128708517893",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mikejg84/status/2122069243885986282",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/biorender",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/biorender/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/biorender-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/shizukaaoki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BioRender/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/biorender-for-academic-use/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BioRender/videos/you-can-now-select-and-modify-individual-components-of-grouped-icons-in-biorende/556793391526702/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BioRender/videos/create-beautiful-diagrams-in-biorender/2005152416425748/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/shizukaaoki_rewarding-our-team-as-biorender-hits-900m-activity-7407476525660332032-X6xf",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Biorender 日本 導入",
+   "results": [
+    "https://www.unipos.net/products/biorender/",
+    "https://help.biorender.com/hc/ja-jp/articles/17605463137181-BioRender%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "https://help.biorender.com/hc/ja-jp/articles/28184455705757-BioRender%E3%82%AC%E3%82%A4%E3%83%89%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "https://togotv.dbcls.jp/en/20190402.html",
+    "https://www.biorender.com/",
+    "https://www.youtube.com/watch?v=DoWyxZxudVQ",
+    "https://help.biorender.com/hc/ja-jp/articles/17605428681245-Free-Trial%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B",
+    "https://openai.com/ja-JP/business/plugins/biorender/",
+    "https://www.tegakari.net/2021/09/biorender/",
+    "https://app.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Biorender 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.unipos.net/products/biorender/",
+    "http://www.kenkyuu2.net/cgi-biotech2012/biotechforum.cgi?mode=view;Code=13065",
+    "https://mono.ipros.com/product/detail/2000738219/",
+    "https://help.biorender.com/hc/ja-jp/articles/17605429925277-BioRender%E3%81%AE%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E6%83%85%E5%A0%B1",
+    "https://help.biorender.com/hc/ja-jp/articles/17605463137181-BioRender%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "https://help.biorender.com/hc/ja-jp/articles/17605462370589-Industry-%E5%80%8B%E4%BA%BA%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3",
+    "https://www.tegakari.net/2024/02/boost-rd-biorender/",
+    "https://help.biorender.com/hc/ja-jp/articles/28406259826973-BioRender%E3%81%AE%E6%9C%80%E6%96%B0%E6%83%85%E5%A0%B1",
+    "https://www.biolegend.com/ja-jp/support/order-support",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Biorender Japan",
+   "results": [
+    "https://www.biorender.com/",
+    "https://app.biorender.com/signin",
+    "https://help.biorender.com/hc/en-gb/articles/17605463137181-Welcome-to-BioRender",
+    "https://www.unipos.net/products/biorender/",
+    "https://it.hms.harvard.edu/service/biorender",
+    "https://help.biorender.com/hc/ja-jp/articles/17605463137181-BioRender%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "https://www.tegakari.net/2021/09/biorender/",
+    "https://x.com/BioRender",
+    "https://app.biorender.com/",
+    "https://app.biorender.com/biorender"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Biorender manufacturing customer case study",
+   "results": [
+    "https://www.biorender.com/blog/unlocking-effective-communication-luminexs-adoption-of-biorender",
+    "https://www.biorender.com/",
+    "https://www.biorender.com/biorender-careers?ashby_jid=16e024f3-5516-4219-8462-ecd64f007c8a",
+    "https://ca.linkedin.com/company/biorender",
+    "https://www.biorender.com/template/types-of-additive-manufacturing-in-3d-printing",
+    "https://www.featuredcustomers.com/vendor/biorender",
+    "https://www.reddit.com/r/labrats/comments/1dei7nu/biorender_what_is_the_value_proposition/",
+    "https://www.biorender.com/companies/eli-lilly",
+    "https://www.youtube.com/watch?v=Ikwi1_QMX7k",
+    "https://app.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Biorender white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://customgpt.ai/white-label-saas-reseller/",
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Biorender founded funding employees revenue",
+   "results": [
+    "https://www.biorender.com/blog/funding-announcement",
+    "https://multiples.vc/private-comps/biorender",
+    "https://growjo.com/company/BioRender",
+    "https://tracxn.com/d/companies/biorender/__wR4JMG7dft46t3rQ6MEZoX0c94VSlFw2fGc1IqZ5WHg",
+    "https://leadiq.com/c/biorender/5a9d9edf5500005f017dc339",
+    "https://pitchbook.com/profiles/company/222642-55",
+    "https://siliconvalleyinvestclub.com/ja/companies/biorender/",
+    "https://getlatka.com/companies/biorender.com",
+    "https://www.crunchbase.com/organization/biorender-inc",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com Biorender",
+   "results": [
+    "https://note.com/unique_auklet272/n/n7cee8657c03a",
+    "https://note.com/proper_gibbon208/n/n604bd891fe46?hl=en",
+    "https://note.com/tenorikuma/n/n13f713913261",
+    "https://note.com/mashunonishi/n/n815f73a18eed",
+    "https://note.com/unique_auklet272/n/nfe6f04101839?hl=en",
+    "https://note.com/drmagicianearl/n/n315e3c295928",
+    "https://note.com/riko200702/n/na9decf1a89b6",
+    "https://note.com/handai_ap/n/naed1c1a2fe34",
+    "https://note.com/proper_gibbon208/n/nb970135a11b3?hl=en",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:x.com Biorender",
+   "results": [
+    "https://x.com/BioRender",
+    "https://x.com/ShizAoki",
+    "https://x.com/BioRender/status/1549462128708517893",
+    "https://x.com/mikejg84/status/2122069243885986282",
+    "https://x.com/simonduerr/status/1785420987707568467",
+    "https://x.com/rafeequemavoor/status/1921835183323467835",
+    "https://x.com/KatyaSht",
+    "https://x.com/BioRender/status/1420027886325669889",
+    "https://x.com/sinabooeshaghi/status/1991674061534163206",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com Biorender",
+   "results": [
+    "https://ca.linkedin.com/company/biorender",
+    "https://www.linkedin.com/products/biorender/",
+    "https://www.linkedin.com/jobs/biorender-jobs-worldwide",
+    "https://ca.linkedin.com/in/shizukaaoki",
+    "https://www.linkedin.com/posts/jung-hoon-son_biorender-and-anthropic-partner-to-bring-activity-7388567409655259136-xG1A",
+    "https://www.linkedin.com/in/brandon-waugh-9a479024a",
+    "https://ca.linkedin.com/in/katyashteyn",
+    "https://ca.linkedin.com/in/lucas-zarnett",
+    "https://www.linkedin.com/jobs/view/medical-illustrator-animator-at-biorender-4483360138",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:facebook.com Biorender",
+   "results": [
+    "https://www.facebook.com/BioRender/",
+    "https://www.facebook.com/fb-answers/biorender-for-academic-use/",
+    "https://www.facebook.com/BioRender/videos/you-can-now-select-and-modify-individual-components-of-grouped-icons-in-biorende/556793391526702/",
+    "https://www.facebook.com/BioRender/videos/create-beautiful-diagrams-in-biorender/2005152416425748/",
+    "https://www.facebook.com/BioRender/videos/because-sometimes-you-just-need-a-lil-color-introducing-shapes-with-gradients-yo/716637442141194/",
+    "https://www.facebook.com/BioRender/videos/skip-the-blank-canvas-start-your-next-figure-quickly-and-easily-with-one-of-our/1841195836070472/",
+    "https://www.facebook.com/groups/reviewer2/posts/10160934999335469/",
+    "https://www.facebook.com/BioRender/videos/quick-designtip-aligning-elements-in-your-science-figures-like-icons-text-and-sh/645709182623970/",
+    "https://www.facebook.com/BioRender/videos/its-no-secret-scientists-are-creating-figures-up-to-50x-faster-using-biorender-w/366532350682229/",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Biorender note 社長",
+   "results": [
+    "https://help.biorender.com/hc/ja-jp/articles/17605463137181-BioRender%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D",
+    "https://www.linkedin.com/posts/shizukaaoki_rewarding-our-team-as-biorender-hits-900m-activity-7407476525660332032-X6xf",
+    "https://www.inc.com/talib-visram/how-a-medical-illustrator-built-canva-for-science/91276581",
+    "https://help.biorender.com/hc/ja-jp/articles/17605462370589-Industry-%E5%80%8B%E4%BA%BA%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3",
+    "https://www.biorender.com/zh/blog/funding-announcement",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.unipos.net/products/biorender/",
+    "https://wellfound.com/company/biorender-io/people",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://www.biorender.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Biorender X 投稿",
+   "results": [
+    "https://www.biorender.com/",
+    "https://app.biorender.com/",
+    "https://app.biorender.com/biorender",
+    "https://www.biorender.com/features",
+    "https://www.biorender.com/learn",
+    "https://app.biorender.com/user/signin",
+    "https://www.biorender.dev/",
+    "https://www.biorender.com/library",
+    "https://help.biorender.com/hc/en-gb",
+    "https://www.biorender.com/product/illustration"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

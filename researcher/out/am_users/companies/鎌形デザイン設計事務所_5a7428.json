@@ -1,0 +1,472 @@
+{
+ "name": "鎌形デザイン設計事務所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:07:53.091041+00:00",
+ "official_url": "http://kdstudio.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "大量生産では樹脂や精密板金は成形用の金型が必要になります",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量生産では3DPや簡易金型、樹脂注型、FRP、切削加工で行うこともあります",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3DCAD 設計 / 試作 / 量産対応",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター等を用いた迅速な試作により、問題点を早期に洗い出します",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "初期検討から設計・試作・量産まで、",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は、FDM(熱溶解積層方式)、SLA(光造形方式)、真空注型、切削、板金、木工、ペーパーモック等に対応します",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計図やデータ、試作モデルや既存商品があるようでしたら合わせてご用意ください",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "検証用の原理試作や試作品を作製し、デザイン調整を行う場合もあります",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルを製作し、評価します",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作製作は内製、または当方の連携で行うことが可能です",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量生産では3DPや簡易金型、樹脂注型、FRP、切削加工で行うこともあります",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン設計段階から諸条件を考慮して進行しますので、デザインや試作は出来たが、量産に移行できないということはありません",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当方はプロダクトデザインを中心に量産設計、試作など商品開発全般を主業務としてる個人事務所です",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   },
+   {
+    "quote": "設計開発、試作、製造（受託開発、受託製造含む）（ハードウェア中心）に関する支援",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   },
+   {
+    "quote": "設計開発 、 試作 、 製造 、 その他",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型、成形業者との量産移行業務を行い量産までをスムーズに移行させます",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "構造設計 / 筐体設計 / 外装設計 / 板金設計 / 防水設計 / 組立治具設計 / 2D3Dデータ作成 / 3Dスキャン",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型等製造移管業務 / 量産手配 / 部品手配 / 部品検査 / 組立梱包手配",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "古い金型を作り替えたいが元になる図面やデータが無い",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "恰好の良いデザインなのだが量産に繋がらない、金型に落としこむ際に問題が多すぎる、莫大な費用がかかるなど、よくあるお問い合わせです",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、成形業者との量産移行打合せなども含め、ご要望に沿った方法での提案をさせて頂きます",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大量生産では樹脂や精密板金は成形用の金型が必要になります",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量生産では3DPや簡易金型、樹脂注型、FRP、切削加工で行うこともあります",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、注型、切削加工、板金加工、塗装はすべて当方の連携で行うことが可能です",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、成形打ち合わせ、テストショット確認を行い資材手配、組み立て手順説明、検査等の生産管理を行います",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "商品開発実績は医療機器、産業機器、通信機器、情報端末、建築建材、ヘルスケア、電化製品、日用品、 化粧品、カー用品、スポーツレジャー用品等他分野にわたり、業種の垣根を超えたデザイン、技術応用、 アイデアなどでクライアントとのお付き合いをさせていただいています",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   },
+   {
+    "quote": "医療カメラ機器 腹膜透析装置 加温ハイフロー輸液ポンプ 結晶分離装置 輸液ポンプ 経腸ポンプ 輸液シリンジポンプ 急速輸血装置 カテーテル接続機 試験管立て 超音波血流計 看護周辺用品等",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター等を用いた迅速な試作により、問題点を早期に洗い出します",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "300×300×300mmの造形に対応した大型3Dプリンターを新たに導入しました",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、造形サイズや一度に出力できる数量が大幅に向上し、これまで以上に効率的な製作が可能になりました",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "前者の場合、DXF などの 2D データを 3DCAD に読み込み造形を行います",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "後者の場合は図面を見ながら造形を行いますのでその状態により、",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は、FDM(熱溶解積層方式)、SLA(光造形方式)、真空注型、切削、板金、木工、ペーパーモック等に対応します",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "またデザインの平面作業に合わせ、3Dプリンターでの立体確認、大型の機器もペーパーモックなどでリアルなボリューム感や操作性などを検証し設計に生かします",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "以前は一部取引先からFAXで届いていた注文書等も、最近ではようやくメールでのやり取りに移行してきました",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "恰好の良いデザインなのだが量産に繋がらない、金型に落としこむ際に問題が多すぎる、莫大な費用がかかるなど、よくあるお問い合わせです",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "e-mail ：info@kdstudio.jp",
+    "url": "https://kdstudio.jp/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "鎌形デザイン設計事務所 — About 鎌形デザイン設計事務所は デザイン・設計・ 試作・量産までを 一貫して対応する 商品開発パートナーです。 デザイン アイデア提案から形状検討まで行い、構造や量産を見据えたプロダクトデザインを提案します。",
+    "url": "https://kdstudio.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "鎌形デザイン設計事務所の製品・サービス一覧｜イプロスものづくり — 鎌形デザイン設計事務所 の製品・サービス一覧です。 30年の信頼と実績で商品開発をサポートします 鎌形デザイン設計事務所はプロダクトデザインを中心に商品の設計、試作検討、生産手配を一貫して行う個人事務所です。",
+    "url": "https://mono.ipros.com/company/detail/2004581/category/",
+    "pass": 3
+   },
+   {
+    "quote": "鎌形デザイン設計事務所 東京都 国立市 — Apr 8, 2026 · 量産を見据えた機構設計から3Dプリンタ試作、生産手配まで一貫対応。 3DCADとスキャンを駆使し、手戻りない開発でコストを削減します。 図面のない現物のリバースエンジニアリングや金型改修も実績多数です。",
+    "url": "https://ja.nc-net.or.jp/company/83576/",
+    "pass": 3
+   },
+   {
+    "quote": "鎌形デザイン設計事務所 | 企業情報 | イプロスものづくり鎌形デザイン設計事務所 - Medtech FindX -あなたの望む支援がみつか...鎌形デザイン設計事務所の製品・サービス一覧｜イプロスものづくり沿革・理念・品質規格 - 鎌形デザイン設計事務所 東京都 国立市カマノデザイン事務所｜Kamano Design Office — 鎌形デザイン設計事務所はプロダクトデザインを中心に商品の設計、試作検討、生産手配を一貫して行う個人事務所です。 デザイン設計実務の初期段階より3DCADを使用し機構、量産計画を考慮した手戻りのないデザイン提案を行います。 デザインの初期段階から3DCADを使用し構造や量産計画を考慮した提案を行います。 またデザインの平面作業に合わせ、3Dプリンターでの立体確認、大型の機器もペーパーモックなどでリアルなボリューム感や操作性などを検証し設計に生かします。 デ",
+    "url": "https://mono.ipros.com/company/detail/2004581/",
+    "pass": 3
+   },
+   {
+    "quote": "鎌形デザイン設計事務所 - Medtech FindX -あなたの望む支援がみつか...鎌形デザイン設計事務所の製品・サービス一覧｜イプロスものづくり沿革・理念・品質規格 - 鎌形デザイン設計事務所 東京都 国立市カマノデザイン事務所｜Kamano Design Office — デザインの初期段階から3DCADを使用し構造や量産計画を考慮した提案を行います。 またデザインの平面作業に合わせ、3Dプリンターでの立体確認、大型の機器もペーパーモックなどでリアルなボリューム感や操作性などを検証し設計に生かします。 デザイン設計実務の初期段階より3DCADを使用し機構、量産計画を考慮した手戻りのないデザイン提案を行います。 その内容を3Dプリンター等でリアルタイムな検証を行いよりリアルなボリューム感や操作性などをお客様と共有しながら開発を進めます。 Sep 4, 2024 · 鎌形デザイン設計事",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   },
+   {
+    "quote": "沿革・理念・品質規格 - 鎌形デザイン設計事務所 東京都 国立市 — Sep 4, 2024 · 鎌形デザイン設計事務所は鎌形幸雄が代表を務めるプロダクトデザイン事務所です。 当方は開業以来、お客様からのご紹介や、実績を見て頂いてのご連絡で さまざまな分野の商品開発を担当させていただいております。",
+    "url": "https://ja.nc-net.or.jp/company/83576/history/",
+    "pass": 3
+   },
+   {
+    "quote": "鎌形デザイン設計事務所 — プロダクトデザインから 3D設計・ 試作・量産まで対応しています。 掲載しているのは一部の実績となります。 （※秘密保持契約上、非公開案件多数） 開発途中の案件や部分的なご相談も可能です。 お気軽に お問い合わせ ください。",
+    "url": "https://kdstudio.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "鎌形デザイン設計事務所 Kds | 042-849-9013 | 東京都 — 電話で042-849-9013にかけて鎌形デザイン設計事務所 Kdsにお問い合わせください。 鎌形デザイン設計事務所 Kdsの主要カテゴリーは技術者です。 鎌形デザイン設計事務所 KdsはJapan, 〒186-0003 Tokyo, Kunitachi, Fujimidai, 2 Chome−16−6 ラ・トゥール国立 402にあります。",
+    "url": "https://www.ibijinesu.com/鎌形デザイン設計事務所-kds-042-849-9013",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "商品開発実績は医療機器、産業機器、通信機器、情報端末、建築建材、ヘルスケア、電化製品、日用品、 化粧品、カー用品、スポーツレジャー用品等他分野にわたり、業種の垣根を超えたデザイン、技術応用、 アイデアなどでクライアントとのお付き合いをさせていただいています",
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "鎌形デザイン設計事務所 | Kunitachi Tokyo - FacebookYukio Kamagata - FacebookLog Into Facebook株式会社カームデザイン - Facebook鎌形建設株式会社 - Facebook株式会社m | Odawara-shi Kanagawa - FacebookMosaic Design - Facebook Dec 1, 2022 · Posts 鎌形デザイン設計事務所 updated their cover photo. 鎌形デザイン設計事務所 updated their profile picture. Yukio Kamagata is on Facebook. Join Facebook to connect with Yukio Kamagata and others you may know. Facebook g",
+    "url": "https://www.facebook.com/kds.japan/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kdstudio.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2004581/category/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.design-kd.com/%E5%B0%91%E9%87%8F%E7%94%9F%E7%94%A3-%E8%A9%A6%E4%BD%9C",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2004581/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medtech-findx.com/support/list/kdstudio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kamagatakk.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksdhg.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kds.japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "鎌形デザイン設計事務所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kdstudio.jp/",
+    "https://mono.ipros.com/company/detail/2004581/category/",
+    "https://www.design-kd.com/少量生産-試作",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://ja.nc-net.or.jp/company/83576/",
+    "https://mono.ipros.com/product/detail/2000489522/",
+    "https://ja.nc-net.or.jp/company/83576/product/detail/76427/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鎌形デザイン設計事務所 会社概要 事業内容",
+   "results": [
+    "https://kdstudio.jp/",
+    "https://mono.ipros.com/company/detail/2004581/",
+    "https://www.medtech-findx.com/support/list/kdstudio/",
+    "https://ja.nc-net.or.jp/company/83576/history/",
+    "https://ja.nc-net.or.jp/company/83576/",
+    "https://mono.ipros.com/company/detail/2004581/category/",
+    "https://kamano-d.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鎌形デザイン設計事務所 お問い合わせ メール",
+   "results": [
+    "https://kdstudio.jp/",
+    "https://www.kamagatakk.jp/contact/",
+    "https://ksdhg.co.jp/contact/",
+    "https://www.mkgr.jp/contact/",
+    "https://www.ibijinesu.com/鎌形デザイン設計事務所-kds-042-849-9013",
+    "https://www.kamagatakk.jp/contact/complete/",
+    "https://kammri.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 鎌形デザイン設計事務所",
+   "results": [
+    "https://note.com/kamagata_atsushi",
+    "https://note.com/gay_llama1296/n/nf047a2f6fbb4",
+    "https://note.com/mkamagata",
+    "https://note.com/",
+    "https://note.com/materialbank_jp/n/nfe2b1428f1e0",
+    "https://note.com/komuginyc/n/nf1dc81ed27af",
+    "https://note.com/mkamagata/n/na41a836b26bd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 鎌形デザイン設計事務所",
+   "results": [
+    "https://x.com/kamagata_ryo",
+    "https://x.com/KamagataRyohei",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/hitoigai",
+    "https://x.com/df_designfarm",
+    "https://x.com/hitoigai/with_replies",
+    "https://x.com/danpei_design/status/2127278301307973881"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 鎌形デザイン設計事務所",
+   "results": [
+    "https://jp.linkedin.com/in/由佳子-鎌形-938b49110",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://es.linkedin.com/in/jorge-abraham-ramos-aniceto-13a63b155",
+    "https://www.linkedin.com/",
+    "https://www.linkedin.com/pub/dir/+/Kamagata",
+    "https://de.linkedin.com/in/daniela-ambrosius-b5a56816b",
+    "https://jp.linkedin.com/in/minorukamagata"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 鎌形デザイン設計事務所",
+   "results": [
+    "https://www.facebook.com/kds.japan/",
+    "https://www.facebook.com/yukio.kamagata.5/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/calmdesign/",
+    "https://www.facebook.com/mosaicdesign.jp/",
+    "https://www.facebook.com/kamagatakk/photos/",
+    "https://www.facebook.com/1m1archi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鎌形デザイン設計事務所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://kdstudio.jp/",
+    "https://compalyze.co.jp/company/2010601066569",
+    "https://note-arch.com/",
+    "http://www.homeliving.co.jp/20250313/note-architects",
+    "http://note-do.com/profile/",
+    "https://note-arch.com/works/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鎌形デザイン設計事務所 X 投稿",
+   "results": [
+    "https://kdstudio.jp/",
+    "https://www.ibijinesu.com/鎌形デザイン設計事務所-kds-042-849-9013",
+    "https://ja.nc-net.or.jp/company/83576/",
+    "https://x.com/exteriorsoudan",
+    "https://x.com/masaru_arch/status/2127529255013847429",
+    "https://x-kai.com/",
+    "https://ja.nc-net.or.jp/company/83576/product/detail/76427/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

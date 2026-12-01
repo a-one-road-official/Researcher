@@ -1,0 +1,1549 @@
+{
+ "name": "株式会社フジ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:59:26.894950+00:00",
+ "official_url": "https://www.fuji-mold.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　北川 巡哉",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "110人（令和3年現在）　※グループ全体",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "【金型事業】　　　　アルミ・鋳鉄部品の鋳造用金型の設計、製作 【部品・試作事業】　金型に関連する部品製作、試作加工 【測定・検査事業】　部品測定、試作鋳造製品の品質検査 【AM事業】             金属3Dプリンタを活用した金型補修、試作部品製作",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引・納入先",
+    "value": "スズキ株式会社 株式会社スズキ部品製造 本田技研工業株式会社 ダイハツ工業株式会社 PT. ASTRA DAIHATSU MOTOR DAIHATSU PERODUA ENGINE MANUFACTURING ヤンマーキャステクノ株式会社 PT. YANMAR INDONESIA 株式会社東京軽合金製作所 株式会社コヤマ 株式会社リケン 有限会社十勝産業 株式会社正田軽銀鋳造所 サンコー商事株式会社 ティーワイネット株式会社 （順不同・敬称略）",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社工場】 〒332-0004 埼玉県川口市領家2-22-12 TEL： 048-224-7161　FAX： 048-224-9510 E-Mail：fuji-info@fuji-mold.co.jp 【第2工場】 〒332-0003 埼玉県川口市東領家2-11-14 TEL： 048-222-3133",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "海外工場",
+    "value": "【インドネシア工場】 INDONESIA PT.Fuji Junya Kitagawa Adress：Kawasann Industri Jababeka,Technopark,BlokC3-C Desa Pasir Gombong,Cikarang Utama,Bekasi Phone ：021-8984-2708",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "独自ノウハウによる超複雑製品の3次元モデリングと高速NC加工技術",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービスについてのお問い合わせはメールフォームからお寄せください",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "型設計～型製作～品質保証まで行い、さらに鋳造製品の品質検査まで一貫した生産体制で承ります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "3次元測定器（SVA1215A／VA800G）、非接触測定器（ATOS Triple Scan16M）を用いて部品の測定や試作鋳造製品の品質検査を承ります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "ベテラン技術者のノウハウを生かしながら、デジタル技術と融合することで、より精度の高い製品を効率よく提供できる体制を整えています",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本品質の製品をアジア市場に向けて安定的に供給できる体制を築くことで、事業の継続的な成長を目ざしています",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【測定・検査事業】 部品測定、試作鋳造製品の品質検査",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "傾斜機能材料（FGM:Funcionally Graded Materials）とは、材料の構成や性質が徐々に変化することで、製品の特定の部分に特化した機能を持たせることができる新しいタイプの材料です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "チルベントは、クリアランスが0.4～0.6mmで波板数が4～15段、幅が20～200mmなど多様であり、製品によって使い分けています",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "各製品名をクリックすると、該当の製品詳細項目にページ内リンクします",
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "フジの製品は、国内だけでなく世界へ",
+    "url": "https://www.fuji-mold.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "海外の事例でエンジン鋳造用金型に「異種材料を結合させたバイメタル金型」を適用させた報告によれば、製品の年間不良率が3％以上削減、年間コストで2,000万円以上削減、CO₂排出削減効果が80,000Kgであったと報告されています",
+    "url": "https://www.fuji-mold.co.jp/media/kakougijyutu/a21",
+    "pass": 1
+   },
+   {
+    "quote": "WOKE UPやGRL GVNGの強面ソングからはじめて、後半バラードも入れていく初見向け戦闘モードのセットリストでしたが、個人的にそのラインナップにUNDEFEATEDが入っていたのが嬉しかったです",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "熟練の技術・一貫した生産体制・グローバルな事業展開でオーダーメイドの金型を提供します",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元測定器（SVA1215A／VA800G）、非接触測定器（ATOS Triple Scan16M）を用いて部品の測定や試作鋳造製品の品質検査を承ります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "1970年に創業し、一貫して金型設計・製作を行う当社は、熟練の金型工のノウハウを核に、大型・複雑な形状の金型から試作・量産用の金型まで、お客様のニーズに応じたさまざまな金型を提供してきました",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【部品・試作事業】 金型に関連する部品製作、試作加工",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【測定・検査事業】 部品測定、試作鋳造製品の品質検査",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【AM事業】 金属3Dプリンタを活用した金型補修、試作部品製作",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄプリンタで試作した部品を展示してもらう事になりました",
+    "url": "https://www.fuji-mold.co.jp/media/kakougijyutu/a21",
+    "pass": 1
+   },
+   {
+    "quote": "フィルム小ロット試作 | フジケミ・トレーディング株式会社",
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットからのフィルム試作、お客様のニーズを形に",
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "Fuji Up（フジアップ）｜OEM・小ロット製造を工場と直接、取引保証つきで",
+    "url": "https://fujiup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから、見積もり・サンプル依頼・製造までオンラインで完結",
+    "url": "https://fujiup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "※単品販売（各￥1,000）と同じ記事がすべて読めます",
+    "url": "https://note.com/fujikeibaai",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "鋳造用金型、各種治具の設計・製作の株式会社フジ｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の技術・一貫した生産体制・グローバルな事業展開でオーダーメイドの金型を提供します",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "フジの強みは、熟練の金型工の技とデジタル技術を融合した高度な設計技術はもちろん、海外拠点を活用した柔軟な生産体制、三次元測定機を活用した品質検査まで、トータルに対応できることです",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "技術を高め、ムダをなくし、お客様のニーズに応え続けることで、業界で一番便利で、質の高い金型屋を目ざします",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社フジは、鋳造用金型、各種治具の",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の金型工から始まったフジの技術は、時代の変化に応じてデジタル技術を融合",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "柔軟に応える「金型業界一の便利屋」を目ざして、私たちは生産設備・拠点・品質管理など、万全の体制を整えています",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】金型補修は「修理」から「アップデート」へ",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型の寿命が2倍以上（22,500ショット）に向上",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス型やダイカットロールなど、刃先に高い硬度が求められる金型においては、従来から加工コストやリード...",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "純タングステンのDED造形による金型への適用可能性",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造用金型において、耐摩耗性の向上は品質と寿命を左右する重要な要素です",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今回のご訪問を励みに、これからもより良い金型づくりを目指して取り組んでまいります",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「INTERMOLD２０２６/金型展２０２６」に出展することになりました",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型補修を模擬したサンプル、異種金属結合（バイメタル）部品、材料サンプルを展示します",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業紹介｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズをくみ取り、金型業界一の便利屋を目ざします",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の金型工から始まったフジの技術は、時代の変化に応じてデジタル技術を融合",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズにすばやく、柔軟に応える「金型業界一の便利屋」を目ざして、私たちは生産設備・拠点・品質管理など、万全の体制を整えています",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・鋳鉄部品の鋳造用金型の設計及び製作を事業領域としています",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車エンジン部品、駆動部品、足回り部品、フレーム部品など、累計4,000型以上の金型設計製作の実績があります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンタ(LASERTEC 65 DED hybrid)を用いた金型・部品の補修、特殊部品製作を承ります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "”金型寿命向上””溶接工程自動化”など、これまでの概念を変える新設備となっております",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型部品のご依頼はもちろんのこと、金型以外の部品においても多くのお客様からご依頼をいただいております",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の部品の中でも複雑で自由曲面の多い、キャビティ部品を製作いたします",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造用金型の冷却配管はスペースに限りがあり複雑な配管が多くあります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型のメンテナンスに使用される補修用電極のみでも承ります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "（放電加工機、治具など）",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "離型剤を金型に塗布する際に使用するマスキングプレートの製作を承ります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "1970年に創業し、一貫して金型設計・製作を行う当社は、熟練の金型工のノウハウを核に、大型・複雑な形状の金型から試作・量産用の金型まで、お客様のニーズに応じたさまざまな金型を提供してきました",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "その独自のノウハウやきめ細かな対応が評価され、現在、当社の金型は世界中で活用いただいています",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界は、技術の進化が目覚ましい分野です",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【金型事業】 アルミ・鋳鉄部品の鋳造用金型の設計、製作",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【部品・試作事業】 金型に関連する部品製作、試作加工",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【AM事業】 金属3Dプリンタを活用した金型補修、試作部品製作",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/equipments.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンター造形受託サービス｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培った金型ノウハウを活かした、",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来の手作業によるTIG溶接の金型補修が、DED方式の金属3Dプリンターでは「除去加工」→「レーザー溶接」→「切削仕上」が1台ワンチャッキングで行うため、段取り替え不要の自動化が可能です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、エネルギー産業などの高温・極低温の極限環境の使用に耐えうる材料を必要な範囲に付加するなど、自由な設計に対応可能です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "協力会社様にて、PBF方式の金型部品製作も承っています",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "海外のとある研究によるとDEDで修復した金型は従来より寿命が３～８倍に向上したという論文があります",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品、金型",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "耐食部品、耐食金型",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】金型補修は「修理」から「アップデート」へ",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型の寿命が2倍以上（22,500ショット）に向上",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス型やダイカットロールなど、刃先に高い硬度が求められる金型においては、従来から加工コストやリード...",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "純タングステンのDED造形による金型への適用可能性",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造用金型において、耐摩耗性の向上は品質と寿命を左右する重要な要素です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型メーカーが伝えたい金属3Dプリンタの選び方",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "エラー｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/.tab3",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のステアリング装置を包んでいる部品です",
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車等のクラッチ部を覆っているケース部品です",
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のステアリング（かじ取り）機構の一部品で、旋回する関節部分のパーツです",
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の駆動系部品のひとつで、ディファレンシャルギヤが格納されているケース部品です",
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "金属3Dプリンター",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "純タングステンのDED造形による金型への適用可能性",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "DED方式を用いた金属3Dプリンタで実現する傾斜機能材料の革新",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "目次 1.金属3DプリンタのDED方式とは？ 2.DED方式の特徴：2種類の材料を同時供給 3.傾斜...",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のAM事業の紹介や金属3Dプリンターをご覧いただきながら、日頃の取り組みについてご紹介し、また、率直な意見交換をさせていただき、大変有意義な時間となりました",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "AM（アディティブマニュファクチャリング）事業",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンタ(LASERTEC 65 DED hybrid)を用いた金型・部品の補修、特殊部品製作を承ります",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "LASERTEC 65 DED hybridはレーザー金属積層造形と同時５軸加工のハイブリッドマシンで",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "AM（アディティブマニュファクチャリング）事業 専用ページ",
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "【AM事業】 金属3Dプリンタを活用した金型補修、試作部品製作",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Adress：Kawasann Industri Jababeka,Technopark,BlokC3-C Desa Pasir Gombong,Cikarang Utama,Bekasi",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンター造形受託サービス｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンター造形受託サービス",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンター",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンターとは",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "フジの金属3Dプリンター",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンターとは？",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンターとは、金属材料で",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属材料は造形方式や機械によって、",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属材料の特性を活かした造形物の製作が可能です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンターは、金属の塊を削るのとは異なり、",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状も製作が可能（造形方式による）です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンターの",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "集束させた熱エネルギーを利用して、材料を溶融して結合、堆積させるプロセス（JIS B 9441による）レーザー（熱源）をワークに照射し、金属粉末を吹き付け溶融・凝固させ積み重ねます",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶融凝固するプロセス（JIS B 9441による）粉末金属を薄く敷き詰め、造形部分にレーザー（もしくは電子ビーム）を照射し、溶融・凝固させます",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "液状の結合剤を選択的に供給して粉末材料を結合するプロセス（JIS B 9441による）粉末金属を薄く敷き詰め、造形部分に液体の結合剤（バインダー）吹き付け、固体化させます",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "ノズル又はオリフィスから材料を押し出し、選択的に供給するプロセス（JIS B 9441による）熱で溶かしたフィラメントを層状に積み重ねて造形する方法です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "DED方式の金属3Dプリンター",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "PBF方式の造形受託も承っておりますので、",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来の手作業によるTIG溶接の金型補修が、DED方式の金属3Dプリンターでは「除去加工」→「レーザー溶接」→「切削仕上」が1台ワンチャッキングで行うため、段取り替え不要の自動化が可能です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "ニアネット造形による部品軽量化や材料コストダウンなど様々なご要望にもお応えいたします",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "HRC52（造形まま）",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "巾30ｍｍ×深さ10ｍｍの凹形状部への造形時間が１箇所約3分で終わるほどのスピーディな造形が可能です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "刃先部分を高硬度なハイス鋼で造形したサンプル品です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "PBF造形品の補修はDED方式にて解決いたします",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "PBF造形品の一部に銅合金をDED造形したサンプル品です",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型の寿命が2倍以上（22,500ショット）に向上 │ DEDとは？？金属3Dプリンターの造形方法,DED(Directed Energy Deposition)方式｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "DEDとは？？金属3Dプリンターの造形方法,DED(Directed Energy Deposition)方式｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "● DED方式金属3Dプリンター複合機「LASERTEC 65 DED hybrid」の適用",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "○ 損傷箇所の除去加工から金属粉末の肉盛り積層、最終仕上げ切削までを1台の設備で完結させ、自動化と高再現性を実現",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "○ 高温・急冷に耐えうる大同特殊鋼製「HTC45」（SKD61系粉末）を選定し、母材希釈や最適な積層厚みを事前検証",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "純タングステンのDED造形による金型への適用可能性",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "DED方式を用いた金属3Dプリンタで実現する傾斜機能材料の革新",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "AM事業 (8)",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAE/CAM (7)",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "pass": 1
+   },
+   {
+    "quote": "金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現 │ 金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "金型の刃先のみをDED造形する技術｜リードタイム短縮・コスト削減を実現｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "本記事では、刃先のみをDEDで造形することで実現できる新たな金型製造手法と、その開発状況についてご紹介します",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "刃先部分のみに高硬度材を造形し、母材には加工性の良く、さらに安価な材料を使用する",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、造形は装置とプログラムを使用する事で数値制御によって行われるため、従来の溶接補修のように熟練技能に依存する必要がなく、品質の安定化にもつながる技術として注目されています",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "このように、刃先造形用途においてDEDは非常に有効であり、今後は「キラーアプリケーション」となり得る可能性があります",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではこれまで、SUS系やNi系、SKD61系などの粉末について造形条件の開発を進めてきました",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、より高硬度な材料としてM2ハイス材（SKH51系）のDED造形に着目し、造形条件の開発をスタートしました",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "造形当初は、SUS系やNi系材料と比較して凝固時の応力が非常に大きく、1～2層程度の薄い造形では問題ないものの、厚みを持たせた場合には母材との界面や造形部内部に割れが発生する課題が確認されました",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "これに対して、造形方法やパラメータの見直しを行い、現在では",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "5mm以上の厚みを安定して造形できる段階",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   },
+   {
+    "quote": "ハイス材をDEDで造形した場合、粒界炭化物の生成により靱性が低下し、脆くなる傾向があることが分かっています",
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "製品・サービスについてのお問い合わせはメールフォームからお寄せください",
+    "url": "https://www.fuji-mold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail：fuji-info@fuji-mold.co.jp",
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Please feel free to contact us.",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォーム｜鋳造用金型、各種治具の設計・製作の株式会社フジ",
+    "url": "https://www.fuji-mold.co.jp/catalog/company_dl.html",
+    "pass": 1
+   },
+   {
+    "quote": "こちらのフォームを入力するとメールにてダウンロードURLを送付いたします",
+    "url": "https://www.fuji-mold.co.jp/catalog/company_dl.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ・ご意見 | フジのホームページ 地元に、新しいつながりを",
+    "url": "https://www.the-fuji.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "※メールは、9：00～18：00にお客さま相談窓口にて拝見をさせていただいております",
+    "url": "https://www.the-fuji.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・ご意見 | フジのホームページ 地元に、新しいつながりを",
+    "url": "https://www.the-fuji.com/support/fuji/",
+    "pass": 3
+   },
+   {
+    "quote": "※下記の内容につきましては、店舗によりご案内が異なりますので、恐れ入りますが直接店舗までお問い合わせをお願いいたします",
+    "url": "https://www.the-fuji.com/support/fuji/",
+    "pass": 3
+   },
+   {
+    "quote": "※お客様から寄せられる「よくあるお問い合わせ」を掲載しておりますので、お問い合わせ前にご確認ください",
+    "url": "https://www.the-fuji.com/support/fuji/",
+    "pass": 3
+   },
+   {
+    "quote": "※メールは、9：00～18：00にお客さま相談窓口にて拝見をさせていただいております",
+    "url": "https://www.the-fuji.com/support/fuji/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "※チタンやアルミ粉末は造形手法上、粉塵爆発の可能性があるので対応不可となります",
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "pass": 1
+   },
+   {
+    "quote": "融点200度までの熱可塑性樹脂",
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "フィルム小ロット試作 | フジケミ・トレーディング株式会社 — 〒104-0031 東京都中央区京橋二丁目5番15号 京橋RKビル6階 TOP 選ばれる理由 用途・課題別の提案 取扱製品・サービス お知らせ 企業情報 会社概要 国内拠点案内 海外拠点案内 取引先一覧 社会的な取り組み 採用情報 会社沿革",
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "Fuji Up（フジアップ）｜OEM・小ロット製造を工場と直接、取引保証つ... — Fuji Up（フジアップ）は、OEM・ODMやカスタム製作を工場に直接相談できる取引プラットフォームです。小ロット相談、サンプル依頼、納期比較まで安心して進められます。",
+    "url": "https://fujiup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "カスタム製造・OEM工場を検索｜小ロット対応の製造先探し｜Fuji Up（... — Fuji Up（フジアップ）でカスタム製造・OEM・小ロット生産に対応する工場やサプライヤーを検索。参考単価・MOQ・納期目安を比較し、取引保証つきで製造相手に直接相談できます。",
+    "url": "https://fujiup.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 会社情報 | 株式会社フジ 会社案内サイト — 会社概要 社名 株式会社フジ 設立 1967年（昭和42年）9月12日 本社所在地 〒732-0814 広島県広島市南区段原南一丁目3番 52 号 本店所在地 〒790-8567 愛媛県松山市宮西一丁目2番1号 代表者 代表取締役社長 山口 普 資本金 220億円 事業内容",
+    "url": "https://www.the-fuji.com/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・事業内容｜企業情報｜株式会社フジタ — 事業内容 建設工事の請負、企画、設計、監理およびコンサルティング業務 宇宙開発、海洋開発、地域開発、都市開発、資源開発および環境整備などに関する調査、企画、設計、監理およびコンサルティング業務 不動産の売買、交換、賃貸、管理およびこれらの代理もしくは仲介に関す る業務 ...",
+    "url": "https://www.fujita.co.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・ご意見 | フジのホームページ 地元に、新しいつながり... — お問い合わせフォーム ※メールは、9：00～18：00にお客さま相談窓口にて拝見をさせていただいております。 内容によっては回答に時間がかかる場合や、お返事を差し上げられない場合がございます。 あらかじめご了承くださいますようお願い申し上げます。",
+    "url": "https://www.the-fuji.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・ご意見 | フジのホームページ 地元に、新しいつながり... — メールにて お問い合わせフォーム ※メールは、9：00～18：00にお客さま相談窓口にて拝見をさせていただいております。 内容によっては回答に時間がかかる場合や、お返事を差し上げられない場合がございます。 あらかじめご了承くださいますようお願い申し上げます。",
+    "url": "https://www.the-fuji.com/support/fuji/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - フジテレビコンテンツストア — お問い合わせ 当サイトの使用上のトラブル、コンテンツに対するリクエスト、その他サイトに関するご意見・ご感想はこちらからどうぞ。 【ユーザーサポート営業時間のお知らせ】 サポート営業時間は平日の10:00～18:00となっております。",
+    "url": "https://v.sp2.fujitv.co.jp/otoi.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "ご意見・お問い合わせ - フジテレビ — 毎月、クレジットカードにフジテレビジョン (FUJI TELEVISION)から請求があるのですが、どこから解約すればよいですか？ 毎月1日に固定の金額が請求されている場合、フジテレビIDで「FODプレミアム」を契約中の可能性があります。",
+    "url": "https://www.fujitv.co.jp/safe/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "フジ競馬｜note フォロー メンバーシップ メンバーシップ フジ競馬AI 予測配信 45記事14掲示板が読み放題 1000時間かけて開発した競馬AIの予測を、毎週末まるごとお届けするメンバーシップです。",
+    "url": "https://note.com/fujikeibaai",
+    "pass": 3
+   },
+   {
+    "quote": "【フジロック2026】藤井風×XGの伝説を再び！9月完全版放送ガイド＆最... Sep 11, 2026 · 藤井風×XG、フジロックの余韻をもう一度。9月の全15時間放送とピアノリサイタル／ロッキン特番まとめ ※本記事の公演・放送・配信情報は、2026年9月11日時点で公式サイトを確認して作成しています。番組内容、出演者、配信・販売状況は変更される場合があります。必ず申込み・視聴前に公式 ...",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "フジテレビってその後どうなったの？――経営刷新、不動産再編、SBIとの... Oct 7, 2026 · フジHDは、フジテレビを中心とするメディア事業に加え、サンケイビルなどによる都市開発・観光事業を持っています。 この事業は、オフィス、住宅、ホテル、リゾートなどを展開し、2025年3月期の営業利益は約244億円でした。",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "人生初のフジロックはXGを目の前で観れて最高だった一方で、やっぱり... Jul 26, 2026 · 今回の人生初のフジロック参戦は、モッシュも含めて本当に楽しい1日でしたし、新生XGの歴史的なステージを神席で体感できて本当に幸せでした。 フジロック参加の心構えや撮影についてアドバイスいただいた皆さんも本当にありがとうございました。",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【メンバー限定】2026年11月 モデル v4 の実測まとめ（11月14日〜30日）",
+    "url": "https://note.com/fujikeibaai",
+    "pass": 3
+   },
+   {
+    "quote": "11月29日 中央競馬AI 全レース予測【ジャパンカップ】",
+    "url": "https://note.com/fujikeibaai",
+    "pass": 3
+   },
+   {
+    "quote": "11月28日 中央競馬AI 全レース予測【京都2歳S】",
+    "url": "https://note.com/fujikeibaai",
+    "pass": 3
+   },
+   {
+    "quote": "11月23日 中央競馬AI 全レース予測【東京スポーツ杯2歳S】",
+    "url": "https://note.com/fujikeibaai",
+    "pass": 3
+   },
+   {
+    "quote": "11月22日 中央競馬AI 全レース予測【マイルチャンピオンシップ】",
+    "url": "https://note.com/fujikeibaai",
+    "pass": 3
+   },
+   {
+    "quote": "【フジロック2026】藤井風×XGの伝説を再び！9月完全版放送ガイド＆最新ライブ・配信情報まとめ｜Charsound",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "【フジロック2026】藤井風×XGの伝説を再び！9月完全版放送ガイド＆最新ライブ・配信情報まとめ",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "藤井風×XG、フジロックの余韻をもう一度。9月の全15時間放送とピアノリサイタル／ロッキン特番まとめ",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事の公演・放送・配信情報は、2026年9月11日時点で公式サイトを確認して作成しています。番組内容、出演者、配信・販売状況は変更される場合があります。必ず申込み・視聴前に公式サイトをご確認ください。",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事にはアフィリエイト広告を含む場合があります。商品価格・在庫・対応機器は、購入前にリンク先の公式情報をご確認ください。",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "2026年のFUJI ROCK FESTIVAL '26は、音楽ファンにとって忘れがたい夏になりました。",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "7月25日（土）、藤井風はGREEN STAGE、XGはWHITE STAGEに出演。同じ時間帯に進行した2組のステージは、会場にいた人にも、配信で追いかけた人にも強い印象を残したはずです。",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "そして、あの夏の熱気をもう一度楽しめる機会が近づいています。フジテレビNEXTでは、フジロックのメイン4ステージの模様を9月19日から21日まで、各日5時間・合計15時間にわたって放送予定です。藤井風とXGが出演したDAY2は、9月20日（日）19時からの放送です。",
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "pass": 3
+   },
+   {
+    "quote": "フジテレビってその後どうなったの？――経営刷新、不動産再編、SBIとの提携協議は結局どうなったのか｜ALPHA INSIGHT LAB",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "フジテレビってその後どうなったの？――経営刷新、不動産再編、SBIとの提携協議は結局どうなったのか",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "※2026年10月5日時点の公表資料・報道に基づきます。",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "みなさんは、昨年、何かと世間を騒がせたフジテレビをめぐる一連の問題が、その後どうなったかご存じでしょうか。ふいに思い出したので、今回は調べて記事にしてみました。",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "調べてみたら、経営陣の刷新、物言う株主との攻防、約2,350億円の自社株買い、不動産事業の再編、そしてSBIグループとの提携協議――。実は、騒動が落ち着いた後も、フジテレビの親会社では大きな動きが続いていました。",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、旧村上ファンド系は保有株の大半を売却し、数百億円規模の利益を確保した可能性があります。",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、2025年の問題発覚から現在まで、フジテレビと親会社のフジ・メディア・ホールディングスに何が起きたのかを、時系列で整理します。",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "現在のフジHDを理解するには、「信頼回復」「資本政策」「新たな収益源の構築」を分けて見る必要があります。",
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "pass": 3
+   },
+   {
+    "quote": "人生初のフジロックはXGを目の前で観れて最高だった一方で、やっぱりフジロックは私には少し敷居が高かった件｜徳力基彦｜エンタメビジネスウォッチャー",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   },
+   {
+    "quote": "人生初のフジロックはXGを目の前で観れて最高だった一方で、やっぱりフジロックは私には少し敷居が高かった件",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   },
+   {
+    "quote": "はい、参加させて頂きました、人生初のフジロック。",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   },
+   {
+    "quote": "3年前の私なら、フジロック行かないの？と言われたら「多分一生行かないと思います」と答えるだろうぐらい縁のないイベントだったんですが。",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   },
+   {
+    "quote": "藤井風さんとXGの出演が決まってから、とりあえず勢いで土曜日のチケットだけ買ってみて、帰りのバスとかも手配はしたものの、本当に行くのかどうか、正直当日の直前まで悩んでました（汗）",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   },
+   {
+    "quote": "なにしろ土曜日の苗場の朝は当日凄い雨でして。",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   },
+   {
+    "quote": "私のタイムラインにもたくさんの友人の雨動画が上がってきたんですよね。",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   },
+   {
+    "quote": "これは流石に私には無理かな、と雨雲レーダーとにらめっこしながら家で2時間ぐらい悩んでたんですが。",
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "フジテレビ (@fujitv) / X ／ ️フジテレビ '26冬 ️ 📺特番1⃣0⃣レンチャン キャンペーン \\ 11/30 (月)～12/13 (日)に 選りすぐりの大型特番を10個ご用意‼️ ちょっぴり早いクリスマスプレゼント🎁 QUOカードPay1万円分を抽選で100名様に 応募方法 @fujitv をフォロー この投稿をリポスト ...",
+    "url": "https://x.com/fujitv",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】FOD (動画も雑誌も見放題) (@fujitvplus) / X ⛄ #フジドラWINTER ⛄ #FOD で開催中！ ￣￣￣￣￣￣￣￣￣￣￣￣ ドラマ『#新東京水上警察』 第4話を期間限定 #無料 配信！ 🆓 ⚓連ドラ初の「水上警察」を描く ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 🌊マリン×クライムエンターテインメント！",
+    "url": "https://x.com/fujitvplus",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】フジテレビコンテンツストア (@FujiTV_contents) / X 4 4 636 【公式】フジテレビコンテンツストア @FujiTV_contents Nov 18 歴史と伝統のある高島易断の7代目会長 #高島龍照 先生の #干支占い 🔮 🐍 詳細はこちら 🐴 bit.ly/3Eqhehw 結婚運・貯金運・健康運アップの秘訣を お届けします ️ #最強運 #占い",
+    "url": "https://x.com/FujiTV_contents",
+    "pass": 3
+   },
+   {
+    "quote": "フジ (@fuji_saiore) / X →フジ考案！ オリジナルアナログゲーム発表会！ 【17周年記念】 youtu.be/CuiTns_BGlo なんだかんだ構想期間が長かった企画！ ガチで商品化を目指してるから是非とも見てほしい！ みんなの意見を求む！ 17年活動してきた到達点の一つだ！ 更に新グッズ情報 ...",
+    "url": "https://x.com/fuji_saiore",
+    "pass": 3
+   },
+   {
+    "quote": "フジテレビ報道局 (@videopost_jp) / X フジテレビ報道局です。 この度は、国道142号の通行止めに関するご投稿を拝見し、お話をお聞きしたく、ご連絡いたしました。 もし可能でしたら、当アカウントをフォローいただき、DMでお話を伺えませんでしょうか? ご検討よろしくお願い申し上げます。",
+    "url": "https://x.com/videopost_jp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Fuji Television | Minato-ku Tokyo - Facebookフジテレビ | Minato-ku Tokyo - FacebookFacebook - log in or sign upFujifilm Advanced Users Group - FacebookFUJI フジ - FacebookBSフジ - Facebook株式会社 フジコーポレーション - Facebook Nov 19, 2026 · Fuji TV’s major motorsports project is set to launch in spring 2027, and the title of the upcoming drama series for this has been announced with internationally acclaimed actor Ma",
+    "url": "https://www.facebook.com/fujitelevision.eng/",
+    "pass": 3
+   },
+   {
+    "quote": "フジテレビ | Minato-ku Tokyo - FacebookFacebook - log in or sign upFujifilm Advanced Users Group - FacebookFUJI フジ - FacebookBSフジ - Facebook株式会社 フジコーポレーション - Facebook Mar 29, 2024 · フジテレビ, Minato. 240,880 followers · 123 talking about this. フジテレビ公式ホームページ Connect with friends and the world around you on Facebook. THIS GROUP IS DEDICATED TO FUJIFILM ADVANCED USERS FROM AROUND THE WORLD. THE ONLY FUJI GRO",
+    "url": "https://www.facebook.com/fujitelevision/",
+    "pass": 3
+   },
+   {
+    "quote": "FUJI フジ - FacebookBSフジ - Facebook株式会社 フジコーポレーション - Facebook Sep 18, 2026 · FUJI フジ. 1,310 followers · 2 talking about this · 12 were here. フジ公式Facebookページです。 こだわりの商品やキャンペーン・イベント情報、おすすめレシピなど、最新の「フジ」をお届けします♪ Jun 2, 2026 · BSフジ. 32,804 followers · 4 talking about this. BSフジFacebookページ Nov 21, 2026 · 株式会社 フジコーポレーション. 4,326 followers · 10 talking about this · 10 were here. タイヤ、ホイールの専門店。 全国48の店舗と通販サイトでぜ",
+    "url": "https://www.facebook.com/fujicompanies/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fuji-mold.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/equipments.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/equipments/3d_metal_printer.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/.tab3",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a35",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/case/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/kanagata/a32",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/recruit/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/kakougijyutu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/kikaisetubi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/kakougijyutu/a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/kikaisetubi/a18",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/media/kikaisetubi/a4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/catalog/company_dl.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fuji-mold.co.jp/dcms_media/image/products13.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujiup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujiup.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.the-fuji.com/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujita.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.the-fuji.com/support/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.the-fuji.com/support/fuji/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://v.sp2.fujitv.co.jp/otoi.cgi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fujikeibaai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/charsound/n/naf038b7e9e08",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/fujitv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fujitvplus",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FujiTV_contents",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fuji_saiore",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujitelevision.eng/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujitelevision/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujicompanies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/videopost_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fujitv",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フジ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ftcj.co.jp/products/film-prototype/",
+    "https://fujiup.com/",
+    "https://fujiup.com/products",
+    "https://www.few.co.jp/small-lot/",
+    "https://fukuda-kk.com/service/",
+    "https://www.ftcj.co.jp/products/processing_prototype_service/",
+    "https://www.navida.ne.jp/snavi/100881_1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジ 会社概要 事業内容",
+   "results": [
+    "https://www.the-fuji.com/company/about/",
+    "https://www.fuji.co.jp/company/outline.html",
+    "https://www.fujita.co.jp/company/about/",
+    "https://www.fujielectric.co.jp/about/company/index.html",
+    "https://fuji-i.com/company/profile/",
+    "https://global.fujitsu/ja-jp/about/corporate",
+    "https://www.the-fuji.com/company/about/profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジ お問い合わせ メール",
+   "results": [
+    "https://www.the-fuji.com/support/",
+    "https://www.the-fuji.com/support/fuji/",
+    "https://v.sp2.fujitv.co.jp/otoi.cgi",
+    "https://www.fuji.co.jp/contact/",
+    "https://www.fujitv.co.jp/safe/contact/",
+    "https://www.fujitv.co.jp/userguide/contact.html",
+    "https://www.fuji-mt.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フジ",
+   "results": [
+    "https://note.com/fujikeibaai",
+    "https://note.com/charsound/n/naf038b7e9e08",
+    "https://note.com/light_daphne199/n/n74536f8f3d07",
+    "https://note.com/tokuriki/n/n7713ad2b7fab",
+    "https://note.com/shapemoon/n/n0e43492c34c7",
+    "https://note.com/kazobara/n/n38a5b79e53fe",
+    "https://note.com/tekeshun/n/n2256d848d7a8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フジ",
+   "results": [
+    "https://x.com/fujitv",
+    "https://x.com/fujitvplus",
+    "https://x.com/FujiTV_contents",
+    "https://x.com/fuji_saiore",
+    "https://x.com/fujitv_ondemand",
+    "https://x.com/STAR_FujiTV",
+    "https://x.com/fuji_docu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フジ",
+   "results": [
+    "https://jp.linkedin.com/company/fujicorporation",
+    "https://jp.linkedin.com/company/fujielectric-com",
+    "https://www.linkedin.com/company/fujifilmgroup",
+    "https://in.linkedin.com/company/fuji-silvertech1",
+    "https://sg.linkedin.com/company/fujismbe",
+    "https://www.linkedin.com/company/fuji-television",
+    "https://pk.linkedin.com/company/fujifilmpakistan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フジ",
+   "results": [
+    "https://www.facebook.com/fujitelevision.eng/",
+    "https://www.facebook.com/fujitelevision/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/fujicompanies/",
+    "https://www.facebook.com/bsfuji/",
+    "https://www.facebook.com/fujicorporation/",
+    "https://business.facebook.com/groups/fujifilmadvanced/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/fujita3",
+    "https://the-shashi.com/tse/8278/executives/",
+    "https://shokuhin.net/157515/2026/09/28/ryutu/kouri/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジ X 投稿",
+   "results": [
+    "https://x.com/videopost_jp",
+    "https://x.com/fujitv",
+    "https://search.yahoo.co.jp/realtime/search/フジテレビ/",
+    "https://www.videopost.jp/",
+    "https://president.jp/articles/-/116276",
+    "https://hochi.news/articles/20260707-OHT1T51402.html",
+    "https://shima-metal.com/fujisuma-radio-intai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像12件／外部22頁・検索9回）"
+ }
+}

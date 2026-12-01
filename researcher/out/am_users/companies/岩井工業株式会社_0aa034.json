@@ -1,0 +1,828 @@
+{
+ "name": "岩井工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:56:02.680449+00:00",
+ "official_url": "http://www.iwaikogyo.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "埼玉県春日部市南栄町11-20",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　小山幹雄",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "10名",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "精密金属部品製作（チタン、アルミ、ステンレス、鉄加工） 国内外有力メーカーの4輪、2輪 試作部品製作実績45年以上 金型設計 製作 冶具設計 製作 レーザー溶接、レーザーカット プレス 精密溶接　組み上げ 金属商品の開発・販売",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "三恵技研工業株式会社",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "自動車部品試作50年の歴史",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの原点は、0.01mmの精度が性能と安全を左右する、自動車の排気部品試作の世界です",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作で培った、",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〜試作部品製造（金型～ASSY＋表面加工）から中量産部品まで〜",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの試作品から量産まで、",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちのもう一つの原点は、一点ものの試作品づくりにあります",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "記念のメッセージを刻むパーソナルなサービスから、オーダーメイドのご相談まで",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "「試作屋」だからこそできる柔軟な対応力で、世界に一つだけの逸品を創り上げます",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "それは、自動車部品試作",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "1960年代、その卓越した技術が認められ、私たちは国内大手自動車メーカーとの試作品開発という新たな挑戦の舞台へ",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "国内外有力メーカーの4輪、2輪 試作部品製作実績45年以上",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作で培った、",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "③「お断りしない 試作屋のプライド」：柔軟な生産体制",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "半世紀にわたる「試作屋」としての矜持が、私たちの柔軟な生産体制を支えています",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "部品1個の試作から量産まで、",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で設計・製造した試作金型を用い、高精度なプレス加工を行います",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "岩井工業は1978年創業の（今年で創業46年）自動車部品の試作メーカーです",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "47特注サイズ",
+    "url": "https://www.iwaikougyousyo.com/pages/3/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品試作50年の歴史",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの原点は、0.01mmの精度が性能と安全を左右する、自動車の排気部品試作の世界です",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作で培った、",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〜試作部品製造（金型～ASSY＋表面加工）から中量産部品まで〜",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能な自動車に宿る技術が、",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能な自動車に宿る技術と情熱が、あなたの日常を特別なものへと変えていきます",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業で培った揺るぎない技術基盤への誇りと、素材そのものを知り尽くした者だけが到達できる領域があるという自信です",
+    "url": "https://iwaikogyo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能な自動車に宿る技術が、",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能な自動車に宿る技術と情熱が、あなたの日常を特別なものへと変えていきます",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "それは、自動車部品試作",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "1960年代、その卓越した技術が認められ、私たちは国内大手自動車メーカーとの試作品開発という新たな挑戦の舞台へ",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "1980年代には、誰もが不可能だと言った米国向け自動車のマフラーを0.2mmの精度で完成させ、その技術力を証明",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "2000年代以降も、創業者の「耳と手」を最新の設備と独自の治具開発で増幅させ、その哲学を組織の力へと昇華させてきました",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業の最前線で培った精密加工技術と飽くなき探求心で、",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作で培った、",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品に求められるのは、ミクロン単位の精度です",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "各種パイプの複雑な曲げ加工に対応、曲げ金型多数保有",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "高度な技術を擁する溶接職人によるMIG/TIG溶接からロボット溶接まで、多種多様な組立・溶接サービスを提供",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる金属素材の切削加工や金型製作をスピーディかつ高精度で実現",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で設計・製造した試作金型を用い、高精度なプレス加工を行います",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作、溶接治具、板金加工、レーザー加工、溶接、3次元測定など",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、金型製作、溶接治具、板金加工、レーザー加工、溶接、3次元測定など",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "150×550×1200の鉄やアルミニウム、チタンなど対応可能！金型加工をご紹介",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社で行っている「金型」についてご紹介いたします",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製作から板金・レーザー加工、溶接（高質溶接・精密溶接・薄物溶接）、3次元測定など自社一貫生産体制！",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "岩井工業株式会社では、金型製作、溶接治具、板金加工、レーザー加工、溶接、3次元測定を",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "一般鋼はｔ～１２mmまで切断可能、ピアスなどの金型、ケガキは一切不要です",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製作、溶接治具、板金加工、レーザー加工、溶接、3次元測定など自社一貫生産により、高品質、短納期が可能",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "岩井工業は1978年創業の（今年で創業46年）自動車部品の試作メーカーです",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "国内外の有力自動車メーカの厳しい品質基準を満たしてきた、高い技術力を有する精密板金加工の会社です",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "私たちの製品は、三つの要素の完璧な融合から生まれます",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "そして最後に、製品に魂を吹き込む、職人による情熱的な「手仕事」",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの製品は、大量生産・大量消費の思想とは対極にあります",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "過酷な環境で性能を証明された素材と技術から生み出される製品は、",
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "pass": 1
+   },
+   {
+    "quote": "その融合から生まれるのは、工業製品の域を超えた、魂の宿るクラフトです",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "その両方を、私たちの製品は内包しています",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "寸法安定性に優れ、高強度で美しい製品を創り出します",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や形状に応じてツールの回転数や圧力など、最適な接合条件を導き出す専門知識こそが、製品に求められる絶対的な信頼性を生み出します",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "技術者は単なる測定オペレーターではなく、製品の機能を保証するための品質保証のプロフェッショナルです",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(10)",
+    "url": "https://mono.ipros.com/company/detail/2112838/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "岩井工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(10)",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "通販サイト詐欺にご注意ください こちらは電化製品や化粧品衣料品などは扱っておりません 怪しい業者には振込する前に消費者生活センターもしくは警察にご相談ください",
+    "url": "https://www.iwaikougyousyo.com/pages/3/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "精密金属部品製作（チタン、アルミ、ステンレス、鉄加工）",
+    "url": "https://iwaikogyo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "加工可能素材は軟鋼材からハイテン材、アルミ、チタンまで多様なニーズに答える体制が出来ている",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレスはもとより、アルミ、チタン、マグネシウムなどの難材の溶接は、熱との戦いです",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "技術者は、材質ごとの特性を熟知し、溶接ビードの色を読み取ることで接合部の健全性を判断します",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や形状に応じてツールの回転数や圧力など、最適な接合条件を導き出す専門知識こそが、製品に求められる絶対的な信頼性を生み出します",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "150×550×1200の鉄やアルミニウム、チタンなど対応可能！金型加工をご紹介",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄、ステンレス、アルミニウム、チタンと対応しており、",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■チタン：150×550×1200mm",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "MIG溶接機、TIG溶接機を複数台所有！鉄やステンレス、チタンの溶接実績有り",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、チタンはt2.5程度まで対応することが可能です",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■チタン：2.5程度まで",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄やステンレス、アルミニウム、チタンのプレスが可能！使用設備もご紹介",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄やステンレス、アルミニウムは5.0tまで対応し、チタンは2.5tまで対応",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■チタン：2.5tまで",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "対応している材質は鉄、ステンレス、アルミニウム、チタンです",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMシステム/リバースエンジニアリング",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA社製機械サーボプレス200t、110t、オークマ社製複合加工機など多数の設備をご用意",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "採用に関するお問い合わせについては、",
+    "url": "https://iwaikogyo.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 岩井工業 浜松市 外壁リフォーム 防水工事",
+    "url": "https://iwai-kougyou.com/company/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "16 お問い合わせ",
+    "url": "https://www.iwaikougyousyo.com/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "62 お問い合わせ（営業目的でのご使用はお控えください）",
+    "url": "https://www.iwaikougyousyo.com/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム お気軽にどうぞ（ただし営業目的はお断りします）",
+    "url": "https://www.iwaikougyousyo.com/pages/3/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "岩井工業株式会社 — 金属部品製造事業 自動車部品試作で培った、 半世紀の知見と信頼 〜試作部品製造（金型～ASSY＋表面加工）から中量産部品まで〜 図面の奥にある課題を読み解き、 長年の知見を活かした最適な加工法をご提案します。 小ロットの試作品から量産まで、 お客様のビジネスを技術で力強く ...",
+    "url": "https://iwaikogyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "岩井工業のカタログ一覧 | イプロスものづくり — 岩井工業のカタログ一覧です。無料でダウンロードできます。岩井工業は、解決できなかったお悩み、まずご相談ください！金型製作、溶接治具、板金加工、レーザー加工、溶接、3次元測定など一貫生産が可能。岩井工業は1978年創業の自動車部品の試作メーカーです。 国内外の有力自動車 ...",
+    "url": "https://mono.ipros.com/company/detail/2112838/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "岩井工業の製品・サービス一覧｜イプロスものづくり — 岩井工業 の製品・サービス一覧です。 解決できなかったお悩み、まずご相談ください！金型製作、溶接治具、板金加工、レーザー加工、溶接、3次元測定など一貫生産が可能。 岩井工業は1978年創業の自動車部品の試作メーカーです。 国内外の有力自動車メーカの厳しい品質基準を満たしてきた ...",
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属部品製造事業 | 岩井工業株式会社 — Metal Processing 金属部品製造事業 自動車部品試作で培った、 半世紀の知見と信頼 Welding Human Bonds ①「半世紀にわたる製造現場の知恵」：素材への深い知見 高温、高圧、そして激しい振動。 二輪・四輪の排気システムが置かれる過酷な環境を熟知しているから ...",
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 岩井工業株式会社 — 電話番号 FAX メールアドレス お問い合わせ内容 資料添付 ... このサイトはreCAPTCHAによって保護されており、 Googleの プライバシーポリシー および 利用規約 が適用されます。",
+    "url": "https://iwaikogyo.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 岩井工業 浜松市 外壁リフォーム 防水工事 — [リノベーション] リノベーションについて | 施工までの流れ [実績紹介] 施工事例 [インフォメーション] お知らせ | 入居者様の声 | よくあるご質問 [会社案内] ご挨拶 | 会社概要 | お問い合わせ COPYRIGHT (C) 静岡県浜松市 合同会社岩井工業 ALL RIGHTS RESERVED.",
+    "url": "https://iwai-kougyou.com/company/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームはこちらです。お気軽にどうぞ。カタログすぐに...お問い合わせ - 岩井機械工業株式会社お問い合わせ | 岩崎工業株式会社お問い合わせ | 株式会社いわい工業｜埼玉県吉川市、三郷市、越谷市、... — 問い合わせはこちらにどうぞ。電話やメールなどで問い合わせくださってもOK。カタログ希望の方もこちらへどうぞ。ひさし（庇）の総合メーカー岩井工業所がなるべく早くお返事いたします。 お問い合わせ内容 お問い合わせ種類 ※ 選択してください。 設備に関するお問い合わせ 乳製品製造 飲料製造 食品製造 医薬品製造 その他 テスト検討（ご依頼） 各種製品に関するお問い合わせ 既存設備 新規お問い合わせ 資料請求 カタログ その他資料 お問い合わせの内容 ※ 入力してください。 CONTACT お問い合わせ メールフォーム mailform お名前 (必須) フリガナ (必須) メー",
+    "url": "https://www.iwaikougyousyo.com/pages/3/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【お知らせ】子会社における工事の完工および受注について Mar 18, 2025 · 岡山県岡山市 （岩井工業所） 工期：2024年7月（仮契約にて着工済み）～2025年12月 受注先：中国地区の大手電力会社様 工事内容：鉄塔新設工事 今回の工事も「安全第一」の精神で進めてまいります。 引き続き、ETSグループをよろしくお願いいたします。",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "【お知らせ】子会社における工事の受注について Aug 4, 2025 · このたび、当社子会社である株式会社ETSホールディングスおよび株式会社岩井工業所が、それぞれ以下の工事を受注しましたのでお知らせいたします。 株式会社ETSホールディングス 受注工事 工事場所：青森県上北郡 工期：2025年6月～2027年3月",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【お知らせ】子会社における工事の完工および受注について｜株式会社ETSグループ",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "【お知らせ】子会社における工事の完工および受注について",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "が、以下の工事を完工および受注しましたのでお知らせいたします。",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "：2024年7月（仮契約にて着工済み）～2025年12月",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "今回の工事も「安全第一」の精神で進めてまいります。",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "引き続き、ETSグループをよろしくお願いいたします。",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "https://contents.xj-storage.jp/xcontents/AS08471/5e501d21/9e4a/4344/9083/4ff91e07a5a4/140120250314594193.pdf",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "今後とも変わらぬご支援を賜りますようお願い申し上げます。",
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "pass": 3
+   },
+   {
+    "quote": "【お知らせ】子会社における工事の受注について｜株式会社ETSグループ",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   },
+   {
+    "quote": "【お知らせ】子会社における工事の受注について",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   },
+   {
+    "quote": "このたび、当社子会社である株式会社ETSホールディングスおよび株式会社岩井工業所が、それぞれ以下の工事を受注しましたのでお知らせいたします。",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   },
+   {
+    "quote": "■ 株式会社ETSホールディングス 受注工事",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   },
+   {
+    "quote": "：風力発電施設における特別高圧変電所の建設工事 ほか",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   },
+   {
+    "quote": "いずれの工事におきましても、「安全第一」の精神のもと、確実かつ丁寧に業務を遂行してまいります。",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   },
+   {
+    "quote": "今後ともETSグループへの変わらぬご支援を賜りますよう、よろしくお願い申し上げます。",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   },
+   {
+    "quote": "https://contents.xj-storage.jp/xcontents/AS08471/9cc591aa/0bf2/4bed/8f2b/7eccf7dee9d5/140120250804528289.pdf",
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://iwaikogyo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaikogyo.com/about/metal-product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaikogyo.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaikogyo.com/about/metal-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaikogyo.com/product/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaikogyo.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://iwaikogyo.com/wp-content/themes/iwaikogyo/assets/images/metal-product/mv.jpg?v=1761633175",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwaikogyo.com/wp-content/themes/iwaikogyo/assets/images/metal-product/intro.jpg?v=1761633176",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwaikogyo.com/wp-content/themes/iwaikogyo/assets/images/metal-product/metal-processing.jpg?v=1761633176",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwaikogyo.com/wp-content/themes/iwaikogyo/assets/images/metal-processing/metal-product.jpg?v=1761633177",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://iwaikogyo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2112838/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2112838/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaikogyo.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwai-kougyou.com/company/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwaikougyousyo.com/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩井工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://iwaikogyo.com/",
+    "https://mono.ipros.com/company/detail/2112838/catalog/",
+    "https://mono.ipros.com/company/detail/2112838/category/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://iwaikogyo.com/about/metal-processing/",
+    "https://pr.mono.ipros.com/iwaikouki/product/detail/2001617007/",
+    "https://iwaiindustry.co.jp/prototype/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩井工業 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "岩井工業 お問い合わせ メール",
+   "results": [
+    "https://iwaikogyo.com/contact/",
+    "https://iwai-kougyou.com/company/contact/",
+    "https://www.iwaikougyousyo.com/pages/3/",
+    "https://www.iwai.co.jp/inquiry/form/",
+    "https://iwasaki-kogyo.com/mailto/",
+    "https://iwai-h.com/contact/",
+    "http://www.iwai.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 岩井工業",
+   "results": [
+    "https://note.com/000kei",
+    "https://note.com/gann0918",
+    "https://note.com/etshd_pr/n/n05258b2c7f08",
+    "https://note.com/etshd_pr/n/ne97404e6d9c0",
+    "https://note.com/musu_biba/n/neadc259c2215",
+    "https://note.com/masatokoga/n/n232db1573a52",
+    "https://note.com/charlie_244/n/na47ba49bef63"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 岩井工業",
+   "results": [
+    "https://x.com/OER2052F/status/2119576514455122235",
+    "https://x.com/nikkei_local/status/2119599863201685597",
+    "https://x.com/hitoshi_iwai_92/status/2069357633031868701",
+    "https://x.com/OER2052F/status/2119571759980818798",
+    "https://x.com/ManabuIwai",
+    "https://x.com/iwaipress",
+    "https://x.com/yujiro_iwai"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岩井工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 岩井工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "岩井工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/岩井良明",
+    "https://note.com/sanyo_industry/n/n81ae5e1ea5d6",
+    "https://jp.linkedin.com/in/一宏-岩井-b6128689",
+    "https://blog.sanyou-ind.co.jp/sanyo-matter/40960/",
+    "https://blog.sanyou-ind.co.jp/sanyo-matter/40975/",
+    "https://note.com/sanyo_industry/all",
+    "https://www.iwai.co.jp/recruit/special/company/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩井工業 X 投稿",
+   "results": [
+    "https://x.com/i/trending/2127285090510418042",
+    "https://search.yahoo.co.jp/realtime/search/岩井/",
+    "https://x.com/yiwiy9/status/2083518856753242471",
+    "https://news.livedoor.com/topics/detail/32943754/",
+    "https://topics.smt.docomo.ne.jp/topnews/entertainment/1000/c4b3d4dbd0177b8003ae034b6fec8183",
+    "https://ameblo.jp/mgmgdiet23/entry-12986158455.html",
+    "https://geinou-trend-ura-news.blog.jp/archives/40971758.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部8頁・検索9回）"
+ }
+}

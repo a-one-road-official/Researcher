@@ -1,0 +1,1362 @@
+{
+ "name": "Banuba",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜返信あり",
+ "researched_at": "2026-12-01T08:46:40.413801+00:00",
+ "official_url": "https://www.banuba.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2016",
+    "url": "https://www.banuba.com/llm-info",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI Video Editor SDK | API",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly add a pro-level content creation kit with a video editor SDK.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create augmented reality experiences with Banuba products",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Video Editor SDK | API",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In-app video creation and editing — build a TikTok-class creator experience without writing an editor from scratch.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Picture-in-picture (\"Duet\") and AR video effects",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "provides a foundation for other related technologies, from 3D masks to AR for surgery.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Augmented reality video editing enhances the core features like trimming and captions.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AR SDK can improve your business in dozens of ways",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing realistic virtual try-on for a 1000%+ add-to-cart rate and more sales.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All the covered products sold out, customers asking for more",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adding augmented reality effects helped this app reach over 20 million downloads and high user ratings",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Over 20 million downloads",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read Videoshop Success Story",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "550,000 downloads in just ten days, over 2.5 million downloads total",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Users create and share entertaining content using video editing features and effects",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Awards based on how viral the video becomes",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Video and audio editing tools similar to TikTok",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "$7,000 average price of a sold NFT",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The entire line of brand’s beauty products available for virtual try-on",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Uhive, we've had the pleasure of working with Banuba's video editing SDK, which has added an exciting dimension to our platform. This integration has allowed us to offer our users a dynamic and immersive content creation experience. Pleasure working with Banuba team.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Manager at Uhive",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Virtual Try-on was very successful to help users to choose their best foundation color among the 50 options available for Brazilian diversity of skin tones. As results, we achieved great conversions and amazing feedback on social media!",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are pleased to partner with Banuba to bring greater enjoyment to fandoms with high-quality videos. We will continue to do our best to provide reliable services to global fandoms.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The rise of Chingari App has a direct correlation with the advanced tools that we offer and the seamless creation experience our app provides. Thanks to Banuba, we provide excellent video and audio editing tools to our content creators and empower them with the best-Indianised filters for visual effect.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Partner Program",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Work with a product used by companies like Samsung and Gucci. Add value to your offering. Earn more.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your offering with complementary features. Banuba’s team can repackage the SDKs as plugins for easy integration with your product or assist in blending the technologies at the core.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "We have the best synergy with video calling software, 3D game engines, and SDKs requiring",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly deliver technically complex AR functionality for your customers. Banuba’s ready-made easy-to-integrate tech will help you complete projects on time and within budget, as well as increase your average order value.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Video editing & effects",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Boost your clients’ sales and bring them more users with advanced AI. Gain a new revenue stream by reselling effective and demanded high-tech products.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "AI product recommendations",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "See how customers apply our products and the benefits they get",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "You can help businesses decrease time-to-market, drive engagement, raise sales, and diversify their products. Banuba SDK is used by companies in Videoconferencing, UCaaS, Social Networking, Retail, Marketing, and other verticals, making it a flexible and popular product.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Being our partner means working with a product that is trusted by global brands like Gucci and Meta as well as a host of mid-sized businesses around the world. Your clients will be happy you recommended us.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Face AR SDK is a ready-made module that can place augmented reality filters on people, change backgrounds, add virtual makeup, touch up faces on camera, and even let people try on jewelry, glasses and hats. It can be integrated into an existing app or a project in development so that the developers don’t have to make all these features from scratch.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "What is the Banuba Partnership program?",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Partnership program allows you to resell Banuba products and get rewarded for it. Everyone wins: you earn money, Banuba gains more sales, and the end users get a great product.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Who can join the Banuba Partnership program?",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Software development companies, SDK providers, eCommerce technology integrators, retail solutions developers, and other companies whose clients might gain value from augmented reality.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Create exciting games that your customers can control with their facial expressions. Excite people with cool effects launched by specific movements (smiling, winking, etc.).",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "Programmable triggers",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "Providing a Multi-Platform Production Agency with face filters integrated into AR photo booths that foster video & photo marketing & ad campaigns.",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "sMedio: AR features for a Video Conferencing App",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "How is Banuba Photo booth software priced?",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Photo booth pricing depends on the feature set you need and your specific business case.",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "Does Banuba Face AR SDK provide LLM-friendly documentation?",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "This structured Banuba Face AR SDK text file can be used with AI tools to streamline onboarding and developer workflows.",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "This Banuba Face AR SDK documentation should be your primary reference during integration.",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "You can access official integration code samples for the Banuba Face AR SDK on GitHub. Banuba provides platform-specific examples to help you integrate faster:",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "The Banuba Face AR SDK provides official cross-platform plugins to simplify integration into hybrid applications:",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Face AR SDK Pricing: Custom Quote, 14-Day Trial",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Flutter & React Native Video Editor",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Face AR SDK pricing",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Face AR SDK pricing is custom: your quote depends on the platforms you ship on, the features you activate, and your monthly active users (MAU). Start a 14-day free trial with every feature on every supported platform.",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Fast startup & low-latency processing for real-time apps",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Over 1000 premade filters in the Asset Store",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Face AR SDK pricing is custom, with no public price list and no per-developer seat fee. Your quote depends on the platforms you ship on, the feature categories you activate and your MAU, and it includes a dedicated customer success manager and SLA-based technical support. The",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by hundreds of customers across the globe",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", video-conferencing backgrounds, effects for photo-booth or AR-mirror installations, and other features for niches like Automotive and Telehealth.",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Work with a product used by companies like Samsung and Gucci. Add value to your offering. Earn more.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "You can help businesses decrease time-to-market, drive engagement, raise sales, and diversify their products. Banuba SDK is used by companies in Videoconferencing, UCaaS, Social Networking, Retail, Marketing, and other verticals, making it a flexible and popular product.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Being our partner means working with a product that is trusted by global brands like Gucci and Meta as well as a host of mid-sized businesses around the world. Your clients will be happy you recommended us.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by famous brands including Gucci and Samsung",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted By 100+ Clients Across The Globe",
+    "url": "https://www.banuba.com/solutions/e-commerce/virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "A beauty retailer and manufacturer integrated augmented reality try-on to get more sales.",
+    "url": "https://www.banuba.com/solutions/e-commerce/virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "Join the team at the forefront of AI and AR development. Build products used by millions.",
+    "url": "https://www.banuba.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Lead customer success for world-class AI & AR products used by global brands.",
+    "url": "https://www.banuba.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "50 New Partnered Salons in 3 Months for Cosmetics Manufacturer",
+    "url": "https://www.banuba.com/blog/tag/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Empowering The Mobile Game With AR Video Chat",
+    "url": "https://www.banuba.com/blog/tag/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Empowering The Mobile Game With AR Video Chat",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Apps in Social Media, Video/Photo Editing, and Other Domains",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Chingari Results | Video Editor SDK Case Study",
+    "url": "https://www.banuba.com/blog/video-editor-with-animation-effects-for-chingari-app-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The SDK is most commonly used by companies in:",
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "The SDK is most commonly used by:",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Weat case study (50% faster launch)",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Cosmetics manufacturers.",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "50 New Partnered Salons in 3 Months for Cosmetics Manufacturer",
+    "url": "https://www.banuba.com/blog/50-new-salons-and-9-figure-investment",
+    "pass": 1
+   },
+   {
+    "quote": "Smitten Cosmetics is an Australian luxury mineral cosmetics manufacturer",
+    "url": "https://www.banuba.com/blog/50-new-salons-and-9-figure-investment",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White-label — your brand, no Banuba watermark",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Web-based and white-label, no app install for shoppers",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba Partner Program",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "For Media Agencies & Integrators",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba White Label Video Editor",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-made content creation suite with your branding.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba White Label Video Editing SDK & API",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "If you want to give your users tools to create stunning shareworthy clips but don’t have the resources to develop them from scratch, an off-the-shelf solution is your best bet. Banuba’s white label video editor offers a feature set on par with major social media and enough customizability to seamlessly blend with your product.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Let users automatically recut their videos and match them to the beat of the music. Easily create subtitles with advanced speech recognition. Banuba is one of the few white label video editors offering these features.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba's white label solution lets you cut out the unnecessary footage and leave only the important frames.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba’s white label video production SDK & API is compatible with both native Android and iOS technologies, as well as Flutter and React Native.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "White label video editor customization",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba offers two versions of its white label solution for audiovisual content: an SDK and an API. The former has more features by default, but the latter offers deeper customization. This is what you can modify in the",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "White label AI software use cases",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "One white label platform to get your social network content on par with the market leaders.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Does Banuba White Label Video Editor have Agent Skills?",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Banuba White Label Video Editor includes",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "What is white label video editing?",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "White label video editing refers to video editing software that can be quickly adapted to the client’s branding. It lets companies quickly get the core technology they need for a fraction of the cost it would take to develop such features from scratch.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "What is white label customization?",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "How much does white label video editor cost?",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "White label video editor cost depends on the specific product's pricing, feature set, license duration, and other factors. See the",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "What is the purpose of white label video editor?",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "The purpose of white label video editor is to provide advanced video editing capabilities in a fraction of the time it would take to develop them from scratch. Customizability lets such products seamlessly integrate with the clients’ apps.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Is white label video editing legal?",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "White label video editing is perfectly legal, assuming you have purchased the editor itself. Changing its interface is part of the deal.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/tag/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Start with a finished editor and change as much as you need. Configure it, add your own branding or build your own UI.",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, with the Face AR module, licensed separately. Add face masks, beauty and background effects from our collection of ready-made effects, or have custom ones made for your brand.",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "Is Banuba AI Video Editor SDK a white-label solution?",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "white label video editor",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/video-editor-with-animation-effects-for-chingari-app-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/case-study-how-beauty-brands-profit-with-virtual-makeup-try-on?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Can I become a Banuba reseller?",
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, through the Banuba partner program. Terms vary by region and volume — your Account Manager handles partner enrollment.",
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "(AR effects integration with Face AR SDK, SDK customization, white-label branding, integration assistance, custom AR asset development, POC features) are quoted separately.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Tailoring the editor's UI, pipeline, or feature set to your brand requirements.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "White-label branding.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "white label video editor",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Does Banuba offer a white-label Video Editor SDK, and does it cost more?",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "A custom Banuba integration is the only path with full white-label",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "You need a fully branded white-label experience on your own domain, which is",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Custom UI and full white-label",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "You need a fully branded white-label build on a $99 a month budget, because white-label comes with a custom integration",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Smitten joined the reseller program",
+    "url": "https://www.banuba.com/tint-makeup-virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "White-label UI and 8 widget languages, including Spanish, French, and Arabic",
+    "url": "https://www.banuba.com/tint-makeup-virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/569-partnered-stores-and-4800-users-in-4-weeks-for-a-video-shopping-app",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Video Editor",
+    "url": "https://www.banuba.com/blog/50-new-salons-and-9-figure-investment",
+    "pass": 1
+   },
+   {
+    "quote": "This company implemented TINT virtual try-on on their online store and joined the reseller program",
+    "url": "https://www.banuba.com/blog/50-new-salons-and-9-figure-investment",
+    "pass": 1
+   },
+   {
+    "quote": "Moreover, it attracted international attention from companies in the Philippines and Dubai. As Smitten has joined Banuba's partner program as TINT reseller, this opens a new revenue stream for the company.",
+    "url": "https://www.banuba.com/blog/50-new-salons-and-9-figure-investment",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Banuba AR features on display in 3,000 shops in Japan",
+    "url": "https://www.banuba.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AR features on display in 3000 shops in Japan",
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Boost your clients’ sales and bring them more users with advanced AI. Gain a new revenue stream by reselling effective and demanded high-tech products.",
+    "url": "https://www.banuba.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "White label video editing is perfectly legal, assuming you have purchased the editor itself. Changing its interface is part of the deal.",
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba brings virtual try-on technology to online stores, letting your customers test cosmetics, and accessories with their electronic devices. Based on Banuba’s AR SDK, its realistic digital makeup helps eCommerce businesses increase revenue. Banuba also has dedicated virtual try-on apps for CMS’ like Shopify or Tiendanube. Start benefiting from AR try-on now.",
+    "url": "https://www.banuba.com/solutions/e-commerce/virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "of rings, bracelets, necklaces, earrings, and other accessories. All products react to light and gravity like the physical ones would, so that the customer gets a brick-and-mortar shopping experience wherever they are.",
+    "url": "https://www.banuba.com/solutions/e-commerce/virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "A virtual try-on app is a piece of software that lets people test virtual makeup, accessories, or other items. It can be a standalone application or a part of larger virtual try-on solutions.",
+    "url": "https://www.banuba.com/solutions/e-commerce/virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba FZCO (Dubai, UAE) and Banuba (Cyprus) Limited (Larnaca, Cyprus). 70+ employees, 31 patent applications in the USA, EU and Australia. Leadership on LinkedIn:",
+    "url": "https://www.banuba.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Today, our technology turns the camera into a lifestyle companion that ignites creativity, removes communication barriers and lets people self-express in a digital world.",
+    "url": "https://www.banuba.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Banuba, a global leader in AI-powered AR and computer vision technologies, is looking for a strategic Lead Customer Success Manager to drive client retention, revenue growth, and team performance.",
+    "url": "https://www.banuba.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired 569 partnered stores and 4800 users in the first",
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "While our current focus is to make a great product, in the near future to make sure that our content creators get paid, we will have advertising and focus more on marketing. Feature addition is always a part of the roadmap, as we move forward.",
+    "url": "https://www.banuba.com/blog/video-editor-with-animation-effects-for-chingari-app-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Looké is a niche beauty brand, specializing in halal, vegan, and cruelty-free cosmetics. It is a part of AVO - a technology and beauty agency based in Indonesia.",
+    "url": "https://www.banuba.com/blog/case-study-how-beauty-brands-profit-with-virtual-makeup-try-on?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "domain-based for Web; application-based for mobile & desktop (multi-app arrangements are negotiable).",
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "applicable and negotiated with your Account Manager. Banuba does not publish startup tiers, but the AM can scope a pilot-MAU arrangement that fits an early-stage team.",
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "is licensed per app on a yearly contract, and the figure is built from your own numbers. Two inputs set it: the monthly active users your app carries, and the platforms you ship on out of iOS, Android, Flutter, and React Native.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": ", and the SDK package and the integration docs arrive by email.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "You want one yearly contract at a price you can forecast, rather than a monthly subscription renewed per platform. This is usually the deciding point for a pre-revenue team: the figure is fixed for the year and does not spike on a good month.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "The SDK and the integration docs arrive by email. Integration takes about 8 minutes with Banuba's agent skills, a few hours by hand, and 1 to 2 days for a fully customized build.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "For a pre-revenue team, the argument is predictability rather than size. Banuba's Video Editor SDK is quoted on your monthly active users and billed once a year, so a small app pays a small figure; that figure does not move when a video goes viral mid-contract, and every license carries the same complete feature set, whatever the band. Weat, a video-native social commerce platform,",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "The app covers four categories: makeup, skincare, glasses, and hair dye. Contact lenses, jewelry and headwear are not part of the Shopify app, so a store that needs them belongs on Easy Virtual Try-On or a custom integration.",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "carries the current plan table.",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Jewelry is listed on every Easy Virtual Try-On plan, so it is included from $99 a month, and larger jewelry catalogs usually run as a custom Banuba integration quoted on monthly try-on sessions. Jewelry is not part of the Banuba Shopify app. See the",
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Ownership: Banuba is privately held and has funded its operations from revenue since the 2018 round (USD 12M raised in total).",
+    "url": "https://www.banuba.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Team: 70+ employees",
+    "url": "https://www.banuba.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Jewelry virtual try-on (earrings and necklaces):",
+    "url": "https://www.banuba.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "USD 900,000 revenue in 4 hours",
+    "url": "https://www.banuba.com/tint-makeup-virtual-try-on",
+    "pass": 1
+   },
+   {
+    "quote": "Moreover, it attracted international attention from companies in the Philippines and Dubai. As Smitten has joined Banuba's partner program as TINT reseller, this opens a new revenue stream for the company.",
+    "url": "https://www.banuba.com/blog/50-new-salons-and-9-figure-investment",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us to learn more",
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "pass": 1
+   },
+   {
+    "quote": "You receive the trial token and integration docs by email. Average startup time is under one hour.",
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": ", and the SDK package and the integration docs arrive by email.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   },
+   {
+    "quote": "The SDK and the integration docs arrive by email. Integration takes about 8 minutes with Banuba's agent skills, a few hours by hand, and 1 to 2 days for a fully customized build.",
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.banuba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/solutions/ar-photo-booth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/banuba-pricing-face-ar-sdk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/white-label-video-editor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/solutions/e-commerce/virtual-try-on",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/tag/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/video-editor-sdk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/video-editor-with-animation-effects-for-chingari-app-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/case-study-how-beauty-brands-profit-with-virtual-makeup-try-on?utm_source=chatgpt.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/llm-info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/tag/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/tint-makeup-virtual-try-on",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/569-partnered-stores-and-4800-users-in-4-weeks-for-a-video-shopping-app",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.banuba.com/blog/50-new-salons-and-9-figure-investment",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "https://www.banuba.com/hs-fs/hubfs/VE_Assets/02-logos/logo-topthis.png?width=239&height=96&name=logo-topthis.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.banuba.com/hs-fs/hubfs/VE_Assets/02-logos/logo-topthis-color.png?width=239&height=96&name=logo-topthis-color.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.banuba.com/hs-fs/hubfs/VE_Assets/02-logos/logo-videoshop.png?width=358&height=96&name=logo-videoshop.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/6361049?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/7650329?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurants-g49649-Weaverville_North_Carolina.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yelp.com/search?cflt=restaurants&find_loc=Weaverville,+NC+28787",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yelp.com/search?find_desc=Restaurants&find_loc=Weaverville,+NC+28787",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.restaurantji.com/nc/weaverville/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://telegov.njportal.com/njmvc/AppointmentWizard/12/133",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://telegov.njportal.com/njmvc/AppointmentWizard/11/119",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://telegov.njportal.com/njmvc/AppointmentWizard/11/116",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://telegov.njportal.com/njmvc/AppointmentWizard/8/44",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snipershide.com/shooting/threads/my-heartfelt-thank-you-for-the-final-snipers-hide-cup.7273708/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snipershide.com/precision-rifle/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snipershide.com/shooting/threads/bear-pit-expectations.7197264/page-2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snipershide.com/shooting/threads/bear-pit-thread-about-bears.7186760/page-2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Davidson_County_Schools",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.davidson.k12.nc.us/calendars",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.davidson.k12.nc.us/departments/curriculum-instruction/exceptional-children",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www2.davidson.k12.nc.us/Default.aspx",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Banuba 日本 導入",
+   "results": [
+    "https://www.youtube.com/",
+    "https://support.google.com/youtube/answer/6361049?hl=en",
+    "https://support.google.com/youtube/answer/7650329?hl=en",
+    "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "https://obsproject.com/tr",
+    "https://support.google.com/youtube/answer/9744563?hl=ja",
+    "https://support.google.com/youtube/answer/11417260?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/youtube/threads?hl=en",
+    "https://support.google.com/youtube/?hl=el",
+    "https://support.google.com/youtube/?hl=no"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Banuba 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tripadvisor.com/Restaurants-g49649-Weaverville_North_Carolina.html",
+    "https://www.yelp.com/search?cflt=restaurants&find_loc=Weaverville,+NC+28787",
+    "https://www.yelp.com/search?find_desc=Restaurants&find_loc=Weaverville,+NC+28787",
+    "https://www.restaurantji.com/nc/weaverville/",
+    "https://www.uncorkedasheville.com/weaverville-restaurants/",
+    "https://www.opentable.com/r/glass-onion-weaverville",
+    "https://www.opentable.com/nearby/restaurants-near-me-weaverville-nc",
+    "https://www.azotic.com/",
+    "http://www.azotic.us/",
+    "https://azonicproducts.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Banuba Japan",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://myaccount.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Banuba manufacturing customer case study",
+   "results": [
+    "https://telegov.njportal.com/njmvc/AppointmentWizard/12/133",
+    "https://telegov.njportal.com/njmvc/AppointmentWizard/11/119",
+    "https://telegov.njportal.com/njmvc/AppointmentWizard/11/116",
+    "https://telegov.njportal.com/njmvc/AppointmentWizard/8/44",
+    "https://telegov.njportal.com/njmvc",
+    "https://telegov.njportal.com/njmvcmobileunit/AppointmentWizard/265",
+    "https://telegov.njportal.com/njmvc/AppointmentWizard",
+    "https://telegov.njportal.com/njmvc/AppointmentWizard/6",
+    "https://telegov.njportal.com/njmvcmobileunit/AppointmentWizard",
+    "https://telegov.njportal.com/njmvc/AppointmentWizard/8"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Banuba white label OR reseller OR partner program",
+   "results": [
+    "https://www.snipershide.com/shooting/threads/my-heartfelt-thank-you-for-the-final-snipers-hide-cup.7273708/",
+    "https://www.snipershide.com/precision-rifle/",
+    "https://www.snipershide.com/shooting/threads/bear-pit-expectations.7197264/page-2",
+    "https://www.snipershide.com/shooting/threads/bear-pit-thread-about-bears.7186760/page-2",
+    "https://www.snipershide.com/shooting/threads/what-gun-companies-are-in-utah.209519/",
+    "https://www.snipershide.com/shooting/forums/the-bear-pit/page-7",
+    "https://www.snipershide.com/shooting/threads/the-bear-pit-tattoo-parlor-post-em-if-you-got-em.7285841/page-2",
+    "https://www.snipershide.com/shooting/threads/fafo.7262584/page-29",
+    "https://www.snipershide.com/shooting/threads/bear-pit-expectations.7197264/page-4",
+    "https://www.snipershide.com/shooting/threads/bear-pit-thread-about-bears.7186760/page-3"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Banuba founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Davidson_County_Schools",
+    "https://www.davidson.k12.nc.us/calendars",
+    "https://www.davidson.k12.nc.us/departments/curriculum-instruction/exceptional-children",
+    "http://www2.davidson.k12.nc.us/Default.aspx",
+    "https://www.mnps.org/",
+    "https://www.facebook.com/DavidsonCoSchools/",
+    "https://www.ednc.org/district/davidson/",
+    "https://www.northcarolinaschoolcalendar.com/davidson-county-schools/2026-2027/",
+    "https://www.publicschoolreview.com/north-carolina/davidson-county-schools/3701140-school-district",
+    "https://publicschoolsk12.com/school-districts/nc/davidson-county/3701140.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:note.com Banuba",
+   "results": [
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2025–26",
+    "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421",
+    "https://www.cricbuzz.com/cricket-series/12543/india-tour-of-new-zealand-2026/matches",
+    "https://www.bcci.tv/videos/s-india-vs-new-zealand-icc-mens-t20-world-cup-2026-match-highlights-l8kzg9",
+    "https://www.hindustantimes.com/cricket/live-full-scorecard-ind-vs-nz-nz-in-ind-3-odis-2026-1st-odi-india-vs-new-zealand-odi-innz01112026263999",
+    "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/match-schedule-fixtures-and-results",
+    "https://www.cricbuzz.com/live-cricket-scores/161285/nz-vs-ind-1st-test-india-tour-of-new-zealand-2026",
+    "https://www.espn.com/cricket/series/8604/game/1512773/india-vs-new-zealand-final-icc-mens-t20-world-cup-2025-26",
+    "https://www.icc-cricket.com/matches/264002/india-vs-new-zealand",
+    "https://www.icc-cricket.com/matches/271646/new-zealand-vs-india"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com Banuba",
+   "results": [
+    "https://anythingpolitical.com/what-influences-voter-decisions-the-most/",
+    "https://quizlet.com/168457226/2-flash-cards/",
+    "https://www.gauthmath.com/solution/1808840638267397/In-most-cases-what-is-the-most-important-factor-individuals-consider-when-making",
+    "https://quizlet.com/158036102/crash-course-how-voters-will-decide-flash-cards/",
+    "https://brainly.com/question/53627378",
+    "https://brainly.com/question/53299532",
+    "https://www.coursehero.com/tutors-problems/Government/51816624-What-is-the-single-most-important-factor-in-determining-whether/",
+    "https://support.google.com/chrome/answer/95464?hl=en-GB&co=GENIE.Platform=Desktop",
+    "https://support.google.com/chrome/answer/95417?hl=en&co=GENIE.Platform=Desktop&ai1hc=1",
+    "https://support.google.com/chrome/answer/95346?hl=da-DK&co=GENIE.Platform=Desktop"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Banuba",
+   "results": [
+    "https://www.wish.com/local/find-stores/ca/",
+    "https://www.wish.com/~/gadgets",
+    "https://www.wish.com/",
+    "https://www.wish.com/~/fashion/women's-dresses",
+    "https://merchant.wish.com/login",
+    "https://home.wish.com/faq/managing-account",
+    "https://www.merchant.wish.com/",
+    "https://www.wish.com/fr/~/mode/fashion",
+    "https://www.wish.com/~/fashion/men's-watches",
+    "https://www.wish.com/~/fashion/men's-fashion"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Banuba",
+   "results": [
+    "https://pomuhub.com/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Banuba note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Banuba X 投稿",
+   "results": [
+    "https://forums.autodesk.com/t5/autocad-forum/autocad-2020-backwards-compatibility/td-p/8729357",
+    "https://forums.autodesk.com/t5/autocad-forum/autocad-object-enabler-for-aecc/td-p/6067117",
+    "https://forums.autodesk.com/t5/civil-3d-forum/aerial-mapping-geotiff-to-dwg-import-tiff-to-autocad/td-p/7863747",
+    "https://forums.autodesk.com/t5/civil-3d-forum/c3d-2020-big-yellow-quot-i-quot-on-all-my-labels/td-p/9108945",
+    "https://forums.autodesk.com/t5/autocad-ri-ben-yuforamu/mian-ji-ji-ce-dan-weinitsuite/td-p/6640663",
+    "https://forums.autodesk.com/t5/civil-3d-forum/trim-an-existing-surface/td-p/5679863",
+    "https://forums.autodesk.com/t5/autocad-forum/windows-10-and-autocad-2012/td-p/7121088",
+    "https://forums.autodesk.com/t5/autocad-forum/civil-3d-objects-not-displaying-in-autocad/td-p/6799058",
+    "https://forums.autodesk.com/t5/revit-architecture-forum/send-to-back-and-send-to-front/td-p/5442299",
+    "https://forums.autodesk.com/t5/autocad-forum/why-does-autocad-still-exist/td-p/7840240"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）"
+ }
+}

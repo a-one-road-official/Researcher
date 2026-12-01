@@ -1,0 +1,522 @@
+{
+ "name": "42Floors",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:37:30.150967+00:00",
+ "official_url": "http://42floors.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Property Management Market Size, Share & Covid-19 Impact Analysis, By Component (Software, Services), By Deployment (Cloud, On-Premises), By Application (Residential, Commercial), By End-User (Property Managers, Housing Associations, Real Estate Agents, and Others) and Regional Forecast, 2021-2028",
+    "url": "https://contech.jp/yardi/",
+    "pass": 3
+   },
+   {
+    "quote": "また、Yardi Breeze Premireという上位製品を選択すると、AIによるチャットボットの導入や経理やインボイスの発行自動化も可能です",
+    "url": "https://contech.jp/yardi/",
+    "pass": 3
+   },
+   {
+    "quote": "Yardi Breezeは1戸あたり月額1ドル、Yardi Breeze Premireは1戸あたり月額2ドル（いずれも最低契約価格は月100ドル）からとなっています",
+    "url": "https://contech.jp/yardi/",
+    "pass": 3
+   },
+   {
+    "quote": "シンプルで使いやすいプラットフォームを求める顧客に対してユーザーフレンドリーなUX/UIの製品を提供しており、最低価格は、基本製品のProperty Manager（プロパティ マネージャー）は月額250ドルです",
+    "url": "https://contech.jp/yardi/",
+    "pass": 3
+   },
+   {
+    "quote": "商業施設ベースで167戸未満のポートフォリオを検討する場合、Yardi Breezeが選択肢となり、1000戸以上のポートフォリオではYardi VoyagerとAppFolio Proを比較して前者が価格優位となります",
+    "url": "https://contech.jp/yardi/",
+    "pass": 3
+   },
+   {
+    "quote": "42Floors was founded in November of 2011 with the vision of making it easy to discover and create your dream office space. Based in San Francisco, the 42Floors team is made up of experienced entrepreneurs, engineers, and real estate professionals. All with a passion for making the commercial real estate search process easier for everyone.",
+    "url": "https://www.ycombinator.com/companies/42floors",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "2015年にNASDAQへの上場を果たしています",
+    "url": "https://contech.jp/yardi/",
+    "pass": 3
+   },
+   {
+    "quote": "*Acquired by Knotel in 2018",
+    "url": "https://www.ycombinator.com/companies/42floors",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "42Floors - LinkedIn — 42Floors - LinkedIn LinkedIn https://www.linkedin.com > 42floors",
+    "url": "https://www.linkedin.com/company/42floors",
+    "pass": 3
+   },
+   {
+    "quote": "Yardi Acquires 42Floors .com - Yardi Corporate Blog — Yardi Acquires 42Floors .com - Yardi Corporate Blog Yardi https://www.yardi.com > blog > yardi...",
+    "url": "https://www.yardi.com/blog/yardi-acquires-42floors-com/",
+    "pass": 3
+   },
+   {
+    "quote": "42Floors - Facebook — 42Floors - Facebook Facebook https://www.facebook.com > ... > Other > Brand > Website",
+    "url": "https://www.facebook.com/42floors/",
+    "pass": 3
+   },
+   {
+    "quote": "42Floors - Crunchbase Company Profile & Funding — 42Floors - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > 42floors",
+    "url": "https://www.crunchbase.com/organization/42floors",
+    "pass": 3
+   },
+   {
+    "quote": "42Floors : We make it easy to search for office space. — 42Floors : We make it easy to search for office space. Y Combinator https://www.ycombinator.com > 42fl...",
+    "url": "https://www.ycombinator.com/companies/42floors",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "42Floors - X 42Floors - X X https://x.com > 42floors",
+    "url": "https://x.com/42floors",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "42Floors - LinkedIn 42Floors - LinkedIn LinkedIn https://www.linkedin.com > 42floors",
+    "url": "https://www.linkedin.com/company/42floors",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "42Floors - Facebook 42Floors - Facebook Facebook https://www.facebook.com > ... > Other > Brand > Website",
+    "url": "https://www.facebook.com/42floors/",
+    "pass": 3
+   },
+   {
+    "quote": "Three weeks to go! Teams are getting ready to climb 42 floors ... Three weeks to go! Teams are getting ready to climb 42 floors ... Facebook https://www.facebook.com > reengageuk > posts > three-...",
+    "url": "https://www.facebook.com/reengageuk/posts/three-weeks-to-go-teams-are-getting-ready-to-climb-42-floors-at-tower-42-for-the/1542976691197268/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.commercialcafe.com",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://contech.jp/yardi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theblueground.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renewable-ei.org/pdfdownload/activities/REI_SOkada_BldgLCA_France_260707.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C7Pu4o1SnwS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bgent.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizresearch.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/42floors",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yardi.com/blog/yardi-acquires-42floors-com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/42floors/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZD2fhWqgaMU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9633ALCn2fBuXfFo6MpNWXIvaE8EXP9jlIzJ0NrO4E2ktKIy2Tbf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.42-q.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yardi.com/blog/yardi-acquires-42floors-com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/42floors",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yardi.com/blog/yardi-acquires-42floors-com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/42floors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/42floors",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/42floors",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/42floors",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/42floors/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/reengageuk/posts/three-weeks-to-go-teams-are-getting-ready-to-climb-42-floors-at-tower-42-for-the/1542976691197268/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/42floors/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/42floors",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "42Floors 日本 導入",
+   "results": [
+    "https://contech.jp/yardi/",
+    "https://www.theblueground.com/ja",
+    "https://www.renewable-ei.org/pdfdownload/activities/REI_SOkada_BldgLCA_France_260707.pdf",
+    "https://www.instagram.com/reel/C7Pu4o1SnwS/",
+    "https://www.catapoke.com/ths/detail/index.html?dclg_code=261276",
+    "https://2026.tiff-jp.net/ja/rlx_tiff_2026_sp/index.html",
+    "https://www.youtube.com/watch?v=MTiucHjFHLM",
+    "https://techblitz.com/startup-interview/blueground/",
+    "https://www.blue-i.co.jp/japan-drone/",
+    "https://www.invc.news/ja/42floorsは12-3mシリーズbで上昇する/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "42Floors 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://www.bgent.net/",
+    "https://bizresearch.net/",
+    "https://web-repo.jp/articles/1451",
+    "https://b-seeds.com/column/franchise-vs-agency-difference",
+    "https://fc-kamei.net/CT2",
+    "https://www.provej.jp/column/distributor-vs-agent-2026/",
+    "https://dairitenboshu.com/",
+    "https://ja.wikipedia.org/wiki/ダナハー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "42Floors Japan",
+   "results": [
+    "https://www.linkedin.com/company/42floors",
+    "https://www.yardi.com/blog/yardi-acquires-42floors-com/",
+    "https://www.facebook.com/42floors/",
+    "https://www.youtube.com/watch?v=ZD2fhWqgaMU",
+    "https://www.instagram.com/reel/DXKI_gOEWyG/",
+    "https://tokyocheapo.com/shopping-2/takeya-sprawling-discount-paradise/",
+    "https://www.facebook.com/tonpril/videos/sky-garden/914210934218305/",
+    "https://www.youtube.com/watch?v=BZ6XfSemJO4",
+    "https://www.instagram.com/reel/DeqkTIxytTd/",
+    "https://en.wikipedia.org/wiki/List_of_tallest_structures_in_Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "42Floors manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9633ALCn2fBuXfFo6MpNWXIvaE8EXP9jlIzJ0NrO4E2ktKIy2Tbf",
+    "https://www.42-q.com/resources/case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://matterport.com/case-studies?srsltid=AY6E963_YHozp8la5ModQaWw5oGCKt718aZd8K7wkPFdBPdzCn4Y0IKr",
+    "https://www.factory-twin.com/casestudies",
+    "https://c3.ai/customers",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.casestudies.com/company/chartio/case-study/building-a-nuanced-view-of-data-at-scale"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "42Floors white label OR reseller OR partner program",
+   "results": [
+    "https://www.yardi.com/blog/yardi-acquires-42floors-com/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.commercialcafe.com/blog/42floors-relaunched-following-yardi-acquisition/",
+    "https://www.agentz.ai/partners",
+    "https://wayfront.com/features/resellers",
+    "https://www.embedmyreviews.com/partners/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "42Floors founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/42floors",
+    "https://www.yardi.com/blog/yardi-acquires-42floors-com/",
+    "https://www.ycombinator.com/companies/42floors",
+    "https://www.linkedin.com/company/42floors",
+    "https://getlatka.com/companies/place",
+    "https://www.commercialcafe.com/blog/42floors-relaunched-following-yardi-acquisition/",
+    "https://tracxn.com/d/companies/raise/__Dvfx8adJyoWp2tJpSISj1iTjX9lQZeLLC3Zb65J9CWA",
+    "https://www.revenue.io/revenue-investors",
+    "https://therealdeal.com/magazine/new-york-january-2016/welcome-to-real-estates-tech-graveyard/",
+    "https://compworth.com/company/42floors"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 42Floors",
+   "results": [
+    "https://note.com/metasura/n/n06c37077d4ca?hl=en",
+    "https://note.com/brarin_jp/n/nf3c7b3d4a1f1?hl=en",
+    "https://note.com/mansion_tokyo/n/n2a2a0bf3366e",
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/shin_iwate/n/n5ea255e28102?hl=en",
+    "https://note.com/daifuku_aquari/n/n841b21b4776f?hl=en",
+    "https://note.com/fp_tax_note/n/n4ad9f119c0d2",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 42Floors",
+   "results": [
+    "https://x.com/42floors",
+    "https://x.com/jasonfreedman/status/1968373584075874531",
+    "https://x.com/jaredkushner/with_replies",
+    "https://x.com/theArchersToday/status/2098285026370597339",
+    "https://x.com/bizbahrain/status/1268513010164916224",
+    "https://x.com/hyderabadprop/status/2127360171219603782",
+    "https://x.com/lucknow_index/status/1814965950417879426",
+    "https://x.com/UpdatesChennai/status/1756928144479572082",
+    "https://x.com/HyderabadMojo/status/2083874646563438692",
+    "https://x.com/ycombinator/status/655164054584078338"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 42Floors",
+   "results": [
+    "https://www.linkedin.com/company/42floors",
+    "https://www.linkedin.com/in/benehmke",
+    "https://www.linkedin.com/in/patrickpatrickpatrick",
+    "https://www.linkedin.com/in/jonbracy",
+    "https://www.linkedin.com/in/mike-espina-58a281193",
+    "https://www.linkedin.com/in/abresler",
+    "https://www.linkedin.com/in/jeff-rosado-749ab952",
+    "https://www.linkedin.com/posts/melanie-kornberger_teamwork-success-achievement-activity-7181543863310794753-At0X",
+    "https://www.linkedin.com/in/oliverryan",
+    "https://www.linkedin.com/in/russell-bowman-128941119"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 42Floors",
+   "results": [
+    "https://www.facebook.com/42floors/",
+    "https://www.facebook.com/reengageuk/posts/three-weeks-to-go-teams-are-getting-ready-to-climb-42-floors-at-tower-42-for-the/1542976691197268/",
+    "https://www.facebook.com/ThisisCleveland/posts/the-holidays-hit-different-42-floors-upthe-illuminate-cle-holiday-sip-see-is-bac/1571378335034871/",
+    "https://www.facebook.com/CheckPointSpot/posts/1004-steps-42-floors-one-way-up-think-you-have-what-it-takes-to-conquer-menara-a/1688199036646597/",
+    "https://www.facebook.com/RedVertexStudio/posts/creatingcollectivelegacy-connectivity-through-design-is-central-to-oppos-philoso/1573402901457304/",
+    "https://www.facebook.com/VoidAcoustics/posts/sound-with-character-42-floors-above-bangkok-design-meets-detail-at-the-norm-ban/1568356221998805/",
+    "https://www.facebook.com/CheckPointSpot/posts/1004-steps-42-floors-one-way-up-think-you-have-what-it-takes-to-conquer-menara-a/1678561190943715/",
+    "https://www.facebook.com/SohTheSpeedster/videos/5-min-1-sec-to-run-up-the-menara-affin-trx-42-floors-1004-steps-170m-eg-proud-to/1413686726948571/",
+    "https://www.facebook.com/groups/2050653538645968/posts/2793388484372466/",
+    "https://www.facebook.com/42floors-392881447476463/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "42Floors note 社長",
+   "results": [
+    "https://www.ycombinator.com/companies/42floors",
+    "https://www.facebook.com/42floors/",
+    "https://www.crunchbase.com/organization/42floors",
+    "https://note.com/notion_dx",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/notahotel_inc/n/n882aae39339d?hl=en",
+    "https://plus-note.jp/en/ceo-message/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "42Floors X 投稿",
+   "results": [
+    "https://x.com/42floors",
+    "https://www.instagram.com/reel/Deg0Dv5tYU8/",
+    "https://www.youtube.com/watch?v=2H4ic_YsuQg",
+    "https://www.reddit.com/r/dataisbeautiful/comments/3x3jke/we_burn_approximately_5_calories_per_flight_of/",
+    "https://www.instagram.com/reel/DZAWFt9qLZd/",
+    "https://www.youtube.com/shorts/5ReA5p8b2tE",
+    "https://www.tiktok.com/@kytori07/video/7713755072630476045",
+    "https://www.instagram.com/reel/CCJo1tLA5kv/",
+    "https://www.youtube.com/@42floors",
+    "https://www.facebook.com/42floors/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

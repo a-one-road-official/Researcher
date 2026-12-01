@@ -1,0 +1,347 @@
+{
+ "name": "有限会社浅川電機製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:50:05.962596+00:00",
+ "official_url": "https://www.asakawad.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒353-0003 埼玉県志木市下宗岡4丁目23番29号",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "浅川 恵弘",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "新日本無線株式会社様、サンケン電気株式会社様　他多数",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "基板の層数削減やノイズに強い製品を開発します",
+    "url": "https://www.asakawad.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客の要望を的確に把握し、創意・工夫・技術改良等を継続的に進め、信頼される製品を供給する",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質を基にした製品、技術及びサービスを提供する",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種セット製品の組立・配線・調整（電源、マイクロ波送受信）",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "浅川電機製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2084509/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2084509/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プリント基板 試作品 製作は埼玉県志木市にある有限会社浅川電機製作所へ！",
+    "url": "https://www.asakawad.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量の試作品製作等、",
+    "url": "https://www.asakawad.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社浅川電機製作所のサービス｜プリント基板 試作品 製作",
+    "url": "https://www.asakawad.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "基板実装はアキシャル・ラジアル・異形部品、チップ搭載はQFP・SOP・異形部品・1005等の実装、特に試作を主とし、大型・多層基板・バラ部品・半田マスク無し・共晶・鉛フリーに対応し、1枚からでもご相談に応じます",
+    "url": "https://www.asakawad.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社浅川電機製作所の会社概要｜プリント基板 試作品 製作",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、プリント基板の試作品実装を行っております",
+    "url": "https://mono.ipros.com/company/detail/2084509/category/",
+    "pass": 3
+   },
+   {
+    "quote": "異形部品・1005等の実装、特に試作を主としております",
+    "url": "https://mono.ipros.com/company/detail/2084509/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "チップ部品搭載（セラミック基板、アルミ基板、フレキ基板、テフロン基板）",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "浅川電機製作所の製品・サービス一覧｜イプロスものづくり — Dec 6, 2019 · 浅川電機製作所 の製品・サービス一覧です。 プリント基板の試作品製作なら当社にお任せください！ 当社は、プリント基板の試作品から量産までに対応しており、回路設計から 基盤設計、プリント基板の実装を承っております。 1941年の創業より続く、長い歴史と経験のもと培った技術を ...",
+    "url": "https://mono.ipros.com/company/detail/2084509/category/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社浅川電機製作所のサービス｜プリント基板 試作品 製作 — プリント基板の試作品実装 基板実装はアキシャル・ラジアル・異形部品、チップ搭載はQFP・SOP・異形部品・1005等の実装、特に試作を主とし、大型・多層基板・バラ部品・半田マスク無し・共晶・鉛フリーに対応し、1枚からでもご相談に応じます。",
+    "url": "https://www.asakawad.co.jp/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板 試作品実装サービス 浅川電機製作所 | イプロスものづく... — 1枚からでも対応可能！ きめ細かな対応でお応えします 当社では、プリント基板の試作品実装を行っております。 基板実装はアキシャル・ラジアル・異形部品、チップ搭載はQFP・SOP・ 異形部品・1005等の実装、特に試作を主としております。",
+    "url": "https://mono.ipros.com/product/detail/2000482156/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社浅川電機製作所の会社概要｜プリント基板 試作品 製作企業概要 | 亜鉛ダイカスト、アルミダイカストは株式会社浅川製作所会社概要 | 株式会社浅川製作所亜鉛ダイカスト、アルミダイカストは株式会社浅川製作所 | 亜鉛ダイカ...プリント基板 試作品 製作は埼玉県志木市にある有限会社浅川電機製作...ASAKAWA Campany DataASAKAWA Campany Data — 会社案内 COMPANY 品質方針 顧客の要望を的確に把握し、創意・工夫・技術改良等を継続的に進め、信頼される製品を供給する。 高品質を基にした製品、技術及びサービスを提供する。 企業概要 社名 株式会社 浅川製作所 代表者 代表取締役社長 浅川敬吾 本社・ショールーム 所在地 〒125ｰ0062 東京都葛飾区青戸7-1-22 TEL. 03-3838-2111 佐久工場 所在地 〒384ｰ0613 長野県",
+    "url": "https://www.asakawad.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板 試作品なら有限会社浅川電機製作所へお問い合わせくださ... — メールでのお問い合わせ 有限会社浅川電機製作所へのお問い合わせありがとうございます。 お問い合わせ内容によりましては、回答に時間がかかる場合がございます。 また、ご入力いただいたEメールアドレスが違っている場合や、システム障害などによりお返事できない場合がございます ...",
+    "url": "https://www.asakawad.co.jp/contact.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.asakawad.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asakawad.co.jp/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asakawad.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.asakawad.co.jp/images/cmn/logo.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.adogawa.co.jp/pcb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denken-ec.com/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2084509/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asakawa.drecruiting.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asakawa-s.co.jp/0102.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asakawa.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asakawa-d.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "浅川電機製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.adogawa.co.jp/pcb",
+    "https://denken-ec.com/trial/",
+    "https://mono.ipros.com/company/detail/2084509/category/",
+    "https://www.asakawad.co.jp/service.html",
+    "https://mono.ipros.com/product/detail/2000482156/",
+    "https://www.asakawad.co.jp/",
+    "https://asakawa.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浅川電機製作所 会社概要 事業内容",
+   "results": [
+    "https://www.asakawad.co.jp/company.html",
+    "https://asakawa.drecruiting.jp/company/",
+    "http://www.asakawa-s.co.jp/0102.htm",
+    "https://asakawa.co.jp/company.html",
+    "https://asakawa.co.jp/",
+    "https://www.asakawad.co.jp/",
+    "http://www.asakawa-s.co.jp/0103.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浅川電機製作所 お問い合わせ メール",
+   "results": [
+    "https://www.asakawad.co.jp/contact.html",
+    "https://asakawa.co.jp/contact.html",
+    "https://asakawa-d.co.jp/contact.html",
+    "https://www.yaskawa.co.jp/contact",
+    "https://www.e-mechatronics.com/ec_cert/InquiryForm?HDNKENMEI=5&HDNKAIGAI=0",
+    "https://www.asadadenki.co.jp/contact.html",
+    "https://www.asakawad.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 浅川電機製作所",
+   "results": [
+    "https://note.com/yoshihiroasakawa",
+    "https://note.com/nasdaq_kun/n/n207709d1a542",
+    "https://note.com/seodoa_academy/n/n397ad712d7fb",
+    "https://note.com/fisco_jp/n/nabedc4988320",
+    "https://note.com/tatsuya_sabato/n/nf9e03f8647da",
+    "https://note.com/kakuka0904/n/n40bb7e40248b",
+    "https://note.com/sunabaco_event/n/na05adcb30e1c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 浅川電機製作所",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124819597530652969",
+    "https://jf.x.com/images/media-preview/2120830104284844536",
+    "https://x.com/Asakawa_Izumo",
+    "https://x.com/hashtag/浅川製作所",
+    "https://x.com/Julia320",
+    "https://x.com/Shu_Asakawa",
+    "https://x.com/hayato_s11h"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 浅川電機製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 浅川電機製作所",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/arunas.akatsukidenki/",
+    "https://www.facebook.com/株式会社-浅川製作所-349325685147267/",
+    "https://www.facebook.com/有限会社-浅川製作所-1593833014220195/photos/2967312346872248/",
+    "https://www.facebook.com/浅川-製作所-110386014565869/",
+    "https://www.facebook.com/浅川製作所-251845658168672/",
+    "https://www.facebook.com/pages/株浅川製作所/345850528769360/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浅川電機製作所 note 社長",
+   "results": [
+    "https://www.asakawad.co.jp/company.html",
+    "https://compalyze.co.jp/company/5030002059498",
+    "https://asakawa.co.jp/company.html",
+    "https://asakawa.drecruiting.jp/company/",
+    "https://www.asakawad.co.jp/",
+    "https://www.asakawa-s.co.jp/0103.htm",
+    "https://asakawa.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浅川電機製作所 X 投稿",
+   "results": [
+    "https://www.asakawad.co.jp/company.html",
+    "https://x.com/hashtag/浅川製作所",
+    "https://x.com/ASAKAWA_",
+    "https://asakawa.co.jp/",
+    "https://www.asakawad.co.jp/",
+    "http://www.asakawa-s.co.jp/",
+    "https://asakawa.co.jp/posts/news_archive.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部7頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部7頁・検索9回）"
+ }
+}

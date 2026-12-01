@@ -1,0 +1,1342 @@
+{
+ "name": "Moment Energy",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-01T09:16:00.309642+00:00",
+ "official_url": "https://momentenergy.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "From reengineered EV batteries to the finished system, our products are certified to the UL standards North American sites require and listed by a Nationally Recognized Testing Laboratory (NRTL).",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Batteries come from vehicles already on North American roads and are reengineered at our facilities in Surrey, BC and Austin, TX.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nova is built with reengineered EV batteries. As packs age, we swap them out, while the enclosure, power electronics and controls stay in place, providing over 20 years of safe, reliable clean energy.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cuts demand charges, shifts use to cheaper time-of-use rates and earns from demand response programs.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Seamless backup through prolonged outages, plus demand response that eases strain on a stretched regional grid.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect productivity and avoid costly downtime during grid disruptions with reliable backup power.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Power commercial EV chargers without straining the grid, for faster and more affordable fleet charging.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Buy energy when prices are low, then sell or use it when they are high.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Energy price over a day",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Charge overnight at low prices, then discharge into the evening price peak.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Our cloud platform provides 24/7 monitoring, data logging and performance insights.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nova adapts to how each site uses power. A few of the industries we serve are below, and it works for practically any other kind of commercial or industrial building.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The flexible EV-charging capacity from Moment Energy not only allows us to test different ways to charge our fleet, it also represents tangible progress toward our net-zero goals.”",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", President",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lower energy costs and prevent downtime with energy storage.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers use Nova BESS to lower energy costs, prevent costly downtime, and reduce CO₂e emissions by using stored renewable energy instead of high-carbon grid power.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Downtime halts production, wastes materials, and requires costly restarts of machinery. Nova BESS provides instant transition power for sensitive controls.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Protect productivity and avoid costly downtime during grid disruptions with reliable backup power.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Power commercial EV chargers without straining the grid, for faster and more affordable fleet charging.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Buy energy when prices are low, then sell or use it when they are high.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Energy price over a day",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Charge overnight at low prices, then discharge into the evening price peak.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering and production",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Select the purpose of your inquiry. Battery energy storage systems start at a minimum project size of 400 kWh.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Improve power reliability with Nova BESS.",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Protect productivity and avoid costly downtime during grid disruptions with reliable backup power.",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Power commercial EV chargers without straining the grid, for faster and more affordable fleet charging.",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Buy energy when prices are low, then sell or use it when they are high.",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Energy price over a day",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Charge overnight at low prices, then discharge into the evening price peak.",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering and production",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Select the purpose of your inquiry. Battery energy storage systems start at a minimum project size of 400 kWh.",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Protect critical operations with reliable, clean power.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Unplanned power interruptions can halt surgeries, disrupt airport operations, or delay critical research, costing organizations up to $150,000 per hour in lost productivity and emergency response.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "By reducing peak energy consumption and improving load management, Nova BESS helps hospitals and campuses lower utility costs while maintaining stable, high-quality power.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Protect productivity and avoid costly downtime during grid disruptions with reliable backup power.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Power commercial EV chargers without straining the grid, for faster and more affordable fleet charging.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Buy energy when prices are low, then sell or use it when they are high.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Energy price over a day",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Charge overnight at low prices, then discharge into the evening price peak.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering and production",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Select the purpose of your inquiry. Battery energy storage systems start at a minimum project size of 400 kWh.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "40% energy bill savings, achieved mainly by peak shaving large fleet depot charging loads.",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Protect productivity and avoid costly downtime during grid disruptions with reliable backup power.",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Power commercial EV chargers without straining the grid, for faster and more affordable fleet charging.",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Buy energy when prices are low, then sell or use it when they are high.",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Energy price over a day",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Charge overnight at low prices, then discharge into the evening price peak.",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering and production",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Select the purpose of your inquiry. Battery energy storage systems start at a minimum project size of 400 kWh.",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Our EV battery repurposing Megafactory",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Domestic manufacturing",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nova adapts to how each site uses power. A few of the industries we serve are below, and it works for practically any other kind of commercial or industrial building.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nova at a manufacturing plant",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Some of the world's largest energy companies, automakers and institutional investors are behind what we build, from our first deployments to our next factory.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Battery Energy Storage Can Serve Manufacturing | Moment Energy",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers use Nova BESS to lower energy costs, prevent costly downtime, and reduce CO₂e emissions by using stored renewable energy instead of high-carbon grid power.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce peak demand surcharges by up to 35% across heavy manufacturing cycles.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Every hour the grid goes down costs food & beverage plants up to $260,000 in spoiled inventory, halted lines, and compliance penalties. Battery backup keeps your cold chain running seamlessly.",
+    "url": "https://www.momentenergy.com/industries/food-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Grid outages damage paper production lines and freeze operations. Nova provides instant backup power so your mill avoids multi-hour restart costs.",
+    "url": "https://www.momentenergy.com/industries/paper-forestry",
+    "pass": 1
+   },
+   {
+    "quote": "From a home garage in Surrey to the world’s first repurposed battery gigafactory.",
+    "url": "https://www.momentenergy.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Announced US $15 million Series A funding (co‐led by Amazon Climate Pledge Fund & Voyager Ventures) to build the world’s first repurposed battery gigafactory in the U.S.",
+    "url": "https://www.momentenergy.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Raised a US $40 million Series B led by Evok Innovations, bringing total funding to over $100 million to scale manufacturing across the U.S. and Canada.",
+    "url": "https://www.momentenergy.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Megafactory 1 opens.",
+    "url": "https://www.momentenergy.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Opened Megafactory 1 in Vancouver, the world's largest EV battery repurposing facility, six weeks after announcing it. TIME later named it one of the Best Inventions of 2026.",
+    "url": "https://www.momentenergy.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Moment Energy plans to construct the world’s first gigafactory dedicated to repurposing EV batteries in the U.S.",
+    "url": "https://www.momentenergy.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Moment Energy plans to construct the world’s first gigafactory dedicated to repurposing EV batteries in the U.S.",
+    "url": "https://www.momentenergy.com/join-us",
+    "pass": 1
+   },
+   {
+    "quote": "Transform surplus and retired EV batteries into stationary battery storage at our UL 1974-certified Megafactory.",
+    "url": "https://www.momentenergy.com/repurpose",
+    "pass": 1
+   },
+   {
+    "quote": "Packs are graded at our UL 1974-certified Megafactory.",
+    "url": "https://www.momentenergy.com/repurpose",
+    "pass": 1
+   },
+   {
+    "quote": "Get your batteries graded at our UL 1974-certified Megafactory.",
+    "url": "https://www.momentenergy.com/repurpose",
+    "pass": 1
+   },
+   {
+    "quote": "Our UL 1974-certified Megafactory and meticulous safety processes are fundamental to safeguarding the brands of our partners.",
+    "url": "https://www.momentenergy.com/repurpose",
+    "pass": 1
+   },
+   {
+    "quote": "Factories · Warehouses · Logistics",
+    "url": "https://www.momentenerji.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Industry · Manufacturing",
+    "url": "https://www.momentenerji.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "How Food & Beverage Plants Can Avoid Costly Shutdowns and Spoilage",
+    "url": "https://www.momentenergy.com/resources-gallery",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy Raises Approximately 5.7 Billion Yen in Series B Funding—Repurposing Used EV Batteries for Industrial Energy Storage",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company develops a business that collects and refurbishes used EV (electric vehicle) batteries, reselling and deploying them as large-scale industrial Battery Energy Storage Systems (BESS). They have partnered with Mercedes-Benz Energy to source retired EV batteries.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Due to the rapid increase in AI data centers and the acceleration of electrification, aging power grids are reaching their limits, and securing power has become the biggest bottleneck for industrial development. Meanwhile, new lithium batteries have long procurement lead times, and supply chain risks dependent on China are severe.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Cycle cost is 3 cents (approx. 4.5 yen) per kWh, a breakthrough level for industrial use.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company is fully compliant with U.S. FEOC regulations, achieving domestic procurement and manufacturing with low geopolitical risk. They have manufacturing facilities in Texas and British Columbia, Canada.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "From reengineered EV batteries to the finished system, our products are certified to the UL standards North American sites require and listed by a Nationally Recognized Testing Laboratory (NRTL).",
+    "url": "https://www.momentenergy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your EV batteries into revenue.",
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your EV batteries into revenue.",
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your EV batteries into revenue.",
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your EV batteries into revenue.",
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your EV batteries into revenue.",
+    "url": "https://www.momentenergy.com/industries/food-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your EV batteries into revenue.",
+    "url": "https://www.momentenergy.com/industries/paper-forestry",
+    "pass": 1
+   },
+   {
+    "quote": "Identifying opportunities, building strategic partnerships, and closing deals to drive revenue growth and expand deployment of our energy storage solutions.",
+    "url": "https://www.momentenergy.com/join-us",
+    "pass": 1
+   },
+   {
+    "quote": "Stock options for employees.",
+    "url": "https://www.momentenergy.com/join-us",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue streams",
+    "url": "https://www.momentenergy.com/repurpose",
+    "pass": 1
+   },
+   {
+    "quote": "See how you can turn your batteries into revenue.",
+    "url": "https://www.momentenergy.com/repurpose",
+    "pass": 1
+   },
+   {
+    "quote": "Submit the inquiry form with the details you have. Our team reviews the pack, confirms eligibility and offers fair-market pricing, then coordinates transport. On arrival we run intake testing and prepare the pack for repurposing.",
+    "url": "https://www.momentenergy.com/repurpose",
+    "pass": 1
+   },
+   {
+    "quote": "【地熱が主流電源へ】Fervo Energy、AIデータセンター需要を背にIPOで最大13億ドル",
+    "url": "https://acstudio.jp/moment-energy%E3%80%8C%E3%80%8Eev%E4%B8%AD%E5%8F%A4%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%80%8Fai%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E3%81%AE%E3%80%8Efirst-life%E3%80%8F%E3%81%AB%E6%89%8B%E3%82%92/",
+    "pass": 3
+   },
+   {
+    "quote": "individual employees were able to",
+    "url": "https://cdn.prod.website-files.com/61606121fc7f67369a3481fb/654ae2d2a6e860297612da99_Moment+Energy+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/moment-energy/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/moment-energy/financials",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本の与党議員、IUU漁業への認識を高める議員グループを結成",
+    "url": "https://mezha.net/jp/news/686d0f98_moment_energy_raises/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の衆議院、比例代表の31議席削減法案を可決",
+    "url": "https://mezha.net/jp/news/686d0f98_moment_energy_raises/",
+    "pass": 3
+   },
+   {
+    "quote": "Citizenがオープンハート機械式腕時計4機種を日本で発表",
+    "url": "https://mezha.net/jp/news/686d0f98_moment_energy_raises/",
+    "pass": 3
+   },
+   {
+    "quote": "東京ガスシリコンバレーCVCが加Moment Energyに出資｜IZM",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "東京ガスシリコンバレーCVCが加Moment Energyに出資",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "Evok Innovations（リード）、Liberty Mutual Investments、東京ガスのCVC「Acario」、AmazonのClimate Pledge Fund、In-Q-Telなどが参加しています",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "東京ガスが出資していることは、日本のエネルギー業界にとっても注目すべき動向です",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも今後、EV普及に伴い使用済み電池が大量に発生します",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "特に、再エネ拡大に伴う系統安定化・ピークカット用途のコスト低減策として、セカンドライフBESSは日本でも検討に値するアプローチです",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Gas Silicon Valley CVC Invests in Moment Energy｜IZM",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Gas Silicon Valley CVC Invests in Moment Energy",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Participants include Evok Innovations (lead), Liberty Mutual Investments, Tokyo Gas's CVC 'Acario,' Amazon's Climate Pledge Fund, and In-Q-Tel. Tokyo Gas's investment is a noteworthy development for the Japanese energy industry.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Implications for the Japanese Power Industry",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, large quantities of used batteries will also be generated as EVs become more widespread. Moment Energy's business model serves as a powerful reference case for the 'second life' utilization of batteries both domestically and internationally.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In particular, second-life BESS is an approach worth considering in Japan as a cost-reduction measure for grid stabilization and peak shaving accompanying the expansion of renewable energy.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Moment Energy | Reengineered EV Batteries for Safe, Reliable ... — Moment Energy empowers commercial and industrial clients across North America to reduce operational costs, increase energy resilience for business, and achieve sustainability goals.",
+    "url": "https://www.momentenergy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【中古EV電池が電力源に】Moment Energy、4000万ドル調達、中古電池で... — May 7, 2026 · 実現性の根拠 Moment Energyは既に商業導入実績を積み、4000万ドル調達も完了している。 EV市場の成熟により中古バッテリ供給は今後数年で急拡大する見込みで、原料調達の不確実性は低い。",
+    "url": "https://acstudio.jp/moment-energy「『ev中古バッテリ』ai電力需要の『first-life』に手を/",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energyが中古EV電池を再活用して4000万ドルを調達 — May 5, 2026 · Moment Energyが中古EV電池を独自BMSで再活用し、UL認証の下でシリーズBで4000万ドルを調達、累計調達額は1億ドル超に達しました。",
+    "url": "https://mezha.net/jp/news/686d0f98_moment_energy_raises/",
+    "pass": 3
+   },
+   {
+    "quote": "東京ガスシリコンバレーCVCが加Moment Energyに出資｜IZM — May 10, 2026 · 日本の電力業界へのインプリケーション 日本でも今後、EV普及に伴い使用済み電池が大量に発生します。 Moment Energyのビジネスモデルは、国内外での「電池の第二の人生（セカンドライフ）」活用の有力な参照事例となります。",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "セカンドライフ蓄電池：Moment Energyが4,000万米ドルのシリーズBを調... — May 12, 2026 · Moment Energyが4,000万米ドルを調達し、退役EVバッテリーを活用した国内蓄電サプライチェーンの構築を加速します。",
+    "url": "https://blog.vancouverimpact.org/moment-energy-second-life-storage/",
+    "pass": 3
+   },
+   {
+    "quote": "English – Moment Energy — End-to-end solutions in energy and construction. From energy infrastructure to high-quality construction, two business lines under one corporate discipline. Each service deepens within its own field; brought together, they create a turnkey project.",
+    "url": "https://www.momentenerji.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "About Moment Energy | Powering a Circular Future Through ... — Moment Energy is a clean tech company repurposing EV batteries to create safe, reliable, and sustainable energy storage solutions.",
+    "url": "https://www.momentenergy.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy | LinkedIn — Moment Energy | LinkedInのフォロワー数18,351人。Repurpose. Recharge. Reimagine. | Want to save the world? So do we. That’s why we started Moment Energy, a cleantech company that’s helping to build a sustainable economy through battery energy storage systems made from repurposed electric vehicle batteries.",
+    "url": "https://jp.linkedin.com/company/momentenergy",
+    "pass": 3
+   },
+   {
+    "quote": "About – Moment Energy — As Moment Energy and Moment Construction, our two independent specialist teams come together under a single corporate discipline. Today we are growing with more than 182 completed projects, work delivered across 18+ provinces, and long-term partnerships built with leading organizations in the energy and construction sectors.",
+    "url": "https://www.momentenerji.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Resources & Case Studies | Learn More About Moment Energy’s ... — Access technical resources, case studies, and guides on Moment Energy’s battery energy storage systems and EV battery repurposing.",
+    "url": "https://www.momentenergy.com/resources-gallery",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy Case Study — The Challenge Moment Energy had challenges with boosting employee engagement, managing the coordination and organization of employee volunteer events and ensuring that they sourced and connected with equity centered organizations.",
+    "url": "https://cdn.prod.website-files.com/61606121fc7f67369a3481fb/654ae2d2a6e860297612da99_Moment+Energy+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy Case Study: Clean Energy Communications | SJS — THE CHALLENGE Moment Energy is operating at the intersection of clean energy, manufacturing, infrastructure, and climate technology. As the company grows, every funding round, manufacturing milestone, partnership, certification, keynote, and industry conversation contributes to how the market understands its role and potential.",
+    "url": "https://sjspr.co/our-work/moment-energy/",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy – Business Snapshot & Rival Analysis – 2026 — Discover Moment Energy's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/moment-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy 2026 Company Profile: Valuation, Funding ...Moment Energy Stock Price, Funding, Valuation, Revenue ...Moment Energy - Overview, News & Similar companies | ZoomInfo.comMoment Energy - 2026 Company Profile, Team, Funding ... - TracxnMoment 2026 Company Profile: Valuation, Funding & Investors ...Moment – Revenue, Valuation & Top Competitors – 2026 — Information on valuation, funding, ca",
+    "url": "https://pitchbook.com/profiles/company/338543-65",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy Stock Price, Funding, Valuation, Revenue ... — Jun 24, 2026 · See Moment Energy funding rounds, investors, investments, exits and more. Evaluate their financials based on Moment Energy's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/moment-energy/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy - Overview, News & Similar companies | ZoomInfo.com — View Moment Energy (www.momentenergy.com) location in British Columbia, Canada , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/moment-energy-inc/1311263765",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy - 2026 Company Profile, Team, Funding ... - Tracxn — Mar 19, 2026 · Explore Moment Energy's in-depth company profile, including funding details, key investors, leadership, and competitors.",
+    "url": "https://tracxn.com/d/companies/momentenergy/__yRxjb45ZkLmT_BjsuAlovmK2mQLUnwPV7zMcI1U6sGE",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Tokyo Gas Silicon Valley CVC Invests in Moment Energy May 10, 2026 · Moment Energy's business model serves as a powerful reference case for the 'second life' utilization of batteries both domestically and internationally. In particular, second-life BESS is an approach worth considering in Japan as a cost-reduction measure for grid stabilization and peak shaving accompanying the expansion of renewa",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "東京ガスシリコンバレーCVCが加Moment Energyに出資 May 10, 2026 · Moment Energy、シリーズBで約57億円調達――EV使用済み電池を産業用蓄電池に再活用 2026年5月5日、カナダ発のスタートアップ企業 Moment Energy が4,000万米ドル（約57億円）のシリーズB資金調達を発表しました。 累計調達額は1億ドル超となります。",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Tokyo Gas Silicon Valley CVC Invests in Moment Energy｜IZM",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Gas Silicon Valley CVC Invests in Moment Energy",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.momentenergy.com/news/series-b",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy Raises Approximately 5.7 Billion Yen in Series B Funding—Repurposing Used EV Batteries for Industrial Energy Storage",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On May 5, 2026, Canadian startup Moment Energy announced a $40 million (approximately 5.7 billion yen) Series B funding round. The total amount raised now exceeds $100 million.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ What the Company Does",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company develops a business that collects and refurbishes used EV (electric vehicle) batteries, reselling and deploying them as large-scale industrial Battery Energy Storage Systems (BESS). They have partnered with Mercedes-Benz Energy to source retired EV batteries.",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Why It Is Attracting Attention Now",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "東京ガスシリコンバレーCVCが加Moment Energyに出資｜IZM",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "東京ガスシリコンバレーCVCが加Moment Energyに出資",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.momentenergy.com/news/series-b",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy、シリーズBで約57億円調達――EV使用済み電池を産業用蓄電池に再活用",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "2026年5月5日、カナダ発のスタートアップ企業 Moment Energy が4,000万米ドル（約57億円）のシリーズB資金調達を発表しました。累計調達額は1億ドル超となります。",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "EV（電気自動車）の使用済み電池を回収・再整備し、産業向けの大型蓄電システム（BESS）として再販・導入する事業 を展開しています。メルセデス・ベンツ エナジーと提携し、退役したEV電池を調達しています。",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "AIデータセンターの急増と電化の加速により、老朽化した電力グリッドが限界を迎えつつあり、電力の確保が産業発展の最大のボトルネックになっています。 一方、新品リチウム電池は調達リードタイムが長く、中国依存のサプライチェーンリスクも深刻です。",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   },
+   {
+    "quote": "・独自のパック交換アーキテクチャにより、システム寿命を30年に延長。従来品の15年の2倍。",
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Moment Energy (@moment_energy) / X Moment Energy's COO and co-founder, Sumreen Rattan, joined The Climate Cycle to talk repurposed EV batteries, grid resilience, and building circular infrastructure.",
+    "url": "https://x.com/moment_energy",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy has raised $40 million in Series B funding ... Moment Energy has raised $40 million in Series B funding, bringing total funding to over $100 million. Evok Innovations led the round, joined by Liberty Mutual Investments, W23, Acario, @VoyagerVC , and IQT.",
+    "url": "https://x.com/moment_energy/status/2051683679974650101",
+    "pass": 3
+   },
+   {
+    "quote": "moment (@drinkmoment) / Posts / X Dec 14, 2018 · moment drinkmoment Nov 20 We're not an energy drink, but always \"high energy\" 😎 Kevin O'Leary aka Mr. Wonderful kevinolearytv",
+    "url": "https://x.com/drinkmoment",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Moment Energy - LinkedIn Moment Energy | 18,616 followers on LinkedIn. Repurpose. Recharge. Reimagine. | Want to save the world? So do we. That’s why we started Moment Energy, a cleantech company that’s helping to ...",
+    "url": "https://www.linkedin.com/company/momentenergy",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy: Culture | LinkedIn Moment Energy leads the second-life EV battery space as the only company in North America with UL 1974 certification, ensuring the highest safety and quality standards in battery repurposing.",
+    "url": "https://www.linkedin.com/company/momentenergy/life/",
+    "pass": 3
+   },
+   {
+    "quote": "Edward Chiang - Moment Energy | LinkedInMoment Energy: Jobs | LinkedInMomenta Energy | 领英 - 领英 (中国)Battery startup Moment Energy raised $15M co-led by Amazon ...Moment Energy Becomes the First Company in North America to ... It is a fundamental human right that everyone has access to clean and reliable energy… · Experience: Moment Energy · Education: Simon Fraser University · Location: Greater Van",
+    "url": "https://ca.linkedin.com/in/chiangedward",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy: Jobs | LinkedIn Moment Energy | 18,575 followers on LinkedIn. Repurpose. Recharge. Reimagine. | Want to save the world? So do we. That’s why we started Moment Energy, a cleantech company that’s helping to build a sustainable economy through battery energy storage systems made from repurposed electric vehicle batteries.",
+    "url": "https://ca.linkedin.com/company/momentenergy/jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Moment Energy | Coquitlam BC - Facebook Aug 13, 2026 · Moment Energy, Coquitlam. 379 followers · 1 talking about this · 5 were here. Moment Energy is North America's leading EV battery repurposing company creating clean, affordable, and reliable battery...",
+    "url": "https://www.facebook.com/p/Moment-Energy-100067668925538/",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy | Coquitlam BC - Facebook Moment Energy, Coquitlam. 371 likes · 2 talking about this · 5 were here. Moment Energy is North America's leading EV battery repurposing company creating clean, affordable, and reliable battery...",
+    "url": "https://www.facebook.com/100067668925538/",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy | Coquitlam BC - Facebook Moment Energy, Coquitlam, British Columbia. 311 likes · 1 talking about this. Moment Energy is a cleantech company creating sustainable energy storage...",
+    "url": "https://www.facebook.com/Moment-Energy-100067668925538/",
+    "pass": 3
+   },
+   {
+    "quote": "Moment Energy Limited | Port Harcourt - Facebook Moment Energy Limited, Port Harcourt. 125 followers. Installations",
+    "url": "https://www.facebook.com/MomentEnergy/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.momentenergy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/industries/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/industries/data-centers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/industries/public-institutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/industries/transportation-logistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/industries/food-beverage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/industries/paper-forestry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/join-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/repurpose",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/job-listings",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/68adfa3d8025b84ba45018c7/6aea5ab475b6040470bd4c9b_6aea59ca604b3aec222f58eb_ill-manufacturing-v4.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/68adfa3d8025b84ba45018c7/6aea5ab475b6040470bd4c9b_6aea59ca604b3aec222f58eb_ill-manufacturing-v4.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/689cf864045769deaae340c0/6aea59ca604b3aec222f58eb_ill-manufacturing-v4.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/689cf864045769deaae340c0/6af3a18d165ec7da209ff48d_partners-pacifican.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.momentenergy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acstudio.jp/moment-energy%E3%80%8C%E3%80%8Eev%E4%B8%AD%E5%8F%A4%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%80%8Fai%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E3%81%AE%E3%80%8Efirst-life%E3%80%8F%E3%81%AB%E6%89%8B%E3%82%92/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mezha.net/jp/news/686d0f98_moment_energy_raises/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%A8%E3%83%9E%E3%82%BD%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmo-energy.co.jp/en/top.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nozomi-energy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://momenta.vc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenerji.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/momentenergy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.momentenergy.com/resources-gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/61606121fc7f67369a3481fb/654ae2d2a6e860297612da99_Moment+Energy+Case+Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://momenta.vc/resources/digital-industry-case-studies-momenta",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.momentenergy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/moment-energy",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/338543-65",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/moment-energy/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/moment-energy-inc/1311263765",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/moment_energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/moment_energy/status/2051683679974650101",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/drinkmoment",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/momentenergy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/momentenergy/life/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/chiangedward",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/momentenergy/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Moment-Energy-100067668925538/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100067668925538/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Moment-Energy-100067668925538/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MomentEnergy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/moment_energy",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Moment Energy 日本 導入",
+   "results": [
+    "https://www.momentenergy.com/",
+    "https://acstudio.jp/moment-energy「『ev中古バッテリ』ai電力需要の『first-life』に手を/",
+    "https://mezha.net/jp/news/686d0f98_moment_energy_raises/",
+    "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "https://blog.vancouverimpact.org/moment-energy-second-life-storage/",
+    "https://www.lartnec.jp/blog/?p=1954",
+    "https://gifuden.jp/2026/01/04/renewable-energy-japan-2024/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Moment Energy 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本エマソン",
+    "https://www.cosmo-energy.co.jp/en/top.html",
+    "https://nozomi-energy.com/",
+    "https://momenta.vc/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.energygap-jp.com/",
+    "https://www.aon.com/japan/company-overview",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://pps-net.org/agency",
+    "https://mo.globalsmi.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Moment Energy Japan",
+   "results": [
+    "https://www.momentenergy.com/",
+    "https://www.momentenerji.com/en/",
+    "https://www.momentenergy.com/about-us",
+    "https://jp.linkedin.com/company/momentenergy",
+    "https://www.momentenerji.com/en/about/",
+    "https://baike.baidu.com/ja/item/Moment+Energyメガファクトリー1/5790223",
+    "https://www.technologyreview.jp/s/392407/moment-energy-and-its-shipping-containers-packed-with-old-ev-batteries/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Moment Energy manufacturing customer case study",
+   "results": [
+    "https://www.momentenergy.com/resources-gallery",
+    "https://cdn.prod.website-files.com/61606121fc7f67369a3481fb/654ae2d2a6e860297612da99_Moment+Energy+Case+Study.pdf",
+    "https://momenta.vc/resources/digital-industry-case-studies-momenta",
+    "https://www.momentenergy.com/",
+    "https://sjspr.co/our-work/moment-energy/",
+    "https://momenta.vc/wind-turbines-renewable-energy-case-study-smart-energy-momenta",
+    "https://northx.ca/case-study/moment-energy-from-sfu-startup-to-global-cleantech-100-star"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Moment Energy white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Moment Energy founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/moment-energy",
+    "https://pitchbook.com/profiles/company/338543-65",
+    "https://www.cbinsights.com/company/moment-energy/financials",
+    "https://www.zoominfo.com/c/moment-energy-inc/1311263765",
+    "https://tracxn.com/d/companies/momentenergy/__yRxjb45ZkLmT_BjsuAlovmK2mQLUnwPV7zMcI1U6sGE",
+    "https://pitchbook.com/profiles/company/521195-86",
+    "https://compworth.com/company/momentlensco"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Moment Energy",
+   "results": [
+    "https://note.com/izumahiroaki/n/n697bc244da3a?hl=en",
+    "https://note.com/izumahiroaki/n/n697bc244da3a",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Moment Energy",
+   "results": [
+    "https://x.com/moment_energy",
+    "https://x.com/moment",
+    "https://x.com/moment_energy/status/2051683679974650101",
+    "https://x.com/drinkmoment",
+    "https://x.com/monsterenergy",
+    "https://x.com/moment_energy/status/2029646191898579337",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Moment Energy",
+   "results": [
+    "https://www.linkedin.com/company/momentenergy",
+    "https://www.linkedin.com/company/momentenergy/life/",
+    "https://ca.linkedin.com/in/chiangedward",
+    "https://ca.linkedin.com/company/momentenergy/jobs",
+    "https://cn.linkedin.com/company/momenta-energy",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7285649303879000064/",
+    "https://www.linkedin.com/posts/momentenergy_moment-energy-becomes-the-first-company-in-activity-7117592597132410880-dd_m"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Moment Energy",
+   "results": [
+    "https://www.facebook.com/p/Moment-Energy-100067668925538/",
+    "https://www.facebook.com/100067668925538/",
+    "https://www.facebook.com/Moment-Energy-100067668925538/",
+    "https://www.facebook.com/MomentEnergy/",
+    "https://www.facebook.com/moments.energy/",
+    "https://www.facebook.com/momentagency/",
+    "https://www.facebook.com/momentcompany.co/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Moment Energy note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.momentenergy.com/",
+    "https://www.momentenergy.com/about-us",
+    "https://www.frontlines.io/podcasts/edward-chiang/",
+    "https://techhonors.com/honorees/edward-chiang",
+    "https://note.com/fuuuuuta21",
+    "https://vancouversun.com/news/local-news/metro-vancouver-company-building-surrey-mega-factory-give-new-life-to-used-ev-batteries"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Moment Energy X 投稿",
+   "results": [
+    "https://x.com/moment_energy",
+    "https://www.momentenergy.com/",
+    "https://www.instagram.com/momentenergy/",
+    "https://www.ithome.com/1/030/386.htm",
+    "https://www.momentenergy.com/about-us",
+    "https://www.momentenergy.com/news/vancouver-facility",
+    "https://h-full.co.jp/marketingplus1/sns-081/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

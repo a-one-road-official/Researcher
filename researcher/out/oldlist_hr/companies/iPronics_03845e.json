@@ -1,0 +1,621 @@
+{
+ "name": "iPronics",
+ "aliases": [],
+ "context": "旧営業リスト｜Electronics / Semiconductor Manufacturing｜AI送信済み",
+ "researched_at": "2026-12-01T08:49:13.611437+00:00",
+ "official_url": "https://ipronics.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Optical Networking Solutions for AI Clusters - iPronics",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on silicon photonics, iPronics ONE is an optical circuit switching (OCS) platform that provides programmable optical connectivity within and across racks. It enables AI clusters to scale with greater bandwidth, lower latency, reduced power consumption, and simpler infrastructure.",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "iPronics Promotes Luis Torrijos-Morán to Chief Technology Officer",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Workloads Demand More GPU Communication",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go deeper: How iPronics ONE works",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-Throughput Training",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-bandwidth optical connectivity for large-scale training across GPU domains.",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Low-latency optical connectivity for demanding inference workloads across AI clusters.",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your current network architecture and scaling priorities",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Where iPronics ONE fits within your AI infrastructure",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss your AI infrastructure, deployment priorities, and evaluation criteria with the iPronics team.",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pronics Promotes Luis Torrijos-Morán to Chief Technology Officer",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pronics ONE to Deliver Optical Bandwidth-on-Demand Across Dark Fiber Networks",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pronics Names Jim Theodoras as VP Product",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As AI deployments expand, connectivity requirements change across GPU domains, cluster fabrics, distributed infrastructure, and GPU availability. Explore how iPronics ONE addresses these different AI networking requirements.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Pronics ONE to Your Achitecture",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "As GPU domains grow, fixed connectivity becomes a scaling constraint. Configurable optical circuits allow physical connectivity to adapt as accelerator domains and workloads evolve.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide high-bandwidth connectivity across large GPU domains for communication-intensive training.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide low-latency optical paths for demanding inference workloads.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "As scale-out fabrics grow, more endpoints and traffic increase connectivity demands across the cluster. Configurable optical paths provide additional flexibility as cluster fabrics expand.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Support high-bandwidth connectivity for distributed training across sites and data centers.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Provision optical paths for high-volume transfer, replication, and checkpointing.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "When a GPU becomes unavailable, iPronics ONE can reconfigure optical connectivity to connect available GPU capacity.",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Pronics ONE to Your AI Architecture",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Download the Product Brief",
+    "url": "https://ipronics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "From Programmable Photonics",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "iPronics was founded to move programmable photonics from the lab into real-world optical infrastructure at scale. We combine world-class photonic design, software control, and systems engineering to build optical networking technology for AI infrastructure.",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2019 as a spin-off from Universitat Politècnica de València, iPronics grew out of pioneering work in programmable silicon photonics and large-scale photonic systems, giving the company deep technical roots that continue to shape how we build today.",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Build the programmable optical infrastructure that lets AI scale. Ensure the network never becomes the limit.",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "iPronics is scaling commercial deployment of ONE across AI data-center architectures, bringing programmable optical switching into a growing range of AI infrastructure deployments.",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President,",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "EU Innovation Programs",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Supported by European innovation programs advancing programmable photonics, optical connectivity, and next-generation infrastructure research.",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're exploring AI infrastructure, evaluating optical connectivity, developing partnerships, or investing in next-generation networking architectures, connect with the iPronics team to discuss your objectives and requirements.",
+    "url": "https://ipronics.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "At iPronics, we're building the programmable photonic networking technology that will power the next generation of AI infrastructure. Our innovations are helping overcome the scalability, performance, and efficiency challenges facing modern AI systems, enabling a more connected and intelligent future.",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We're looking for talented, curious, and driven people who want to solve complex problems and make a meaningful impact on AI infrastructure. Whether you're advancing photonics research, developing cutting-edge products, or supporting our growth, you'll be part of a team pushing the boundaries of what's possible.",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "NPI Program Engineer Thailand",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition Specialist – Taiwan",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition Specialist – USA",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Project Manager- SAGE ERP Implementation",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Process Integration Engineer – Optical Active Alignment",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Product Management",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AI Infrastructure Architects • Network Architects • Platform Engineers • AI Cluster Operators",
+    "url": "https://ipronics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Director, Photonics Test Engineering & Manufacturing Validation",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We're looking for talented, curious, and driven people who want to solve complex problems and make a meaningful impact on AI infrastructure. Whether you're advancing photonics research, developing cutting-edge products, or supporting our growth, you'll be part of a team pushing the boundaries of what's possible.",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition Specialist – Taiwan",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition Specialist – USA",
+    "url": "https://ipronics.com/careers/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ipronics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipronics.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipronics.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipronics.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ipronics.com/wp-content/themes/ipronics2026/assets/img/logos/logo-ipronics.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ipronics.com/wp-content/themes/ipronics2026/assets/img/logos/logo-ipronics-alt.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ipronics.com/wp-content/uploads/2025/11/logo-amadeus-capital-partners.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.statefarm.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jobs.statefarm.com/main/jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.statefarm.com/agent/us/mo/lebanon/fred-hynes-fx1l41ys000",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.statefarm.com/agent/us/ct/ansonia/anne-coppola-n147s4h7000",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/PikwikPack/status/1504895499576487938",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PikwikPack/status/1623788405053177858",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PikwikPack/status/1607013706013048832",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PikwikPack/status/1325543315194990598",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lastampa.it/esteri/la-stampa-in-english/2014/03/20/news/the-grotesquely-false-myth-that-the-mafia-doesn-t-kill-children-1.35779969/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lastampa.it/esteri/la-stampa-in-english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lastampa.it/esteri/la-stampa-in-english/2017/10/12/news/venice-and-mose-story-of-a-failure-1.34401212/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lastampa.it/esteri/la-stampa-in-english/2011/11/02/news/in-paraguay-hotel-with-ugly-nazi-past-lives-on-as-quaint-tropical-escape-1.36917231/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "iPronics 日本 導入",
+   "results": [
+    "https://www.statefarm.com/",
+    "https://jobs.statefarm.com/main/jobs",
+    "https://www.statefarm.com/agent/us/mo/lebanon/fred-hynes-fx1l41ys000",
+    "https://www.statefarm.com/agent/us/ct/ansonia/anne-coppola-n147s4h7000",
+    "https://newsroom.statefarm.com/state-farm-announces-2015-financial-results/",
+    "https://newsroom.statefarm.com/",
+    "https://jobs.statefarm.com/main/jobs/44060?lang=en-us",
+    "https://b2b.statefarm.com/content/dam/sf-library/en-us/secure/legacy/pdf/b2b/windstorm-or-hail-coverage-information.pdf",
+    "https://financials.statefarm.com/guest-pay/",
+    "https://retrieve-quote.statefarm.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "iPronics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://x.com/PikwikPack/status/1504895499576487938",
+    "https://x.com/PikwikPack/status/1623788405053177858",
+    "https://x.com/PikwikPack/status/1607013706013048832",
+    "https://x.com/PikwikPack/status/1325543315194990598",
+    "https://x.com/PikwikPack/status/1578083111925055499",
+    "https://x.com/PikwikPack/status/1327703026509942786"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "iPronics Japan",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "iPronics manufacturing customer case study",
+   "results": [
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "iPronics white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "iPronics founded funding employees revenue",
+   "results": [
+    "https://www.lastampa.it/esteri/la-stampa-in-english/2014/03/20/news/the-grotesquely-false-myth-that-the-mafia-doesn-t-kill-children-1.35779969/",
+    "https://www.lastampa.it/esteri/la-stampa-in-english/",
+    "https://www.lastampa.it/esteri/la-stampa-in-english/2017/10/12/news/venice-and-mose-story-of-a-failure-1.34401212/",
+    "https://www.lastampa.it/esteri/la-stampa-in-english/2011/11/02/news/in-paraguay-hotel-with-ugly-nazi-past-lives-on-as-quaint-tropical-escape-1.36917231/",
+    "https://www.lastampa.it/vatican-insider/en/",
+    "https://www.lastampa.it/esteri/la-stampa-in-english/2017/08/15/news/ferragosto-from-a-pagan-holiday-to-a-catholic-celebration-1.34436592/",
+    "https://www.lastampa.it/",
+    "https://www.lastampa.it/cronaca/2006/05/23/news/tutti-i-pizzini-di-provenzano-1.37156793/",
+    "https://www.lastampa.it/motori/",
+    "https://www.lastampa.it/asti/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com iPronics",
+   "results": [
+    "https://en.wikipedia.org/wiki/ChatGPT",
+    "https://platform.openai.com/onboarding?app=chat",
+    "https://learn.chatgpt.com/docs/web",
+    "https://chatgpt.com/",
+    "https://openai.com/index/chatgpt/",
+    "https://www.chatgpt.com/auth/login_with",
+    "https://openai.com/",
+    "https://apps.microsoft.com/detail/9nt1r1c2hh7j?hl=en-US&gl=US",
+    "https://learn.chatgpt.com/docs",
+    "https://chatgpt.com/plans/free/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "site:x.com iPronics",
+   "results": [
+    "https://express.mum.by/",
+    "https://www.mumnet.com/bg/about-mm",
+    "https://www.mumnet.bg/",
+    "https://mmex.mum.by/",
+    "https://mum.by/ru/contacts/",
+    "https://www.ozon.ru/category/konfety-30695/m-m-s-78359847/",
+    "https://www.mmtrbg.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com iPronics",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com iPronics",
+   "results": [
+    "https://www.similarweb.com/website/hdhub4u.com/competitors/",
+    "https://www.justwatch.com/in/movies",
+    "https://www.reddit.com/r/hdhub4u/",
+    "https://www.smartprix.com/bytes/hdhub4u-movie-download-2023-is-it-safe-and-legal-to-download-movies-in-india/",
+    "https://hdhub4u.med/",
+    "https://moviesanywhere.com/collection/4kuhdmovies",
+    "https://popcornflix.com/categories/movies",
+    "https://www.facebook.com/themarketmarie/",
+    "https://www.myclearwater.com/Parking-Transportation",
+    "https://www.myclearwater.com/Events-and-Meetings/The-Market-Marie"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "iPronics note 社長",
+   "results": [
+    "https://www.ampreviews.net/index.php?threads/spahunters.412/",
+    "https://www.ampreviews.net/index.php?threads/review-sweet-caroline-hamden.233885/",
+    "https://www.ampreviews.net/index.php?threads/empire-spa-shut-down.347258/",
+    "https://www.ampreviews.net/index.php?threads/review-chi-massage-anna-therapeutic.227373/",
+    "https://www.ampreviews.net/index.php?threads/table-showers.399510/",
+    "https://www.ampreviews.net/index.php?threads/review-grand-opening-no-name.396739/",
+    "https://www.ampreviews.net/index.php?threads/review-april-melody-day-spa.398404/",
+    "https://www.ampreviews.net/index.php?threads/central-jersey-trenton-hamilton-bordentown-ewing.397/page-2",
+    "https://www.ampreviews.net/index.php?threads/fantasia-day-spa-williamstown.256789/",
+    "https://ampreviews.net/index.php?threads/lower-manhattan.71478/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "iPronics X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/New_Orleans_Saints",
+    "https://www.neworleanssaints.com/",
+    "https://www.neworleanssaints.com/schedule/",
+    "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints",
+    "https://www.yardbarker.com/nfl/teams/new_orleans_saints/55",
+    "https://sports.yahoo.com/nfl/teams/new-orleans/?fr=sycsrp_catchall",
+    "https://saintswire.usatoday.com/",
+    "https://www.healthline.com/nutrition/is-cod-healthy",
+    "https://www.healthline.com/nutrition/peach-fruit-benefits",
+    "https://www.healthline.com/nutrition/benefits-of-plums-prunes"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）"
+ }
+}

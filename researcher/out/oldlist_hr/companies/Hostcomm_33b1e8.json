@@ -1,0 +1,1443 @@
+{
+ "name": "Hostcomm",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T08:54:57.135655+00:00",
+ "official_url": "https://www.hostcomm.net/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1111 Lincoln Rd, Miami Beach, Florida 33139, US",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Hostcomm builds five products — Connecta, Persona AI platform, RVX, Smart Websites and Communify UC — into your CRM, phones and payments — then runs the whole thing for you. Two decades of contact-centre engineering behind every deployment, live in weeks at a fixed price.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in the UK since 2004",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Five products. One vendor.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact center & predictive dialer",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive, power, preview and manual dialing with caller-ID reputation, Precall SMS warm-up and a built-in AI voice agent. Inbound, outbound and blended on one US-hosted platform.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "A Webflow site built at no build cost and run as a monthly service, with a Persona agent in the browser, pages constructed for AI crawlers and content published for you.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive, power, preview and manual modes. STIR/SHAKEN attestation via our US carrier, do-not-call enforcement and audit logging built in. Same-day setup, no software to install.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "The giants quote six figures for the integration and hand you a login. The AI startups hand you an API and wish you luck. We sit in the gap — experienced enough to build it properly, willing to do it at a fixed price, and around to run it afterwards.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Integration is where most AI projects stall — and where integrators pad the estimate to cover their risk. We've wired contact centers into Salesforce, HubSpot, Stripe and bespoke in-house systems since 2004, so we can quote it at a fixed price and deliver in weeks, not quarters.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "The integration and the subscription come from one team. When an API changes or someone renames a field, that's our problem, not your IT department's. One contract, one bill, 24/7 support and one number to call — no finger-pointing between your AI vendor, your integrator and your phone provider.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote visual assistance has reduced time to fix issues and reduced call-outs for initial assessments. It's reduced costs and our carbon footprint.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Property Services — Social Housing",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm builds and runs AI-powered contact-centre systems for you. We integrate AI voice, chat and email agents, a cloud predictive dialer, PCI DSS payments and your CRM into one working system — then run it as a managed subscription. Integration is the part that stalls most AI projects; we do it at a fixed price, live in weeks. Operating since 2004 on US-region AWS infrastructure.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Why not just buy from a bigger vendor or hire an integrator?",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm Partner Program | One Vendor, Five Products, Recurring Margin | Hostcomm",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm Partner Programme · US",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "One vendor. Five products.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Products on one contract",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "See the five products",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "the partner programme",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm Partner Programme",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "five integrated products",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A phone system from one supplier, a dialer from another, an AI agent from a startup, a website agency, and a video tool nobody integrated. Each one is a contract, a renewal, a support number and a finger to point.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Products that already work together — the AI agent hands off to dialer agents, RVX starts from a call, UC seats upgrade into any of them",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A second, third and fourth product to sell into an account you have already won",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "New ideas to take to your base every quarter, from a vendor that ships its own product",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Contact centre & predictive dialer",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Every product is a monthly subscription. Your margin applies to all five.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "US-hosted contact centre with predictive, power, preview and manual dialing, caller-ID reputation monitoring, Precall SMS warm-up and a built-in AI voice agent.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-guided live video over a browser link — no app — with annotations, AR measurement, OCR and PDF reports, so a remote expert can resolve what would otherwise be a site visit.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Field service, facilities management, insurance, utilities, property",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sell on avoided truck rolls; lands where your customers already run a field workforce.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "AI voice, chat, email, SMS and WhatsApp agents with adjustable autonomy per channel, warm human handoff and CRM integration — built and integrated by Hostcomm at a fixed price.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Any business with an inbound phone line or a lead-response problem",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Websites built to be found and cited by AI search — structured data, answer-ready content and an embedded Persona chat agent that engages and qualifies visitors.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A low-friction first sale for agencies: the AEO audit opens the door, the agent and the platform products follow.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The entry product for telecom and MSP partners; every UC seat is a future dialer, AI agent or RVX conversation.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Every partner gets Lauren as a single named contact — deal support, pricing, technical escalation and joint planning.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Different partners open with different products. The rest follow into the same account.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Connecta AI Predictive Dialer | US Cloud Dialer Software | Hostcomm",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "/ AI Predictive Dialer",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Connecta · US AI Predictive Dialer ·",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": ". Cloud-based, nothing to install: predictive, power, preview and manual modes with a live abandon-rate cap, STIR/SHAKEN attestation via our US carrier, caller-ID reputation monitoring, Precall SMS, a built-in AI voice agent, AI review of every call and Salesforce, HubSpot, Pipedrive and Zoho CRM screen-pop. Inbound, outbound and blended on one platform.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "2.3× · predictive · auto-pace",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Agent Assist listens live and suggests the next question; the summary pre-fills the wrap-up.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "US-hosted predictive dialer",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "— with caller-ID reputation monitoring, Precall SMS warm-up and a built-in AI voice agent — while staying inside",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "AI practice customers",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "New agents practise against AI customers with their own personality and objections, who warm to clear, honest agents and push back on pushy or vague ones. Started from My queue, with hold music, the script, recording and the outcome form — exactly like a real call.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Live transcription and tips during the call; at the end, a summary pre-fills the wrap-up and stays on the call, the lead’s history and My Calls. If transcription has a problem, the call carries on and Assist goes quiet.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Most dialers just place calls. Connecta protects your answer rate before the dial, routes every answer to the right place, guides the agent through the conversation and reviews the call when it ends — human agents and AI on one platform, one contract.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "sends a short, personalised text seconds before the dial, so the number that rings is one they recognise. Reply STOP and the call is cancelled and the number suppressed across every campaign. Meanwhile",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Personalised Precall SMS — STOP cancels the call",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Call cancelled · number suppressed",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive pacing runs with a live",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive, power, preview and manual modes",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "AMD rules you can tune, with measured precision",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive pacing · abandon cap 3% · auto-pause",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "guides the agent through qualification inside the live call — company, decision makers, sites, meters and rates — pre-filled from your CRM. Send the Letter of Authorization for DocuSign e-signature and export the lead to Salesforce, HubSpot, Pipedrive, Zoho CRM or FLG360 before hanging up.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Agent Assist summary pre-fills the notes",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Refer, resell or white-label the whole portfolio on one contract, with a partner manager you can phone.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm Partner Program | One Vendor, Five Products, Recurring Margin | Hostcomm",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm Partner Programme · US",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "the partner programme",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm Partner Programme",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "lets MSPs, telecom resellers, agencies and BPOs refer, resell or white-label",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "15–20% referral fees, 30–40% recurring reseller margin or 50%+ white-label margin",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A low-friction first sale for agencies: the AEO audit opens the door, the agent and the platform products follow.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Telecom resellers & VoIP providers",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Digital & marketing agencies",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Run AI-first answering with human escalation on Persona, dial on Connecta, and resolve field issues on RVX — white-labelled under your brand, with Hostcomm engineering behind it.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "MSPs, telecom resellers, agencies",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "BPOs, large agencies, platforms",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your price list",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "This is a production Persona agent, not a scripted demo. Ask it about the products, the tiers, or how the partner programme works — it's the same experience your customers' callers would get.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Referral partners earn 15–20% of first-year contract value. Reseller partners earn 30–40% recurring margin every month. White-label partners set their own pricing and typically earn 50% or more. Every tier includes onboarding, product training and a named partner manager.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Not for referral or reseller tiers. Hostcomm builds the integrations and runs the service; reseller partners handle first-line support and Hostcomm handles everything above that. White-label partners get full platform and API access and can go as deep as they like.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Is there a minimum commitment to become a partner?",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "No. The programme starts with a 15-minute introductory call with the partner manager. Referral partners have no volume commitment; reseller and white-label terms are agreed per partner.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Which markets does the Hostcomm partner programme cover?",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We are not a startup and we are not a reseller. We write the software, run the servers, answer the support line and sign month-to-month contracts — because after two decades we would rather be judged on this quarter's service than on a three-year lock-in.",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "The portfolio brought under one contract and one partner programme, with a named partner manager — the one-stop shop for the businesses and partners we serve.",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Turn your list into revenue without the TCPA risk",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive, power, preview and manual modes. STIR/SHAKEN attestation via our US carrier, do-not-call enforcement and audit logging built in. Same-day setup, no software to install.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "STIR/SHAKEN attestation via our US carrier, do-not-call enforcement, local-time calling windows, PCI DSS Level 1 — built into our own stack, not bought from a third party. The controls US teams need to keep TCPA exposure down.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The outbound dialer carries STIR/SHAKEN A-level attestation via our US carrier, enforces your do-not-call list and SMS STOP on every dial path, applies local-time calling windows, and keeps a timestamped audit log — the controls teams need to manage TCPA risk. Payments are PCI DSS Level 1, built into our own stack rather than resold.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your list into revenue —",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": ". Cloud-based, nothing to install: predictive, power, preview and manual modes with a live abandon-rate cap, STIR/SHAKEN attestation via our US carrier, caller-ID reputation monitoring, Precall SMS, a built-in AI voice agent, AI review of every call and Salesforce, HubSpot, Pipedrive and Zoho CRM screen-pop. Inbound, outbound and blended on one platform.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Live transcription and tips during the call; at the end, a summary pre-fills the wrap-up and stays on the call, the lead’s history and My Calls. If transcription has a problem, the call carries on and Assist goes quiet.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "An AI that does the “get through to the right person” part of B2B calls: navigates phone menus, waits on hold, asks the receptionist for the named contact, leaves a voicemail when invited, takes a callback time — and hands over to a human agent once the right person is on the line.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "US outbound calls carry A-level attestation through our US carrier, so carriers are less likely to label you “Spam Likely” — and Connecta reads each number’s attestation and spam status continuously.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Callbacks owned by an agent or a team, or dialed automatically when due",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "STIR/SHAKEN A-level attestation via our US carrier",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "STIR/SHAKEN A-level attestation via our US carrier on US outbound calls",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Set per campaign or per organization, including days of the week, and applied to all automatic dialing in the contact's local time — defaults to the federal 8am–9pm; set narrower windows where state law requires (e.g. Florida 8am–8pm)",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Owned by an agent or a team, or dialed automatically when due",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "US outbound calls carry STIR/SHAKEN A-level attestation via our US carrier. Connecta also reads each number’s attestation and spam-flag status through calleridreputation.com, pulls flagged numbers out of rotation automatically, and applies daily call limits per number.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Agent subscriptions and per-minute usage are listed in the pricing table below. Prices in USD.",
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "No hidden fees. Your subscription covers the platform and features listed. Voice minutes, SMS, and LLM API usage are billed at transparent per-unit rates shown in your dashboard.",
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm LLC established in Miami on US-region AWS: the same platform and the same engineering team, with local support and a US regulatory model — TCPA controls and STIR/SHAKEN attestation via our US carrier.",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive dialing, AI-powered lead scoring, personalised outreach at scale, and real-time conversation analytics give sales teams the edge — turning data into revenue with every interaction.",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "A-level attestation via our US carrier on outbound calls",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "Enghouse Systems is a consistently profitable company, which has grown both organically and through the acquisition of well-regarded specialists including AndTek, Arc, CosmoCom, Datapulse, IAT, IT Sonix, Presence Technology, Reitek, …",
+    "url": "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm USA Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Hostcomm USA",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Hostcomm USA?",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm USA generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Hostcomm USA have?",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd Revenue 2025: $770K Est.",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd has not published its revenue. GetLatka estimates it at about $770K a year (September 2025).",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": ", state no revenue: smaller UK companies may leave the profit and loss account out of the accounts they file.",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd employees",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd has 7 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "What is Hostcomm Ltd's revenue?",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Hostcomm Ltd's revenue at about",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Hostcomm Ltd have?",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email 25%",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous agents across voice, chat, email, SMS and WhatsApp with adjustable autonomy per channel, long-term memory and warm handoff to a human.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Hostcomm builds and runs AI-powered contact-centre systems for you. We integrate AI voice, chat and email agents, a cloud predictive dialer, PCI DSS payments and your CRM into one working system — then run it as a managed subscription. Integration is the part that stalls most AI projects; we do it at a fixed price, live in weeks. Operating since 2004 on US-region AWS infrastructure.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "AI voice, chat, email, SMS and WhatsApp agents with adjustable autonomy per channel, warm human handoff and CRM integration — built and integrated by Hostcomm at a fixed price.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Email the partner team",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "One-pagers, email sequences and a partner landing page per product, ready to use — and Hostcomm's own AEO work applied to your partner page if you want it.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Lauren Connors. She is the single named contact for every partner — deal support, pricing, technical escalation and joint go-to-market planning — and she can be reached by phone as well as email.",
+    "url": "https://www.hostcomm.net/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“When X, then Y” rules on what the AI finds: flag the call for review, email someone, tag the lead, add the number to do-not-call (opt-out rules), or send a signed webhook to another system.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Calls that never reached an agent — voicemail, no answer, AI-handled — are now stored and linked in call history too, without ever overwriting an agent recording.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "An AI that does the “get through to the right person” part of B2B calls: navigates phone menus, waits on hold, asks the receptionist for the named contact, leaves a voicemail when invited, takes a callback time — and hands over to a human agent once the right person is on the line.",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Dropped, or your voicemail message left",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Triggers: flag for review, email, tag the lead, add an opt-out to do-not-call, signed webhook",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Every call recorded and stored — including voicemail, no-answer and AI-handled calls",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Triggers: flag for review, email someone, tag the lead, add to do-not-call (opt-out rules), send a signed webhook",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "One-click introduction email to the decision maker",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "When-then rules on AI findings: flag for review, email, tag the lead, add to do-not-call (opt-out rules only), signed webhook",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Per-outcome rules (no answer, busy, voicemail, callback requested) timed automatically, with an optional maximum calls per lead",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Per-campaign: on/off, announcement played, agent pause allowed, retention period — retention enforced by the platform; every call stored and linked in call history, including voicemail, no-answer and AI-handled calls",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Guided in-call qualification (company, decision makers, sites, meters, rates), one-click intro email, DocuSign LOA e-signature with status tracking, signed-document repository, auto-export to CRM with retries",
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy voice, chat, and email AI agents. Pay for what you use — scale when you're ready.",
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Agent knowledge store — docs, Q&A, PDFs, emails",
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Email triage automation with Outlook & Gmail",
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "AI Voice, Email, and Chat agents",
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, you can upgrade or downgrade at any time. Changes take effect at your next billing cycle. Enterprise plans are customised — contact us to discuss.",
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "SMS and email session invite links",
+    "url": "https://www.hostcomm.net/pricing/onsight",
+    "pass": 1
+   },
+   {
+    "quote": "No. RVX works entirely in the browser. You send an SMS or email invite link, they tap it, and the session starts immediately. No download, no login.",
+    "url": "https://www.hostcomm.net/pricing/onsight",
+    "pass": 1
+   },
+   {
+    "quote": "Voice, chat, email and SMS agents with adjustable autonomy per channel, long-term memory and warm handoff to a human — built on the analytics layer, not bolted onto a demo.",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "info@hostcommsummit.com",
+    "url": "http://www.hostcommsummit.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Hostcomm has built and run contact-centre technology since 2004. The platform trusted by BT, HomeServe and Scottish Power in the UK came to the US in 2024 as Hostcomm LLC — same engineers, same software, US-region infrastructure and a Miami office.",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "The controls US operators need are in the platform, with the audit trail to prove what it did. Whether a campaign is compliant depends on your consent and policies; the tooling and the evidence are ours to provide.",
+    "url": "https://www.hostcomm.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語を含む多言語サポートの範囲は事前に確認が必要です",
+    "url": "https://mifar.net/ja/tools/hostcomm-ai-agent",
+    "pass": 3
+   },
+   {
+    "quote": "Q2. 日本語を含む多言語対応は可能ですか？",
+    "url": "https://mifar.net/ja/tools/hostcomm-ai-agent",
+    "pass": 3
+   },
+   {
+    "quote": "A2. Hostcomm AI Agentは主要な言語をサポートしていますが、日本語を含む特定の言語の対応可否や精度は、公式サイトの仕様を確認するか、直接サポートチームに問い合わせることを推奨します",
+    "url": "https://mifar.net/ja/tools/hostcomm-ai-agent",
+    "pass": 3
+   },
+   {
+    "quote": "日本語を含む複数の言語に対応しており、海外向け事業を展開している企業でも安心して導入して利用することができます",
+    "url": "https://my-best.ai/ai-tools/hostcomm-ai-agent/",
+    "pass": 3
+   },
+   {
+    "quote": "AIツールの情報を、日本のユーザーに向けて紹介しませんか",
+    "url": "https://my-best.ai/ai-tools/hostcomm-ai-agent/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Hostcomm | AI Contact Center, Built and Integrated for You — Hostcomm builds and runs AI-powered contact-centre systems for you. We integrate AI voice, chat and email agents, a cloud predictive dialer, PCI DSS payments and your CRM into one working system — then run it as a managed subscription.",
+    "url": "https://www.hostcomm.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm | ビジュアルアシスタンス付きハイブリッドAI顧客サービスプ... — Aug 5, 2025 · コストを削減し、顧客サービスを向上させるために、AIエージェント、遠隔ビジュアルアシスタンス、コンタクトセンターの自動化を組み合わせたオールインワンのハイブリッドインテリジェンスプラットフォーム、Hostcommをご覧ください。",
+    "url": "https://www.toolmage.com/ja/tool/hostcomm/",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm AI Agent - 全製品 — Hostcomm AI Agentとは？ Hostcomm AI Agentは、Eコマース事業者向けに設計されたAI駆動型のカスタマーサポート自動化ツールです。 ウェブチャット、メール、SNSなど、あらゆるカスタマーエンゲージメントチャネルを統合し、24時間365日シームレスな対応を実現します。",
+    "url": "https://mifar.net/ja/tools/hostcomm-ai-agent",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm AIカスタマーサービスエージェント - サポートの効率を向上... — Hostcomm AIエージェントは、迅速な質問への応答を提供し、ユーザーとのインタラクションを向上させる貴重なインサイトを提供することでカスタマーサービスを革新します。",
+    "url": "https://creati.ai/ja/ai-tools/hostcomm-ai-agent/",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm レビュー、機能、料金、代替ツール | ToolsDar — Hostcomm は Customer Support ワークフロー向けの AI ツールです。 機能、料金、利用シーン、代替ツールを比較しながら、導入候補を整理したいユーザーに適しています。 Hostcomm は Customer Support に関連する作業で検討できます。",
+    "url": "https://toolsdar.io/ja/tools/hostcomm",
+    "pass": 3
+   },
+   {
+    "quote": "HostComm™ 2027 — The Oil Industry Host Community Summit — HostComm™ 2027 brings oil and gas operators, regulators, host communities, traditional institutions, investors and development partners together in Lagos, 9–11 August 2027.",
+    "url": "http://www.hostcommsummit.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HostComm 2027 — Registration opens once pricing is finalized. Pass prices for HostComm 2027 are being confirmed — please check back soon.",
+    "url": "https://app.hostcommsummit.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm AI Agentとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · Hostcommは企業向けAI顧客対応エージェントサービスであり、電話、チャット、メールなど複数の連絡手段に対応し、自動で顧客の問い合わせ対応を行うシステムです。 長期的な顧客対話履歴を記憶し、自然な言葉遣いで応答を行い、企業のサポート業務全体を自動化して運用負担を大きく抑えます。 人手による顧客対応は時間や費用が多くかかり、休日や夜間の対応も困難です。 本サービスは年中無休で対応を続け、大量の問い合わせを同時に処理できます。 従来のサポート業務コストを削減しつつ、対応スピードを高め、顧客の待ち時間を減らして満足度を向上させることが可能です。 チャット、電話、メール、ショートメッセージなど様々な連絡経路を一つの管理画面でまとめて運用し、顧客からの連絡を漏らさず受け付けます。",
+    "url": "https://my-best.ai/ai-tools/hostcomm-ai-agent/",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd — New cloud dialler for small and medium-sized teams. Predictive dialer. Boost your outbound calling campaign by 300% Cloud contact centre. Platform for multi-modal live and AI agents. Interaction analytics . Automated QA and AI powered CX analytics. Remote visual assistance. Provide visual assistance remotely saving on travelling. AI Agents .",
+    "url": "https://www.hostcomm.co.uk/log-in",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Studies — Contact Centre, AI and RVX Results ... — How UK organisations use Hostcomm's contact centre, AI agents and RVX remote visual assistance, and the results they measured.",
+    "url": "https://www.hostcomm.co.uk/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm B2B Case Studies & Customer Successes — See how Hostcomm solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/hostcomm",
+    "pass": 3
+   },
+   {
+    "quote": "9 Hostcomm Case Studies, Success Stories, & Customer Stories ... — Hostcomm has a 4.8/5 star rating. Learn what their customers think, get 9 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Inspired Outsourcing saves hours and boosts ... — Inspired Outsourcing (Outsourcing/Offshoring) partnered with Hostcomm (Telecommunications) to solve key challenges. \"Inspired Outsourcing saves hours and boosts performance\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/hostcomm/case-study/inspired-outsourcing-saves-hours-and-boosts-performance",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd — CEB switched to Hostcomm in 2022 to improve their service and remote visual assistance is now critical to their continued success in this rapidly expanding sector, where the demand for solar energy and heat pump has increased substantially in recent months.",
+    "url": "https://www.hostcomm.co.uk/case-studies/clever-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm – Company Profile & Market Insights – 2026 — Discover Hostcomm's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/hostcomm",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm USA Revenue, Funding & Valuation - prospeo.io — Hostcomm is a leading provider of innovative, AI-powered customer service solutions, empowering 450 business customers with cutting-edge communication and support tools.",
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd Revenue 2025: $770K Est. - getlatka.com — Nov 19, 2026 · Hostcomm Ltd's accounts for the fiscal year ending Aug 2025, filed with UK Companies House, state no revenue: smaller UK companies may leave the profit and loss account out of the accounts they file.",
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm - Crunchbase Company Profile & Funding — Hostcomm is a leading provider of AI-powered customer service, cloud contact centre and remote visual assistance solutions that help businesses cut costs, improve efficiency and deliver exceptional customer experiences.",
+    "url": "https://www.crunchbase.com/organization/hostcomm",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd: Contact Details and Business Profile - RocketReach — Hostcomm Ltd is a Software Development, Telephony & Wireless, and Telecommunications company located in Exeter, England with $6.00 Million in revenue and 16 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/hostcomm-ltd-profile_b5f6b5bff42e8e4f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Hostcomm (@Hostcomm) / X Hostcomm’s cloud solutions enable your business to securely communicate, collaborate and engage customers from anywhere.",
+    "url": "https://x.com/Hostcomm",
+    "pass": 3
+   },
+   {
+    "quote": "#Hostcom - Search / X Hostcomm’s cloud solutions enable your business to securely communicate, collaborate and engage customers from anywhere.",
+    "url": "https://x.com/hashtag/Hostcom?f=user",
+    "pass": 3
+   },
+   {
+    "quote": "Fix issues faster with real-time visual guidance Remote ... Hostcomm (@HostcommAI). 13 views. Fix issues faster with real-time visual guidance Remote Visual Assistance cuts site visits, lowers costs, and speeds up resolutions using live video + AR.",
+    "url": "https://x.com/HostcommAI/status/1993941826471121131",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm (@Hostcomm) / X Hostcomm launches its AI Voicebot, which can conduct a wide variety of tasks 24h/day, with zero human intervention. Listening and learning using an AI “brain”, it can determine customer intent and respond in a human-like manner.",
+    "url": "https://x.com/Hostcomm",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hostcomm - LinkedIn Hostcomm is a leading provider of innovative, AI-powered customer service solutions, empowering 450 business customers with cutting-edge communication and support tools.",
+    "url": "https://www.linkedin.com/company/hostcomm-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Key - Director @ Hostcomm | Driving Strategic AI ... Director @ Hostcomm | Driving Strategic AI Solutions · With a long-standing passion for pioneering technology, Chris Key founded Hostcomm Ltd after more than 15 years in the customer service...",
+    "url": "https://www.linkedin.com/in/chris-key-765ba7215",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm | LinkedIn Hostcomm is a leading provider of innovative, AI-powered customer service solutions, empowering 450 business customers with cutting-edge communication and support tools.",
+    "url": "https://ru.linkedin.com/company/hostcomm-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Diana Valtierra Márquez - HostComm | LinkedInChris Key - CEO at Hostcomm | LinkedInJosué Valdez - HostComm | LinkedInSherea Kamdan - Sales Executive at Hostcomm Ltd | LinkedIn Experiencia: HostComm · Educación: Universidad de Guanajuato · Ubicación: México · 251 contactos en LinkedIn. Ver el perfil de Diana Valtierra Márquez en LinkedIn, una red profesional de más de... CEO at Hostcomm · Experienc",
+    "url": "https://mx.linkedin.com/in/diana-valtierra-hostcomm",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hostcomm - FacebookHostComm | Ciudad Guanajuato - FacebookHostcomm - Integrate Hostcomm's Voicebot into your... | FacebookHostcomm Ltd - FacebookHostcomm - Has your organisation started to deliver its ...Hostcomm - In our latest article, we've taken a look at ...Hostcomm - At Hostcomm, we create chatbots customised to ... Jun 19, 2022 · At Hostcomm, our speciality is providing UK Hosted Diallers f",
+    "url": "https://www.facebook.com/HostcommUK/",
+    "pass": 3
+   },
+   {
+    "quote": "HostComm | Ciudad Guanajuato - FacebookHostcomm - Integrate Hostcomm's Voicebot into your... | FacebookHostcomm Ltd - FacebookHostcomm - Has your organisation started to deliver its ...Hostcomm - In our latest article, we've taken a look at ...Hostcomm - At Hostcomm, we create chatbots customised to ... Jan 14, 2026 · \"Hoy celebramos más que un aniversario; celebramos 10 años de ser aliados de la ",
+    "url": "https://www.facebook.com/HostComm/",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm - Integrate Hostcomm's Voicebot into your... | Facebook Oct 5, 2021 · Integrate Hostcomm's Voicebot into your cloud-based Dialler: Hostcomm’s voice bot is an AI-driven outbound agent designed to maximise your call centre’s outbound talk time and sales opportunities.",
+    "url": "https://www.facebook.com/HostcommUK/posts/1943765502470474/",
+    "pass": 3
+   },
+   {
+    "quote": "Hostcomm Ltd - Facebook Hostcomm Ltd - Facebook ... Hostcomm Ltd",
+    "url": "https://www.facebook.com/Hostcomm-Ltd-101306248936315/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hostcomm.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hostcomm.net/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hostcomm.net/cloud-dialer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hostcomm.net/pricing/ai-agents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hostcomm.net/pricing/onsight",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hostcomm.net/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.toolmage.com/ja/tool/hostcomm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mifar.net/ja/tools/hostcomm-ai-agent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creati.ai/ja/ai-tools/hostcomm-ai-agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weblio.jp/content/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doko-hosting.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tokyocompo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hostcommsummit.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.hostcommsummit.com/register",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://my-best.ai/ai-tools/hostcomm-ai-agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hostcomm.co.uk/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/hostcomm",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/hostcomm/case-study/inspired-outsourcing-saves-hours-and-boosts-performance",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/hostcomm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hostcomm-usa-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/hostcomm.co.uk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/hostcomm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Hostcomm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Hostcom?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HostcommAI/status/1993941826471121131",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hostcomm-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/chris-key-765ba7215",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ru.linkedin.com/company/hostcomm-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/in/diana-valtierra-hostcomm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HostcommUK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HostComm/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HostcommUK/posts/1943765502470474/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Hostcomm-Ltd-101306248936315/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Hostcomm",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hostcomm 日本 導入",
+   "results": [
+    "https://www.hostcomm.net/",
+    "https://www.toolmage.com/ja/tool/hostcomm/",
+    "https://mifar.net/ja/tools/hostcomm-ai-agent",
+    "https://creati.ai/ja/ai-tools/hostcomm-ai-agent/",
+    "https://toolsdar.io/ja/tools/hostcomm",
+    "https://my-best.ai/ai-tools/hostcomm-ai-agent/",
+    "https://www.hostcomm.net/ai-agents"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hostcomm 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.weblio.jp/content/総代理店",
+    "https://doko-hosting.com/",
+    "http://tokyocompo.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://jpmktg.winbond.com/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://b-seeds.com/column/sole-agency-agreement"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Hostcomm Japan",
+   "results": [
+    "https://www.hostcomm.net/",
+    "http://www.hostcommsummit.com/",
+    "https://app.hostcommsummit.com/",
+    "https://my-best.ai/ai-tools/hostcomm-ai-agent/",
+    "https://www.hostcomm.co.uk/log-in",
+    "https://www.hostcomm.net/ai-agents",
+    "https://hostcomm.us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hostcomm manufacturing customer case study",
+   "results": [
+    "https://www.hostcomm.co.uk/case-studies",
+    "https://www.casestudies.com/company/hostcomm",
+    "https://www.featuredcustomers.com/vendor/hostcomm/case-studies",
+    "https://www.casestudies.com/company/hostcomm/case-study/inspired-outsourcing-saves-hours-and-boosts-performance",
+    "https://www.hostcomm.co.uk/case-studies/clever-energy",
+    "https://www.hostcomm.net/",
+    "https://www.simprogroup.com/case-studies/hostcomm-and-james-frew"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hostcomm white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.whitelabelcomm.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hostcomm founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/hostcomm",
+    "https://prospeo.io/c/hostcomm-usa-revenue",
+    "https://getlatka.com/companies/hostcomm.co.uk",
+    "https://www.crunchbase.com/organization/hostcomm",
+    "https://rocketreach.co/hostcomm-ltd-profile_b5f6b5bff42e8e4f",
+    "https://getlatka.com/companies/hostcomm.co.uk/competitors",
+    "https://growjo.com/company/Hostcomm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Hostcomm",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/nobhori/n/na5470d891196",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Hostcomm",
+   "results": [
+    "https://x.com/Hostcomm",
+    "https://x.com/hashtag/Hostcom?f=user",
+    "https://x.com/",
+    "https://x.com/HostcommAI/status/1993941826471121131",
+    "https://x.com/HostcommAI/status/2037111116430795216",
+    "https://x.com/vtherervx",
+    "https://x.com/jasper_frank",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Hostcomm",
+   "results": [
+    "https://www.linkedin.com/company/hostcomm-ltd",
+    "https://www.linkedin.com/in/chris-key-765ba7215",
+    "https://ru.linkedin.com/company/hostcomm-ltd",
+    "https://mx.linkedin.com/in/diana-valtierra-hostcomm",
+    "https://uk.linkedin.com/in/chris-key-43427424",
+    "https://mx.linkedin.com/in/josué-valdez-294b44166",
+    "https://uk.linkedin.com/in/sherea-kamdan-39a623158"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Hostcomm",
+   "results": [
+    "https://www.facebook.com/HostcommUK/",
+    "https://www.facebook.com/HostComm/",
+    "https://www.facebook.com/HostcommUK/posts/1943765502470474/",
+    "https://www.facebook.com/Hostcomm-Ltd-101306248936315/",
+    "https://www.facebook.com/HostcommUK/posts/1969079919939032/",
+    "https://www.facebook.com/HostcommUK/posts/2030919250421765/",
+    "https://www.facebook.com/HostcommUK/posts/1961899957323695/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hostcomm note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.hostcomm.net/",
+    "https://www.hostcomm.co.uk/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.hostcomm.net/ai-agents"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hostcomm X 投稿",
+   "results": [
+    "https://x.com/Hostcomm",
+    "https://www.hostcomm.net/",
+    "https://www.hostcomm.co.uk/",
+    "https://www.hostcomm.co.uk/log-in",
+    "https://x.com/hashtag/Hostcom?f=user",
+    "https://www.hostcomm.net/ai-agents",
+    "https://x.com/twitcasting_jp/status/2100831269575868441"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

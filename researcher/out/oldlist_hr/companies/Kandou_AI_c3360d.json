@@ -1,0 +1,886 @@
+{
+ "name": "Kandou AI",
+ "aliases": [],
+ "context": "旧営業リスト｜Electronics / Semiconductor Manufacturing｜未接触",
+ "researched_at": "2026-12-01T08:37:00.123005+00:00",
+ "official_url": "https://www.kandou.ai/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "TSMC presents Demo of the Year award to Kandou AI in Taiwan",
+    "url": "https://www.kandou.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "To build the world's most advanced high-speed connectivity solutions. We believe that the next generation of AI won't be defined by compute alone, but by how efficiently data moves between processors, memory, and systems. AI could transform civilization the way electricity did. But only if it becomes dramatically more accessible. That's what we're solving for.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "hire people,",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our customers are at the center of everything. We are obsessed with solving their toughest problems and enabling their success.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Quality without compromise",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "We build world-class products with uncompromising quality and we always deliver on our commitments.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to joining the financial industry, Srujan conducted cutting edge research in wireless communications and biomedical imaging. He is the author of several technology research publications on new MIMO coding techniques for wireless communications and phase contrast tomography for soft-tissue imaging.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Amin is the Chief Technology Officer and Co-Founder of Kandou AI and is one of Switzerland’s most inspiring entrepreneurs.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Kandou AI is a leading provider of high-speed, energy-efficient chip-to-chip link solutions to improve the way the world connects and communicates.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Taher Madraswala is the Chief Operating Officer of Kandou AI, bringing more than three decades of semiconductor leadership experience across silicon engineering, operations, and global scale-up. He oversees Kandou AI’s engineering and operations, leading execution of the company’s product roadmap from silicon development through customer delivery.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon business across automotive, graphics, and specialized silicon programs.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Earlier in his career, Taher served as President and CEO of Open-Silicon, where he led the company’s turnaround to a successful acquisition. He began his career at Intel, HAL Computer Systems, and HCL.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Product Management & Strategy",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Subhash leads Strategy at Kandou AI. Prior to joining Kandou AI, he helped launch new product categories including Mobile Application Acceleration at Kwicr, and Packet over Glass (APM).",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "He had many senior executive roles at multiple start-ups and public companies including Kwicr, AMCC, Cape Semiconductor, Kodiak Venture Partners, and TranSwitchCorp, and has served as either a board member or adviser for multiple private venture-backed companies.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Sridhar Lakshminarayana is Senior Vice President of Business Development and Sales at Kandou AI, where he leads the company’s global commercial strategy and customer engagement across hyperscalers and the broader AI infrastructure ecosystem.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "With over 30 years of experience in the semiconductor industry, Sridhar has a proven track record of scaling complex connectivity technologies from early design wins to high-volume deployment, bridging engineering innovation with real-world adoption across hyperscale, networking, consumer, IoT, and telecom markets.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to Kandou AI, Sridhar served as VP of Worldwide Sales at Alphawave Semi-Qualcomm Inc. , where he led connectivity DSP engagements with leading hyperscalers and ecosystem partners, focusing on high-speed optical and electrical interconnect for scale-up and scale-out architectures.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Earlier in his career, he held leadership roles across sales, product marketing, and field applications at Broadcom, Semtech, and PMC-Sierra (now part of Microchip).",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Armin Tajalli has been with Kandou AI since 2011, as part of the initiating team of the company. Prior to that, he worked as a post-doctoral fellow with Professor Amin Shokrollahi at EPFL, Lausanne, Switzerland.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Robert leads Kandou AI’s intellectual property group and is responsible for curating and enforcing all aspects of Kandou AI’s IP.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "He was also an equity partner at patent boutique MBHB in Chicago where he specialized in patent prosecution and patent litigation, prior to starting up a new in-house patent prosecution team at InterDigital Communications in the Philadelphia area.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Karen brings to Kandou AI more than 20 years of professional HR experience, building strong relationships and developing exceptional careers across the semiconductor industry.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Jay has extensive experience in architecting and shipping server and data storage systems for data centers. At Kandou AI, he uses this background to identify key problems to apply our technology to, and to develop product architectures for these problems.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Anant heads Engineering and has overall responsibility for conceptualization, design, development and productization of Kandou AI’s products and silicon IP.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "He was Product Design Manager at Innovative Silicon S.A., responsible for the development and deployment of Z-RAM® based memory IP for both the embedded and DRAM markets. The technology was licensed by AMD and Hynix Semiconductor, and the company was acquired by Micron Technologies in 2010.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're a small team that delivers big things. We tackle some of the hardest problems in AI infrastructure. Problems that have the",
+    "url": "https://www.kandou.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We hire people who aspire to be world-class in their craft, are exceptional at what they do, and possess deep curiosity to push the boundaries of what's possible.",
+    "url": "https://www.kandou.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Working at Kandou AI has been a great experience for me thanks to the diversity of interesting projects and tasks, learning and growth opportunities, room for creativity, friendly and collaborative working environment. I particularly appreciate the motivating and supportive management at every level, which encourages to perform at your best and fosters professional development.\"",
+    "url": "https://www.kandou.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Torus Building, Rankine Ave., Scottish Enterprise Technology Park, East Kilbride, Scotland - G75 0QF",
+    "url": "https://www.kandou.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "to commercialize its Regli PCIe 5.0 retimer product. Now rebranded as Kandou AI, the company has shipped over 20 million silicon units using its technology and recently expanded its global engineering footprint with a new design center in Hyderabad, India.",
+    "url": "https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "This new capital infusion will accelerate the company’s strategic priorities:",
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Scaling Production: Manufacturing ramp-up of Kandou AI’s high-performance AI connectivity chips",
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "pass": 3
+   },
+   {
+    "quote": "The funding announcement follows a period of significant execution for Kandou AI, including, successful tapeout of its next-generation SerDes technology, increased momentum in its existing retimer businesses, expansion of global engineering footprint with a new design center in Hyderabad, India and addition of key industry veterans to its executive team.",
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Company profiles on startup.ch",
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "pass": 3
+   },
+   {
+    "quote": "The H1 2026 update analyses investment in Swiss start-ups during the first six months and provides an insight into the sentiment amongst VC investors. You can download the 16-page PDF from",
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "pass": 3
+   },
+   {
+    "quote": "See full Kandou AI profile",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI designs high-speed, pin- and energy-efficient chip-to-chip links, SerDes, and related technologies. The company increases bit-rate and reach while reducing power consumption in serial links. Kandou AI's team in Switzerland, the UK, and the US develops approaches for higher bandwidth demands.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI's valuation has grown 5.1x from $78M at its Series B in July 2018 to $400M in March 2026, across 2 priced rounds.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Previous funding includes Series A $10M in 2012, Private Equity $15M in 2016 led by Bessemer Venture Partners, Series C $92.5M in 2020 with Climb Ventures, Swiss Select Opportunities, and Bessemer, and Series D $75M in 2021 with DC Investment Partners and Bessemer.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "On July 24-25, 2018, Kandou Bus closed its Series B funding round, raising $15M led by Bessemer Venture Partners and Walden International. The post-money valuation was $78.35M. The funding supports expansion of research, development, productization, and deployment of Chord signaling SerDes IP licensing and chip solutions in response to growing customer demand.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou had accomplished critical R&D milestones and key design wins prior to the round. Bessemer Venture Partners, a $5B global VC firm, and Walden International, managing $2.7B with investments in over 500 companies, backed the round.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "This data is available for Pro users. Sign up to see all 17 Kandou AI investors.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI competitors include listed companies like SemiFive and Xanadu, and private ones like JLQ Technology, Quadric, XINYI Information Technology Ltd and Dixin Gravity Technology.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Public and private companies comparable to Kandou AI",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI is still privately-owned, but its public comps include",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "This data is available for Pro users. Sign up to see all",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "No, Kandou AI is a private, VC-backed company.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "SemiFive Inc is engaged in providing engineering services for developing dedicated semiconductors optimized for the specifications of World-wide clients, leveraging semiconductor design platform's core technology. Its technologies include: Platform Technology; Logic Design; Physical Design; Package and Board; Software; and Analog Bits.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "XINYI Information Technology Ltd is a 5G IoT SoC vendor with R&D centers in Shanghai, Nanjing, Chengdu, and Singapore, plus sales offices in Xi'an, Chongqing, Shenzhen, and a supply chain hub in Hong Kong. The company develops comprehensive chip solutions leveraging expertise from alumni of Broadcom, Qualcomm, Intel, Maxlinear, and top universities including UCLA, Tsinghua, and Peking University.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Enfabrica is a fabless semiconductor company developing high-performance networking chips for AI data centers. It created the Accelerated Compute Fabric SuperNIC, a GPU networking chip. This technology interconnects thousands of GPUs in AI clusters, reducing latency and boosting efficiency for hyperscale providers.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon business across automotive, graphics, and specialized silicon programs.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "The new capital will fund the manufacturing ramp-up of Kandou AI’s high-performance connectivity chips, deepen partnerships with hyperscale and AI infrastructure customers globally, and advance the company’s next-generation chip and IP portfolio targeting multi-terabit connectivity beyond the 448G barrier.",
+    "url": "https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Scaling Production: Manufacturing ramp-up of Kandou AI’s high-performance AI connectivity chips",
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Axera is designing AI system-on-chips for edge computing applications. The NPU-powered SoCs like the AX650A deliver up to 12 TOPS performance for computer vision in smart cameras and drones. Shenzhen-headquartered, Axera supplies semiconductors to surveillance firms and IoT device manufacturers worldwide.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon business across automotive, graphics, and specialized silicon programs.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "【速報】中国 日本人の「ビザ免除措置」2年間延長を発表",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/2548995",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Earlier in his career, Taher served as President and CEO of Open-Silicon, where he led the company’s turnaround to a successful acquisition. He began his career at Intel, HAL Computer Systems, and HCL.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Earlier in his career, he held leadership roles across sales, product marketing, and field applications at Broadcom, Semtech, and PMC-Sierra (now part of Microchip).",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Armin Tajalli has been with Kandou AI since 2011, as part of the initiating team of the company. Prior to that, he worked as a post-doctoral fellow with Professor Amin Shokrollahi at EPFL, Lausanne, Switzerland.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "He was Product Design Manager at Innovative Silicon S.A., responsible for the development and deployment of Z-RAM® based memory IP for both the embedded and DRAM markets. The technology was licensed by AMD and Hynix Semiconductor, and the company was acquired by Micron Technologies in 2010.",
+    "url": "https://www.kandou.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "The new capital will fund the manufacturing ramp-up of Kandou AI’s high-performance connectivity chips, deepen partnerships with hyperscale and AI infrastructure customers globally, and advance the company’s next-generation chip and IP portfolio targeting multi-terabit connectivity beyond the 448G barrier.",
+    "url": "https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI competitors include listed companies like SemiFive and Xanadu, and private ones like JLQ Technology, Quadric, XINYI Information Technology Ltd and Dixin Gravity Technology.",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Is Kandou AI publicly listed?",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Kandou AI — Kandou AI Kandou.ai https://w.kandou.com",
+    "url": "https://w.kandou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI raises USD 225 million | GGBa — Kandou AI raises USD 225 million | GGBa Greater Geneva Bern area (GGBa) https://ggba.swiss > Home > Newsroom",
+    "url": "https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Supply Chain Excellence - Kandou AI — Supply Chain Excellence - Kandou AI Kandou.ai https://w.kandou.com > supply-chain-...",
+    "url": "https://w.kandou.com/supply-chain-excellence/",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI closes $225m Series A round to break memory ... — Kandou AI closes $225m Series A round to break memory ... Startupticker.ch https://www.startupticker.ch > news",
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI 2026 Company Profile - PitchBook — Kandou AI 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/98308-99",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI Secures Strategic Funding to Redefine AI ... — Kandou AI Secures Strategic Funding to Redefine AI ... Kandou.ai https://kandou.com > news > 2026-03...",
+    "url": "https://kandou.com/news/2026-03-23-kandou-ai-secures-strategic-funding-to-redefine-ai-connectivity-and-break-memory-bottlenecks-in-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI Valuation, Funding & Investors - Multiples.vc — Kandou AI Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI , the Swiss semiconductor startup that ... - Instagram — Kandou AI , the Swiss semiconductor startup that ... - Instagram Instagram https://www.instagram.com > DWRc...",
+    "url": "https://www.instagram.com/p/DWRcDQkFE55/?hl=ja",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "to commercialize its Regli PCIe 5.0 retimer product. Now rebranded as Kandou AI, the company has shipped over 20 million silicon units using its technology and recently expanded its global engineering footprint with a new design center in Hyderabad, India.",
+    "url": "https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Kandou AI - X Kandou AI - X X https://x.com > @kandoubus",
+    "url": "https://x.com/kandoubus/status/1917959635874521316",
+    "pass": 3
+   },
+   {
+    "quote": "KTR on X: \"Launched Kandou AI's India journey in Hyderabad ... KTR on X: \"Launched Kandou AI's India journey in Hyderabad ... X https://x.com > @KTRBRS",
+    "url": "https://x.com/KTRBRS/status/2075495173547782508",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kandou AI - LinkedIn Kandou AI - LinkedIn LinkedIn Schweiz https://ch.linkedin.com > kandou-ai",
+    "url": "https://ch.linkedin.com/company/kandou-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI to Open India Chip Design ... - LinkedIn Kandou AI to Open India Chip Design ... - LinkedIn LinkedIn https://www.linkedin.com > posts > k...",
+    "url": "https://www.linkedin.com/posts/kandou-ai_kandou-ai-to-open-india-chip-design-headquarters-activity-7481299847908634624-_cQi",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou AI : 15 Years of Innovation in High-Speed Data Kandou AI : 15 Years of Innovation in High-Speed Data LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/venturelab_top100ssu-swissstartups-activity-7384143545076633600-nsmw",
+    "pass": 3
+   },
+   {
+    "quote": "Kandou becomes Kandou AI , appoints new CEO - LinkedIn Kandou becomes Kandou AI , appoints new CEO - LinkedIn LinkedIn https://www.linkedin.com > posts > k...",
+    "url": "https://www.linkedin.com/posts/kandou-ai_kandou-is-becoming-kandou-ai-our-new-strategy-activity-7318166438010064901-Dw47",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Launched Kandou AI's India journey in Hyderabad today ... Launched Kandou AI's India journey in Hyderabad today ... Facebook https://www.facebook.com > KTRTRS > posts > launched...",
+    "url": "https://www.facebook.com/KTRTRS/posts/launched-kandou-ais-india-journey-in-hyderabad-todayheadquartered-in-switzerland/1583042119846304/",
+    "pass": 3
+   },
+   {
+    "quote": "Highlights from the launch of Switzerland-based Kandou AI's ... Highlights from the launch of Switzerland-based Kandou AI's ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/KTRTRS/videos/highlights-from-the-launch-of-switzerland-based-kandou-ais-india-operationsthe-c/1562366051998409/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kandou.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kandou.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kandou.ai/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6a44b145cb5466739ab3c0d3/6a4f67eb863f920681f426b4_Bessemer%20Venture%20Partners.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6a44b145cb5466739ab3c0d3/6a4f67b66eb44345bf6c5929_Fayeweather%20Capital%20Partners.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://str.toyokeizai.net/books/9784492962411/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/2548995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/jp/news/articles/2026-03-23/TCCY2UKK3NYB00",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/jp/node/jp-84676",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-spt.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tomorrow-net.co.jp/news/topic-news-20250318/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://emilai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaopiz.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/jp/news/articles/2026-03-23/TCCY2UKK3NYB00",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://w.kandou.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/2548995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://w.kandou.com/supply-chain-excellence/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wolfbot.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vssslczcZCs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stammer.ai/post/best-white-label-ai-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/98308-99",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kandou.com/news/2026-03-23-kandou-ai-secures-strategic-funding-to-redefine-ai-connectivity-and-break-memory-bottlenecks-in-ai/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/kandou-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kandou/__nDSkouKtukfRzSI3t62bSBKSvaaWitXCBAA63RkloWQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kandoubus/status/1917959635874521316",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KTRBRS/status/2075495173547782508",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/company/kandou-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/kandou-ai_kandou-ai-to-open-india-chip-design-headquarters-activity-7481299847908634624-_cQi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/venturelab_top100ssu-swissstartups-activity-7384143545076633600-nsmw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/kandou-ai_kandou-is-becoming-kandou-ai-our-new-strategy-activity-7318166438010064901-Dw47",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KTRTRS/posts/launched-kandou-ais-india-journey-in-hyderabad-todayheadquartered-in-switzerland/1583042119846304/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KTRTRS/videos/highlights-from-the-launch-of-switzerland-based-kandou-ais-india-operationsthe-c/1562366051998409/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KTRTRS/posts/launched-kandou-ais-india-journey-in-hyderabad-todayheadquartered-in-switzerland/1583042119846304/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kandou AI 日本 導入",
+   "results": [
+    "https://str.toyokeizai.net/books/9784492962411/",
+    "https://newsdig.tbs.co.jp/articles/withbloomberg/2548995",
+    "https://www.bloomberg.com/jp/news/articles/2026-03-23/TCCY2UKK3NYB00",
+    "https://www.semi.org/jp/node/jp-84676",
+    "https://japan-ai.co.jp/case-study/",
+    "https://www.cognizant.com/jp/ja/insights/blog/articles/japan-generative-ai-adoption",
+    "https://www.amazon.co.jp/%E6%84%9F%E5%8B%95AI-%E3%80%8C%E4%BA%BA%E3%81%AE%E5%BF%83%E3%80%8D%E3%81%8C%E4%BE%A1%E5%80%A4%E3%82%92%E9%AB%98%E3%82%81%E3%82%8B%E4%BC%81%E6%A5%AD%E5%A4%89%E9%9D%A9%E8%AB%96-%E5%85%AB%E6%9C%A8-%E5%85%B8%E8%A3%95/dp/4492962417",
+    "https://j-aix.or.jp/journal/",
+    "https://www.softbank.jp/biz/about/ai/",
+    "https://semimap.ai/site/semiconductor-company-research/kandou-ai/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Kandou AI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ai-spt.co.jp/company/message/",
+    "https://www.tomorrow-net.co.jp/news/topic-news-20250318/",
+    "https://emilai.co.jp/",
+    "https://kaopiz.com/about-us/",
+    "https://kizuna-group.jp/",
+    "https://www.rr-hds.co.jp/company/about/know/",
+    "https://www.hms-global.com/",
+    "https://tow.co.jp/company/",
+    "https://compalyze.co.jp/company/7010903005988",
+    "https://www.kandou.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kandou AI Japan",
+   "results": [
+    "https://www.kandou.ai/",
+    "https://www.bloomberg.com/jp/news/articles/2026-03-23/TCCY2UKK3NYB00",
+    "https://w.kandou.com/",
+    "https://newsdig.tbs.co.jp/articles/withbloomberg/2548995",
+    "https://kandoai.co.jp/",
+    "https://www.businesswire.com/news/home/20260714187573/en/Kandou-AI-Selects-Baya-Systems-to-Power-Its-Attack-on-the-AI-Memory-Wall",
+    "https://kandoo.ai/about",
+    "https://ch.linkedin.com/company/kandou-ai",
+    "https://www.eetimes.com/kandou-ai-raises-225m-in-series-a-funding/",
+    "https://www.kandou.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Kandou AI manufacturing customer case study",
+   "results": [
+    "https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/",
+    "https://w.kandou.com/supply-chain-excellence/",
+    "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai",
+    "https://www.controleng.com/four-ai-case-study-successes-in-industrial-manufacturing/",
+    "https://www.instagram.com/reel/DapxV_quYIB/",
+    "https://www.dataiku.com/blog/ai-for-manufacturing-use-case-guide",
+    "https://f7i.ai/case-studies",
+    "https://www.youtube.com/watch?v=8ooFtTGbefo&vl=ja",
+    "https://www.casestudies.com/company/altair/case-study/altair-solutions-enable-rapid-growth-for-wired-connectivity-leader-kandou"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kandou AI white label OR reseller OR partner program",
+   "results": [
+    "https://wolfbot.ai/partners",
+    "https://www.youtube.com/watch?v=vssslczcZCs",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://stammer.ai/post/best-white-label-ai-software",
+    "https://www.reddit.com/r/SaaS/comments/1d3s9sd/recommendations_for_an_allinone_ai_saas_platform/",
+    "https://www.agentz.ai/partners",
+    "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kandou AI founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/98308-99",
+    "https://kandou.com/news/2026-03-23-kandou-ai-secures-strategic-funding-to-redefine-ai-connectivity-and-break-memory-bottlenecks-in-ai/",
+    "https://multiples.vc/private-comps/kandou-ai",
+    "https://tracxn.com/d/companies/kandou/__nDSkouKtukfRzSI3t62bSBKSvaaWitXCBAA63RkloWQ",
+    "https://www.instagram.com/p/DWRcDQkFE55/?hl=ja",
+    "https://www.crunchbase.com/organization/kandou-bus",
+    "https://pulse2.com/kandou-ai-225-million-raised-for-ai-connectivity-and-memory-bottleneck-solutions/",
+    "https://dealroom.co/companies/kandou-ai/",
+    "https://www.linkedin.com/posts/traded-venture-capital_venturecapital-kandouai-aminshokrollahi-activity-7442234772166180864-OopJ",
+    "https://www.cbinsights.com/company/kandou/financials"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com Kandou AI",
+   "results": [
+    "https://note.com/fluere_alpha/n/ne65eab7c8a33",
+    "https://note.com/natty_yarrow1907/n/n8c0c0a01f278",
+    "https://note.com/mmgrr/n/n869c6a0af022",
+    "https://note.com/athuman/n/n6adc6366ed30",
+    "https://note.com/ilujapan/n/ncd01ace158d9",
+    "https://note.com/lycorp_recruit/n/ndb45d65fb6e2",
+    "https://note.com/moddah/n/n31a7c9fd0c6e",
+    "https://note.com/akikito/n/n2246bd61b0bc",
+    "https://note.com/toyodaken/n/n790d1c2a09ea",
+    "https://note.com/kandousoukolfc/n/n9099bbcc229b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Kandou AI",
+   "results": [
+    "https://x.com/kandoubus/status/1917959635874521316",
+    "https://x.com/KTRBRS/status/2075495173547782508",
+    "https://x.com/SrujanLinga",
+    "https://x.com/KTRBRS/status/2076211073653645615",
+    "https://x.com/allegory_cap/status/2106669348588814500",
+    "https://x.com/tmiyatake1/status/2036233784216133720",
+    "https://x.com/OliverMolander/status/2076940525026902059",
+    "https://x.com/micaholic1981/status/2108877491620528633",
+    "https://x.com/masahirochaen/status/2124034020510228486"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Kandou AI",
+   "results": [
+    "https://ch.linkedin.com/company/kandou-ai",
+    "https://www.linkedin.com/posts/kandou-ai_kandou-ai-to-open-india-chip-design-headquarters-activity-7481299847908634624-_cQi",
+    "https://www.linkedin.com/posts/venturelab_top100ssu-swissstartups-activity-7384143545076633600-nsmw",
+    "https://www.linkedin.com/posts/kandou-ai_kandou-is-becoming-kandou-ai-our-new-strategy-activity-7318166438010064901-Dw47",
+    "https://www.linkedin.com/pulse/kandou-ai-rings-bell-wall-street-kandou-ai-ryn6e",
+    "https://www.linkedin.com/posts/tech-funding-news_maverick-silicon-softbank-back-kandou-ai-activity-7444405553436684289-tyly",
+    "https://ch.linkedin.com/jobs/view/characterization-lead-at-kandou-ai-4478591385",
+    "https://www.linkedin.com/in/rjirvine",
+    "https://tw.linkedin.com/jobs/view/operations-planner-at-kandou-ai-4473259756",
+    "https://www.linkedin.com/company/kandou-ai"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Kandou AI",
+   "results": [
+    "https://www.facebook.com/KTRTRS/posts/launched-kandou-ais-india-journey-in-hyderabad-todayheadquartered-in-switzerland/1583042119846304/",
+    "https://www.facebook.com/KTRTRS/videos/highlights-from-the-launch-of-switzerland-based-kandou-ais-india-operationsthe-c/1562366051998409/",
+    "https://www.facebook.com/kandoucrafts/posts/new-kandou-bottle-bag-pattern-is-now-live-in-our-etsy-shop-however-try-as-i-migh/1723323653135097/",
+    "https://www.facebook.com/kandoucrafts/posts/trio-sling-backpack-joins-the-kandou-patterns-collection-on-monday-i-thought-you/1422629146537884/",
+    "https://www.facebook.com/KTRTRS/posts/highlights-from-the-launch-of-switzerland-based-kandou-ais-india-operations-the/1584533826363800/",
+    "https://www.facebook.com/kandoucrafts/posts/hello-its-been-a-while-but-ive-been-working-hard-on-something-i-hope-youre-going/1572624021538395/",
+    "https://www.facebook.com/AI/posts/%E4%BB%8A%E5%A4%9C%E3%81%AF-%E7%9C%A0%E3%82%8C%E3%81%AC%E5%A4%9C%E3%81%AF-%E3%81%A7%E3%81%A3%E3%81%99-%E3%81%BF%E3%81%A6%E3%81%BE%E3%81%99%E3%81%8B%E3%81%BF%E3%81%AA%E3%81%95%E3%82%93-%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%82%B2%E3%82%B9%E3%83%88%E3%82%82%E8%BC%9D%E3%81%84%E3%81%A6%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%BE%E3%81%95%E3%81%8B%E3%81%AE%E7%95%AA%E7%B5%84%E3%81%A7%E3%81%AF%E5%90%8D%E5%89%8D%E8%A8%80%E3%81%88%E3%81%AA%E3%81%84%E3%81%A7%E3%81%99%E3%81%8C%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%81%A7%E7%AC%91%E3%81%A3%E3%81%A6%E6%9C%80%E5%BE%8C%E3%81%AF%E6%84%9F%E5%8B%95%E3%81%A7%E6%9C%AC%E5%BD%93%E3%81%AB%E7%B4%A0%E6%95%B5%E3%81%AA%E6%96%B9%E3%81%A7%E7%B4%A0%E6%95%B5%E3%81%AA/1651044003051017/",
+    "https://www.facebook.com/AI/posts/%E4%BB%8A%E6%97%A5%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%AB%E6%84%9F%E5%8B%95%E3%81%A7%E3%81%97%E3%81%9F-%E5%AD%90%E4%BE%9B%E9%81%94%E3%81%AE%E5%A3%B0%E3%81%A8%E8%A1%A8%E6%83%85%E3%81%8C%E3%81%99%E3%81%94%E3%81%8F%E3%83%94%E3%83%A5%E3%82%A2%E3%81%A7%E3%82%82%E3%81%86%E6%B6%99%E6%B6%99%E3%81%AEn%E3%82%B3%E3%83%B3%E3%81%A7%E3%81%97%E3%81%9F%E3%81%AD-%E7%89%B9%E3%81%AB%E6%8E%88%E8%B3%9E%E5%BC%8F%E5%BE%8C%E3%81%AE%E5%85%A8%E5%93%A1%E3%81%AE%E6%9C%80%E5%BE%8C%E3%81%AE%E6%AD%8C%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%AB%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%84%E3%82%82%E3%81%AE%E3%82%92%E8%81%B4%E3%81%8B%E3%81%9B%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE/1683270286495055/",
+    "https://www.facebook.com/groups/denimupcyclers/posts/9012542495506279/",
+    "https://www.facebook.com/kandouapp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Kandou AI note 社長",
+   "results": [
+    "https://www.verve.vc/blog/kandou-ai-redefining-chip-connectivity/",
+    "https://www.instagram.com/p/DWRcDQkFE55/?hl=ja",
+    "https://www.facebook.com/KTRTRS/posts/launched-kandou-ais-india-journey-in-hyderabad-todayheadquartered-in-switzerland/1583042119846304/",
+    "https://pitchbook.com/profiles/company/98308-99",
+    "https://note.com/yosuke77/n/n355eef2a2668",
+    "https://newsdig.tbs.co.jp/articles/withbloomberg/2548995",
+    "https://www.youtube.com/shorts/KLy9f-TGcmI",
+    "https://note.com/ai_shacho",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.kandou.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Kandou AI X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=VHGqD0sAZ9M",
+    "https://x.com/masahirochaen/status/1865255014501093667",
+    "https://tech-lab.sios.jp/archives/54667",
+    "https://boostx-inc.com/blog/x-twitter-ai-btob-posting/",
+    "https://zenn.dev/yamk/articles/xmcp-vs-computer-use-x-research",
+    "https://onepoint-bt.com/archives/1390",
+    "https://www.asahi.com/articles/DA3S16373468.html",
+    "https://japan.cnet.com/article/35208593/",
+    "https://note.com/itobackoffice/n/n488b910b6185",
+    "https://x.com/kandoubus"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）"
+ }
+}

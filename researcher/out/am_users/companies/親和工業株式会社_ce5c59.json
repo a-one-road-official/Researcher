@@ -1,0 +1,830 @@
+{
+ "name": "親和工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T08:43:19.459183+00:00",
+ "official_url": "https://www.shinwa-co.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒332-0021 埼玉県川口市西川口6-7-14",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　秋元　亮二",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "70名",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック製品の製造販売。 医薬品、バイオ関連、及び食品用途のプラスチック容器及びプラスチック製品を主力と致しております。",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社デジタルデザイン",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "その過程で3D-CADへの対応、製品設計、流動解析、金型設計サービスを積極的に展開し、受託加工に留まらないサービスをお客様に提供しています",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "最先端医療機器メーカー様や海外の大手製薬メーカー様など、様々なお客さまのニーズにお応えするため、高い技術力と徹底した品質管理によりプラスチック製品をご提供いたします",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは最先端医療機器メーカー様から大手食品メーカー様まで、様々なお客さまのニーズにお応えするため、高い技術力と徹底した品質管理によりプラスチック製品をご提供いたします",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界向け製品に対応できる設備環境を整えております",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "このような高い衛生環境で製造する事でお客様に安心してご利用いただける製品をご提供しています",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "開発工程から製品が出来るまでの、事例の一部をご紹介いたします",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医薬品、バイオ関連、及び食品用途のプラスチック容器及びプラスチック製品を主力と致しております",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造と成形を営み、主に化粧品関連、工業部品関連の製品を生産",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元形状製品の引き合いが増加した為、3D-CADを導入",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "成形技術を生かした製品設計、流動解析、金型設計のサービスを開始",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオ、歯科、メディカル用途の受注が増加したため新工場建設し、クリーンルームを完備（クラス10,000）衛生環境を必要とする製品に特化して生産",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元データの作成、加工による、製品設計、解析、金型設計の引き合いが増加したため、関係会社（株）デジタルデザインを設立",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "8月 医療用プラスチック製品の生産の為、特注M/Cを2台新設",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界向け製品について、クラス10,000以下に管理された衛生環境で 製造する事でお客様に安心してご利用いただける製品をご提供致します",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はDNase-free、RNase-free、エンドトキシンフリーの製品をお届けすることができます",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "当社独自の3D技術を駆使し、製品の規格から量産立ち上げまで全面的にお客様をバックアップできる体制をご用意しております",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "試薬についても、ThermoFisher製の試薬を使用することができ、設備やシステムだけでなく、試薬も最高品質でラインナップしています",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "同時に50検体の検査が可能で、当社で成形した医療用プラスチック製品のDNAフリー・RNase/DNaseフリーを保証いたします",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "また当社では、検査後に独自の製品試験書をご提供いたします",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "世界の医療現場で使われる、高品質なプラスチック製品を",
+    "url": "https://www.shinwa-co.com/recruit-2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発コストは設計段階で70%以上決まると言われています",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を形成する部品が果たす機能はそのままに、お客様の製品の機能向上や市場の価格競争力の向上など、これまで開発設計者様と一緒になり成形工程を見据えてた金型設計・製作を提案してきたことでVA/VEを実現してきた豊富な経験が親和工業にはあります",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用プラスチックの新製品に関する開発コストダウンのご相談や、量産までのトータルコストの削減などでお困りの方はぜひ当社にお任せ下さい",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "そのような取り組みの中で、平成17年に入ると医療用プラスチック製品の製造のために、専門の特注のM/Cを配備しました",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器に使用されるプラスチック製品を常時、安心・安全な品質でお客様にご提供するために、社内にクラス10,000以下のクリーンルームを完備しています",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "親和工業株式会社｜板金加工など製品制作をおこなう「ものづくり」の会社",
+    "url": "https://www.shinwa-kk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の開発と職人の技術向上、そして製品の品質向上に努めています",
+    "url": "https://www.shinwa-kk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜親和工業株式会社｜板金加工など製品制作をおこなう「ものづくり」の会社",
+    "url": "https://www.shinwa-kk.com/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "基本的には小さい製品が多く、大きいサイズでも手のひらサイズとなります",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や化粧品と違って、医療の成形品は寸法やウエルド、ボイドNGなど製品規格が厳しく、成形条件も技量が必要です",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、その中でも医療業界のお客様とのお取引を通して、ISO13485認証の取得、医療機器製造販売業の許可、クラス10,000のクリーンルームや特注成形機など、資格・認証・設備を整えてまいりました",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "埼玉県川口市に構えた工場には、クラス10,000以下のクリーンルームや最新鋭の特注成形機をはじめ、",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "8月 医療用プラスチック製品の生産の為、特注M/Cを2台新設",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そのような取り組みの中で、平成17年に入ると医療用プラスチック製品の製造のために、専門の特注のM/Cを配備しました",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "これだけの技能士が所属しているのは、実務での経験や今までの数々の試作など難題を乗り越えてきているからだと断言できます",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療用プラスチック成形・射出成形の親和工業",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業責任技術者講習の修了に関するお知らせ",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "親和工業株式会社は、昭和49年の設立以来、プラスチック成形や金型製造の技術を磨いてきました",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その過程で3D-CADへの対応、製品設計、流動解析、金型設計サービスを積極的に展開し、受託加工に留まらないサービスをお客様に提供しています",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また、その中でも医療業界のお客様とのお取引を通して、ISO13485認証の取得、医療機器製造販売業の許可、クラス10,000のクリーンルームや特注成形機など、資格・認証・設備を整えてまいりました",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "最先端医療機器メーカー様や海外の大手製薬メーカー様など、様々なお客さまのニーズにお応えするため、高い技術力と徹底した品質管理によりプラスチック製品をご提供いたします",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは最先端医療機器メーカー様から大手食品メーカー様まで、様々なお客さまのニーズにお応えするため、高い技術力と徹底した品質管理によりプラスチック製品をご提供いたします",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造販売業 許可証、 医療機器製造業 登録証およびISO13485取得",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界向け製品に対応できる設備環境を整えております",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療、製薬の業界で安全性は最優先事項となります",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "親和工業が運営する、医療用プラスチック成形 専門技術サイト",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "大手食品メーカー様から最先端医療機器メーカー様まで、多くのお客さまより厚いご信頼をいただいております",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造販売業 許可番号 11B2X10048",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業 登録番号 11BZ200082",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造と成形を営み、主に化粧品関連、工業部品関連の製品を生産",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "成形技術を生かした製品設計、流動解析、金型設計のサービスを開始",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオ、歯科、メディカル用途の受注が増加したため新工場建設し、クリーンルームを完備（クラス10,000）衛生環境を必要とする製品に特化して生産",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元データの作成、加工による、製品設計、解析、金型設計の引き合いが増加したため、関係会社（株）デジタルデザインを設立",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "8月 医療用プラスチック製品の生産の為、特注M/Cを2台新設",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界向け製品について、クラス10,000以下に管理された衛生環境で 製造する事でお客様に安心してご利用いただける製品をご提供致します",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "同時に50検体の検査が可能で、当社で成形した医療用プラスチック製品のDNAフリー・RNase/DNaseフリーを保証いたします",
+    "url": "https://www.shinwa-co.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "世界水準の医療用射出成形の現場で一緒に働きませんか？",
+    "url": "https://www.shinwa-co.com/recruit-2/",
+    "pass": 1
+   },
+   {
+    "quote": "世界の医療現場で使われる、高品質なプラスチック製品を",
+    "url": "https://www.shinwa-co.com/recruit-2/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用器具を扱うため、夏は涼しく冬は暖かく、塵一つない清潔な環境で働けます",
+    "url": "https://www.shinwa-co.com/recruit-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Point1 成形工程を見据えた金型設計・製作提案",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を形成する部品が果たす機能はそのままに、お客様の製品の機能向上や市場の価格競争力の向上など、これまで開発設計者様と一緒になり成形工程を見据えてた金型設計・製作を提案してきたことでVA/VEを実現してきた豊富な経験が親和工業にはあります",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用プラスチックの新製品に関する開発コストダウンのご相談や、量産までのトータルコストの削減などでお困りの方はぜひ当社にお任せ下さい",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "Point2 医療機器製造販売業 許可証、医療機器製造業 登録証およびISO13485取得",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "そのような取り組みの中で、平成17年に入ると医療用プラスチック製品の製造のために、専門の特注のM/Cを配備しました",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで医療機器製造販売業の許可を持つお客様からのプラスチック成形の委託を受けるために平成19年に医療機器製造販売業許可（平成29年に医療機器製造業登録証）を取得しました",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに医療機器等で要求されるマネイジメントシステムの証明として、ISO13485の認証を令和元年9月に取得しております",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "そして令和2年には第二種医療機器製造販売業許可を取得しました",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "そうして、これまで以上に医療業界向けのプラスチック成形が中心となり、衛生面でも滅菌工程にも対応できるようになりました",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器に使用されるプラスチック製品を常時、安心・安全な品質でお客様にご提供するために、社内にクラス10,000以下のクリーンルームを完備しています",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの衛生環境を整えたクリーンルーム内に最新鋭の成形機を配置することで、医療・薬品業界のお客様の高い品質のご要望にも応えることができる生産体制を整えています",
+    "url": "https://www.shinwa-co.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、創業50年を迎え、埼玉県川口市に工場を構える、医療に特化した射出成形屋です",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "クリーンルームを完備しているのはもちろん、ISO13485、医療機器製造業登録、医療機器製造販売業のライセンス認証もされています",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、医療現場で使用されるチップやカートリッジ、チューブ、キャップなどあらゆるプラスチックの消耗部品を成形しお手伝いさせて頂いています",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や化粧品と違って、医療の成形品は寸法やウエルド、ボイドNGなど製品規格が厳しく、成形条件も技量が必要です",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、医療というエラーが許されない世界で数々の実績がございます",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "医療という業界で成形にチャレンジしてみたい方",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD／CAMシステムをメインとする製造業向けシステムの販売を担当する",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【親和工業】開発試作一覧 【AXEL】 アズワン — アズワンのAXEL（アクセル）【親和工業】開発試作のコーナーです。AXELは研究開発、医療介護、生産現場、食品衛生など幅広い分野に1000万点以上の品揃えでお応えする商品サイト。3000円以上ご注文で送料無料。",
+    "url": "https://axel.as-1.co.jp/asone/maker/MH17101/FE0057023/",
+    "pass": 3
+   },
+   {
+    "quote": "親和工業株式会社｜板金加工など製品制作をおこなう「ものづくり」の... — PRO DUCT 製品紹介 法人・個人どなた様もお気軽にお問い合わせください。 環境関連機器 生ゴミ処理機・・・何年間も使え、ランニングコストが安く、生ごみを水に分化し、排水に流します。 もちろん環境に優しいシステムです。",
+    "url": "https://www.shinwa-kk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "親和工業株式会社｜板金加工など製品制作をおこなう「ものづくり」の... — 広島営業所 〒720-0092 広島県福山市 弊社製品や求人情報に関するお問い合わせは、 お電話または下記メールフォームより お問い合わせください。 092-933-3264 092-933-7225 E-MAIL 営業時間 平日 8：00～17：00 トップ 会社概要 保有設備の情報 事業内容 太陽光発電 ...",
+    "url": "https://www.shinwa-kk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜親和工業株式会社｜板金加工など製品制作をおこなう「もの... — 広島営業所 〒720-0092 広島県福山市 弊社製品や求人情報に関するお問い合わせは、 お電話または下記メールフォームより お問い合わせください。 092-933-3264 092-933-7225 E-MAIL 営業時間 平日 8：00～17：00 トップ 会社概要 保有設備の情報 事業内容 太陽光発電 ...",
+    "url": "http://www.shinwa-kk.com/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 親和工業株式会社 | 親和工業株式会社医療用プラスチック成形・射出成形の親和工業会社概要｜親和工業株式会社会社概要｜親和工業株式会社企業案内｜板金・切削・金属部品加工【親和製作所】 — 医療用プラスチックの微細成形を得意とする親和工業の会社案内ページになります。会社概要やアクセス情報を記載してい ... 親和工業について 親和工業株式会社は、昭和49年の設立以来、プラスチック成形や金型製造の技術を磨いてきました。その過程で3D-CADへの対応、製品設計、流動解析、金型設計サービスを積極的に展開し、受託加工に留まらないサービスをお客様に提供しています。また、その中でも医療業界の ... 親和工業株式会社 福井県大飯郡高浜町小和田43-57 TEL：0770-72-2121 親和工業株式会社 岡山県岡山市南区米倉86-1 TEL：086-243-3696 PHILOSOPHY 私",
+    "url": "https://www.shinwa-co.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "医療用プラスチック成形・射出成形の親和工業 — 親和工業について 親和工業株式会社は、昭和49年の設立以来、プラスチック成形や金型製造の技術を磨いてきました。その過程で3D-CADへの対応、製品設計、流動解析、金型設計サービスを積極的に展開し、受託加工に留まらないサービスをお客様に提供しています。また、その中でも医療業界の ...",
+    "url": "https://www.shinwa-co.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜親和工業株式会社会社概要｜親和工業株式会社企業案内｜板金・切削・金属部品加工【親和製作所】 — 親和工業株式会社 福井県大飯郡高浜町小和田43-57 TEL：0770-72-2121 親和工業株式会社 岡山県岡山市南区米倉86-1 TEL：086-243-3696 PHILOSOPHY 私たちについて SOLUTION 事業案内 ABOUT 企業案内 RECRUIT 採用情報 DOWNLOAD CONTACT トップページ 企業案内 企業案内 会社案内 社長挨拶、概要、沿革などはこちらからご覧いただけます。",
+    "url": "https://www.kensetumap.com/company/256592/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 親和工業株式会社 | 親和工業株式会社 — 親和工業株式会社 熱可塑性レジン歯の製造 遺伝子解析装置、 外科用使い捨て穿刺針、使い捨て血管造影針、 使い捨て複合脊髄硬膜外麻酔ミニトレイの成型部品及び 歯科用寒天印象材用プラスチック容器の製造 医療機器製造販売業 許可番号 11B2X10048",
+    "url": "https://www.shinwa-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "｜親和工業株式会社｜板金加工など製品制作をおこなう「ものづくり」... — 弊社製品や求人情報に関するお問い合わせは、 お電話または下記メールフォームより お問い合わせください。 092-933-3264 092-933-7225 E-MAIL 営業時間 平日 8：00～17：00 TOP トップ ABOUT 会社概要 EQUIPMENT 保有設備の情報 PRODUCT 事業内容 精密板金加工 環境関連機器 ...",
+    "url": "http://www.shinwa-kk.com/entry.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "親和工業｜note noteプレミアム note pro ヘルプ プライバシー クリエイターへのお問い合わせ フィードバック ご利用規約 通常ポイント利用 ...",
+    "url": "https://note.com/brisk_hyssop5797",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形で転職を考えているあなたへ｜親和工業 Sep 1, 2026 · 初めまして。 親和工業（株）の専務取締役です。 私たちは、創業50年を迎え、埼玉県川口市に工場を構える、医療に特化した射出成形屋です。クリーンルームを完備しているのはもちろん、ISO13485、医療機器製造業登録、医療機器製造販売業のライセンス認証もされています。 私たちの工場は ...",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "射出成形で転職を考えているあなたへ｜親和工業",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、創業50年を迎え、埼玉県川口市に工場を構える、医療に特化した射出成形屋です。クリーンルームを完備しているのはもちろん、ISO13485、医療機器製造業登録、医療機器製造販売業のライセンス認証もされています。",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの工場は住友重機様の成形機が11台。",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "全てクリーンルーム内で成形をしています。（",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、医療現場で使用されるチップやカートリッジ、チューブ、キャップなどあらゆるプラスチックの消耗部品を成形しお手伝いさせて頂いています。基本的には小さい製品が多く、大きいサイズでも手のひらサイズとなります。",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "それは、成形業界に限らず、ものづくり業界全体の課題でもありますが、社長や現場社員の高齢化、そして後継者がおらず会社を畳む企業も多いが故に、働きながら、会社の先行きを心配している人も多いのではないでしょうか？",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "他業界へのチャレンジも選択肢のひとつかもしれませんが、あなたが今まで経験したきた技術やノウハウを無駄にせず、是非とも私たちの会社で一緒に次の50年を成形しませんか。",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や化粧品と違って、医療の成形品は寸法やウエルド、ボイドNGなど製品規格が厳しく、成形条件も技量が必要です。見た目、簡単そうな形状でも、偏肉や曲がり、反りなど成形条件に確かな技術が無ければ解決できません。",
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ryoji Akimoto - 親和工業株式会社 - 技術者 | LinkedInLinkedIn: Log In or Sign Up中川 浩昭 - 親和架設工業の会社員 | LinkedInLinkedIn Login, Sign in | LinkedInMadalina Feraru - BI Business Analyst | LinkedInJudit Csenge Vizi - AI Enablement Coach | Change Management ...kathleen mochnacki - President of the Family Alliance on ... 親和工業株式会社 - 技術者 · 職歴: 親和工業株式会社 · 場所: 埼玉県 · LinkedInのつながり10人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedI",
+    "url": "https://jp.linkedin.com/in/ryoji-akimoto-090943159",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 親和工業 - Facebook 株式会社 親和工業",
+    "url": "https://www.facebook.com/株式会社-親和工業-191784651159552/",
+    "pass": 3
+   },
+   {
+    "quote": "親和工業 株式会社 - Facebook 親和工業 株式会社",
+    "url": "https://www.facebook.com/親和工業-株式会社-103430181904125/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.shinwa-co.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinwa-co.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinwa-co.com/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinwa-co.com/recruit-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinwa-co.com/feature/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.shinwa-co.com/wp-content/uploads/2020/06/product2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.shinwa-co.com/wp-content/uploads/2020/06/product1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.shinwa-co.com/wp-content/uploads/2020/06/product3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.eiwakogyo1953.co.jp/post/%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E6%A5%AD%E8%80%85%E3%82%92%E3%81%8A%E6%8E%A2%E3%81%97%E3%81%AA%E3%82%89-%E8%A9%A6%E4%BD%9C%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AE%E6%B0%B8%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://axel.as-1.co.jp/asone/maker/MH17101/FE0057023/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinwa-kk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinwa-kk.com/about.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinwa-kk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinwa-kk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/brisk_hyssop5797",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/ryoji-akimoto-090943159",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-親和工業-191784651159552/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/親和工業-株式会社-103430181904125/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/brisk_hyssop5797",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "親和工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.eiwakogyo1953.co.jp/post/旋盤加工業者をお探しなら-試作・小ロット対応の永和工業",
+    "https://axel.as-1.co.jp/asone/maker/MH17101/FE0057023/",
+    "https://www.few.co.jp/small-lot/",
+    "https://www.plaskowa.jp/",
+    "https://www.shinwa-kk.com/",
+    "https://www.eiwakogyo1953.co.jp/post/旋盤加工の試作を1個から依頼したい方へ-短納期対応の永和工業",
+    "https://www.h-k-k.co.jp/prototype/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "親和工業 会社概要 事業内容",
+   "results": [
+    "https://www.shinwa-kk.com/",
+    "http://www.shinwa-kk.com/about.php",
+    "https://www.shinwa-co.com/company/",
+    "https://www.shinwa-co.com/",
+    "https://www.kensetumap.com/company/256592/profile.php",
+    "https://www.kensetumap.com/company/413153/profile.php",
+    "https://ss-shinwa.co.jp/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "親和工業 お問い合わせ メール",
+   "results": [
+    "https://www.shinwa-co.com/contact/",
+    "https://shinwa-kk.co.jp/contact/",
+    "https://www.shinwa-kk.com/",
+    "https://www.shinwa1952.jp/contact/index.php",
+    "http://www.shinwa-kk.com/entry.php",
+    "https://shinwa-m.com/pages/contact",
+    "https://www.shinwa-net.co.jp/contact.php"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 親和工業",
+   "results": [
+    "https://note.com/brisk_hyssop5797",
+    "https://note.com/brisk_hyssop5797/n/n2808f4a1d86b",
+    "https://note.com/shinwa_kk",
+    "https://note.com/shinwa_kk/n/n5354c55b0ba9",
+    "https://tales.note.com/menmennovel2/works",
+    "https://tales.note.com/",
+    "https://note.com/shinwa_kk/n/nd39959b88473"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 親和工業",
+   "results": [
+    "https://x.com/",
+    "https://x.com/shinwamokuzai",
+    "https://x.com/shinwakasetsu",
+    "https://x.com/shinwa_kk",
+    "https://x.com/kagakunomikoto/status/2118223882188427571",
+    "https://x.com/kagakunomikoto/status/2116044073719251058",
+    "https://x.com/kagakunomikoto/status/2117122291163451791"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 親和工業",
+   "results": [
+    "https://jp.linkedin.com/in/ryoji-akimoto-090943159",
+    "https://jp.linkedin.com/in/浩昭-中川-0b852136b",
+    "https://www.linkedin.com/login/",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/in/kathleen-mochnacki-a4589b52",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 親和工業",
+   "results": [
+    "https://www.facebook.com/株式会社-親和工業-191784651159552/",
+    "https://www.facebook.com/親和工業-株式会社-103430181904125/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/親和工業株式会社-148747389143592/",
+    "https://www.facebook.com/親和興業株式会社-100123911616092/",
+    "https://www.facebook.com/shinwamokuzai/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "親和工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.shinwa-kk.com/",
+    "https://note.com/brisk_hyssop5797",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.shinwa-co.com/company/",
+    "https://www.shinwa-kk.com/entry.php?eid=178042",
+    "https://note.com/fine_dunlin9923"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "親和工業 X 投稿",
+   "results": [
+    "https://www.instagram.com/reel/DNpsCzNxyGt/",
+    "https://www.shinwa-kk.com/",
+    "https://www.instagram.com/p/DWYXdo3DqNQ/",
+    "https://www.instagram.com/p/DRJrkZHEc9J/",
+    "https://x.com/shinwa_san620",
+    "https://x.com/shinwamokuzai",
+    "https://x.com/mizguard/status/2099996691793342596"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部13頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部13頁・検索9回）"
+ }
+}

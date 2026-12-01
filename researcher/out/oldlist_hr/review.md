@@ -2297,14 +2297,29 @@
 - 「米国、ヨーロッパ、オーストラリア、日本のバイヤーは、発送前に内容を正確に把握できるため、大規模に調達できます」（https://www.joinfleek.com/ja/careers）
 - 「米国、オーストラリア、日本、ヨーロッパ全域に顧客」（https://www.joinfleek.com/ja/careers）
 
+## iVisys（https://ivisys.com）
+- 「Japan Business Climate Survey 2025」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/）
+- 「Japan Business Climate Survey 2024」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/）
+- 「Japan Business Climate Survey 2023」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/）
+
 ## Itsjack（https://www.itsjack.com）
 - 「Japan's leading independent VC」（https://www.itsjack.com/about）
 - 「Part of the Transfez Group」（https://www.itsjack.com/about）
+
+## Inventoro（https://inventoro.com）
+- 「Biography: Tokuji Hayakawa - Inventor of the Mechanical Pencil, Pioneer of Japan's First Crystal Radio and Mass-Produced Black-and-White Television｜生涯現役」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en）
+- 「Biography: Tokuji Hayakawa - Inventor of the Mechanical Pencil, Pioneer of Japan's First Crystal Radio and Mass-Produced Black-and-White Television」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en）
+- 「● Development of Japan's First Crystal Radio」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en）
 
 ## Instock（https://instock.com/）
 - 「NowInStock.net Japan Restock Tracker and In Stock Notification App」（https://www.nowinstock.net/jp/）
 - 「the power of knowing when & where online... in Japan」（https://www.nowinstock.net/jp/）
 - 「日本語WordNet(英和)での「instock」の意味」（https://ejje.weblio.jp/content/instock）
+
+## Impactanalytics（https://www.impactanalytics.co）
+- 「iMPACT Analytics Framework | iMPACT Solutions Japan」（https://www.hcltech.com/ja-jp/impact-analytics）
+- 「Japan - 日本語 (Japanese)」（https://www.hcltech.com/ja-jp/impact-analytics）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/impact-analytics/case-studies）
 
 ## Hunters（https://www.hunters.security）
 - 「Traditional winter hunters in Japan」（https://en.wikipedia.org/wiki/Matagi）
@@ -2315,6 +2330,12 @@
 - 「（出典: Humanlinker Help Center） Q3. 日本語には対応していますか？ A. 2025年11月現在、プラットフォームのUI（ユーザーインターフェース）は主に英語とフランス語です」（https://skywork.ai/skypage/ja/ai-sales-guide/1985171802960502784）
 - 「しかし、AIによるメッセージ生成機能は多言語に対応しており、日本語のメッセージも生成可能です」（https://skywork.ai/skypage/ja/ai-sales-guide/1985171802960502784）
 - 「ただし、生成される日本語の自然さや精度については、実際に無料プランなどで試してみることを強くお勧めします」（https://skywork.ai/skypage/ja/ai-sales-guide/1985171802960502784）
+
+## Hostcomm（https://www.hostcomm.net/）
+- 「日本語を含む多言語サポートの範囲は事前に確認が必要です」（https://mifar.net/ja/tools/hostcomm-ai-agent）
+- 「Q2. 日本語を含む多言語対応は可能ですか？」（https://mifar.net/ja/tools/hostcomm-ai-agent）
+- 「A2. Hostcomm AI Agentは主要な言語をサポートしていますが、日本語を含む特定の言語の対応可否や精度は、公式サイトの仕様を確認するか、直接サポートチームに問い合わせることを推奨します」（https://mifar.net/ja/tools/hostcomm-ai-agent）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/hostcomm/case-studies）
 
 ## Heycharge（https://heycharge.com/）
 - 「I’mbesideyou (Minatoku, Japan)」（https://note.com/noto15/n/n43e94701a6d8?hl=en）
@@ -2571,6 +2592,11 @@
 - 「労働力不足が深刻化する日本において、人事が担うべき真のミッションは、データ活用による「ワークフォース・リデザイン（労働力の再設計）」を主導することである」（https://www.works-i.com/research/labour/column/roundup/detail057.html）
 - 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/beamery/case-studies）
 
+## Banuba（https://www.banuba.com）
+- 「Banuba AR features on display in 3,000 shops in Japan」（https://www.banuba.com/）
+- 「AR features on display in 3000 shops in Japan」（https://www.banuba.com/solutions/ar-photo-booth）
+- 「Jewelry is listed on every Easy Virtual Try-On plan, so it is included from $99 a month, and larger jewelry catalogs usually run as a custom Banuba integration quoted on monthly try-on sessions. Jewelry is not part of the Banuba Shopify app. See the」（https://www.banuba.com/blog/banuba-tint-virtual-try-on-pricing-guide）
+
 ## Autocalls.ai（https://autocalls.ai）
 - 「Yes. The AI supports 100+ languages with auto-detection — it identifies the caller's language within seconds and switches naturally mid-call. Critical for restaurants in tourist-heavy locations where French, Spanish, Mandarin, Japanese, or other languages represent a significant share of your guests」（https://autocalls.ai/industries/restaurant）
 - 「アシスタントの役割を定義するプロンプトを、平易な日本語で入力します」（https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080）
@@ -2614,6 +2640,11 @@
 - 「配達追跡 - 日本郵便, 佐川急便, ヤマト & 2000+ 国際配送サービス」（https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja）
 - 「配達追跡 - 日本郵便 佐川急便, ヤマト, 宅急便,ヤマト, DHL, UPS, Fedex, TNT & 600+国際配送サービス」（https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja）
 
+## Adaptional（https://www.adaptional.com/）
+- 「Adaptionalの公式サイトに日本語ページはありますか？」（https://www.chinouken.com/tools/adaptional）
+- 「公式サイトを取得しましたが、日本語ページは確認できていません」（https://www.chinouken.com/tools/adaptional）
+- 「画面や入出力の日本語の扱いは、冒頭の「日本語で使う前に」を見てください」（https://www.chinouken.com/tools/adaptional）
+
 ## Activeloop（https://activeloop.ai/）
 - 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/activeloop-ai/）
 - 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/activeloop/case-studies）
@@ -2623,9 +2654,54 @@
 - 「Q3: 日本語のサポートはありますか？ A3: Aampeはグローバルに展開する企業であり、導入プロセスにおいては英語でのコミュニケーションが基本となる可能性があります」（https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920）
 - 「しかし、近年日本市場での注目度も高まっており、代理店などを通じたサポート体制が整備されつつあります」（https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920）
 
+## QuantumDiamonds（https://www.qd-st.com/）
+- 「日本でも、東京科学大学発の」（https://frontjour.com/column/global/quantum-diamonds）
+- 「His network spans the highest levels of the semiconductor ecosystems in Taiwan, Japan and Korea, including TSMC, Samsung, ASE, UMC and leading global IDMs, positioning him to drive adoption of QuantumDiamonds’ technology at scale, the firm reckons.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml）
+- 「QuantumDiamonds says that nine of the world’s top ten semiconductor manufacturers are already engaged with it, with active customer interest across Taiwan, Japan and Korea. In March it announced its first deployments across commercial environments in the USA and Taiwan.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml）
+
+## Kandou AI（https://www.kandou.ai/）
+- 「Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon bus」（https://www.kandou.ai/about）
+- 「【速報】中国 日本人の「ビザ免除措置」2年間延長を発表」（https://newsdig.tbs.co.jp/articles/withbloomberg/2548995）
+
 ## NKE Austria GmbH（https://www.nke.at/）
 - 「NKE AUSTRIA bearings-承格軸承股份有限公司│JNS日本滾針軸承、STIEBER德國單向軸承、HEPHAIST日本直線軸承 台灣總代理」（https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8）
 - 「Today, as part of the Fersa corporate group, we combine our rich Austrian heritage with Fersa´s global manufacturing and quality capabilities to deliver exceptional industrial bearing solutions worldwide.」（https://industry.fersa.com/about_us）
+
+## Homn Reen Enterprise Co., Ltd（http://www.homnreen.com/）
+- 「In addition to serving the local market in Taiwan, we distribute products worldwide to all major markets including the Americas, Europe, Africa, Russia, Australia, the Middle East, India, China, and Japan.」（https://www.fastener-world.com/en/supplier/homnreen/?d=20240918）
+
+## Simmonds Marshall Limited（https://simmondsmarshall.com/）
+- 「The company has been augmenting its cold forming capacity and can produce over 500 million nuts per annum in a wide range from M4 to M48 diameter and equivalent imperial sizes. These nuts are manufactured either to American, British, Japanese, ISO or Indian Standards in a variety of thread forms and」（https://simmondsmarshall.com/aboutus/）
+
+## AMDT（https://amdt.com/en/）
+- 「- Japan factory security guidance」（https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/）
+- 「Australia's SOCI framework requires applicable critical-infrastructure organizations to manage risks, report cyber incidents and maintain evidence, with enhanced requirements introduced in 2026. Singapore's Cybersecurity Act establishes obligations around Critical Information Infrastructure, while J」（https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/）
+
+## Mikron（https://mikron.com）
+- 「Asia, Oceania and Japan」（https://www.mikron.com/en/automation）
+
+## Orbital Industries（https://www.orbitalindustries.com/）
+- 「日本の製造業から見ると、フッ素化学や機能性材料で実績のある素材メーカーにとっては、将来の競合になりえます」（https://note.com/novusearch/n/n1b3f8dea0b36）
+- 「Japan cyberattacks expose long-known vulnerabilities and lack of capacity」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/）
+- 「For years, Japan was seen as relatively immune to cyberattacks: its unique adoption of non-standard software and the use of...」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/）
+
+## Moment Energy（https://momentenergy.com）
+- 「日本の与党議員、IUU漁業への認識を高める議員グループを結成」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/）
+- 「日本の衆議院、比例代表の31議席削減法案を可決」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/）
+- 「Citizenがオープンハート機械式腕時計4機種を日本で発表」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/）
+
+## Lyten（https://lyten.com）
+- 「中国、韓国、日本」（https://note.com/coreinsights_75/n/naea742912f65）
+- 「3,000の子会社」（https://note.com/coreinsights_75/n/naea742912f65）
+
+## BOTECO（https://boteco.it）
+- 「YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた - YouTube」（https://www.youtube.com/watch?v=08TYFEr0elA）
+- 「YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた」（https://www.youtube.com/watch?v=08TYFEr0elA）
+- 「Japanese Food Noodles」（https://www.youtube.com/watch?v=08TYFEr0elA）
+
+## COMAT（https://comat.it）
+- 「Are you looking for quality and low prices? Comat Releco's products are perfect for your needs!Yusaki LLC is an importer of the brand Comat Releco for Japan.Comat Releco offer products, which are widely used in the industry.Buy only quality products of the brand Comat Releco from Yusaki LLC in Japan」（https://www.ontrium.com/en/japan/brands/comat-releco）
+- 「Tokyo, Japan 160-0023」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

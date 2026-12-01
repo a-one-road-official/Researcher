@@ -2216,7 +2216,7 @@
   - 「結果を分析することにより、 京都府社会が、 府政運営の指針である 「明日の京都」」（https://www.soumu.go.jp/main_content/000432276.pdf）
   - 「【調査事項】 １．定期歯科健康診断の実施状況、２．定期歯科健康診断の結果」（https://www.soumu.go.jp/main_content/000432276.pdf）
   - 「【調査事項】 １．定期歯科健康診断の実施状況、２．定期歯科健康診断の結果、３．歯」（https://www.soumu.go.jp/main_content/000432276.pdf）
-- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
 
 ## 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）（reading Japanese public financial notices small companies net assets net income）
 - 文脈：決算公告
@@ -3031,6 +3031,7 @@
 ## 公的記録で会社を裏取りする（商業登記・判決・官報）（public records corporate verification Japan registry court kanpo）
 - 文脈：一次の探し方
 - 手順・やり方：
+  - 「日付を選んで全体目次からたどるのが基本的な使い方だ」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「公的記録で企業情報を確認する方法 — 商業登記・裁判記録・官報の読み方」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「登記簿・判決検索・官報といった公的記録を使って、ネット上の企業情報を自分で裏取りする方法を、手順と限界の両面から整理しました」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「その作業の中で、商業登記や裁判記録の取り寄せは定型業務だった」（https://shiraberu-note.com/public-records-corporate-verification/）
@@ -3045,8 +3046,8 @@
   - 「企業の裏取りで実務上よく使うのは、まず民事・刑事・行政という事件の性質を頭で分けたうえで、画面上は統合検索または行政事件タブを使い分ける、というやり方だ」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「判決文の具体的な読み解き例として、「反社」「反社会的勢力」のようなレッテル型の表現について最高裁が真実相当性の基準を示した、最判平成9年9月9日（夕刊フジ・ロス疑惑事件）の活用例を、別記事」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「「『反社』表現の最高裁判例と4階層フレーム」」（https://shiraberu-note.com/public-records-corporate-verification/）
-  - 「判決理由のどこに着目すれば、現代のネット告発の検証に橋を架けられるかを、フレームごとに示している」（https://shiraberu-note.com/public-records-corporate-verification/）
 - 突き合わせ・推定：
+  - 「捜査の現場で使われてきた「物証と語りを突き合わせる」という原理は、ネット時代の一般読者の自衛策としても、ほぼそのまま使える」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「登記簿・判決検索・官報といった公的記録を使って、ネット上の企業情報を自分で裏取りする方法を、手順と限界の両面から整理しました」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「危機管理と情報検証の実務で、情報の真偽を判定する作業に長く関わってきた」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「その経験から断言できるのは、ネット上に流通する企業情報の多くは、調査会社に頼まなくても、公的記録を読めば一般読者が自分で裏取りできるということだ」（https://shiraberu-note.com/public-records-corporate-verification/）
@@ -3061,8 +3062,8 @@
   - 「企業の裏取りで実務上よく使うのは、まず民事・刑事・行政という事件の性質を頭で分けたうえで、画面上は統合検索または行政事件タブを使い分ける、というやり方だ」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「判決理由のどこに着目すれば、現代のネット告発の検証に橋を架けられるかを、フレームごとに示している」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「公的記録は強力な裏取り手段だが、設計上の限界がある」（https://shiraberu-note.com/public-records-corporate-verification/）
-  - 「公的記録を使えば、ネット上に流通している企業情報の多くは、第三者が独立に裏取りできる」（https://shiraberu-note.com/public-records-corporate-verification/）
 - 一次情報の探し方：
+  - 「公的記録の信頼性が高いのは、作成主体・作成根拠・取得経路が明確で、第三者が同じ窓口から同じ記録を再取得できるからだ」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「Missouri LLCs file once and never again: no annual report, no recurring fee. What that means for the Secretary of State search, and why some services still sell a filing that doesn't exist.」（https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/）
   - 「公的記録で企業情報を確認する方法 — 商業登記・裁判記録・官報の読み方」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「登記簿・判決検索・官報といった公的記録を使って、ネット上の企業情報を自分で裏取りする方法を、手順と限界の両面から整理しました」（https://shiraberu-note.com/public-records-corporate-verification/）
@@ -3077,7 +3078,6 @@
   - 「公的記録の限界 — 公開情報で「分からないこと」」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「公的記録とは、法令に基づいて国や公的機関が作成・保有・公示する記録のことだ」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「商業登記・裁判記録・官報がその代表で、ネット上の主張を一次情報で裏取りする際の中核になる」（https://shiraberu-note.com/public-records-corporate-verification/）
-  - 「制度の枠組みとしては、公文書管理法が公的文書の作成・整理・保存の統一ルールを定め、情報公開法が行政機関の保有する文書に対する開示請求制度を定めている」（https://shiraberu-note.com/public-records-corporate-verification/）
 - 失敗・落とし穴：
   - 「検索を使うときの最大の注意点は、収録範囲だ」（https://shiraberu-note.com/public-records-corporate-verification/）
   - 「注意点として、2025年3月15日にサービスの提供内容が変更されており、旧A・B・Cコース（日付検索のみ1,672円、日付＋記事検索2,200円など）は同年3月31日に終了している」（https://shiraberu-note.com/public-records-corporate-verification/）
@@ -3522,7 +3522,7 @@
 - 実例：
   - 「例えば「人口推計 (都道府県別 5 歳階級)」を開くと、関連として」（https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable）
   - 「(無料、データ加工実例)」（https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
 
 ## 官報・電子公告の決算公告で中小の財務を読む実務（探し方・単位・公告が無い理由）（reading Japanese public financial notices kanpo SME balance sheet units）
 - 文脈：一次情報の探し方
@@ -4403,8 +4403,8 @@
 - 検索結果の抜粋：
   - 「ICD 206: Sourcing Requirements for Disseminated Analytic ... — It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary statements, to enhance the credibility and transparency of intelligence analysis.」（https://policycommons.net/artifacts/18286813/rements-products/19187285/）
   - 「ICD 206: Sourcing Requirements for Disseminated Analytic ... — Intelligence Community Directive (ICD) 206 establishes requirements for sourcing information in disseminated analytic products within the Intelligence Community (IC). It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary 」（https://policycommons.net/artifacts/18286813/rements-products/19187285/）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
-- 実例：記載なし（読んだ29頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 実例：記載なし（読んだ28頁・検索12回）
 
 ## 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）（private company revenue estimate payroll method revenue per employee range overlap）
 - 文脈：推定
@@ -4815,22 +4815,25 @@
 ## 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）（entity matching key profiling missing rate composite key false merge）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「名寄せシステム開発の進め方/やり方/流れや方法/手法/工程/手順 - ブログ｜株式会社ripla」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「名寄せシステム開発の進め方/やり方/流れや方法/手法/工程/手順」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「そのため、受入条件には、精度、処理時間、エラー通知、復旧手順、担当者の操作性を含めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「初回リリースでは、共通ID付与と候補確認だけに絞る方法も選べます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「また、既存データを自動で上書きしない方法もあります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「：ロールバックの方法と、担当者研修の準備」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「外部委託する場合は、ファイルの受け渡し方法や再委託の扱い、アクセス権を契約に含めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「あわせて、安全な提供方法と検証用サンプルを準備します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「個人情報を扱うRFPでは、具体的な安全管理策と、委託先の確認方法を定めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「：多少の未統合を許容できる場合があり、候補を広く提示して担当者が確認する方法もあります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「費用とリスクを抑えるには、顧客または法人など1ドメインに絞り、2〜3システムでPoCを行う方法が現実的です」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「株式会社riplaでは、お客様の事業・ユーザー・業務に最適化したオーダーメイド型システムを、構想策定・要件定義から開発・改善まで一気通貫で支援」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「また、当社独自の開発テンプレート「Boxシリーズ」による標準機能の高速開発と、AI駆動開発の独自フレームワーク「GoDD」による独自機能のAI実装を組み合わせることで、低コスト・短期間で開発を実現いたします」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「事業会社でIT・DXを経験したプロフェッショナルが集う株式会社riplaにおいて、お客様の事業・ユーザー・業務に最適化したオーダーメイド型システムを構想策定・要件定義から開発・改善まで一気通貫で支援し、単なるシステム納品にとどまらず、クライアントと同じ目線で事業成果の最大化に向けた伴走支援を行う」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「fall into four primary categories, each suited to different data conditions and accuracy requirements. Most enterprise implementations use a hybrid approach, applying deterministic matching first for high-confidence pairs and then probabilistic or machine learning methods for ambiguous cases.」（https://matchlogic.io/resources/data-matching-guide）
+  - 「Yes, depending on the method」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Person and company names should not use identical matching rules because the way they are written and saved in systems varies significantly. For instance, person-name matching may require nickname dictionaries, phonetic methods, and culturally appropriate normalization. Company-name matching frequently requires legal-suffix removal, token comparison, and known business aliases.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Fuzzy matching algorithms measure similarity in different ways. Some count character edits, while others compare tokens, pronunciation, or term frequency. The appropriate method depends on the type of variation in the data.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Token-based methods compare words or groups of characters instead of treating the entire value as one continuous string.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「A longstanding method primarily designed for English surnames.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Phonetic methods can identify variations such as “Smith” and “Smyth,” but they should not be used as the only matching signal. Different people may have names that produce the same phonetic code, and performance can vary across languages and naming conventions.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Semantic vector matching is not a traditional fuzzy string-matching algorithm. It is a complementary method that may be useful for long product descriptions, document matching, or multilingual text. Names, identifiers, and structured customer records generally still require character, phonetic, token, and field-level comparisons.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「How to Choose a Fuzzy Matching Algorithm」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Suitable starting method」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Metaphone, NYSIIS, or another phonetic method」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Multiple field-specific methods combined with rules or probabilistic scoring」（https://dataladder.com/fuzzy-matching-101/）
+  - 「A person-name field might use Jaro-Winkler and a phonetic method, while an address field uses token and n-gram comparisons. Email addresses, phone numbers, and account identifiers may require exact or specially normalized comparisons.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Probabilistic record linkage is not itself a fuzzy string algorithm. It is a framework for combining evidence from several fields. Fuzzy similarity scores can serve as inputs to that framework alongside exact agreements, missing-value handling, and contradictory evidence. See」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Validate candidate algorithms using labeled matches and non-matches from the actual dataset. Generic benchmarks cannot determine which method will produce the best precision and recall for a particular organization.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「How to Build a Reliable Fuzzy Matching Workflow」（https://dataladder.com/fuzzy-matching-101/）
 - 突き合わせ・推定：
+  - 「Keep a separate holdout set that was not used to configure algorithms, weights, or thresholds. This provides a more realistic estimate of performance on unseen records.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Produces an overly optimistic performance estimate」（https://dataladder.com/fuzzy-matching-101/）
+  - 「No. Fuzzy matching measures similarity between values. Probabilistic matching combines evidence from several fields to estimate whether complete records belong to the same entity. Fuzzy scores can be used as inputs within a probabilistic or rule-based record-matching workflow.」（https://dataladder.com/fuzzy-matching-101/）
   - 「データ棚卸しから始め、判定を正解例で検証し、段階的に移行して定着させます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「正解例での検証と段階移行を経ると、誤統合を抑えた共通ID基盤につながります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「開発に入る前に、現状データを調べ、判定基準を検証しておくと安全です」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
@@ -4843,10 +4846,10 @@
   - 「実際の料金は、必ず提案書の前提条件と照合します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「あわせて、安全な提供方法と検証用サンプルを準備します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「さらに、開発・検証・本番の分離や保持期限を確認します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「そのため、相場は目安として扱い、プロファイリングとサンプル検証のあとに個別見積もりへ進みます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「Machine learning matching trains classification models on labeled pairs to learn patterns that rule-based methods miss, incorporating many features at once: string similarities, numerical distances, pattern recognition, and behavioral signals. Once trained, the model scores new pairs with a probability estimate.」（https://matchlogic.io/resources/data-matching-guide）
-  - 「「名寄せをする」という作業は一見シンプルに見えますが、実際には①何をキーにして照合するか、②どの条件で「同一」と見なすか、③その判定をどの計算方式で実行するか、という3つの設計が揃って初めて機能します」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
 - 一次情報の探し方：
+  - 「Libraries are appropriate when a technical team needs complete control over the matching logic and can build the surrounding workflow. A dedicated platform becomes more useful when teams also need profiling, standardization, candidate generation, field weighting, match review, audit trails, and controlled record consolidation.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Programming libraries can support custom fuzzy matching applications. When matching becomes a repeatable business process, teams may also need profiling, standardization, field-specific rules, review workflows, audit trails, and controlled record consolidation.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Data profiling, cleansing, and standardization.」（https://dataladder.com/fuzzy-matching-101/）
   - 「：統合後に、どのレコードの値を採用するかの取り決め」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「代表レコードは、項目ごとに採用基準を決めます」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「Step 1: Data Preparation and Profiling」（https://matchlogic.io/resources/data-matching-guide）
@@ -4859,9 +4862,6 @@
   - 「法人番号は国税庁長官が法人等（設立登記法人・国の機関・地方公共団体など）に対して1つ指定する13桁の識別番号であり、企業名や所在地が変更されても番号自体は変わりません」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
   - 「最新日付優先は更新日時が新しいレコードの値を採用する方式で、最新情報を維持したい項目（電話番号・住所など）に適しています」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
   - 「需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「判断基準を管理し、例外が出たときにどのルールを採用するかを決め、次回の監査へ反映する役割です」（https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide）
-  - 「Step 1: Profiling Join Keys Before You Merge」（https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas）
-  - 「the merge. A few minutes of profiling prevents hours of debugging.」（https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas）
 - 失敗・落とし穴：
   - 「機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
   - 「：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
@@ -4879,21 +4879,21 @@
   - 「入力項目を必要な範囲に絞り、正規化、候補抽出、監査までを連携させると、担当者の注意力に依存しにくい運用になります」（https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide）
   - 「Common Mistakes & Troubleshooting」（https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas）
 - 実例：
-  - 「業務担当者が正解ラベルを付け、結果と照合します」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「12〜24か月以上のケースがあります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「特に、データ調査と、名寄せ結果を各システムに戻す連携では、工数が増えやすくなります」（https://www.ripla.co.jp/blog/system/entity-resolution-process/）
-  - 「fall into four primary categories, each suited to different data conditions and accuracy requirements. Most enterprise implementations use a hybrid approach, applying deterministic matching first for high-confidence pairs and then probabilistic or machine learning methods for ambiguous cases.」（https://matchlogic.io/resources/data-matching-guide）
-  - 「to link records across tax, benefits, health, and housing departments to detect fraud, ensure benefits reach eligible recipients, and improve service delivery. The Operation Safe Pilot case, which matched about 40,000 Northern California pilot records against Social Security disability records, remains a classic demonstration of cross-agency linkage.」（https://matchlogic.io/resources/data-matching-guide）
-  - 「Smaller datasets, proofs of concept, non-regulated use cases.」（https://matchlogic.io/resources/data-matching-guide）
-  - 「Precision (the share of declared matches that are correct) and recall (the share of true matches found) are both critical, and the F1 score balances them. For most enterprise use cases, target an F1 above 0.95 and monitor it over time as volumes and sources change.」（https://matchlogic.io/resources/data-matching-guide）
-  - 「名寄せの必要性は感じていても、「どの項目をキーにすればいいのか」「判定ルールをどう設計するのか」という具体的な手順が見えず、作業が止まっているケースは少なくありません」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「判定ルールとは、キー同士の比較結果をどの条件で「同一」と見なすかを定義するものです」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「以下では、企業データ・個人データ・ECデータの3つのケース別に、推奨キーと複合キーの組み合わせ方を整理します」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「ただし、法人番号が登録されていない取引先や、古いデータには番号が存在しないケースもあります」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「担当者が異なるシステムや部門で同じ企業を別レコードとして登録してしまうケースは多く、法人番号による統合はその根本的な解決策になります」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「会員データの統合では、実店舗とECサイトで会員IDが別々に管理されているケースが多く見られます」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「棚卸しの結果として、「このシステムには法人番号が存在しないため複合キーを使う」「メールアドレスの欠損率が高いため電話番号を補助キーにする」といった判断が具体的にできるようになります」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
-  - 「この段階を省略して実装に進むと、後工程で設計の見直しが必要になるケースが多いため、丁寧に進めることが重要です」（https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/）
+  - 「What Is Fuzzy Matching? How It Works, Algorithms, and Examples」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Standardize case, punctuation, spacing, abbreviations, and field formats so superficial differences do not distort the comparison.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「For example, a high name-similarity score may not be sufficient when two customers share a common name. Agreement on address, email, phone number, date of birth, or another attribute provides stronger evidence.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「There is no universal score that guarantees a correct match. Thresholds must be tested against labeled examples from the organization’s own data.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「by the Social Security Administration (SSA) and the Department of Transportation (DOT) revealed more than 3200 cases of pilots misusing their Social Security Numbers to claim disability benefits.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「This case, though more than two decades old, is a great example of what fuzzy matching can do and why it matters in real-world business scenarios involving data. Without fuzzy logic, many risky or fraudulent patterns would remain unidentified.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「A similar name should not automatically cause records to be merged because two people can have the exact same name but not have any other information that matches. Supporting attributes such as address, email, phone number, date of birth, tax identifier, or account information should also be evaluated. For additional examples, see the guide to」（https://dataladder.com/fuzzy-matching-101/）
+  - 「measures the minimum number of insertions, deletions, and substitutions needed to transform one value into another. For example, changing “Jon” to “John” requires inserting one character.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「divides a value into overlapping character sequences. For example, the bigrams in “DATA” include “DA,” “AT,” and “TA.” Two values with many shared n-grams receive a higher similarity score.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Phonetic algorithms encode words according to how they sound. Common examples include:」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Requires training examples and implementation work」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Normalizing case, whitespace, and punctuation.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Convert all text to upper or lower case.」（https://dataladder.com/fuzzy-matching-101/）
+  - 「Example comparison method」（https://dataladder.com/fuzzy-matching-101/）
+  - 「These weights are only an example. The appropriate values depend on field reliability, uniqueness, missing-data patterns, and the cost of an incorrect match.」（https://dataladder.com/fuzzy-matching-101/）
 
 ## 中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方）（central bank working paper labor productivity measurement part-time mergers reallocation decomposition）
 - 文脈：推定
@@ -5505,54 +5505,62 @@
 ## 公的統計の改訂の分析（版の三角表・平均改訂と平均絶対改訂・片寄りの検定）（official statistics revision analysis vintages real-time data revision triangle）
 - 文脈：統計の版
 - 手順・やり方：
-  - 「performed in a second step.」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• Producers use revision studies to identify particul ar methods that could be improved or」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「because of the introduction of new methodologies, concepts, classifications, etc.;」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「This general policy will also describe reasons for data revisions, how to manage scheduled」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「acts, new definitions, adoption of new sources, new methods of estimation, innovation, etc), they」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「simultaneously in a single revision (current revision policy). This method tries to avoid unsettling」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「accounts. A consistent and coherent framework for a ll statistics, which produces data always in」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「methodological improvements. This should be conside red as good practice as it avoids revisions」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「on the total revisions of the time series and infor m the users. However, a change in the method」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「elements: the pre-announcing strategy, how to commu nicate in advance information on causes」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「methodological change is of major relevance for a c ountry, leading to more accurate figures, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「country could introduce the methodological change a s soon as possible provided that the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「announced and synchronised. Methodological revisions, which foster accuracy of important」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「coordinated. Methodological revisions, which foster accuracy of important indicators mentioned」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「between different domains. Methodological revisions at a country level, which foster accuracy of」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
+  - 「iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「We also introduce major methodological improvements during the annual Blue Book process to ensure that changes are implemented in a consistent and coordinated way. These changes can take place beyond the three-year production cycle. Our」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「This looks at the revisions in each Blue Book and relates to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication that was open to revision. It is one indicator of the trade-off between timeliness and accuracy, and also captures methodological improvements that come through our annual Blue Books.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「The main methodological and data improvements in Blue Book 2026 are the incorporation of the Annual Survey of Goods and Services (ASGS), which gives us more information on products that are produced by the services industries, and changes to our estimates of actual and imputed rentals. For quarterly changes in volume GDP, the MAR for Blue Book 2026 was 0.04 percentage points.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「There will be some periods where revisions are larger, where this likely reflects higher levels of uncertainty in early estimates (for example, the coronavirus (COVID-19) pandemic) and/or where methodological and data changes have had more pronounced impacts in specific years. This can help to show what drives larger revisions to gross domestic product (GDP).」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「Two examples of years that have seen larger annual GDP revisions over a number of subsequent Blue Books are 2012 and 2017. In this section, we explore how the level of GDP has been revised up in these years because of methodological and data improvements across subsequent Blue Books.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「, specifically the Annual Survey of Goods and Services, led to a revision to this historical data and now reflects a latest estimate of 1.7% for annual GDP in 2012. This is a consequence of a change in methods to bring in an entirely new data source that shed greater light on goods production in the service sector.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「However, there have been a series of methodological revisions over the last six years, which have had a particular impact for the change in 2017. For instance,」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「the enhancement in the quality of price deflators, including new methods to account for changes in the quality of computer hardware」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「introducing new weighting methods for market output deflators」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「bringing in method improvements to trade in services travel deflators」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「These case studies show how revisions not only reflect data revisions within the production cycle, but also methodological improvements that can take place beyond the three-year period of the first estimate.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「One likely explanation is that these revisions reflect the impact of balancing our full range of information in a SUT framework for the first time, and methodological improvements, which cannot be anticipated at the time of the first estimate. However, the MAR is smaller in recent decades, although again with the partial exception of the pandemic period.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「Communicating the UK Economic Cycle methodology article」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
 - 突き合わせ・推定：
-  - 「the missing values are estimated. Since it is gener ally the case that the estimated values do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• Estimates that are not subject to revision could wr ongly be considered more accurate and」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• If estimates are affected by sampling or non sampli ng errors, revision analysis can not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「definitively demonstrate the accuracy of initial estimates.」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「process (e.g. estimated values for missing response s are replaced by reported figures). Normally,」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「Hence, missing values have to be estimated. Since t he estimated values normally do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「assess the new time series. The documentation shall detail the reasons for the revisions, estimate」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「estimated it is important to include information of these methods changes as it has direct impact」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「impact of revisions on their estimates and models ( e.g. business cycle analysis and forecasts).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「between the first release (a flash estimate) and th e second release (a first estimate). This」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「quality of provisional estimates or flash estimates has to be assessed」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「推計期間 1970、1973-2003年 1960-1995年」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「実質化方法 1990年価格の1970－80年実質値を1995年価格の1980年以降の実質値にリンクして推計 基準年次（1965,70,75,80,85年）の価格指数をリンクして1985年基準の価格指数系列を作成」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「推計期間 1970-2002年 1960-1992年」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「推計データ 労働者数、労働時間、賃金 労働者数、労働時間、賃金」（https://nira.or.jp/pdf/0803report.pdf）
+  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「was estimated. The real-time dataset is constructed as follows.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the preliminary estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "noise").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
 - 一次情報の探し方：
+  - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「inflow of new data extracted from primary sources w ith vintages identification procedures. It」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「databases usually cover only subsets of variables available in primary sources (key indicators), on」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「(http://www.oecd.org/dataoecd/44/37/40309451.pdf).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「http://www.statistics.gov.uk/about/national_statistics/cop/downloads/revisions.pdf」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「• ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
   - 「inflow of new data extracted from primary sources w ith vintages identification procedures. It」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
   - 「databases usually cover only subsets of variables available in primary sources (key indicators), on」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
   - 「Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
   - 「(http://www.oecd.org/dataoecd/44/37/40309451.pdf).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
   - 「http://www.statistics.gov.uk/about/national_statistics/cop/downloads/revisions.pdf」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「わしい統計の構築に向けた幕開けといえるものである」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「本年秋には、 「公的統計の整備」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「時代から取り残されつつある現在の統計体系を見直すには、多様なアクターが参加」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「われわれは、統計利用者の立場から、現在の統計の諸」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「問題、今後の課題について議論を重ね、今回、新たな時代にふさわしい統計改革につ」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「1. 統計の役割と最近の統計制度見直しの経緯」（https://nira.or.jp/pdf/0803report.pdf）
 - 失敗・落とし穴：
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「revisions and to limit them to the case of importan t errors. When significant mistakes occur, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「communication of the mistake should be frank and th e revised data should be published at the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「Bias or unusual behaviour in the revision process of preliminary data might reveal some problems」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
   - 「revisions and to limit them to the case of importan t errors. When significant mistakes occur, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
   - 「communication of the mistake should be frank and th e revised data should be published at the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
   - 「Bias or unusual behaviour in the revision process of preliminary data might reveal some problems」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
@@ -5560,30 +5568,22 @@
   - 「で、時系列的に連続させるには注意が必要である」（https://nira.or.jp/pdf/0803report.pdf）
   - 「これら低回収率がもたらすバイアスならびにその補正については」（https://nira.or.jp/pdf/0803report.pdf）
   - 「correcting for unit nonresponse bias in surveys," Journal of Econometrics, vol. 136(1), pages」（https://nira.or.jp/pdf/0803report.pdf）
-  - 「Over the entire available time span of the household saving ratio, from Quarter 2 2017 to the latest period, the average revisions have been unbiased.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025）
-  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Some revisions correct mistakes. Many do not.」（https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/）
-  - 「Examples include a coding mistake, duplicate source records, a corrupted transformation, incorrect seasonal factors or an error reported by a data provider.」（https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/）
 - 実例：
-  - 「the missing values are estimated. Since it is gener ally the case that the estimated values do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「and "practice to be avoided", following the success ful example of the ESS guidelines on seasonal」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「for users. More details, practical examples and ref erences are included in the ESS handbook on」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「in line with relevant improvements in the productio n process. This could be the case when」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「Some examples are the adoption of a new classificat ion or changes in international」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「In case of an update of the weights of an index series, the new index using updated weights is」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「revisions and to limit them to the case of importan t errors. When significant mistakes occur, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「be removed whenever necessary. In this case, the re ason for the removal should be posted. When」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「example, the magnitude of the correction could be c ompared to the magnitude of expected」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「In the case of significant errors detected with del ay (referring to past or sometimes even far past」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「relevant figures, released as soon as possible with a pre-announcement. In the case of past errors」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「possible. In case of significant errors affecting past data a decision is taken based upon the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「should be mentioned. A draft example of a harmonised template is presented in annex.」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「similar economic conditions – for example for compa rable phases of business cycle, seasonal and」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• Finally, it is possible to focus on the diagonals l ooking for example to the differences」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
+  - 「(for example, a given month or quarter) a revision can be defined as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「We are exploring how we can further assist users to interpret movements in our main economic statistics by developing a smoothed seasonally adjusted measure of monthly GDP, which is planned to be published before the end of 2026. An example of the application of smoothed estimates is available from the」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2026 revisions reflect those between the August 2026 and September 2026 vintages of quarterly estimates of volume GDP – this includes up to Quarter 2 (Apr to June) 2026.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「There will be some periods where revisions are larger, where this likely reflects higher levels of uncertainty in early estimates (for example, the coronavirus (COVID-19) pandemic) and/or where methodological and data changes have had more pronounced impacts in specific years. This can help to show what drives larger revisions to gross domestic product (GDP).」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「Two examples of years that have seen larger annual GDP revisions over a number of subsequent Blue Books are 2012 and 2017. In this section, we explore how the level of GDP has been revised up in these years because of methodological and data improvements across subsequent Blue Books.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「in 2021 led to a revision from 1.7% to 2.1%. Another example is in」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「These case studies show how revisions not only reflect data revisions within the production cycle, but also methodological improvements that can take place beyond the three-year period of the first estimate.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「For example, the mean revision between the estimate published a year later (m plus 12) and this “final” estimate is 0.08 percentage points. It will then be zero by the time of the estimate that is published three years later, which is taken to be the “final” one.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「if the economy is contracting in real time. However, this is also conditional on the distribution of these growth rates for the first estimates. First estimates that are closer to no growth (for example, 0.0%) are more likely to change sign if there is a revision, where the mean revision over this entire sample is positive 0.13 percentage points. Our」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「For example, from the period May 2018 to August 2025, we find a mean revision between the first estimate and the one published a year later of positive 0.1 percentage points. As our sample increases, we will move to a “final” estimate that is the one that is published three years later to improve comparability.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2026 revisions reflect those between the August 2026 and September 2026 vintages of quarterly estimates of volume business investment – this includes up to Quarter 2 (Apr to June) 2026.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「the missing values are estimated. Since it is gener ally the case that the estimated values do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
+  - 「and "practice to be avoided", following the success ful example of the ESS guidelines on seasonal」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
 
 ## 出典の三角測量の表（主張×出典の行列・独立性の判定・一致と食い違いの採点）（source triangulation matrix independence scoring）
 - 文脈：裏取り
@@ -9396,22 +9396,25 @@
 ## アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果）（survey bias checklist by process mode effect sampling reach）
 - 文脈：裏取り
 - 手順・やり方：
+  - 「テキストによる質問を行い選択肢で回答してもらうというアンケート特有の方法は、同じことを多くの人に聞くという点で効率的な方法です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「質問紙法というアンケートの手法はマーケティングリサーチだけでなく、社会学や心理学の分野でも多く用いられてきた方法であり、母集団に対する代表性の問題や測定段階で発生する誤差はさまざまなものが指摘されています」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「特定の属性の条件に当てはまる人すべてを特定し調査することは不可能であるため、なんらかの方法で条件に該当する人を選び出す標本調査を行います」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「調査対象を選び出す方法によって、目的とする特定の属性を持つ母集団とのずれが生じてしまうことがカバレッジ誤差です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「また、選んだ方法により目標とする母集団以外の属性の人も対象にしてしまうことをオーバーカバレッジ、反対に、目標とする母集団の属性の人を取りこぼしてしまうことをアンダーカバレッジといいます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「調査方法が適切かどうか、調査項目が妥当なものかどうか、調査項目に対する質問文と選択肢が適切なものかどうかなど、調査設計の巧拙によって誤差が生まれることから、測定誤差を知った上で調査設計を行うことが重要です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「測定誤差は、調査方法や形態、質問文の文言・文章、選択肢の作り方など、回答者が回答する段階で発生する誤差を指します」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「カバレッジ誤差にはサンプリング方法の工夫が有効です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「事前調査と本調査を繰り返して精度を高める方法が現実的です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「マーケティングリサーチに求められるスピードとコストの問題を解消できるのがセルフ型アンケートツールQiQUMOです」（https://qiqumo.jp/contents/knowhow/3691）
   - 「How to Avoid Survey Bias: 10 Practical Strategies - Enghouse Insights」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
   - 「How to Avoid Survey Bias: 10 Practical Strategies」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「How to Avoid Survey Bias: 10 Practical Strategies for More Accurate Research」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「The good news is that you can reduce many common sources of survey bias through better questionnaire design, thoughtful sampling, appropriate data collection methods, and careful quality control.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For a detailed explanation of different bias mechanisms, see our guide to Survey Bias: 7 Common Types, Examples & Prevention Methods.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Two particularly useful methods are cognitive interviews and pilot surveys.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For tracking studies, confirm that important questions, response scales, and collection methods remained sufficiently consistent across waves.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「How to reduce bias in multi-mode survey research」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Avoiding survey bias requires sound methodology, careful questionnaire design, and disciplined fieldwork management.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Define the target population clearly, use an appropriate sampling method, consider coverage gaps, and monitor sample composition. When feasible, probability sampling provides stronger support for population inference, while other approaches require careful evaluation of their limitations.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Leading Questions: Definition, Examples & How to Avoid Them」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Double-Barreled Questions: Definition, Examples & How to Avoid Them」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「What are the best practical steps for identifying and minimizing survey bias before results are used to make decisions?」（https://ericae.net/avoiding-bias-in-survey-design/）
-  - 「Educational Research Methods」（https://ericae.net/avoiding-bias-in-survey-design/）
-  - 「Sampling Methods for Survey Research」（https://ericae.net/avoiding-bias-in-survey-design/）
 - 突き合わせ・推定：
+  - 「確率的なバラつきによる再現性がない推定の精度が低下する」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「何らかの要因が存在する再現性がある推定に系統的な誤りが生じる」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「構成概念がマーケティング課題を解決するための枠組みとする考え方であり、有効な仮説を立てる上での前提となります」（https://qiqumo.jp/contents/knowhow/3691）
   - 「判断・計測・推定・設計などを行う際に、何が“系統的なゆがみ”の発生源となるかを説明するための共通語として、さまざまな領域で使われます」（https://qiqumo.jp/contents/knowhow/7500）
   - 「、設計上の欠陥によって推定が系統的に偏るリスクとして整理されます」（https://qiqumo.jp/contents/knowhow/7500）
   - 「推定量の系統誤差、設計・計測上の偏り」（https://qiqumo.jp/contents/knowhow/7500）
@@ -9424,10 +9427,10 @@
   - 「市場全体の推定をしたつもりでも、実際には「特定チャネルにいる人の意見」を測っている状態になり、解釈を誤るリスクが生じます」（https://qiqumo.jp/contents/knowhow/7500）
   - 「「全体の推定」か「特定セグメントの理解」かを明確にし、目的とサンプル設計を一致させる」（https://qiqumo.jp/contents/knowhow/7500）
   - 「3) 想起・推定の過大要求」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「可能な範囲で「回答者 vs 非回答者」の既知属性（年代・性別・利用状況等）を比較し、偏りの方向性を推定する」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「“全体推定”を主張する場合は、ウェイト調整や追跡回収（リマインド、短縮版追跡）などの補正策をセットで検討する」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「主要KPI・主要仮説・主要比較は事前に固定し、探索分析は探索として区別して書く」（https://qiqumo.jp/contents/knowhow/7500）
 - 一次情報の探し方：
+  - 「調査対象について知りたい事実をありのままに写し取ることがアンケートの理想ですが、質問紙法という統計的な手続きが持つ特性によって事実が歪められてしまう可能性があることを知っておく必要があります」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「サンプリングのカンタン語句解説 サンプリングの意味は、統計調査・リサーチの場合とセールスプロモーションの場合によって少々異なります」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「単純な例では、yesの意見を持つ7人とnoの意見を持つ3人の合計10人の集団に対して、10人全員の意見を聞いて多数決をとった場合はyesが採用されます」（https://qiqumo.jp/contents/knowhow/3691）
   - 「認知心理学や行動経済学では、個人の判断が規範（論理・確率）から一定方向にズレる現象として扱われ、統計学・実験計画や疫学・臨床研究法では、」（https://qiqumo.jp/contents/knowhow/7500）
   - 「6) 統計学・実験計画」（https://qiqumo.jp/contents/knowhow/7500）
   - 「マーケティングリサーチの文脈でのバイアスは、心理学、統計学、HCIといった複数の学問領域に由来するバイアスが関わります」（https://qiqumo.jp/contents/knowhow/7500）
@@ -9440,40 +9443,38 @@
   - 「(98.6KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
   - 「survey review PLOS.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
   - 「(102.2KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
-  - 「4. Table 2 appears in such way, because the manuscript is converted to a PDF format. I think I sticks to the formatting guidelines; if not, I will discuss this topic with the editor. For the reviewers, I previously attached table 2 as a separate file and it is still available as an attachment.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
-  - 「PDF (1.1 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
 - 失敗・落とし穴：
-  - 「How to Avoid Survey Bias: 10 Practical Strategies - Enghouse Insights」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「How to Avoid Survey Bias: 10 Practical Strategies」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「How to Avoid Survey Bias: 10 Practical Strategies for More Accurate Research」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Because bias often enters the research process long before anyone starts analyzing the data.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Survey bias is a systematic error. If your research process consistently pushes results in one direction, a larger sample may simply make the wrong answer look more convincing.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「The good news is that you can reduce many common sources of survey bias through better questionnaire design, thoughtful sampling, appropriate data collection methods, and careful quality control.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「This guide provides 10 practical strategies for avoiding survey bias, from writing the first question to reviewing the final dataset.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「What does avoiding survey bias mean?」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Avoiding survey bias means designing and conducting research to minimize systematic influences on respondents’ answers and who the results represent.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Survey bias occurs when the research process causes findings to differ systematically from the attitudes, behaviors, or characteristics researchers intend to measure.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「No survey is completely free from potential bias.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For a detailed explanation of different bias mechanisms, see our guide to Survey Bias: 7 Common Types, Examples & Prevention Methods.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「10 practical ways to avoid survey bias」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Check data quality, evaluate potential bias, and report limitations.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Write neutral, unbiased survey questions」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
+  - 「調査設計を行う際に知っておきたいアンケート調査の誤差とバイアス」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「アンケート調査の誤差とバイアスを総調査誤差（TSE）の枠組みで体系的に理解できる」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「設問文・選択肢・調査形態によって生じる測定誤差とバイアスの種類と対策を紹介」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「を行う際に配慮しなければならない、調査品質に関わる誤差とバイアスについて解説します」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「ネットリサーチが一般的になったことで調査の構造が複雑化し、誤差やバイアスの発生源とその影響をどう捉えるかという問題も新たな枠組みで捉える必要性が出てきました」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「調査を実施する上で想定される誤差やバイアスは総調査誤差（TSE：Total Surbey Error）と呼ばれ、次のようにまとめられています」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「誤差は、確率的なバラつきである偶然誤差（Error）と何らかの操作的な要素が紛れ込むことによって生じる系統誤差を総合したものとして観測され、系統誤差はバイアス（Bias）と呼ばれます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「何らかの要因が存在する再現性がある推定に系統的な誤りが生じる」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「カバレッジ誤差は系統誤差にあたり、選択バイアスやサンプリングバイアスとも呼ばれます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「主に、曖昧な回答や回答の誤りなどが原因で発生してしまいます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「アンケートの回答形式によって生じるバイアスのことです」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「設問文の文言や聞き方によって生じるバイアスには次のようなものが考えられます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「選択肢の設定の仕方によって生じるバイアスには次のようなものがあります」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「処理誤差は、回収したアンケートの集計処理する過程で生じる可能性のある間違いやミスによって生じるものです」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「紙のアンケートを集計ソフトに入力する場合の入力ミス、自由回答をアフターコーディングする際の間違いなどがこれにあたります」（https://qiqumo.jp/contents/knowhow/3691）
 - 実例：
-  - 「For a detailed explanation of different bias mechanisms, see our guide to Survey Bias: 7 Common Types, Examples & Prevention Methods.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Example: “How much did you enjoy our excellent service?”」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Example: “Why did you stop trusting our company?”」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Example: “How satisfied are you with our pricing and customer support?”」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For detailed examples, explore our guides to Leading Questions, Loaded Questions, Double-Barreled Questions, and Neutral Question Wording.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For example, age categories should not overlap, and a list of reasons for purchasing a product should not exclude common alternatives without explanation.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For example, asking several questions about negative customer experiences immediately before an overall satisfaction question may make those negative experiences more prominent.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For example, online surveys allow respondents to answer privately and at their own pace. However, online-only recruitment may underrepresent groups with less digital access.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For example, a study might receive many responses from older participants while younger respondents remain underrepresented.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For example, straightlining does not always mean a respondent was inattentive. Someone may genuinely give the same rating to several related items.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「For example, a research team might use online surveys for digitally engaged participants, live telephone interviews for groups that are less responsive online, and IVR for appropriate self-administered telephone questions.」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Leading Questions: Definition, Examples & How to Avoid Them」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Double-Barreled Questions: Definition, Examples & How to Avoid Them」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「Neutral Question Wording: Examples & Best Practices」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「調査対象の切り方や集計・報告のプロセスはもちろんのこと、質問文のわずかな表現の違いといった設問設計そのものによっても、結果に偏りや歪みが生じます」（https://qiqumo.jp/contents/knowhow/7500）
+  - 「「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「例えば、ネット調査はインターネット端末を日常的に使っている人が対象になりやすいので、端末を持っていない人、日常的に使っていない人は調査対象から外れてしまいます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「調査対象とする母集団がネット端末を持っていない人や日常的に使っていない人も多く含まれると想定される場合、調査結果は目標とする母集団のうちネット環境にある人だけを選びだしたことになり、調査結果に偏りが出る可能性が高まります」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「しかし、無作為に選ぶ人数を6人以下にすると、noの意見を持つ3人が全員含まれた場合の多数決の結果はyes/noが同数になる場合や、noのほうが多い結果になる場合もあります」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「（7人以上に調査を行えば、必ず全体の意見を反映した結果となる」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「選びだした調査対象に調査を行った結果として、求める回答が得られなかった場合に生じる誤差の総称が無回答誤差です」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「無回答誤差には次のようなケースが想定されます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「回答誤差のカンタン語句解説 回答誤差とは、言葉の通り回答結果に生じる誤差のことです」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「サンプルの集め方をはじめとして、質問項目や選択肢をどう設定すればいいのかなど、専門的な知識なしにアンケート調査を実施しても、結果を効果的に活用できるものにはな…」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「紙に記入するアンケートとフォームに入力するアンケート、あるいは、調査員が質問を説明しながら回答を得る訪問調査と郵送調査など、調査形態が持つ環境要因や情報の伝わり方によって回答結果が異なる場合があります」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「ブランド認知調査など、回答者が調査主体に抱くイメージが回答を左右する可能性が考えられる場合は、調査主体を非開示にするほうが客観的な調査結果が得られると想定され、顧客を対象とした調査では調査主体を明示することは必然的なことです」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「一方で、商品開発やブランディングなど、調査主体や調査目的を理解してもらうことがより具体的な意見につながるケースでは積極的に情報を提供することも考えられます」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「善悪の判断などが質問内容に含まれる場合、社会的に望ましい結果を回答する」（https://qiqumo.jp/contents/knowhow/3691）
 - 検索結果の抜粋：
   - 「【バイアス対策】無意識の歪みを排除するーアンケートに潜むバイアス... — Feb 2, 2026 · アンケート調査に潜むバイアスを調査設計・設問設計・分析報告の工程別に解説します。 確証バイアスや誘導質問など具体的な対策チェックポイントを紹介。 QiQUMOで精度の高いデータ収集を実現しましょう。」（https://qiqumo.jp/contents/knowhow/7500）
   - 「【バイアス対策】無意識の歪みを排除するーアンケートに潜むバイアス... — Feb 2, 2026 · アンケート調査に潜むバイアスを調査設計・設問設計・分析報告の工程別に解説します。確証バイアスや誘導質問など具体的な対策チェックポイントを紹介。QiQUMOで精度の高いデータ収集を実現しましょう。」（https://qiqumo.jp/contents/knowhow/7500）
@@ -12140,11 +12141,12 @@
   - 「たとえば、生年月日が未来の日付になっているケースや、郵便番号と住所が一致しないケースなどが対象となります」（https://jp.sansan.com/media/aggregation-of-names/）
   - 「例えば、企業名や住所、電話番号の3項目をキーに設定する場合、ほかの情報に相違があっても同一企業であるとみなされます」（https://jp.sansan.com/media/aggregation-of-names/）
   - 「ただし、企業名は合併による社名変更や略称、後株、前株などのゆれにともない、異なる情報が登録されているケースがあるため注意が必要です」（https://jp.sansan.com/media/aggregation-of-names/）
-- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
 
 ## 決算公告の貸借対照表を内訳の合計と資産合計で照合して読む実務と、株式会社以外の法人（医療法人・協同組合・社団）の決算の科目の違い（開示ワイヤー 決算公告ガイドの書き手）（reading Japanese statutory balance sheet notices verify totals non-stock corporations accounts）
 - 文脈：手法
 - 手順・やり方：
+  - 「大事な取引の前には、決算公告にあわせて、決算書そのものを見せてもらう、信用調査を使うなどの方法を組み合わせるのが確実です」（https://kessan-zukan.jp/guide/balance-sheet）
   - 「官報への決算公告申し込み方法｜15営業日前の締切と費用を解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「15営業日前の締切、1行3,589円の費用計算、必要書類の準備から掲載確認まで実務担当者向けに手順をわかりやすく説明します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「一般社団法人が電子公告で決算公告を行う方法｜手順・費用・株式会社との違いを解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
@@ -12159,26 +12161,26 @@
   - 「公告方法の種類ごとの メリット、デメリット」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「その方法は様々であり、官報、日刊新聞紙、電子公告などがあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「それぞれの方法にはメリットとデメリットが存在し、適切な選択が求められます」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「作成手順（5ステップ）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
 - 突き合わせ・推定：
   - 「「遅滞なく」の実務解釈、申込スケジュール逆算、決算期別タイムラインを完全解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
 - 一次情報の探し方：
+  - 「決算公告（貸借対照表）の読み方 ─ 総資産・純資産・利益剰余金を見るポイント｜決算ずかん」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算公告（貸借対照表）の読み方 ─ 総資産・純資産・利益剰余金を見るポイント」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算ずかん 編集部（CLT合同会社）・最終更新 2026年11月4日」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算公告に載る貸借対照表（バランスシート）は、決算日の時点で、会社がどんな財産を持ち、そのお金をどこから集めたかを一覧にした表です」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「官報の決算公告は、次のような「要旨」で載ることがほとんどです（数字は説明のための例です」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算公告の単位は「千円」「百万円」などばらばらです」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算ずかんの会社ページでは、単位をそろえて「億円・万円」で出しています」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算公告では「△」「▲」や「－」がついた数字で書かれます」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算ずかんに載っている19,261社の中央値は50.0%ですが、業種によって大きく違います」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「決算ずかんの会社ページでは、載っている期の推移をグラフにしています」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「中小企業の決算公告からは、売上の大きさはわかりません」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「その後に大きな借入れや損失があっても、次の決算公告まではわかりません」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「大事な取引の前には、決算公告にあわせて、決算書そのものを見せてもらう、信用調査を使うなどの方法を組み合わせるのが確実です」（https://kessan-zukan.jp/guide/balance-sheet）
+  - 「表の数字は決算ずかんに載っている会社の決算から計算したもので、毎日の取り込みにあわせて変わります（」（https://kessan-zukan.jp/guide/balance-sheet）
   - 「決算公告の貸借対照表 要旨とは？記載例・書き方・テンプレートを完全解説【2026年版】 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「決算公告の貸借対照表 要旨とは？記載例・書き方・テンプレートを完全解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「決算公告の貸借対照表「要旨」とは？全文との違いを理解する」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「ミス5: 決算日の記載漏れ」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「まとめ｜貸借対照表の要旨を正しく作成して決算公告を完了しよう」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「Q4. 合同会社でも決算公告は必要ですか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「Q5. 決算公告をしないとどうなりますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「Q7. 官報での決算公告の申込み手順を教えてください」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「株式会社には会社法440条により決算公告の義務があります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「実は、決算公告で掲載する貸借対照表には「全文」と「要旨」の2パターンがあり、多くの中小企業は「要旨」で公告できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「会社分類ごとの記載義務の違い、必須科目、よくある記載ミスまで網羅しているので、初めて決算公告を行う方でもこの記事だけで作成を完了できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「官報で約1/4ページ〜1/2ページ」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「官報で1ページ以上になることも」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「つまり、資本金5億円未満かつ負債200億円未満の中小企業であれば、貸借対照表の「要旨」で決算公告を行うことができます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「合同会社には決算公告の義務がないため、合同会社の経営者は「公告をしない」という選択ができます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
 - 失敗・落とし穴：
+  - 「100%を下回ると、1年以内に払うお金のほうが多いことになり、資金繰りに注意が必要とされます」（https://kessan-zukan.jp/guide/balance-sheet）
   - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
   - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「ミス4: 科目名の誤り」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
@@ -13823,6 +13825,14 @@
 ## ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）（stock vs flow estimation market sizing demand side supply side sanity check）
 - 文脈：推定
 - 手順・やり方：
+  - 「Market Sizing Models: 4 Methods, Formulas and Examples | Soreno」（https://soreno.ai/articles/market-sizing-models）
+  - 「TAM, SAM, and SOM are nested scope boundaries, not separate modeling methods. You can calculate all three using bottom-up math, and each smaller circle must sit strictly inside the one above it using consistent units and time periods, almost always annual recurring revenue or yearly unit sales.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Durable goods and hardware require one extra step inside demand-side math: separating stock from flow. If households keep a residential heat pump or a laptop for several years, annual unit demand is not the total installed base. Yearly sales equal the installed base divided by the average replacement lifespan in years, plus net new first-time adopters entering the category that year.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.」（https://soreno.ai/articles/market-sizing-models）
+  - 「How to structure a 5-tab market sizing spreadsheet」（https://soreno.ai/articles/market-sizing-models）
+  - 「BCG evaluates analytical and problem-solving skills in Step 3 (Case Interview) and Step 4 (Team Interview) of its four-step consulting interview process, following Step 1 (Application) and Step 2 (Skills Interview). Across McKinsey case interview,」（https://soreno.ai/articles/market-sizing-models）
+  - 「Chooses a supply-side capacity model with a clear operational reason, segments airports into two non-overlapping tiers, accounts for cleaning turnovers and maintenance days, shows clean vocalized arithmetic with units at every step, and closes with a profitability next step.」（https://soreno.ai/articles/market-sizing-models）
+  - 「McKinsey uses its Problem-Solving Interview to evaluate your logic on client scenarios and looks for specific solutions built for the case rather than standard frameworks. BCG assesses problem-solving, analytical, and communication skills during its Case Interview and Team Interview stages, focusing on clear segmentation, vocalized math, and business judgment.」（https://soreno.ai/articles/market-sizing-models）
   - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「フェルミ推定の基礎知識や5つの手順、難易度別の例題・解答例、面接で評価されるポイントまで解説」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
@@ -13830,15 +13840,11 @@
   - 「手順1．問いの定義と前提条件を確認する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「手順2．推定に使うアプローチを決める」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「手順3．計算に必要な要素へ因数分解する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「手順4．根拠のある数値を代入して計算する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「手順5．計算結果が現実的か検証する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミは、限られた情報から物理現象などの規模を素早く概算する能力に優れていたことから、この推定方法がフェルミ推定と呼ばれるようになりました」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「たとえば店舗売上を求める場合でも、来店客数から考える方法のほか、座席数や回転数から推定する方法もあります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定の問題は、大きくストック型とフロー型に分けて考えられます」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「ストック型は特定時点に存在する数量を求める問題で、フロー型は一定期間に発生する数量や金額を求める問題です」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フロー型では、1日・1ヶ月・1年など、どの期間を対象にするかによって答えが変わります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定は、一定の手順に沿って考えることで、初めて見る問題でも回答を組み立てやすくなります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
 - 突き合わせ・推定：
+  - 「Early screening and cross-checking bottom-up totals」（https://soreno.ai/articles/market-sizing-models）
+  - 「Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Estimate the annual US revenue market size for airport sleeping pod rentals, and explain which market sizing model you chose.」（https://soreno.ai/articles/market-sizing-models）
+  - 「A market sizing model is a structured equation that estimates the maximum number of buyers or annual revenue available for a product or service. Analysts use top-down, bottom-up, value-theory, or analog models to group demand into Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM).」（https://soreno.ai/articles/market-sizing-models）
   - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「フェルミ推定について調べているものの、「どのように考えればよいのか」「面接では何を見られるのか」と悩む人もいるでしょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
@@ -13850,11 +13856,12 @@
   - 「手順5．計算結果が現実的か検証する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「Q1.フェルミ推定とケース面接の違いは何ですか？」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「Q2.フェルミ推定は暗算が苦手でも通過できますか？」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「Q3.フェルミ推定の面接で電卓やメモは使えますか？」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「Q4.フェルミ推定の対策にはどのくらいの期間が必要ですか？」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定とは、正確なデータがわからない状況で、限られた情報や一般的な知識をもとに数値を概算する思考法」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「仮説を立てて問題をいくつかの要素に分け、それぞれに妥当な数値を当てはめながら答えを導きます」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
 - 一次情報の探し方：
+  - 「Public securities filings give you audited financial anchors for peer pricing, customer counts, and segment revenue. In the United States, the SEC's EDGAR system gives free public access to millions of informational documents filed by publicly traded companies, including registration statements and periodic reports.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Public peer filings: Read S-1 registration statements and 10-K segment footnotes on SEC EDGAR for customer counts, net dollar retention, and average revenue per user.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Tab 1 (Control and Sources): All blue-font input cells, scenario selector switch (Bear, Base, Bull), currency and year settings, and a source log naming the exact filing, survey, or report for every input.」（https://soreno.ai/articles/market-sizing-models）
+  - 「SEC EDGAR: Search Filings and APIs」（https://soreno.ai/articles/market-sizing-models）
+  - 「Pair those filings with government census tables and primary willingness-to-pay customer interviews.」（https://soreno.ai/articles/market-sizing-models）
   - 「2026年12月10日(木) ソング本部 デザインチーム 採用セミナー」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「コンサルティングファームなどの採用面接では、実際に論理的に考える力や仮説を立てる力を確認するために出題されることがあります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「国勢調査と住民基本台帳では対象の定義が違うため、参照する統計を確認したうえで使いましょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
@@ -13865,11 +13872,6 @@
   - 「ここでは、日本フランチャイズチェーン協会の統計対象となる主要コンビニチェーンの店舗を想定します」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「協会の統計はJFA正会員のコンビニ本部を対象としているため、妥当性検証の条件もそろえやすくなります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「1店舗当たりの商圏人口は公的な基礎数値ではないため、ここでは生活圏にあるコンビニの店舗密度から約2,000人と仮定しています」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「ただし公表統計と比較する際は、対象範囲をそろえる必要がある」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「実際の統計と照らす場合も、豆・インスタントの小売額、カフェの飲食代、コーヒー飲料のいずれを含むかで公表値は大きく変わります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「各問題には公的な統計の数値を掲載しているため、自身の推定値と照合してどこにズレが生じたかも確認できます」（https://akagiconsulting.com/blog/fermi-estimate/3142/）
-  - 「公的統計によると、日本の電柱本数は約3,550万〜3,600万本です」（https://akagiconsulting.com/blog/fermi-estimate/3142/）
-  - 「時点は「現在に近い時点」（建設年度による差があるため厳密な現時点は統計でも把握困難）」（https://akagiconsulting.com/blog/fermi-estimate/3142/）
 - 失敗・落とし穴：
   - 「結果が極端な場合は、前提条件や計算式、桁数に誤りがないかを見直しましょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「計算結果が直感に反するほど小さい（または大きい）場合、前提の設定に誤りがある可能性が高いものです」（https://akagiconsulting.com/blog/fermi-estimate/3142/）
@@ -13886,21 +13888,21 @@
   - 「Mistake 7: Applying National Averages to Local Markets」（https://casescoach.com/en/guides/market-sizing-techniques/）
   - 「Avoid the seven common mistakes — especially missing segments, false precision, and failing to sanity-check」（https://casescoach.com/en/guides/market-sizing-techniques/）
 - 実例：
-  - 「手順5．計算結果が現実的か検証する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「Q1.フェルミ推定とケース面接の違いは何ですか？」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「労働力調査（基本集計）2025年平均結果」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「ここでは、前提条件の確認から計算結果の検証まで、基本となる5つの手順を解説します」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「「日本全国にコンビニは何店舗あるか」という問題でも、どこまでをコンビニとして扱うのかによって推定結果は変わります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「結果への影響が大きい要素を優先し、限られた時間でも計算できる粒度にとどめることがポイント」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「計算式が合っていても、前提や代入した数値に無理があると、結果が大きくずれるためです」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「結果が極端な場合は、前提条件や計算式、桁数に誤りがないかを見直しましょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「実際には、医学部などの6年制課程や留年者などもいるため、4学年で一律に計算した結果には誤差が生じます」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「令和7年度学校基本統計（学校基本調査の結果）確定値」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「同じ猫を家族全員が飼っているケースも多く、人口を起点にすると重複を避けるために追加の仮定が必要になります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「これらを使うと約903万匹となり、実際の推計値約884.7万匹とも近い結果です」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「推定結果約6万店舗に対して、日本フランチャイズチェーン協会の2025年12月度調査では、JFA正会員7社の店舗数は5万6,054店舗でした」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「推定値との差は1割程度に収まっており、初級のフェルミ推定としてはおおむね妥当な結果と判断できます」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「新宿駅前に出店するカフェの年間売上は、需要側と供給側の2つのアプローチから推定し、結果を比較することで妥当性を確認できます」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
+  - 「Market Sizing Models: 4 Methods, Formulas and Examples | Soreno」（https://soreno.ai/articles/market-sizing-models）
+  - 「Operating plans, fundraising, M&A diligence, case interviews」（https://soreno.ai/articles/market-sizing-models）
+  - 「TAM formula (bottom-up): Total global or national accounts with the use case x Annual contract value or yearly spend per account.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Worked example: bottom-up vs. top-down reconciliation」（https://soreno.ai/articles/market-sizing-models）
+  - 「Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Bull case (supply-capped)」（https://soreno.ai/articles/market-sizing-models）
+  - 「Primary price testing: Test price thresholds with target procurement leads before locking value-theory capture rates into your base case.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Tab 4 (Sensitivity Matrices): Two-way data tables showing how SAM and SOM move when your two highest-uncertainty variables shift simultaneously (for example, adoption rate on rows against net price on columns).」（https://soreno.ai/articles/market-sizing-models）
+  - 「BCG evaluates analytical and problem-solving skills in Step 3 (Case Interview) and Step 4 (Team Interview) of its four-step consulting interview process, following Step 1 (Application) and Step 2 (Skills Interview). Across McKinsey case interview,」（https://soreno.ai/articles/market-sizing-models）
+  - 「, and Bain case interview rounds, interviewers grade how cleanly you scope the unit of measurement, segment buyers to avoid overlap, talk through arithmetic out loud with units attached, and connect the final figure to the client's decision.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Most market sizing models break on structural logic rather than multiplication slips. Run this seven-point verification checklist written by our team before sharing numbers in a deck, investment memo, or live case interview.」（https://soreno.ai/articles/market-sizing-models）
+  - 「Mutually exclusive segments: Check that no buyer can sit in two rows at once (for example, splitting enterprises by employee count rather than overlapping software use cases).」（https://soreno.ai/articles/market-sizing-models）
+  - 「McKinsey & Company: Interviewing and Sample Cases」（https://soreno.ai/articles/market-sizing-models）
+  - 「Practice the case interview,」（https://soreno.ai/articles/market-sizing-models）
+  - 「Soreno's AI interviewer runs a full case one question at a time, checks your math and scores your structure, any time you have 30 minutes.」（https://soreno.ai/articles/market-sizing-models）
 - 検索結果の抜粋：
   - 「ストック問題とフロー問題の違い | ケース面接ジム — Jun 1, 2026 · フェルミ推定の問題は、ある時点の量を問うストック問題と、一定期間の量を問うフロー問題に大きく分かれます。見分け方と解き方の違いを整理します。 30秒でわかるこの記事 本文 約3分」（https://casemensetsu.com/columns/stock-flow-difference）
 
@@ -15030,11 +15032,11 @@
 
 ## 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）（IRE tipsheet investigating private companies records court filings business registry bulk data regulatory violations）
 - 文脈：探し先
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ23頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
+- 実例：記載なし（読んだ23頁・検索12回）
 
 ## 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）（employee count definitions Japan tax valuation pension insured statistics comparison）
 - 文脈：推定

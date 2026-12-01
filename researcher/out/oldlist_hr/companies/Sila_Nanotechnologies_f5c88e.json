@@ -1,0 +1,605 @@
+{
+ "name": "Sila Nanotechnologies",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-01T09:08:09.313787+00:00",
+ "official_url": "https://silanano.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "From autonomous vehicles to orbiting satellites and everything in between, AI is driving unprecedented energy demands. Our advanced battery technology delivers the power to meet that need across applications.",
+    "url": "https://www.silanano.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Over a decade ago, our Co-Founder and CTO, Prof. Gleb Yushin, solved one of the biggest technical challenges in battery chemistry to invent the modern silicon anode. Today, we are the industry-recognized owner of the foundational IP enabling silicon-carbon anode technology (Si/C).",
+    "url": "https://www.silanano.com/",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. Pledges $2 Billion for Battery, Materials Producers",
+    "url": "https://www.silanano.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sila raises $300 million to scale battery anode production as AI and defense replace EV as growth engine",
+    "url": "https://www.silanano.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re dedicated to ensuring quality at every step, from our raw materials to our final product. We hold both ourselves and our partners to high standards, so we can deliver that same level of quality to our customers.",
+    "url": "https://www.silanano.com/partners-customers",
+    "pass": 1
+   },
+   {
+    "quote": "At Sila, quality is a process and a leadership principle that powers us to deliver the world’s highest performance battery materials to our customers, so that they can deliver the world’s most innovative products to theirs.",
+    "url": "https://www.silanano.com/partners-customers",
+    "pass": 1
+   },
+   {
+    "quote": "At Sila, we operate in a safe, healthful, and environmentally responsible manner to protect our colleagues, customers, and communities. Through focus, simplicity, and learning, we commit to embedding health and safety into our business and managing our environmental footprint as we strive to power the world’s transition to clean energy.",
+    "url": "https://www.silanano.com/partners-customers",
+    "pass": 1
+   },
+   {
+    "quote": "apply to purchases of many types of tangible items and certain ancillary services described in an invoice, proposal, quote, drawing, or other instrument, to which the PO Ts&Cs are attached or to which reference is made to the PO. Our PO Ts&Cs above are subject to change and all suppliers are responsible for ensuring they have the applicable version.",
+    "url": "https://www.silanano.com/partners-customers",
+    "pass": 1
+   },
+   {
+    "quote": "and battery cell sample purchases. These Terms, together with a Sila-accepted Order, form the entire agreement between Sila and customer. These Terms do not apply if the parties have a separately negotiated agreement for the same products.",
+    "url": "https://www.silanano.com/partners-customers",
+    "pass": 1
+   },
+   {
+    "quote": "is our breakthrough silicon-carbon anode technology (Si/C)—the invention that enabled silicon batteries and unlocked a new era of lithium-ion. Move beyond graphite anodes and silicon additives with the market-proven, leading technology that delivers the performance required for the most critical industries.",
+    "url": "https://www.silanano.com/our-solutions/titan-silicon-anode",
+    "pass": 1
+   },
+   {
+    "quote": "Replacing graphite with Titan Silicon delivers a 20% energy density boost over the industry’s best performing cells, without compromising cycle life or safety.",
+    "url": "https://www.silanano.com/our-solutions/titan-silicon-anode",
+    "pass": 1
+   },
+   {
+    "quote": "Our battery engineering team can deliver Titan Silicon anode designs optimized for your performance targets, through recipe development, cell prototyping, and in-house testing.",
+    "url": "https://www.silanano.com/our-solutions/titan-silicon-anode",
+    "pass": 1
+   },
+   {
+    "quote": "Engineered for cell manufacturability, Titan Silicon is compatible with any cell size or format – pouch, cylindrical, prismatic – and integrates into any lithium-ion cell assembly process.",
+    "url": "https://www.silanano.com/our-solutions/titan-silicon-anode",
+    "pass": 1
+   },
+   {
+    "quote": "Gigascale Silicon Anode Production | Sila Manufacturing",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The Sila Moses Lake facility demonstrates what’s possible when American innovation is brought to industrial scale. Through operational excellence and manufacturing rigor, we work to produce the best, most reliable battery materials in the world.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Shipping from Alameda, CA to customers since 2021, we have built the processes, capabilities, and production discipline required to deliver the highest standards of quality, consistency, and performance. Today, we continue to strengthen the domestic battery supply chain by inventing, manufacturing, and scaling advanced battery technology in the U.S.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Sila Moses Lake is our dedicated manufacturing facility, featuring state-of-the-art processing systems designed to deliver Titan Silicon",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Equipped with the world’s largest silicon anode reactors, robust automotive production processes, and ISO 9001 certified quality frameworks, our Moses Lake facility is built to deliver high-performance battery materials to leading global OEMs at scale.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "U.S.-based production",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. based production",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’re advancing a robust and resilient U.S. battery supply chain through innovation and manufacturing leadership, and have built strong relationships with domestic raw material producers.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’re proud to partner with the U.S.-based suppliers REC Silicon, Norco, Airgas, and Linde for the high-quality inputs needed to support Titan Silicon production.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We purchased our 160-acre plot with 600,000+ sq. ft. facility and completed project feasibility.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "All process tools and facilities land on site, and builds commence through to commissioning and the launch of operations.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We're defining a new blueprint for American industrial leadership by inventing breakthrough technologies, manufacturing at gigascale, and advancing technology sovereignty.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We solved one of science’s hardest problems. Titan Silicon",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Innovation isn't just measured by what's invented, it's measured by what's built. Sila is bringing advanced battery materials to market through American ingenuity and manufacturing, proving breakthrough technology can be made at gigascale, right here at home.That's how we deliver the performance, economics, and resilient supply chains our partners require.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "After a few years as a Georgia Tech start-up, we incorporated under the name Sila Nanotechnologies. Sila, pronounced see-luh, means power in Ukrainian and Russian languages and ethics in Buddhism. We believe it suits us.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Following a key laboratory breakthrough, we received our first federal grant from the Advanced Research Projects Agency-Energy to produce our next-gen battery material. We also signed our first development partnership with automotive leader, BMW.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "To begin scaling our material, we moved to our new headquarters in Alameda, CA. Our campus build-out included a new lab and production line to bring our breakthrough chemistry to life.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "After years of material testing and manufacturing process refinement, pilot line production begins at our Alameda facility.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Operations commenced at our Sila Moses Lake plant, making Sila the only American Si/C battery technology company with millions of products in the field and GWh scale operations.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Gene Berdichevsky is the Co-Founder & CEO of Sila. Prior to co-founding Sila, Gene was the seventh employee at Tesla Motors where he served as Principal Engineer on the Roadster battery, leading the development of the world’s first, safe, mass-produced, automotive lithium-ion battery system.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Abbey Omokhodion is the Chief Financial Officer at Sila, where she is responsible for driving financial oversight, structure, operational rigor in financial processes, and delivering strategic organizational leadership.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to Sila, Abbey was the CFO for The Programmable Solutions group at Intel Corporation. Prior to that, she was the CFO for a division of General Electric (GE) Lighting, where she built the first Lighting-as-a-Service business, driving new business models and increasing commercial effectiveness. Abbey has also held senior Finance leadership roles at GE Transportation and the Ford Motor Company.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "John has more than two decades of experience scaling innovative technologies on a global stage. Prior to Sila, John held multiple leadership positions at Corning Incorporated, most recently serving as Senior VP & GM of Corning’s Mobile Consumer Electronics, directing the end-to-end operations of its breakthrough Corning® Gorilla Glass®, Advanced Optics, and Bendable Glass programs.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Marketing",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Steve Driskill is the VP of Business Affairs at Sila. Prior to joining Sila, Steve was a partner at the DC area law",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "firm of Muncy, Geissler, Olds & Lowe. Steve’s practice included handling",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "and advising his clients on intellectual property and associated matters in a",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Product",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Gwen Hsu is the VP of Product at Sila, where she leads the company’s product strategy, portfolio planning, and go-to-market execution across multiple product categories and global markets.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "VP, Programs & Chief of Staff",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Kate Martin is VP of Programs and Chief of Staff at Sila, where she serves as a strategic partner to the CEO, ensuring alignment between company priorities and operational execution. She heads the Office of the CEO and directs a team of Program Directors, driving the cross-functional delivery of Sila’s key product and technology initiatives.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Justin Virgili is the VP of Research, Development, and Engineering at Sila, where he leads the development of novel battery materials and their use in Sila’s high-performance product solutions for lithium-ion batteries.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are an equal opportunity employer and committed to creating an environment where good ideas are free to come from anyone. All qualified applicants are considered for employment without regard to gender, race, sexual orientation, religion, age, disability, national origin, or any other status protected by law.",
+    "url": "https://www.silanano.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Silicon Anode Patents | Si/C Anode IP Protection",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "Patented and protected.",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "intellectual property for Si/C",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "Our patent coverage includes the core IP for enabling low-swell silicon carbon anodes in addition to solutions for deploying Si/C in cell designs inclusive of electrolytes, foils, and slurry recipes for protection across the cell and beyond.",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "Sila’s patents protect our silicon anode solutions and other important materials for deployment including electrolytes, foils, and slurry recipes for achieving the highest performance possible.",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond protecting our breakthrough anode chemistry, Sila’s patents also cover processes related to solution deployment, and our proprietary scaling technologies and methodologies.",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "protects our partners.",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "Our patent protection helps to ensure that our partners and their timelines are focused on launch, not disrupted by litigation.",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your investment for the future",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   },
+   {
+    "quote": "With our cycle of innovation and patent coverage, your protection extends as we continue to push performance with new materials.",
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We’re focused on delivering the highest quality materials to the biggest, most critical industries. With two facilities, including the largest silicon anode plant in the western world, we’re advancing the future of battery technology innovation and manufacturing here in the U.S.",
+    "url": "https://www.silanano.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Next-gen battery startup Sila raises $300M to expand manufacturing plant in Washington state",
+    "url": "https://www.silanano.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Silicon is manufactured in the U.S. at gigascale and to automotive quality standards, ensuring consistent, reliable material performance.",
+    "url": "https://www.silanano.com/our-solutions/titan-silicon-anode",
+    "pass": 1
+   },
+   {
+    "quote": "Gigascale Silicon Anode Production | Sila Manufacturing",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The Sila Moses Lake facility demonstrates what’s possible when American innovation is brought to industrial scale. Through operational excellence and manufacturing rigor, we work to produce the best, most reliable battery materials in the world.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Shipping from Alameda, CA to customers since 2021, we have built the processes, capabilities, and production discipline required to deliver the highest standards of quality, consistency, and performance. Today, we continue to strengthen the domestic battery supply chain by inventing, manufacturing, and scaling advanced battery technology in the U.S.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The largest silicon anode plant in the Western world.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Sila Moses Lake is our dedicated manufacturing facility, featuring state-of-the-art processing systems designed to deliver Titan Silicon",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "at automotive-grade quality and scale for leading global OEMs and other customers.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Equipped with the world’s largest silicon anode reactors, robust automotive production processes, and ISO 9001 certified quality frameworks, our Moses Lake facility is built to deliver high-performance battery materials to leading global OEMs at scale.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’re advancing a robust and resilient U.S. battery supply chain through innovation and manufacturing leadership, and have built strong relationships with domestic raw material producers.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial construction kicks off.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We invented the world's most advanced silicon battery technology. Now we're manufacturing it in America. Because the future doesn't just belong to those who invent it. It belongs to those who build it.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We're defining a new blueprint for American industrial leadership by inventing breakthrough technologies, manufacturing at gigascale, and advancing technology sovereignty.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Gigascale manufacturing.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Innovation isn't just measured by what's invented, it's measured by what's built. Sila is bringing advanced battery materials to market through American ingenuity and manufacturing, proving breakthrough technology can be made at gigascale, right here at home.That's how we deliver the performance, economics, and resilient supply chains our partners require.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The transformative technologies of tomorrow require trusted supply chains today. Sila is building a new model: American innovation, Western gigascale manufacturing, and secure access to one of the world's most critical technologies—advanced batteries. Every nation should have the ability to shape its own energy future. We're helping build that foundation in the U.S.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Following a key laboratory breakthrough, we received our first federal grant from the Advanced Research Projects Agency-Energy to produce our next-gen battery material. We also signed our first development partnership with automotive leader, BMW.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Lab and factory build-out.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "To begin scaling our material, we moved to our new headquarters in Alameda, CA. Our campus build-out included a new lab and production line to bring our breakthrough chemistry to life.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "After years of material testing and manufacturing process refinement, pilot line production begins at our Alameda facility.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We launched our next generation material in the WHOOP 4.0—one of the most advanced, 24/7 health and fitness wearables. We also closed $600 million in funding to begin development of a new North American 150 GWh plant.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We purchased a 600,000+ sq. ft. manufacturing facility in Moses Lake, Washington and we received a $100M grant from the U.S. DOE to accelerate the buildout of the facility.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Silicon arrives. Plant build-out begins. New partnership inked.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We introduced our Titan Silicon brand, started the build-out of our first auto-scale plant, and announced a deal with Panasonic Energy.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Operations commenced at our Sila Moses Lake plant, making Sila the only American Si/C battery technology company with millions of products in the field and GWh scale operations.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Gene Berdichevsky is the Co-Founder & CEO of Sila. Prior to co-founding Sila, Gene was the seventh employee at Tesla Motors where he served as Principal Engineer on the Roadster battery, leading the development of the world’s first, safe, mass-produced, automotive lithium-ion battery system.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Plant Director",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "John is the General Manager of Consumer Electronics at Sila, where he will drive the expansion of Sila’s technology onto new markets beyond the automotive sector.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "NEWS: Panasonic signs a multi-year agreement with Sila worth up to $1 billion in commercial revenue.",
+    "url": "https://www.silanano.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Building and land acquired.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Reactors arrive. Operations start.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Silicon arrives. Plant build-out begins. New partnership inked.",
+    "url": "https://www.silanano.com/about-us",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "at automotive-grade quality and scale for leading global OEMs and other customers.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Equipped with the world’s largest silicon anode reactors, robust automotive production processes, and ISO 9001 certified quality frameworks, our Moses Lake facility is built to deliver high-performance battery materials to leading global OEMs at scale.",
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.silanano.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silanano.com/partners-customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silanano.com/our-solutions/titan-silicon-anode",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silanano.com/applications/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silanano.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silanano.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silanano.com/our-solutions/sila-technology-patents",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://assets.silanano.com/production/Supply-Partners/DNV_Logo_White.svg?dm=1751034447",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Sila Nanotechnologies 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sila Nanotechnologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sila Nanotechnologies Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sila Nanotechnologies manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sila Nanotechnologies white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sila Nanotechnologies founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Sila Nanotechnologies",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Sila Nanotechnologies",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Sila Nanotechnologies",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Sila Nanotechnologies",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sila Nanotechnologies note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sila Nanotechnologies X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）"
+ }
+}

@@ -1,0 +1,590 @@
+{
+ "name": "鳥取県金属熱処理協業組合",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T08:37:49.421726+00:00",
+ "official_url": "http://www.torinetsu.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表TEL",
+    "value": "ＦＡＸ： 直通TEL：",
+    "url": "http://www.torinetsu.jp/files/13589.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表者",
+    "value": "職名 理事長",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "↓事業所の紹介",
+    "value": "↓我が社の注目ポイント ↓先輩からのメッセージ ↓企業DATA(採用情報等) ＊画面右枠参照 ↓問い合わせ先(応募方法等) ＊画面右枠参照",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   },
+   {
+    "label": "↓事業所の紹介",
+    "value": "↓我が社の 注目ポイント ↓先輩からの メッセージ",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒683-0851 鳥取県米子市夜見町3001-3",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年商",
+    "value": "482百万円",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "男　24名、女　6名 計30名",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "1個からの少数オーダーや試作品製作なども喜んでお受けします！",
+    "url": "http://www.torinetsu.jp/cgi-bin/estimate/index.cgi",
+    "pass": 1
+   },
+   {
+    "quote": "■試作品、単品処理が得意",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "単品、量産品のどちらにも対応した熱処理を行っており、",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、単品、量産品のどちらにも対応した熱処理を行っており、取引企業数は700社を超えています",
+    "url": "https://www.tottori-internship.net/search/companyinfo/211/",
+    "pass": 3
+   },
+   {
+    "quote": "単品、量産品のどちらにも対応した熱処理を行っており、",
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品のような一点ものから量産品まで幅広く対応しています」と馬田専務理事は胸を張った",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "1998年からオーダーメイドで開発した受注支援システムを運営し、顧客情報や熱処理を施した製品情報などのデータを一元管理した上で活用している",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "独自に開発した受注支援システムにより、数百種類に及ぶ材質に対し顧客要求を満たす熱処理の",
+    "url": "http://www.torinetsu.jp/13626.html",
+    "pass": 1
+   },
+   {
+    "quote": "すべての熱処理における作業指示のための材質・硬さ・深さのほか、",
+    "url": "http://www.torinetsu.jp/13626.html",
+    "pass": 1
+   },
+   {
+    "quote": "熱溶着金型用高耐久フッ素樹脂コーティング｜糸ひき・付着を防止",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "熱カシメピン用高耐久性フッ素樹脂コーティング｜長寿命・高離型",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "シーラー用高耐久フッ素樹脂コート｜フィルム付着を防ぎ耐久向上",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "受注支援システムには、これまで取引してきた700社以上の顧客や1000種以上の金属の材質のデータを登録",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "対象となる金属製品に対応した顧客コード、熱処理の種類、材質、指定の硬さなどを入力すると瞬時に、処理パターン、温度、時間、受注時に記録した依頼品の写真などを表示した作業指示票を発行できるようにしている",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "金属熱処理は金属製品に必要な強度、硬さ、靭性などの機械的性質を付与する極めて重要な工程",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   },
+   {
+    "quote": "自社自慢・オンリーワン技術・製品等紹介、各種表彰等",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "金属熱処理は機械金属製品に必要な強度や硬さ、靭性などの機械的性質を付与する極めて重要な工程で、自動車、航空機、建設機械機の部品に施され、これらを製造する金型にも適用されています",
+    "url": "https://www.tottori-internship.net/search/companyinfo/211/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "pass": 3
+   },
+   {
+    "quote": "機械や生産用機械の分野で競争力の高い製品を生み出している鳥取県",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "1998年からオーダーメイドで開発した受注支援システムを運営し、顧客情報や熱処理を施した製品情報などのデータを一元管理した上で活用している",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "対象となる金属製品に対応した顧客コード、熱処理の種類、材質、指定の硬さなどを入力すると瞬時に、処理パターン、温度、時間、受注時に記録した依頼品の写真などを表示した作業指示票を発行できるようにしている",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車、航空機、建設機械機の部品のほか、これらの部品を製造する金型にも適用されます",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   },
+   {
+    "quote": "ISO9001(品質)、ISO14001(環境)、ISO45001(労働安全衛生)を国内同業者間で1～2番目の早期に、2016年にはJISQ9100(航空・宇宙の品質)を県内第1号で認証登録しました",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   },
+   {
+    "quote": "部品や金型の用途や使用環境から適した熱処理方法を提案いたします",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、原子力発電、航空機、ロケット、レーシングカーなどに関わる",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "熱溶着金型用高耐久フッ素樹脂コーティング｜糸ひき・付着を防止",
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "pass": 3
+   },
+   {
+    "quote": "金属熱処理は機械金属製品に必要な強度や硬さ、靭性などの機械的性質を付与する極めて重要な工程で、自動車、航空機、建設機械機の部品に施され、これらを製造する金型にも適用されています",
+    "url": "https://www.tottori-internship.net/search/companyinfo/211/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、鋼板を何万ショットもプレスする金型にはそれに耐える強度が要求され、より硬い鋼板が開発されると、更に耐久性を高める高度な熱処理技術が求められます",
+    "url": "https://www.tottori-internship.net/search/companyinfo/211/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車産業では燃費や静寂性を向上させるために、部品の小型化、軽量化、強度化、精密化が追求されています",
+    "url": "https://www.tottori-internship.net/search/companyinfo/211/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、原子力発電、航空機、ロケット、レーシングカーなどに関わる",
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "pass": 3
+   },
+   {
+    "quote": "県内よりも県外からの受注が多く、これまで約700社と取引し、火力発電、航空機、ロケット、レーシングカーといった最先端分野の部品の熱処理も手掛けている",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "2016年には航空宇宙分野の認証、JISQ9100を県内で初めて取得",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合は、金属部品や金型の用途、使用環境に合わせて最適な熱処理を施す体制を整えている",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "「航空機や自動車の部品の熱処理記録は、エビデンスとして長期にわたって保存するため、紙ベースで保管していた時は管理にかかる負担が大きく、書庫の容量も限界に近づいていたのですが、デジタル化によって悩みは一気に解決しました",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県は、自動車、航空機、医療機器の産業領域を今後の成長分野と位置付けている",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "とりねつ 鳥取県金属熱処理協業組合 — とりねつ 鳥取県金属熱処理協業組合 torinetsu.jp http://www.torinetsu.jp",
+    "url": "http://www.torinetsu.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合 - とっとり企業ガイド2026 鳥取で ... — 鳥取県金属熱処理協業組合 - とっとり企業ガイド2026 鳥取で ... ふるさと鳥取県定住機構 https://furusato.tori-info.co.jp > kigyo_guide > search",
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合 | 中国地方の輝く企業 — 鳥取県金属熱処理協業組合 | 中国地方の輝く企業 一般社団法人 中国経済連合会 https://chugokukeiren.jp > ... > 金属製品 > 鳥取県",
+    "url": "https://chugokukeiren.jp/info/2019/02/mfg/856/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合 - とっとりインターンシップ — 鳥取県金属熱処理協業組合 - とっとりインターンシップ とっとりインターンシップ https://www.tottori-internship.net > search > companyinfo",
+    "url": "https://www.tottori-internship.net/search/companyinfo/211/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合 | 企業 情報 - イプロス ものづくり — 鳥取県金属熱処理協業組合 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合 - 若者雇用促進総合サイト — 鳥取県金属熱処理協業組合 - 若者雇用促進総合サイト 若者雇用促進総合サイト https://wakamono-koyou-sokushin.mhlw.go.jp > 31_tottori",
+    "url": "https://wakamono-koyou-sokushin.mhlw.go.jp/search/service/tokusetu/miryoku/31_tottori/tottorikinzokunetsusyori.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | とりねつ 鳥取県金属熱処理協業組合 — お問い合わせ | とりねつ 鳥取県金属熱処理協業組合 torinetsu.jp http://www.torinetsu.jp > cgi-bin > contact",
+    "url": "http://www.torinetsu.jp/cgi-bin/contact/index.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合 | 企業情報 - イプロス ものづくり — 鳥取県金属熱処理協業組合 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合 - とっとり就活ナビ — 鳥取県金属熱処理協業組合 - とっとり就活ナビ ふるさと鳥取県定住機構 https://furusato.tori-info.co.jp > torinavi > corporate-search",
+    "url": "https://furusato.tori-info.co.jp/torinavi/corporate-search/7/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "中小企業応援サイトに関連するご質問・お問い合わせは",
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "技術力をアピール 金属熱処理（協）｜山陰経済新聞社 Aug 1, 2024 · 鳥取県金属熱処理協業組合は2024年3月決算で売上高が2%減の4億6,770万円、2期連続減収。 価格転嫁により営業利益と当期純利益はプラスに転嫁。 技術力をアピールして受注増を狙う。 山陰の経済の旬がすぐ分かる!",
+    "url": "https://note.com/sankeiyonago/n/n34c4af56af05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "技術力をアピール 金属熱処理（協）｜山陰経済新聞社",
+    "url": "https://note.com/sankeiyonago/n/n34c4af56af05",
+    "pass": 3
+   },
+   {
+    "quote": "鳥取県金属熱処理協業組合は2024年3月決算で売上高が2%減の4億6,770万円、2期連続減収。価格転嫁により営業利益と当期純利益はプラスに転嫁。技術力をアピールして受注増を狙う。",
+    "url": "https://note.com/sankeiyonago/n/n34c4af56af05",
+    "pass": 3
+   },
+   {
+    "quote": "山陰経済新聞購読ご希望の方は下記までご連絡ください",
+    "url": "https://note.com/sankeiyonago/n/n34c4af56af05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "鳥取県金属熱処理協業組合 - Facebook 鳥取県金属熱処理協業組合 - Facebook Facebook https://www.facebook.com > Pages > Other > Community",
+    "url": "https://www.facebook.com/p/%E9%B3%A5%E5%8F%96%E7%9C%8C%E9%87%91%E5%B1%9E%E7%86%B1%E5%87%A6%E7%90%86%E5%8D%94%E6%A5%AD%E7%B5%84%E5%90%88-100071876145463/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.torinetsu.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.torinetsu.jp/cgi-bin/estimate/index.cgi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.torinetsu.jp/13626.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.torinetsu.jp/1338/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.torinetsu.jp/files/13589.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000819259/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tottori-internship.net/search/companyinfo/211/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2107440/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankeiyonago/n/n34c4af56af05",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E9%B3%A5%E5%8F%96%E7%9C%8C%E9%87%91%E5%B1%9E%E7%86%B1%E5%87%A6%E7%90%86%E5%8D%94%E6%A5%AD%E7%B5%84%E5%90%88-100071876145463/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "鳥取県金属熱処理協業組合 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.torinetsu.jp/",
+    "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "https://mono.ipros.com/product/detail/2000819259/",
+    "https://chugokukeiren.jp/info/2019/02/mfg/856/",
+    "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "https://www.tottori-internship.net/search/companyinfo/211/",
+    "https://www.pref.tottori.lg.jp/272801.htm",
+    "https://wakamono-koyou-sokushin.mhlw.go.jp/search/service/tokusetu/miryoku/31_tottori/tottorikinzokunetsusyori.html",
+    "https://www.na-s-da.net/cgi-bin/rus7/kigyo/view.cgi?d=500000117"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "鳥取県金属熱処理協業組合 会社概要 事業内容",
+   "results": [
+    "https://www.tottori-internship.net/search/companyinfo/211/",
+    "https://mono.ipros.com/company/detail/2107440/",
+    "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "https://wakamono-koyou-sokushin.mhlw.go.jp/search/service/tokusetu/miryoku/31_tottori/tottorikinzokunetsusyori.html",
+    "http://www.torinetsu.jp/",
+    "https://chugokukeiren.jp/info/2019/02/mfg/856/",
+    "https://www.pref.tottori.lg.jp/272801.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "鳥取県金属熱処理協業組合 お問い合わせ メール",
+   "results": [
+    "http://www.torinetsu.jp/cgi-bin/contact/index.cgi",
+    "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "https://mono.ipros.com/company/detail/2107440/",
+    "https://furusato.tori-info.co.jp/torinavi/corporate-search/7/",
+    "https://www.tottori-internship.net/search/companyinfo/211/",
+    "https://www.bikita.jp/class/recruit/details.php?cl=401e85&ri=804",
+    "https://www.na-s-da.net/cgi-bin/rus7/kigyo/view.cgi?d=500000117",
+    "https://www.buffett-code.com/company/duir7cbqik/",
+    "http://www.torinetsu.jp/cgi-bin/estimate/index.cgi",
+    "http://www.torinetsu.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 鳥取県金属熱処理協業組合",
+   "results": [
+    "https://note.com/sankeiyonago/n/n34c4af56af05",
+    "https://note.com/kyowa_heat1961/n/nc94635da3ce2",
+    "https://note.com/komuginyc/n/n5626e01ca118",
+    "https://note.com/3n7no_tech_pr/n/n15f422e38172",
+    "https://note.com/komuginyc/n/nf1dc81ed27af",
+    "https://note.com/megumi002/n/nbf0c831c90f3",
+    "https://note.com/seikeireport/n/n8dc09bedc462"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 鳥取県金属熱処理協業組合",
+   "results": [
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2090322386415423823",
+    "https://x.com/TP_kouhou/status/2059078646174986427",
+    "https://x.com/aplysia_jp/status/2119780524495671657",
+    "https://x.com/TP_kouhou",
+    "https://x.com/sangyo_web/status/2069976678059901226",
+    "https://x.com/SaninChuo_/status/2034910152462405871"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 鳥取県金属熱処理協業組合",
+   "results": [
+    "https://www.linkedin.com/company/ralliant",
+    "https://www.linkedin.com/in/john-danka-65b28614",
+    "https://px.ads.linkedin.com/collect/?pid=7043780&fmt=gif",
+    "https://au.linkedin.com/in/rheeley",
+    "https://jp.linkedin.com/in/安寿-内間-838207144",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://sg.linkedin.com/jobs/view/senior-marketing-manager-apac-at-fireblocks-4492291499"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 鳥取県金属熱処理協業組合",
+   "results": [
+    "https://www.facebook.com/p/%E9%B3%A5%E5%8F%96%E7%9C%8C%E9%87%91%E5%B1%9E%E7%86%B1%E5%87%A6%E7%90%86%E5%8D%94%E6%A5%AD%E7%B5%84%E5%90%88-100071876145463/",
+    "https://www.facebook.com/public/%E5%B0%8F%E8%B0%B7-%E5%B1%95%E5%BC%98/?locale=ja_JP",
+    "https://www.facebook.com/smb.ricoh.co.jp/",
+    "https://www.facebook.com/Tottorichizai/",
+    "https://www.facebook.com/Tottorichizai/posts/%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%89%88%E7%89%B9%E8%A8%B1%E9%9B%86%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97%E5%8E%9F%E7%A8%BF%E5%8B%9F%E9%9B%86%EF%BC%91%EF%BC%91%EF%BC%92%EF%BC%90%E3%81%BE%E3%81%A7%E5%85%AC%E8%B2%A1%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%94%A3%E6%A5%AD%E6%8C%AF%E8%88%88%E6%A9%9F%E6%A7%8B-%E7%9F%A5%E7%9A%84%E6%89%80%E6%9C%89%E6%A8%A9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A7%E3%81%AF%E7%9F%A5%E7%9A%84%E8%B2%A1%E7%94%A3%E6%B4%BB%E7%94%A8%E3%81%B8%E3%81%AE%E5%8F%96%E7%B5%84%E5%BC%B7%E5%8C%96%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6%E7%9C%8C%E5%86%85%E4%BC%81%E6%A5%AD%E6%A7%98%E7%AD%89%E3%81%8C%E4%BF%9D%E6%9C%89%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E7%89%B9%E8%A8%B1%E6%8A%80%E8%A1%93%E3%81%AE/1138306765376167/",
+    "https://www.facebook.com/Tottorichizai/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%99%BA%E6%98%8E%E5%8D%94%E4%BC%9A%E3%81%A7%E3%81%99%E6%9C%AC%E6%97%A5915%E7%81%AB%E3%81%AE%E4%BC%81%E6%A5%AD%E9%80%A3%E6%90%BA%E5%87%BA%E5%89%8D%E6%8E%88%E6%A5%AD%E3%81%AF%E6%AC%A1%E3%81%AE%E9%80%9A%E3%82%8A%E3%81%A7%E3%81%99%E5%AD%A6%E6%A0%A1%E5%90%8D%E5%85%AB%E9%A0%AD%E7%94%BA%E7%AB%8B%E9%83%A1%E5%AE%B6%E6%9D%B1%E5%B0%8F%E5%AD%A6%E6%A0%A1%E5%AF%BE-%E8%B1%A15%E5%B9%B4%E7%94%9F-22%E4%BA%BA-%E4%BC%81%E6%A5%AD%E5%90%8D%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E7%B1%B3%E6%9D%91%E6%9C%A8%E5%B7%A5%E6%A7%98%E3%83%86%E3%83%BC%E3%83%9E%E7%8B%AC%E8%87%AA%E6%8A%80%E8%A1%93%E3%82%92/1091979226675588/",
+    "https://www.facebook.com/Tottorichizai/photos/%E4%B8%89%E6%AC%A1%E5%8B%9F%E9%9B%86%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6-%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E7%AD%89%E6%B5%B7%E5%A4%96%E5%B1%95%E9%96%8B%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E8%B2%BB%E8%A3%9C%E5%8A%A9%E9%87%91%E6%B5%B7%E5%A4%96%E5%87%BA%E9%A1%98%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%EF%BC%99%EF%BC%92%EF%BC%94%EF%BC%91%EF%BC%90%EF%BC%93%EF%BC%90-%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%94%A3%E6%A5%AD%E6%8C%AF%E8%88%88%E6%A9%9F%E6%A7%8B%E7%9F%A5%E7%9A%84%E6%89%80%E6%9C%89%E6%A8%A9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A7%E3%81%AF%E7%89%B9%E8%A8%B1%E5%AE%9F%E7%94%A8%E6%96%B0%E6%A1%88%E6%84%8F%E5%8C%A0%E5%95%86%E6%A8%99%E3%82%92%E5%A4%96%E5%9B%BD/1099444285929082/",
+    "https://www.facebook.com/Tottorichizai/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%99%BA%E6%98%8E%E5%8D%94%E4%BC%9A%E3%81%A7%E3%81%99%E6%9C%AC%E6%97%A5930%E6%B0%B4%E3%81%AE%E4%BC%81%E6%A5%AD%E9%80%A3%E6%90%BA%E5%87%BA%E5%89%8D%E6%8E%88%E6%A5%AD%E3%81%AF%E6%AC%A1%E3%81%AE%E9%80%9A%E3%82%8A%E3%81%A7%E3%81%99%E5%AD%A6%E6%A0%A1%E5%90%8D%E9%B3%A5%E5%8F%96%E5%B8%82%E7%AB%8B%E8%8B%A5%E8%91%89%E5%8F%B0%E5%B0%8F%E5%AD%A6%E6%A0%A1%E5%AF%BE-%E8%B1%A14%E5%B9%B4%E7%94%9F-38%E4%BA%BA-%E4%BC%81%E6%A5%AD%E5%90%8D%E5%8C%97%E6%BA%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%98%E3%83%86%E3%83%BC%E3%83%9E%E6%9C%AA%E6%9D%A5%E3%81%B8%E3%81%A4%E3%81%AA/1105213805352130/",
+    "https://m.facebook.com/100069523667097/photos/1034001228927323/",
+    "https://www.facebook.com/p/鳥取県金属熱処理協業組合-100071876145463/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "鳥取県金属熱処理協業組合 note 社長",
+   "results": [
+    "http://www.torinetsu.jp/",
+    "https://www.pref.tottori.lg.jp/272801.htm",
+    "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "https://www.tottori-internship.net/search/companyinfo/211/",
+    "https://www.core.tottori-u.ac.jp/promotion/career/",
+    "https://www.facebook.com/p/%E9%B3%A5%E5%8F%96%E7%9C%8C%E9%87%91%E5%B1%9E%E7%86%B1%E5%87%A6%E7%90%86%E5%8D%94%E6%A5%AD%E7%B5%84%E5%90%88-100071876145463/",
+    "https://chugokukeiren.jp/info/2019/02/mfg/856/",
+    "https://wakamono-koyou-sokushin.mhlw.go.jp/search/service/tokusetu/miryoku/31_tottori/tottorikinzokunetsusyori.html",
+    "http://www.torinetsu.jp/1337/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "鳥取県金属熱処理協業組合 X 投稿",
+   "results": [
+    "https://www.tottori-internship.net/search/companyinfo/211/",
+    "http://www.torinetsu.jp/",
+    "https://www.pref.tottori.lg.jp/272801.htm",
+    "https://www.ricoh.co.jp/magazines/smb/casestudy/007061/",
+    "https://furusato.tori-info.co.jp/kigyo_guide/search/7/",
+    "https://www.facebook.com/p/%E9%B3%A5%E5%8F%96%E7%9C%8C%E9%87%91%E5%B1%9E%E7%86%B1%E5%87%A6%E7%90%86%E5%8D%94%E6%A5%AD%E7%B5%84%E5%90%88-100071876145463/",
+    "https://mono.ipros.com/company/detail/2107440/",
+    "https://chugokukeiren.jp/info/2019/02/mfg/856/",
+    "https://jobtalk.jp/companies/6521900/answers",
+    "https://www.facebook.com/p/鳥取県金属熱処理協業組合-100071876145463/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部9頁・検索9回）"
+ }
+}

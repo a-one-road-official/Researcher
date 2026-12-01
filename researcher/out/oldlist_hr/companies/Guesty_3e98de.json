@@ -1,0 +1,1622 @@
+{
+ "name": "Guesty",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜状態なし",
+ "researched_at": "2026-12-01T09:10:33.506921+00:00",
+ "official_url": "https://www.guesty.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Year Founded",
+    "value": "Year Founded：2022",
+    "url": "https://www.guesty.com/case-studies/200-listings-two-years-one-inbox-how-jar-hostie-grew-up-fast-in-madrid/",
+    "pass": 1
+   },
+   {
+    "label": "Year Founded",
+    "value": "Year Founded：2018",
+    "url": "https://www.guesty.com/case-studies/vare-properties-building-infrastructure-for-200-luxury-homes-with-guesty/",
+    "pass": 1
+   },
+   {
+    "label": "Year Founded",
+    "value": "Year Founded：2014",
+    "url": "https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$409.6M",
+    "url": "https://getlatka.com/companies/guesty",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Manage one property or hundreds on an AI PMS built to automate tasks, sync listings across 70+ channels and maximize revenue.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage your vacation rental properties from one",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sync your properties in real-time on Airbnb, Booking.com, Vrbo, and 60+ channels, instantly optimizing for top rankings and AI search results",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive revenue through dynamic pricing, AI-powered analytics, and elevated guest experiences that set you apart from the competition.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic AI for professional property managers",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty’s AI agents multiply your team, helping vacation rental companies evolve from just a few properties into regional leaders that manage hundreds of listings and drive millions in revenue.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom intelligence for enterprise operators",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Property management enterprises rely on Guesty's customized solutions to manage thousands of listings, optimize revenue, and deliver exceptional guest experiences globally. Use our team of AI agents, or build your own with our open API.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover Guesty Enterprise™",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "dynamic pricing strategies",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sync availability and pricing in real-time",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "practical automation tools",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven website content creation",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI summaries to improve reviews",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage advanced pricing strategies",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine learning driven dynamic pricing",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing rules for every scenario",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "complete protection solutions",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive liability protection",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Damage protection coverage",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered fraud prevention tools",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Damage Protection",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From dynamic pricing to guest communication, Guesty AI acts across every part of your vacation rental workflow to drive better results.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline your reconciliation process with AI that automatically reviews and matches your transactions, eliminating hours of manual financial admin.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make smarter pricing decisions with machine learning algorithms that monitor your market in real-time and automatically adjust your rates for maximum revenue.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover why property managers worldwide choose Guesty to drive their business forward",
+    "url": "https://www.guesty.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "VARE Properties: Building infrastructure for 200+ luxury homes with Guesty",
+    "url": "https://www.guesty.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nest Collection: From spreadsheets to sharp, scalable operations",
+    "url": "https://www.guesty.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Matthew Ryan Property",
+    "url": "https://www.guesty.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Matthew Ryan Property: Building a home-from-home brand on its own terms",
+    "url": "https://www.guesty.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty pricing: vacation rental software from $9 per listing",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Plans for every host and property manager",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything in Pro, plus:",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Third-Party Payment Processing",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty PriceOptimizer™ (AI pricing tool)",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty Damage Protection™",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty Travel Protection™",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "1:1 Guided Onboarding",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise support & customization",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Ready Onboarding",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade Security & Compliance",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Management Hub",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Save 40% on our curated bundle of premium features",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our complete solution for property management is designed to help your business achieve a lot more, for a lot less",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Channels: Access to Google Vacation Rentals, Homes & Villas by Marriott and 100+ more",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "PriceOptimizer: Dynamic pricing suggestions across all channels",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Analytics: Comprehensive performance insights",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "25% off Damage Protection with streamlined claims",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty PriceOptimizer™",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing as dynamic as the market. Create a pricing strategy that maximizes revenue and occupancy year-round.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven dynamic pricing",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Property protection without guest friction. Gain peace of mind knowing your properties are covered.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Payment processing designed for property management. Make every transaction a seamless experience.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Available for Guesty Pro and Enterprise",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Payment Processing for Vacation Rentals | Guesty Pay",
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive payment processing solutions",
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty's payment processing solution is built into the platform. GuestyPay collects payments, verifies cards, and reconciles payouts automatically, with AI-powered fraud protection and expense cards.",
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Accept payments easily with our built-in payment processor, GuestyPay, or connect to third-party processors Stripe, Hyp, or Merchant Warrior.",
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage machine learning and AI algorithms trained on travel and STR data to better monitor risk, detect fraud in real time, and keep your payments protected",
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Built by hosts, trusted by industry",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom intelligence for enterprise operators",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hear from short-term rental operators who",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Guesty's dynamic pricing tools, seasonal rate management, and performance analytics help outdoor operators maximize revenue during peak seasons while optimizing occupancy throughout the year, regardless of seasonal variations.",
+    "url": "https://www.guesty.com/solutions/outdoor-stays-property-management-software/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by vacation rentals worldwide",
+    "url": "https://www.guesty.com/solutions/urban-rentals/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Guesty supports businesses managing urban rentals alongside vacation properties, allowing operators to manage different accommodation types and operational workflows within one unified platform.",
+    "url": "https://www.guesty.com/solutions/urban-rentals/",
+    "pass": 1
+   },
+   {
+    "quote": "Recommend Guesty to other STR operators. We'll provide you with the materials to help you succeed.",
+    "url": "https://www.guesty.com/affiliate-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The admin adds up faster than you'd expect, especially once you're across multiple channels. Most operators find the time saved and double-bookings avoided more than cover the cost.",
+    "url": "https://www.guesty.com/solutions/holiday-lets/",
+    "pass": 1
+   },
+   {
+    "quote": "Airbnb, Booking.com, Vrbo, and 60+ others, with rates, availability, and restrictions syncing automatically across all of them. For UK operators, Guesty also works with Fabulous Holiday Cottages, one of the UK's leading holiday brands. No manual calendar updates, no double-booking risk.",
+    "url": "https://www.guesty.com/solutions/holiday-lets/",
+    "pass": 1
+   },
+   {
+    "quote": "Madrid doesn’t wait for anyone. Millions of leisure and business travelers arrive every year, and local operators compete hard for each of them. Launch a property management company here, and you have two options: grow fast, or get outpaced.",
+    "url": "https://www.guesty.com/case-studies/200-listings-two-years-one-inbox-how-jar-hostie-grew-up-fast-in-madrid/",
+    "pass": 1
+   },
+   {
+    "quote": "“Guesty is designed for professional operators, not casual hosting. Our account manager listens, we see meaningful product development landing, and the roadmap aligns with what professional managers actually need — not gimmicks. That’s why we’re confident Guesty can support our next stage of growth.”",
+    "url": "https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by the social networking service, TikTok, for tracking the use of embedded services.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Visual Website Optimizer to ensure that the same user interface variant is displayed for each visit, if the user is participating in a design experiment.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Visual Website Optimizer to determine if the visitor is participating in a design experiment.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Google Analytics to collect data on the number of times a user has visited the website as well as dates for the first and most recent visit.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Google DoubleClick to register and report the website user's actions after viewing or clicking one of the advertiser's ads with the purpose of measuring the efficacy of an ad and to present targeted ads to the user.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Google AdWords to re-engage visitors that are likely to convert to customers based on the visitor's online behaviour across websites.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by the social networking service, LinkedIn, for tracking the use of embedded services.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Collects information on user preferences and/or interaction with web-campaign content - This is used on CRM-campaign-platform used by website owners for promoting events or products.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Google AdSense for experimenting with advertisement efficiency across websites using their services.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "A Guesty clone is a property management software solution inspired by the functionality of platforms such as Guesty. It is designed to help property managers, vacation rental companies, hospitality businesses, and real estate operators manage multiple rental properties through a centralized system.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise property operators",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Hotel and Hospitality Operators",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty is a cloud-based SaaS platform founded in December 2013 and headquartered in Tel Aviv, Israel, that provides an all-in-one property management solution for short-term rental operators.",
+    "url": "https://getlatka.com/companies/guesty",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Manage one property or hundreds on an AI PMS built to automate tasks, sync listings across 70+ channels and maximize revenue.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI revenue management",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive revenue through dynamic pricing, AI-powered analytics, and elevated guest experiences that set you apart from the competition.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty’s AI agents multiply your team, helping vacation rental companies evolve from just a few properties into regional leaders that manage hundreds of listings and drive millions in revenue.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Property management enterprises rely on Guesty's customized solutions to manage thousands of listings, optimize revenue, and deliver exceptional guest experiences globally. Use our team of AI agents, or build your own with our open API.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue, and gain financial",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Revenue Management",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From dynamic pricing to guest communication, Guesty AI acts across every part of your vacation rental workflow to drive better results.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get instant, plain-language answers about your revenue, occupancy, and portfolio performance, straight from your live Guesty data.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make smarter pricing decisions with machine learning algorithms that monitor your market in real-time and automatically adjust your rates for maximum revenue.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue growth in 2 years",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty users see +33% revenue per available listing and +22% occupancy in their first year",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty Pro's Channel Manager connects property managers to 70+ booking channels, including Expedia, Google Travel, Hopper, and Homes & Villas by Marriott Bonvoy.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Rowes Retreats’ direct booking channel grew revenue by 20%",
+    "url": "https://www.guesty.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How The Penthouse Sky Apartments grew revenue 10x with a fully automated guest journey",
+    "url": "https://www.guesty.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Stripe, Merchant Warrior, Hyp",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Channels: Access to Google Vacation Rentals, Homes & Villas by Marriott and 100+ more",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Accounting: Revenue and compliance management",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Guest Upsells: Personalized in-app extras for maximum reservation revenue.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing as dynamic as the market. Create a pricing strategy that maximizes revenue and occupancy year-round.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty Pro adds 70+ booking channels, including Expedia and Google Vacation Rentals, along with revenue management and dynamic pricing, an owner portal with owner statements, task management, an advanced AI website builder and 24/7 support.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Most hosts and property managers choose Guesty Pro. It's built for growing short-term rental businesses, with 60+ booking channels including Airbnb, Vrbo, Booking.com and Expedia, revenue management and dynamic pricing, an owner portal, automation workflows and 24/7 support.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Accept payments easily with our built-in payment processor, GuestyPay, or connect to third-party processors Stripe, Hyp, or Merchant Warrior.",
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Listing that are already part of the Guesty Pay network",
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize revenue through",
+    "url": "https://www.guesty.com/solutions/outdoor-stays-property-management-software/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty has been a huge part of saving a lot of time and a lot of labor hours... Guesty probably saves us at least 40-60 hours a week with automations.",
+    "url": "https://www.guesty.com/solutions/outdoor-stays-property-management-software/",
+    "pass": 1
+   },
+   {
+    "quote": "Outdoor stays focus on immersive nature experiences and unique accommodations, often in remote locations. They require property management systems with strong mobile capabilities, seasonal revenue optimization, and tools that work reliably even in areas with limited connectivity.",
+    "url": "https://www.guesty.com/solutions/outdoor-stays-property-management-software/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Guesty's dynamic pricing tools, seasonal rate management, and performance analytics help outdoor operators maximize revenue during peak seasons while optimizing occupancy throughout the year, regardless of seasonal variations.",
+    "url": "https://www.guesty.com/solutions/outdoor-stays-property-management-software/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue optimization on autopilot",
+    "url": "https://www.guesty.com/solutions/urban-rentals/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize revenue during peak periods",
+    "url": "https://www.guesty.com/solutions/urban-rentals/",
+    "pass": 1
+   },
+   {
+    "quote": "Forecast revenue with precision",
+    "url": "https://www.guesty.com/solutions/urban-rentals/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue per available listing",
+    "url": "https://www.guesty.com/solutions/urban-rentals/",
+    "pass": 1
+   },
+   {
+    "quote": "Holiday lets attract high-value bookings and high-value risk. Screen guests before they arrive, automate damage protection, and flag fraud before it costs you.",
+    "url": "https://www.guesty.com/solutions/holiday-lets/",
+    "pass": 1
+   },
+   {
+    "quote": "Holiday lets carry real financial complexity. Automate statements, reconcile across your portfolio, and show owners the numbers without spending your weekend on spreadsheets.",
+    "url": "https://www.guesty.com/solutions/holiday-lets/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue per available listing",
+    "url": "https://www.guesty.com/solutions/holiday-lets/",
+    "pass": 1
+   },
+   {
+    "quote": "SuperHost joins the prestigious Y Combinator as part of the winter 2014 batch",
+    "url": "https://www.guesty.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Following its other successful acquisitions, Guesty acquires Yield Planet, HiRUM, and Kigo",
+    "url": "https://www.guesty.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty announces its acquisition of StaySense",
+    "url": "https://www.guesty.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty reaches over 750 employees across 15 offices, worldwide",
+    "url": "https://www.guesty.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty supports Casago, the largest US PMC to expand after its acquisition of Vacasa",
+    "url": "https://www.guesty.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition Partner",
+    "url": "https://www.guesty.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "\"It is incredibly rewarding to work for the market leader in an industry that holds hospitality and diversity at its core. I love being part of a truly global team that connects diverse people and perspectives from all over the world to solve universal challenges for the short-term rental industry.\"",
+    "url": "https://www.guesty.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Being part of the Guesty team is being part of an ecosystem that is fast-paced, collaborative, and constantly evolving. Everyone has a voice, and you’re encouraged to take ownership and contribute ideas. It’s the kind of environment where you grow quickly while working alongside",
+    "url": "https://www.guesty.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Very global. You’ll collaborate with teammates across multiple countries, time zones, and cultures as part of our everyday work.",
+    "url": "https://www.guesty.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": ": Earn revenue by selling Guesty in your market",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your short-term rental expertise into a new revenue stream by partnering with Guesty, the most trusted PMS in the industry.",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty users, entrepreneurs, or SMBs seeking new SaaS revenue opportunities",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Madrid doesn’t wait for anyone. Millions of leisure and business travelers arrive every year, and local operators compete hard for each of them. Launch a property management company here, and you have two options: grow fast, or get outpaced.",
+    "url": "https://www.guesty.com/case-studies/200-listings-two-years-one-inbox-how-jar-hostie-grew-up-fast-in-madrid/",
+    "pass": 1
+   },
+   {
+    "quote": "How Rowes Retreats’ direct booking channel grew revenue by 20%",
+    "url": "https://www.guesty.com/case-studies/200-listings-two-years-one-inbox-how-jar-hostie-grew-up-fast-in-madrid/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue from direct bookings",
+    "url": "https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/",
+    "pass": 1
+   },
+   {
+    "quote": "“That means the essentials happen every single time — pre-arrival info, access details, check-in, mid-stay, check-out — without anything slipping through the cracks. Because it’s all connected to the reservation, it still feels personal. It just removes the risk.”",
+    "url": "https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/",
+    "pass": 1
+   },
+   {
+    "quote": "A premium guest journey starts at browse and book, long before check-in. For four years, The Heim ran on Guesty’s booking engine as its direct-booking foundation, and at its peak that channel drove more than 30% of booking revenue — proof that guests will book direct when the experience is smooth and trustworthy.",
+    "url": "https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/",
+    "pass": 1
+   },
+   {
+    "quote": "How Rowes Retreats’ direct booking channel grew revenue by 20%",
+    "url": "https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition Partner | Guesty Careers | Guesty",
+    "url": "https://www.guesty.com/careers-open-positions/co/israel/7A.577/talent-acquisition-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition Partner",
+    "url": "https://www.guesty.com/careers-open-positions/co/israel/7A.577/talent-acquisition-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty is growing fast across the globe, and our Talent Acquisition team is at the heart of it. We're looking for a Talent Acquisition Partner who can own full-cycle hiring for roles across multiple countries, partner closely with hiring managers, and help us build the smartest recruiting function in B2B SaaS.",
+    "url": "https://www.guesty.com/careers-open-positions/co/israel/7A.577/talent-acquisition-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty is proud to be an Equal Opportunity Employer. We provide equal employment opportunities to all employees and applicants regardless of race, color, religion, sex, age, national origin, disability, veteran status, pregnancy, sexual orientation, or any other characteristic protected by law.",
+    "url": "https://www.guesty.com/careers-open-positions/co/israel/7A.577/talent-acquisition-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Build a Recurring-Revenue Business",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Business owners and managers can review occupancy, revenue, reservations, property performance, and other operational metrics.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Property owners can access relevant information about their properties, bookings, revenue, expenses, and performance.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Guesty provides 24/7 live chat, email, and phone support. You'll also have access to our extensive help center with articles, video tutorials, and guides. Our support team is knowledgeable about the platform and the short-term rental industry, so we can help you troubleshoot technical issues and answer operational questions to keep your business running smoothly.",
+    "url": "https://www.guesty.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email & Lifecycle Operations Manager (Hubspot)",
+    "url": "https://www.guesty.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "You can fill this form or send us an email at resellers@guesty.com. We will be in touch.",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated workflows trigger cleanings and inspections from check-in and checkout events. When a guest changes dates, field vendors get the update in real time. No phone calls, no chasing emails, no manual rescheduling.",
+    "url": "https://www.guesty.com/case-studies/vare-properties-building-infrastructure-for-200-luxury-homes-with-guesty/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Please state your consent ID and date when you contact us regarding your consent.",
+    "url": "https://www.guesty.com/start/",
+    "pass": 1
+   },
+   {
+    "quote": "Push notifications, email alerts, and other notifications can keep users informed about new reservations, cancellations, payments, tasks, and operational changes.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Email, SMS, WhatsApp, and other communication services can be integrated for automated and transactional messaging.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Websites that drive profits. Build a customized website that enables seamless direct reservations and lets your brand shine.",
+    "url": "https://www.guesty.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "White label solutions",
+    "url": "https://www.guesty.com/packages/guesty-enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "The program is open to individuals and businesses that work with, advise, or influence property managers, including content creators, consultants, agencies, property managers, and Guesty users.",
+    "url": "https://www.guesty.com/affiliate-program/",
+    "pass": 1
+   },
+   {
+    "quote": "SuperHost rebrands as Guesty, relocates its HQ to Tel Aviv, and raises $1.6M in seed funding",
+    "url": "https://www.guesty.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "SaaS resellers and tech distributors looking to expand their portfolios",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Consultants and agencies helping property managers grow with PMS",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Option1: Reseller partnership",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Option2: Reseller + onboarding partnership",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "All the Reseller Partnership features",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to become a reseller",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "What’s the difference between Guesty’s Affiliate Program and Reseller Program?",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "You can fill this form or send us an email at resellers@guesty.com. We will be in touch.",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Guesty pays Resellers a commission based on the actual payments received from their referred customers for the Guesty PMS. Commissions are paid monthly for up to 12 months, starting from the first full calendar month after the customer’s Graduation Date.",
+    "url": "https://www.guesty.com/resellerprogram/",
+    "pass": 1
+   },
+   {
+    "quote": "Buy a White Label Guesty Like App Solution | Build a Platform Like Guesty",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Launch a branded Guesty-like property management platform quickly with a white-label solution.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "The exact functionality can be adjusted depending on whether the business chooses a ready-made, white-label, or custom development approach.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Vacation rental agencies",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Custom vs White Label Guesty App: Which Approach Should You Choose?",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Businesses considering a Guesty clone app development project generally have two broad approaches: a white-label solution or custom development.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Guesty App",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "A white-label solution provides an existing software foundation that can be customized and launched under a business’s own brand.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "white label property management software",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "For businesses looking for a ready-made solution, our white-label Guesty clone can start from approximately $8,000–$10,000, depending on the selected configuration and customization.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Property Management Agencies",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Agencies can provide property owners with management services through a centralized technology platform.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Hyperlocal Cloud offers white-label solutions for businesses looking to",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, custom features can be developed and integrated into the white-label platform. Businesses can add functionalities based on their target market, operational requirements, or monetization strategy.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Is the White Label Guesty Clone scalable?",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, the white-label solution can be launched under your own brand name, domain, logo, colors, and visual identity, allowing you to operate the platform as your own property management product.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "これにより、オンライン旅行代理店との連携や他のツールの統合が容易になり、運営者は一つのプラットフォーム上で全ての業務を管理することができます",
+    "url": "https://earthkey.blog/global/%E5%AE%BF%E6%B3%8A%E6%96%BD%E8%A8%AD%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2guesty/",
+    "pass": 3
+   },
+   {
+    "quote": "– バケーションレンタル代理店向けのチャネルマネージャー&PMS​",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "デモ動画や導入事例紹介、ウェビナー（製品機能説明や業界ガイド）を配信",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "主にホテル業界向けのプロモーション動画や導入事例インタビューが中心",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Guestyとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — Guestyを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。 類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/159377/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty：この人気の民泊アプリについて知っておくべきことすべてGuest...民泊 PMS（プロパティ管理システム）比較ガイド 2026年版｜Smoobu・Lo...Guesty: 短期賃貸物件管理を効率化するプラットフォーム宿泊施設マネジメントソフトウェアGuesty | earthkeylabGuesty: Airbnb & Vacation Rental Software, Built on AI — Guesty の最も重要な機能の 1 つは、予約管理です。 Guesty をさまざまな予約チャネル (またはチャネル マネージャー) に接続すると、システムはすべての予約を 1 つの中央マルチ カレンダーにまとめます。このカレンダーを使用すると、すべての予約を日付、リスト、予約チャネル、ステータス別に整理して 1 か所で確認できます。予約を移動および変更したり、予約を手動で作成して",
+    "url": "https://hoteltechreport.com/ja/news/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty: 短期賃貸物件管理を効率化するプラットフォーム — AIを活用したメッセージ機能から、多様なチャネル管理、自動化ツールまで、業務のあらゆる側面を合理化し、ゲスト体験を向上させます。 Guestyによって、時間と労力を節約し、ビジネスの成長に集中できます。",
+    "url": "https://huntscreens.com/ja/products/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "宿泊施設マネジメントソフトウェアGuesty | earthkeylab — Feb 4, 2025 · サービス名 Guesty サービス概要 Guestyは、宿泊施設管理を効率化するための包括的なプロパティマネジメントソフトウェアを提供している企業で小規模な宿泊施設から大規模な運営まで、様々な規模のビジネスに対応できるように設計されています。",
+    "url": "https://earthkey.blog/global/宿泊施設マネジメントソフトウェアguesty/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty: Airbnb & Vacation Rental Software, Built on AI — Guesty is an all-in-one AI powered vacation rental software designed for short-term rental hosts and property managers growing their portfolio, from a single listing to hundreds across multiple markets.",
+    "url": "https://www.guesty.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty - Loading.... — We would like to show you a description here but the site won’t allow us.",
+    "url": "https://app.guesty.com/marketplace/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty - Wikipedia — Guesty is a property management software. It is used by property managers to manage short-term rentals listed on multiple platforms such as Airbnb, Vrbo, and Booking.com.",
+    "url": "https://en.wikipedia.org/wiki/Guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Login | Guesty — Guesty is the AI-powered vacation rental software for short-term rental operators, from solo hosts to large portfolios.",
+    "url": "https://app.guesty.com/main/",
+    "pass": 3
+   },
+   {
+    "quote": "How this Japanese property management company ... - Guesty — Since Breakfast LLC started to use Guesty in 2016, its revenue has increased close to 50% and its efficiencies have improved significantly which has allowed them to retain their tenured staff throughout the pandemic.",
+    "url": "https://www.guesty.com/case-studies/breakfast-llc/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty: Airbnb & Vacation Rental Software, Built on AI — Guesty is the AI-powered vacation rental software for short-term rental operators, from solo hosts to large portfolios.",
+    "url": "https://www.guesty.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty：この人気の民泊アプリについて知っておくべきことすべてGuest... — Feb 16, 2023 · Guesty は、バケーション レンタルの所有者、管理者、およびオペレーターに、ビジネスを管理するために必要なすべてのツールを提供することを目指しています。 予約管理機能に加えて、Guesty には支払い、レポート、チャネル管理などのサポートも含まれています。 Guesty の最も重要な機能の 1 つは、予約管理です。 Guesty をさまざまな予約チャネル (またはチャネル マネージャー) に接続すると、システムはすべての予約を 1 つの中央マルチ カレンダーにまとめます。 このカレンダーを使用すると、すべての予約を日付、リスト、予約チャネル、ステータス別に整理して 1 か所で確認できます。 予約を移動および変更したり、予約を手動で作成してブロックを追加したりできます。",
+    "url": "https://hoteltechreport.com/ja/news/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Buy a White Label Guesty Like App: Build A Platform Like Guesty — Sep 29, 2026 · Build a Guesty-like app with powerful property management features, automation, booking tools, and scalable solutions for your vacation rental business.",
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty – Valuation, Revenue & Market Scope – 2026 — Revenue, valuation, and funding figures for Guesty are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty Revenue 2023: $100M, $409.6M Raised - LATKA — Oct 13, 2026 · Guesty 2023 revenue: $100M (up from $45M in 2021). Total funding: $409.6M across 7 rounds. 1K customers (2018), 750 employees. Updated Oct 13, 2026.",
+    "url": "https://getlatka.com/companies/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty 2026 Company Profile: Valuation, Funding & Investors ...Guesty - 2026 Company Profile, Team, Funding & Competitors ...Guesty - 2026 Company Profile, Funding & Investors | The ...Guesty ARR, revenue, valuation and headcount (2026)Guesty Revenue & Market Share 2026 $163.7M | Travel & Hospitality — Information on valuation, funding, cap tables, investors, and executives for Guesty. Use the Pit",
+    "url": "https://pitchbook.com/profiles/company/62117-92",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty - 2026 Company Profile, Team, Funding & Competitors ...Guesty - 2026 Company Profile, Funding & Investors | The ...Guesty ARR, revenue, valuation and headcount (2026)Guesty Revenue & Market Share 2026 $163.7M | Travel & Hospitality — Jul 20, 2026 · Guesty is a series F company based in Tel Aviv (Israel), founded in 2013 by Koby Soto and Amiad Soto. It operates as a Cloud-based vacation rent",
+    "url": "https://tracxn.com/d/companies/guesty/__pUmwLVkJfVitIomUu9TzaxA9k7rTrKiZX1TYTbr30ac",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty - 2026 Company Profile, Funding & Investors | The ... — Oct 15, 2026 · Guesty is a Technology company based in Walnut (United States) founded in 2013 by Amiad Soto. Cloud-based software is provided for vacation rental management and synchronization. It operates in the Technology, Real Estate & Construction, and Travel & Hospitality sectors.",
+    "url": "https://www.thecompanycheck.com/company/b/guesty/cm4dqx24loj7cuwk8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "グローバルの主要サイトコントローラー企業（チャネルマネージャー企... Mar 10, 2025 · グローバルの主要サイトコントローラー企業（チャネルマネージャー企業 Guesty、Cloudbeds、SiteMinder、Beds24、Smoobuに類似する企業としては、宿泊施設向けチャネルマネージャー／PMS（Property Management System）を提供する以下のような企業が挙げられます ...",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "グローバルの主要サイトコントローラー企業（チャネルマネージャー企業) ランキング｜Beds24 / サイトコントローラー & PMS & 予約エンジン",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルの主要サイトコントローラー企業（チャネルマネージャー企業) ランキング",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "Beds24 / サイトコントローラー & PMS & 予約エンジン",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルの主要サイトコントローラー企業（チャネルマネージャー企業",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty、Cloudbeds、SiteMinder、Beds24、Smoobuに類似する企業",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "としては、宿泊施設向けチャネルマネージャー／PMS（Property Management System）を提供する以下のような企業が挙げられます",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "vantagemarketresearch.com",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   },
+   {
+    "quote": "バケーションレンタル（1軒貸しの民泊）向け",
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Guesty - LinkedIn Guesty is the AI platform for short-term rentals where a coordinated system of AI agents works across revenue, guest communication, operations, and finance, so property managers and hosts can...",
+    "url": "https://www.linkedin.com/company/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty - LinkedIn Guesty | Our suite of features addresses the most urgent & time-consuming problems facing short-term rental property managers.",
+    "url": "https://www.linkedin.com/products/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "Vered Raviv Schwarz - Guesty | LinkedInAmit Zelinger - Guesty | LinkedInDenise Whiting - Guesty | LinkedInKigo, a Guesty Company | LinkedInSMB Customer Success Manager en Guesty — Ciudad de México ... ניסיון: Guesty · מיקום: Israel · 500+ חיבורים על LinkedIn. צפה Vered Raviv Schwarz בפרופיל של LinkedIn, קהילה מקצועית של מיליארד חברים. As a forward-thinking General Counsel with a proven track recor",
+    "url": "https://il.linkedin.com/in/vered-raviv-schwarz",
+    "pass": 3
+   },
+   {
+    "quote": "Amit Zelinger - Guesty | LinkedInDenise Whiting - Guesty | LinkedInKigo, a Guesty Company | LinkedInSMB Customer Success Manager en Guesty — Ciudad de México ... As a forward-thinking General Counsel with a proven track record in high-growth tech… · ניסיון: Guesty · חינוך: IDC Herzliya · מיקום: Israel · 500+ חיבורים על LinkedIn. צפה Amit... Experiencia: Guesty · Ubicación: México · 142 contactos e",
+    "url": "https://il.linkedin.com/in/amit-zelinger-64787285",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Guesty - FacebookGuesty For Hosts - FacebookGuesty Users Group - FacebookGuesty Philippines - FacebookGuesty Hosts Community - FacebookGuesty - FacebookManaging short-term rentals? ️ Meet the ... - Facebook Nov 13, 2026 · Coming from a tech background, he chose Guesty four years ago for the infrastructure. Today, he pairs it with the StayFi integration to capture guest data and drive his direct bo",
+    "url": "https://www.facebook.com/guestycom/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty For Hosts - FacebookGuesty Users Group - FacebookGuesty Philippines - FacebookGuesty Hosts Community - FacebookGuesty - FacebookManaging short-term rentals? ️ Meet the ... - Facebook Nov 1, 2023 · Stop by Guesty's booth and meet up with Asaf Schori and Markus Nordvik, grab some swag, and say hello! 🌟 Hosted by Rob Abasolo (Robuilt), learn, mix, and mingle with key players in the #STR space,",
+    "url": "https://www.facebook.com/guestyforhosts/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty Users Group - Facebook This group is for Guesty Users to share ideas, strategize, give feedback to the company, and talk about the latest product updates.",
+    "url": "https://www.facebook.com/groups/guesty/",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty Philippines - Facebook Aug 12, 2026 · At Guesty, you’ll sit right at the intersection of support + accounting + product behavior, helping customers actually understand what’s happening in their financial data.",
+    "url": "https://www.facebook.com/p/Guesty-Philippines-61565027953223/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Guesty (@Guesty) / X Travelers planning a special escape are looking for homes like yours. Say hello to @lux_escapes, now connected to Guesty®. Luxury Escapes handpicks getaways, from hotels to homes and villas, for an audience of 9 million travelers.",
+    "url": "https://x.com/guesty",
+    "pass": 3
+   },
+   {
+    "quote": "« Guesty » (@guesty69_) / X « Guesty » @guesty69_ hi im guesty just a random guy idk im messing around thats all i have to say youtube.com/@nodi1732 Joined February 2025",
+    "url": "https://x.com/guesty69_",
+    "pass": 3
+   },
+   {
+    "quote": "Guesty News (@NewsGuesty) / X Nov 16, 2020 · 📫Games📫 If you are mainly waiting for Chapter X, in the meantime check out Guesty:Nightmare Curse by @SussyEvilKnight. New fan made Guesty Story game with various unique chapters, skins and traps!",
+    "url": "https://x.com/NewsGuesty",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.guesty.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/features/payment-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/packages/guesty-enterprise/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/solutions/outdoor-stays-property-management-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/solutions/urban-rentals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/affiliate-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/solutions/holiday-lets/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/resellerprogram/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/case-studies/200-listings-two-years-one-inbox-how-jar-hostie-grew-up-fast-in-madrid/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/case-studies/vare-properties-building-infrastructure-for-200-luxury-homes-with-guesty/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guesty.com/start/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.guesty.com/careers-open-positions/co/israel/7A.577/talent-acquisition-partner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cms-cdn.guesty.com/wp-content/uploads/2026/04/Customers-Hub_logo_Arca-Properties.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cms-cdn.guesty.com/wp-content/uploads/2026/04/Customers-Hub_logo_HolyGuest.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cms-cdn.guesty.com/wp-content/uploads/2026/04/Customers-Hub_logo_homaris.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cms-cdn.guesty.com/wp-content/uploads/2026/04/Customers-Hub_logo_metrohospitality.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.capterra.jp/software/159377/guesty",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hoteltechreport.com/ja/news/guesty",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/guesty",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://earthkey.blog/global/%E5%AE%BF%E6%B3%8A%E6%96%BD%E8%A8%AD%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2guesty/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Guesty",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://app.guesty.com/main/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/guesty",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/guesty",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/62117-92",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/guesty/__pUmwLVkJfVitIomUu9TzaxA9k7rTrKiZX1TYTbr30ac",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/guesty",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/guesty",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/vered-raviv-schwarz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/amit-zelinger-64787285",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/guestycom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/guestyforhosts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/guesty/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Guesty-Philippines-61565027953223/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/guesty",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/guesty69_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NewsGuesty",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Guesty 日本 導入",
+   "results": [
+    "https://www.capterra.jp/software/159377/guesty",
+    "https://hoteltechreport.com/ja/news/guesty",
+    "https://huntscreens.com/ja/products/guesty",
+    "https://earthkey.blog/global/宿泊施設マネジメントソフトウェアguesty/",
+    "https://www.guesty.com/",
+    "https://saasmap.jp/tools/guesty",
+    "https://minpakugakko.com/minpaku-pms-hikaku-2026/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Guesty 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://app.guesty.com/marketplace/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Guesty Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Guesty",
+    "https://app.guesty.com/main/",
+    "https://www.guesty.com/case-studies/breakfast-llc/",
+    "https://www.guesty.com/",
+    "https://hoteltechreport.com/ja/news/guesty",
+    "https://trends.builtwith.com/websitelist/Guesty/Japan",
+    "https://app.guesty.com/auth/login"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Guesty manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Guesty white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Guesty founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/guesty",
+    "https://getlatka.com/companies/guesty",
+    "https://pitchbook.com/profiles/company/62117-92",
+    "https://tracxn.com/d/companies/guesty/__pUmwLVkJfVitIomUu9TzaxA9k7rTrKiZX1TYTbr30ac",
+    "https://www.thecompanycheck.com/company/b/guesty/cm4dqx24loj7cuwk8",
+    "https://ai.lounge.ai/arr/guesty",
+    "https://geo.sig.ai/brands/guesty"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Guesty",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/beds24japan/n/n0c879bd7dd30",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Guesty",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Guesty",
+   "results": [
+    "https://www.linkedin.com/company/guesty",
+    "https://www.linkedin.com/products/guesty",
+    "https://il.linkedin.com/in/vered-raviv-schwarz",
+    "https://il.linkedin.com/in/amit-zelinger-64787285",
+    "https://mx.linkedin.com/in/denise-whiting",
+    "https://ai.linkedin.com/company/kigo-inc-?trk=products_seo_search",
+    "https://mx.linkedin.com/jobs/view/smb-customer-success-manager-at-guesty-4484858394"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Guesty",
+   "results": [
+    "https://www.facebook.com/guestycom/",
+    "https://www.facebook.com/guestyforhosts/",
+    "https://www.facebook.com/groups/guesty/",
+    "https://www.facebook.com/p/Guesty-Philippines-61565027953223/",
+    "https://www.facebook.com/groups/guesty.hosts.community/",
+    "https://www.facebook.com/guestycom/events/",
+    "https://www.facebook.com/guestycom/videos/get-started-with-guesty/1627246252444872/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Guesty note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Guesty X 投稿",
+   "results": [
+    "https://x.com/guesty",
+    "https://x.com/guesty69_",
+    "https://x.com/NewsGuesty",
+    "https://app.guesty.com/main/",
+    "https://x.com/sounddotwav/status/2119273311368782334",
+    "https://x.com/maratbny/status/2116976590458663024",
+    "https://www.guesty.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）"
+ }
+}

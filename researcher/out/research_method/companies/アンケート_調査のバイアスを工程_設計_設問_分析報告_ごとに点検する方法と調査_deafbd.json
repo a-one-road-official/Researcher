@@ -8,9 +8,87 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-09T20:39:07.367389+00:00",
+ "researched_at": "2026-12-01T08:32:23.987444+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "テキストによる質問を行い選択肢で回答してもらうというアンケート特有の方法は、同じことを多くの人に聞くという点で効率的な方法です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "質問紙法というアンケートの手法はマーケティングリサーチだけでなく、社会学や心理学の分野でも多く用いられてきた方法であり、母集団に対する代表性の問題や測定段階で発生する誤差はさまざまなものが指摘されています",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特定の属性の条件に当てはまる人すべてを特定し調査することは不可能であるため、なんらかの方法で条件に該当する人を選び出す標本調査を行います",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象を選び出す方法によって、目的とする特定の属性を持つ母集団とのずれが生じてしまうことがカバレッジ誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、選んだ方法により目標とする母集団以外の属性の人も対象にしてしまうことをオーバーカバレッジ、反対に、目標とする母集団の属性の人を取りこぼしてしまうことをアンダーカバレッジといいます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査方法が適切かどうか、調査項目が妥当なものかどうか、調査項目に対する質問文と選択肢が適切なものかどうかなど、調査設計の巧拙によって誤差が生まれることから、測定誤差を知った上で調査設計を行うことが重要です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "測定誤差は、調査方法や形態、質問文の文言・文章、選択肢の作り方など、回答者が回答する段階で発生する誤差を指します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カバレッジ誤差にはサンプリング方法の工夫が有効です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前調査と本調査を繰り返して精度を高める方法が現実的です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "マーケティングリサーチに求められるスピードとコストの問題を解消できるのがセルフ型アンケートツールQiQUMOです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "How to Avoid Survey Bias: 10 Practical Strategies - Enghouse Insights",
     "url": "https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/",
@@ -324,7 +402,129 @@
     "first_seen": "2026-11-06"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "調査対象について知りたい事実をありのままに写し取ることがアンケートの理想ですが、質問紙法という統計的な手続きが持つ特性によって事実が歪められてしまう可能性があることを知っておく必要があります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サンプリングのカンタン語句解説 サンプリングの意味は、統計調査・リサーチの場合とセールスプロモーションの場合によって少々異なります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "単純な例では、yesの意見を持つ7人とnoの意見を持つ3人の合計10人の集団に対して、10人全員の意見を聞いて多数決をとった場合はyesが採用されます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "認知心理学や行動経済学では、個人の判断が規範（論理・確率）から一定方向にズレる現象として扱われ、統計学・実験計画や疫学・臨床研究法では、",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "6) 統計学・実験計画",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マーケティングリサーチの文脈でのバイアスは、心理学、統計学、HCIといった複数の学問領域に由来するバイアスが関わります",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "回答者は記憶の曖昧さや社会的望ましさに影響される「心理的側面」を持ち、調査自体はサンプリングや変数制御といった「統計的側面」の制約を受けます",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "p-hacking／データドレッジング（P-hacking / Data dredging）──“試して当たった有意差”を採用してしまう",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "セグメントを細かく切っていき、有意になった切り口だけを採用して結論を作る",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Plos1_review.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(98.6KB, pdf)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "survey review PLOS.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(102.2KB, pdf)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4. Table 2 appears in such way, because the manuscript is converted to a PDF format. I think I sticks to the formatting guidelines; if not, I will discuss this topic with the editor. For the reviewers, I previously attached table 2 as a separate file and it is still available as an attachment.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDF (1.1 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "確率的なバラつきによる再現性がない推定の精度が低下する",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "何らかの要因が存在する再現性がある推定に系統的な誤りが生じる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "構成概念がマーケティング課題を解決するための枠組みとする考え方であり、有効な仮説を立てる上での前提となります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "判断・計測・推定・設計などを行う際に、何が“系統的なゆがみ”の発生源となるかを説明するための共通語として、さまざまな領域で使われます",
     "url": "https://qiqumo.jp/contents/knowhow/7500",
@@ -483,6 +683,96 @@
    }
   ],
   "失敗・落とし穴": [
+   {
+    "quote": "調査設計を行う際に知っておきたいアンケート調査の誤差とバイアス",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンケート調査の誤差とバイアスを総調査誤差（TSE）の枠組みで体系的に理解できる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設問文・選択肢・調査形態によって生じる測定誤差とバイアスの種類と対策を紹介",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "を行う際に配慮しなければならない、調査品質に関わる誤差とバイアスについて解説します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ネットリサーチが一般的になったことで調査の構造が複雑化し、誤差やバイアスの発生源とその影響をどう捉えるかという問題も新たな枠組みで捉える必要性が出てきました",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査を実施する上で想定される誤差やバイアスは総調査誤差（TSE：Total Surbey Error）と呼ばれ、次のようにまとめられています",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤差は、確率的なバラつきである偶然誤差（Error）と何らかの操作的な要素が紛れ込むことによって生じる系統誤差を総合したものとして観測され、系統誤差はバイアス（Bias）と呼ばれます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "何らかの要因が存在する再現性がある推定に系統的な誤りが生じる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カバレッジ誤差は系統誤差にあたり、選択バイアスやサンプリングバイアスとも呼ばれます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主に、曖昧な回答や回答の誤りなどが原因で発生してしまいます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンケートの回答形式によって生じるバイアスのことです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設問文の文言や聞き方によって生じるバイアスには次のようなものが考えられます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "選択肢の設定の仕方によって生じるバイアスには次のようなものがあります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "処理誤差は、回収したアンケートの集計処理する過程で生じる可能性のある間違いやミスによって生じるものです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "紙のアンケートを集計ソフトに入力する場合の入力ミス、自由回答をアフターコーディングする際の間違いなどがこれにあたります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "How to Avoid Survey Bias: 10 Practical Strategies - Enghouse Insights",
     "url": "https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/",
@@ -894,6 +1184,96 @@
   ],
   "実例": [
    {
+    "quote": "「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、ネット調査はインターネット端末を日常的に使っている人が対象になりやすいので、端末を持っていない人、日常的に使っていない人は調査対象から外れてしまいます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象とする母集団がネット端末を持っていない人や日常的に使っていない人も多く含まれると想定される場合、調査結果は目標とする母集団のうちネット環境にある人だけを選びだしたことになり、調査結果に偏りが出る可能性が高まります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、無作為に選ぶ人数を6人以下にすると、noの意見を持つ3人が全員含まれた場合の多数決の結果はyes/noが同数になる場合や、noのほうが多い結果になる場合もあります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（7人以上に調査を行えば、必ず全体の意見を反映した結果となる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "選びだした調査対象に調査を行った結果として、求める回答が得られなかった場合に生じる誤差の総称が無回答誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "無回答誤差には次のようなケースが想定されます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "回答誤差のカンタン語句解説 回答誤差とは、言葉の通り回答結果に生じる誤差のことです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サンプルの集め方をはじめとして、質問項目や選択肢をどう設定すればいいのかなど、専門的な知識なしにアンケート調査を実施しても、結果を効果的に活用できるものにはな…",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "紙に記入するアンケートとフォームに入力するアンケート、あるいは、調査員が質問を説明しながら回答を得る訪問調査と郵送調査など、調査形態が持つ環境要因や情報の伝わり方によって回答結果が異なる場合があります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ブランド認知調査など、回答者が調査主体に抱くイメージが回答を左右する可能性が考えられる場合は、調査主体を非開示にするほうが客観的な調査結果が得られると想定され、顧客を対象とした調査では調査主体を明示することは必然的なことです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方で、商品開発やブランディングなど、調査主体や調査目的を理解してもらうことがより具体的な意見につながるケースでは積極的に情報を提供することも考えられます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "善悪の判断などが質問内容に含まれる場合、社会的に望ましい結果を回答する",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
     "quote": "For a detailed explanation of different bias mechanisms, see our guide to Survey Bias: 7 Common Types, Examples & Prevention Methods.",
     "url": "https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/",
     "pass": 3,
@@ -1212,92 +1592,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "認知心理学や行動経済学では、個人の判断が規範（論理・確率）から一定方向にズレる現象として扱われ、統計学・実験計画や疫学・臨床研究法では、",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "6) 統計学・実験計画",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マーケティングリサーチの文脈でのバイアスは、心理学、統計学、HCIといった複数の学問領域に由来するバイアスが関わります",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "回答者は記憶の曖昧さや社会的望ましさに影響される「心理的側面」を持ち、調査自体はサンプリングや変数制御といった「統計的側面」の制約を受けます",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "p-hacking／データドレッジング（P-hacking / Data dredging）──“試して当たった有意差”を採用してしまう",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "セグメントを細かく切っていき、有意になった切り口だけを採用して結論を作る",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Plos1_review.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(98.6KB, pdf)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "survey review PLOS.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(102.2KB, pdf)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4. Table 2 appears in such way, because the manuscript is converted to a PDF format. I think I sticks to the formatting guidelines; if not, I will discuss this topic with the editor. For the reviewers, I previously attached table 2 as a separate file and it is still available as an attachment.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDF (1.1 MB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "検索結果の抜粋": [
    {
     "quote": "【バイアス対策】無意識の歪みを排除するーアンケートに潜むバイアス... — Feb 2, 2026 · アンケート調査に潜むバイアスを調査設計・設問設計・分析報告の工程別に解説します。 確証バイアスや誘導質問など具体的な対策チェックポイントを紹介。 QiQUMOで精度の高いデータ収集を実現しましょう。",
@@ -1317,32 +1611,87 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/globis_engineers/n/n5dc591dc8551",
+    "url": "https://note.com/reading_monkey/n/n2cfc3066ddd3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/qiqumo/n/n8a1dbc0c1e66",
+    "url": "https://note.com/misaki_ai_work/n/nac9368e58ce0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/qiqumo/n/n0f05273d5489",
+    "url": "https://note.com/610_mto/n/n438488470076",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tom_mba/n/n59a7e3cacc1d",
+    "url": "https://note.com/bakko_club/n/ne96e87de6465",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/cross_m/n/n75d24ae6c42f",
+    "url": "https://note.com/iromegane_bot/n/n98aef7aa4662",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/gomaengineer/n/n8f5df9a86c08",
+    "url": "https://note.com/m2ai_jp/n/n31d471de146a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dynata.com/ja/why-dynata/resources/blog/how-to-write-survey-questions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dm-insight.jp/column/response-bias/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/content/dam/SAS/documents/event-collateral/2019/ja/customer-care-events/basic-statistical-seminars-for-beginning-sas-users-2019/sas-basic-statistical-seminars-for-beginning-sas-users-2019-july-01.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://u-site.jp/alertbox/10-survey-challenges",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/qiqumo/n/n9ffe4b0998ed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.surveymonkey.com/learn/survey-best-practices/how-to-avoid-common-types-survey-bias/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.surece.co.jp/column/04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asmarq.co.jp/column/column-cat/researchercolumn/bias_researchdesign/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://surveroid.jp/mr-journal/Knowledge/ss9Pu",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.justsystems.com/jp/marketing-research/article/create-survey/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
     "status": "ok",
     "method": "http"
    },
@@ -1352,17 +1701,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.interviewz.io/blog/bias-questionnaire/",
+    "url": "https://corp.neo-m.jp/column/marketing-research_105_enquete-marketing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researto.com/column/market-research-bias/",
+    "url": "https://www.dynata.com/ja/why-dynata/resources/blog/survey-design-best-practices/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://leango.co.jp/dejam/blog/article0479/",
+    "url": "https://tayori.com/blog/how-to-make-survey/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cross-m.co.jp/introduction/research-guide",
     "status": "ok",
     "method": "http"
    },
@@ -1372,42 +1726,27 @@
     "method": "http"
    },
    {
-    "url": "https://research-skills.com/articles/survey-bias-catalog/",
+    "url": "https://researto.com/column/market-research-bias/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.collabotown.com/2025/12/24/product-planning-failure-cases-2/",
+    "url": "https://www.bellandholmes.com/blog/survey-bias-types-survive-qa",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://scholarcompass.net/columns/119",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://lactivator.net/2019/05/14/bias/",
+    "url": "https://lensym.com/blog/types-of-survey-bias",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://crestep.jp/question-design-bias/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://listeningmind.marketing-office.jp/contents/survey-bias-avoidance/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/",
+    "url": "https://www.sogolytics.com/learning-center/surveys/how-to-avoid-bias-in-surveys/",
     "status": "ok",
     "method": "http"
    },
@@ -1417,23 +1756,8 @@
     "method": "http"
    },
    {
-    "url": "https://academic.oup.com/aje/article/195/5/1406/8439528",
+    "url": "https://www.researchgate.net/publication/332044566_The_Effect_of_Survey_Mode_on_Data_Quality_Disentangling_Nonresponse_and_Measurement_Error_Bias",
     "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://ericae.net/avoiding-bias-in-survey-design/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lensym.com/blog/how-to-reduce-bias-in-surveys",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lensym.com/blog/survey-bias-guide",
-    "status": "ok",
     "method": "http"
    }
   ]
@@ -1442,113 +1766,132 @@
   {
    "query": "アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果） site:note.com",
    "results": [
-    "https://note.com/globis_engineers/n/n5dc591dc8551",
-    "https://note.com/qiqumo/n/n8a1dbc0c1e66",
-    "https://note.com/qiqumo/n/n0f05273d5489",
-    "https://note.com/tom_mba/n/n59a7e3cacc1d",
-    "https://note.com/cross_m/n/n75d24ae6c42f",
-    "https://note.com/gomaengineer/n/n8f5df9a86c08",
-    "https://note.com/psychology__12/n/n0c7e73cb8c15"
+    "https://note.com/reading_monkey/n/n2cfc3066ddd3",
+    "https://note.com/misaki_ai_work/n/nac9368e58ce0",
+    "https://note.com/610_mto/n/n438488470076",
+    "https://note.com/bakko_club/n/ne96e87de6465",
+    "https://note.com/iromegane_bot/n/n98aef7aa4662",
+    "https://note.com/m2ai_jp/n/n31d471de146a",
+    "https://note.com/kagawatomo/n/n19063dcdd8e8",
+    "https://note.com/tetumemo/n/n36e8866660a2",
+    "https://note.com/smartround/n/nc4571ef96e52",
+    "https://note.com/sohtanagasaka/n/n4e209489f0aa"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果） note",
    "results": [
-    "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://researto.com/column/market-research-bias/",
-    "https://leango.co.jp/dejam/blog/article0479/",
-    "https://ja.tesify.pro/anketo-tsukurikata-kenkyu-2026-shakudo-junjokouka-bias/",
-    "https://research-skills.com/articles/survey-bias-catalog/",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf"
+    "https://www.dynata.com/ja/why-dynata/resources/blog/how-to-write-survey-questions/",
+    "https://www.dm-insight.jp/column/response-bias/",
+    "https://www.sas.com/content/dam/SAS/documents/event-collateral/2019/ja/customer-care-events/basic-statistical-seminars-for-beginning-sas-users-2019/sas-basic-statistical-seminars-for-beginning-sas-users-2019-july-01.pdf",
+    "https://u-site.jp/alertbox/10-survey-challenges",
+    "https://note.com/qiqumo/n/n9ffe4b0998ed",
+    "https://jp.surveymonkey.com/learn/survey-best-practices/how-to-avoid-common-types-survey-bias/",
+    "https://www.asmarq.co.jp/column/column-cat/researchercolumn/bias_researchdesign/",
+    "https://note.com/qiqumo/n/n8a1dbc0c1e66",
+    "https://qiqumo.jp/contents/knowhow/7500"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果） やり方",
    "results": [
-    "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://researto.com/column/market-research-bias/",
-    "https://www.collabotown.com/2025/12/24/product-planning-failure-cases-2/",
-    "https://ja.tesify.pro/anketo-tsukurikata-kenkyu-2026-shakudo-junjokouka-bias/",
-    "https://research-skills.com/articles/survey-bias-catalog/",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf"
+    "https://www.sas.com/content/dam/SAS/documents/event-collateral/2019/ja/customer-care-events/basic-statistical-seminars-for-beginning-sas-users-2019/sas-basic-statistical-seminars-for-beginning-sas-users-2019-july-01.pdf",
+    "https://www.dm-insight.jp/column/response-bias/",
+    "https://www.surece.co.jp/column/04/",
+    "https://u-site.jp/alertbox/10-survey-challenges",
+    "https://jp.surveymonkey.com/learn/survey-best-practices/how-to-avoid-common-types-survey-bias/",
+    "https://www.asmarq.co.jp/column/column-cat/researchercolumn/bias_researchdesign/",
+    "https://surveroid.jp/mr-journal/Knowledge/ss9Pu",
+    "https://www.justsystems.com/jp/marketing-research/article/create-survey/",
+    "https://qiqumo.jp/contents/knowhow/3691",
+    "https://qiqumo.jp/contents/knowhow/7500"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果） 事例",
    "results": [
+    "https://www.sas.com/content/dam/SAS/documents/event-collateral/2019/ja/customer-care-events/basic-statistical-seminars-for-beginning-sas-users-2019/sas-basic-statistical-seminars-for-beginning-sas-users-2019-july-01.pdf",
     "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://leango.co.jp/dejam/blog/article0479/",
-    "https://researto.com/column/market-research-bias/",
-    "https://scholarcompass.net/columns/119",
-    "https://lactivator.net/2019/05/14/bias/",
-    "https://crestep.jp/question-design-bias/",
-    "https://www.collabotown.com/2025/12/24/product-planning-failure-cases-2/",
-    "https://listeningmind.marketing-office.jp/contents/survey-bias-avoidance/",
+    "https://www.asmarq.co.jp/column/column-cat/researchercolumn/bias_researchdesign/",
+    "https://corp.neo-m.jp/column/marketing-research_105_enquete-marketing",
+    "https://www.dynata.com/ja/why-dynata/resources/blog/survey-design-best-practices/",
+    "https://surveroid.jp/mr-journal/Knowledge/ss9Pu",
+    "https://tayori.com/blog/how-to-make-survey/",
+    "https://www.cross-m.co.jp/introduction/research-guide",
+    "https://www.dm-insight.jp/column/response-bias/",
     "https://ja.tesify.pro/anketo-tsukurikata-kenkyu-2026-shakudo-junjokouka-bias/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 15
   },
   {
    "query": "survey bias checklist by process mode effect sampling reach",
    "results": [
-    "https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/",
+    "https://www.bellandholmes.com/blog/survey-bias-types-survive-qa",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/",
+    "https://lensym.com/blog/types-of-survey-bias",
+    "https://www.sogolytics.com/learning-center/surveys/how-to-avoid-bias-in-surveys/",
     "https://casrai.org/guides/survey-bias",
-    "https://academic.oup.com/aje/article/195/5/1406/8439528",
-    "https://ericae.net/avoiding-bias-in-survey-design/",
-    "https://lensym.com/blog/how-to-reduce-bias-in-surveys/",
-    "https://lensym.com/blog/survey-bias-guide",
-    "https://www.aceee.org/wp-content/uploads/2026/09/reducing-survey-bias-a-few-old-pretty.pdf"
+    "https://www.researchgate.net/publication/332044566_The_Effect_of_Survey_Mode_on_Data_Quality_Disentangling_Nonresponse_and_Measurement_Error_Bias",
+    "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0283092&type=printable",
+    "https://www.kantar.com/north-america/inspiration/research-services/survey-bias-examples-pf",
+    "https://www.editage.com/blog/what-is-sampling-bias-definition-types-examples/",
+    "https://lensym.com/blog/survey-bias-guide"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果）",
    "results": [
-    "https://note.com/qiqumo/n/n8a1dbc0c1e66",
-    "https://note.com/globis_engineers/n/n5dc591dc8551",
-    "https://note.com/qiqumo/n/n0f05273d5489",
-    "https://note.com/tom_mba/n/n59a7e3cacc1d",
-    "https://note.com/cross_m/n/n75d24ae6c42f",
-    "https://note.com/ryo00000/n/n25a4191ebcc4",
-    "https://note.com/gomaengineer/n/n8f5df9a86c08"
+    "https://note.com/misaki_ai_work/n/nac9368e58ce0",
+    "https://note.com/sohtanagasaka/n/n4e209489f0aa",
+    "https://note.com/to_maechan/n/na2603f331961",
+    "https://note.com/hasirunikudanngo/n/n20440c0b3d49",
+    "https://note.com/huge_kamaitachi/n/n1f592958cb32",
+    "https://note.com/dankeieisha_mach/n/n8eec453846b3",
+    "https://note.com/qvb/n/n931062c31482",
+    "https://note.com/suzacque/n/n24733c14397e",
+    "https://note.com/ocaml/n/n202ee65052d4",
+    "https://note.com/ocaml/n/n8b838ecd894f"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果）",
    "results": [
+    "https://jf.x.com/images/media-preview/2104129402443612228",
+    "https://jf.x.com/images/media-preview/2084180084638761037",
     "https://x.com/nakamura/status/2033706299540836425",
-    "https://x.com/Miccom16/status/2072703259584893108",
     "https://x.com/MacopeninSUTABA/status/2073567838011556127",
-    "https://x.com/dancehakase/status/1830169195231003001",
     "https://x.com/carrer0518happy/status/2096151454323220990",
-    "https://x.com/AItest2026/status/2074826500143255801",
-    "https://x.com/donmai_0319/status/2104543061128986670"
+    "https://x.com/dancehakase/status/1830169195231003001",
+    "https://x.com/Cait_Sith_co/status/2033206154701176936"
    ],
    "engines": [
     "ddgs:google"
@@ -1560,11 +1903,11 @@
    "results": [
     "https://jp.linkedin.com/pulse/survey-design-why-wording-your-questions-can-make-ana-paterra-ph-d--ttc9c?tl=ja",
     "https://www.linkedin.com/posts/qualtrics_ウェビナーへご登録いただきありがとうございます-クアルトリクス-activity-6899294147669237760-Jbbz",
-    "https://jp.linkedin.com/pulse/unveiling-bias-data-collection-analysis-understanding-lkjff?tl=ja",
     "https://jp.linkedin.com/pulse/研究者の調査設計が抱える3つの課題と私たちができること-daisuke-yamashita-njudc",
+    "https://jp.linkedin.com/pulse/unveiling-bias-data-collection-analysis-understanding-lkjff?tl=ja",
     "https://www.linkedin.com/posts/hnishiko_お役所の調査報告書を作成していますが調査票のワーディングを報告書上でいじるとものすごい-activity-7153213484367757312-H3V-",
     "https://jp.linkedin.com/pulse/strategies-avoid-bias-your-data-doug-rose-fthje?tl=ja",
-    "https://jp.linkedin.com/pulse/detecting-data-distortions-three-types-biases-every-manager-eppler?tl=ja"
+    "https://jp.linkedin.com/pulse/correcting-invisible-bias-understanding-heckmans-aashish-juneja-ph-d-dhiqf?tl=ja"
    ],
    "engines": [
     "ddgs:google"
@@ -1578,8 +1921,8 @@
     "https://www.facebook.com/DeNAJP/posts/アンケートの設問設計を成功させるにはアンケートをとったものの改善に役立つ結果が出なかったその原因はアンケート設問の設計にあるのかもしれません今回はアンケートを成/1772920599421351/",
     "https://www.facebook.com/fullswingbyDeNA/posts/アンケートの設問設計を成功させるにはアンケートをとったものの改善に役立つ結果が出なかったその原因はアンケート設問の設計にあるのかもしれません今回はアンケートを成/372836656535096/",
     "https://www.facebook.com/researchpr/",
-    "https://www.facebook.com/cuenote.mania/posts/1665282976880819/",
     "https://www.facebook.com/mmdlabo/posts/本日弊社リサーチャーによるコラム適切な設問設計とは1-設問文選択肢の基本的なルールをリリースいたしましたアンケート調査をするために課題の整理や設問案の検討はした/623687026115651/",
+    "https://www.facebook.com/usertestonsearch/posts/いいユーザーテストのためには良い設問タスク設計が必要です被験者を誘導しないバイアスを掛けないそんなことを意識しながら設問設計をしますナレッジ更新しましたhttp/927849993927589/",
     "https://www.facebook.com/laboroai/videos/削っていた調査を必要十分な規模で/968979755564563/"
    ],
    "engines": [
@@ -1590,54 +1933,371 @@
   {
    "query": "アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果） note 社長",
    "results": [
-    "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://researto.com/column/market-research-bias/",
-    "https://www.collabotown.com/2025/12/24/product-planning-failure-cases-2/",
-    "https://ja.tesify.pro/anketo-tsukurikata-kenkyu-2026-shakudo-junjokouka-bias/",
-    "https://research-skills.com/articles/survey-bias-catalog/",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf"
+    "https://www.dynata.com/ja/why-dynata/resources/blog/how-to-write-survey-questions/",
+    "https://www.dm-insight.jp/column/response-bias/",
+    "https://www.sas.com/content/dam/SAS/documents/event-collateral/2019/ja/customer-care-events/basic-statistical-seminars-for-beginning-sas-users-2019/sas-basic-statistical-seminars-for-beginning-sas-users-2019-july-01.pdf",
+    "https://u-site.jp/alertbox/10-survey-challenges",
+    "https://jp.surveymonkey.com/learn/survey-best-practices/how-to-avoid-common-types-survey-bias/",
+    "https://note.com/qiqumo/n/n9ffe4b0998ed",
+    "https://www.asmarq.co.jp/column/column-cat/researchercolumn/bias_researchdesign/",
+    "https://note.com/qiqumo/n/n8a1dbc0c1e66",
+    "https://crestep.jp/question-design-bias/",
+    "https://qiqumo.jp/contents/knowhow/7500"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果） X 投稿",
    "results": [
-    "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://researto.com/column/market-research-bias/",
-    "https://leango.co.jp/dejam/blog/article0479/",
-    "https://www.collabotown.com/2025/12/24/product-planning-failure-cases-2/",
-    "https://ja.tesify.pro/anketo-tsukurikata-kenkyu-2026-shakudo-junjokouka-bias/",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf"
+    "https://www.dynata.com/ja/why-dynata/resources/blog/how-to-write-survey-questions/",
+    "https://www.surece.co.jp/column/04/",
+    "https://www.dm-insight.jp/column/response-bias/",
+    "https://www.sas.com/content/dam/SAS/documents/event-collateral/2019/ja/customer-care-events/basic-statistical-seminars-for-beginning-sas-users-2019/sas-basic-statistical-seminars-for-beginning-sas-users-2019-july-01.pdf",
+    "https://u-site.jp/alertbox/10-survey-challenges",
+    "https://jp.surveymonkey.com/learn/survey-best-practices/how-to-avoid-common-types-survey-bias/",
+    "https://www.asmarq.co.jp/column/column-cat/researchercolumn/bias_researchdesign/",
+    "https://qiqumo.jp/contents/knowhow/3691",
+    "https://crestep.jp/question-design-bias/",
+    "https://qiqumo.jp/contents/knowhow/7500"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "survey bias checklist by process mode effect sampling reach site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/rwe-ryan_how-can-the-use-of-different-modes-of-survey-activity-7429953484592148480-4VFn",
-    "https://www.linkedin.com/top-content/employee-experience/employee-satisfaction-surveys/addressing-survey-bias/",
-    "https://pe.linkedin.com/advice/0/how-do-you-test-pilot-your-survey-questions",
-    "https://www.linkedin.com/advice/3/what-biases-can-affect-survey-results-how-you",
-    "https://www.linkedin.com/advice/0/what-common-survey-biases-how-do-you-avoid-them-pijgf",
-    "https://www.linkedin.com/posts/melissa-ivey-mph_how-can-the-use-of-different-modes-of-survey-activity-7422689486263877632-fQIQ",
-    "https://www.linkedin.com/advice/1/how-can-you-measure-control-survey-response-bias-5cvhe"
+    "https://www.linkedin.com/top-content/recruitment-hr/implementing-employee-surveys/ethics-of-employee-surveying/",
+    "https://www.linkedin.com/pulse/idea-validation-condensed-guide-itamar-gilad",
+    "https://www.linkedin.com/top-content/customer-experience/measuring-customer-experience-roi/brand-perception-monitoring/",
+    "https://www.linkedin.com/top-content/communication/storytelling-in-corporate-presentations/how-to-structure-a-presentation-narrative/",
+    "https://www.linkedin.com/top-content/customer-experience/understanding-customer-feedback-importance/qualitative-feedback-assessment/",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ethical-ai-principles/ai-verification-for-ethical-practices/",
+    "https://www.linkedin.com/pulse/eu-ai-act-compliance-playbook-step-by-step-guide-high-risk-khan-g7htf",
+    "https://www.linkedin.com/top-content/consulting/consultancy-project-management/quality-assurance-methodologies/",
+    "https://www.linkedin.com/posts/drnaveedurrehman_learn-these-9-popular-methods-for-estimating-activity-7444331740858454017-Nvhb",
+    "https://www.linkedin.com/posts/tayyab-fraz_a-student-sent-me-her-literature-review-chapter-activity-7501591249703837697-Oe5S"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 11,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "テキストによる質問を行い選択肢で回答してもらうというアンケート特有の方法は、同じことを多くの人に聞くという点で効率的な方法です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "質問紙法というアンケートの手法はマーケティングリサーチだけでなく、社会学や心理学の分野でも多く用いられてきた方法であり、母集団に対する代表性の問題や測定段階で発生する誤差はさまざまなものが指摘されています",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特定の属性の条件に当てはまる人すべてを特定し調査することは不可能であるため、なんらかの方法で条件に該当する人を選び出す標本調査を行います",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象を選び出す方法によって、目的とする特定の属性を持つ母集団とのずれが生じてしまうことがカバレッジ誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、選んだ方法により目標とする母集団以外の属性の人も対象にしてしまうことをオーバーカバレッジ、反対に、目標とする母集団の属性の人を取りこぼしてしまうことをアンダーカバレッジといいます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査方法が適切かどうか、調査項目が妥当なものかどうか、調査項目に対する質問文と選択肢が適切なものかどうかなど、調査設計の巧拙によって誤差が生まれることから、測定誤差を知った上で調査設計を行うことが重要です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "測定誤差は、調査方法や形態、質問文の文言・文章、選択肢の作り方など、回答者が回答する段階で発生する誤差を指します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カバレッジ誤差にはサンプリング方法の工夫が有効です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前調査と本調査を繰り返して精度を高める方法が現実的です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "マーケティングリサーチに求められるスピードとコストの問題を解消できるのがセルフ型アンケートツールQiQUMOです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "調査対象について知りたい事実をありのままに写し取ることがアンケートの理想ですが、質問紙法という統計的な手続きが持つ特性によって事実が歪められてしまう可能性があることを知っておく必要があります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サンプリングのカンタン語句解説 サンプリングの意味は、統計調査・リサーチの場合とセールスプロモーションの場合によって少々異なります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "単純な例では、yesの意見を持つ7人とnoの意見を持つ3人の合計10人の集団に対して、10人全員の意見を聞いて多数決をとった場合はyesが採用されます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "確率的なバラつきによる再現性がない推定の精度が低下する",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "何らかの要因が存在する再現性がある推定に系統的な誤りが生じる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "構成概念がマーケティング課題を解決するための枠組みとする考え方であり、有効な仮説を立てる上での前提となります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "調査設計を行う際に知っておきたいアンケート調査の誤差とバイアス",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンケート調査の誤差とバイアスを総調査誤差（TSE）の枠組みで体系的に理解できる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設問文・選択肢・調査形態によって生じる測定誤差とバイアスの種類と対策を紹介",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "を行う際に配慮しなければならない、調査品質に関わる誤差とバイアスについて解説します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ネットリサーチが一般的になったことで調査の構造が複雑化し、誤差やバイアスの発生源とその影響をどう捉えるかという問題も新たな枠組みで捉える必要性が出てきました",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査を実施する上で想定される誤差やバイアスは総調査誤差（TSE：Total Surbey Error）と呼ばれ、次のようにまとめられています",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤差は、確率的なバラつきである偶然誤差（Error）と何らかの操作的な要素が紛れ込むことによって生じる系統誤差を総合したものとして観測され、系統誤差はバイアス（Bias）と呼ばれます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "何らかの要因が存在する再現性がある推定に系統的な誤りが生じる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カバレッジ誤差は系統誤差にあたり、選択バイアスやサンプリングバイアスとも呼ばれます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主に、曖昧な回答や回答の誤りなどが原因で発生してしまいます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンケートの回答形式によって生じるバイアスのことです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設問文の文言や聞き方によって生じるバイアスには次のようなものが考えられます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "選択肢の設定の仕方によって生じるバイアスには次のようなものがあります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "処理誤差は、回収したアンケートの集計処理する過程で生じる可能性のある間違いやミスによって生じるものです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "紙のアンケートを集計ソフトに入力する場合の入力ミス、自由回答をアフターコーディングする際の間違いなどがこれにあたります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、ネット調査はインターネット端末を日常的に使っている人が対象になりやすいので、端末を持っていない人、日常的に使っていない人は調査対象から外れてしまいます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査対象とする母集団がネット端末を持っていない人や日常的に使っていない人も多く含まれると想定される場合、調査結果は目標とする母集団のうちネット環境にある人だけを選びだしたことになり、調査結果に偏りが出る可能性が高まります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、無作為に選ぶ人数を6人以下にすると、noの意見を持つ3人が全員含まれた場合の多数決の結果はyes/noが同数になる場合や、noのほうが多い結果になる場合もあります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（7人以上に調査を行えば、必ず全体の意見を反映した結果となる",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "選びだした調査対象に調査を行った結果として、求める回答が得られなかった場合に生じる誤差の総称が無回答誤差です",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "無回答誤差には次のようなケースが想定されます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "回答誤差のカンタン語句解説 回答誤差とは、言葉の通り回答結果に生じる誤差のことです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サンプルの集め方をはじめとして、質問項目や選択肢をどう設定すればいいのかなど、専門的な知識なしにアンケート調査を実施しても、結果を効果的に活用できるものにはな…",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "紙に記入するアンケートとフォームに入力するアンケート、あるいは、調査員が質問を説明しながら回答を得る訪問調査と郵送調査など、調査形態が持つ環境要因や情報の伝わり方によって回答結果が異なる場合があります",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ブランド認知調査など、回答者が調査主体に抱くイメージが回答を左右する可能性が考えられる場合は、調査主体を非開示にするほうが客観的な調査結果が得られると想定され、顧客を対象とした調査では調査主体を明示することは必然的なことです",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方で、商品開発やブランディングなど、調査主体や調査目的を理解してもらうことがより具体的な意見につながるケースでは積極的に情報を提供することも考えられます",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "善悪の判断などが質問内容に含まれる場合、社会的に望ましい結果を回答する",
+    "url": "https://qiqumo.jp/contents/knowhow/3691",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 12,
  "first_researched_at": "2026-11-06T20:45:09.888807+00:00"
 }

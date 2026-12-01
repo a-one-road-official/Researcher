@@ -1,0 +1,545 @@
+{
+ "name": "アンテナ技研株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T08:43:49.946455+00:00",
+ "official_url": "http://www.antenna-giken.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "アンテナ技研株式会社 - アンテナ・フィルタのカスタム対応/オーダーメイド制作",
+    "url": "https://www.antenna-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "唯一無二、オーダーメイドのアンテナメーカー",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、幅広い分野のお客様に向けてオーダーメイドのアンテナを開発・提供してきました",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能モノパルス方式コセカント指向性SSRアンテナ試作",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "携帯電話基地局用合成分配フィルタ試作・納入開始",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の「航空宇宙、防災、交通等の社会インフラを支える『アンテナ・高周波フィルタのオーダーメイド』技術」が「令和４年 九都県市のきらりと光る産業技術」において表彰",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "また一回だけ、一つだけの特注品のご相談、ご依頼も大切にしており、これらは当社の研究・開発志向の表れです",
+    "url": "https://www.antenna-giken.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "私たちは航空・鉄道・宇宙など、社会を支える通信のライフラインを、お客様の課題に寄り添いながら理想の形を生み出す「提案型設計」で築いてきました",
+    "url": "https://www.antenna-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "シミュレーション解析から調整・測定まで一貫対応し、鉄道、防災無線、航空、宇宙など高信頼が求められる通信インフラを支え、最先端無線システムの開発に貢献しています",
+    "url": "https://www.antenna-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小惑星探査機「はやぶさ2」との通信に使用されたローバー用アンテナをはじめ、衛星通信を支えるリフレクターなどの衛星サポート機器、航空機着陸を誘導するILS用のアンテナなどを開発・製造しています",
+    "url": "https://www.antenna-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛省、国立研究開発法人宇宙航空研究開発機構 (JAXA)、国立研究開発法人情報通信研究機構 (NICT)、国立研究開発法人海上・港湾・航空技術研究所 電子航法研究所 (ENRI)、日本電気株式会社 (NEC)、株式会社東芝、三菱電機株式会社、三菱重工業株式会社、日本無線株式会社、株式会社SUBARU、富士通株式会社、株式会社国際電気、明星電気株式会社、池上通信機株式会社、沖電気工業株式会社、国立大学法人および公私立各大学、その他",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ILS（航空無線誘導装置）用空中線装置開発・納入",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の「航空宇宙、防災、交通等の社会インフラを支える『アンテナ・高周波フィルタのオーダーメイド』技術」が「令和４年 九都県市のきらりと光る産業技術」において表彰",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "東北自動車道 岩槻インターチェンジより 約1km",
+    "url": "https://www.antenna-giken.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "アンテナ技術は宇宙開発、防衛技術、5G/6Gの進化、スマートシティなど次世 アンテナ設計が未経験でも先輩技術者が丁寧に指導、最先端の技術に",
+    "url": "https://www.antenna-giken.co.jp/wp-content/uploads/2026/11/date_202611a.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "あなたが設計、製造したアンテナが宇宙や防衛、次世代通信の最前線で活躍 を用意しており、「技術を極めたい」という熱意を持つ方は大歓迎です",
+    "url": "https://www.antenna-giken.co.jp/wp-content/uploads/2026/11/date_202611a.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "宇宙・国防用等高性能アンテナ、汎用レーダーシステムの開発、設計、製造技術*",
+    "url": "https://www.antenna-giken.co.jp/wp-content/uploads/2026/11/date_202611a.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "アンテナほど用途や周波数によって形状や大きさが変わる製品はありません",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "1.アンテナ及びこれに関連する製品の設計、製造、調整、並びにその販売",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Go-Tech事業「社会インフラ維持業務効率化用60GHz帯（ビヨンド5G帯）レーダ／通信共用アンテナ一体モジュール開発」が採択プレスリリース：新製品「79GHz帯 MIMO型GB-SAR」の発表",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、最先端の技術をより早く製品・サービスとして実用化してお届けすること、またその技術をより多くの方にお使い頂けるようにしていくことで、より安全安心な便利で楽しい社会の実現に貢献していきます",
+    "url": "https://www.antenna-giken.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://www.ipros.com/company/detail/2086074/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/antenna-giken/company",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ技研株式会社の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/antenna-giken/company",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Hamburger Toggle Menu",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Hamburger Toggle Menu",
+    "url": "https://www.antenna-giken.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Hamburger Toggle Menu",
+    "url": "https://www.antenna-giken.co.jp/access/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "会社案内や会社見学のご照会、また採用に関するお問い合わせは以下からお願いします",
+    "url": "https://www.antenna-giken.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "工事期間中のご連絡につきましては、メールまたはお問合せフォームをご利用くださいますようお願いいたします",
+    "url": "https://www.antenna-giken.co.jp/information/telephone-installation-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail: ag-saiyou@antenna-giken.co.jp",
+    "url": "https://www.antenna-giken.co.jp/wp-content/uploads/2026/11/date_202611a.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アンテナ技研のカタログ一覧 | イプロス — アンテナ技研のカタログ一覧です。 無料でダウンロードできます。 アンテナ技研は、高度情報化社会を支えるアンテナ・伝送技術！ 当社は、アンテナ・フィルタのカスタム対応やオーダーメイド製作を行っております。",
+    "url": "https://www.ipros.com/company/detail/2086074/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ技研株式会社 - アンテナ・フィルタのカスタム対応/オーダー... — 業務用アンテナ・フィルタをフルオーダーで設計・製造。 シミュレーション解析から調整・測定まで一貫対応し、鉄道、防災無線、航空、宇宙など高信頼が求められる通信インフラを支え、最先端無線システムの開発に貢献しています。",
+    "url": "https://www.antenna-giken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ技研株式会社 - 会社概要 — アンテナ技研株式会社の製品・技術・サービス VHF/UHF固定局用アンテナ（指向性型，無指向性型） VHF/UHF移動局用アンテナ（指向性型，無指向性型） 空中線用電力分配器，同軸避雷器，空中線取付金具 マイクロ波帯アンテナ及び周辺機器，HF帯アンテナ",
+    "url": "https://www.atengineer.com/pr/antenna-giken/company",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ技研株式会社（埼玉県）の会社概要・役員 | Compalyze — 事業概要 アンテナ技研株式会社は、1965年の創立以来、HF帯からミリ波帯に至る広範囲な周波数帯域に対応するアンテナ、フィルタ、および周辺伝送機器の専門メーカーとして、オーダーメイド開発を強みとしています。",
+    "url": "https://compalyze.co.jp/company/6030001000494",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - アンテナ技研株式会社 — 1965年創業。 用途に応じたフルオーダーメイドのアンテナを少量多品種で製造する唯一無二の専門メーカー。 幅広い分野で蓄積した技術を基に、高信頼の無線インフラを支え続けています。",
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - ごあいさつ - アンテナ技研株式会社 — 当社は創立以来、グローバルな競争を見据え、「開発型メーカー」として専門技術・経験を要する開発・設計・測定・調整業務に経営資源を集中し、製造工程の多くを受け持つパートナー会社とともに事業を展開しています。",
+    "url": "https://www.antenna-giken.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ技研 - 百科事典 - ja.wikid.org — 2019年 - 地盤変動観測用コーナリフレクタ (Cバンド)を開発・納入 2020年 - 戦略的基盤技術高度化支援事業「社会インフラの防災・減災に資する低廉で小型なリアルタイム変位画像化レーダー (汎用MIMO型GB-SAR)の開発」の受託",
+    "url": "https://ja.wikid.org/アンテナ技研",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "JP1PPB on X: \"@HsrJe3 いつもネタにしている近所にあるアンテナ技研... @HsrJe3 2h なんすか、このアンテナ📡！ 1 1 44 JP1PPB @jp1ppb Show translation いつもネタにしている近所にあるアンテナ技研さんの設備ですm (__)m 12:14 AM · Nov 20, 2026 · 26 Views 1 1 JE3HSR（アマ／プロ無線、京都なんでも、鉄道なんでも、警察なんでも） @HsrJe3 13m",
+    "url": "https://x.com/jp1ppb/status/2123570758723203105",
+    "pass": 3
+   },
+   {
+    "quote": "@kinoshita_chiba アンテナ技研という会社の設備ですw 田圃をはさんで... jp1ppb (JP1PPB). 1 likes 0 replies. @kinoshita_chiba アンテナ技研という会社の設備ですw 田圃をはさんで対抗に社屋があります。",
+    "url": "https://x.com/jp1ppb/status/2123216993235222923",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "アンテナ技研（株） - LinkedIn アンテナ技研（株） Appliances, Electrical, and Electronics Manufacturing さいたま市 見沼区, 埼玉県 10 followers About us Website http://www.antenna-giken.co.jp",
+    "url": "https://www.linkedin.com/company/アンテナ技研（株）",
+    "pass": 3
+   },
+   {
+    "quote": "藤原 純 - アンテナ技研株式会社 | LinkedIn中嶋 政幸 - アンテナ技研（株） - シニア技術者 | LinkedIn0 アンテナ技研 (株) jobs in United States - LinkedIn埼玉県, 日本でアンテナ技研（株）がエンジニアを募集中 | LinkedInNaoki Sotoma - シャープ株式会社 - Engineer | LinkedIn堀江 正浩 - 株式会社アンテナ - 代表取締役 | LinkedIn アンテナ技研株式会社 · 職歴: アンテナ技研（株） · 学歴: 京都大学 · 場所: 東京 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで藤原 純さんのプロフィールを閲覧しましょう。 マイクロ波・ミリ波回路の設計・開発・商品化に長年取り組んできました。 現在は営業部・",
+    "url": "https://jp.linkedin.com/in/純-藤原-570251122",
+    "pass": 3
+   },
+   {
+    "quote": "中嶋 政幸 - アンテナ技研（株） - シニア技術者 | LinkedIn0 アンテナ技研 (株) jobs in United States - LinkedIn埼玉県, 日本でアンテナ技研（株）がエンジニアを募集中 | LinkedInNaoki Sotoma - シャープ株式会社 - Engineer | LinkedIn堀江 正浩 - 株式会社アンテナ - 代表取締役 | LinkedIn マイクロ波・ミリ波回路の設計・開発・商品化に長年取り組んできました。 現在は営業部・渉外課に居ります。 経験を生かして、アンテナ技研の技術紹介 (展示会など)、また採用の窓口を担当しています。 Today's top 0 アンテナ技研 (株) jobs in United States. Leverage your professional network, and get hired. New",
+    "url": "https://jp.linkedin.com/in/政幸-中嶋-0aa143348",
+    "pass": 3
+   },
+   {
+    "quote": "0 アンテナ技研 (株) jobs in United States - LinkedIn Today's top 0 アンテナ技研 (株) jobs in United States. Leverage your professional network, and get hired. New アンテナ技研 (株) jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/アンテナ技研(株)-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "藤原 純 - アンテナ技研株式会社 | LinkedIn会社概要 - アンテナ技研株式会社アンテナ技研株式会社 - アンテナ・フィルタのカスタム対応/オーダー...加藤貞顕 - Wikipedia会社概要｜アンテナ技研株式会社【アノテテ紹介 #01】うちの代表ってどんな人？ AIが考える「IT企業の...アンテナ技研株式会社（埼玉県）の会社概要・役員 | Compalyze アンテナ技研株式会社 · 職歴: アンテナ技研（株） · 学歴: 京都大学 · 場所: 東京 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで藤原 純さんのプロフィールを閲覧しましょう。 1965年創業。 用途に応じたフルオーダーメイドのアンテナを少量多品種で製造する唯一無二の専門メーカー。 幅広い分野で蓄積した技術を基に、高信頼の無線インフラを支え",
+    "url": "https://jp.linkedin.com/in/純-藤原-570251122",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アンテナ技研 - Facebook アンテナ技研 - Facebook ... アンテナ技研",
+    "url": "https://www.facebook.com/アンテナ技研-108990314285481/",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ工研 | Namegawa-machi Hiki-gun Saitama - Facebookアンテナ技研株式会社 - Facebook有限会社ソネット技研 - Facebookアンテナ工研 - 当社伸縮ポールのモデル変更と価格変更のお知らせ 従...Kei Takako - 【埼玉県知事の「ふれあい訪問」に同行しました！〜大和...日刊工業新聞 - アンテナ技研、防災用小型レーダー実用化へ 微細変位... Nov 6, 2019 · 4月13日 宇宙エネルギーを効率よく使わせて頂く為のアンテナ を作成いたしました。 意識と波動で動作するようです。 次元の上昇した事により、目には見えないエネルギー に敏感になった方が増えてきた様に思います。 アンテナ技研株式会社 May 2, 2023 · 入門書2.4 パラメータスイープと特性インピーダン... シンプルな逆Fアンテナのモデルを入",
+    "url": "https://www.facebook.com/antennakouken/",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ技研株式会社 - Facebook アンテナ技研株式会社",
+    "url": "https://www.facebook.com/アンテナ技研株式会社-161065961275435/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ソネット技研 - Facebookアンテナ工研 - 当社伸縮ポールのモデル変更と価格変更のお知らせ 従...Kei Takako - 【埼玉県知事の「ふれあい訪問」に同行しました！〜大和...日刊工業新聞 - アンテナ技研、防災用小型レーダー実用化へ 微細変位... May 2, 2023 · 入門書2.4 パラメータスイープと特性インピーダン... シンプルな逆Fアンテナのモデルを入力して解析結果 を評価します． ただし放射パターンの表示は無料版ではできません． May 4, 2016 · 当社伸縮ポールのモデル変更と価格変更のお知らせ 従来品 YP-450 新価格 11,400円 パイプ基径 40ミリ 先端径 22ミリ 収納〜最大寸法 1.2m〜4.5m 重量 従来品 STP-600AJ 新価格 22,400円... Jul 6, 2026 · 〜大和田小学校・アンテナ技研様・",
+    "url": "https://www.facebook.com/Sonnet.Japan/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.antenna-giken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antenna-giken.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antenna-giken.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antenna-giken.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antenna-giken.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antenna-giken.co.jp/information/telephone-installation-work-completed/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.antenna-giken.co.jp/information/telephone-installation-work/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.antenna-giken.co.jp/wp-content/uploads/2026/11/date_202611a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://a-giken.jp/prototype-page-up/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ant-inc.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2086074/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/antenna-giken/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6030001000494",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/jp1ppb/status/2123570758723203105",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/jp1ppb/status/2123216993235222923",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/アンテナ技研（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/純-藤原-570251122",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/政幸-中嶋-0aa143348",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/アンテナ技研(株)-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/アンテナ技研-108990314285481/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/antennakouken/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/アンテナ技研株式会社-161065961275435/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Sonnet.Japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/純-藤原-570251122",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アンテナ技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://a-giken.jp/prototype-page-up/",
+    "https://www.ant-inc.co.jp/product/",
+    "https://www.ipros.com/company/detail/2086074/catalog/",
+    "https://www.antenna-giken.co.jp/",
+    "https://a-giken.jp/prototype/",
+    "https://www.antenna-giken.co.jp/expertise/",
+    "https://www.ant-inc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アンテナ技研 会社概要 事業内容",
+   "results": [
+    "https://www.atengineer.com/pr/antenna-giken/company",
+    "https://compalyze.co.jp/company/6030001000494",
+    "https://www.antenna-giken.co.jp/profile/",
+    "https://www.antenna-giken.co.jp/company/",
+    "https://ja.wikid.org/アンテナ技研",
+    "https://www.ant-inc.co.jp/",
+    "http://nakaikegiken.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アンテナ技研 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com アンテナ技研",
+   "results": [
+    "https://note.com/ji1ari/n/n29c38f089ecc",
+    "https://note.com/kotaro769/n/nee26e04d6426",
+    "https://note.com/lopra_lab/n/n9b8edc96e7af",
+    "https://note.com/santekjp/n/n3b00673045e6",
+    "https://note.com/quirky_eagle2142/n/n5061e84e5bc2",
+    "https://note.com/lopra_lab/n/n5cf4ed08c173",
+    "https://note.com/aeterlink/n/n08cce8e6f448"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アンテナ技研",
+   "results": [
+    "https://x.com/jp1ppb/status/2123570758723203105",
+    "https://x.com/jp1ppb/status/2123216993235222923",
+    "https://x.com/nhk_giken/status/2100166614100643907",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/tech_mochimochi/status/2119746317870399559",
+    "https://x.com/7l1wrk/status/2098575030888321527",
+    "https://x.com/nemo_syu/status/2030901854763471118",
+    "https://about.x.com/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com アンテナ技研",
+   "results": [
+    "https://www.linkedin.com/company/アンテナ技研（株）",
+    "https://jp.linkedin.com/in/純-藤原-570251122",
+    "https://jp.linkedin.com/in/政幸-中嶋-0aa143348",
+    "https://www.linkedin.com/jobs/アンテナ技研(株)-jobs",
+    "https://jp.linkedin.com/in/naoki-sotoma-47337625b",
+    "https://jp.linkedin.com/in/正浩-堀江-002269268",
+    "https://jp.linkedin.com/jobs/view/エンジニア-at-アンテナ技研（株）-4132646235"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アンテナ技研",
+   "results": [
+    "https://www.facebook.com/アンテナ技研-108990314285481/",
+    "https://www.facebook.com/antennakouken/",
+    "https://www.facebook.com/アンテナ技研株式会社-161065961275435/",
+    "https://www.facebook.com/Sonnet.Japan/",
+    "https://www.facebook.com/nikkan.BusinessLine/posts/アンテナ技研防災用小型レーダー実用化へ-微細変位と振動を画像化httpswwwnikkancojparticlesview00656907fb/589536819843658/",
+    "https://www.facebook.com/100005672978798/posts/埼玉県知事のふれあい訪問に同行しました大和田小学校アンテナ技研様金子製作所様地域の実情を把握し県政に的確に反映することを目的とした埼玉県知事のふれあい訪問がさい/3072014739664262/",
+    "https://www.facebook.com/antennakouken/posts/当社伸縮ポールのモデル変更と価格変更のお知らせ従来品-yp-450-新価格-11400円-パイプ基径-40ミリ-先端径-22ミリ-収納最大寸法-12m45m-重/498731840331712/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アンテナ技研 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/純-藤原-570251122",
+    "https://www.kensetumap.com/company/568612/profile.php",
+    "https://compalyze.co.jp/company/6030001000494",
+    "https://www.antenna-giken.co.jp/profile/",
+    "https://www.antenna-giken.co.jp/",
+    "https://note.com/anote_hina/n/nb49f4d25f060"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アンテナ技研 X 投稿",
+   "results": [
+    "https://www.antenna-giken.co.jp/",
+    "https://www.antenna-giken.co.jp/profile/",
+    "https://x.com/antenna_jp",
+    "https://x.com/_ay_ay/status/1935444481043743199",
+    "https://note.com/mine_ai/n/n25044c8abf0f",
+    "https://www.youtube.com/watch?v=zy9FK9Ttj1A",
+    "https://www.youtube.com/watch?v=oTsSSZQzq-g"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部16頁・検索9回）"
+ }
+}

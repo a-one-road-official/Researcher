@@ -1,0 +1,1152 @@
+{
+ "name": "株式会社イー・エッチ・ティー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:45:08.065961+00:00",
+ "official_url": "http://www.eht.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒340-0203 埼玉県久喜市桜田5-23-4",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "代表取締役 青柳明久",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "自社開発・国内製造による高品質な製品を、",
+    "url": "https://eht.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "静音・省スペース設計の製品で、教育現場やオフィスのICT環境を支援します",
+    "url": "https://eht.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "厳格な検査・評価を通じて、長期運用に耐える高品質な製品を提供します",
+    "url": "https://eht.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階の検証機、少量導入、既存製品のカスタマイズから量産まで、予定台数と供給期間に合わせて対応範囲を検討します",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット、既存製品のカスタマイズに対応しています",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品、会社名、相談内容をご用意いただくと確認がスムーズです",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "温度範囲、保護等級、試験条件は製品仕様や構成部品により異なります",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "掲載値は対応実績であり、すべての製品に一律の性能を保証するものではありません",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "放射・伝導ノイズ、静電気、雷サージなどの影響を想定し、製品自身が発するノイズと外来ノイズへの耐性を確認します",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "必要な基準、試験レベル、監視項目、許容される一時的な動作変化は、対象製品と用途に応じて決定します",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "設計者と信頼性評価の担当者が連携することで、解析結果を製品改良や次回設計に反映します",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "実際の使用環境、故障時の影響、製品仕様を確認し、必要な評価項目、試験条件、サンプル数、判定基準を案件ごとに整理します",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発やカスタム案件を中心に対応しています",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "試験のみをご希望の場合は、対象製品、試験内容、必要時期を確認したうえで対応範囲をご案内します",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "不具合が発生した製品の故障解析にも対応していますか？",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "製品選定から専用開発、評価、量産、保守まで必要な範囲を組み合わせます",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用パネルPC・Box PC・組み込みボードの製品選定",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "既製品の流用範囲、カスタム内容、評価項目、将来の量産数量によって進め方が変わります",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "既製品の構成変更で足りるか、新規開発が必要かも整理します",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "設立後に公開した承認実績と試作・製品開発の記録です",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発やお取引について、ご相談ください",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "特徴、仕様、製品・開発例",
+    "url": "https://eht.co.jp/board/emb/",
+    "pass": 1
+   },
+   {
+    "quote": "高温でもファンレスで対応できる製品を実現しました",
+    "url": "https://eht.co.jp/board/emb/",
+    "pass": 1
+   },
+   {
+    "quote": "特徴、仕様、製品・開発例",
+    "url": "https://eht.co.jp/education/usc10/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらの製品は、小学校やタブレット・PCを多用する会社、",
+    "url": "https://eht.co.jp/education/usc10/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用PC・組み込み機器・受託開発の製品一覧 | EHT",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "輪番タップRT4Aは販売終了製品です",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "製品単体だけでなく、開発や運用を含めた相談もできます",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の違い、小ロット、長期供給、仕様整理に関する項目です",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "既製品の流用範囲、カスタム内容、評価項目、将来の量産台数によって進め方と費用が変わります",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "すべての部品を同一仕様で永久に供給する保証ではないため、製品ライフサイクルに合わせて計画します",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "製品選定で対応するか、ハードウェア・ソフトウェアの受託開発が必要かを整理します",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "どの製品が合うか分からない場合も、",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "4つの製品形状から選定",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "操作部との一体化、独立設置、装置内部への組み込みなど、取り付け方と保守方法に合わせて製品形状を選びます",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用コンピュータ・モニターの製品・サービス",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "設置方法から、4つの製品形状を選ぶ",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "必要な演算、I/O、耐環境条件は各製品で個別に確認します",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状と仕様を決める前の確認事項をまとめました",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "用途、設置環境、必要な性能、入出力、表示・タッチ、稼働時間、台数、供給期間など、分かる条件から製品形状と必要なカスタム範囲を整理します",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "製品単体だけでなく、開発や運用を含めた相談もできます",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や仕様が決まっていない段階から、",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "必要な運用から3製品を比較",
+    "url": "https://eht.co.jp/category/education/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を選ぶ前に確認したい運用と接続条件をまとめました",
+    "url": "https://eht.co.jp/category/education/",
+    "pass": 1
+   },
+   {
+    "quote": "製品単体だけでなく、開発や運用を含めた相談もできます",
+    "url": "https://eht.co.jp/category/education/",
+    "pass": 1
+   },
+   {
+    "quote": "必要な試験内容、試験時間、試料数、動作状態、判定基準、記録方法は、用途、設置環境、製品仕様に合わせて個別に決定します",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "保護等級、温度範囲、保証・修理条件は製品仕様、契約、構成部品により異なります",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "数値は旧ページに掲載していた対応実績であり、すべての製品に一律適用されるものではありません",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を長く使うために、設計段階から使用環境と保守条件を織り込みます",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "製品と周辺機器が安定して動くための評価を実施",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "保証範囲、除外条件、修理方法、予備品、故障解析、変更管理を製品ライフサイクルとして整理します",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "IPX8・IP6Xはすべての製品で保証されますか？",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "掲載値は設計・対応経験であり、すべての製品へ一律に適用されるものではありません",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "保証期間と修理条件は製品仕様・契約により異なるため、対象製品の情報と合わせて確認します",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社イー・エッチ・ティーが公開している、産業用パネルPC、USB同期充電装置、電源管理製品の開発・納入実績です",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "販売終了製品 RT4Aの仕様を見る",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "既製品の流用範囲、カスタム内容、評価項目、将来の量産数量によって開発方法、期間、費用が変わります",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "特徴、仕様、製品・開発例",
+    "url": "https://eht.co.jp/board/panel-pc/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階の検証機、少量導入、既存製品のカスタマイズから量産まで、予定台数と供給期間に合わせて対応範囲を検討します",
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット、既存製品のカスタマイズに対応しています",
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "1台から、小ロットから、長期供給までワンストップで",
+    "url": "https://eht.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "要件整理から設計、試作、評価、量産、長期供給まで一貫対応",
+    "url": "https://eht.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台〜小ロット量産",
+    "url": "https://eht.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "官庁向けタッチパネルコンピュータの設計・試作を受注しました",
+    "url": "https://eht.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階の検証機、少量導入、既存製品のカスタマイズから量産まで、予定台数と供給期間に合わせて対応範囲を検討します",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作台数、量産予定、希望納期、供給期間",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロットの相談にも対応していますか？",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット、既存製品のカスタマイズに対応しています",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "設計、試作、評価、量産、納入後の故障解析を分断せず、評価結果を次の設計判断へつなげます",
+    "url": "https://eht.co.jp/reliability/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用コンピュータ・組み込み機器を、国内設計、小ロット、耐環境品質、長期供給で支援します",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "少量でも、最適なカスタマイズをご提供",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "「少量でも最適なカスタマイズをご提供」の発想でお客様の期待にお応えし続けて参りました",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台・小ロットから量産移行までの国内製造",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容、小ロット、カスタム開発、相談方法、取引先情報に関する項目です",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台や小ロットから相談できますか？",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "用途と要求条件を確認し、試作1台や少量生産から検討できます",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "設立後に公開した承認実績と試作・製品開発の記録です",
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用組み込みボードのカスタム開発 | 小ロット・長期供給 | EHT",
+    "url": "https://eht.co.jp/board/emb/",
+    "pass": 1
+   },
+   {
+    "quote": "ファンレス設計、BIOS調整、試作・小ロット、量産、長期供給まで条件を整理します",
+    "url": "https://eht.co.jp/board/emb/",
+    "pass": 1
+   },
+   {
+    "quote": "試作数、初回ロット、継続生産、部品変更への対応、必要な供給期間を整理します",
+    "url": "https://eht.co.jp/board/emb/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台や小ロットから対応できますか？",
+    "url": "https://eht.co.jp/board/emb/",
+    "pass": 1
+   },
+   {
+    "quote": "案件内容と部品調達条件を確認し、試作1台や少数台からの進め方を検討します",
+    "url": "https://eht.co.jp/board/emb/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作、量産、長期供給まで国内一貫体制で支援します",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "要件整理、回路・筐体設計、試作、評価、量産、長期供給まで国内一貫体制で対応します",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "用途、要求仕様、試作、評価、量産、導入・保守",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "必要台数、試作時期、量産時期",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の違い、小ロット、長期供給、仕様整理に関する項目です",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台や小ロットから相談できますか？",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "用途と要求条件を確認し、試作1台や少量生産から検討できます",
+    "url": "https://eht.co.jp/product-review/",
+    "pass": 1
+   },
+   {
+    "quote": "イー・エッチ・ティーでは、パネルPC、タッチモニター、Box PC、組み込みボードから形状を選び、試作・評価から量産、長期供給・保守までを見据えて構成します",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "必要台数と供給期間、構成変更の可否、保守方法を確認し、試作から量産、変更時の再評価までつながる構成を検討します",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作、量産、長期供給まで国内一貫体制で支援します",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "必要台数と供給期間を踏まえ、試作・評価から量産、保守までを見据えて構成します",
+    "url": "https://eht.co.jp/category/board/",
+    "pass": 1
+   },
+   {
+    "quote": "用途と使用環境の整理から、回路・基板・筐体・I/Oの設計、試作、評価、国内製造、長期供給・保守までの対応例をご紹介します",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "官公庁向けマルチタッチパネルコンピュータの設計・試作",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "2024年12月に、Windows 10 IoT Enterprise 2021 LTSCを搭載する7インチおよび15.6インチの官公庁向けマルチタッチパネルコンピュータについて、設計・試作を受注しました",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "設計、試作、評価から量産・保守までの国内対応",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "試作機での動作確認、温度・振動・防水防塵など、要求に応じた評価を行います",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台から小ロット量産まで、国内一貫体制で柔軟に対応します",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、納品、量産、保守の段階と、ご希望の台数・時期との差を確認します",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台や少量生産から依頼できますか？",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台や小ロットから検討できます",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様が決まっていない段階や小ロットでも相談できますか？",
+    "url": "https://eht.co.jp/board/panel-pc/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や1台からの小ロット、量産、長期供給まで条件に合わせて進め方を検討します",
+    "url": "https://eht.co.jp/board/panel-pc/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階の検証機、少量導入、既存製品のカスタマイズから量産まで、予定台数と供給期間に合わせて対応範囲を検討します",
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "pass": 1
+   },
+   {
+    "quote": "試作台数、量産予定、希望納期、供給期間",
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロットの相談にも対応していますか？",
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット、既存製品のカスタマイズに対応しています",
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "pass": 1
+   },
+   {
+    "quote": "回路・基板・筐体の要件整理から設計、試作、評価、小ロット量産、長期供給まで、製品化に必要な工程を支援します",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "要件整理から回路・基板・筐体、試作・量産まで、必要な工程と責任範囲を案件ごとに整理します",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "装置全体の条件を先に共有し、試作評価から量産・保守までつながる構成を検討します",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "試作機で機能と設置性を確認し、必要な評価、部品調達、検査方法、小ロット量産、変更管理へつなげます",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "試作台数、初回・年間数量、量産時期、構成固定、保守期間",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台・小ロットへの対応",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台や小ロットから相談できますか",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "案件の内容と部品調達条件を確認したうえで、試作1台や少数台からの進め方を検討します",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "部分的な設計、既存設計の変更、試作・評価、製造移管を含め、必要な工程と責任範囲を整理します",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "試作機で機能、接続、温度、電源、ノイズなど必要な項目を確認し、課題を量産前に整理します",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "製造データ、検査方法、合否基準、部品調達を確認し、小ロット量産と出荷へ移行します",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   },
+   {
+    "quote": "試作構成、評価項目、試験条件、合否基準、結果、課題と対策",
+    "url": "https://eht.co.jp/contract/hardware/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/",
+    "pass": 1
+   },
+   {
+    "quote": "個別の用途や要求仕様に近い実績については、お問い合わせ時にご相談ください",
+    "url": "https://eht.co.jp/accomplishment/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=USB%E5%90%8C%E6%9C%9F%E3%83%BB%E6%80%A5%E9%80%9F%E5%85%85%E9%9B%BB%E8%A3%85%E7%BD%AE%E3%80%8EUSC10%E3%80%8F",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=%E3%82%BF%E3%83%83%E3%83%81%E3%83%91%E3%83%8D%E3%83%AB%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=%E3%82%BF%E3%83%83%E3%83%81%E3%83%91%E3%83%8D%E3%83%AB%E3%83%A2%E3%83%8B%E3%82%BF",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E5%9E%8B%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF(Box%20PC)",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=GIGA%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB%E6%A7%8B%E6%83%B3%E5%AF%BE%E5%BF%9C%EF%BC%81%E8%BC%AA%E7%95%AA%E3%82%BF%E3%83%83%E3%83%97%E3%80%8ERT4A%E3%80%8F",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 産業用コンピュータの開発相談 | イー・エッチ・ティー",
+    "url": "https://eht.co.jp/customer-service/?product=45W%C3%9710%E3%83%9D%E3%83%BC%E3%83%88%2010%E5%8F%B0%E3%81%AE%E6%A9%9F%E5%99%A8%E3%82%92%E7%BA%8F%E3%82%81%E3%81%A6%E5%85%85%E9%9B%BB%20USB%20PD%E5%AF%BE%E5%BF%9C%20Type-C%E5%85%85%E9%9B%BB%E5%99%A8",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "相対湿度だけでなく、温度変化、露点、結露の有無、水滴の経路、換気、筐体材質、コーティング、清掃方法を確認します",
+    "url": "https://eht.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "高湿度環境では、湿度だけでなく温度、結露、防水・防塵、設置位置、換気、筐体材質を含めて個別に評価します",
+    "url": "https://eht.co.jp/board/monitor/",
+    "pass": 1
+   },
+   {
+    "quote": "手袋の材質・厚さ、水滴、汚れ、ペン操作、同時タッチ数を確認し、実機または評価用構成で操作性を検証します",
+    "url": "https://eht.co.jp/board/monitor/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "産業用・組み込みコンピュータのカスタム開発 | EHT（イー・エッチ・... — EHT（株式会社イー・エッチ・ティー）は、産業用パネルPC、組み込みコンピュータ、組み込みボードを国内で開発・製造。 耐環境設計と小ロット1台からのカスタム開発に対応します。",
+    "url": "https://eht.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "イー・エッチ・ティーの製品・サービス一覧｜イプロスものづくり — Aug 14, 2008 · イー・エッチ・ティー の製品・サービス一覧です。 高品質 最適なカスタマイズを 1台から 組み込みボード、パネルコンピュータ、ボックスコンピュータ等、設計から量産まで国内生産。",
+    "url": "https://mono.ipros.com/company/detail/2068506/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 産業用コンピュータ・組み込み機器のEHT — 株式会社イー・エッチ・ティーは、産業用パネルPC、Box PC、組み込みボード、USB同期充電装置を国内で開発・製造。 会社情報、事業内容、小ロット、品質評価、長期供給の対応範囲を紹介します。",
+    "url": "https://eht.co.jp/会社概要-2/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イー・エッチ・ティーの会社概要・製品情報 | Metoree株式会社イーアンドティー会社情報 | 株式会社エイチ・エー・ティー株式会社イーエッチシー| 液晶・ディスプレイ ガラス加工 各種装置 — 株式会社イー・エッチ・ティーは2008年に設立された埼玉県久喜市桜田5-23-4に本社が所在する会社です。 ACケーブル、タッチパネルディスプレイ、ファンレスPC、USBアダプタ、ボードコンピュータ、タッチパネルPC等を取り扱っています。 地図アプリで表示する 〒550-0013 大阪市西区新町1丁目8番1号 行成ビル8F Tel：06-6534-1137 大阪メトロ 四つ橋線「四ツ橋駅」より徒歩5分 御堂筋線「心斎橋駅」より徒歩10分 ※所要時間は目安です 会社概要 COMPANY ... アクセス ACCESS 本社・国立事業所 〒186-0012 東京都国立市泉1-6-10 TEL",
+    "url": "https://metoree.com/companies/8636/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Eht Nakao Akira - Facebook Eht Nakao Akira Kuki-shi, Saitama · 株式会社イー・エッチ・ティー · 千葉工業大学 Lives in Kuki, Saitama",
+    "url": "https://www.facebook.com/akira.nakao.9887/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eht.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/reliability/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/board/emb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/education/usc10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/product-review/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/category/board/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/category/education/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/quality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/accomplishment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/board/panel-pc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%83%9C%E3%83%BC%E3%83%89",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/contract/hardware/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=USB%E5%90%8C%E6%9C%9F%E3%83%BB%E6%80%A5%E9%80%9F%E5%85%85%E9%9B%BB%E8%A3%85%E7%BD%AE%E3%80%8EUSC10%E3%80%8F",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/board/monitor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/board/box-pc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/education/rt4a/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/contract/software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/category/contract/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/education/usb-pd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=%E3%82%BF%E3%83%83%E3%83%81%E3%83%91%E3%83%8D%E3%83%AB%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=%E3%82%BF%E3%83%83%E3%83%81%E3%83%91%E3%83%8D%E3%83%AB%E3%83%A2%E3%83%8B%E3%82%BF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E5%9E%8B%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF(Box%20PC)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=GIGA%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB%E6%A7%8B%E6%83%B3%E5%AF%BE%E5%BF%9C%EF%BC%81%E8%BC%AA%E7%95%AA%E3%82%BF%E3%83%83%E3%83%97%E3%80%8ERT4A%E3%80%8F",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/customer-service/?product=45W%C3%9710%E3%83%9D%E3%83%BC%E3%83%88%2010%E5%8F%B0%E3%81%AE%E6%A9%9F%E5%99%A8%E3%82%92%E7%BA%8F%E3%82%81%E3%81%A6%E5%85%85%E9%9B%BB%20USB%20PD%E5%AF%BE%E5%BF%9C%20Type-C%E5%85%85%E9%9B%BB%E5%99%A8",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://eht.co.jp/assets/products/embedded-board-hero-768.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/embedded-board-ceb-d425.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/embedded-board-ceb-n455.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/usc10-hero-768.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/usb-pd-hero-480.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/rt4a-hero-480.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/home/hero-industrial-hardware-960.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/panel-pc-hero-480.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/monitor-hero-480.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/embedded-board-hero-480.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/box-pc-hero-480.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eht.co.jp/assets/products/usc10-hero-480.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://eht.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jehc.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jehc.co.jp/business/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jehc.co.jp/contact/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://estjapan.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/akira.nakao.9887/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "イー・エッチ・ティー 取扱製品 試作 小ロット",
+   "results": [
+    "https://eht.co.jp/",
+    "https://eht.co.jp/small-lot/",
+    "https://www.jehc.co.jp/",
+    "https://mono.ipros.com/company/detail/2068506/category/",
+    "https://www.jehc.co.jp/business/",
+    "https://kuki-vip.jp/shop/eht-appeal/",
+    "https://mono.ipros.com/company/detail/2068506/catalog/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イー・エッチ・ティー 会社概要 事業内容",
+   "results": [
+    "https://eht.co.jp/",
+    "https://eht.co.jp/会社概要-2/",
+    "https://www.jehc.co.jp/business/",
+    "https://metoree.com/companies/8636/",
+    "https://www.h-a-t.co.jp/company/",
+    "https://www.jehc.co.jp/",
+    "https://www.et-holdings.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イー・エッチ・ティー お問い合わせ メール",
+   "results": [
+    "https://www.jehc.co.jp/contact/",
+    "https://eht.co.jp/",
+    "https://estjapan.com/contact/",
+    "https://e-technology.co.jp/contactus",
+    "https://www.tht-corp.com/",
+    "http://www.hecgroup.com/contact/",
+    "https://eht.co.jp/customer-service/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com イー・エッチ・ティー",
+   "results": [
+    "https://note.com/shootingshadow/n/n856dd5f85fb6",
+    "https://note.com/amemiya_irori/n/n4dd37604a23c",
+    "https://note.com/anotherworld3/n/n81c72e6c3817",
+    "https://note.com/ed_nt/n/n75b6b8fa5086",
+    "https://note.com/audit_ai/n/n10c91e337450",
+    "https://tales.note.com/minomino8201/w7fsvkq0gvzxg/episodes/eo10yy6gx3459",
+    "https://note.com/clauder/n/n176031ecaa66"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com イー・エッチ・ティー",
+   "results": [
+    "https://x.com/aet_inc",
+    "https://x.com/mikan614net85c/status/2127598567628095998",
+    "https://x.com/F2852925369998/status/2126669040290852983",
+    "https://x.com/The_E_Note/status/2116848223918915919",
+    "https://x.com/hashtag/ETH",
+    "https://x.com/teroyaeason",
+    "https://x.com/ChayoTeaCat/status/2106115920141930975"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com イー・エッチ・ティー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com イー・エッチ・ティー",
+   "results": [
+    "https://www.facebook.com/akira.nakao.9887/",
+    "https://www.facebook.com/etitsolution/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/eta.eco.bus/",
+    "https://www.facebook.com/p/株式会社イーティーワイ-100091994574594/",
+    "https://www.facebook.com/100067772652037/",
+    "https://www.facebook.com/p/株式会社エッチティーエスジャパン-100070805694350/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イー・エッチ・ティー note 社長",
+   "results": [
+    "https://eht.co.jp/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.tht-corp.com/company.html",
+    "https://jp.linkedin.com/in/eiji-tanabe-6a585147",
+    "https://www.et-holdings.co.jp/",
+    "https://www.ait-jp.com/company/message/",
+    "https://www.tstech.co.jp/company/management/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イー・エッチ・ティー X 投稿",
+   "results": [
+    "https://eht.co.jp/",
+    "https://x.com/mikan614net85c/status/2127012930550190239",
+    "https://www.iah-osaka.com/",
+    "https://metoree.com/companies/8636/",
+    "https://search.yahoo.co.jp/realtime/search/#えっち/",
+    "https://eht.co.jp/news/",
+    "https://youravhost.net/tag/投稿",
+    "https://search.yahoo.co.jp/realtime/search/エッチ/",
+    "https://x.com/jituechi/status/2126142005512474871",
+    "https://www.fnn.jp/articles/-/890270"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）"
+ }
+}

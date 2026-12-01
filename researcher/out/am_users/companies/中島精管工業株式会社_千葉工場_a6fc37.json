@@ -1,0 +1,239 @@
+{
+ "name": "中島精管工業株式会社 千葉工場",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T08:56:52.703360+00:00",
+ "official_url": "http://www.nakajima-seikan.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "千葉市稲毛区長沼町143番地",
+    "url": "http://www.nakajima-seikan.com/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "45名",
+    "url": "http://www.nakajima-seikan.com/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "代替生産拠点",
+    "value": "大連中島精管有限公司 関西空港または福岡空港経由にて供給",
+    "url": "http://www.nakajima-seikan.com/work.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "レアメタル系の特殊金属は、千葉県の千葉工場 ＳＵＳ系 銅系の量産製品は中国大連市の大連中島精管有限公司にて、生産いたします",
+    "url": "http://www.nakajima-seikan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品には、コイル材（約20m） 直線材（1200mm） ご指定サイズ切断品があります",
+    "url": "http://www.nakajima-seikan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "関連会社である弥生金属製品有限公司工場内への移転",
+    "url": "http://www.nakajima-seikan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "冷間引抜加工により、ＳＵＳ管内部に銅線を圧着させた製品",
+    "url": "http://www.nakajima-seikan.com/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "供給対策：主要生産製品在庫 主要材料20日間分",
+    "url": "http://www.nakajima-seikan.com/work.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "シームレス管は、板材より管に加工しますので、小ロット対応も可能です",
+    "url": "http://www.nakajima-seikan.com/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体関連の売上は、横ばい インフラ関連 生活機器関連が大幅に減少の中、医療関連 電池関係の増加が寄与しています",
+    "url": "http://www.nakajima-seikan.com/work.html",
+    "pass": 1
+   },
+   {
+    "quote": "大連中島精管有限公司 大連開発区に移転 医療機器電源組立開始",
+    "url": "http://www.nakajima-seikan.com/work.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.nakajima-seikan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakajima-seikan.com/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakajima-seikan.com/work.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://baseconnect.in/branch_offices/5d3c6d2b-210d-49bf-9652-0f1de9df7355",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nakajima-industrial.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中島精管工業 千葉工場 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中島精管工業 千葉工場 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中島精管工業 千葉工場 お問い合わせ メール",
+   "results": [
+    "http://www.nakajima-seikan.com/",
+    "https://baseconnect.in/branch_offices/5d3c6d2b-210d-49bf-9652-0f1de9df7355",
+    "https://nakajima-industrial.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/5585/inquiry/",
+    "https://ja.nc-net.or.jp/company/5585/inquiry/input/",
+    "https://www7b.biglobe.ne.jp/~nakajima-seikan/access.html",
+    "http://www.nakajima-seikan.com/CONTACT.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 中島精管工業 千葉工場",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/maruyamaofficial/n/nf5d073166667",
+    "https://note.com/clipcorporation/n/n9f6bd572975a",
+    "https://note.com/natty_toucan386/n/n015e76bf82c3",
+    "https://note.com/just_ixora8135/n/n2ad8dfcb5818",
+    "https://note.com/keisuke_nakajima/n/n5aaddab9adae",
+    "https://note.com/jog_jp/n/nb97bc352933a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 中島精管工業 千葉工場",
+   "results": [
+    "https://x.com/nakajima_ind",
+    "https://x.com/teshimacorp",
+    "https://x.com/uchiusa/status/2087148149362376984",
+    "https://x.com/f_nakajimado/status/2103455540542136573",
+    "https://x.com/f_nakajimado/status/2102610282619273261",
+    "https://x.com/IGAGURI_Chiba/status/1714601061259137369",
+    "https://x.com/netflix/status/2125982919294398833"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中島精管工業 千葉工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 中島精管工業 千葉工場",
+   "results": [
+    "https://www.facebook.com/nakajimaseikan/",
+    "https://www.facebook.com/nakajima.industrial/",
+    "https://www.facebook.com/people/精管工業有限会社/61560227690340/",
+    "https://www.facebook.com/精管工業有限会社-100335379158577/",
+    "https://www.facebook.com/nakajima.industrial/posts/千葉営業所を移転いたしました平成26年に開設いたしました千葉営業所ですがよりお客様へのスピーディーなサービス向上のため千葉県鎌ケ谷市から千葉県千葉市に移転いたし/964279893640521/",
+    "https://www.facebook.com/nakajimaseikan/posts/113748921454706/",
+    "https://www.facebook.com/nakajimaseikan/posts/黄銅管真鍮-細管の生産c2700系材料の細管を生産しています/749238841239041/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中島精管工業 千葉工場 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/6040001005600",
+    "https://www.atengineer.com/pr/nakajima-seikan/company",
+    "http://www.nakajima-seikan.com/",
+    "https://catr.jp/companies/6027c/249598",
+    "http://www.nakajima-seikan.com/work.html",
+    "https://ja.nc-net.or.jp/company/5585/history/",
+    "https://nakajima-industrial.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中島精管工業 千葉工場 X 投稿",
+   "results": [
+    "http://www.nakajima-seikan.com/",
+    "https://baseconnect.in/branch_offices/5d3c6d2b-210d-49bf-9652-0f1de9df7355",
+    "https://www.atengineer.com/pr/nakajima-seikan/company",
+    "http://www.nakajima-seikan.com/work.html",
+    "https://ja.nc-net.or.jp/company/5585/history/",
+    "https://nakajima-industrial.co.jp/",
+    "https://x.com/yebisen0720/status/2127291079582249065"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部2頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部2頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部2頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部2頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部2頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部2頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部2頁・検索9回）"
+ }
+}

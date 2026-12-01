@@ -1,0 +1,1363 @@
+{
+ "name": "TEAD株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T08:38:56.856577+00:00",
+ "official_url": "https://www.tead.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "桑原 賢史朗",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業開始年月",
+    "value": "2010年3月",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "UAV(無人航空機)の企画・製造・販売ならびに保守、教習サービス UAV(無人航空機)を用いた業務請負サービス",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "桑原電装株式会社",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒370-0046　群馬県高崎市江木町1637-1",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "モーター、プロペラ、ESCなどのマルチコプター関連部品をはじめ、ロボット用途の製品も取り扱っております",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品をご検討の際は、お問い合わせフォームよりご連絡をお願いいたします",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "春節に伴うお知らせ【T-MOTOR製品およびCubeMars製品】",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "より高度な働きを実現する製品開発と、それらをサポートするサービスを進化させ続けることで、社会や産業の発展に常に関わりつづけます",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "「お客様の期待を超える」製品を生み出すため、新機構の開発・品質の向上に取り組んでいます",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報│TEAD CO.,LTD",
+    "url": "https://www.tead.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "モーター、プロペラ、ESCなどのマルチコプター関連部品をはじめ、ロボット用途の製品も取り扱っております",
+    "url": "https://www.tead.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品をご検討の際は、お問い合わせフォームよりご連絡をお願いいたします",
+    "url": "https://www.tead.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "培ってきたノウハウと実行力を活かし、質の高い製品・サービスの継続的な提供を実現するための新しい力を求めています",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "T-MOTOR製品・CubeMars製品情報│TEAD CO.,LTD",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "正規代理店としての信頼性、製品の",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "ただ製品を販売するだけでなく、エンジニア目線での製品選定・カスタマイズ提案から導入後のフォローまで、一貫した技術サポートを提供しています",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "また海外メーカー製品は、仕様の読み取りや技術的なやり取り、トラブル時の対応に不安を感じるケースも少なくありません",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに1,600社以上の企業にカスタムモーターサービスを提供し、製品は世界中で販売されています",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "MNシリーズの中でも特に高効率なモデルをAntigravity MNシリーズとしてラインナップしています",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "FPVドローン向けにプロペラ、FC、モーター、ESCをセットにしたオールインワン製品",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロドローンからレーシングドローンまで、幅広いラインナップを取り揃えております",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "モーター、ESC、プロペラをセットにしたオールインワン製品",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "最適な製品がセットになっているため、製品選定の手間が省けます",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "機体要件は固まっているが、適切な製品選定に迷っている",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "製品購入にあたり、支払い条件に制約がある",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "(機体要件に基づいた製品提案・組み合わせ検討)",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "リモートID (ソリューション) 製品情報│TEAD CO.,LTD",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "お持ちのリモートIDや周囲のリモートID発信情報を、所持デバイスで確認できない場合、本製品を中継機としてご利用頂けます",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品には、以下ライセンス情報が適用されるソフトウェアを含むオープンソースソフトウェアのプログラムが含まれています",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "AC101製品情報│TEAD CO.,LTD",
+    "url": "https://www.tead.co.jp/product/ac101/",
+    "pass": 1
+   },
+   {
+    "quote": "TB02製品情報│TEAD CO.,LTD",
+    "url": "https://www.tead.co.jp/product/r150/",
+    "pass": 1
+   },
+   {
+    "quote": "TA408-F製品情報│TEAD CO.,LTD",
+    "url": "https://www.tead.co.jp/product/ta408-f/",
+    "pass": 1
+   },
+   {
+    "quote": "春節に伴うお知らせ【T-MOTOR製品およびCubeMars製品】 | TEAD",
+    "url": "https://www.tead.co.jp/%E6%98%A5%E7%AF%80%E3%81%AB%E4%BC%B4%E3%81%86%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%90t-motor%E8%A3%BD%E5%93%81%E3%81%8A%E3%82%88%E3%81%B3cubemars%E8%A3%BD%E5%93%81%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "春節に伴うお知らせ【T-MOTOR製品およびCubeMars製品】",
+    "url": "https://www.tead.co.jp/%E6%98%A5%E7%AF%80%E3%81%AB%E4%BC%B4%E3%81%86%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%90t-motor%E8%A3%BD%E5%93%81%E3%81%8A%E3%82%88%E3%81%B3cubemars%E8%A3%BD%E5%93%81%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "※製品の設計及び仕様は、予告なしに変更される場合がございます",
+    "url": "https://www.tead.co.jp/img/pdf/download-r150.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(9)",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "より高度な働きを実現する製品開発と、それらをサポートするサービスを進化させ続けることで、社会や産業の発展に常に関わりつづけます",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (9)",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "【総合カタログ】T-MOTOR製品 2023-2024 モーター/プロペラ/ESC 後半",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "【総合カタログ】T-MOTOR製品 2023-2024 モーター/プロペラ/ESC 前半",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "は無人航空機の多岐にわたる可能性に期待を寄せる多くの事業体のために、",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "改正航空法で創設された無人航空機登録制度の施行（2022年6月20日）に合わせて、義務付けられるリモートID信号の発信に対応した、小型・軽量・機能に極めた発信機と受信機です",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "モーター、プロペラ、ESCなどのマルチコプター関連部品をはじめ、ロボット用途の製品も取り扱っております",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "群馬県高崎警察署長よりドローンに関する協力活動に対して表彰されました",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第26回計測自動制御学会システムインテグレーション部門講演会（SI2025）機器展示にてCubeMars製ロボット用モーターを展示",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット用モーターの選び方｜CubeMarsがロボット開発で選ばれる6つの理由",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "無人航空機操縦者技能証明の更新手続きガイド",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "TEADは、「人とドローンの新しい未来へ」をスローガンに 、ドローンを活用したサービスをはじめ、お客様ニーズに合わせた機体開発・製造・アフターマーケットまでをサポートしております",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "インフラ点検事業／請負・業務支援事業／ソリューション事業／パイロット育成事業（ドローンスクール）／ 機体開発販売事業／保守・整備事業を６本柱として活動を行っており、 ドローン産業の川上から川下まで幅広い領域において、全国レベルでソリューションを提供してまいります",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "全国3,500件を超えるドローンによる点検実績",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "各種インフラ等の調査・点検・検査をドローンを使って行うことが可能です",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "従来は、人間が目視にて行っていた点検作業をドローンで行うことができ、時間・コストの大幅な削減が見込めます",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、日本全国3,500件以上の現場においてドローンによる点検作業を行ってまいりました",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "点検の対象物やご予算を基に、ドローンを用いた点検プランをご提案させていただきます",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "熟練したドローンオペレーターが現場にて、お客様の確認をいただきながら点検を行います",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "農薬散布用ドローンとして開発した専用機を用います",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンは、建築、土木、農業、流通、そして映像業界などの産業分野において活用が期待されています",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "一方、安全に運用できる操作技術、法律（改正航空法など）の知識を有するオペレーターは少なく、人材確保が難しい現状もあります",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "TEAD株式会社では、スポット派遣・中期的なオペレーター派遣、および産業用ドローン機体貸出も含めたご依頼への対応が可能です",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な産業分野において新たな価値を創出すべく、ドローンの利便性と機能性を高次元で融合させ社会やビジネス課題の解決に尽力します",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンの現場実装への対応支援、商用化・実用化フェーズでの運用支援など幅広く対応致します",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "無人航空機の安全に関わる知識と高い操縦技能を持つ人材の養成を目的として、ドローンスクール運営を行っております",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "農業分野におけるドローンの活用促進を目的としております",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "一般社団法人農林水産航空協会から認定を受けた教官による教習により、専門的かつ実務的な知識と技能を身につけることができます",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "実際に農薬散布用ドローンを用い、圃場等への散布ができるようになることを目指します",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンの活用が期待される業務において、お客様が本当に必要とするプロダクトをオーダーメイドで提供いたします",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "自社ラボにおいて、日々ドローン機器の研究・開発を実施しております",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "それらにより、安全・安心なドローン機器の運用を実現しております",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "改正航空法で創設された無人航空機登録制度の施行（2022年6月20日）に合わせて、義務付けられるリモートID信号の発信に対応した、小型・軽量・機能に極めた発信機と受信機です",
+    "url": "https://www.tead.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "モーター、プロペラ、ESCなどのマルチコプター関連部品をはじめ、ロボット用途の製品も取り扱っております",
+    "url": "https://www.tead.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "UAV(無人航空機)の企画・製造・販売ならびに保守、教習サービス",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "UAV(無人航空機)を用いた業務請負サービス",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本産業用無人航空機協会（JUAV）賛助会員",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本ドローンコンソーシアム（JDC）正規会員",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "一般社団法人日本建築ドローン協会 法人会員",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "拡大するドローン市場に私たちと一緒にチャレンジしませんか？",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TEAD株式会社は、産業用無人航空機（大型ドローン）の開発、製作、販売をはじめ点検業務など、ドローンを利活用したトータルソリューションを目的に活動している企業です",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "2016年4月に設立以来、高齢化や人材不足が深刻な社会問題となっている農業分野における農薬散布領域での実証実験にいち早く参画し、農林水産航空協会より認定された農薬散布ドローンの製造販売を行ってまいりました",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンを用いて精度の高い点検業務を行うため、将来の有能なドローンオペレーター（操縦士）を募集します",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンの市場は今後も拡大していく魅力ある急成長業界です",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンのスキルを身につけることができ、インフラ点検を通じて社会貢献を行うことも可能です",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TEADは、ドローン業界において10年以上にわたり、現場で必要とされるモーターの販売代理店として取り組んできました",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "CubeMarsは、T-MOTORが17年間にわたり蓄積した産業用ドローンモーター技術を受け継ぐロボット動力システムに特化したブランドです",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "T-MOTORは2009年の創業以来、品質を最優先にドローン用動力システムの開発を続けてきたブランドです",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "(マイクロドローンから、産業用大型ドローンまであらゆるドローンに対応)",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "大型ドローン向け、データ返送あり",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "効率を重視したドローン用ブラシレスモーター",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "FPVドローン向けにプロペラ、FC、モーター、ESCをセットにしたオールインワン製品",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロドローンからレーシングドローンまで、幅広いラインナップを取り揃えております",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "TEAD社製リモートIDは改正航空法で創設された無人航空機の登録制度の施行（2022年6月20日）に合わせて義務付けられるリモートID信号の発信に対応した外付けタイプの発信機です",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "・軽トラ1台でドローン以外の備品も運搬可能",
+    "url": "https://www.tead.co.jp/product/ac101/",
+    "pass": 1
+   },
+   {
+    "quote": "TEADは、「人とドローンの新しい未来へ」をスローガンに 、ドローンを活用したサービスをはじめ、お客様ニーズに合わせた機体開発・製造・アフターマーケットまでをサポートしております",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "インフラ点検事業／請負・業務支援事業／ソリューション事業／パイロット育成事業（ドローンスクール）／ 機体開発販売事業／保守・整備事業を６本柱として活動を行っており、 ドローン産業の川上から川下まで幅広い領域において、全国レベルでソリューションを提供してまいります",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な産業分野において新たな価値を創出すべく、ドローンの利便性と機能性を高次元で融合させ社会やビジネス課題の解決に尽力します",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "ドローンの現場実装への対応支援、商用化・実用化フェーズでの運用支援など幅広く対応致します",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "各種インフラ等の調査・点検・検査をドローンを使って行うことが可能です",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "無人航空機の安全に関わる知識と高い操縦技能を持つ人材の養成を目的として、ドローンスクール運営を行っております",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "ドローンの活用が期待される業務において、お客様が本当に必要とするプロダクトをオーダーメイドで提供いたします",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "【日本国内販売数第1位】T-MOTOR ドローン・ロボット用部品",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "国産高性能農業ドローン AC101 connect",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "製品をご検討の際は、お問い合わせフォームよりご連絡をお願いいたします",
+    "url": "https://www.tead.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話（027-388-9696）もしくはお問い合わせフォームよりお気軽にご相談ください",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品をご検討の際は、お問い合わせフォームよりご連絡をお願いいたします",
+    "url": "https://www.tead.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話にてお問い合わせをいただくか、下記メールアドレスへご連絡ください",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "メール : recruit@tead.co.jp",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail Stop 573",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "e-mail at softwaresupport@superh.com .",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "Creative Commons may be contacted at https://creativecommons.org/.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "please contact Oracle at berkeleydb-info_us@oracle.com.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "please contact openssl-core@openssl.org.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "* prior written permission. For written permission, please contact",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "contact Texas Instruments Incorporated at www.TI.com.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの案件等ございましたら、お早めのお問い合わせをお願いいたします",
+    "url": "https://www.tead.co.jp/%E6%98%A5%E7%AF%80%E3%81%AB%E4%BC%B4%E3%81%86%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%90t-motor%E8%A3%BD%E5%93%81%E3%81%8A%E3%82%88%E3%81%B3cubemars%E8%A3%BD%E5%93%81%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ│TEAD CO.,LTD",
+    "url": "https://tead.co.jp/contact-school/",
+    "pass": 3
+   },
+   {
+    "quote": "入校お申込み、その他のお問い合わせは",
+    "url": "https://tead.co.jp/contact-school/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ドローンの活用が期待される業務において、お客様が本当に必要とするプロダクトをオーダーメイドで提供いたします",
+    "url": "https://www.tead.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "カスタマイズ対応(少量・短納期で試作可能)",
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンの活用が期待される業務において、お客様が本当に必要とするプロダクトをオーダーメイドで提供いたします",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "easylink_examples Licenses",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "* Neither the name of Texas Instruments Incorporated nor the names of",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "* SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "* OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "Neither the name of Texas Instruments Incorporated nor the names of",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "of the BSD License. This program is distributed in the hope that",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "* Neither the name of the University nor the names of its contributors",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "documentation, and that the name of Lucent or any of its entities",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "This software is the property of Advanced Micro Devices, Inc (AMD) which",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "AMD MAKES NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, WITH REGARD TO THIS",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "SOFTWARE. IN NO EVENT SHALL AMD BE LIABLE FOR INCIDENTAL OR CONSEQUENTIAL",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "DAMAGES IN CONNECTION WITH OR ARISING FROM THE FURNISHING, PERFORMANCE, OR",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "800-29-29-AMD (800-292-9263) in the USA, or 0800-89-1131 in the UK, or",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "copies, and that the name of Hewlett-Packard Company not be",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "3. The name of the author may not be used to endorse or promote products",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "INCIDENTAL OR CONSEQUENTIAL DAMAGES IN CONNECTION WITH OR ARISING FROM",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "3. Neither the name of KTH nor the names of its contributors may be",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "pass": 1
+   },
+   {
+    "quote": "ikon 革新的な気流スプレー Saves amie Bate スマート制御",
+    "url": "https://www.tead.co.jp/img/pdf/download-r150.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "経営：創業者アダム・シンゴルダ（Adam Singolda）CEOのもと、Realizeを軸に広告主直取引を拡大",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 TEAD CO.,LTD — 会社情報 TEAD CO.,LTD tead.co.jp https://www.tead.co.jp > company",
+    "url": "https://www.tead.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "TEAD | 企業 情報 | イプロス — TEAD | 企業 情報 | イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   },
+   {
+    "quote": "採用 情報 TEAD CO.,LTD — 採用 情報 TEAD CO.,LTD tead.co.jp https://www.tead.co.jp > recruit",
+    "url": "https://www.tead.co.jp/recruit/",
+    "pass": 3
+   },
+   {
+    "quote": "TEAD 株式会社の 会社概要 ・製品情報 | Metoree — TEAD 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/4788/",
+    "pass": 3
+   },
+   {
+    "quote": "TEAD ｜NTT e-Drone Technology公式 — TEAD ｜NTT e-Drone Technology公式 株式会社NTT e-Drone Technology https://www.nttedt.co.jp > agency > tead",
+    "url": "https://www.nttedt.co.jp/agency/tead",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ TEAD CO.,LTD — お問い合わせ TEAD CO.,LTD tead.co.jp https://tead.co.jp > contact-school",
+    "url": "https://tead.co.jp/contact-school/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ TEAD CO.,LTD — お問い合わせ TEAD CO.,LTD tead.co.jp https://www.tead.co.jp > contact",
+    "url": "https://www.tead.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "TEAD | 企業情報 | イプロス — TEAD | 企業情報 | イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他",
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Taboola（TBLA）vs Teads（ TEAD ／旧Outbrain） - kabutabi Taboola（TBLA）vs Teads（ TEAD ／旧Outbrain） - kabutabi note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "ティーズ ホールディング（ TEAD ）株価・今後の見通し・予想 ティーズ ホールディング（ TEAD ）株価・今後の見通し・予想 note https://note.com > noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Taboola（TBLA）vs Teads（TEAD／旧Outbrain）— 事業成長力を徹底比較する｜kabutabi",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "Taboola（TBLA）vs Teads（TEAD／旧Outbrain）— 事業成長力を徹底比較する",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "【オープンウェブ広告の宿命のライバル ― 明暗が分かれた\"レコメンド2強\"】",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "株価：Taboola 約5.42ドル（Nasdaq・7/8時点） / Teads 約0.80ドル（Nasdaq・7月時点）",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "※両社とも米ドル建て・Nasdaq上場・12月決算・US GAAP採用（",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "※記事内の「Teads（TEAD）」は、かつての",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "です。Outbrainは2025年2月に競合Teadsを買収し、2025年6月に社名を「Teads Holding」へ変更、ティッカーもOB→TEADに変わりました。したがって本記事は「Taboola vs 旧Outbrain（現Teads）」の比較です。",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "※Teadsの2025年通期はTeads買収（2月完了）後の約11か月分を含むため、前年比は買収の影響で大きく膨らんでいます。",
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "pass": 3
+   },
+   {
+    "quote": "ティーズ ホールディング（TEAD）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   },
+   {
+    "quote": "Token Cat Limited ADR",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   },
+   {
+    "quote": "SaverOne 2014 Ltd. ADR",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   },
+   {
+    "quote": "Full Truck Alliance Co. Ltd. ADR",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft Corporation",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   },
+   {
+    "quote": "Space Exploration Technologies Corp.",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   },
+   {
+    "quote": "PDD Holdings Inc. ADR",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   },
+   {
+    "quote": "Kingsoft Cloud Holdings Limited ADR",
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Teads - LinkedIn Teads - LinkedIn LinkedIn https://www.linkedin.com > teads",
+    "url": "https://www.linkedin.com/company/teads",
+    "pass": 3
+   },
+   {
+    "quote": "TEAD Therapeutic Riding Centre - LinkedIn TEAD Therapeutic Riding Centre - LinkedIn LinkedIn https://ca.linkedin.com > company > t...",
+    "url": "https://ca.linkedin.com/company/tead-therapeutic-riding-centre",
+    "pass": 3
+   },
+   {
+    "quote": "G- TEAD ASCC Enterprise Synchronization Forum - LinkedIn G- TEAD ASCC Enterprise Synchronization Forum - LinkedIn LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/chris-thrill-hill_leaderslead-holdtherope-bridgebuilder-activity-7438262930002886656-x5Tc",
+    "pass": 3
+   },
+   {
+    "quote": "YAP/TAZ- TEAD Inhibitors in Cancer Development - LinkedIn YAP/TAZ- TEAD Inhibitors in Cancer Development - LinkedIn LinkedIn https://www.linkedin.com > posts > w...",
+    "url": "https://www.linkedin.com/posts/wanjin-hong-069a9aaa_illuminating-clinical-tead-inhibitors-through-activity-7453712946171494401-pc4u",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TEAD Therapeutic Riding Centre | Hamilton ON - Facebook TEAD Therapeutic Riding Centre | Hamilton ON - Facebook Facebook https://www.facebook.com > ... > Sports & recreation",
+    "url": "https://www.facebook.com/TEADStables/",
+    "pass": 3
+   },
+   {
+    "quote": "Tead Therapeutic Riding Centre welcomes new executive ... Tead Therapeutic Riding Centre welcomes new executive ... Facebook https://www.facebook.com > TEADStables > posts > dear-...",
+    "url": "https://www.facebook.com/TEADStables/posts/dear-tead-community-i-hope-you-will-join-us-in-welcoming-our-new-executive-direc/700382988754827/",
+    "pass": 3
+   },
+   {
+    "quote": "Picnic and barn dance at TEAD Therapeutic Riding Centre 2026 Picnic and barn dance at TEAD Therapeutic Riding Centre 2026 Facebook https://www.facebook.com > TEADStables > posts > kick-...",
+    "url": "https://www.facebook.com/TEADStables/posts/kick-up-your-boots-at-teads-pop-up-barn-dance-funraiser-with-the-urbancowboyld-s/1741632914629824/",
+    "pass": 3
+   },
+   {
+    "quote": "TEAD Therapeutic Riding Centre - Facebook TEAD Therapeutic Riding Centre - Facebook Facebook https://www.facebook.com > TEADStables > posts > tead-...",
+    "url": "https://www.facebook.com/TEADStables/posts/tead-was-thrilled-to-welcome-deputy-chief-haalstra-and-executive-officer-debbie-/1703436961782753/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tead.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/remote-id/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/ac101/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/r150/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/ta408-f/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tead.co.jp/%E6%98%A5%E7%AF%80%E3%81%AB%E4%BC%B4%E3%81%86%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%90t-motor%E8%A3%BD%E5%93%81%E3%81%8A%E3%82%88%E3%81%B3cubemars%E8%A3%BD%E5%93%81%E3%80%91/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tead.co.jp/img/pdf/download-ac101.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tead.co.jp/img/pdf/download-r150.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tead.co.jp/img/pdf/download-ta408-f.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tead.co.jp/img/pic/t-motor-cubemars.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/fv_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/strength_img_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/strength_img_01_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/zu01.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/logo_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/logo_01_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/slide_01_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/slide_01_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/slide_01_03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/slide_01_04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tead.co.jp/product/t-motor/img/slide_01_05.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/102225/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagaokaseiki.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formlabs.com/jp/blog/validation-testing-product-development-poc-evt-dvt-pvt-mp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2081170/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tead.co.jp/contact-school/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tisi.jp/inq/cti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/teads",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/tead-therapeutic-riding-centre",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/chris-thrill-hill_leaderslead-holdtherope-bridgebuilder-activity-7438262930002886656-x5Tc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/wanjin-hong-069a9aaa_illuminating-clinical-tead-inhibitors-through-activity-7453712946171494401-pc4u",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TEADStables/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TEADStables/posts/dear-tead-community-i-hope-you-will-join-us-in-welcoming-our-new-executive-direc/700382988754827/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TEADStables/posts/kick-up-your-boots-at-teads-pop-up-barn-dance-funraiser-with-the-urbancowboyld-s/1741632914629824/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TEADStables/posts/tead-was-thrilled-to-welcome-deputy-chief-haalstra-and-executive-officer-debbie-/1703436961782753/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TEAD 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/102225/",
+    "https://www.nagaokaseiki.jp/",
+    "https://formlabs.com/jp/blog/validation-testing-product-development-poc-evt-dvt-pvt-mp/",
+    "https://sakamoto-tea.com/oem/",
+    "https://www.koowa-tec.co.jp/",
+    "https://www.peicolor.co.jp/about",
+    "https://www.marubeni-idigio.com/product/3dprinter/desktopmetal/",
+    "https://www.kinzokuyouzai.co.jp/reason/",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://kanto-seisakusyo.jp/service/prototypes.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TEAD 会社概要 事業内容",
+   "results": [
+    "https://www.tead.co.jp/company/",
+    "https://www.ipros.com/company/detail/2081170/",
+    "https://www.tead.co.jp/recruit/",
+    "https://metoree.com/companies/4788/",
+    "https://www.nttedt.co.jp/agency/tead",
+    "https://initial.inc/companies/A-28079",
+    "https://www.gunma-monodukurifaire.jp/pdf/b-07.pdf",
+    "https://doda.jp/DodaFront/View/Company/j_id__10167137482/",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1692",
+    "https://www.tead.co.jp/service/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TEAD お問い合わせ メール",
+   "results": [
+    "https://tead.co.jp/contact-school/",
+    "https://www.tead.co.jp/contact/",
+    "https://www.tis.jp/inq/cti/",
+    "https://www.ipros.com/company/detail/2081170/",
+    "https://ssl2.attend.jp/e13643/contact/",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1692",
+    "https://www.nttedt.co.jp/agency/tead",
+    "https://tech-drone.co.jp/thanks/",
+    "https://contact.earth.jp/form/pub/earth/collaboration",
+    "https://www.toeilight.co.jp/support/contact/form/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com TEAD",
+   "results": [
+    "https://note.com/kabutabi2000/n/neafc88a0e44d",
+    "https://note.com/tag/vm/investment_money/us_company-TEAD",
+    "https://note.com/kabutabi2000/m/mff7da0c0fe1c/archive/2026-07",
+    "https://note.com/province/n/n01ef95f38815",
+    "https://note.com/kandoinspirefact/n/nfe21128a9897",
+    "https://note.com/carolanacademy/n/n491e55dc5308",
+    "https://note.com/korokorori/n/n3ccc28e3c65d",
+    "https://note.com/method_keiei/n/n277472da2d4c",
+    "https://note.com/lepintl/n/na2e312619e42?hl=en",
+    "https://note.com/zep4/n/n5daaed717a1e?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com TEAD",
+   "results": [
+    "https://x.com/OncLive/status/2125673141502464174",
+    "https://x.com/CentralParkWMD/status/2123448252372516928",
+    "https://x.com/HaoYin20/status/2021929869458706699",
+    "https://x.com/UTMDAnderson/status/2123544059675345266",
+    "https://x.com/araujohistorian/status/2124051197548273781",
+    "https://x.com/PCHighFootball",
+    "https://x.com/TEAD_official",
+    "https://x.com/biogerontology/status/2104682663244447852",
+    "https://x.com/dadaxjm/status/2125793240943329389",
+    "https://x.com/JapanSarcoma/status/2060147908264235056"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com TEAD",
+   "results": [
+    "https://www.linkedin.com/company/teads",
+    "https://ca.linkedin.com/company/tead-therapeutic-riding-centre",
+    "https://www.linkedin.com/posts/chris-thrill-hill_leaderslead-holdtherope-bridgebuilder-activity-7438262930002886656-x5Tc",
+    "https://www.linkedin.com/posts/wanjin-hong-069a9aaa_illuminating-clinical-tead-inhibitors-through-activity-7453712946171494401-pc4u",
+    "https://www.linkedin.com/posts/chris-thrill-hill_gtead-armyacquisition-defenseinnovation-activity-7500941587263295488-UE2K",
+    "https://www.linkedin.com/posts/amphista-therapeutics_targetedproteindegradation-biotechnology-activity-7376210039566393344-qTeu",
+    "https://my.linkedin.com/company/teads",
+    "https://www.linkedin.com/in/edgarosantana",
+    "https://www.linkedin.com/posts/benderitter_drugdiscoverychemistry-drugdiscovery-medicinalchemistry-activity-7519295316416729088-PBei",
+    "https://in.linkedin.com/company/teads"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com TEAD",
+   "results": [
+    "https://www.facebook.com/TEADStables/",
+    "https://www.facebook.com/TEADStables/posts/dear-tead-community-i-hope-you-will-join-us-in-welcoming-our-new-executive-direc/700382988754827/",
+    "https://www.facebook.com/TEADStables/posts/kick-up-your-boots-at-teads-pop-up-barn-dance-funraiser-with-the-urbancowboyld-s/1741632914629824/",
+    "https://www.facebook.com/TEADStables/posts/tead-was-thrilled-to-welcome-deputy-chief-haalstra-and-executive-officer-debbie-/1703436961782753/",
+    "https://www.facebook.com/TeadsGlobal/",
+    "https://www.facebook.com/tead.co.jp/",
+    "https://www.facebook.com/WestJordanCityHall/posts/prepare-for-booms-the-tooele-army-depot-tead-will-be-conducting-detonations-toda/1548000174035319/",
+    "https://www.facebook.com/StevenAitchisonAuthor/videos/5-dark-witchy-books-to-tead-with-the-light-on-bookstagram-booktok-bookrecs/29985253187828297/",
+    "https://www.facebook.com/StevenAitchisonAuthor/posts/5-dark-witchy-books-to-tead-with-the-light-on-bookstagram-booktok-bookrecs/1808360271298122/",
+    "https://www.facebook.com/TEADStables/posts/we-hope-everyone-is-enjoying-their-civic-holiday-still-looking-for-a-last-minute/1651916753601441/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TEAD note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/ai_shacho",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "TEAD X 投稿",
+   "results": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11425103/",
+    "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2025.1692512/full",
+    "https://help.x.com/en/safety-and-security/public-and-protected-posts",
+    "https://www.biorxiv.org/content/10.1101/2025.02.26.639326v1.full-text",
+    "https://www.mdpi.com/1422-0067/17/1/138",
+    "https://www.genecards.org/card/TEAD1",
+    "https://www.youtube.com/watch?v=k_YuS_PCOsI",
+    "https://blog.cellsignal.jp/small-molecule-yap-taz-tead-signaling",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC313800/",
+    "https://x.com/TEAD3594IIDX28"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像15件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像15件／外部16頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式12頁／PDF・画像15件／外部16頁・検索9回）"
+ }
+}

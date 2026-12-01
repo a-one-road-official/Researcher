@@ -8,34 +8,8 @@
  ],
  "context": "探し先・書き手",
  "kind": "market",
- "researched_at": "2026-11-09T21:27:00.359853+00:00",
+ "researched_at": "2026-12-01T08:36:36.027557+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "e-Stat 使い方 7 つの実務テクニック (検索・DB 表示・API・絞り込み) | 統計で見る都道府県",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Excel での使い方 (Power Query)",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これらすべてに対処する手順を以下で示します",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ": 「○○年から計算方法を変更」のような注記",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "e-Stat 使い方 7 つの実務テクニック (検索・DB 表示・API・絞り込み) | 統計で見る都道府県",
@@ -128,9 +102,27 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "突き合わせ・推定": [
+  "手順・やり方": [
    {
-    "quote": "例えば「人口推計 (都道府県別 5 歳階級)」を開くと、関連として",
+    "quote": "e-Stat 使い方 7 つの実務テクニック (検索・DB 表示・API・絞り込み) | 統計で見る都道府県",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Excel での使い方 (Power Query)",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これらすべてに対処する手順を以下で示します",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ": 「○○年から計算方法を変更」のような注記",
     "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -145,6 +137,14 @@
    },
    {
     "quote": "(無料、データ加工実例)",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "例えば「人口推計 (都道府県別 5 歳階級)」を開くと、関連として",
     "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -170,22 +170,27 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/huge_kamaitachi/n/n1c4cd253c3a0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/bearcapital/n/n4f3d135558b3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/stat-search/database",
+    "url": "https://note.com/note_morutaro/n/nb47cb475e43f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "url": "https://note.com/stats47/m/m1b836e4c8dce/hashtag/%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tenpura_3/n/n23489945ee11",
+    "url": "https://note.com/stats47/m/m1b836e4c8dce/archive",
     "status": "ok",
     "method": "http"
    },
@@ -195,17 +200,32 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/tag/e-Stat",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/usageguide",
+    "url": "https://note.com/quirky_frog4014/n/n31f7e7df9842",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tenpura_3/n/n811badf13c30",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/database",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kansai-u.libguides.com/c.php?g=891898&p=6429763",
     "status": "ok",
     "method": "http"
    },
@@ -215,27 +235,17 @@
     "method": "pdf"
    },
    {
-    "url": "https://kansai-u.libguides.com/c.php?g=891898&p=6429763",
+    "url": "https://digital-supporter.net/mirai-ai/soumu-ax/koteki-toukei.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000825604.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://blog.kurashiq.com/estat-first-search-guide/",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.research-skills.com/articles/estat-howto/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://frogwell.co.jp/blogs/estat/",
+    "url": "https://www.e-stat.go.jp/usageguide",
     "status": "ok",
     "method": "http"
    },
@@ -245,29 +255,29 @@
     "method": "pdf"
    },
    {
-    "url": "https://manuelgarcia.info/guides/research/guide/ai-generate-statistical-code-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9150877/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://nces.ed.gov/fcsm/pdf/Metadata_projects_plain_US_federal_statistics.pdf",
+    "url": "https://www.elderresearch.com/resource/books/practical-statistics-for-data-scientists-50-essential-concepts/",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://web.archive.org/web/20251230112235/https://citeseerx.ist.psu.edu//document?repid=rep1&type=pdf&doi=f611a0beb8a5c6df7e2fee9537df206c724c21b8",
-    "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/13925930/KS-GQ-21-021-EN-N.pdf",
+    "url": "https://unstats.un.org/UNSDWebsite/resourceCatalog/documents/Guidance-on-metadata-July2026.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://github.com/Chandra0505/Data-Science-Resources/blob/master/machine-learning/Practical%20Statistics%20for%20Data%20Scientists.pdf",
+    "status": "http_429",
+    "method": "pdf"
+   },
+   {
+    "url": "https://projects.officialstatistics.org/hb-mgnt-org-nss/handbook/chapters/C11/11_4_Metadata_-_providing_information_on_the_properties_of_statistical_data.html",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -278,26 +288,53 @@
     "https://note.com/taituna/n/n95d2edc78a83",
     "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
     "https://note.com/ego_station/n/nf3a2411b4a6e",
-    "https://note.com/bearcapital/n/n4f3d135558b3"
+    "https://note.com/huge_kamaitachi/n/n1c4cd253c3a0",
+    "https://note.com/bearcapital/n/n4f3d135558b3",
+    "https://note.com/note_morutaro/n/nb47cb475e43f",
+    "https://note.com/ocaml/n/n8f68d0fce028",
+    "https://note.com/stats47/n/n7e4572d23a1b",
+    "https://note.com/stats47/n/n258277f96f88",
+    "https://note.com/stats47/n/nc5a1358141a5"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 4
+   "n_hits": 14
   },
   {
    "query": "e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ） note",
    "results": [
-    "https://www.e-stat.go.jp/stat-search/database",
+    "https://note.com/stats47/m/m1b836e4c8dce/hashtag/%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8",
+    "https://note.com/stats47/m/m1b836e4c8dce/archive",
+    "https://www.e-stat.go.jp/",
+    "https://note.com/tag/e-Stat",
+    "https://note.com/quirky_frog4014/n/n31f7e7df9842",
+    "https://note.com/tenpura_3/n/n811badf13c30",
     "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "https://note.com/tenpura_3/n/n23489945ee11",
+    "https://note.com/yukionoguchi/n/n72456a1984f8",
+    "https://note.com/tabino4ori/n/n196bd379345c",
+    "https://note.com/stats47/n/n7e4572d23a1b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ） やり方",
+   "results": [
+    "https://www.e-stat.go.jp/stat-search/database",
     "https://www.e-stat.go.jp/",
     "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
-    "https://note.com/tag/e-Stat",
-    "https://www.e-stat.go.jp/usageguide",
     "https://www.youtube.com/watch?v=39NW-vGtA5k",
-    "https://webtan.impress.co.jp/e/2014/06/24/17731",
-    "https://note.com/stats47/n/n7e4572d23a1b"
+    "https://kansai-u.libguides.com/c.php?g=891898&p=6429763",
+    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
+    "https://digital-supporter.net/mirai-ai/soumu-ax/koteki-toukei.html",
+    "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "https://www.e-stat.go.jp/usageguide",
+    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable"
    ],
    "engines": [
     "ddgs:bing",
@@ -306,37 +343,17 @@
    "n_hits": 13
   },
   {
-   "query": "e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ） やり方",
-   "results": [
-    "https://www.e-stat.go.jp/",
-    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "https://www.e-stat.go.jp/usageguide",
-    "https://www.youtube.com/watch?v=39NW-vGtA5k",
-    "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
-    "https://www.e-stat.go.jp/stat-search/database",
-    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://kansai-u.libguides.com/c.php?g=891898&p=6429763",
-    "https://www.soumu.go.jp/main_content/000825604.pdf",
-    "https://blog.kurashiq.com/estat-first-search-guide/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
    "query": "e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ） 事例",
    "results": [
     "https://www.e-stat.go.jp/",
-    "https://www.e-stat.go.jp/stat-search/database",
     "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
-    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "https://www.e-stat.go.jp/usageguide",
+    "https://www.e-stat.go.jp/stat-search/database",
+    "https://kansai-u.libguides.com/c.php?g=891898&p=6429763",
     "https://www.youtube.com/watch?v=39NW-vGtA5k",
     "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://frogwell.co.jp/blogs/estat/",
-    "https://kansai-u.libguides.com/c.php?g=891898&p=6429763"
+    "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "https://digital-supporter.net/mirai-ai/soumu-ax/koteki-toukei.html",
+    "https://www.e-stat.go.jp/usageguide"
    ],
    "engines": [
     "yahoo_jp"
@@ -347,15 +364,15 @@
    "query": "e-Stat practical search techniques statistical code metadata notes",
    "results": [
     "https://www.unece.org/fileadmin/DAM/stats/publications/53metadaterminology.pdf",
-    "https://www.youtube.com/watch?v=lEA25uDgeeg",
-    "https://manuelgarcia.info/guides/research/guide/ai-generate-statistical-code-research",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9150877/",
-    "https://nces.ed.gov/fcsm/pdf/Metadata_projects_plain_US_federal_statistics.pdf",
-    "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=f611a0beb8a5c6df7e2fee9537df206c724c21b8",
-    "https://ec.europa.eu/eurostat/documents/3859598/13925930/KS-GQ-21-021-EN-N.pdf",
+    "https://www.youtube.com/watch?v=lEA25uDgeeg",
+    "https://www.elderresearch.com/resource/books/practical-statistics-for-data-scientists-50-essential-concepts/",
+    "https://unstats.un.org/UNSDWebsite/resourceCatalog/documents/Guidance-on-metadata-July2026.pdf",
+    "https://github.com/Chandra0505/Data-Science-Resources/blob/master/machine-learning/Practical%20Statistics%20for%20Data%20Scientists.pdf",
     "https://projects.officialstatistics.org/hb-mgnt-org-nss/handbook/chapters/C11/11_4_Metadata_-_providing_information_on_the_properties_of_statistical_data.html",
-    "https://worldbank.github.io/schema-guide/chapter03.html",
-    "https://github.com/K-Oxon/e-stat-wrangling-skills/blob/main/plugins/estat-api/skills/estat-file-search/SKILL.md"
+    "https://ec.europa.eu/eurostat/web/metadata/code-lists",
+    "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook",
+    "https://en.wikipedia.org/wiki/Metadata"
    ],
    "engines": [
     "ddgs:google",
@@ -368,11 +385,11 @@
    "results": [
     "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
     "https://note.com/stats47/n/n7e4572d23a1b",
-    "https://note.com/stats47/n/n258277f96f88",
-    "https://note.com/stats47/n/nc5a1358141a5",
     "https://note.com/stats47/n/n73a4d300e045",
-    "https://note.com/stats47/m/m1b836e4c8dce/archive",
+    "https://note.com/stats47/n/n258277f96f88",
     "https://note.com/clean_lynx1895/n/n007cdb3dac0c",
+    "https://note.com/stats47/m/m1b836e4c8dce/archive",
+    "https://note.com/stats47/n/nc5a1358141a5",
     "https://note.com/stats47/n/naf04e81afb7b"
    ],
    "engines": [
@@ -385,12 +402,12 @@
    "query": "site:x.com e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ）",
    "results": [
     "https://x.com/pengoo_writer/status/2025207882195849475",
-    "https://x.com/AkenoYasutake/status/2095348795282464958",
     "https://x.com/OpenWave_25/status/2099718833129034216",
     "https://x.com/satoPUBLIC/status/2026221573561102478",
     "https://x.com/u_sharoushi/status/2106927076116992488",
-    "https://x.com/Kadomatsu_Lib/status/2092745885700747773",
-    "https://x.com/aireporter_nana/status/2043272797749968997"
+    "https://x.com/GISPHN/status/2090338095006904477",
+    "https://x.com/nokkun_teacher/status/2086014302377656731",
+    "https://x.com/ryooonchaaan/status/2060327054961447004"
    ],
    "engines": [
     "ddgs:google"
@@ -401,12 +418,28 @@
    "query": "site:linkedin.com e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ）",
    "results": [
     "https://jp.linkedin.com/pulse/linkedin検索を攻略人企業投稿の効率的な探し方とコツを整理-嘉一-中島-h75hc",
+    "https://jp.linkedin.com/in/大輔-家﨑-62b576349",
     "https://www.linkedin.com/posts/asa8043_人口移動統計2025から読み取れること-自治体広報実務との接点を考える-activity-7430034964089372672-iO4F",
-    "https://jp.linkedin.com/in/yuki-ando-a918032b5",
     "https://jp.linkedin.com/posts/oodateyoshimasa_頻度の低い定型業務は担当者の記憶に頼ると毎回思い出すコストから始まります-activity-7486540725765976064-cGiQ",
     "https://jp.linkedin.com/pulse/人口移動統計2025から読み取れること-自治体広報実務との接点を考える-hiroyuki-asakura-pk6wc",
-    "https://jp.linkedin.com/posts/hirotakashoneshibata_2025年9月16日厚労省が令和6年2024人口動態統計確定数を公開-activity-7377628947456589824-t-3P",
-    "https://jp.linkedin.com/pulse/important-steps-drawing-conclusions-statistics-silvio-caionda-ojwcf?tl=ja"
+    "https://www.linkedin.com/posts/touru-takahashi-086562242_自治体のhpを見る事業計画書-導入と目的-地方自治体のウェブサイトの概要とコミュニティ-activity-7141949138648150016-PpQG",
+    "https://jp.linkedin.com/posts/hirotakashoneshibata_2025年9月16日厚労省が令和6年2024人口動態統計確定数を公開-activity-7377628947456589824-t-3P"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ）",
+   "results": [
+    "https://www.facebook.com/stat.japan/",
+    "https://www.facebook.com/stat.japan/posts/1月13日総務省統計局からお知らせします誰でも使える統計オープンデータ開講-総務省統計局は誰でも無料で学べるデータサイエンスオンライン講座誰でも使える統計オープ/1308782831285742/",
+    "https://www.facebook.com/tokyoacademy.koumuin/posts/stay-homeおウチでできる自治体研究②統計統計とはある集団を時間や地域などの一定の条件下で調べこの結果を集計加工して得られた数値のことをいいます数値やその/3836047226467420/",
+    "https://www.facebook.com/stat.japan/photos/統計局からのお知らせ本日13時00分から統計ダッシュボードのアドレスurlが変わりました新httpsdashboarde-statgojp旧urlでアクセスいた/1505660842846741/",
+    "https://www.facebook.com/gosegirl/posts/統計the御所-r8市職員有志が制作御所ボーイｍです御所市役所の職員有志でつくる自主研究グループ御所市統計研究会吉岡聖会長がグラフやデータ等を用いた統計書統計か/1369856805177856/",
+    "https://www.facebook.com/gosegirl/posts/市職員有志が制作-統計the御所-r6御所ボーイｍです御所市役所の職員有志でつくる自主研究グループ御所市統計研究会吉岡聖会長がグラフやデータ等を用いた統計書統計/802209968609212/",
+    "https://www.facebook.com/stat.japan/photos/キッズすたっと探そう統計データに使い方動画を掲載小中学生向け統計データ検索サイトキッズすたっと探そう統計データに使い方を分かりやすく説明した動画を掲載しました是/2078323222247164/"
    ],
    "engines": [
     "ddgs:yahoo"
@@ -414,54 +447,18 @@
    "n_hits": 7
   },
   {
-   "query": "site:facebook.com e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ）",
-   "results": [
-    "https://www.facebook.com/mapconcierge/photos/今年度の-e-stat-jstat-map-オンライン講座誰でも使える統計オープンデータも古橋が-jstat-map-等のマッピング機能について講師を勤めており/9386630138032540/",
-    "https://www.facebook.com/stat.japan/posts/1月13日総務省統計局からお知らせします誰でも使える統計オープンデータ開講-総務省統計局は誰でも無料で学べるデータサイエンスオンライン講座誰でも使える統計オープ/1308782831285742/",
-    "https://www.facebook.com/tmlibrary/photos/122水午後3４時統計情報の調べ方都立中央図書館独統計センターより講師をお招きする特別セミナーです政府統計ポータルサイトe-stat地図で見る統計jstat-m/3138928889455242/",
-    "https://www.facebook.com/stat.japan/posts/キッズすたっと探そう統計データに使い方動画を掲載小中学生向け統計データ検索サイトキッズすたっと探そう統計データに使い方を分かりやすく説明した動画を掲載しました是/2078323622247124/",
-    "https://www.facebook.com/tokyoacademy.koumuin/posts/stay-homeおウチでできる自治体研究②統計統計とはある集団を時間や地域などの一定の条件下で調べこの結果を集計加工して得られた数値のことをいいます数値やその/3836047226467420/",
-    "https://www.facebook.com/stat.japan/photos/統計局からのお知らせ本日13時00分から統計ダッシュボードのアドレスurlが変わりました新httpsdashboarde-statgojp旧urlでアクセスいた/1505660842846741/",
-    "https://www.facebook.com/gosegirl/posts/市職員有志が制作-統計the御所-r6御所ボーイｍです御所市役所の職員有志でつくる自主研究グループ御所市統計研究会吉岡聖会長がグラフやデータ等を用いた統計書統計/802209968609212/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
    "query": "e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ） note 社長",
    "results": [
+    "https://note.com/quirky_frog4014/n/n31f7e7df9842",
+    "https://www.e-stat.go.jp/stat-search/database",
+    "https://note.com/tenpura_3/n/n23489945ee11",
     "https://www.e-stat.go.jp/",
     "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "https://www.e-stat.go.jp/stat-search/database",
-    "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
-    "https://note.com/tag/e-Stat",
-    "https://www.youtube.com/watch?v=39NW-vGtA5k",
-    "https://www.e-stat.go.jp/stat-search/files",
+    "https://note.com/azasaz_a/n/nfcf8049b8ebd",
     "https://webtan.impress.co.jp/e/2014/06/24/17731",
-    "https://kansai-u.libguides.com/c.php?g=891898&p=6429763",
-    "https://note.com/stats47/n/n258277f96f88"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ） X 投稿",
-   "results": [
-    "https://www.e-stat.go.jp/",
-    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "https://www.youtube.com/watch?v=39NW-vGtA5k",
-    "https://www.e-stat.go.jp/stat-search/database",
-    "https://www.soumu.go.jp/main_content/001093339.pdf",
     "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
-    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://webtan.impress.co.jp/e/2014/06/24/17731",
-    "https://frogwell.co.jp/blogs/estat/",
-    "https://note.com/stats47/m/m1b836e4c8dce/archive/2026-06"
+    "https://www.youtube.com/watch?v=39NW-vGtA5k",
+    "https://note.com/stats47/n/n7e4572d23a1b"
    ],
    "engines": [
     "ddgs:google",
@@ -470,30 +467,50 @@
    "n_hits": 13
   },
   {
-   "query": "e-Stat practical search techniques statistical code metadata notes site:linkedin.com",
+   "query": "e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ） X 投稿",
    "results": [
-    "https://www.linkedin.com/posts/stefaan-verhulst_this-weeks-digest-table-of-contents-activity-7435705815166042112-032U",
-    "https://www.linkedin.com/posts/tpfaff_teaching-with-real-data-activity-7411849533133066240-AG_I",
-    "https://www.linkedin.com/pulse/understanding-cdisc-standards-clinical-research-practical-guide-ojn8e",
-    "https://www.linkedin.com/in/wenxuanjessehe",
-    "https://www.linkedin.com/in/emmaholmesbraun",
-    "https://www.linkedin.com/posts/mallickhimel_statistics-biostatistics-omics-activity-7508163575325184000-54Lw",
-    "https://www.linkedin.com/in/roger-hoerl-6b6b3a5",
-    "https://www.linkedin.com/in/chesterismay",
-    "https://fr.linkedin.com/in/katerina-papadimitropoulou-427555108",
-    "https://www.linkedin.com/in/savinay-nagendra"
+    "https://www.e-stat.go.jp/",
+    "https://www.youtube.com/watch?v=39NW-vGtA5k",
+    "https://note.com/quirky_frog4014/n/n31f7e7df9842",
+    "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
+    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
+    "https://kansai-u.libguides.com/c.php?g=891898&p=6429763",
+    "https://note.com/tenpura_3/n/n23489945ee11",
+    "https://www.soumu.go.jp/main_content/000825604.pdf",
+    "https://webtan.impress.co.jp/e/2014/06/24/17731",
+    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "e-Stat practical search techniques statistical code metadata notes site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/saket-sharma-3362b7b5_metadata-metadatatypes-libraryscience-activity-7435348707853783041-WDj9",
+    "https://www.linkedin.com/pulse/understanding-cdisc-standards-clinical-research-practical-guide-ojn8e",
+    "https://www.linkedin.com/in/edgar-dobriban",
+    "https://www.linkedin.com/posts/mallickhimel_statistics-biostatistics-omics-activity-7508163575325184000-54Lw",
+    "https://lt.linkedin.com/in/sofija-everatt-291112230",
+    "https://uk.linkedin.com/in/stevenvale",
+    "https://www.linkedin.com/in/ujjayinidasumd",
+    "https://www.linkedin.com/posts/joel-e-parr_automating-structural-business-statistics-activity-7397588599900127232-q7mo",
+    "https://www.linkedin.com/in/wenxuanjessehe",
+    "https://ca.linkedin.com/in/brianbuffett"
+   ],
+   "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ23頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ25頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 22,
+ "runs": 23,
  "first_researched_at": "2026-11-05T08:54:13.847710+00:00"
 }

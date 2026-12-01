@@ -1,0 +1,608 @@
+{
+ "name": "Jutsoo",
+ "aliases": [],
+ "context": "旧営業リスト｜Accounting / Bookkeeping Software｜未接触",
+ "researched_at": "2026-12-01T08:34:40.595700+00:00",
+ "official_url": "https://www.jutsoo.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bookkeeping isn't the problem.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Four steps, the same every time. Jutsoo does the first two. You own the last two. Nothing posts to your books without your approval.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It reads every line, extracts vendor, tax, and totals, and posts a proper double-entry journal coded to your chart of accounts.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Each entry is queued with the reason it was coded that way, traceable to the source document. Approve, edit, or ask why.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every entry is a proposal, not a posting. Explainable, traceable to its source document, and queued for your approval. You stay the final word, the client relationship, and the credit.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proper double-entry books an accountant would sign off on, ready the moment you need them. For tax season, a board update, or a due-diligence request.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VAT and withholding prepared, the moment you need to file.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real double-entry books on standards your accountant already trusts, protected by the same controls a bank would expect.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jutsoo reads your data to keep the books. It never moves your funds.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Close faster, with fewer errors, and absorb more volume on the team you already have. Hire later, not now.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Founding-partner pricing.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Priced per legal entity. The more volume, the lower the cost per transaction. Rates locked for life when you join early.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For dormant, pre-revenue, or very small entities.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transaction caps are illustrative and finalized at onboarding.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jutsoo captures transactions from the documents you send, codes them into a proper double-entry journal, reconciles your accounts, and keeps month-end close-ready. It manages your chart of accounts, extracts detail from invoices, bills, and receipts, and flags anything unusual. You talk to it in plain language and approve its work.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jutsoo reaches 95% categorization accuracy, and every entry is traceable to its source. It works ahead and proposes, but nothing posts to your books until you approve it. You, or your team, are always the final sign-off.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Jutsoo is ISO 27001 certified with annual audits and penetration testing, PDPL compliant, and encrypted end to end on AWS and Azure. It is software only: Jutsoo reads your data to keep the books and never moves your money.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Start with a free trial. Founding-partner pricing begins at Rp 499rb per legal entity per month and is priced by volume, with rates locked for life when you join early. You only commit after you have seen it run on your own numbers.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe the next frontier of productivity is built on AI agents that handle the repetitive,",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "So we built Bookkeeper, an always-on AI agent that does the grind and queues every decision for a human to approve. You keep the judgment, the relationships, and the credit. Jutsoo keeps the books clean, current, and ready.",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We build AI-native products and start every decision from the customer's problem, not our own.",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We ship, learn, and improve in tight loops rather than waiting for perfect.",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We hire for curiosity and the drive to get better, in our craft and our customers' businesses.",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Over a decade building and scaling technology products and companies across Southeast Asia, with earlier IT and management-consulting work in Canada and the United States.",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Leads Jutsoo's engineering and AI, pairing deep banking-integration experience with finance expertise to keep the books accurate, compliant, and secure.",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "over titles and process.",
+    "url": "https://www.jutsoo.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are AI first and customer obsessed, we earn trust by showing our work, and we improve in tight loops. If that sounds like how you want to build, you will fit in.",
+    "url": "https://www.jutsoo.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Small team, real ownership, a product people rely on every day.",
+    "url": "https://www.jutsoo.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Kristian Sinaulan is the co-founder and CTO of Bananas. Together with Mario Gaw, he wanted to change how people do groceries in today's world where spare time is better spent on quality time with family rather than doing weekly grocery shopping. He has been building teams and products in several industries ranging from Telcos, E-Commerce, Payments, Loyalty Systems.",
+    "url": "https://www.ycombinator.com/companies/jutsoo",
+    "pass": 3
+   },
+   {
+    "quote": "East Ventures leads $1.5m round of ex-Tiket exec’s quick commerce firm",
+    "url": "https://www.ycombinator.com/companies/jutsoo",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "For dormant, pre-revenue, or very small entities.",
+    "url": "https://www.jutsoo.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Jutsoo - The AI bookkeeper that works ahead, so you sign off — Jutsoo - The AI bookkeeper that works ahead, so you sign off Jutsoo https://www.jutsoo.com",
+    "url": "https://www.jutsoo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Jutsoo - Crunchbase Company Profile & Funding — Jutsoo - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > jutsoo",
+    "url": "https://www.crunchbase.com/organization/jutsoo",
+    "pass": 3
+   },
+   {
+    "quote": "Jutsoo : All your corporate bank accounts connected under ... — Jutsoo : All your corporate bank accounts connected under ... Y Combinator https://www.ycombinator.com > jutsoo",
+    "url": "https://www.ycombinator.com/companies/jutsoo",
+    "pass": 3
+   },
+   {
+    "quote": "About Jutsoo - The AI that does the busywork — About Jutsoo - The AI that does the busywork Jutsoo https://www.jutsoo.com > about",
+    "url": "https://www.jutsoo.com/about",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Mario Gaw (@mariogaw) / Posts / X Building Jutsoo. YC W22. Talks about random personal reflections. Sometimes my “kid” takes over. 🙈",
+    "url": "https://x.com/mariogaw",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Jutsoo | LinkedIn Jutsoo | LinkedIn LinkedIn https://www.linkedin.com > jutsoo",
+    "url": "https://www.linkedin.com/company/jutsoo",
+    "pass": 3
+   },
+   {
+    "quote": "Jutsoo - LinkedIn Jutsoo - LinkedIn LinkedIn https://id.linkedin.com > jutsoo",
+    "url": "https://id.linkedin.com/company/jutsoo",
+    "pass": 3
+   },
+   {
+    "quote": "Mario Gaw - Founder & CEO @ Jutsoo (YC W22) - LinkedIn Mario Gaw - Founder & CEO @ Jutsoo (YC W22) - LinkedIn LinkedIn https://id.linkedin.com > mariogaw",
+    "url": "https://id.linkedin.com/in/mariogaw",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.jutsoo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jutsoo.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jutsoo.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jnto.go.jp/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.shiseido.com/en/news/detail.html?n=00000000003669",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.travel/jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hi-shuka.com/SalesAgent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bmsg.fandom.com/wiki/JISOO",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jisoo.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jisoo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DefbBH8SF3M/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963R6-RYqyxs09crqS5RDgQUn9SoTFWhvtHf4HKvaKs2HcfC8ru2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/jutsoo",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/jutsoo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mariogaw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/jutsoo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://id.linkedin.com/company/jutsoo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://id.linkedin.com/in/mariogaw",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Jutsoo 日本 導入",
+   "results": [
+    "https://www.jnto.go.jp/",
+    "https://www.jutsoo.com/",
+    "https://corp.shiseido.com/en/news/detail.html?n=00000000003669",
+    "https://www.japan.travel/jp/",
+    "https://yoxo-o.jp/su-jisso/wp/wp-content/uploads/2023/01/%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB%E5%B0%8E%E5%85%A5%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85.pdf",
+    "https://www.travelvoice.jp/20240403-155312",
+    "https://www.jari-rb.jp/",
+    "https://ai.jutsoo.com/signup",
+    "https://www.firstcvc.jp/global/jutsoo.com",
+    "https://webcatalog.io/ja/apps/jutsoo"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Jutsoo 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://www.hi-shuka.com/SalesAgent/",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://bizresearch.net/blog/article/128",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php",
+    "https://dairitenboshu.com/",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E7%89%B9%E7%B4%84%E5%BA%97%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E5%A5%91%E7%B4%84/%E7%89%B9%E7%B4%84%E5%BA%97%E4%BB%A3%E7%90%86%E5%95%86%E3%81%AE%E9%81%95%E3%81%84/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E3%83%BB%E7%89%B9%E7%B4%84%E5%BA%97%E3%83%BB%E4%BB%A3%E7%90%86%E5%95%86%E3%83%BB%E8%B2%A9%E5%A3%B2%E5%BA%97%E3%81%AE%E6%B3%95%E7%9A%84%E9%81%95%E3%81%84/",
+    "https://chigai-hikaku.com/?p=36920"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jutsoo Japan",
+   "results": [
+    "https://bmsg.fandom.com/wiki/JISOO",
+    "https://www.jisoo.io/",
+    "https://en.wikipedia.org/wiki/Jisoo",
+    "https://www.instagram.com/p/DefbBH8SF3M/",
+    "https://www.reddit.com/r/kpopharshopinions/comments/1v7id2o/why_do_i_keep_seeing_people_thinking_hanas_jisoo/",
+    "https://blissoo.com/en/",
+    "https://wmg.jp/jisoo",
+    "https://www.jutsoo.com/",
+    "https://www.jutsoo.com/about",
+    "https://www.linkedin.com/company/jutsoo"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jutsoo manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963R6-RYqyxs09crqS5RDgQUn9SoTFWhvtHf4HKvaKs2HcfC8ru2",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://markforged.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.jmp.com/en/customer-stories/customer-listing/by-industry/industrial-manufacturing",
+    "https://www.outsystems.com/case-studies",
+    "https://tryleverage.ai/case-study-manufacturing",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.jrautomation.com/resources/casestudy",
+    "https://www.justoconsulting.com/case-studies/manufacturing-inventory-management"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jutsoo white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.jutsoo.com/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://jetpackcrm.com/reseller/",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jutsoo founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/jutsoo",
+    "https://www.ycombinator.com/companies/jutsoo",
+    "https://www.jutsoo.com/about",
+    "https://bullfincher.io/",
+    "https://gaps.com/finance/",
+    "https://www.startupfrequency.com/?industry=FinTech",
+    "https://www.youtube.com/watch?v=JnQudRwwR98",
+    "https://light.inc/blog",
+    "https://americanentrepreneurship.com/news/funding-news/",
+    "https://pitchbook.com/profiles/company/491152-51"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Jutsoo",
+   "results": [
+    "https://note.com/ai_fukugyo_jutsu",
+    "https://note.com/winracingclub",
+    "https://note.com/teiji_ai_jutsu/n/ndf58c71f73d0?hl=en",
+    "https://note.com/centralsun31/n/n0462e4af507a?hl=en",
+    "https://note.com/ai_shigoto_jutsu/n/n777ca0e2e483?hl=en",
+    "https://note.com/ai_shigoto_jutsu/n/n045798feeae0?hl=en",
+    "https://note.com/ai_fukugyo_jutsu/n/nb10107f5b8e6?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Jutsoo",
+   "results": [
+    "https://x.com/",
+    "https://x.com/mariogaw",
+    "https://help.x.com/en",
+    "https://x.com/JutsuCosplay",
+    "https://x.com/Jo0tsu",
+    "https://x.com/hinadaily_/status/2126786628257722379",
+    "https://x.com/EMK_Freesmoke/status/2127439390607868092"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Jutsoo",
+   "results": [
+    "https://www.linkedin.com/company/jutsoo",
+    "https://id.linkedin.com/company/jutsoo",
+    "https://id.linkedin.com/in/mariogaw",
+    "https://id.linkedin.com/in/kristian-sinaulan",
+    "https://id.linkedin.com/in/nia-dini-oktavia",
+    "https://id.linkedin.com/in/mia-hilmiah-61093087",
+    "https://sg.linkedin.com/pub/rizky-ramadhan/44/a10/ba3",
+    "https://www.linkedin.com/in/thejessebouman",
+    "https://my.linkedin.com/in/eko-prastyawan-a4584679",
+    "https://www.linkedin.com/company/tryjutsu"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Jutsoo",
+   "results": [
+    "https://www.facebook.com/gisaubc/",
+    "https://www.facebook.com/afroonthebeat/posts/comment-when-you-see-it/271950094231748/",
+    "https://www.facebook.com/mizaisho/posts/%E6%81%8B%E3%81%AE%E4%BA%88%E6%84%9F-koi-no-yokanpremonition-of-lovecommission-work-for-a-customer-in-switzerlan/1545563565627493/",
+    "https://www.facebook.com/100095375986547/videos/naruto-season-1-episode-8-in-hindi-dubbed/302676349100049/",
+    "https://www.facebook.com/mizaisho/posts/%E7%84%A1%E5%8F%8C%E7%9B%B4%E4%BC%9D%E8%8B%B1%E4%BF%A1%E6%B5%81-muso-jikiden-eishin-ryuon-a-paper-kakejiku-scrollthis-is-a-commission-wo/1185895314927655/",
+    "https://www.facebook.com/groups/364705157528364/posts/1818627382136127/",
+    "https://www.facebook.com/mycdojobs/posts/trade-marketing-officer-at-pepsi-cola-products-philippines-inclocation-cagayan-d/4295647857114580/",
+    "https://www.facebook.com/p/Jongsoo-Lee-100003166645545/?locale=ml_IN",
+    "https://www.facebook.com/mycdojobs/posts/route-settlement-analyst-at-pepsi-cola-products-philippines-inclocation-ozamisde/3472920679387306/",
+    "https://www.facebook.com/dams.jutsoo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jutsoo note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/jtekt_kondou",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Jutsoo X 投稿",
+   "results": [
+    "https://x.com/NEWSJISOO",
+    "https://www.instagram.com/sooyaaa__/?hl=ja",
+    "https://x.com/officialBLISSOO",
+    "https://www.youtube.com/watch?v=y1obzZVKw_o",
+    "https://www.reddit.com/r/BlackPink/comments/1v8dir4/260728_jisoo_on_hot_ones_july_30_11am_et/?tl=ja",
+    "https://www.reddit.com/r/BlackPink/comments/1o2qv9n/251010_jisoo_x_zayn_eyes_closed_official_mv/?tl=ja",
+    "https://www.youtube.com/watch?v=V6mnkiZZXDU",
+    "https://www.jutsoo.com/",
+    "https://app.jutsoo.com/",
+    "https://ai.jutsoo.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

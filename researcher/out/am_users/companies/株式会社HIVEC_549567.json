@@ -1,0 +1,492 @@
+{
+ "name": "株式会社HIVEC",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:41:18.926095+00:00",
+ "official_url": "http://www.hivec.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社HIVEC（ハイベック）｜自動車・輸送機械器具の設計開発",
+    "url": "https://www.hivec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・鉄道・農機・建機、",
+    "url": "https://www.hivec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、2003年5月「広島をアジアの自動車開発拠点に」を合言葉に、広島市及び地場の自動車関連会社がタッグを組み、自動車メーカー系列に属さない、新しいコンセプトの自動車開発会社として設立しました",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "設立以降、3D CADによる自動車開発で培ってきた技術のもと、皆様のご支援と、社員の果敢な挑戦力により、鉄道車両・農機具・建設機械等へ業務を拡大し、お客様から高い信頼と評価を頂けるまでに成長してまいりました",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "また我々の強みである、3D CADを軸とした、スタイリング（造形）から設計・解析・試作/生産準備支援に至るまで、一気通貫の開発支援体制を整え、さらに、「100年に一度の変革期」 と言われている、自動車業界のビジネスモデルの変化に対応すべく、準備を始めております",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "HIVECの社名は、「広島自動車開発会社」 を意味しています",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、その他の輸送用機械器具、産業用並びに一般用機械器具およびこれらの部品のデザイン・設計・実験・試作及び製造",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、その他の輸送用機械器具、産業用並びに一般用機械器具の部品用型・治具および検査工具の設計と製造",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "他、中国、インドネシア、インドの自動車＆部品メーカー",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「広島自動車デザイン開発会社（仮称）設立準備研究会」発足",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "中国自動車会社重慶長安汽車株式会社と技術サービス契約締結",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "改造電気自動車試作1号車完成",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "広島大学・近畿大学とロボットの共同開発に着手",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "隣接する研究施設や大学とのスムーズな連携・空港や新幹線自動車道で充実のアクセス",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "コンポジット（炭素繊維複合材料）造形3Dプリンタを導入",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また我々の強みである、3D CADを軸とした、スタイリング（造形）から設計・解析・試作/生産準備支援に至るまで、一気通貫の開発支援体制を整え、さらに、「100年に一度の変革期」 と言われている、自動車業界のビジネスモデルの変化に対応すべく、準備を始めております",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、その他の輸送用機械器具、産業用並びに一般用機械器具およびこれらの部品のデザイン・設計・実験・試作及び製造",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "改造電気自動車試作1号車完成",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "また我々の強みである、3D CADを軸とした、スタイリング（造形）から設計・解析・試作/生産準備支援に至るまで、一気通貫の開発支援体制を整え、さらに、「100年に一度の変革期」 と言われている、自動車業界のビジネスモデルの変化に対応すべく、準備を始めております",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "コンポジット（炭素繊維複合材料）造形3Dプリンタを導入",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Sriperumbudur, Tamil Nadu – 602105, India.",
+    "url": "https://www.hivec.co.jp/thanks/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社HIVEC（ハイベック）｜自動車・輸送機械器具の設計開発 — 自動車その他輸送機械器具の設計開発なら株式会社HIVEC（ハイベック）にお任せください。デザイン・設計・生産技術支援など、自動車開発技術と人材を結集し国内外の多様なニーズに合った効率的な開発を実現します。",
+    "url": "https://www.hivec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社HIVEC（ハイベック）About HIVEC | HIVEC - Automotive EngineeringCompany | HIVEC - Automotive Engineering株式会社HIVEC - 会社概要株式会社HIVEC（ハイベック） －自動車設計開発(株)HIVECの会社概要 | マイナビ2028 — company 会社案内 HOME（株式会社HIVEC） > 会社案内 代表メッセージ コーポレートパーパス、 ミッション およびビジョン ・ 行動指針 社名・ロゴマークについて 会社概要 沿革 アクセスマップ デザインセンター パンフレット サステナビリティ HIVEC, which was born based on this trend, has a technical group with a track record of developm",
+    "url": "https://www.hivec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "About HIVEC | HIVEC - Automotive Engineering — HIVEC, which was born based on this trend, has a technical group with a track record of development in excellent automobile manufacturers and parts manufacturers concentrated in Hiroshima, and collectively handles the design, engineering, and prototyping of automobiles, especially derivative vehicles, all over the world. is an automobile ...",
+    "url": "https://english.hivec.com/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Company | HIVEC - Automotive Engineering — Company outline of HIVEC. Main Design Center: 2-1-21 Nishiosawa, Higashihiroshima, Hiroshima, Japan Tokyo Design Center: Bldg. 2nd Floor, 1-5-7 Onna, Atsugi, Kanagawa, Japan",
+    "url": "http://english.hivec.com/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社HIVEC - 会社概要 — 株式会社HIVECの事業概要 弊社は、広島の自動車関連企業16社が投資し2003年5月に設立した会社である事から、設立して4期目に入ったばかりですが、投資会社と協業する事で、①自動車及び自動車部品のデザイン・設計・試作及び製造②工業および商業デザインの企画と製作③自動車および自動車 ...",
+    "url": "https://www.atengineer.com/pr/hivec/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社HIVEC（ハイベック）お問い合わせありがとうございます｜株式会社HIVEC（ハイベック）お問い合わせ - 株式会社 HIVEC 広島県 東広島市お問い合わせ - ハイベック株式会社お問い合わせフォーム｜ハイ・ベック公式サイト（株式会社サンワード...お問い合わせ - kokitec.co.jp株式会社HIVEC（ハイベック）｜自動車・輸送機械器具の設計開発 — 必須 お問い合わせ項目 自動車開発について 鉄道車両開発について 農機、建機開発について デザインについて 解析について VRについて 3Dプリンターについて ソフトウェア開発 一般産業機械について 採用について その他の問い合わせ 任意 企業名 必須 お名前 任意 フリガナ 必須 メール ... 株式会社HIVEC (ハイベック) 本社デザインセンター 〒739-0037 広島県東広島市西大沢二丁目1番21",
+    "url": "https://www.hivec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせありがとうございます｜株式会社HIVEC（ハイベック）お問い合わせ - 株式会社 HIVEC 広島県 東広島市お問い合わせ - ハイベック株式会社お問い合わせフォーム｜ハイ・ベック公式サイト（株式会社サンワード...お問い合わせ - kokitec.co.jp株式会社HIVEC（ハイベック）｜自動車・輸送機械器具の設計開発 — 株式会社HIVEC (ハイベック) 本社デザインセンター 〒739-0037 広島県東広島市西大沢二丁目1番21号 TEL 082-490-0700 FAX 082-490-0710 ・3DモデルをベースにCAE解析で部品の軽量化・最適化が可能・設計モデリング：海外子会社（インド）を活用し効率的な設計開発も可能・3Dプリント：炭素繊維複合部材を使いアルミ並み強度を有する高強度のパーツ製造が可能 弊社製品についてのお問い合わせは、こちらで受け付けしておりま",
+    "url": "https://www.hivec.co.jp/thanks/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜株式会社HIVEC（ハイベック）",
+    "url": "https://www.hivec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社HIVEC（ハイベック）では、随時お問い合わせを受け付けております",
+    "url": "https://www.hivec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力いただいた情報は、お問い合わせ内容に応じた対応および今後のご連絡に使用させていただきます",
+    "url": "https://www.hivec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "本入力フォームおよび、メールでご連絡頂きました、お客様の個人情報に付きましては、厳重に管理を行なっております",
+    "url": "https://www.hivec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせありがとうございます｜株式会社HIVEC（ハイベック）",
+    "url": "https://www.hivec.co.jp/thanks/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "HIVEC-HEAT (@HIVEC_HEAT) / Posts / X Happy Tuesday and rounding off the month, hot off the virtual presses, here is Junes Newsletter. Stay cool, stay hydrated and stay informed on all things HIVEC-HEAT ...",
+    "url": "https://x.com/HIVEC_HEAT",
+    "pass": 3
+   },
+   {
+    "quote": "Combat Medical #HIVEC #HIPEC on X: \"Is it ever OK to talk ... Is it ever OK to talk about non-muscle-invasive bladder cancer patients “failing BCG”? Surely it’s BCG that is failing them? What's your view? #medicalinnovation #bladdercancer #HIVEC #CombatCancer",
+    "url": "https://x.com/CombatCancer/status/1534882379726303232",
+    "pass": 3
+   },
+   {
+    "quote": "Combat Medical #HIVEC #HIPEC on X: \"What's the role of #HIVEC ... What's the role of #HIVEC ® in managing the recurrence of high-grade NMIBC? Find out in our podcast interview with @HelenaBurden, consultant urologist at the Bristol Urological Institute. ️ spoti.fi/3gCXRvA #medicalinnovation #bladdercancer #CombatCancer 5:58 PM · Nov 25, 2022 ·",
+    "url": "https://x.com/CombatCancer/status/1596201729539788802",
+    "pass": 3
+   },
+   {
+    "quote": "Combat Medical #HIVEC #HIPEC (@CombatCancer) on X Combat Medical #HIVEC #HIPEC on X: \"Excelent Theoretical and Practical HIPEC Course at the University Hospital I’m Zielona Gora, Poland Two days with interesting lectures and two live cases -thanks to @MedenInmed and especially Magda Skowronska for organising\"",
+    "url": "https://x.com/CombatCancer/status/1589877643402674176",
+    "pass": 3
+   },
+   {
+    "quote": "HIVEC-HEAT (@HIVEC_HEAT) / Posts / X HIVEC®-HEAT (Hyperthermic Intravesical Mitomycin [Mitomycin Medac]) for patients with BCG-unresponsive #NMIBC trial. Presentation by @trlgriffiths @LeicesterCTU.",
+    "url": "https://x.com/HIVEC_HEAT",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hivec Rhino Technologies Pvt Ltd - LinkedIn Hivec Rhino Technologies Pvt Ltd | 1,036 followers on LinkedIn. * Designing, Experimenting and Prototype making for manufacturing automobiles, Railway components and other engineering components across multiple domains. * Planning and production of industrial and commercial designs",
+    "url": "https://sg.linkedin.com/company/hivec-rhino-technologies-pvt-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Hivec Rhino Technologies Pvt Ltd | LinkedIn Hivec Rhino Technologies Pvt Ltd | LinkedInのフォロワー数1,034人。* Designing, Experimenting and Prototype making for manufacturing automobiles, Railway components and other engineering components across multiple domains. * Planning and production of industrial and commercial designs",
+    "url": "https://jp.linkedin.com/company/hivec-rhino-technologies-pvt-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Ramu Ramakrishnan - DIRECTOR & COO at Hivec Rhino ...Hivec Colon Saving Cancer Treatment Jobs in United States ...Ari Haran - Product designer at Hivec rhino technology pvt ...Rodrigo Páez - GERENTE GENERAL en HIVEC OBRAS Y SERVICIOS S.A ... DIRECTOR & COO at Hivec Rhino Technologies Pvt.Ltd. · Experience: Hivec Rhino Technologies Pvt.Ltd. · Location: Chengalpattu · 166 connections on LinkedIn. Vi",
+    "url": "https://in.linkedin.com/in/ramu-ramakrishnan-89bb257b",
+    "pass": 3
+   },
+   {
+    "quote": "清水 隆司 - 株式会社HIVEC - 代表取締役社長 | LinkedIn株式会社HIVEC (広島県東広島市)の企業詳細 - 全国法人リスト株式会社HIVEC（広島県）の会社概要・役員 | Compalyze株式会社HIVECの会社情報・決算公告 | 官報決算データベース自動車のプロ経営者が綿密に描いたアジア分業体制 – 株式会社HIVEC（... 株式会社HIVEC - 代表取締役社長 · 職歴: 株式会社HIVEC · 場所: 東広島。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで清水 隆司さんのプロフィールを閲覧しましょう。 2003年05月に設立され、清水隆司が社長/代表を務める法人番号3240001015763の株式会社HIVECの住所/地図、業種、売上/利益/資本金、電話番号、サイト情報、求人を始め、全国法人リストでは全国500万件の様々な",
+    "url": "https://jp.linkedin.com/in/隆司-清水-5147072b5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hivec Rhino Technologies Pvt Ltd - Facebook Hivec Rhino Technologies Pvt Ltd. 187 likes. Engineering Design & Services Company.",
+    "url": "https://www.facebook.com/hivecrhino/",
+    "pass": 3
+   },
+   {
+    "quote": "Hivec Rhino Technologies Pvt Ltd - Facebook Hivec Rhino Technologies Pvt Ltd",
+    "url": "https://www.facebook.com/Hivec-Rhino-Technologies-Pvt-Ltd-1623880997887283/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.hivec.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hivec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hivec.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://english.hivec.com/profile/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hivec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hivec.co.jp/thanks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hibec.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HIVEC_HEAT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CombatCancer/status/1534882379726303232",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CombatCancer/status/1596201729539788802",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CombatCancer/status/1589877643402674176",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/hivec-rhino-technologies-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/hivec-rhino-technologies-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/ramu-ramakrishnan-89bb257b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hivecrhino/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Hivec-Rhino-Technologies-Pvt-Ltd-1623880997887283/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/隆司-清水-5147072b5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HIVEC_HEAT",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HIVEC 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HIVEC 会社概要 事業内容",
+   "results": [
+    "https://www.hivec.co.jp/",
+    "https://www.hivec.co.jp/company/",
+    "https://english.hivec.com/profile/",
+    "http://english.hivec.com/company/index.html",
+    "https://www.atengineer.com/pr/hivec/company",
+    "https://job.mynavi.jp/28/pc/search/corp80670/outline.html",
+    "https://www.hivec.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIVEC お問い合わせ メール",
+   "results": [
+    "https://www.hivec.co.jp/contact/",
+    "https://www.hivec.co.jp/thanks/",
+    "http://hibec.jp/contact.html",
+    "https://hi-bec.com/contact/",
+    "https://kokitec.co.jp/contact/",
+    "https://www.hivec.co.jp/",
+    "https://ja.nc-net.or.jp/company/93307/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HIVEC",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/maxmatsuura/n/n04f20fbdce8e",
+    "https://note.com/rk611/n/n56e6db823eb1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HIVEC",
+   "results": [
+    "https://x.com/HIVEC_HEAT",
+    "https://x.com/CombatCancer/status/1534882379726303232",
+    "https://x.com/CombatCancer/status/1596201729539788802",
+    "https://x.com/CombatCancer/status/1589877643402674176",
+    "https://x.com/urotoday/status/2056351681017712749",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HIVEC",
+   "results": [
+    "https://sg.linkedin.com/company/hivec-rhino-technologies-pvt-ltd",
+    "https://jp.linkedin.com/company/hivec-rhino-technologies-pvt-ltd",
+    "https://www.linkedin.com/company/hivex-basement-finishing-co",
+    "https://in.linkedin.com/in/ramu-ramakrishnan-89bb257b",
+    "https://www.linkedin.com/jobs/hivec-colon-saving-cancer-treatment-jobs",
+    "https://in.linkedin.com/in/ari-haran-86258a343",
+    "https://ec.linkedin.com/in/rodrigo-páez-4476a3a3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HIVEC",
+   "results": [
+    "https://www.facebook.com/hivecrhino/",
+    "https://www.facebook.com/Hivec-Rhino-Technologies-Pvt-Ltd-1623880997887283/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/hivexbasements/",
+    "https://www.facebook.com/thehivebg/",
+    "https://www.facebook.com/HiveMedical/directory_contact_info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIVEC note 社長",
+   "results": [
+    "https://www.hivec.co.jp/information/1174/",
+    "https://jp.linkedin.com/in/隆司-清水-5147072b5",
+    "https://houjin.jp/c/3240001015763",
+    "https://compalyze.co.jp/company/3240001015763",
+    "https://catr.jp/companies/224c5/24060",
+    "https://biznavi.smrj.go.jp/6208/",
+    "https://www.hivec.co.jp/information/1174-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HIVEC X 投稿",
+   "results": [
+    "https://x.com/HIVEC_HEAT",
+    "https://www.hivec.co.jp/",
+    "https://www.sciencedirect.com/science/article/pii/S1078143924003405",
+    "https://cancerfax.com/ja/insights/hivec-for-bladder-cancer",
+    "https://www.hivec.com/",
+    "https://x.com/nico_usersevent",
+    "https://note.com/unpoco/n/n4737c18b9b97"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索9回）"
+ }
+}

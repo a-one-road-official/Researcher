@@ -8,100 +8,8 @@
  ],
  "context": "定義の点検",
  "kind": "market",
- "researched_at": "2026-11-09T21:35:36.660440+00:00",
+ "researched_at": "2026-12-01T08:43:31.792595+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "【調査方法】 （選定）全数 （客体数）約１７，０００ （配布）郵送・調査員・オン",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定） 無作為抽出 （客体数／母集団数） 【世帯】 約277,000（ただし、",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定）無作為抽出 （客体数／母集団数）約 6,000（ただし、平成28",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定）無作為抽出 （客体数／母集団数） 【世帯】約 50,000（ただし、",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定）無作為抽出 （客体数／母集団数） 【世帯 】約 50,000（ただし、",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定） 無作為抽出 （客体数／母集団数）【世帯】 約55,000／約51,951,000、",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定） 無作為抽出 （客体数／母集団数）【世帯】 約13,000／約 55,000、",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "括調査と国直送調査）とする調査方法の変更がなされた",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定）全数 （客体数）約 65,000 （配布）調査員・郵送・オンライ",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定）全数 （客体数）約 290,000 （配布）調査員・郵送・オンライ",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定）全数 （客体数）約 300 （配布）郵送・オンライン （取集）",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査事項】 １． 産業廃棄物としての水銀を含む廃製品の中間処理量及び中間処理方法、",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "外の水銀を含む産業廃棄物の中間処理量及び中間処理方法、４．廃製品以外",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "のの処理量及び処理方法、６．廃棄物以外の水銀を含むものからの水銀回収",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【調査方法】 （選定）全数 （客体数）36,365 （配布）オンライン （取集）オンラ",
-    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "統計法令に基づく統計調査の承認及び届出の状況",
@@ -194,9 +102,93 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "突き合わせ・推定": [
+  "手順・やり方": [
    {
-    "quote": "勢や他都道府県の状況と照合することで、 観光行政の的確な実施に役立てること",
+    "quote": "【調査方法】 （選定）全数 （客体数）約１７，０００ （配布）郵送・調査員・オン",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定） 無作為抽出 （客体数／母集団数） 【世帯】 約277,000（ただし、",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定）無作為抽出 （客体数／母集団数）約 6,000（ただし、平成28",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定）無作為抽出 （客体数／母集団数） 【世帯】約 50,000（ただし、",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定）無作為抽出 （客体数／母集団数） 【世帯 】約 50,000（ただし、",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定） 無作為抽出 （客体数／母集団数）【世帯】 約55,000／約51,951,000、",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定） 無作為抽出 （客体数／母集団数）【世帯】 約13,000／約 55,000、",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "括調査と国直送調査）とする調査方法の変更がなされた",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定）全数 （客体数）約 65,000 （配布）調査員・郵送・オンライ",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定）全数 （客体数）約 290,000 （配布）調査員・郵送・オンライ",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定）全数 （客体数）約 300 （配布）郵送・オンライン （取集）",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査事項】 １． 産業廃棄物としての水銀を含む廃製品の中間処理量及び中間処理方法、",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "外の水銀を含む産業廃棄物の中間処理量及び中間処理方法、４．廃製品以外",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "のの処理量及び処理方法、６．廃棄物以外の水銀を含むものからの水銀回収",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【調査方法】 （選定）全数 （客体数）36,365 （配布）オンライン （取集）オンラ",
     "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -233,100 +225,48 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "勢や他都道府県の状況と照合することで、 観光行政の的確な実施に役立てること",
+    "url": "https://www.soumu.go.jp/main_content/000432276.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "url": "https://note.com/paguinu/n/n161fb26a6126",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/bizgram/n/n9a587c22ec50",
+    "url": "https://note.com/uedamath/n/nae5cd24433ea",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/well_living_ry/n/ncb3a0fe9188f",
+    "url": "https://note.com/kenko2024/n/na7db5c406f98",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ripla_business/n/n93006d62b537",
+    "url": "https://note.com/paguinu/n/n175e4c9bea71",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/t_isomatsu/n/na2492959fc04",
+    "url": "https://note.com/hiroshi_gomi/n/n2b41fe7fa1d3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n49f13e2d83fe",
+    "url": "https://note.com/makememo/n/n7ae565d6e7f0",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000666068.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/miyamoto_toukei/n/n679729da0d1b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tnishimaki/n/ndbaaed8d02be",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.digital.archives.go.jp/file/4841852",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/bunsekiya_tech/n/n4e79595f4897",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/kojinke/qa-2.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mof.go.jp/pri/reference/ssc/qa.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/surveyplan/p00500248001/download/ir0001",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://corp.neo-m.jp/column/marketing-research_150_samplesurvey-merit",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/meetings/iinkai_76/siryou_2.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html",
@@ -334,52 +274,72 @@
     "method": "http"
    },
    {
+    "url": "https://www.stat.go.jp/naruhodo/12_ppdac/plan/plan1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000334.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icrr.u-tokyo.ac.jp/~ono/lectures/2023basic_stat/mat05.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pref.toyama.jp/sections/1015/lib/kandokoro/1-02.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://r-portal.gmo-research.ai/trendnavi/articles/case-nrc-sample-survey/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.city.okayama.jp/shisei/0000020881.html",
+    "url": "https://instant.engineer/entry/sampling-inspection",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.issoh.co.jp/column/details/5994/",
+    "url": "https://www.soumu.go.jp/main_content/000596373.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mlit.go.jp/seisakutokatsu/census/houkoku/Rep2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Incoterms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oecd.org/en/publications/oecd-glossary-of-statistical-terms_9789264055087-en.html",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.asmarq.co.jp/column/column-cat/glossary/zensu-chousa/",
+    "url": "https://www.census.gov/foreign-trade/guide/sec2.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.cpgdatainsights.com/measure-sales/shipments-vs-retailsales/",
+    "url": "https://learn.g2.com/sales-terms",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule",
+    "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/mc86c04.pdf",
     "status": "ok",
-    "method": "browser"
+    "method": "pdf"
    },
    {
-    "url": "https://www.census.gov/foreign-trade/reference/definitions/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://catnmsplan.com/faq",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.salesgenie.com/blog/sales-pipeline-coverage/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/sales-use-tax-guide",
+    "url": "https://learn.microsoft.com/en-us/sql/relational-databases/statistics/statistics?view=sql-server-ver17",
     "status": "ok",
     "method": "http"
    }
@@ -389,165 +349,131 @@
   {
    "query": "統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か） site:note.com",
    "results": [
-    "https://note.com/keisemi/n/naf14ab3c9062",
-    "https://note.com/bizgram/n/n9a587c22ec50",
-    "https://note.com/well_living_ry/n/ncb3a0fe9188f",
-    "https://note.com/ripla_business/n/n93006d62b537",
-    "https://note.com/t_isomatsu/n/na2492959fc04",
-    "https://note.com/kagawatomo/n/n49f13e2d83fe",
-    "https://note.com/ogataka/n/n9da5cd1635fa",
-    "https://note.com/ai_driven/n/ne9dccae873ca",
-    "https://note.com/kagawatomo/n/n3899e67fd088",
-    "https://note.com/lucid_lotus6287/n/n2a14e21718e4"
+    "https://note.com/paguinu/n/n161fb26a6126",
+    "https://note.com/uedamath/n/nae5cd24433ea",
+    "https://note.com/kenko2024/n/na7db5c406f98",
+    "https://note.com/paguinu/n/n175e4c9bea71",
+    "https://note.com/hiroshi_gomi/n/n2b41fe7fa1d3",
+    "https://note.com/makememo/n/n7ae565d6e7f0",
+    "https://note.com/sutokei/n/n7312f3c07229"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か） note",
    "results": [
-    "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf",
-    "https://www.soumu.go.jp/main_content/000666068.pdf",
-    "https://note.com/miyamoto_toukei/n/n679729da0d1b",
-    "https://note.com/tnishimaki/n/ndbaaed8d02be",
-    "https://www.digital.archives.go.jp/file/4841852",
-    "https://note.com/bunsekiya_tech/n/n4e79595f4897",
-    "https://note.jp/n/n8522197d1ced",
-    "https://www.shl.co.jp/column/perspective/statistical-significance/",
-    "https://www.sprocket.bz/blog/20221018-sample.html",
-    "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html"
+    "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html",
+    "https://note.com/kenko2024/n/na7db5c406f98",
+    "https://www.stat.go.jp/naruhodo/12_ppdac/plan/plan1.html",
+    "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000334.html",
+    "https://www.icrr.u-tokyo.ac.jp/~ono/lectures/2023basic_stat/mat05.pdf",
+    "https://www.pref.toyama.jp/sections/1015/lib/kandokoro/1-02.pdf",
+    "https://r-portal.gmo-research.ai/trendnavi/articles/case-nrc-sample-survey/"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か） やり方",
    "results": [
-    "https://www.stat.go.jp/data/kojinke/qa-2.html",
-    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo.html",
-    "https://www.mof.go.jp/pri/reference/ssc/qa.htm",
-    "https://www.e-stat.go.jp/surveyplan/p00500248001/download/ir0001",
-    "https://corp.neo-m.jp/column/marketing-research_150_samplesurvey-merit",
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/meetings/iinkai_76/siryou_2.pdf",
-    "https://www.pref.miyagi.jp/documents/27337/654753.pdf",
+    "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html",
+    "https://www.stat.go.jp/naruhodo/12_ppdac/plan/plan1.html",
+    "https://instant.engineer/entry/sampling-inspection",
     "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000334.html",
-    "https://www.cross-m.co.jp/column/marketing/util55",
-    "https://www.onoff.ne.jp/blog/?p=14424"
+    "https://www.pref.toyama.jp/sections/1015/lib/kandokoro/1-02.pdf",
+    "https://www.icrr.u-tokyo.ac.jp/~ono/lectures/2023basic_stat/mat05.pdf",
+    "https://www.soumu.go.jp/main_content/000596373.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か） 事例",
    "results": [
     "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html",
-    "https://www.mof.go.jp/pri/reference/ssc/qa.htm",
-    "https://corp.neo-m.jp/column/marketing-research_150_samplesurvey-merit",
-    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo.html",
-    "https://r-portal.gmo-research.ai/trendnavi/articles/case-nrc-sample-survey/",
-    "https://www.city.okayama.jp/shisei/0000020881.html",
-    "https://www.issoh.co.jp/column/details/5994/",
-    "https://www.asmarq.co.jp/column/column-cat/glossary/zensu-chousa/",
-    "https://www.soumu.go.jp/main_content/000666068.pdf"
+    "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000334.html",
+    "https://www.mlit.go.jp/seisakutokatsu/census/houkoku/Rep2.pdf",
+    "https://www.pref.toyama.jp/sections/1015/lib/kandokoro/1-02.pdf",
+    "https://www.stat.go.jp/naruhodo/12_ppdac/plan/plan1.html",
+    "https://instant.engineer/entry/sampling-inspection",
+    "https://www.soumu.go.jp/main_content/000596373.pdf"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "checking statistical definitions coverage threshold member-only shipment vs sales",
    "results": [
-    "https://www.cpgdatainsights.com/measure-sales/shipments-vs-retailsales/",
-    "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule",
-    "https://www.census.gov/foreign-trade/reference/definitions/",
-    "https://catnmsplan.com/faq",
-    "https://www.salesgenie.com/blog/sales-pipeline-coverage/",
-    "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/sales-use-tax-guide",
-    "https://monday.com/blog/crm-and-sales/what-is-sales-pipeline-coverage/",
-    "https://dealhub.io/glossary/sales-statistics/",
-    "https://www.fec.gov/help-candidates-and-committees/lobbyist-bundling-disclosure/",
-    "https://www.dimins.com/blog/2026/01/29/shipments-depletions-sell-through-differences/"
+    "https://en.wikipedia.org/wiki/Incoterms",
+    "https://www.oecd.org/en/publications/oecd-glossary-of-statistical-terms_9789264055087-en.html",
+    "https://www.census.gov/foreign-trade/guide/sec2.html",
+    "https://learn.g2.com/sales-terms",
+    "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/mc86c04.pdf",
+    "https://learn.microsoft.com/en-us/sql/relational-databases/statistics/statistics?view=sql-server-ver17",
+    "https://ec.europa.eu/eurostat/statistics-explained/index.php"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com 統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か）",
    "results": [
-    "https://note.com/bearcapital/n/n4f3d135558b3",
-    "https://note.com/jack4manastalk/n/ne356da0a34cb",
+    "https://note.com/paguinu/n/n161fb26a6126",
+    "https://note.com/uedamath/n/nae5cd24433ea",
     "https://note.com/kenko2024/n/na7db5c406f98",
-    "https://note.com/makememo/n/n7ae565d6e7f0",
-    "https://note.com/statistics_ai/n/n205349f6d99d",
     "https://note.com/paguinu/n/n175e4c9bea71",
+    "https://note.com/makememo/n/n7ae565d6e7f0",
     "https://note.com/roselite/n/nda0bcd852d3e",
-    "https://note.com/hiroshi_gomi/n/n2b41fe7fa1d3",
-    "https://note.com/gadget_hack/n/nf2e41056ff6a",
-    "https://note.com/uedamath/n/nae5cd24433ea"
+    "https://note.com/sutokei/n/n7312f3c07229"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 11
+   "n_hits": 7
   },
   {
    "query": "site:x.com 統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か）",
    "results": [
     "https://x.com/tokuyobi/status/2060647415372259783",
-    "https://x.com/Sakura_Med_DSci/status/2117084361283760618",
-    "https://x.com/Gustav_Mononobe/status/2112725020472680713",
     "https://x.com/cyy6oajGf368946/status/2118543137463546145",
-    "https://x.com/AISTATSCH/status/2074858731809223086",
-    "https://x.com/cyy6oajGf368946/status/2118543288047415692",
-    "https://x.com/tru_isct/status/2083915567153770905"
+    "https://x.com/iwaoshumpei/status/2070672331379540140",
+    "https://x.com/peach20211/status/2118669578851246379",
+    "https://x.com/cyy6oajGf368946/status/2118364567243997694",
+    "https://x.com/Gustav_Mononobe/status/2112725020472680713",
+    "https://x.com/bot_kanazawa/status/2102382783327072664"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か）",
-   "results": [
-    "https://jp.linkedin.com/learning/cert-prep-corporate-activities-for-it-passport-31669299/8729025",
-    "https://jp.linkedin.com/pulse/statistical-sampling-market-research-what-its-types-?tl=ja",
-    "https://www.linkedin.com/posts/hiroyukimonma_工場での抜き取り検査と検査判定基準-イラスト図解-日本のものづくり品質管理-activity-7269624851126988800-WZ_c",
-    "https://www.linkedin.com/posts/shokamura_近況報告-english-follows-japanese-実務教育研究所-activity-7357251360871903232-BIC0",
-    "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3369083",
-    "https://jp.linkedin.com/pulse/why-statistics-terminology-especially-confusing-karen-grace-martin-3dfrc?tl=ja",
-    "https://jp.linkedin.com/pulse/wat-statistics-why-important-digital-elearning?tl=ja"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か）",
    "results": [
-    "https://www.facebook.com/PRI.MOF.Japan/posts/9月1日-法人企業統計調査-令和7年46月期令和6年度年次別調査の結果を公表いたしました下記リンクから調査の結果についてご確認いただけますのでどうぞご覧ください/1192735222894708/",
+    "https://www.facebook.com/100057139163656/posts/抽出統計用語集統計web-標本調査を行うために母集団から標本を選び出すこと-個体の選び方の違いで確率抽出法と非確率抽出法の二つに大きく分けられる統計学-サンプリ/4889213431148297/",
     "https://www.facebook.com/jscs.jp/",
+    "https://www.facebook.com/PRI.MOF.Japan/posts/9月1日-法人企業統計調査-令和7年46月期令和6年度年次別調査の結果を公表いたしました下記リンクから調査の結果についてご確認いただけますのでどうぞご覧ください/1192735222894708/",
     "https://www.facebook.com/koh.iwasaki/posts/世論調査は既に意味が無いと思う無論統計というものを多少齧ったものとしてごく少数のサンプルでも抽出法が適切なら全体を表現出来ることは知っているしかし現状全体を表現/26967837532869703/",
     "https://www.facebook.com/stat.japan/photos/総務省統計局からのお知らせ明日への統計2025を統計局ホームページに掲載しました統計調査の結果をグラフや図を用いてわかりやすく説明しています日本の社会経済の今の/1111615201002507/",
-    "https://www.facebook.com/smb.ricoh.co.jp/photos/新しいコラムを公開しました大量のアンケート結果やsnsの投稿から有益な情報を抽出したいそんなお悩みを解決するのがテキストマイニング-ですテキストマイニングは膨大/1287124113449998/",
     "https://www.facebook.com/chiikiokoshikyouryokutai/posts/農林水産省からのお知らせ農林水産統計調査-専門調査員を知っていますか農林水産省大臣官房統計部では実施する一部の統計調査において一般の方を専門調査員として任命雇用/1103569168476743/",
-    "https://www.facebook.com/JAISA.JAPAN/posts/自動認識市場調査報告自動認識システム関連製品の2024年出荷数量出荷金額2025年出荷数量予測出荷金額予測をまとめた自動認識市場調査報告書が完成しました順次会員/1112444967589826/"
+    "https://www.facebook.com/yamaguchikiyoshi/posts/最近政府の社会人口統計体系からデータを抽出してエクセルで弄るのが趣味になりつつある/25110240131915649/"
    ],
    "engines": [
     "ddgs:google"
@@ -557,69 +483,56 @@
   {
    "query": "統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か） note 社長",
    "results": [
-    "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf",
-    "https://www.meti.go.jp/statistics/tyo/syoudou/pdf/survey_report_r03.pdf",
-    "https://www.soumu.go.jp/main_content/000666068.pdf",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://note.com/nablas/n/n026b9d4624ec",
-    "https://note.com/bunsekiya_tech/n/n905bc3d35a79",
-    "https://www.e-stat.go.jp/surveyplan-ir-guide",
-    "https://note.com/tnishimaki/n/ndbaaed8d02be",
-    "https://www.digital.archives.go.jp/file/4841852",
-    "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html"
+    "https://www.stat.go.jp/naruhodo/12_ppdac/plan/plan1.html",
+    "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html",
+    "https://note.com/kenko2024/n/na7db5c406f98",
+    "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000334.html",
+    "https://www.icrr.u-tokyo.ac.jp/~ono/lectures/2023basic_stat/mat05.pdf",
+    "https://www.pref.toyama.jp/sections/1015/lib/kandokoro/1-02.pdf",
+    "https://instant.engineer/entry/sampling-inspection"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か） X 投稿",
    "results": [
-    "https://qiita.com/Mrs_P/items/6e7e34bec74c4f7bf0ee",
     "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.mof.go.jp/pri/reference/ssc/qa.htm",
-    "https://www.insource-da.co.jp/dxpedia/2412_01.html",
-    "https://www.meti.go.jp/statistics/tyo/syoudou/result-4.html",
-    "https://engineering-technology.brexa.com/blog/technavi/monozukuri-statistics-3-significance-test/",
-    "https://researto.com/column/statistical-significance-p-value-marketing/",
-    "https://note.com/miyamoto_toukei/n/n679729da0d1b",
-    "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000334.html"
+    "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000334.html",
+    "https://www.stat.go.jp/naruhodo/12_ppdac/plan/plan1.html",
+    "https://www.pref.toyama.jp/sections/1015/lib/kandokoro/1-02.pdf",
+    "https://www.icrr.u-tokyo.ac.jp/~ono/lectures/2023basic_stat/mat05.pdf",
+    "https://www.soumu.go.jp/main_content/000596373.pdf",
+    "https://instant.engineer/entry/sampling-inspection"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 18
+   "n_hits": 7
   },
   {
    "query": "checking statistical definitions coverage threshold member-only shipment vs sales site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/top-content/sales/identifying-high-value-leads/defining-qualified-leads-for-sales-and-marketing/",
-    "https://www.linkedin.com/in/jamesmdstewart",
-    "https://www.linkedin.com/in/john-aven-phd",
-    "https://www.linkedin.com/in/charlie-o-connor-7a6953106",
-    "https://ie.linkedin.com/in/dskenny",
-    "https://www.linkedin.com/in/yue-shentu-97136818",
-    "https://bg.linkedin.com/in/kienduytran",
-    "https://www.linkedin.com/in/shivi-nigam",
-    "https://www.linkedin.com/in/esammer",
-    "https://www.linkedin.com/in/staufferandy"
+    "https://www.linkedin.com/posts/haewon-jung-26a89285_the-3-pipeline-coverage-threshold-activity-7526194676077547520--iMb",
+    "https://www.linkedin.com/top-content/corporate-social-responsibility/debunking-industry-myths/high-sales-coverage-misconceptions/",
+    "https://business.linkedin.com/sell/resources/sales-terms",
+    "https://business.linkedin.com/sell/resources/sales-terms/sales-quota",
+    "https://uk.linkedin.com/in/lucasperraudin",
+    "https://www.linkedin.com/top-content/sales/sales-planning/sales-coverage-planning-tips/",
+    "https://www.linkedin.com/pulse/analyzing-sales-coverage-maps-espatial"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ29頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ21頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 24,
+ "runs": 25,
  "first_researched_at": "2026-11-05T05:36:39.709245+00:00"
 }

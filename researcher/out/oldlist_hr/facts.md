@@ -1,4 +1,4 @@
-# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・2135社）
+# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・2214社）
 
 ## 1000Kelvin
 - 公式URL：https://www.1000kelvin.com（given）
@@ -60,6 +60,98 @@
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+
+## 11X
+- 公式URL：https://www.11x.ai/（given）
+- 株主：$26M（https://getlatka.com/companies/11x.ai・3回目）
+- 採用・広告の製品：
+  - 「11x provides AI sales agents for inbound, outbound and expansion. Every inbound lead answered in under a minute. Reps own every deal.」（https://www.11x.ai/・1回目）
+  - 「"The big benefit for me is the scale we can do with outbound now, and the efficiency. There has been a big reduction in manual work and the handling of information. We now have an all-in-one system that works in the background to continuously source and capture leads, and that is very valuable to us."」（https://www.11x.ai/・1回目）
+  - 「"The time saved with 11x has been exponential. All of the monotonous work of multi-step cadences, research, prospecting, and message generation takes quite a bit of time. 11x cut it down dramatically."」（https://www.11x.ai/・1回目）
+  - 「Sales Development Representative」（https://www.11x.ai/・1回目）
+  - 「Digital Marketing Director」（https://www.11x.ai/・1回目）
+  - 「"We chose 11x for their commitment to partnership. They were willing to build with us, experiment, and learn what works. We didn't know what was possible at first, but the quality of the output now is incredibly impressive."」（https://www.11x.ai/・1回目）
+  - 「“The conversations were natural and drove prospects to take the next step. Within just three months, Julian matched rep conversion rates with two-minute response times, without losing the human touch that matters.”」（https://www.11x.ai/・1回目）
+  - 「“Alice turned outbound into inbound for our team, and Julian helped us focus on qualified demos with full context. We’re now converting over 50% of demos to subscriptions and scaling pipeline without hiring more headcount.”」（https://www.11x.ai/・1回目）
+  - 「“With 11x, we’ve doubled the number of qualified outbound meetings booked, while drastically reducing the manual effort required to source and engage the right prospects.”」（https://www.11x.ai/・1回目）
+  - 「Chat agents built to answer instantly and qualify prospects without a form.」（https://www.11x.ai/・1回目）
+  - 「Social agents built to engage prospects and generate leads.」（https://www.11x.ai/・1回目）
+  - 「Re-engage inactive leads or closed lost leads. De-anonymize your website visitors and nurture them. Real-time contact data built in.」（https://www.11x.ai/・1回目）
+- 製造業の実績：
+  - 「Trusted by data-driven revenue teams:」（https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database・1回目）
+  - 「Trusted by marketing and growth teams driving pipeline:」（https://www.11x.ai/solutions/marketing・1回目）
+  - 「Trusted by leading sales teams:」（https://www.11x.ai/solutions/sales・1回目）
+  - 「Trusted by growth-stage companies scaling pipeline:」（https://www.11x.ai/solutions/growth・1回目）
+  - 「Trusted by leading RevOps teams:」（https://www.11x.ai/solutions/revops・1回目）
+  - 「Trusted by enterprise revenue teams:」（https://www.11x.ai/solutions/enterprise・1回目）
+  - 「SOC 2 Type II certified, CASA Tier III compliant, and regularly penetration tested. Trusted by Fortune 1000 companies with a dedicated customer success team on every account.」（https://www.11x.ai/solutions/enterprise・1回目）
+  - 「Owners, operators, and software vendors across commercial real estate, retail, healthcare, and higher education build on Mapped as their single source of truth.」（https://www.11x.ai/case-study/mapped・1回目）
+  - 「Checkr is the modern, AI-first data platform built to power safe and fair decisions. Checkr is trusted by companies of all sizes to help millions of people get verified during every major life decision, including getting a new job, buying a new house, going on a date, or hiring care for loved ones.」（https://www.11x.ai/case-study/checkr・1回目）
+  - 「MMB Networks designs and manufactures IoT connectivity solutions for smart energy applications. They serve utilities and energy manufacturers, providing end-to-end development from concept to deployment at scale.」（https://www.11x.ai/case-study/mmb-networks・1回目）
+  - 「If a returned product, claimed as defective by the customer, is found to have no defects upon inspection by the manufacturer, we will refund the amount after deducting the round-trip shipping cost and a return processing fee (50%) from the product price.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「The problem is caused by improper repair or adjustment made by anyone other than a Manufacturer Service Center.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+- 再販・ホワイトラベル：
+  - 「Flint let us go from waiting weeks on agencies to just... doing it ourselves in an afternoon. We can go from a spreadsheet to 20 industry pages in just one session. This is game-changing for our go-to-market velocity. We're migrating off Webflow.」（https://www.flint.com/customers/11x・3回目）
+  - 「Website management was sending requests 'into the ether' to agencies. We needed dozens of pages for different industries, campaigns, and competitors, but every request meant weeks of back-and-forth.」（https://www.flint.com/customers/11x・3回目）
+  - 「Rather than continue waiting on agencies,」（https://www.flint.com/customers/11x・3回目）
+  - 「Before Flint, page creation flowed through external agencies. One person managed all requests, coordinating timelines and revisions.」（https://www.flint.com/customers/11x・3回目）
+- 日本の担い手：
+  - 「[BN0157-11X] CITIZEN PROMASTER ECO-DRIVE 200M DIVER JAPAN MOV'T JDM」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「All items sold by Japan-Select.com are 100% genuine, authentic and brand new with their original serial numbers intact (where applicable).」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「Regarding the country of manufacture for watches, watches made in Japan are labeled as “Made in Japan” in the product title. If the product title does not include “Made in Japan,” the watch is not made in Japan.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「JAPAN Movt Cased in CHINA」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「Please ensure you clearly mark the outside of the box with the wording “Returned Goods – Failed Sale”. Please also mark this clearly on the customs declaration (CN22 and /or CN23) on the outside of the packaging. Failure to follow these instructions could result in the parcel being refused access into the JAPAN and being returned to sender.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「JAPAN-SELECT.COM reserves the right to refuse returns that are unauthorized. If an unauthorized return is accepted, JAPAN-SELECT.COM will deduct a 50% administrative/re-stocking fee from the refund.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「JAPAN-SELECT.COM will not accept returned merchandise that does not follow the terms and conditions of the returns policy. Such items will be returned to the sender at the original shipment address.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「If you’ve done all of this and you still have not received your refund yet, please contact us at info@japan-select.com.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「info@japan-select.com」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「Casio, Seiko Alba, Seiko Wired, Citizen Wicca, Orient, Garrack, Angel Clover, Issey Miyake, Baroque, Voltage, Undone: 1 Year Japan Warranty」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「If anything happens to the item, please notify this store by email(info@japan-select.com).」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「Watches made in Japan are labeled as "Made in Japan" in the product title.」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+- 規模・親会社：
+  - 「For frontier revenue teams」（https://www.11x.ai/・1回目）
+  - 「agents that drive revenue」（https://www.11x.ai/・1回目）
+  - 「Revenue Operations Automation Lead」（https://www.11x.ai/・1回目）
+  - 「Chief Revenue Operations Officer」（https://www.11x.ai/・1回目）
+  - 「that turn conversations into revenue」（https://www.11x.ai/・1回目）
+  - 「Voice agents built to qualify and convert inbound demand, and drive expansion revenue.」（https://www.11x.ai/・1回目）
+  - 「Revenue agents that do the work in one unified platform. Across all channels.」（https://www.11x.ai/・1回目）
+  - 「Turn interest into revenue.」（https://www.11x.ai/・1回目）
+  - 「Job changes, tech stack shifts, and funding events are part of the record, not a separate dashboard to cross-reference.」（https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database・1回目）
+  - 「Trusted by data-driven revenue teams:」（https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database・1回目）
+  - 「Chief Revenue Operations Officer」（https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database・1回目）
+  - 「See which signals, plays, and channels drive real pipeline. Attribution connected to revenue, not vanity metrics.」（https://www.11x.ai/solutions/marketing・1回目）
+- 連絡先：
+  - 「Please enter a valid email address.」（https://www.11x.ai/・1回目）
+  - 「"We’ve achieved a 9.7% reply rate for outbound emails across thousands of emails, nearly double the industry average. We would never have that using templated responses. 11x's personalization increases the chance of reply, and it has led to real results for us."」（https://www.11x.ai/・1回目）
+  - 「Email & social agents built to research every account, craft a relevant message, and earn the reply.」（https://www.11x.ai/・1回目）
+  - 「Chat agents engage on-site or phone agents call back form-fills while intent is high. Follow up across SMS, WhatsApp, and email.」（https://www.11x.ai/・1回目）
+  - 「Coordinate email, social, and dials in one unified sequence. Deliverability managed in house across channels.」（https://www.11x.ai/・1回目）
+  - 「Two-way conversations across voice, chat, email, SMS and WhatsApp, and a human dialer. Engage with prospects on whichever channel they prefer.」（https://www.11x.ai/・1回目）
+  - 「Every record is checked before our agents use it. Emails are validated, titles confirmed, and company details refreshed so nothing goes out against stale information.」（https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database・1回目）
+  - 「Run automated campaigns across website, chatbot, voice, SMS, WhatsApp, and email. Drive event attendance and follow up with no-shows automatically. Every channel runs from one platform without fragmented workflows.」（https://www.11x.ai/solutions/marketing・1回目）
+  - 「Voice agents pick up instantly, qualify on the conversation, and book meetings or transfer to the right rep. No voicemail, no hold queues. Reps get qualified conversations with full context.」（https://www.11x.ai/solutions/sales・1回目）
+  - 「Prospecting, enrichment, sequencing, multi-channel (phone, email, SMS, chat, social), routing, and reporting. One data model, one place to manage it.」（https://www.11x.ai/solutions/revops・1回目）
+  - 「“We sourced new records through one tool, then fed those records into our CRM, and then used a third tool to send the emails,” said Kenny. “From there, sales reps handled LinkedIn separately through Sales Navigator.”」（https://www.11x.ai/case-study/ansarada・1回目）
+  - 「“It often took us multiple weeks to go from a campaign idea to sending the first email. And when we did get messages out, they had no personalization or context, they were just generic templates.”」（https://www.11x.ai/case-study/ansarada・1回目）
+- 検索結果の抜粋：
+  - 「11x : AI Sales Agents for Inbound, Outbound & Expansion — 11x : AI Sales Agents for Inbound, Outbound & Expansion 11x https://www.11x.ai」（https://www.11x.ai/・3回目）
+  - 「CITIZEN PROMASTER ECO-DRIVE 200M DIVER BN0157- 11X — CITIZEN PROMASTER ECO-DRIVE 200M DIVER BN0157- 11X japan-select https://japan-select.com > products」（https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_・3回目）
+  - 「AIエージェントの注目株 11x で発覚した数々の問題、企業文化 ... — AIエージェントの注目株 11x で発覚した数々の問題、企業文化 ... 日経クロステック https://xtech.nikkei.com > atcl > nxt > column」（https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/・3回目）
+  - 「11x - LinkedIn — 11x - LinkedIn LinkedIn https://www.linkedin.com > 11x-ai」（https://www.linkedin.com/company/11x-ai・3回目）
+  - 「11x San Francisco Office: Careers, Perks + Culture — 11x San Francisco Office: Careers, Perks + Culture Built In San Francisco https://www.builtinsf.com > 11x」（https://www.builtinsf.com/company/11x・3回目）
+  - 「How 11x Built Deep Research Agents with Letta — How 11x Built Deep Research Agents with Letta Letta https://www.letta.com > 11x」（https://www.letta.com/case-studies/11x/・3回目）
+  - 「11x Customers : AI Voice Agent and Outbound Results — 11x Customers : AI Voice Agent and Outbound Results 11x https://www.11x.ai > customers」（https://www.11x.ai/customers・3回目）
+  - 「11x Case Study : 3x Conversion and Thousands of Leads - Flint — 11x Case Study : 3x Conversion and Thousands of Leads - Flint flint.com https://www.flint.com > 11x」（https://www.flint.com/customers/11x・3回目）
+  - 「Become a Partner - 11x — Become a Partner - 11x 11x https://www.11x.ai > become-a-partner」（https://www.11x.ai/become-a-partner・3回目）
+  - 「11x Manifesto — 11x Manifesto 11x https://www.11x.ai > 11x-manifesto」（https://www.11x.ai/11x-manifesto・3回目）
+  - 「11x , an AI startup once hailed as the next big thing ... - LinkedIn — 11x , an AI startup once hailed as the next big thing ... - LinkedIn LinkedIn https://www.linkedin.com > posts > d...」（https://www.linkedin.com/posts/davidsonoturu_11x-an-ai-startup-once-hailed-as-the-next-activity-7326481830172418048-IIlJ・3回目）
+  - 「a16z- and Benchmark-backed 11x has been claiming ... — a16z- and Benchmark-backed 11x has been claiming ... TechCrunch https://techcrunch.com > 2025/03/24」（https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/・3回目）
+- 創業年度：記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）
+- 料金：記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）
 
 ## 1Stcollab
 - 公式URL：https://1stcollab.com/（given）
@@ -420,6 +512,35 @@
 - 所在地：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部25頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部25頁・検索12回）
 
+## 42Floors
+- 公式URL：http://42floors.com（given）
+- 採用・広告の製品：
+  - 「Property Management Market Size, Share & Covid-19 Impact Analysis, By Component (Software, Services), By Deployment (Cloud, On-Premises), By Application (Residential, Commercial), By End-User (Property Managers, Housing Associations, Real Estate Agents, and Others) and Regional Forecast, 2021-2028」（https://contech.jp/yardi/・3回目）
+  - 「また、Yardi Breeze Premireという上位製品を選択すると、AIによるチャットボットの導入や経理やインボイスの発行自動化も可能です」（https://contech.jp/yardi/・3回目）
+  - 「Yardi Breezeは1戸あたり月額1ドル、Yardi Breeze Premireは1戸あたり月額2ドル（いずれも最低契約価格は月100ドル）からとなっています」（https://contech.jp/yardi/・3回目）
+  - 「シンプルで使いやすいプラットフォームを求める顧客に対してユーザーフレンドリーなUX/UIの製品を提供しており、最低価格は、基本製品のProperty Manager（プロパティ マネージャー）は月額250ドルです」（https://contech.jp/yardi/・3回目）
+  - 「商業施設ベースで167戸未満のポートフォリオを検討する場合、Yardi Breezeが選択肢となり、1000戸以上のポートフォリオではYardi VoyagerとAppFolio Proを比較して前者が価格優位となります」（https://contech.jp/yardi/・3回目）
+  - 「42Floors was founded in November of 2011 with the vision of making it easy to discover and create your dream office space. Based in San Francisco, the 42Floors team is made up of experienced entrepreneurs, engineers, and real estate professionals. All with a passion for making the commercial real estate search process easier for everyone.」（https://www.ycombinator.com/companies/42floors・3回目）
+- 規模・親会社：
+  - 「2015年にNASDAQへの上場を果たしています」（https://contech.jp/yardi/・3回目）
+  - 「*Acquired by Knotel in 2018」（https://www.ycombinator.com/companies/42floors・3回目）
+- 検索結果の抜粋：
+  - 「42Floors - LinkedIn — 42Floors - LinkedIn LinkedIn https://www.linkedin.com > 42floors」（https://www.linkedin.com/company/42floors・3回目）
+  - 「Yardi Acquires 42Floors .com - Yardi Corporate Blog — Yardi Acquires 42Floors .com - Yardi Corporate Blog Yardi https://www.yardi.com > blog > yardi...」（https://www.yardi.com/blog/yardi-acquires-42floors-com/・3回目）
+  - 「42Floors - Facebook — 42Floors - Facebook Facebook https://www.facebook.com > ... > Other > Brand > Website」（https://www.facebook.com/42floors/・3回目）
+  - 「42Floors - Crunchbase Company Profile & Funding — 42Floors - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > 42floors」（https://www.crunchbase.com/organization/42floors・3回目）
+  - 「42Floors : We make it easy to search for office space. — 42Floors : We make it easy to search for office space. Y Combinator https://www.ycombinator.com > 42fl...」（https://www.ycombinator.com/companies/42floors・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+
 ## 42Technologies
 - 公式URL：https://42technologies.com（given）
 - 採用・広告の製品：
@@ -473,6 +594,94 @@
 - 料金：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）
+
+## 4JET Holding GmbH
+- 公式URL：https://www.4jet.de/en/（given）
+- 採用・広告の製品：
+  - 「We develop cutting-edge laser systems for precise cleaning, glass cutting, and preparation of delicate, technical surfaces. Our solutions are used worldwide in demanding industries, delivering unmatched accuracy and efficiency.」（https://www.4jet.de/en/・1回目）
+  - 「Prototype Laser System Successfully Demonstrated Technology's Feasibility」（https://www.4jet.de/en/・1回目）
+  - 「Discover our wide range of cutting-edge laser technology for glass processing.」（https://www.4jet.de/en/・1回目）
+  - 「As the technology leader in laser glass processing, we set the benchmark for innovation – powered by a dedicated R&D team, comprehensive tool platforms for wafers and glass substrates of all sizes, and an IP library of over 60 patent families.」（https://www.4jet.de/en/・1回目）
+  - 「We have obtained a preliminary injunction against Cloud Laser during the world-leading trade fair glasstec.」（https://www.4jet.de/en/・1回目）
+  - 「District Court of Düsseldorf prohibits chinese supplier from offering and selling patent-infringing glass cutting systems in Germany.」（https://www.4jet.de/en/・1回目）
+  - 「We combine advanced laser process technology, intelligent software, and automation with global support to enable high-volume production across the entire lifecycle.」（https://www.4jet.de/en/・1回目）
+  - 「We master the art of using pulsed lasers for precise ablation or modification of delicate materials. We can create a vast range of outcomes for a variety of applications by adjusting wavelength, power, energy density, and beam shaping.」（https://www.4jet.de/en/・1回目）
+  - 「Freeform, ultra-precise cutting of glass with our patented Bessel Beam technology.」（https://www.4jet.de/en/・1回目）
+  - 「Optimizing uniformity by selective laser ablation of excess rubber from the tire beads.」（https://www.4jet.de/en/・1回目）
+  - 「Precise hole formation without retooling, water, or mechanical drills.」（https://www.4jet.de/en/・1回目）
+  - 「Thin-Film Processing:」（https://www.4jet.de/en/・1回目）
+- 製造業の実績：
+  - 「Manufacturer of industrial laser systems and equipment」（https://www.4jet.de/en/・1回目）
+  - 「for industrial applications.」（https://www.4jet.de/en/・1回目）
+  - 「Fewer fuel emissions when flying, lower noise emissions when driving, less manufacturing waste, and higher-efficiency solar panels? Our solutions move the needle toward more sustainability and better economics.」（https://www.4jet.de/en/・1回目）
+- 規模・親会社：
+  - 「Employees from 25 different home countries」（https://www.4jet.de/en/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）
+
+## 64Xbio
+- 公式URL：http://www.64xbio.com（given）
+- 採用・広告の製品：
+  - 「A comprehensive platform and product suite for」（https://64xbio.com/・1回目）
+  - 「platform is designed to unlock the scale these therapies need to survive. We combine massively parallelized screens with computational insights to engineer high yield cell lines and production technologies — accelerating the manufacturing of advanced therapies from the inside out.」（https://64xbio.com/・1回目）
+  - 「High yield AAV production system built for performance across multiple serotypes, payloads, and manufacturing scales.」（https://64xbio.com/・1回目）
+  - 「. High yield lentiviral vector production system built to support ex vivo and in vivo CAR-T programs.」（https://64xbio.com/・1回目）
+  - 「High yield biologics production system for antibodies and next generation protein therapeutics.」（https://64xbio.com/・1回目）
+  - 「64x Bio Launches LV Apex Suite, Expanding Its CellMap-Driven VectorSelect Platform Into Lentiviral Vector Production」（https://64xbio.com/・1回目）
+  - 「VectorSelect enables bespoke cell line development — tailoring genetic and process alterations for peak production of your proprietary therapeutic. We can start from your existing cell line or develop one from ours.」（https://64xbio.com/licensing-partnerships・1回目）
+  - 「VectorSelect can optimize cell lines for other biologics, tailoring both genetic and process parameters to the unique biology and production demands of your asset.」（https://64xbio.com/licensing-partnerships・1回目）
+  - 「64x is an interdisciplinary team of scientists, engineers, and entrepreneurs on a mission to help next generation medicines reach the world. We’re combining our expertise in genetic engineering, cell line development, and computational biology, to create the foundation for scalable medicines.」（https://64xbio.com/company・1回目）
+  - 「をもとに、Proglenth編集部が独自に見出し・要約・解説を加えて整理したものです」（https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus・3回目）
+  - 「Proglenth（proglenth.com）」（https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus・3回目）
+  - 「https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus」（https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus・3回目）
+- 製造業の実績：
+  - 「The future of medicine is taking shape, but scaling it remains a challenge. Some of the biggest breakthroughs in next generation therapies are being held back by manufacturing constraints. The science is moving fast, but the infrastructure is still catching up.」（https://64xbio.com/・1回目）
+  - 「platform is designed to unlock the scale these therapies need to survive. We combine massively parallelized screens with computational insights to engineer high yield cell lines and production technologies — accelerating the manufacturing of advanced therapies from the inside out.」（https://64xbio.com/・1回目）
+  - 「High yield AAV production system built for performance across multiple serotypes, payloads, and manufacturing scales.」（https://64xbio.com/・1回目）
+  - 「64x is rebuilding the foundation of manufacturing for next generation medicines. By enabling scale where it didn’t exist before, we’re on a mission to make transformative therapies accessible to the patients they were designed for.」（https://64xbio.com/company・1回目）
+  - 「64x Bio Unveils AAV Apex Suite to Address Gene Therapy Manufacturing Bottlenecks」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「64x Bio launches AAV Apex Suite, a high-yield manufacturing platform powered by VectorSelect, to tackle the cost and scalability challenges limiting gene therapy’s potential.」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「, a high-performance product line aimed at solving one of gene therapy’s most pressing issues: manufacturing constraints. The launch follows the formation of strategic collaborations with five leading global biopharma and CDMO partners, underscoring industry demand for improved viral vector production.」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「Gene therapies hold transformative potential, but their reach has been limited by high manufacturing costs and low scalability. AAV Apex Suite tackles this challenge head-on, offering」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「"The grand challenges for gene therapies have shifted from target organ specificity and how to fit large genes into small capsids to the challenge of low-cost, high-quality manufacturing of AAV therapies. So it is with great pleasure that we see this milestone from 64x," said」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「The launch of AAV Apex Suite comes at a critical time for gene therapy manufacturing. Five prominent biopharma and CDMO partners have already committed to collaborations, highlighting the urgency to resolve production limitations. While AAV Apex Suite currently supports」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「Biomanufacturing & Scale-Up」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「64x Bio Launches AAV Apex Suite to Power the Next Generation of Gene Therapy Manufacturing」（https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing・3回目）
+- 規模・親会社：
+  - 「The seeds for what would become 64x Bio’s technology were first planted during CEO and co-founder Alexis Rovner’s postdoctoral research in the Harvard University laboratory of George Church, PhD. Church is listed as a co-founder of 64x Bio as well as a member of its scientific advisory board. The company was founded in 2017 and has raised over $59 million in seed funding.」（https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/・3回目）
+  - 「Biotech IPOs: Tracking the market for new public offerings」（https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/・3回目）
+  - 「Market research isn't the most exciting part of a young scientist's work — but for one researcher, it turned into a business opportunity.」（https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1・3回目）
+  - 「Alexis Rovner had been looking into new ways of sequencing genes as part of her postdoctoral research under prolific biotech founder Dr. George Church. But she stumbled upon a problem while doing market research: people developing new types of medicines called cell and gene therapies generally need to use special viruses to deliver them deep into the body, called viral vectors. Yet it is」（https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1・3回目）
+  - 「64x Bio's research involves special viral vectors that deliver gene therapies to a specific part of the body. Right now, technicians have to brew large vats of cells to get a small amount of useable viruses.」（https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1・3回目）
+- 連絡先：
+  - 「info@64xbio.com」（https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing・3回目）
+  - 「Leaked emails reveal a top MIT professor and biotech founder has been placed on leave following a sexual harassment investigation」（https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1・3回目）
+- 検索結果の抜粋：
+  - 「64x Bio、レンチウイルス製造向け「LV Apex Suite」を発表 ... — 64x Bio、レンチウイルス製造向け「LV Apex Suite」を発表 ... proglenth.com https://www.proglenth.com > 製品ニュース」（https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus・3回目）
+  - 「64x | Enabling next generation medicines — 64x | Enabling next generation medicines 64x Bio https://64xbio.com」（https://64xbio.com/・3回目）
+  - 「64x Bio - LinkedIn — 64x Bio - LinkedIn LinkedIn https://www.linkedin.com > 64xbio」（https://www.linkedin.com/company/64xbio・3回目）
+  - 「64x Bio Unveils AAV Apex Suite to Address Gene Therapy ... — 64x Bio Unveils AAV Apex Suite to Address Gene Therapy ... SynBioBeta https://www.synbiobeta.com > read」（https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks・3回目）
+  - 「Licensing & Partnerships - 64x Bio — Licensing & Partnerships - 64x Bio 64x Bio https://64xbio.com > licensing-partne...」（https://64xbio.com/licensing-partnerships・3回目）
+  - 「64x Bio Launches AAV Apex Suite to Power the Next ... — 64x Bio Launches AAV Apex Suite to Power the Next ... 64x Bio https://64xbio.com > articles > 64x-bi...」（https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing・3回目）
+  - 「64x Bio — 64x Bio 64x Bio https://64xbio.com」（https://64xbio.com/・3回目）
+  - 「64x Bio - Overview, News & Similar companies | ZoomInfo.com — 64x Bio - Overview, News & Similar companies | ZoomInfo.com ZoomInfo https://www.zoominfo.com > ...」（https://www.zoominfo.com/c/64x-bio/538294786・3回目）
+  - 「64x Bio - Crunchbase Company Profile & Funding — 64x Bio - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > 64-x-...」（https://www.crunchbase.com/organization/64-x-mountain-view-california・3回目）
+  - 「Pitch Deck: 64x Bio Raises $55 Million for Cell, Gene Therapy ... — Pitch Deck: 64x Bio Raises $55 Million for Cell, Gene Therapy ... Business Insider https://www.businessinsider.com > ...」（https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）
 
 ## ⭐️6Kinc
 - 公式URL：https://www.6kinc.com（given）
@@ -756,6 +965,60 @@
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）
+
+## ACSYS Lasertechnik GmbH
+- 公式URL：https://acsyslaser.com/（given）
+- 採用・広告の製品：
+  - 「Ihr Experte für hochpräzise Lasersysteme zum Gravieren, Markieren, Strukturieren, Schneiden und Schweißen.」（https://acsyslaser.com/・1回目）
+  - 「Hardware, Software und Prozesse」（https://acsyslaser.com/・1回目）
+  - 「ACSYS ist führender Anbieter hochpräziser Standard- und Spezialmaschinen im Bereich Lasertechnik, ganz gleich, ob es um das Gravieren, Markieren, Strukturieren, Schneiden oder Schweißen von Materialien geht.」（https://acsyslaser.com/・1回目）
+  - 「Unsere Produkte & Lösungen」（https://acsyslaser.com/・1回目）
+  - 「für höchste Ansprüche」（https://acsyslaser.com/・1回目）
+  - 「Hochpräzise Lasertechnik zum Gravieren, Markieren,」（https://acsyslaser.com/・1回目）
+  - 「Precision Lasersysteme」（https://acsyslaser.com/・1回目）
+  - 「µ-Präzision für höchste Anforderungen」（https://acsyslaser.com/・1回目）
+  - 「Die kleinste Goldmünze der Welt ist eine Erfolgsgeschichte. Erfahren Sie, wie das Motiv auf dem Prägestempel realisiert wurde und welche Rolle ein Femtosekundenlaser und eine patentierte ACSYS Technologie dabei spielten.」（https://acsyslaser.com/・1回目）
+  - 「Von der digitalen Gestaltung bis zur fertigen Münze – ein Zusammenspiel aus innovativer Designsoftware, hochpräziser Lasertechnologie und traditioneller Prägekunst.」（https://acsyslaser.com/・1回目）
+  - 「Ob Metropolregion Stuttgart, sächsische Idylle oder Übersee: Bei ACSYS erwartet Sie neben vielversprechenden Entwicklungsmöglichkeiten eine wertschätzende Unternehmenskultur sowie vielfältige und vor allem interessante Aufgaben.」（https://acsyslaser.com/・1回目）
+  - 「Erfahrung, Kompetenz und Pioniergeist für hochpräzise Laserlösungen」（https://acsyslaser.com/・1回目）
+- 製造業の実績：
+  - 「The first day of Advanced Engineering 2024 has been productive and insightful, with a wide range of discussions at the ACSYS booth focused on the intersection of laser technology and automation in the engineering and manufacturing sectors.」（https://www.xing.com/pages/acsyslasertechnikgmbh・3回目）
+- 規模・親会社：
+  - 「Erklärung zur Barrierefreiheit」（https://acsyslaser.com/infocenter/acsys-customer-success-stories/・1回目）
+  - 「Erklärung zur Barrierefreiheit」（https://acsyslaser.com/kontakt/ansprechpartner/・1回目）
+  - 「Ein Fall für den BARRACUDA」（https://acsyslaser.com/case-study/extravagante-raddesigns-automatisiert-lasern/・1回目）
+  - 「Standardanlage BARRACUDA」（https://acsyslaser.com/case-study/extravagante-raddesigns-automatisiert-lasern/・1回目）
+  - 「Borbet entschied sich bei der Anlage für den aus dem Pilotprojekt bekannten BARRACUDA」（https://acsyslaser.com/case-study/extravagante-raddesigns-automatisiert-lasern/・1回目）
+  - 「Recruiter / Talent Acquisition Specialist (m/w/d)」（https://www.xing.com/pages/acsyslasertechnikgmbh・3回目）
+  - 「See all 32 employees on XING」（https://www.xing.com/pages/acsyslasertechnikgmbh・3回目）
+  - 「Discover all 32 employees on XING.」（https://www.xing.com/pages/acsyslasertechnikgmbh・3回目）
+- 連絡先：
+  - 「Die Einwilligung zur Verarbeitung kann jederzeit telefonisch unter Telefon +49 (0)7154 808 75 0 oder per E-Mail」（https://acsyslaser.com/infocenter/acsys-customer-success-stories/・1回目）
+  - 「Die Einwilligung zur Verarbeitung kann jederzeit telefonisch unter Telefon +49 7967 152 0 oder per E-Mail」（https://acsyslaser.com/infocenter/acsys-customer-success-stories/・1回目）
+  - 「widerrufen werden. Die von Ihnen angegebenen Daten werden zum Zweck der Bearbeitung Ihrer Anfrage von ACSYS Lasertechnik GmbH verarbeitet. Die Daten werden nicht an Dritte weitergegeben. Die Einwilligung zur Verarbeitung kann jederzeit telefonisch unter Telefon +49 (0)7154 808 75 0 oder per E-Mail」（https://acsyslaser.com/infocenter/acsys-customer-success-stories/・1回目）
+  - 「Die Einwilligung zur Verarbeitung kann jederzeit telefonisch unter Telefon +49 (0)7154 808 75 0 oder per E-Mail」（https://acsyslaser.com/kontakt/ansprechpartner/・1回目）
+  - 「Die Einwilligung zur Verarbeitung kann jederzeit telefonisch unter Telefon +49 7967 152 0 oder per E-Mail」（https://acsyslaser.com/kontakt/ansprechpartner/・1回目）
+  - 「widerrufen werden. Die von Ihnen angegebenen Daten werden zum Zweck der Bearbeitung Ihrer Anfrage von ACSYS Lasertechnik GmbH verarbeitet. Die Daten werden nicht an Dritte weitergegeben. Die Einwilligung zur Verarbeitung kann jederzeit telefonisch unter Telefon +49 (0)7154 808 75 0 oder per E-Mail」（https://acsyslaser.com/kontakt/ansprechpartner/・1回目）
+- 検索結果の抜粋：
+  - 「ACSYS Lasertechnik GmbH - Your expert for high-precision ... — ACSYS is a leading supplier of high-precision standard and special machines in the field of laser technology, providing systems for engraving, marking, structuring, cutting or welding of materials.」（https://acsyslaser.com/en/・3回目）
+  - 「Acsys Lasertechnik GmbH 激光系统 烧蚀激光系统 切割激光系统 打标激... — Acsys Lasertechnik GmbH专业生产： 激光系统；烧蚀激光系统；切割激光系统；打标激光系统；划线雕刻激光系统；焊接激光系统 Acsys Lasertechnik GmbH产品包括： 激光系统；烧蚀激光系统；切割激光系统；打标激光…」（https://zhuanlan.zhihu.com/p/462931075・3回目）
+  - 「ACSYS Lasertechnik GmbH - Your expert for high-precision ... — ACSYS laser systems: standard and special machines for high-precision engraving, marking, structuring, cutting and welding.」（https://acsyslaser.com/en/・3回目）
+  - 「Locations - ACSYS Lasertechnik GmbH — ACSYS locations: With our worldwide locations and partners for service and sales, we are always close to you.」（https://acsyslaser.com/en/contact-us/locations/・3回目）
+  - 「ACSYS Lasertechnik GmbH: Informationen und Neuigkeiten | XING — Jun 3, 2025 · Alles über ACSYS Lasertechnik GmbH als Arbeitgeber: Informationen, Neuigkeiten, offene Stellen, Ansprechpersonen, Standorte und mehr」（https://www.xing.com/pages/acsyslasertechnikgmbh・3回目）
+  - 「ACSYS Lasertechnik GmbH, Niederlassung Mittweida, Mittweida ... — ACSYS Lasertechnik GmbH, Niederlassung Mittweida, Mittweida, Germany, District Court of Chemnitz HRB 21036: Network, Financial information Corporate purpose Development, manufacture and sale of systems and systems for material processing, in particular laser material processing.」（https://www.northdata.com/ACSYS+Lasertechnik+GmbH,+Niederlassung+Mittweida,+Mittweida/Amtsgericht+Chemnitz+HRB+21036・3回目）
+  - 「Acsys Lasertechnik GmbH - Company Profile and News — Company profile page for Acsys Lasertechnik GmbH including stock price, company news, executives, board members, and contact information」（https://www.bloomberg.com/profile/company/0957769D:GR・3回目）
+  - 「ACSYS Lasertechnik GmbH - Your expert for high-precision ... — ACSYS is a leading supplier of high-precision standard and special machines in the field of laser technology, providing systems for engraving, marking, structuring, cutting or welding of materials. Where others have to pass, we go the extra mile.」（https://acsyslaser.com/en/・3回目）
+  - 「ACSYS Lasertechnik GmbH Information - RocketReachACSYS Lasertechnik - Overview, News & Similar companies ...ACSYS Lasertechnik - Overview, News & Similar companies ...ACSYS Lasertechnik GmbH - 2025 Company Profile - TracxnACSYS Lasertechnik - Crunchbase Company Profile & FundingACSYS Lasertechnik company profile: firmographics, business ... — ACSYS Lasertechnik GmbH is a Machinery Manufacturing, I」（https://rocketreach.co/acsys-lasertechnik-gmbh-profile_b5fe5622f42d35c6・3回目）
+  - 「ACSYS Lasertechnik - Overview, News & Similar companies ... — ACSYS Lasertechnik GmbH (Kornwestheim) is an engineering and manufacturing company for high-precision laser machining centres used in various production and assembly operations such as lettering, engraving, cutting and micro-structuring.」（https://www.zoominfo.com/c/acsys-lasertechnik-gmbh/358002021・3回目）
+  - 「ACSYS Lasertechnik GmbH - 2025 Company Profile - Tracxn — ACSYS Lasertechnik GmbH - About the company ACSYS Lasertechnik GmbH is a public company based in Germany, founded in 2003. It operates as a Developer of software for automation, visualization, and manufacturing execution systems. ACSYS Lasertechnik GmbH has raised an undisclosed amount in funding.」（https://tracxn.com/d/companies/acsys-lasertechnik-gmbh/__l41j9A6urjxGizz6Lyw2rSme6OqTjmL3TMs0PrEMWaw・3回目）
+- 創業年度：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
+- 料金：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式9頁／PDF・画像3件／外部22頁・検索12回）
 
 ## ADDITIVE MANUFACTURING UK
 - 公式URL：https://additivemanufacturinguk.org.uk/（given）
@@ -1089,6 +1352,78 @@
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像5件／外部22頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像5件／外部22頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像5件／外部22頁・検索12回）
+
+## AMDT
+- 公式URL：https://amdt.com/en/（given）
+- 採用・広告の製品：
+  - 「AMDT - Production Resilience and OT Security」（https://amdt.com//・1回目）
+  - 「AMDT helps enterprise manufacturers protect operations, prevent downtime, and maintain compliance - from a single plant to a global production network.」（https://amdt.com//・1回目）
+  - 「Our OT Asset Intelligence platform works as two layers: Octovision sees the risk, with enterprise-wide visibility and vulnerability intelligence. Octoplant contains it, with the backup, versioning, and recovery the OT team depends on.」（https://amdt.com//・1回目）
+  - 「AMDT gives the enterprise a single, integrated view of its operational technology: the visibility and vulnerability intelligence the CISO needs, and the backup, versioning, and recovery the OT team depends on.」（https://amdt.com//・1回目）
+  - 「Two layers. One source of truth. The layers share one data foundation. Octoplant captures the configuration of every device on the shop floor. Octovision turns that data into asset inventory, CVE matching, and risk reporting across all your sites. No network scanning. No agents on legacy systems. No disruption to production. Intelligence built from the data your plants already trust.」（https://amdt.com//・1回目）
+  - 「Enterprise, OT, security, risk, compliance, and analytics.」（https://amdt.com//・1回目）
+  - 「Octoplant gives your OT, automation and security teams the tools to back up, version, and recover any industrial device - across every vendor, every protocol, and every plant.」（https://amdt.com//・1回目）
+  - 「From CERN’s Large Hadron Collider to global automotive and pharmaceutical production plants, enterprises rely on AMDT to protect their crown jewels: the equipment that keeps them running.」（https://amdt.com//・1回目）
+  - 「Every industry runs on different lines, different devices, and different rules. AMDT has spent four decades with them – automotive plants where minutes of downtime cost millions, pharma environments where every change must be validated, utilities where recovery time is a matter of public service. We understand how your industry actually produces.」（https://amdt.com//・1回目）
+  - 「Documented change control for every production step」（https://amdt.com//・1回目）
+  - 「Critical Infrastructure Protection」（https://amdt.com//・1回目）
+  - 「CISO & Enterprise Security & Risk Roles」（https://amdt.com//・1回目）
+- 製造業の実績：
+  - 「Industrial environments are the largest unmanaged risk.」（https://amdt.com//・1回目）
+  - 「AMDT helps enterprise manufacturers protect operations, prevent downtime, and maintain compliance - from a single plant to a global production network.」（https://amdt.com//・1回目）
+  - 「Our OT Asset Intelligence platform works as two layers: Octovision sees the risk, with enterprise-wide visibility and vulnerability intelligence. Octoplant contains it, with the backup, versioning, and recovery the OT team depends on.」（https://amdt.com//・1回目）
+  - 「Manufacturing is among the industries most frequently targeted by cyberattacks」（https://amdt.com//・1回目）
+  - 「of manufacturers report OT data breaches*」（https://amdt.com//・1回目）
+  - 「of manufacturers struggle with downtime and recovery」（https://amdt.com//・1回目）
+  - 「Two layers. One source of truth. The layers share one data foundation. Octoplant captures the configuration of every device on the shop floor. Octovision turns that data into asset inventory, CVE matching, and risk reporting across all your sites. No network scanning. No agents on legacy systems. No disruption to production. Intelligence built from the data your plants already trust.」（https://amdt.com//・1回目）
+  - 「Read more about Octoplant」（https://amdt.com//・1回目）
+  - 「Octoplant gives your OT, automation and security teams the tools to back up, version, and recover any industrial device - across every vendor, every protocol, and every plant.」（https://amdt.com//・1回目）
+  - 「From CERN’s Large Hadron Collider to global automotive and pharmaceutical production plants, enterprises rely on AMDT to protect their crown jewels: the equipment that keeps them running.」（https://amdt.com//・1回目）
+  - 「industrial automation」（https://amdt.com//・1回目）
+  - 「customers, including many of the world's most recognized manufacturers」（https://amdt.com//・1回目）
+- 再販・ホワイトラベル：
+  - 「Maintenance, optimization, product changes, modernization, OEM service, and engineering projects constantly modify the automation environment.」（https://amdt.com/industries/manufacturing/・1回目）
+  - 「Thousands of configurations change through maintenance, optimization, product changes, OEM service, and modernization - often across multiple engineering teams and external providers.」（https://amdt.com/industries/manufacturing/・1回目）
+  - 「PLCs, HMIs, SCADA systems, robots, CNCs, drives, and other automation devices keep production running, but their programs and configurations are often scattered across engineering laptops, network shares, OEM tools, and local storage.」（https://amdt.com/solutions/backup-recovery-for-plc-scada-hmi-and-any-ot-device/・1回目）
+  - 「When a device fails during production, the recovery process shouldn’t begin with searching engineering laptops, USB sticks, network drives, or individual OEM applications.」（https://amdt.com/solutions/backup-recovery-for-plc-scada-hmi-and-any-ot-device/・1回目）
+  - 「Recovery may depend on one engineer, OEM, or integrator」（https://amdt.com/solutions/production-resilience-recovery/・1回目）
+  - 「In-house engineers, OEMs, external service providers: every modification is logged with author, timestamp, and documentation. Granular access management controls who may change what. When something looks wrong, the history shows exactly where to look.」（https://amdt.com/solutions/ot-change-management-version-control/・1回目）
+  - 「Every checked-in version is linked to a user, creating clear accountability for internal engineers, contractors, OEMs, and other authorized users working on production systems.」（https://amdt.com/solutions/ot-change-management-version-control/・1回目）
+  - 「Global OEMs and Tier suppliers operate heterogeneous automation estates built over decades. Different vendors, generations, engineering tools, local processes, and external integrators make enterprise standardization difficult. The challenge is no longer protecting one PLC. It's establishing one operational standard across the production network.」（https://amdt.com/industries/automotive/・1回目）
+  - 「OEM requirements increasingly extend security, traceability, quality, and resilience expectations into the supply chain」（https://amdt.com/industries/automotive/・1回目）
+  - 「OEMs and suppliers face different pressures, but production depends on the same fundamentals: controlled change, recoverable systems, trusted OT data, and consistent operational standards.」（https://amdt.com/industries/automotive/・1回目）
+  - 「Explore Automotive OEM use cases」（https://amdt.com/industries/automotive/・1回目）
+  - 「Product switches, seasonal production, recipe adjustments, maintenance, OEM service, and continuous improvement mean food and beverage lines change frequently.」（https://amdt.com/industries/food-beverage/・1回目）
+- 日本の担い手：
+  - 「- Japan factory security guidance」（https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/・1回目）
+  - 「Australia's SOCI framework requires applicable critical-infrastructure organizations to manage risks, report cyber incidents and maintain evidence, with enhanced requirements introduced in 2026. Singapore's Cybersecurity Act establishes obligations around Critical Information Infrastructure, while Japan's METI publishes dedicated cyber/physical and factory-security guidance for manufacturing.」（https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/・1回目）
+- 規模・親会社：
+  - 「AI, analytics, digital twins, predictive maintenance, and increasingly software-defined production all depend on trusted industrial data. But an asset name and IP address provide only part of the picture.」（https://amdt.com/industries/manufacturing/・1回目）
+  - 「Chief Revenue Officer」（https://amdt.com/about-amdt/・1回目）
+  - 「Octoplant brings control to everyday engineering work. Teams check out the latest approved version, make changes in their familiar engineering tools, then create and check in a new version. Every approved change becomes part of a complete, traceable history: what changed, when it changed, and who changed it, with a known-good version ready for rollback when needed.」（https://amdt.com/about-octoplant/・1回目）
+  - 「Every version, approval, user action, and configuration change creates a traceable history as part of normal operations. That gives engineering teams the documentation they need for internal controls and gives compliance teams defensible evidence when audits and inspections arrive.」（https://amdt.com/solutions/ot-change-management-version-control/・1回目）
+  - 「Configurable approval workflows provide a controlled path from modification to approved version, with the approval becoming part of the traceable change history.」（https://amdt.com/solutions/ot-change-management-version-control/・1回目）
+  - 「For industrial organizations, that means resilience has to be demonstrable, not assumed. Teams need reliable evidence that critical systems are known, protected, recoverable, and governed through controlled processes. Backup status, recovery readiness, change history, asset visibility, and supplier dependencies increasingly become part of the same management and compliance conversation.」（https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/・1回目）
+  - 「Every plant knows part of the story. One engineering team knows its controllers. Another knows its robots. Security has vulnerability tools. Corporate IT has a CMDB. Management has reports assembled from all of them.」（https://amdt.com/solutions/enterprise-ot-visibility-risk-management/・1回目）
+  - 「Security sees vulnerabilities. Engineering sees configurations. Maintenance sees incidents. IT sees tickets. Management sees risk reports. External service providers make changes. Yet there is rarely one operational system connecting the asset, its current state, what changed, who changed it, what risk it carries, whether it can be recovered, and what happened when something went wrong.」（https://amdt.com/solutions/otssm-ot-service-and-security-management/・1回目）
+  - 「Recovery readiness becomes part of security posture」（https://amdt.com/solutions/otssm-ot-service-and-security-management/・1回目）
+  - 「For critical infrastructure, configuration and recovery processes aren’t only engineering concerns. They’re increasingly part of the evidence organizations need to demonstrate cybersecurity governance and operational control.」（https://amdt.com/industries/energy-utilities/・1回目）
+  - 「Turn resilience into part of your offering.」（https://amdt.com/industries/machine-plant-engineering-oem/・1回目）
+  - 「A validated production system isn't simply a collection of devices. Its configurations, programs, parameters, and software form part of the operational state used to run a controlled process.」（https://amdt.com/industries/pharma/・1回目）
+- 検索結果の抜粋：
+  - 「AMDT - Production Resilience and OT Security — Trusted by manufacturers where failure is not an option. From CERN’s Large Hadron Collider to global automotive and pharmaceutical production plants, enterprises rely on AMDT to protect their crown jewels: the equipment that keeps them running.」（https://amdt.com/・3回目）
+  - 「About AMDT - Production Resilience and OT Security — Learn about AMDT, the leader in production resilience and OT security for industrial manufacturers worldwide.」（https://amdt.com/about-amdt/・3回目）
+  - 「WELCOME TO MY AMDT: — Nov 19, 2026 · Thanks to AMDT's solution, we are able to quickly localize errors and get the plant up and running again. The wonderful thing about the software is that you know exactly when a particular change was made, who made it and why it was made.」（https://my.amdt.com/・3回目）
+  - 「AMDT - LinkedIn — AMDT is the global leader in versioning, backup, and OT security solutions for industrial automation — delivering nearly 40 years of innovation and reliability.」（https://www.linkedin.com/company/amdt-auvesy・3回目）
+  - 「AMDT Definition & Meaning - Merriam-Webster — 2 days ago · What does the abbreviation AMDT stand for? Meaning: amendment.」（https://www.merriam-webster.com/dictionary/amdt・3回目）
+  - 「Login - my.amdt.com — Looking for the Download-Center? As an existing customer, your old access credentials for the download center are no longer valid. Please re-register here with one of your licenses.」（https://my.amdt.com/login・3回目）
+- 創業年度：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）
+- 株主：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）
+- 料金：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）
 
 ## AML3D
 - 公式URL：https://aml3d.com（given）
@@ -1503,6 +1838,244 @@
 - 所在地：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部35頁・検索12回）
 - 料金：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部35頁・検索12回）
 
+## Abalonebio
+- 公式URL：https://www.abalonebio.com（given）
+- 採用・広告の製品：
+  - 「FAST selects antibodies for their ability to switch GPCRs on, not just bind them. Our lead program, an amylin-pathway agonist, is designed to be a long-acting obesity treatment with fewer side effects.」（https://www.abalonebio.com/・1回目）
+  - 「G protein-coupled receptors (GPCRs) regulate nearly every process in the body. Activating GPCRs can unlock important treatments, including for obesity.」（https://www.abalonebio.com/・1回目）
+  - 「Our proprietary antibody function datasets enable us to identify agonists and train ML models to design new ones, better and faster with each new target.」（https://www.abalonebio.com/・1回目）
+  - 「Antibodies from our fibrosis and pain programs are available for partnering.」（https://www.abalonebio.com/・1回目）
+  - 「programs active in animal models, dosed peripherally, for obesity, liver fibrosis, neuropathic pain, and inflammatory pain」（https://www.abalonebio.com/・1回目）
+  - 「FAST, our patented Functional Antibody Selection Technology, directly measures antibody activity at library scale. FAST uses these data to identify and design rare, potent agonists for GPCRs, the target class behind roughly a third of approved drugs, including today's leading obesity medicines, and among the hardest for antibodies to activate.」（https://www.abalonebio.com/・1回目）
+  - 「Conventional screens test only hundreds or thousands of antibodies for function, late in the discovery process. FAST directly measures the activity of 100 million antibodies in every experiment, at the start of the process.」（https://www.abalonebio.com/・1回目）
+  - 「Most methods are limited by a lack of activity data. Immense progress has been made in predicting binders from static structure data, but predicting whether an antibody activates a GPCR remains a challenge. Our models learn sequence–activity relationships from directly measured activity data.」（https://www.abalonebio.com/・1回目）
+  - 「Fibrosis reversed / pressure and temperature sensitivity reduced」（https://www.abalonebio.com/・1回目）
+  - 「Analgesia without tolerance, withdrawal, or respiratory depression」（https://www.abalonebio.com/・1回目）
+  - 「Professor, UCSF · GPCR biology」（https://www.abalonebio.com/・1回目）
+  - 「Professor, University of Pennsylvania · Obesity neurobiology」（https://www.abalonebio.com/・1回目）
+- 製造業の実績：
+  - 「Toshi brings over 20 years of industrial experience and expertise in antibody expression and engineering, therapeutic discovery and development, and project and departmental leadership to Abalone Bio.」（https://www.abalonebio.com/・1回目）
+  - 「Toshi brings over 20 years of industrial experience and expertise in antibody expression and engineering, therapeutic discovery and development, and project and departmental leadership to Abalone Bio.」（https://www.abalonebio.com/about・1回目）
+  - 「Our team spans biology, chemistry, ML/AI, protein science, and pharmacology, with experience in pharma, antibody and small molecule drug discovery, and industrial synthetic biology.」（https://www.abalonebio.com/careers・1回目）
+- 再販・ホワイトラベル：
+  - 「Platform validation with internal and partner programs」（https://mtec-sc.org/life-sciences/abalone-bio・3回目）
+- 規模・親会社：
+  - 「M. Scott Harris, MD」（https://www.abalonebio.com/・1回目）
+  - 「Abalone Bio carries on the legacy of co-founder Gustavo Pesce. His scientific vision, rigor, and curiosity—and one-of-a-kind personality—are deeply encoded in Abalone Bio's DNA.」（https://www.abalonebio.com/about・1回目）
+  - 「+ Pharma traction: We’ve secured 3 partnerships with $3M in revenue and $125M in downstream value.」（https://www.ycombinator.com/companies/abalone-bio・3回目）
+- 連絡先：
+  - 「Connect with us at the email below for media inquiries.」（https://www.abalonebio.com/careers・1回目）
+  - 「Connect with us at the email below for general inquiries.」（https://www.abalonebio.com/careers・1回目）
+  - 「Email Protection | Cloudflare」（https://www.abalonebio.com/cdn-cgi/l/email-protection・1回目）
+  - 「You are unable to access this email address」（https://www.abalonebio.com/cdn-cgi/l/email-protection・1回目）
+  - 「The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.」（https://www.abalonebio.com/cdn-cgi/l/email-protection・1回目）
+  - 「You must enable Javascript in your browser in order to decode the e-mail address」（https://www.abalonebio.com/cdn-cgi/l/email-protection・1回目）
+  - 「How does Cloudflare protect email addresses on website from spammers?」（https://www.abalonebio.com/cdn-cgi/l/email-protection・1回目）
+- 検索結果の抜粋：
+  - 「Abalone Bio | Antibody agonists for GPCRs — Abalone Bio | Antibody agonists for GPCRs Abalone Bio https://www.abalonebio.com」（https://www.abalonebio.com/・3回目）
+  - 「Partnerships - Abalone Bio — Partnerships - Abalone Bio Abalone Bio https://www.abalonebio.com > partne...」（https://www.abalonebio.com/partnerships・3回目）
+  - 「Abalone Bio: We create activating antibodies to treat diseases ... — Abalone Bio: We create activating antibodies to treat diseases ... Y Combinator https://www.ycombinator.com > abal...」（https://www.ycombinator.com/companies/abalone-bio・3回目）
+  - 「Abalone Bio | MTEC — Abalone Bio | MTEC Medical Technology Enterprise Consortium | MTEC https://mtec-sc.org > abalone-bio」（https://mtec-sc.org/life-sciences/abalone-bio・3回目）
+  - 「News - Abalone Bio — News - Abalone Bio Abalone Bio https://www.abalonebio.com > media」（https://www.abalonebio.com/media・3回目）
+  - 「Abalone Bio - LinkedIn — Abalone Bio - LinkedIn LinkedIn https://www.linkedin.com > company」（https://www.linkedin.com/company/abalone-bio-inc・3回目）
+  - 「Abalone Bio and Mount Sinai Publish Preclinical Data on ... — Abalone Bio and Mount Sinai Publish Preclinical Data on ... FirstWord Pharma https://firstwordpharma.com > story」（https://firstwordpharma.com/story/5988551・3回目）
+  - 「Abalone Bio : We create activating antibodies to treat diseases ... — Abalone Bio : We create activating antibodies to treat diseases ... Y Combinator https://www.ycombinator.com > abal...」（https://www.ycombinator.com/companies/abalone-bio・3回目）
+  - 「Abalone Bio - Crunchbase Company Profile & Funding — Abalone Bio - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > abalon...」（https://www.crunchbase.com/organization/abalone-bio-inc・3回目）
+  - 「Abalone Bio 2026 Company Profile - PitchBook — Abalone Bio 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/266320-45・3回目）
+  - 「Abalone Bio - 2026 Company Profile & Team - Tracxn — Abalone Bio - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies」（https://tracxn.com/d/companies/abalone-bio/__hBHogtI_6guPUh605YtYjb0ktNfA5oxPScZ_HK-RPFg・3回目）
+- 創業年度：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）
+- 料金：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）
+
+## Abatable
+- 公式URL：https://www.abatable.com（given）
+- 創業年度：設立：2022年03月（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+- 創業年度：設立日：2022年3月（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+- 所在地：港区（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+- 所在地：東京都港区（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+- 採用・広告の製品：
+  - 「Environmental asset procurement and intelligence | Abatable」（https://abatable.com/・1回目）
+  - 「Structured procurement,」（https://abatable.com/・1回目）
+  - 「Structured procurement, independent advisory and real-time intelligence for ambitious organisations」（https://abatable.com/・1回目）
+  - 「Source the right assets across markets, at the best price」（https://abatable.com/・1回目）
+  - 「The Abatable Platform brings together environmental asset procurement, market intelligence, and portfolio management in a single system. Run competitive RFPs across the global supplier network, track delivery milestones and policy shifts, and manage your entire portfolio from first purchase to retirement – and beyond.」（https://abatable.com/・1回目）
+  - 「A single contracting relationship across suppliers in the market. No fragmented negotiations, no parallel discussions inflating prices, just undiscovered supply you won't find through bilateral relationships alone.」（https://abatable.com/・1回目）
+  - 「Deep market knowledge, proprietary data, and a commercial model without competing interests. Our compensation is separated from what you pay, so we negotiate for you, not our margin.」（https://abatable.com/・1回目）
+  - 「Environmental asset procurement is a multi-year endeavour with evolving risks. We provide support across strategy, sourcing, due diligence, contracting, and monitoring, including defined replacement mechanisms and always-on portfolio oversight from day one.」（https://abatable.com/・1回目）
+  - 「We work alongside you to develop a partnership built on shared accountability, institutional portfolio knowledge, and the kind of candour that only comes with our unbiased, long-term approach.」（https://abatable.com/・1回目）
+  - 「Our clients consistently achieve better pricing, better supply quality, and more confidence in every decision they make.」（https://abatable.com/・1回目）
+  - 「Projects tracked and analysed」（https://abatable.com/・1回目）
+  - 「'Abatable has proven to be an invaluable resource, and it has continued to improve over time, not only for investment purposes but also for gaining a comprehensive understanding of the carbon market. Their staff have consistently exceeded expectations by always going the extra mile to deliver additional research that answers our questions.'」（https://abatable.com/・1回目）
+- 製造業の実績：
+  - 「Trusted by leading organisations」（https://abatable.com/・1回目）
+  - 「Case Study | Partnering with Howden to advance climate resilience through carbon markets | Abatable」（https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience・1回目）
+  - 「Case Study | Enabling Autotrader to support targeted carbon removal projects | Abatable」（https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal・1回目）
+  - 「Case Study | Enabling A.P. Moller Capital to meet its net-zero commitment with confidence | Abatable」（https://abatable.com/case-studies/enabling-ap-moller-capital-to-meet-net-zero・1回目）
+  - 「Mobility and industrial technology」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「Industrial technology corporate venture capital」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「公式サイトのCompaniesには、建物管理、建設保険、不動産金融、ロボティクスなどに関わる投資先12社が、AI-First Operators、Capital Re-Architecture、Data and Intelligence、Physical AI & Autonomyの4区分で掲載されている」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「Mobility and automotive technology」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「Defense and aerospace technology」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「Plantage Middenlaan …」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「Alphabet の X（Moonshot Factory）から生まれるスピンアウトへの独占的な投資権を持つ独立系ファンド」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「TechOperators は、2008年から続くサイバーセキュリティ特化のアーリーステージ・ベンチャーキャピタル」（https://otemachiprep.com/vc-funds/・3回目）
+- 日本の担い手：
+  - 「エクスロード、国際カーボンクレジット・データプロバイダーAbatableと提携 日本企業向け価格データ提供を開始 - SDGs MEET produced by KOTORA」（https://sdgs.kotora.jp/news/news-4220/・3回目）
+  - 「エクスロード、国際カーボンクレジット・データプロバイダーAbatableと提携 日本企業向け価格データ提供を開始」（https://sdgs.kotora.jp/news/news-4220/・3回目）
+  - 「株式会社エクスロードは、国際的なカーボンクレジット・データプロバイダーであるAbatableとの業務提携を発表しました」（https://sdgs.kotora.jp/news/news-4220/・3回目）
+  - 「今回の提携により、Abatableが保有するグローバルな価格データや調達ネットワークを日本企業に提供し、カーボンクレジット市場の情報提供力を高めることを目指します」（https://sdgs.kotora.jp/news/news-4220/・3回目）
+  - 「今回の提携により、エクスロードはAbatableのデータを用いて、世界10,000件以上のプロジェクト情報や価格インデックスを日本企業向けに提供」（https://sdgs.kotora.jp/news/news-4220/・3回目）
+  - 「エクスロードとAbatableの提携により、日本企業は正確で信頼性の高いカーボンクレジット情報を活用でき、脱炭素化に向けた取り組みを加速させることが期待されます」（https://sdgs.kotora.jp/news/news-4220/・3回目）
+  - 「株式会社エクスロード、国際的カーボンクレジット・データプロバイダーAbatableと業務提携 | 株式会社ExRoadのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+  - 「株式会社エクスロード、国際的カーボンクレジット・データプロバイダーAbatableと業務提携」（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+  - 「カーボンクレジット・排出量取引制度オールインワンデータベースを提供する株式会社exroad（エクスロード、本社：東京都港区、代表取締役：木村圭佑）は、欧州を中心に国際的に高い評価を得るカーボンクレジット・データプロバイダー兼調達プラットフォームであるAbatable（アベータブル、本社：英国ロンドン、CEO：Valerio Magliulo）と業務提携を締結しました」（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+  - 「「今回のエクスロードとの提携により、Abatableは日本における存在感を高め、現地の調達ニーズをより深く理解することが可能になります」（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+  - 「今回の提携により、世界10,000件を超えるプロジェクトの網羅的な価格データと、Abatable社が保有する高品質なクレジットのグローバル調達ネットワークへのアクセスを日本市場へ提供できるようになります」（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+  - 「弊社は今後も、国内外の優れたパートナーとの協働を通じて、企業のカーボンクレジット活用を支援するオールインワンプラットフォームとして、日本の脱炭素化に貢献してまいります」（https://prtimes.jp/main/html/rd/p/000000049.000119520.html・3回目）
+- 規模・親会社：
+  - 「'Abatable’s carbon market strategy and credit sourcing expertise helped us evolve our approach to carbon credit procurement as part of working towards our net-zero targets. The Abatable team worked with us to identify and procure projects that fit within our overall climate vision and their insight and expertise were incredibly valuable in helping to achieve that.'」（https://abatable.com/about-us・1回目）
+  - 「Maria Eugenia is a former Vice President at Goldman Sachs where she advised large corporates and investors on nature-based and impact investment portfolios. She was part of the founding team managing the Apple Restore Fund, a $200mn commitment to invest in nature-related and carbon assets.」（https://abatable.com/about-us・1回目）
+  - 「Juan Carlos Arredondo」（https://abatable.com/about-us・1回目）
+  - 「As part of its net-zero goals, the company wanted to reassess its approach to carbon neutrality, which it had maintained since 2020, and how it would purchase high-quality carbon credits within its overall climate strategy.」（https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal・1回目）
+  - 「High-impact UK carbon removal projects shortlisted and supported」（https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal・1回目）
+  - 「'Abatable's carbon market strategy and credit sourcing expertise helped us evolve our approach to carbon credit procurement as part of working towards our net-zero targets. The Abatable team worked with us to identify and procure projects that fit within our overall climate vision, and their insight and expertise were incredibly valuable in helping to achieve that.'」（https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal・1回目）
+  - 「Abatable ran two RFP carbon credit procurement exercises: one focused on spot and forward credits, the other on future offtakes. Across these RFPs, Abatable invited 118 carbon project developers, receiving 128 projects for consideration. This represented 51 million tonnes of CO₂ offered, of which 31 million tonnes of eligible credits were shortlisted from 58 projects.」（https://abatable.com/case-studies/enabling-ap-moller-capital-to-meet-net-zero・1回目）
+  - 「IPOを目指す中堅・ベンチャー企業のビジネスパートナーを標榜するVC（旧ドメインnf-partners.co.jpはagcapital.jpへ転送）」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「公式サイトは、創業者が100社超の初回ラウンドに投資し、うち6社がIPO、12社が1億ドル超でM&Aされたと説明している」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「Accion Impact Management は、非営利団体 Accion の子会社で、第三者資本を用いて金融包摂分野のインパクト投資を運用する」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「公式サイトは投資先23社（Exited 1・Acquired 1 を含む）を掲載している」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「IP前のアイデアや既存企業からのスピンアウト資産を元にバイオテクノロジー企業を創出し、シードからIPO以降まで投資する」（https://otemachiprep.com/vc-funds/・3回目）
+- 連絡先：
+  - 「公式に問い合わせフォームと組織用連絡先メール（zvc-info@zvc.vc）を掲出」（https://otemachiprep.com/vc-funds/・3回目）
+  - 「Is your requirement urgent? Please give us your business email」（https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market・3回目）
+  - 「B2B email lists」（https://growjo.com/company/Abatable・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/Abatable・3回目）
+- 検索結果の抜粋：
+  - 「国際カーボンクレジット・データプロバイダー Abatable と提携 ... — 国際カーボンクレジット・データプロバイダー Abatable と提携 ... コトラ（KOTORA） https://sdgs.kotora.jp > ニュース」（https://sdgs.kotora.jp/news/news-4220/・3回目）
+  - 「Abatable and Exroad announce carbon market partnership — Abatable and Exroad announce carbon market partnership Abatable https://www.abatable.com > blog > ex...」（https://www.abatable.com/blog/exroad-and-abatable-announce-partnership・3回目）
+  - 「Abatable : Environmental asset procurement and intelligence — Abatable : Environmental asset procurement and intelligence Abatable https://www.abatable.com」（https://www.abatable.com/・3回目）
+  - 「Abatable - LinkedIn — Abatable - LinkedIn LinkedIn https://uk.linkedin.com > abatable」（https://uk.linkedin.com/company/abatable・3回目）
+  - 「Abatable : Carbon markets platform and solutions - Y Combinator — Abatable : Carbon markets platform and solutions - Y Combinator Y Combinator https://www.ycombinator.com > abata...」（https://www.ycombinator.com/companies/abatable・3回目）
+  - 「Case studies | Abatable — Case studies | Abatable Abatable https://www.abatable.com > case-studies」（https://www.abatable.com/resources/case-studies・3回目）
+  - 「Abatable Case Study : Carbon Markets Website | Ethan Suero — Abatable Case Study : Carbon Markets Website | Ethan Suero Ethan Suero https://www.ethansuero.com > abatable」（https://www.ethansuero.com/work/abatable/・3回目）
+  - 「Announcing our $3M Seed Round - Abatable — Announcing our $3M Seed Round - Abatable Abatable https://www.abatable.com > blog」（https://www.abatable.com/blog/announcing-our-3m-seed-round・3回目）
+  - 「Abatable 2026 Company Profile: Valuation, Funding & Investors — Abatable 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/472254-67・3回目）
+  - 「Abatable : Revenue , Competitors, Alternatives - Growjo — Abatable : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Abatable」（https://growjo.com/company/Abatable・3回目）
+  - 「Abatable Stock Price, Funding , Valuation ... - CB Insights — Abatable Stock Price, Funding , Valuation ... - CB Insights CB Insights https://www.cbinsights.com > financials」（https://www.cbinsights.com/company/abatable/financials・3回目）
+  - 「Carbon Procurement Startup Abatable Raises $13.5 Million ... — Carbon Procurement Startup Abatable Raises $13.5 Million ... ESG Today https://www.esgtoday.com > carbon-p...」（https://www.esgtoday.com/carbon-procurement-startup-abatable-raises-13-5-million-acquires-carbon-credit-provider-ecosphere/・3回目）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
+
+## Abnormal
+- 公式URL：https://abnormal.ai（given）
+- 創業年度：設立：2018年（https://www.macnica.co.jp/business/security/manufacturers/abnormal/・3回目）
+- 株主：Jeremy Yap, Innovation Global Capital + 2 Jeremy Yap; Innovation Global Capital; NJF Capital; Great Oaks Venture Capital（https://multiples.vc/private-comps/abnormal-ai・3回目）
+- 所在地：Lexington, KY, USA（https://abnormal.ai/ja/customers/stories/valvoline・1回目）
+- 所在地：Mentor, Ohio（https://abnormal.ai/ja/customers/stories/avery-dennison-case-study・1回目）
+- 所在地：Houston, TX（https://abnormal.ai/ja/customers/stories/jb-poindexter・1回目）
+- 連絡先：Re:Payment Status（https://abnormal.ai/ja/partners/microsoft・1回目）
+- 採用・広告の製品：
+  - 「bpotter@enterprise.com」（https://abnormal.ai/ja・1回目）
+  - 「Your team stops vendor invoice fraud and supply chain compromise targeting AP and procurement staff — deployed via API in minutes, no MX changes.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Advanced attacks one Fortune 500 manufacturer prevented in 90 days」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Vendor Invoice Fraud Inside Existing Payment Threads」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Attackers compromise a supplier's email account and reply within a legitimate invoice conversation with updated bank routing details.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Compromised Supplier Credentials Used for Lateral Phishing」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Once inside a vendor's mailbox, attackers send credential harvesting links to your procurement team disguised as shared BOMs, RFQs, or shipping documents.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Payment Redirect Requests Timed to Production Deadlines」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Attackers study your procurement cycles and send bank-detail change requests days before a major raw materials payment is due.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Internal Account Takeover Spreading Fraudulent POs Across Plants」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「A compromised procurement account sends fraudulent purchase orders to multiple plant locations simultaneously.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Know the Moment a Vendor Account Is Compromised」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+- 製造業の実績：
+  - 「Manufacturing Email Security | Stop Fraud | Abnormal AI」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Of all ransomware attacks target manufacturing — most attacked sector three years running」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Year-over-year increase in BEC attacks targeting manufacturers」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Advanced attacks one Fortune 500 manufacturer prevented in 90 days」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Executive Impersonation Targeting Plant Controllers」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Internal Account Takeover Spreading Fraudulent POs Across Plants」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「A compromised procurement account sends fraudulent purchase orders to multiple plant locations simultaneously.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Behavioral AI for Manufacturing」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Malicious emails are automatically remediated from inboxes in under 6 seconds — no SOC analyst intervention, no manual triage queue. For manufacturers running lean security teams of 1-5 staff, this eliminates the operational burden that makes legacy SEGs unsustainable.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Abnormal monitors internal-to-internal email through API access — detecting compromised procurement accounts sending fraudulent POs or lateral phishing across plant locations. A gateway sitting in the mail flow literally cannot see this traffic.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「What Manufacturing Leaders Are Saying About Abnormal AI」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「How Abnormal AI Supports CMMC Compliance for Defense Industrial Base Contractors」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+- 再販・ホワイトラベル：
+  - 「Partner Programs | Resell & Refer Abnormal AI」（https://abnormal.ai/ja/partners・1回目）
+  - 「What is the Abnormal partner program?」（https://abnormal.ai/ja/partners・1回目）
+  - 「Who can become a partner?」（https://abnormal.ai/ja/partners・1回目）
+  - 「Channel Referral Program | Earn by Referring Abnormal AI」（https://abnormal.ai/ja/partners/channel-referral-program・1回目）
+  - 「Abnormal’s Channel Referral Program」（https://abnormal.ai/ja/partners/channel-referral-program・1回目）
+  - 「How the Referral Program Works」（https://abnormal.ai/ja/partners/channel-referral-program・1回目）
+  - 「Agencies & technology advisors」（https://abnormal.ai/ja/partners/channel-referral-program・1回目）
+  - 「What is the Abnormal Channel Referral Program?」（https://abnormal.ai/ja/partners/channel-referral-program・1回目）
+  - 「How is a referral partner different from a reseller?」（https://abnormal.ai/ja/partners/channel-referral-program・1回目）
+  - 「Join the Abnormal Channel Referral Program — a simple, low-lift way to bring leading AI-native security to your network and get rewarded for every successful referral.」（https://abnormal.ai/ja/partners/channel-referral-program・1回目）
+  - 「AI Inner Circle Partner Program」（https://abnormal.ai/ja/partners/microsoft・1回目）
+  - 「Abnormal is part of Microsoft's AI Inner Circle Partner Program, collaborating closely with Microsoft to advance AI-native security and deliver joint innovation to our shared customers.」（https://abnormal.ai/ja/partners/microsoft・1回目）
+- 日本の担い手：
+  - 「Abnormal AI - ユーザー事例 - アイカ工業株式会社様」（https://www.macnica.co.jp/business/security/manufacturers/abnormal/・3回目）
+  - 「2025年12月中旬以降、社長になりすまし「今、会社にいますか」などとメールするビジネスメール詐欺（BEC）が日本で急増しています」（https://www.macnica.co.jp/business/security/manufacturers/abnormal/・3回目）
+  - 「AIで進化する“ビジネス詐欺メール” 2025年、日本企業を狙う最新サイバー攻撃 AIの攻撃は、AIで守れ！ 導入は60秒、自動化でコスト削減も - 日経ビジネス電子版 Special」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「2025年5月に確認されたフィッシングメールなどの詐欺メールのうち、実に8割が日本を標的にしたものというのだ」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「米Abnormal AIの日本におけるカントリーマネージャー、光山慶氏にお話を伺った」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「Japan Country Manager」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「35か国でサービスを展開し、2025年6月25日には日本での事業開始も発表している」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「BEC（ビジネスメール詐欺）の件数も増加しており、海外に拠点を持つ多くの日本企業も被害に遭っています」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「また従来は、日本語のBECは言葉が不自然で見破りやすかった」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「しかし生成AIの進展で、自然な日本語によるBECが作成できるようになりました」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「それで今、日本を標的とした攻撃が非常に増加しているのです」」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「だからこそ日本で今、Abnormal AIの事業を展開する理由もある」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+- 規模・親会社：
+  - 「Fortune 500企業の30%」（https://abnormal.ai/ja・1回目）
+  - 「Advanced attacks one Fortune 500 manufacturer prevented in 90 days」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Fortune 500企業の30%」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Behavioural AI for REA's M365 and Google email systems protects employees and brokers.」（https://abnormal.ai/ja/customers/stories・1回目）
+  - 「AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています」（https://abnormal.ai/ja/partners/crowdstrike・1回目）
+  - 「Abnormal is part of Microsoft's AI Inner Circle Partner Program, collaborating closely with Microsoft to advance AI-native security and deliver joint innovation to our shared customers.」（https://abnormal.ai/ja/partners/microsoft・1回目）
+  - 「Awards tell part of the story.」（https://abnormal.ai/ja/partners/microsoft・1回目）
+  - 「Fortune 500企業の30%」（https://abnormal.ai/ja/solutions/overview・1回目）
+  - 「Fortune 500企業の30%」（https://abnormal.ai/ja/solutions/industry・1回目）
+  - 「Trusted by Financial Institutions and Over 30% of the Fortune 500」（https://abnormal.ai/ja/solutions/industry/financial-services・1回目）
+  - 「A vendor email arrives with no link and no payload, just new bank details. Training won’t catch it, and your people can already click “send payment.” Email security has to flag the account change the moment it happens.」（https://abnormal.ai/ja/solutions/industry/financial-services・1回目）
+- 連絡先：
+  - 「Behavioral AI for Email, Identity, and AI Security | Abnormal AI」（https://abnormal.ai/ja・1回目）
+  - 「Inbound Email Security」（https://abnormal.ai/ja・1回目）
+  - 「Manufacturing Email Security | Stop Fraud | Abnormal AI」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Your Gateway Passes Every Vendor Fraud Email That Costs You Millions」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Attackers compromise a supplier's email account and reply within a legitimate invoice conversation with updated bank routing details.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Malicious emails are automatically remediated from inboxes in under 6 seconds — no SOC analyst intervention, no manual triage queue. For manufacturers running lean security teams of 1-5 staff, this eliminates the operational burden that makes legacy SEGs unsustainable.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Abnormal monitors internal-to-internal email through API access — detecting compromised procurement accounts sending fraudulent POs or lateral phishing across plant locations. A gateway sitting in the mail flow literally cannot see this traffic.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Before Abnormal, when we analyzed a message and determined that it was malicious, we had to login to our other security tools to put blocks in place. Then we had to search for and remediate each instance of the message in our email system. It was very time-consuming, but with Abnormal, there’s no longer a need for our security team to manually manage those emails.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「How does Abnormal detect vendor email compromise when the sending domain is legitimate?」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「What happens if Abnormal incorrectly flags a legitimate vendor email?」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Discover the AI-based email security platform that protects manufacturers from the full spectrum of email attacks.」（https://abnormal.ai/ja/solutions/industry/manufacturing・1回目）
+  - 「Customer Stories | Email Security Case Studies | Abnormal AI」（https://abnormal.ai/ja/customers/stories・1回目）
+- 検索結果の抜粋：
+  - 「Behavioral AI for Email, Identity, and AI Security - Abnormal AI — Behavioral AI for Email, Identity, and AI Security - Abnormal AI Abnormal AI https://abnormal.ai > ...」（https://abnormal.ai/ja・3回目）
+  - 「Abnormal AI - マクニカ — Abnormal AI - マクニカ 株式会社マクニカ https://www.macnica.co.jp > ... > 取扱メーカー」（https://www.macnica.co.jp/business/security/manufacturers/abnormal/・3回目）
+  - 「Abnormal AI 、 日本 語ビジネスコミュニケーション向け脅威 ... — Abnormal AI 、 日本 語ビジネスコミュニケーション向け脅威 ... Business Wire https://www.businesswire.com > news > home」（https://www.businesswire.com/news/home/20251111574908/ja・3回目）
+  - 「AIで守れ！ 導入 は60秒、自動化でコスト削減も - 日経ビジネス ... — AIで守れ！ 導入 は60秒、自動化でコスト削減も - 日経ビジネス ... 日経BP Special https://special.nikkeibp.co.jp > ONB > abnormal_ai0728」（https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/・3回目）
+  - 「クラウドストライク、 Abnormal Securityへの投資と新しい ... — クラウドストライク、 Abnormal Securityへの投資と新しい ... CrowdStrike https://www.crowdstrike.com > ja-jp > press-releases > cro...」（https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/・3回目）
+  - 「マクニカ、米 Abnormal AIと国内における販売 代理店 契約を締結 — マクニカ、米 Abnormal AIと国内における販売 代理店 契約を締結 日本経済新聞 https://www.nikkei.com > article」（https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/・3回目）
+  - 「Abnormal AIが日本での事業展開を開始 - Business Wire — Abnormal AIが日本での事業展開を開始 - Business Wire Business Wire https://www.businesswire.com > news > home」（https://www.businesswire.com/news/home/20250624964838/ja・3回目）
+  - 「Abnormal AIの日本進出可能性・営業としての魅力・企業研究 — Abnormal AIの日本進出可能性・営業としての魅力・企業研究 genbajapan.com https://genbajapan.com > 企業一覧」（https://genbajapan.com/companies/abnormal-ai・3回目）
+  - 「How to say abnormal in Japanese - WordHippo — How to say abnormal in Japanese - WordHippo WordHippo https://www.wordhippo.com > what-is > the > japanese-w...」（https://www.wordhippo.com/what-is/the/japanese-word-for-3f7308c74bf51eb302b2c67d794a42a7c795be60.html・3回目）
+  - 「Abnormal in Japanese - Facebook — Abnormal in Japanese - Facebook Facebook https://www.facebook.com > abnormal-in-japanese」（https://www.facebook.com/fb-answers/abnormal-in-japanese/・3回目）
+  - 「Wakusei Abnormal - SYNC NETWORK JAPAN — Wakusei Abnormal - SYNC NETWORK JAPAN SYNC NETWORK JAPAN https://syncnet.work > archives」（https://syncnet.work/archives/15757・3回目）
+  - 「ABNORMAL in Japanese - Cambridge Dictionary — ABNORMAL in Japanese - Cambridge Dictionary Cambridge Dictionary https://dictionary.cambridge.org > dictionary > abnormal」（https://dictionary.cambridge.org/dictionary/english-japanese/abnormal・3回目）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+
 ## Abwa-tec GmbH
 - 公式URL：https://www.abwa-tec.de/（given）
 - 連絡先：dw@waibel-engineering.com（https://www.abwa-tec.de/partner/・1回目）
@@ -1610,6 +2183,61 @@
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+
+## Accessowl
+- 公式URL：https://www.accessowl.com（given）
+- 採用・広告の製品：
+  - 「Automate SaaS access admin work across the employee lifecycle. Onboard new hires, cut off leavers, and breeze through access reviews in minutes. Works in harmony with your IdP.」（https://www.accessowl.com/・1回目）
+  - 「Onboarding & Offboarding」（https://www.accessowl.com/・1回目）
+  - 「Review access, fix what’s wrong, and prove it to your auditor for SOC 2 or ISO 27001.」（https://www.accessowl.com/・1回目）
+  - 「Access Requests & Approvals」（https://www.accessowl.com/・1回目）
+  - 「Onboarding is a spreadsheet and a wild goose chase for who can grant access. New hires wait days. And when someone leaves you’re left hoping you revoked every app.」（https://www.accessowl.com/・1回目）
+  - 「Automatic onboarding and offboarding triggers from your HR system」（https://www.accessowl.com/・1回目）
+  - 「Quarterly access reviews usually mean exporting user lists, stitching them into spreadsheets, and managers stamping ‘approvals’ without really knowing the context.」（https://www.accessowl.com/・1回目）
+  - 「Managers approve or revoke in Slack, with provided context to decide」（https://www.accessowl.com/・1回目）
+  - 「Approve, deny, or adjust provisioning in one click」（https://www.accessowl.com/・1回目）
+  - 「Every request and approval logged for compliance」（https://www.accessowl.com/・1回目）
+  - 「Shadow IT is inevitable. Employees sign up for apps on their own — AI assistants, free tools, one time products — and many exist outside of your IdP.」（https://www.accessowl.com/・1回目）
+  - 「Before companies hire dedicated IT admins, other personnel are “asked” to take on IAM tasks like offboarding and compliance documentation.」（https://www.accessowl.com/・1回目）
+- 製造業の実績：
+  - 「Trusted by modern IT & Security teams」（https://www.accessowl.com/・1回目）
+  - 「AccessOwl is trusted by 120+ lean teams to run their access, from a first SOC 2 audit to scaling past 600 people.」（https://www.accessowl.com/・1回目）
+  - 「This case study document pulls from a conversation between Philip Eller, CEO at AccessOwl, and Shane Fritts from Maxio.」（https://www.accessowl.com/customers/maxio・1回目）
+- 規模・親会社：
+  - 「To ask for access employees usually guess who to DM and hope they reply. IT teams get flooded with “tickets” and team members get blocked from doing work.」（https://www.accessowl.com/・1回目）
+  - 「Employees request access in a Slack app or web dashboard」（https://www.accessowl.com/・1回目）
+  - 「See every tool your employees signed up for」（https://www.accessowl.com/・1回目）
+  - 「Shadow IT is inevitable. Employees sign up for apps on their own — AI assistants, free tools, one time products — and many exist outside of your IdP.」（https://www.accessowl.com/・1回目）
+  - 「“Manually logging access created anxiety over potential security risks, like forgetting to offboard leaving employees promptly.”」（https://www.accessowl.com/・1回目）
+  - 「Involuntary IT Admin for 77 SaaS apps across 54 employees.」（https://www.accessowl.com/・1回目）
+  - 「Early IT Admin (2 person IT team) for 88 SaaS apps across 240 employees.」（https://www.accessowl.com/・1回目）
+  - 「AccessOwl lives where your team already works. Employees self request access and approvers grant it all with Slack buttons.」（https://www.accessowl.com/・1回目）
+  - 「Employees managed through AccessOwl during scale phase」（https://www.accessowl.com/・1回目）
+  - 「Sary uses AccessOwl to quickly grow to over 600 employees」（https://www.accessowl.com/customers・1回目）
+  - 「FinCompare on- and offboards employees with a single click」（https://www.accessowl.com/customers・1回目）
+  - 「Ex-Employees Still Have Access」（https://www.accessowl.com/solutions/it・1回目）
+- 連絡先：
+  - 「Surface username/password signups via work inbox invitation emails」（https://www.accessowl.com/・1回目）
+  - 「Yes. Request access for anyone by email address, even people outside your directory.」（https://www.accessowl.com/solutions/operations・1回目）
+  - 「Before AccessOwl, Maxio had almost no insight into shadow IT. Now Shane gets pinged whenever someone signs up for a new tool with their company email. He uses it as a buying signal: “Hey, we have eight people on Loom, and we’ve had ten others ask about it in our Slack channel. Is this something we want to look at investing in?”」（https://www.accessowl.com/customers/maxio・1回目）
+- 検索結果の抜粋：
+  - 「AccessOwl — AccessOwl AccessOwl https://www.accessowl.com」（https://www.accessowl.com/・3回目）
+  - 「AccessOwl | LinkedIn — AccessOwl | LinkedIn LinkedIn https://de.linkedin.com > accessowl」（https://de.linkedin.com/company/accessowl・3回目）
+  - 「AccessOwl : Managing your Employees' Access to SaaS — AccessOwl : Managing your Employees' Access to SaaS Y Combinator https://www.ycombinator.com > acces...」（https://www.ycombinator.com/companies/accessowl・3回目）
+  - 「AccessOwl Reviews 2026: Details, Pricing, & Features - G2 — AccessOwl Reviews 2026: Details, Pricing, & Features - G2 G2 https://www.g2.com > reviews」（https://www.g2.com/products/accessowl/reviews・3回目）
+  - 「Pricing - AccessOwl — Pricing - AccessOwl AccessOwl https://www.accessowl.com > pricing」（https://www.accessowl.com/pricing・3回目）
+  - 「AccessOwl - Crunchbase Company Profile & Funding — AccessOwl - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > access...」（https://www.crunchbase.com/organization/accessowl・3回目）
+  - 「AccessOwl Revenue 2024: $2.1M Est. - GetLatka — AccessOwl Revenue 2024: $2.1M Est. - GetLatka GetLatka https://getlatka.com > accessowl」（https://getlatka.com/companies/accessowl.io・3回目）
+  - 「AccessOwl : Managing your Employees ' Access to SaaS — AccessOwl : Managing your Employees ' Access to SaaS Y Combinator https://www.ycombinator.com > acces...」（https://www.ycombinator.com/companies/accessowl・3回目）
+  - 「Overview - AccessOwl — Overview - AccessOwl AccessOwl https://docs.accessowl.com > overview」（https://docs.accessowl.com/integrations/overview・3回目）
+- 創業年度：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
+- 株主：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
+- 料金：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）
 
 ## Acciojob
 - 公式URL：http://www.acciojob.com（given）
@@ -1788,6 +2416,162 @@
 - 売上高：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）
+
+## Ada
+- 公式URL：https://www.ada.cx（given）
+- 採用・広告の製品：
+  - 「* 現時点のAsk Priceを元に算出した参考価格であり、実際の約定価格とは異なります」（https://www.sbivc.co.jp/services/crypto/ada・3回目）
+  - 「カルダノでは「PoS：Proof of Stake」と呼ばれる、通貨の保有量に応じて報酬を獲得する確率が上昇する方式を採用しています」（https://www.sbivc.co.jp/services/crypto/ada・3回目）
+  - 「金融サービスや分散型アプリケーション（DApps）の領域で大規模な利用を見込める設計思想を持ち、環境負荷の低いProof of Stake（PoS）型を採用している点も時流に合致している」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「Ouroboros（ウロボロス）という独自のProof of Stake方式」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「Ouroboros（ウロボロス）は、カルダノが採用するProof of Stakeの一種です」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「ビットコインやイーサリアムの初期段階では、膨大な電力を消費するProof of Work（PoW）が採用され、マイニング競争が激化していました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「大きな違いとしては、カルダノは初めからProof of Stakeで設計されており、学術的査読を重視した緻密なアプローチを採っていることが挙げられます」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「Product Information Top」（https://www.adana.co.jp/en/・3回目）
+  - 「Aquarium Products / Relative Products」（https://www.adana.co.jp/en/・3回目）
+  - 「Living Products / Material」（https://www.adana.co.jp/en/・3回目）
+  - 「LIVING PRODUCTS / MATERIAL」（https://www.adana.co.jp/en/・3回目）
+  - 「E-Commerce Management Trainee Program」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+- 製造業の実績：
+  - 「Additive manufacturing customer case study videos」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「A collection of case study videos showcasing how our customers use their additive manufacturing systems and the applications in which they are applied:」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「INEOS TEAM UK innovates structural components with additive manufacturing」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「Case study video featuring INEOS TEAM UK T5 Mast Ball.」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「Renishaw is INEOS TEAM UK’s official precision measurement and additive manufacturing partner and has helped the team to optimise the design and manufacture of parts, such as the mast step, a structural component for the team's test boat.」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「Brunel University race ahead with additive manufacturing」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「Atherton Bikes accelerates with additive manufacturing」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「The introductory bike range will be manufactured from carbon fibre tubing and lugs produced on a Renishaw multi-laser high productivity RenAM 500Q metal additive manufacturing (AM) system.」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「Metal additive manufacturing for UAV engine design optimisation」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「Renishaw, worked with engine manufacturing company Cobra Aero to optimise its design processes for aircraft and motorcycle engines. After working with Renishaw to develop new manufacturing processes, Cobra Aero invested in the AM 400 system to increase its additive manufacturing (AM) capabilities.」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「To optimise the design of its engine cylinders for motorcycles and aircrafts, Cobra Aero worked with Renishaw to gain expertise in AM. The company visited a Renishaw Additive Manufacturing Solutions Centre and collaborated with Renishaw engineers to use AM to improve the design of a cylinder for an unmanned aerial vehicle (UAV).」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+  - 「Global engineering technologies company, Renishaw, recently collaborated with Domin Fluid Power to help the company maximise productivity when designing and manufacturing direct drive valves. Using metal additive manufacturing (AM) techniques, the company can now manufacture smaller, more efficient drives and reduce cycle times from five and a half hours to just one.」（https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960_w7-W2epD4TgbadIMpXp8nYJIzq3A0faYz-KfN2uF3G-7ZxB2・3回目）
+- 再販・ホワイトラベル：
+  - 「costly staffing agencies and prevented ArcelorMittal from creating the consistent branding needed to」（https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/・3回目）
+  - 「job type inform when and how ArcelorMittal should use staffing agencies.」（https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/・3回目）
+  - 「The EqualWeb Partner Program - Partner With Us」（https://www.equalweb.com/about/partners/・3回目）
+  - 「The EqualWeb Partner Program」（https://www.equalweb.com/about/partners/・3回目）
+  - 「If you are in the business of web building, designing, and supporting people and organizations to improve their accessibility, we want to talk to you! We welcome agencies, resellers, freelancers, web developers, and others to commence a long, lasting, and mutually-beneficial partnership with us.」（https://www.equalweb.com/about/partners/・3回目）
+  - 「White Label with customized」（https://www.equalweb.com/about/partners/・3回目）
+  - 「Offer our expert-designed Auto AI Accessibility Widget to your clients with your own branding. Use our years of engineering expertise and collaboration with users with disabilities to provide an automated tool that remediates up to 95% of accessibility issues almost immediately. Add your own logo and links to share with your clients as your specialized offering.」（https://www.equalweb.com/about/partners/・3回目）
+  - 「White Label Partnership - Skynet Technologies USA LLC」（https://www.skynettechnologies.com/white-label-partnership・3回目）
+  - 「White Label Development Service」（https://www.skynettechnologies.com/white-label-partnership・3回目）
+  - 「White Label Web Development is not just a contract for us but it’s a trusted long-term partnership.」（https://www.skynettechnologies.com/white-label-partnership・3回目）
+  - 「Skynet Technologies USA LLC is a reliable and trusted White Label Web development services provider based in USA. Our wide range of White Label development services includes website design, development, mobile app development, software development and more.」（https://www.skynettechnologies.com/white-label-partnership・3回目）
+  - 「We offer a unique opportunity to sell our web and mobile app development services under your brand name. We offer 100% while labelling services with strict NDA terms and guaranteed confidentiality. We do not showcase any of white label development projects in our portfolio and keep them completely confidential.」（https://www.skynettechnologies.com/white-label-partnership・3回目）
+- 日本の担い手：
+  - 「ジェイピーワイエスシー（JPYSC）は日本円ではありません」（https://www.sbivc.co.jp/services/crypto/ada・3回目）
+  - 「当社で所定の手続きを行ったうえで口座開設いただいた後、当該口座に日本円を入金いただき、カルダノの購入等お取引を始めることが可能です」（https://www.sbivc.co.jp/services/crypto/ada・3回目）
+  - 「日本円での購入価格はカルダノの相場によって異なりますので、販売所でご確認ください」（https://www.sbivc.co.jp/services/crypto/ada・3回目）
+  - 「\日本円の入出金・仮想通貨の送金手数料無料！/」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「2024年10月には1,229,864,919.71USDT（日本円に換算して 1920 億円）の取引を行い、第1位となる」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「2017年に公開され、日本では「エイダコイン」という呼称が広く定着しました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「2017年9月に上場が始まり、当初は日本人向けに販売されたICOトークンとして知られました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「日本では「エイダコイン」という呼び名が独り歩きし、一時期「怪しいアルトコイン」とも噂されましたが、実際には長期の開発ロードマップに沿ってアップデートを繰り返している実用志向のプロジェクトです」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「エジンバラ大学や東京工業大学などの教育機関、各国政府や大手企業との共同プロジェクト」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「日本での取扱いが拡大したことで投資しやすくなり、今後も市場成長が見込まれます」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「以前は日本の投資家にとって海外取引所を経由して買うしかない状況でしたが、ここ数年で環境が大きく変わりました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「日本円の入出金・仮想通貨の送金手数料・売買手数料など、各種手数料が無料のGMOコイン」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+- 規模・親会社：
+  - 「エイダコイン/ADAは、ICOや国内取引所への上場後、アップデートが遅く詐欺コインではないかと言われるほど疑われていました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「2017年9月に上場が始まり、当初は日本人向けに販売されたICOトークンとして知られました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「2017年の上場当初から注目を集め、2018年のバブル崩壊で大きく下落しました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「ADAは2021年8月にBITPOINTへ上場して以降、GMOコイン、SBI VCトレード、bitbankなど国内主要取引所の多くで取り扱いが始まっています」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「取扱いに関しては、すでに国内主要取引所の多くで上場済みですが、今後さらに追加上場や金融商品化（ETFなど）が進む余地があるかもしれません」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「2017年の上場当初は過熱気味のブームも相まって価格が乱高下し、一部では「やばいコイン」とも呼ばれてきました」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「しかし、長期にわたる開発の実績と国内外の取引所上場に伴う信頼度の向上により、現在では多くの投資家から「技術的ポテンシャルが高いプロジェクト」として認識されています」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「Algonomy (formerly RichRelevance and Manthan) is now part of ADA」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+  - 「about ADA's acquisition of Algonomy」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+  - 「Verify real users with carrier-grade signals & multichannel verification delivered through a single API」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+  - 「Secure onboarding, compliant journeys, and efficient acquisition powered by decision-grade intelligence and AI agents.」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+  - 「ADA is the Data & AI Experience Company building decision-grade intelligence into the experiences that earn trust, move revenue, and scale growth」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+- 連絡先：
+  - 「Holiday Email Marketing: Drive Engagement with Real-Time Content」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+  - 「Holiday Email Marketing: Drive Engagement with Real-Time Content」（https://adaglobal.com/case-study/・3回目）
+  - 「If you meet one of the following criteria, contact us as soon as possible so we can begin growing, together」（https://www.equalweb.com/about/partners/・3回目）
+  - 「Do the best for your clients and we will do the best for you. Contact us」（https://www.equalweb.com/about/partners/・3回目）
+  - 「To get started, contact us to discuss your needs and goals. We’ll provide a customized plan and support you through the integration process to ensure a seamless partnership.」（https://www.skynettechnologies.com/white-label-partnership・3回目）
+  - 「hello@skynettechnologies.com」（https://www.skynettechnologies.com/white-label-partnership・3回目）
+  - 「Send and receive faxes by email with secure, digital delivery.」（https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/・3回目）
+  - 「with integrated call routing, voicemail, IVR, local switching,」（https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/・3回目）
+  - 「Postscript is an SMS and email retention marketing platform for e-commerce brands, mainly Shopify merchants. It lets brands segment customer lists and send personalized text messages to drive engagement and revenue. The company is based in Scottsdale, Arizona.」（https://multiples.vc/private-comps/ada-my・3回目）
+  - 「via SMS and Voice, and email integrations are also currently in the works. Both chatbot types also allow conversations to be」（https://research.contrary.com/company/ada・3回目）
+  - 「to replace traditional call centers. These platforms often support common channels of communication, like phone calls, texts, emails, and web chats. In 2023, NICE, AWS, and Genesys were」（https://research.contrary.com/company/ada・3回目）
+- 検索結果の抜粋：
+  - 「日本 初！ ADA （エイダコイン）近日取扱い開始予定のお知らせ — 日本 初！ ADA （エイダコイン）近日取扱い開始予定のお知らせ bitpoint.co.jp https://www.bitpoint.co.jp > info > info-2021080301」（https://www.bitpoint.co.jp/news/info/info-2021080301/・3回目）
+  - 「ADA - アクアデザインアマノ — ADA - アクアデザインアマノ ADA - アクアデザインアマノ https://www.adana.co.jp」（https://www.adana.co.jp/・3回目）
+  - 「カルダノ（ ADA ）のチャート・価格（レート）・情報 — カルダノ（ ADA ）のチャート・価格（レート）・情報 SBI VCトレード https://www.sbivc.co.jp > services > crypto > ada」（https://www.sbivc.co.jp/services/crypto/ada・3回目）
+  - 「エイダコイン/ ADA の将来性と今後について、今までの歴史や ... — エイダコイン/ ADA の将来性と今後について、今までの歴史や ... abc株式会社 https://abc-chain.com > ... > 国内上場銘柄」（https://abc-chain.com/crypto/column/domestic-listed/ada/・3回目）
+  - 「【10分でわかる】Cardano（ ADA ）｜ 日本 から広がった ADA ... — 【10分でわかる】Cardano（ ADA ）｜ 日本 から広がった ADA ... HashHub Research https://hashhub-research.com > articles > 2025-10-10-car...」（https://hashhub-research.com/articles/2025-10-10-cardano-ada-now-future・3回目）
+  - 「ADA Nature Aquarium - Aqua Design Amano Co., Ltd — ADA Nature Aquarium - Aqua Design Amano Co., Ltd Facebook https://www.facebook.com > ... > Brand > Pet Supplies」（https://www.facebook.com/AquaDesignAmano/?locale=ja_JP・3回目）
+  - 「ADA 販売特約店 | アクアレビュー｜ ADA 正規 代理店 ネイチャー ... — ADA 販売特約店 | アクアレビュー｜ ADA 正規 代理店 ネイチャー ... アクアレビュー https://www.aquarevue.jp > ada」（https://www.aquarevue.jp/ada/・3回目）
+  - 「アクアデザインアマノ ADA (@ADA_Japan) / X — アクアデザインアマノ ADA (@ADA_Japan) / X X https://x.com > ADA_Japan」（https://x.com/ADA_Japan・3回目）
+  - 「ADA LAB | Aqua Design Amano Laboratory – ADA LABは ... — ADA LAB | Aqua Design Amano Laboratory – ADA LABは ... ADA LAB https://ada-laboratory.com」（https://ada-laboratory.com/・3回目）
+  - 「ADA - AQUA DESIGN AMANO — ADA - AQUA DESIGN AMANO ADA - アクアデザインアマノ https://www.adana.co.jp > ...」（https://www.adana.co.jp/en/・3回目）
+  - 「Traveling to Japan . Has anyone been to the ADA showroom ... — Traveling to Japan . Has anyone been to the ADA showroom ... Reddit https://www.reddit.com > comments」（https://www.reddit.com/r/Aquascape/comments/1e8sovc/traveling_to_japan_has_anyone_been_to_the_ada/・3回目）
+  - 「ADA in Tokyo, Japan — ADA in Tokyo, Japan ADA Global https://adaglobal.com > location > ada...」（https://adaglobal.com/location/ada-in-japan-tokyo/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）
+
+## Adaptional
+- 公式URL：https://www.adaptional.com/（given）
+- 創業年度：Founded：2024（https://www.caplight.com/company/adaptional・3回目）
+- 株主：$10.05M（https://www.caplight.com/company/adaptional・3回目）
+- 所在地：San Francisco, California（https://www.caplight.com/company/adaptional・3回目）
+- 料金：利用料金は未確認です。リンク先の製品窓口で確かめてください。（https://www.chinouken.com/tools/adaptional・3回目）
+- 連絡先：Mar 4, 9:14 AM（https://www.adaptional.com/・1回目）
+- 採用・広告の製品：
+  - 「Improve claims quality,」（https://www.adaptional.com/・1回目）
+  - 「Property · 412 claims」（https://www.adaptional.com/・1回目）
+  - 「vs prior 90 days」（https://www.adaptional.com/・1回目）
+  - 「26·PR·002031」（https://www.adaptional.com/・1回目）
+  - 「3 prior」（https://www.adaptional.com/・1回目）
+  - 「Carriers will be impressed when they see what Adaptional can do. Its real-time, comprehensive QA product provides so much insight, while eliminating bias in the process. I would have given my right arm to have a tool like this.」（https://www.adaptional.com/・1回目）
+  - 「Former Claims General Manager, Progressive」（https://www.adaptional.com/・1回目）
+  - 「Carriers have never been able to pull real insight out of unstructured adjuster notes and claims data. Adaptional finally makes that possible. No AI product I've seen in claims is as impressive.」（https://www.adaptional.com/・1回目）
+  - 「Enterprise deployment options & single-tenant infrastructure」（https://www.adaptional.com/・1回目）
+  - 「We are an AI team working with some of the largest insurance carriers on the planet to ensure fast and fair claims handling. We embed with our customers, learn their problems, and push the limits of real-world AI performance and reliability.」（https://www.adaptional.com/company/・1回目）
+  - 「secondary market pricing and funding history for institutional investors.」（https://www.caplight.com/company/adaptional・3回目）
+  - 「Adaptional is an insurance technology company that provides an AI-powered platform for automating claims review and underwriting processes for insurance carriers and brokerages.」（https://www.caplight.com/company/adaptional・3回目）
+- 日本の担い手：
+  - 「Adaptionalの公式サイトに日本語ページはありますか？」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「公式サイトを取得しましたが、日本語ページは確認できていません」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「画面や入出力の日本語の扱いは、冒頭の「日本語で使う前に」を見てください」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「企業向け保険の更新時に、複数社の見積書を比較して提案書を作る代理店に向く」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「実際の性能、使い勝手、日本からの契約可否は未検証です」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「掲載・記事制作の案内（English / 日本語）」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「Adaptionalとは 料金・日本語対応 — 知能圏」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「日本語WordNet(英和)での「adaptational」の意味」（https://ejje.weblio.jp/content/adaptational・3回目）
+- 規模・親会社：
+  - 「Top-5 P&C carrier」（https://www.adaptional.com/・1回目）
+  - 「Carriers will be impressed when they see what Adaptional can do. Its real-time, comprehensive QA product provides so much insight, while eliminating bias in the process. I would have given my right arm to have a tool like this.」（https://www.adaptional.com/・1回目）
+  - 「No one's really debating what the future of claims looks like. There's waste in the system, and AI is going to take it out. Adaptional's continuous claims review is how carriers get there.」（https://www.adaptional.com/・1回目）
+  - 「Carriers have never been able to pull real insight out of unstructured adjuster notes and claims data. Adaptional finally makes that possible. No AI product I've seen in claims is as impressive.」（https://www.adaptional.com/・1回目）
+  - 「Reports, articles and news from our work with carriers」（https://www.adaptional.com/company/・1回目）
+  - 「Notes and news from our work with carriers」（https://www.adaptional.com/company/・1回目）
+  - 「We are an AI team working with some of the largest insurance carriers on the planet to ensure fast and fair claims handling. We embed with our customers, learn their problems, and push the limits of real-world AI performance and reliability.」（https://www.adaptional.com/company/・1回目）
+  - 「Adaptional is an insurance technology company that provides an AI-powered platform for automating claims review and underwriting processes for insurance carriers and brokerages.」（https://www.caplight.com/company/adaptional・3回目）
+  - 「Grew 75% QoQ, from 4 to 7 employees.」（https://www.caplight.com/company/adaptional・3回目）
+  - 「Will Adaptional IPO soon?」（https://www.caplight.com/company/adaptional・3回目）
+  - 「No public IPO plans have been announced for Adaptional.」（https://www.caplight.com/company/adaptional・3回目）
+- 連絡先：
+  - 「For institutional investors. Book with your work email.」（https://www.caplight.com/company/adaptional・3回目）
+- 検索結果の抜粋：
+  - 「Adaptional とは 料金・ 日本 語対応 - 知能圏 — Adaptional とは 料金・ 日本 語対応 - 知能圏 chinouken.com https://www.chinouken.com > tools > adaptional」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「Adaptional とは 料金・日本語対応 - 知能圏 — Adaptional とは 料金・日本語対応 - 知能圏 chinouken.com https://www.chinouken.com > tools > adaptional」（https://www.chinouken.com/tools/adaptional・3回目）
+  - 「Adaptional - LinkedIn — Adaptional - LinkedIn LinkedIn https://www.linkedin.com > adaptional」（https://www.linkedin.com/company/adaptional・3回目）
+  - 「Adaptional is the first system of intelligence for insurance ... — Adaptional is the first system of intelligence for insurance ... LinkedIn https://www.linkedin.com > posts > y-combinator_adaptio...」（https://www.linkedin.com/posts/y-combinator_adaptional-is-the-first-system-of-intelligence-activity-7376314441451290625-vPdr・3回目）
+  - 「Adaptional CEO on AI and insurance underwriting - LinkedIn — Adaptional CEO on AI and insurance underwriting - LinkedIn LinkedIn https://www.linkedin.com > posts > theinsurer_news-insur...」（https://www.linkedin.com/posts/theinsurer_news-insurance-underwriting-activity-7344046512030564354-CJNn・3回目）
+  - 「Adaptional - Valuation, Funding & Investors - PitchBook — Adaptional - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/770100-58・3回目）
+  - 「Adaptional Valuation & Funding History - Caplight — Adaptional Valuation & Funding History - Caplight Caplight https://www.caplight.com > adaptional」（https://www.caplight.com/company/adaptional・3回目）
+  - 「Adaptional - Crunchbase Company Profile & Funding — Adaptional - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > adapti...」（https://www.crunchbase.com/organization/adaptional・3回目）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部27頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部27頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部27頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部27頁・検索12回）
 
 ## Adcreative
 - 公式URL：https://adcreative.ai（given）
@@ -2485,6 +3269,73 @@
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
 
+## Afresh
+- 公式URL：https://www.afresh.com（given）
+- 採用・広告の製品：
+  - 「Help teams cut shrink, improve margins, and act with confidence.」（https://www.afresh.com/・1回目）
+  - 「Order the right product, at the right time, across every department.」（https://www.afresh.com/・1回目）
+  - 「Produce with precision to maximize freshness and minimize waste.」（https://www.afresh.com/・1回目）
+  - 「Buy the right product for your DCs, driven by real store demand.」（https://www.afresh.com/・1回目）
+  - 「ITEM=CROISSANT_BUTTER BATCH=06:00 PROOF=42_MIN ITEM=SALMON_ATLANTIC TEMP=FROZEN CONF=0.89 ITEM=BANANA_PETITE REC_ORDER=64 STORE=214 ITEM=CHEDDAR_SHARP_8OZ TURN=+7PCT ITEM=ROTISSERIE_CHX」（https://www.afresh.com/・1回目）
+  - 「SKU_483920_ETA_2025-03-18_STATUS_LATE_TRUCK_DC_FRESNO_04_DEL CONF=0.93 ITEM=AVOCADO_HASS_48CT REC_ORDER=18 YIELD=0.81 ITEM=RIBEYE_PRIMAL CUT_PLAN=BONELESS SELLABLE_LB=128 SHRINK=LOW」（https://www.afresh.com/・1回目）
+  - 「ITEM=SOURDOUGH_ROUND BATCH_TIME=04:30 PROOF_HOURS=18 ITEM=COD_WILD_CAUGHT CONF=0.91 TEMP=ICE_PACKED ITEM=BLUEBERRY_ORGANIC_PINT REC_ORDER=28 STORE=107 ITEM=MOZZARELLA_FRESH_8OZ MARGIN=+12」（https://www.afresh.com/・1回目）
+  - 「In grocery, data is messy by default. In fresh, it's a moving target: shifting assortments, multiple vendors, random-weight packs, and fluctuating prices create new gaps every day. That's why we built a different fresh-first foundation before scaling to the rest of the store.」（https://www.afresh.com/・1回目）
+  - 「Afresh's data models understand how products, inventory, and operations relate so every decision starts from an accurate read of your business.」（https://www.afresh.com/・1回目）
+  - 「Instead of relying on static assumptions, Afresh models a range of conditions, so decisions balance availability, freshness, labor, and profitability.」（https://www.afresh.com/・1回目）
+  - 「Instead of relying on static numbers, Afresh models a range of conditions, so decisions balance availability, freshness, labor, and profitability.」（https://www.afresh.com/・1回目）
+  - 「Heinen's used to count period ending inventory by price, not by product, which left them without the item-level data they needed for accurate gross margins. With Afresh, store teams can quickly see and scan the items left to count, and corporate teams can finally see the details they need to make better decisions.」（https://www.afresh.com/resources/case-study・1回目）
+- 製造業の実績：
+  - 「Afresh and Alvarez & Marsal CRG partner to save U.S. value grocer an estimated $2.7 million annually | Afresh Case Study」（https://www.afresh.com/resources/case-study/afresh-and-alvarez-marsal・1回目）
+  - 「How Albertsons delivers the fresh experiences customers crave | Afresh Case Study」（https://www.afresh.com/resources/case-study/how-albertsons-delivers-the-fresh-experiences-customers-crave・1回目）
+  - 「How Heinen's achieved item-level inventory accuracy | Afresh Case Study」（https://www.afresh.com/resources/case-study/how-heinens-achieved-item-level-inventory-accuracy・1回目）
+  - 「Turn complexity into your competitive edge: Afresh’s AI ordering cuts meat shrink by 21% | Afresh Case Study」（https://www.afresh.com/resources/case-study/turn-complexity-into-your-competitive-edge・1回目）
+  - 「Afresh Case Study - AI-powered Grocery Optimization with Loka」（https://www.loka.com/work/afresh・3回目）
+  - 「Operational scope covered Cub’s produce teams and store operations across Midwestern stores, with the pilot framing changes to replenishment workflows and store ordering practices. The case study documents a plus 2.5% sales lift, faster inventory turns, and reductions in backroom holdings during the three month pilot, outcomes recorded while the Afresh Fresh Operating System was live.」（https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system・3回目）
+- 再販・ホワイトラベル：
+  - 「Afresh joins Databricks Built-On Partner Program」（https://www.afresh.com/company/about・1回目）
+  - 「Afresh joins Databricks Built-On Partner Program | Afresh Press Release」（https://www.afresh.com/resources/press-release/afresh-joins-databricks-built-on-partner-program・1回目）
+  - 「SAN FRANCISCO, Oct. 27, 2026 — Afresh, the AI platform for grocery, today announced it has joined the Built-On Partner Program from」（https://www.afresh.com/resources/press-release/afresh-joins-databricks-built-on-partner-program・1回目）
+  - 「. Learn more about the Databricks Built-on Partner Program」（https://www.afresh.com/resources/press-release/afresh-joins-databricks-built-on-partner-program・1回目）
+- 日本の担い手：
+  - 「日本語WordNet(英和)での「afresh」の意味」（https://ejje.weblio.jp/content/afresh・3回目）
+  - 「YouTuberやTikTokerを活用したインフルエンサー中心の広告代理店事業を展開しています」（https://afreshco.co.jp/・3回目）
+  - 「AFRESH株式会社｜加盟事業者について｜一般社団法人 日本除菌脱臭サービス協会」（https://ndsa.or.jp/participation/1948.html/・3回目）
+  - 「またリースキンの代理店として、マットのレンタルや衛生商品のレンタル及び販売に力を入れております」（https://ndsa.or.jp/participation/1948.html/・3回目）
+- 規模・親会社：
+  - 「Chief Revenue Officer」（https://www.afresh.com/company/about・1回目）
+  - 「Choose an outcome to narrow the customer stories below and see how grocery teams are putting better decisions into practice.」（https://www.afresh.com/customers・1回目）
+  - 「Part of a seamless set of solutions」（https://www.afresh.com/solutions/store-ordering・1回目）
+  - 「Part of a seamless set of solutions」（https://www.afresh.com/solutions/period-ending-inventory・1回目）
+  - 「When suppliers offer promotional pricing, excess inventory, or forward-buy opportunities, Afresh can show you whether the deal is worth taking, considering the downstream impact across demand, inventory, carrying cost, shelf life, and margin.」（https://www.afresh.com/solutions/dc-buying・1回目）
+  - 「When suppliers offer promotional pricing, excess inventory, or forward-buy opportunities, Afresh can show you whether the deal is worth taking. Considering the downstream impact across demand, inventory, carrying cost, shelf life, and margin.」（https://www.afresh.com/solutions/dc-buying・1回目）
+  - 「Darren Caudill, Chief Sales Officer, Wakefern」（https://www.afresh.com/solutions/dc-buying・1回目）
+  - 「Inefficient operations pose barriers to freshness, availability, and profitability」（https://www.afresh.com/resources/case-study/afresh-and-alvarez-marsal・1回目）
+  - 「These challenges compounded to result in either chronically over- or understocked stores, directly impacting the quality and availability of produce. Furthermore, inefficient labor practices, over-full backrooms, and high shrink rates were costing the chain millions in lost revenue annually, undermining their ability to provide affordable, fresh food to their customers.」（https://www.afresh.com/resources/case-study/afresh-and-alvarez-marsal・1回目）
+  - 「Without Afresh, we would have these books which had every single thing that we could carry. And every week you'd have to go through and highlight all of your sale items.」（https://www.afresh.com/resources/case-study/how-heinens-achieved-item-level-inventory-accuracy・1回目）
+  - 「In a grocery store, you could have 45,000 SKUs. The margin on those products are so small. You need an accurate inventory to be able to calculate accurate gross margins. You'll be able to say, why am I carrying so much of that specific product? Or why was I out on that product?」（https://www.afresh.com/resources/case-study/how-heinens-achieved-item-level-inventory-accuracy・1回目）
+  - 「However, perishability, variability in in-store meat processing, and frequent promotions pose significant barriers to efficient meat inventory management and ordering.」（https://www.afresh.com/resources/case-study/turn-complexity-into-your-competitive-edge・1回目）
+- 連絡先：
+  - 「Contact us if you need a completed and verified list of companies using Afresh Fresh Operating System, including the breakdown by industry (21 Verticals), Geography (Region, Country, State, City), Company Size (Revenue, Employees, Asset) and related IT Decision Makers, Key Stakeholders, business and technology executives responsible for the software purchases.」（https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system・3回目）
+- 検索結果の抜粋：
+  - 「Press Releases - Afresh Technologies — Press Releases - Afresh Technologies Afresh Technologies https://www.afresh.com > press-release」（https://www.afresh.com/resources/press-release・3回目）
+  - 「Afresh Expands AI Platform Beyond Fresh to Cover Every Item ... — Afresh Expands AI Platform Beyond Fresh to Cover Every Item ... PR Newswire https://www.prnewswire.com > afresh...」（https://www.prnewswire.com/news-releases/afresh-expands-ai-platform-beyond-fresh-to-cover-every-item-in-the-store-302716161.html・3回目）
+  - 「Afresh Raises $34M to Scale AI Across Grocery - The Packer — Afresh Raises $34M to Scale AI Across Grocery - The Packer The Packer https://www.thepacker.com > news」（https://www.thepacker.com/news/afresh-raises-34m-scale-ai-across-grocery・3回目）
+  - 「英語「 afresh 」の意味・使い方・読み方 | Weblio英和辞書 — 英語「 afresh 」の意味・使い方・読み方 | Weblio英和辞書 Weblio辞書 https://ejje.weblio.jp > 英和辞典・和英辞典 > 英和辞典」（https://ejje.weblio.jp/content/afresh・3回目）
+  - 「Afresh expands AI-powered tools for fresh | Grocery Dive — Afresh expands AI-powered tools for fresh | Grocery Dive Grocery Dive https://www.grocerydive.com > news」（https://www.grocerydive.com/news/afresh-ai-solution-fresh-inventory-management-grocery/760795/・3回目）
+  - 「業務内容 - AFRESH株式会社 — 業務内容 - AFRESH株式会社 AFRESH株式会社 https://www.afresh.co.jp > service」（https://www.afresh.co.jp/service/・3回目）
+  - 「AFRESH — AFRESH afreshco.co.jp https://afreshco.co.jp」（https://afreshco.co.jp/・3回目）
+  - 「AFRESH 株式会社｜加盟事業者について — AFRESH 株式会社｜加盟事業者について 日本除菌脱臭サービス協会 https://ndsa.or.jp > participation」（https://ndsa.or.jp/participation/1948.html/・3回目）
+  - 「「本州最北端のお掃除屋さん！」青森県大間町 AFRESH 株式 ... — 「本州最北端のお掃除屋さん！」青森県大間町 AFRESH 株式 ... YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=M3ZPqLExae8・3回目）
+  - 「Afresh | AI Platform for Grocery Retail — Afresh | AI Platform for Grocery Retail Afresh | AI https://www.afresh.com」（https://www.afresh.com/・3回目）
+  - 「Afresh - LinkedIn — Afresh - LinkedIn LinkedIn https://www.linkedin.com > company」（https://www.linkedin.com/company/afreshtechnologies・3回目）
+  - 「Afresh has a $100 million valuation and a software service ... — Afresh has a $100 million valuation and a software service ... TechCrunch https://techcrunch.com > 2020/11/19」（https://techcrunch.com/2020/11/19/afresh-has-a-100-million-valuation-and-a-software-service-that-keeps-food-fresh-in-grocery-stores/・3回目）
+- 創業年度：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）
+- 株主：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）
+
 ## Afterquery
 - 公式URL：https://afterquery.com（given）
 - 株主：$30M（https://getlatka.com/companies/afterquery.com・3回目）
@@ -2710,6 +3561,77 @@
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部26頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部26頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部26頁・検索12回）
+
+## Agentcollect
+- 公式URL：https://www.agentcollect.com（given）
+- 料金：Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. 25–35% of recovered amount（https://www.agentcollect.com/compare・1回目）
+- 採用・広告の製品：
+  - 「No team to hire. No AI experience needed.」（https://www.agentcollect.com/・1回目）
+  - 「Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee.」（https://www.agentcollect.com/・1回目）
+  - 「Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables.」（https://www.agentcollect.com/・1回目）
+  - 「Insights on AR best practices and industry trends.」（https://www.agentcollect.com/・1回目）
+  - 「problem. AI solves each one differently.」（https://www.agentcollect.com/customers・1回目）
+  - 「Global Treasury deployed AgentCollect across hundreds of enterprise accounts in 44 US states — with a 99.7% positive customer experience score.」（https://www.agentcollect.com/customers・1回目）
+  - 「Developers use the platform, while finance and procurement handle payment. Collections need to reach the right billing owner without disrupting the developer relationship.」（https://www.agentcollect.com/customers・1回目）
+  - 「When customers pay per query or per GB, overages spark disputes. AI parses usage data to craft precise, data-backed outreach that resolves billing disagreements before they escalate.」（https://www.agentcollect.com/customers・1回目）
+  - 「Developer communities talk. One aggressive collection email gets screenshotted and shared on Twitter. AI calibrates tone per account size — a $50 hobby project gets a different approach than a $50K enterprise contract.」（https://www.agentcollect.com/customers・1回目）
+  - 「Medical practices deal with insurance reimbursement delays, regulatory audits, and thin margins. Standard collection tactics backfire. AI navigates HIPAA-adjacent sensitivities and payment cycle realities.」（https://www.agentcollect.com/customers・1回目）
+  - 「Background checks cost $30-$100 each. Traditional agencies won't touch invoices this small. AI handles thousands of micro-receivables profitably — where the unit economics never worked for humans.」（https://www.agentcollect.com/customers・1回目）
+  - 「API-based financial infrastructure serves thousands of fintech startups — many pre-revenue. A $200 overdue invoice from today's 3-person team could be tomorrow's $1B company. AI assesses account trajectory to calibrate urgency and preserve long-term relationships.」（https://www.agentcollect.com/customers・1回目）
+- 製造業の実績：
+  - 「Trusted by industry leaders」（https://www.agentcollect.com/customers・1回目）
+  - 「Manufacturing & Distribution」（https://www.agentcollect.com/industries・1回目）
+  - 「, an ex-NASA Mars rover engineer who left aerospace for the slower-moving but higher-leverage problem of helping people get hired faster.」（https://www.agentcollect.com/checkr/・1回目）
+  - 「trust Checkr to power their background checks. Customers include Uber, Instacart, Netflix, Home Depot, Lyft, DoorDash, Kimpton Hotels, and Zenefits.」（https://www.agentcollect.com/checkr/・1回目）
+  - 「Founded by operators who saw the problem firsthand — running AR at scale and watching agencies destroy customer relationships.」（https://www.agentcollect.com/about・1回目）
+  - 「Manufacturing Collection, Automated — AgentCollect」（https://www.agentcollect.com/industries/manufacturing-collection・1回目）
+  - 「Manufacturing & Distribution」（https://www.agentcollect.com/industries/manufacturing-collection・1回目）
+- 再販・ホワイトラベル：
+  - 「An AI billing agent that calls, emails and texts your late-paying customers, in your brand.」（https://www.agentcollect.com/・1回目）
+  - 「Voice, email and SMS. A dedicated AI agent per account, under your brand.」（https://www.agentcollect.com/・1回目）
+  - 「Your brand, your voice」（https://www.agentcollect.com/・1回目）
+  - 「See how AgentCollect compares to outsourced agencies or BPOs.」（https://www.agentcollect.com/・1回目）
+  - 「We help companies get paid sooner, with an AI billing concierge on every customer account. A dedicated AI agent per account works under your brand across voice, email and SMS; your customers pay you directly.」（https://www.agentcollect.com/・1回目）
+  - 「HR Tech: high-volume, low-value invoices that agencies ignore」（https://www.agentcollect.com/customers・1回目）
+  - 「Background checks cost $30-$100 each. Traditional agencies won't touch invoices this small. AI handles thousands of micro-receivables profitably — where the unit economics never worked for humans.」（https://www.agentcollect.com/customers・1回目）
+  - 「Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables. A dedicated AI agent per account, under your brand, across voice, email and SMS.」（https://www.agentcollect.com/pricing・1回目）
+  - 「A dedicated AI agent per account, under your brand」（https://www.agentcollect.com/pricing・1回目）
+  - 「Your brand on every touchpoint」（https://www.agentcollect.com/pricing・1回目）
+  - 「Pick a scope, plug us in, we run it under your brand. No migration, no rip-and-replace.」（https://www.agentcollect.com/pricing・1回目）
+  - 「We run it under your brand」（https://www.agentcollect.com/pricing・1回目）
+- 規模・親会社：
+  - 「API-based financial infrastructure serves thousands of fintech startups — many pre-revenue. A $200 overdue invoice from today's 3-person team could be tomorrow's $1B company. AI assesses account trajectory to calibrate urgency and preserve long-term relationships.」（https://www.agentcollect.com/customers・1回目）
+  - 「Shippers dispute, carriers delay, and 3PLs go quiet. Multi-party freight invoices are notoriously hard to collect. Your agent handles the complexity.」（https://www.agentcollect.com/industries・1回目）
+  - 「Your top distributors represent most of your revenue. Aggressive collection threatens these relationships. But writing off aged receivables year after year isn't sustainable either. You're stuck between revenue and cash.」（https://www.agentcollect.com/industries/manufacturing-collection・1回目）
+- 連絡先：
+  - 「An AI billing agent that calls, emails and texts your late-paying customers, in your brand.」（https://www.agentcollect.com/・1回目）
+  - 「Enter your work email to unlock the voice demo.」（https://www.agentcollect.com/・1回目）
+  - 「channels: voice, email and SMS」（https://www.agentcollect.com/・1回目）
+  - 「Voice, email and SMS. A dedicated AI agent per account, under your brand.」（https://www.agentcollect.com/・1回目）
+  - 「We help companies get paid sooner, with an AI billing concierge on every customer account. A dedicated AI agent per account works under your brand across voice, email and SMS; your customers pay you directly.」（https://www.agentcollect.com/・1回目）
+  - 「Developer platforms: thousands of small accounts, one wrong email kills trust」（https://www.agentcollect.com/customers・1回目）
+  - 「Developer communities talk. One aggressive collection email gets screenshotted and shared on Twitter. AI calibrates tone per account size — a $50 hobby project gets a different approach than a $50K enterprise contract.」（https://www.agentcollect.com/customers・1回目）
+  - 「Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables. A dedicated AI agent per account, under your brand, across voice, email and SMS.」（https://www.agentcollect.com/pricing・1回目）
+  - 「Voice, email and SMS」（https://www.agentcollect.com/pricing・1回目）
+  - 「Voice + email + SMS outreach」（https://www.agentcollect.com/pricing・1回目）
+  - 「and call from our numbers. Email, SMS and voice go out under your brand. That's it.」（https://www.agentcollect.com/pricing・1回目）
+  - 「Collectly serves healthcare AR. AgentCollect is purpose-built for B2B invoices across all industries — with AI voice, email, and SMS in one platform.」（https://www.agentcollect.com/compare・1回目）
+- 検索結果の抜粋：
+  - 「AgentCollect pricing — AgentCollect pricing AgentCollect https://www.agentcollect.com > pricing」（https://www.agentcollect.com/pricing・3回目）
+  - 「AgentCollect : AI billing concierge on every customer account — AgentCollect : AI billing concierge on every customer account AgentCollect https://www.agentcollect.com」（https://www.agentcollect.com/・3回目）
+  - 「AgentCollect (YC S23) - LinkedIn — AgentCollect (YC S23) - LinkedIn LinkedIn https://www.linkedin.com > company」（https://www.linkedin.com/company/agentcollect・3回目）
+  - 「AgentCollect AI Agent Builds Custom Collection Agent in 30 ... — AgentCollect AI Agent Builds Custom Collection Agent in 30 ... LinkedIn https://www.linkedin.com > posts > mariefrochen_agentic...」（https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY・3回目）
+  - 「John Banner — Founder & CEO - AgentCollect — John Banner — Founder & CEO - AgentCollect AgentCollect https://www.agentcollect.com > about」（https://www.agentcollect.com/about/john-banner・3回目）
+  - 「How It Works — AgentCollect — How It Works — AgentCollect AgentCollect https://www.agentcollect.com > how-i...」（https://www.agentcollect.com/how-it-works・3回目）
+  - 「Valuation, Funding & Investors - AgentCollect - PitchBook — Valuation, Funding & Investors - AgentCollect - PitchBook PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/454709-71・3回目）
+  - 「John Banner - Founder of AgentCollect - LinkedIn — John Banner - Founder of AgentCollect - LinkedIn LinkedIn https://www.linkedin.com > johnbanr」（https://www.linkedin.com/in/johnbanr・3回目）
+  - 「AgentCollect : B2B debt collection powered by AI agents — AgentCollect : B2B debt collection powered by AI agents Y Combinator https://www.ycombinator.com > agen...」（https://www.ycombinator.com/companies/agentcollect・3回目）
+- 創業年度：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）
+- 株主：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）
 
 ## Agilemd
 - 公式URL：https://agilemd.com（given）
@@ -3606,6 +4528,40 @@
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部22頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部22頁・検索12回）
 
+## Alemhealth
+- 公式URL：https://www.alemhealth.com（given）
+- 採用・広告の製品：
+  - 「Unify your entire radiology ecosystem on one platform. AlemHealth delivers the clinical, operational, and diagnostic insights that scale your practice and drive better care.」（https://alemhealth.com/・1回目）
+  - 「Prior history indicates」（https://alemhealth.com/・1回目）
+  - 「Diagnostic-quality DICOM viewer certified for clinical use worldwide, featuring MPR and 3D.」（https://alemhealth.com/・1回目）
+  - 「Understand utilization rates, referral patterns, radiologist workloads, and SLA performance in real-time. Gain the visibility you need to optimize your entire imaging operation.」（https://alemhealth.com/・1回目）
+  - 「Cloud-based PACS with FDA-approved viewer, unlimited storage, and real-time collaboration.」（https://alemhealth.com/・1回目）
+  - 「Distribute the signed report instantly to patients and referring physicians, or print locally with your custom letterhead.」（https://alemhealth.com/・1回目）
+  - 「MRI Brain w/o Contrast (Stroke Protocol)」（https://alemhealth.com/・1回目）
+  - 「Plug-and-play gateway that uploads images from any modality to the cloud — with built-in 4G failover and battery backup.」（https://alemhealth.com/・1回目）
+  - 「High-volume cloud uploads」（https://alemhealth.com/・1回目）
+  - 「Leading compression algorithms」（https://alemhealth.com/・1回目）
+  - 「Simple, Transparent Pricing」（https://alemhealth.com/・1回目）
+  - 「25 study uploads per month」（https://alemhealth.com/・1回目）
+- 製造業の実績：
+  - 「We are a globally distributed team of engineers, doctors, and operators. If you're passionate about using technology to solve massive healthcare challenges, we want to hear from you.」（https://alemhealth.com/about・1回目）
+- 再販・ホワイトラベル：
+  - 「White-label the referral portal with your clinic's logo and domain.」（https://alemhealth.com/・1回目）
+- 規模・親会社：
+  - 「Everything you need for modern teleradiology — from image acquisition to AI-powered reporting and analytics.」（https://alemhealth.com/・1回目）
+  - 「From image acquisition to reporting — AlemBox and AlemHub connect your facility to the cloud.」（https://alemhealth.com/・1回目）
+  - 「Yes. For large imaging networks and hospital groups, we offer custom multi-year agreements with volume-based pricing, dedicated account management, and priority feature development. Enterprise contracts also include custom SLAs, on-site training, and flexible billing arrangements tailored to your organization's procurement process.」（https://alemhealth.com/・1回目）
+  - 「Today, AlemHealth connects millions of patients to a global network of top-tier radiologists, tearing down the geographic barriers to life-saving diagnostic care.」（https://alemhealth.com/about・1回目）
+- 連絡先：
+  - 「Dedicated Email Support Channel」（https://alemhealth.com/・1回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索12回）
+
 ## Alephee
 - 公式URL：https://www.alephee.com（given）
 - 採用・広告の製品：
@@ -3822,6 +4778,39 @@
   - 「Case study for an online clothing company - AlgoliaAlgolia B2B Case Studies & Customer Successes123 Algolia Case Studies, Success Stories, & Customer StoriesA Customer Story: Algolia – Dun & Bradstreet124 Algolia Case Studies, Success Stories, & Customer StoriesB2B Case Studies: How Algolia Uses Software & Services — Attributes are the key-value pairs that compose records, and the records compose 」（https://www.algolia.com/doc/guides/going-to-production/case-study・3回目）
 - 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部35頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部35頁・検索12回）
+
+## Algorized
+- 公式URL：https://www.algorized.com/（given）
+- 採用・広告の製品：
+  - 「Algorized presents the nervous system for」（https://www.algorized.com/・1回目）
+  - 「Algorized is developing advanced sensing and perception technologies to protect life」（https://www.algorized.com/・1回目）
+  - 「sensing people presence and vitals detection to reach zero fatalities」（https://www.algorized.com/・1回目）
+  - 「Industry-leading mmWave radar solutions for precise sensing for automotive, industrial, and smart-infrastructure applications.」（https://www.algorized.com/・1回目）
+  - 「ASUS IoT provides reliable edge-AI and embedded computing platforms for smart industrial and commercial applications.」（https://www.algorized.com/・1回目）
+  - 「PIONEERING TECHNOLOGY PROTECTING LIFE」（https://www.algorized.com/about・1回目）
+  - 「Algorized develops sensing and perception technologies to protect life. Our radical edge-AI models technology interfaces seamlessly with people, places and sensors to monitor wellbeing and reduce any risk of harm. Our solution is exceptionally sustainable and also entirely inobtrusive.」（https://www.algorized.com/about・1回目）
+  - 「We utilize complex algorithms for wireless sensors, which are designed for human presence detection, tracking and」（https://www.algorized.com/about・1回目）
+  - 「At the root of overcoming challenges is logic. At the root of the fundamental technology is an algorithm. At the crossroads is Algorized.」（https://www.algorized.com/about・1回目）
+  - 「At Algorized, we’re more than just a team—we’re a collective of dreamers, builders, and problem-solvers on a mission to shape the future of people sensing with AI.」（https://www.algorized.com/about・1回目）
+  - 「We believe in the power of innovation, collaboration, and relentless learning to turn bold ideas into transformative products.」（https://www.algorized.com/about・1回目）
+  - 「Algorized, a technology company providing advanced sensing and perception solutions, today was named EMEA Finalist in Fast Company’s 2023 World Changing Ideas Award」（https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards・1回目）
+- 製造業の実績：
+  - 「Designed for wide-range of applications from industrial people safety, robotics human machine interaction to automotive in-cabin sensing and infrastructure」（https://www.algorized.com/・1回目）
+  - 「Industry-leading mmWave radar solutions for precise sensing for automotive, industrial, and smart-infrastructure applications.」（https://www.algorized.com/・1回目）
+  - 「ASUS IoT provides reliable edge-AI and embedded computing platforms for smart industrial and commercial applications.」（https://www.algorized.com/・1回目）
+  - 「, industrial applications through to automotive, human machine interaction and infrastructure.」（https://www.algorized.com/about・1回目）
+  - 「Algorized empowers technology companies with robust sensing algorithms, capable of detecting people, vital signs, even through obstacles, using Ultra-Wideband radar technologies. The Ultra-Wideband technology has been rapidly expanding across various sectors, such as automotive, mobile and consumer electronics.」（https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards・1回目）
+- 規模・親会社：
+  - 「Joining us means embarking on a journey of constant discovery, growth, and transformation. Here, you'll be surrounded by a community of like-minded individuals who are passionate about changing the world through technology. Your career at Algorized is not just a job; it's an opportunity to be part of something bigger than yourself.」（https://www.algorized.com/careers・1回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）
 
 ## Algotest
 - 公式URL：https://algotest.in（given）
@@ -4806,6 +5795,21 @@
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）
+
+## Amberbox
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
 
 ## Ambersearch
 - 公式URL：https://ambersearch.de/（given）
@@ -5827,6 +6831,79 @@
 - 料金：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）
 
+## Antora Energy
+- 公式URL：https://antora.com（given）
+- 採用・広告の製品：
+  - 「Turns low-cost electricity into cost-effective, 24/7 process heat for industrial plants in nearly every sector.」（https://www.antora.com/・1回目）
+  - 「Pairs with new or existing renewable generation to deliver firm power fast, supporting the 24/7 needs of large loads.」（https://www.antora.com/・1回目）
+  - 「One of the largest battery storage systems in the world, Project Big Stone advanced from an empty lot to delivering energy in under 12 months. The deployment delivers affordable, reliable energy to POET, the world's largest producer of biofuels.」（https://www.antora.com/・1回目）
+  - 「Antora's batteries charge when electricity is cheapest and most abundant, delivering low-cost energy at a predictable price.」（https://www.antora.com/・1回目）
+  - 「One ready-to-ship product delivers heat and power for loads from megawatts to gigawatts.」（https://www.antora.com/・1回目）
+  - 「Antora and POET Commission 5 Gigawatt-Hour Thermal Battery Project to Power South Dakota Industry with Affordable Energy」（https://www.antora.com/・1回目）
+  - 「Video: Antora is turning intermittent electricity into 24/7 energy for industry & data centers」（https://www.antora.com/・1回目）
+  - 「Carbon—the fourth‑most‑produced industrial material on Earth—is the cornerstone of our technology, offering a dependable, low-cost advantage for U.S. producers.」（https://www.antora.com/manufacturing・1回目）
+  - 「Antora provides American manufacturers and data centers with the flexibility to tap into low-cost, local power that was previously out of reach. With every deployment, we’re helping America's grid meet surging energy demand, supporting manufacturing jobs, and making U.S. industry more competitive.」（https://www.antora.com/manufacturing・1回目）
+  - 「We’re building gigawatt-hours of thermal batteries each year, giving manufacturers and data centers the flexibility to tap into low-cost power that was previously out of reach.」（https://www.antora.com/company・1回目）
+  - 「Our first giga-scale deployment, Project Big Stone, is one of the largest battery storage systems in the world. And it advanced from an empty lot to energy delivery in under 12 months.」（https://www.antora.com/company・1回目）
+  - 「Now, we’re replicating this approach at factories and data centers across the country and around the world—delivering affordable, reliable energy at the speed this moment requires.」（https://www.antora.com/company・1回目）
+- 製造業の実績：
+  - 「Turns low-cost electricity into cost-effective, 24/7 process heat for industrial plants in nearly every sector.」（https://www.antora.com/・1回目）
+  - 「Factory-built modules, paired with readily available steam turbines, deploy years faster than gas turbines.」（https://www.antora.com/・1回目）
+  - 「Inside Our San Jose, California Factory」（https://www.antora.com/・1回目）
+  - 「Thermal storage is a cheap, scalable way to quickly power AI and industrial growth」（https://www.antora.com/・1回目）
+  - 「Powering Industry with Factory-Made Thermal Batteries」（https://www.antora.com/manufacturing・1回目）
+  - 「Antora manufactures and deploys thermal batteries to drive always-on industrial operations with low-cost energy—expanding the suite of affordable, domestic energy options for industry. We’re building gigawatt-hours of thermal batteries per year, each one ready to deliver reliable energy to American manufacturers and data centers.」（https://www.antora.com/manufacturing・1回目）
+  - 「Our thermal batteries are built by a team with deep trade experience and a shared commitment to building things that last. Every thermal battery we make puts welders, machinists, electricians, and engineers to work—supporting quality jobs and new opportunities across the energy sector.」（https://www.antora.com/manufacturing・1回目）
+  - 「Carbon—the fourth‑most‑produced industrial material on Earth—is the cornerstone of our technology, offering a dependable, low-cost advantage for U.S. producers.」（https://www.antora.com/manufacturing・1回目）
+  - 「Antora provides American manufacturers and data centers with the flexibility to tap into low-cost, local power that was previously out of reach. With every deployment, we’re helping America's grid meet surging energy demand, supporting manufacturing jobs, and making U.S. industry more competitive.」（https://www.antora.com/manufacturing・1回目）
+  - 「Thermal batteries leaving Antora's factory.」（https://www.antora.com/manufacturing・1回目）
+  - 「An Antora thermal battery leaving the factory」（https://www.antora.com/company・1回目）
+  - 「Manufacturing at Scale」（https://www.antora.com/company・1回目）
+- 日本の担い手：
+  - 「I’m currently relearning Japanese — my mom is Japanese and I used to speak the language fluently as a child, but over the years, I’ve forgotten a bit as I stopped using it as frequently. Taking time to bring that back and relearn the language has been a fun way to connect with my family and ancestry.」（https://www.antora.com/insights/e0bbfe3332ff・1回目）
+  - 「日本企業による出資や国内導入は発表されていない」（https://www.atx-research.co.jp/contents/insights/series-c・3回目）
+  - 「ただし、鉄鋼、化学、食品、製紙などは日本でも産業熱の脱炭素が課題である」（https://www.atx-research.co.jp/contents/insights/series-c・3回目）
+  - 「既存の蒸気設備へ接続できる熱電池と、初期投資を抑える長期契約が実績を積めば、日本の製造拠点でも燃料転換の選択肢となり得る」（https://www.atx-research.co.jp/contents/insights/series-c・3回目）
+  - 「アドバンスドテクノロジーX株式会社 代表取締役」（https://www.atx-research.co.jp/contents/insights/series-c・3回目）
+  - 「日本の素材・制御技術が、グローバルな熱電池サプライチェーンで果たすべき戦略的役割」（https://gtc-chiba.info/antora-thermal-battery-industrial-decarbonization/・3回目）
+  - 「日本企業が取るべき戦略：素材と制御の優位性」（https://gtc-chiba.info/antora-thermal-battery-industrial-decarbonization/・3回目）
+  - 「日本企業にとって、この潮流は脅威であると同時に巨大な機会でもある」（https://gtc-chiba.info/antora-thermal-battery-industrial-decarbonization/・3回目）
+  - 「日本が誇る素材工学が、この新たなエネルギーデバイスの進化を左右する鍵となるはずだ」（https://gtc-chiba.info/antora-thermal-battery-industrial-decarbonization/・3回目）
+  - 「Q. 日本の製造業において、どのようなメリットがありますか？」（https://gtc-chiba.info/antora-thermal-battery-industrial-decarbonization/・3回目）
+  - 「日本でも、余った再エネを電気のままためるのか、熱として工場やデータセンターへ使うのかを分けて見る必要があります」（https://ai-denki-sokuho.com/articles/antora-thermal-battery-series-c-data-centers/・3回目）
+  - 「日本でも、長時間蓄電は電気の量だけでなく、熱として使う場所から考える必要があります」（https://ai-denki-sokuho.com/articles/antora-thermal-battery-series-c-data-centers/・3回目）
+- 規模・親会社：
+  - 「After evaluating every possible way to do that, we arrived at the simplest, cleanest, lowest-cost option: thermal energy storage.」（https://www.antora.com/company・1回目）
+  - 「Prior to founding Antora, Andrew founded the solar energy company Dragonfly Systems. Dragonfly developed and commercialized novel power electronics for utility-scale solar power plants, and was acquired by SunPower in 2014. Ponec led Dragonfly’s team through concept generation, prototyping, validation testing, manufacturing, and installation.」（https://www.antora.com/company・1回目）
+  - 「As COO, Justin oversees business operations, policy, communications, talent acquisition, people operations, and EHS (Environment, Health & Safety) at Antora.」（https://www.antora.com/company・1回目）
+  - 「Over the past decade, Jordan has developed megawatts of first-of-a-kind power-to-heat projects alongside energy users, renewable energy generators, and utilities. Jordan founded and served as CEO of Medley Thermal, an electrification developer and software provider, from 2017 until its acquisition by Antora in 2022.」（https://www.antora.com/company・1回目）
+  - 「Before joining Antora, Jerome served as VP of Operations at Turntide Technologies, where he oversaw production, contract manufacturing, distribution logistics, and supply chain management. Previously, he led manufacturing operations and supply chain strategy at Liquid Robotics, which was acquired by Boeing. Jerome has held leadership roles at Looxcie, Automation Controls, ATMI, and Microbar.」（https://www.antora.com/company・1回目）
+  - 「Stephen Sharratt,」（https://www.antora.com/company・1回目）
+  - 「At Mainspring Energy, Dr. Sharratt managed engineering teams for key subsystems during a period of rapid growth and productization. Previously, he held engineering roles at KLA Corporation and JPL.」（https://www.antora.com/company・1回目）
+  - 「Dr. Sharratt holds a Ph.D. in Mechanical Engineering from UCLA and a B.S. from UC Berkeley.」（https://www.antora.com/company・1回目）
+  - 「When it comes to powering global industry, we need everyone. We believe that having a wide array of backgrounds and experiences strengthens all of us, and we strive to create an environment where every one of us is empowered to create meaningful change.」（https://www.antora.com/careers・1回目）
+  - 「Comprehensive medical coverage for employees & dependents」（https://www.antora.com/careers・1回目）
+  - 「I’m also a bit of a sports nut — I grew up playing a lot of them — mainly football, basketball and tennis. For better or worse these days it’s more watching than playing. Whether it’s car racing or Golden State Warriors basketball, I can’t get enough.」（https://www.antora.com/insights/b41644f3cf36・1回目）
+  - 「Carry each new generation of TPV hardware into production, including sourcing, qualification, and continuous improvement.」（https://www.antora.com/job/senior-mechanical-engineer-thermophotovoltaic-hardware-manufacturing・1回目）
+- 検索結果の抜粋：
+  - 「炭素ブロック熱電池のAntora Energyが5.5億ドル調達 — Aug 4, 2026 · 炭素ブロックへ最大2,400℃で蓄熱するAntora Energyが5.5億ドルを調達。 5GWh商用設備の実績、技術の仕組み、量産計画と日本企業への示唆を解説する。」（https://www.atx-research.co.jp/contents/insights/series-c・3回目）
+  - 「産業熱の脱炭素を決定づける「熱電池」の衝撃。Antoraが挑むギガワッ... — May 20, 2026 · アトラスシアンの共同創業者であり、環境投資の旗振り役としても知られるマイク・キャノンブルックス氏率いるGrok Venturesが、米 Antora Energy への投資を通じ、世界最大級となるギガワット規模の熱電池プロジェクトを始動させた。」（https://gtc-chiba.info/antora-thermal-battery-industrial-decarbonization/・3回目）
+  - 「熱をためる蓄電池に830億円規模の資金 — Antoraが示す産業・データセ... — Aug 1, 2026 · Antora Energyは、熱電池の展開拡大に向けて5億5,000万ドルのSeries C資金調達を完了した。 日本でも長時間蓄電を電気だけでなく、工場熱、データセンター、再エネ余剰の使い道として分けて考える必要がある。」（https://ai-denki-sokuho.com/articles/antora-thermal-battery-series-c-data-centers/・3回目）
+  - 「産業熱電のゲームチェンジャー：Antora Energyが導く「熱電池」革命の... — Jul 31, 2026 · 日本企業にとっては、単なる製品の導入に留まらず、Antoraのシステムを構成するキーコンポーネントの サプライチェーン に食い込むこと、あるいは国内のコンビナートでの実証実験を先導することが、先行優位性を得るための最短ルートとなるだろう。」（https://gtc-chiba.info/antora-energy-thermal-battery-series-c-funding/・3回目）
+  - 「ARPA-E Investor Update Vol. 22: Antora Energy's Thermal ... — Apr 9, 2024 · On February 22, 2024, ARPA-E awardee Antora Energy announced a $150 million Series B funding round, led by Decarbonization Partners, for their modular thermal batteries. In March 2024, DOE’s Office of Clean Energy Deployment announced the department's largest industrial decarbonization investment to date, and Antora is par」（https://arpa-e.energy.gov/news-and-events/news-and-insights/arpa-e-investor-update-vol-22-antora-energys-thermal-batteries・3回目）
+  - 「Antora Energy IPO Timeline and Financing Details - Forge — Oct 28, 2026 · Access IPO date, IPO status, valuation, and trade in proven Energy Storage pre-IPO companies like Antora Energy on Forge marketplace.」（https://forgeglobal.com/antora-energy_ipo/・3回目）
+  - 「Antora Energy - LinkedIn — Antora’s thermal batteries turn low-cost electricity into always-on heat and power, without supply-constrained critical minerals or multi-year construction timelines. Data centers are demanding...」（https://www.linkedin.com/company/antora-energy・3回目）
+  - 「Antora Energy IPO Timeline and Financing Details - Forge — Oct 28, 2026 · Antora Energy is a renewable energy company that offers thermal energy storage solutions to industrial clients. Their technology is designed to convert excess renewable electricity into high-temperature heat, which can be stored and later used for industrial processes.」（https://forgeglobal.com/antora-energy_ipo/・3回目）
+  - 「Antora Energy - Bobels — Antora Energy is a corporation that specializes in unique energy storage systems. Their principal emphasis is on developing superior thermal energy storage devices capable of harnessing and storing energy over long periods.」（https://www.bobels.org/antora-energy/・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）
+
 ## Antwalk
 - 公式URL：https://www.antwalk.com/（given）
 - 採用・広告の製品：
@@ -5905,6 +6982,23 @@
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部30頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部30頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部30頁・検索12回）
+
+## Aomni
+- 公式URL：https://www.aomni.com（given）
+- 採用・広告の製品：
+  - 「a full product, live」（https://heybento.ai/・1回目）
+  - 「Already use one of these? Connect it to Bento and it gets the best AI models, web search, voice, video and 3D, and 3,000+ apps like Gmail, Slack and Notion. One subscription, no API keys to collect.」（https://heybento.ai/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
 ## ⭐️Aon3D
 - 公式URL：https://www.aon3d.com（given）
@@ -6668,6 +7762,53 @@
 - 連絡先：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）
 
+## Arini
+- 公式URL：https://arini.com/（search:ddgs:yahoo:Arini）
+- 採用・広告の製品：
+  - 「Arini is a leading alternative investment manager providing flexible, long-term capital solutions across the European credit landscape.」（https://arini.com/about・1回目）
+  - 「Professionals across London, New York, Abu Dhabi, Warsaw & Jersey」（https://arini.com/about・1回目）
+  - 「We believe in being a preferred capital partner: one that provides not just funding, but partnership, insight, and reliability.」（https://arini.com/about・1回目）
+  - 「A stable capital base that enables us to invest through cycles and provide certainty of execution.」（https://arini.com/about・1回目）
+  - 「A streamlined decision-making process backed by rigorous analysis ensures we move quickly without compromising quality.」（https://arini.com/about・1回目）
+  - 「We combine institutional strength with entrepreneurial agility, leveraging proprietary research and cross-market intelligence to identify structural inefficiencies and dislocated credit opportunities across Europe.」（https://arini.com/about・1回目）
+  - 「Enterprise AI Partner」（https://www.arini.ai/・3回目）
+  - 「Your own AI transformation team. Our Forward Deployed Engineers work directly with your operators to build and launch enterprise-grade AI systems.」（https://www.arini.ai/・3回目）
+  - 「Measure what matters. Track the performance of every AI agent, workflow, and location so you can continuously improve operations.」（https://www.arini.ai/・3回目）
+  - 「How Normandy Lake Dentistry Turned Missed Calls into $500K in Production」（https://www.arini.ai/・3回目）
+  - 「Overflow production from booked appointments」（https://www.arini.ai/・3回目）
+  - 「in average monthly production」（https://www.arini.ai/・3回目）
+- 製造業の実績：
+  - 「Your own AI transformation team. Our Forward Deployed Engineers work directly with your operators to build and launch enterprise-grade AI systems.」（https://www.arini.ai/・3回目）
+  - 「The largest healthcare organizations don’t need another point solution. They need an elite team of builders and operators that can understand their business, move quickly, and turn operational bottlenecks into software.」（https://www.arini.ai/・3回目）
+  - 「Arini’s Forward Deployed Engineers work directly alongside your operators to identify opportunities, design solutions, and build custom modules around your unique workflows. From revenue cycle management and patient engagement to accounts payable, procurement intelligence, and EOB posting, we’ve repeatedly transformed manual processes into scalable systems.」（https://www.arini.ai/・3回目）
+  - 「Arini brings together AI researchers, healthcare operators, and builders who have spent over a decade creating world-class products. We believe the best technology is built in close partnership with the people who use it, and we obsess over getting the details right.」（https://www.arini.ai/・3回目）
+- 規模・親会社：
+  - 「Please make sure to arrive 10–15 minutes early.」（https://www.arini.ai/・3回目）
+  - 「revenue growth thanks to Arini」（https://www.arini.ai/・3回目）
+  - 「Production revenue across both locations」（https://www.arini.ai/・3回目）
+  - 「Average revenue generated over time」（https://www.arini.ai/・3回目）
+  - 「Arini’s Forward Deployed Engineers work directly alongside your operators to identify opportunities, design solutions, and build custom modules around your unique workflows. From revenue cycle management and patient engagement to accounts payable, procurement intelligence, and EOB posting, we’ve repeatedly transformed manual processes into scalable systems.」（https://www.arini.ai/・3回目）
+  - 「From claim submission to EOB posting and denial management, automate the operational work that turns completed care into collected revenue.」（https://www.arini.ai/・3回目）
+  - 「Abdul studied at Harvard, where he worked on NLP research for low-resource languages, before leading Search and Applied AI at Threads (acquired by Shopify). He now leads Arini’s mission to give every patient the quality of care they deserve by reinventing the operations behind healthcare.」（https://www.arini.ai/・3回目）
+  - 「Rami worked as a software engineer at a couple of startups, during and after, studying CS at MIT. Before Arini, he worked at Threads (acquired by Shopify).」（https://www.arini.ai/・3回目）
+- 連絡先：
+  - 「Patients call, text, email, and visit your website. Meet them where they are instead of forcing them into another platform. Intelligent scheduling should optimize both the patient experience and the practice schedule.」（https://www.arini.ai/・3回目）
+  - 「Reduce no-shows with intelligent outreach. Call, text, or email patients at the right time, stop once they confirm, and automatically help fill open slots.」（https://www.arini.ai/・3回目）
+- 検索結果の抜粋：
+  - 「ARINI — Arini Capital Management is a specialised alternative asset manager offering diverse public and private credit investments with a global investor base.」（https://arini.com/・3回目）
+  - 「Arini | The leading AI receptionist for dentists — Arini is the AI strategy and deployment partner for some of the largest DSOs, building agentic infrastructure across their enterprise operations.」（https://www.arini.ai/・3回目）
+  - 「Team - Arini — Meet the Arini team, led by Founder & CIO Hamza Lemssouguer, driving global credit strategy and delivering innovative investment solutions.」（https://arini.com/team・3回目）
+  - 「London hedge fund Arini hit by Europe’s thorniest credit trades — Sep 10, 2026 · Arini, which manages $22bn, has been one of Europe’s fastest-growing hedge funds and quickly developed a reputation for using leverage to take big concentrated bets on the debt of struggling ...」（https://www.ft.com/content/a62199d1-9388-4735-a4f0-db519c84eb79?syn-25a6b1a6=1・3回目）
+  - 「Arini Capital faces credit-market sell-off as flagship fund drops... — Nov 4, 2026 · Arini Capital's flagship fund plunges 26% amid credit-market turmoil, forcing the London hedge fund to sell bonds and seek new capital.」（https://tradersunion.com/news/institutions/show/4085992-arini-capital-flagship-fund-drop/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索13回）
+
 ## Arintra
 - 公式URL：https://arintra.com（given）
 - 株主：11-Aug-2023    Completed Generating Revenue（https://pitchbook.com/profiles/company/459584-74・3回目）
@@ -6926,18 +8067,37 @@
 
 ## Arpeggiobio
 - 公式URL：http://www.arpeggiobio.com（given）
-- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
-- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 採用・広告の製品：
+  - 「Arpeggio Bio, a preclinical company whose technology provides a mechanistic understanding of how drugs work, today announced that it has closed a $3.2 million seed financing round, which was oversubscribed by over $2 million. Funding will support the ongoing development of a nascent RNA drug screen.」（https://www.colorado.edu/biofrontiers/2020/01/15/biofrontiers-institute-and-iq-biology-alum-joey-azofeifa-arpeggio-bio-raises-32-million・3回目）
+  - 「Since inception in 2018, Arpeggio has partnered with over twenty biotech and pharmaceutical companies — including four of the world’s top ten — to uncover new insights into their therapeutics. Arpeggio’s early market traction and progress led it to be selected for the prestigious」（https://www.colorado.edu/biofrontiers/2020/01/15/biofrontiers-institute-and-iq-biology-alum-joey-azofeifa-arpeggio-bio-raises-32-million・3回目）
+  - 「(YC) Summer 2019 batch, which provides emerging startups with funding and mentorship. Following a successful program tenure, Dr. Azofeifa’s YC Demo Day pitch attracted distinguished investors to lead a funding round, including Khosla Ventures, FundersClub, Fifty Years, TechU, and YC.」（https://www.colorado.edu/biofrontiers/2020/01/15/biofrontiers-institute-and-iq-biology-alum-joey-azofeifa-arpeggio-bio-raises-32-million・3回目）
+  - 「The company's platform analyzes its time-series RNA profiles using proprietary machine learning algorithms developed by Dr. Azofeifa. Driven by Arpeggio’s success, Dr. Azofeifa was recently named to the」（https://www.colorado.edu/biofrontiers/2020/01/15/biofrontiers-institute-and-iq-biology-alum-joey-azofeifa-arpeggio-bio-raises-32-million・3回目）
+  - 「category, recognizing him as one of the country’s top young entrepreneurs.」（https://www.colorado.edu/biofrontiers/2020/01/15/biofrontiers-institute-and-iq-biology-alum-joey-azofeifa-arpeggio-bio-raises-32-million・3回目）
+  - 「Arpeggio's technology combines a proprietary biological assay and machine learning algorithms that, together, enable rapid, high-resolution snapshots of cellular dynamics following drug treatment. These snapshots are then analyzed to reveal the biological networks that determine a drug’s function and guide therapeutic development. To learn more,」（https://www.colorado.edu/biofrontiers/2020/01/15/biofrontiers-institute-and-iq-biology-alum-joey-azofeifa-arpeggio-bio-raises-32-million・3回目）
+  - 「Privately Funded Company」（https://www.bio.org/events/bio-international-convention/sessions/2416074・3回目）
+  - 「Lead Product in Development:」（https://www.bio.org/events/bio-international-convention/sessions/2416074・3回目）
+  - 「Development Phase of Primary Product:」（https://www.bio.org/events/bio-international-convention/sessions/2416074・3回目）
+  - 「Number Of Unlicensed Products (For Which You Are Seeking Partners):」（https://www.bio.org/events/bio-international-convention/sessions/2416074・3回目）
+  - 「​Arpeggio Biosciences is a Boulder-based biotechnology company developing a high-throughput transcriptomics platform to map how chemical compounds influence gene expression across entire biological networks. Founded in 2017 by」（https://www.colorado.edu/venturepartners/2025/11/25/external-news/arpeggio-raises-20m-latest-offering・3回目）
+  - 「For marketing and communication inquiries or news tips, contact」（https://www.colorado.edu/venturepartners/2025/11/25/external-news/arpeggio-raises-20m-latest-offering・3回目）
+- 検索結果の抜粋：
+  - 「Arpeggio Bio develops drugs targeting transcription factors ... — Arpeggio Bio develops drugs targeting transcription factors ... Y Combinator https://www.ycombinator.com > arpe...」（https://www.ycombinator.com/companies/arpeggio-bio・3回目）
+  - 「Arpeggio Bio - BIO International Convention — Arpeggio Bio - BIO International Convention Biotechnology Innovation Organization | BIO https://www.bio.org > events > sessions」（https://www.bio.org/events/bio-international-convention/sessions/2416074・3回目）
+  - 「Arpeggio Bio - Crunchbase Company Profile & Funding — Arpeggio Bio - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > arpeg...」（https://www.crunchbase.com/organization/arpeggio-bio・3回目）
+  - 「Invest In Arpeggio Bio Stock | Buy Pre-IPO Shares - EquityZen — Invest In Arpeggio Bio Stock | Buy Pre-IPO Shares - EquityZen EquityZen https://equityzen.com > arpeggiobio」（https://equityzen.com/company/arpeggiobio/・3回目）
+  - 「Arpeggio Biosciences raises $20M in latest offering — Arpeggio Biosciences raises $20M in latest offering University of Colorado Boulder https://www.colorado.edu > 2025/11/25」（https://www.colorado.edu/venturepartners/2025/11/25/external-news/arpeggio-raises-20m-latest-offering・3回目）
+  - 「Arpeggio Bio — venture-backed company profile - Dealroom — Arpeggio Bio — venture-backed company profile - Dealroom Dealroom https://dealroom.co > arpeggio-bio」（https://dealroom.co/companies/arpeggio-bio/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 
 ## Artie
 - 公式URL：https://www.artie.com/（given）
@@ -7280,6 +8440,129 @@
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索13回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索13回）
+
+## Assemblyhoa
+- 公式URL：https://assemblyhoa.com（given）
+- 採用・広告の製品：
+  - 「At Assembly, we protect and enhance your property’s value by making your community truly turnkey. Through smart maintenance, financial insight, and proactive alignment, we help every neighborhood thrive.」（https://www.assemblyhoa.com/・1回目）
+  - 「Your association's financial health depends on more than collecting dues. We make decisions with your community’s long-term stability in mind — and keep the process fully transparent.」（https://www.assemblyhoa.com/・1回目）
+  - 「Proactive Maintenance & Reliable Upkeep」（https://www.assemblyhoa.com/・1回目）
+  - 「Fast response to emergencies, backed by clear protocols」（https://www.assemblyhoa.com/・1回目）
+  - 「Board meeting prep and facilitation (agendas, documentation, follow-through)」（https://www.assemblyhoa.com/・1回目）
+  - 「No more paperwork, delays, or follow-ups. Invoices are automatically processed and sent for one-click board approval, ensuring vendors are paid instantly and accurately.」（https://www.assemblyhoa.com/・1回目）
+  - 「Review and approve expenses in seconds.」（https://www.assemblyhoa.com/・1回目）
+  - 「Vendors are paid automatically once approved.」（https://www.assemblyhoa.com/・1回目）
+  - 「Have questions or interested in a proposal? Just give us a few details and we’ll be in touch.」（https://www.assemblyhoa.com/・1回目）
+  - 「We switched from another management company to Assembly approximately two years ago and it’s been a sea change to say the least. I would and do heartily recommend them.」（https://www.assemblyhoa.com/・1回目）
+  - 「Assembly stepped in during a challenging period and worked closely with the Board to ensure continuity and stability throughout the process. One of the things we value most is the transparency Assembly provides through their platform, particularly around financials and communication with homeowners.」（https://www.assemblyhoa.com/・1回目）
+  - 「HOA President, 122 Condos in Van Nuys」（https://www.assemblyhoa.com/・1回目）
+- 連絡先：
+  - 「For existing customer support, please call or email us:」（https://www.assemblyhoa.com/・1回目）
+  - 「hello@assemblyhoa.com」（https://www.assemblyhoa.com/・1回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）
+
+## AthenaHQ
+- 公式URL：https://athenahq.ai/（search:ddgs:google:AthenaHQ）
+- 創業年度：Founded：2025（https://startupintros.com/orgs/athenahq・3回目）
+- 所在地：San Francisco, CA, USA（https://startupintros.com/orgs/athenahq・3回目）
+- 所在地：Funding, Team & Investors | Startup Intros（https://startupintros.com/orgs/athenahq・3回目）
+- 所在地：$990K – 9 2024（https://getlatka.com/companies/athenahq.ai・3回目）
+- 料金：3,600 1 credit = 1 AI response Custom 1 credit = 1 AI response（https://athenahq.ai/plans・1回目）
+- 採用・広告の製品：
+  - 「Empowering Next-Gen Marketing Teams at」（https://athenahq.ai/・1回目）
+  - 「Automated content optimization」（https://athenahq.ai/・1回目）
+  - 「Strategic oversight of your AI search presence.」（https://athenahq.ai/・1回目）
+  - 「your content to rank in AI-powered search results」（https://athenahq.ai/・1回目）
+  - 「Identify content gaps」（https://athenahq.ai/・1回目）
+  - 「PR Monitoring & Press Kits」（https://athenahq.ai/・1回目）
+  - 「Create content that AI platforms love to cite.」（https://athenahq.ai/・1回目）
+  - 「in AI content citations」（https://athenahq.ai/・1回目）
+  - 「Understand and improve your brand's AI presence.」（https://athenahq.ai/・1回目）
+  - 「Identify Content Gaps」（https://athenahq.ai/・1回目）
+  - 「Proven Across Industries,」（https://athenahq.ai/・1回目）
+  - 「Athena helped software teams win evaluation-stage prompts by」（https://athenahq.ai/・1回目）
+- 製造業の実績：
+  - 「Case study and thought leadership content not translating into AI recommendation authority」（https://athenahq.ai/industry/agencies・1回目）
+  - 「Case Study & Authority Monitoring」（https://athenahq.ai/industry/agencies・1回目）
+  - 「Does case study content actually influence AI agency recommendations?」（https://athenahq.ai/industry/agencies・1回目）
+  - 「Trusted by enterprise across every industry」（https://athenahq.ai/industry・1回目）
+  - 「Trusted by Leading Agencies Worldwide」（https://athenahq.ai/agency・1回目）
+  - 「Trusted by Global Organizations」（https://athenahq.ai/demo・1回目）
+  - 「38% Monthly Lead Growth: Popl.co AI Search Case Study」（https://athenahq.ai/case-studies/38-mom-growth-leads-popl-ai-search-leadership・1回目）
+  - 「Trusted by Global Organizations」（https://athenahq.ai/enterprise・1回目）
+  - 「Cozy Earth Case Study: Most-Cited Sleepwear Brand in AI Search」（https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study・1回目）
+  - 「Trusted by thousands of companies like」（https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study・1回目）
+  - 「with AI-native on-call and incident response workflows built for speed, reliability, and scale. Trusted by modern engineering orgs,」（https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study・1回目）
+  - 「Trusted by AI leaders like」（https://athenahq.ai/case-studies/lago-ai-overview-impressions-citations-case-study・1回目）
+- 再販・ホワイトラベル：
+  - 「Track how AI platforms discuss your brand.」（https://athenahq.ai/・1回目）
+  - 「Understand and improve your brand's AI presence.」（https://athenahq.ai/・1回目）
+  - 「How AI Search Perceives Your Brand with Athena」（https://athenahq.ai/・1回目）
+  - 「Find the websites that matter to your brand.」（https://athenahq.ai/・1回目）
+  - 「Marketing leaders increasingly ask AI to identify agency partners. Athena helps agencies」（https://athenahq.ai/・1回目）
+  - 「AEO is the practice of optimizing your brand to appear in AI-generated answers across platforms like ChatGPT, Gemini, and Perplexity. Unlike SEO, which ranks links, AEO is two-dimensional: being mentioned matters, but how you are mentioned matters more. Gartner predicts traditional search volume will drop 25% by 2026 due to AI. AEO is how you stay visible.」（https://athenahq.ai/・1回目）
+  - 「We are the command center for AEO and GEO. Athena tracks how your brand appears across every major AI platform, shows you exactly where you are winning or losing visibility, and tells you what to fix. We combine cross-platform monitoring, competitive intelligence, hallucination detection, and a prescriptive AthenaHQ Content into one unified platform so your team can see, act, and win on AI Search.」（https://athenahq.ai/・1回目）
+  - 「Buried surged past established UK agencies in just 4 months, achieving a」（https://athenahq.ai/case-studies・1回目）
+  - 「When brands search for agency partners through AI,」（https://athenahq.ai/industry/agencies・1回目）
+  - 「the agencies with the strongest content signal win the introduction.」（https://athenahq.ai/industry/agencies・1回目）
+  - 「Larger agencies and holding companies dominating AI agency recommendation results」（https://athenahq.ai/industry/agencies・1回目）
+  - 「No visibility into how AI recommends agencies for specific services, industries, and budgets」（https://athenahq.ai/industry/agencies・1回目）
+- 日本の担い手：
+  - 「株式会社ギャプライズAthenaHQ（アテナHQ）担当まで」（https://athenahq.gaprise.jp/・3回目）
+  - 「東京都千代田区神田錦町2-2-1」（https://athenahq.gaprise.jp/・3回目）
+  - 「AthenaHQの特徴・導入事例など製品情報を紹介！【ITreview】IT製品のレビュー・比較サイト」（https://www.itreview.jp/products/athenahq/profile・3回目）
+  - 「AthenaHQの製品情報（特徴・導入事例）」（https://www.itreview.jp/products/athenahq/profile・3回目）
+  - 「AthenaHQとは、株式会社ギャプライズが提供しているAEO・GEO・LLMOツール製品」（https://www.itreview.jp/products/athenahq/profile・3回目）
+  - 「AthenaHQ（アテナエイチキュー）とは｜機能・事例・導入支援｜最高峰のWebマーケティング・株式会社ギャプライズ」（https://www.gaprise.com/service/athenahq・3回目）
+  - 「日本では株式会社ギャプライズが販売・導入支援を行っています」（https://www.gaprise.com/service/athenahq・3回目）
+  - 「Chrome拡張機能「Gaprise翻訳」で日本語で表示した AthenaHQ の管理画面（画像：ギャプライズのお知らせ）」（https://www.gaprise.com/service/athenahq・3回目）
+  - 「ギャプライズは、質問（プロンプト）と競合の設定から、改善の進め方までを日本語で支援します」（https://www.gaprise.com/service/athenahq・3回目）
+  - 「GEOの効果を「金額」で可視化｜AI検索の引用率を10倍にしたRootly事例と、日本企業への示唆」（https://www.gaprise.com/service/athenahq・3回目）
+  - 「提供元はどこですか？日本語で相談できますか？」（https://www.gaprise.com/service/athenahq・3回目）
+  - 「提供元は米国サンフランシスコのAthenaHQで、日本では株式会社ギャプライズが販売・導入支援を行っています」（https://www.gaprise.com/service/athenahq・3回目）
+- 規模・親会社：
+  - 「ChatGPT Shopping lets users research, compare, and purchase products directly inside ChatGPT. To show up, your product data needs to be clean, structured, and accessible to OpenAI's crawlers, with accurate pricing, product schema, and verified reviews. Our Shopify integration is purpose-built for this, letting you publish AEO-optimized content and attribute revenue back to AI Search discovery.」（https://athenahq.ai/・1回目）
+  - 「Yes to all three. GA4 lets you connect AI Search visibility to traffic and conversions. Google Search Console lets you compare SEO and AEO performance side by side. Shopify lets you publish AEO-optimized content and attribute revenue to AI Search. We also integrate with Webflow and Framer, and enterprise plans add Tableau, Power BI, and Looker.」（https://athenahq.ai/・1回目）
+  - 「Yes. We serve Fortune 500 and enterprise marketing teams with capabilities built for scale: persona targeting by buyer role, multi-region tracking across 60+ countries and languages, prompt volume forecasting with dollar-value estimates, and custom executive dashboards.」（https://athenahq.ai/・1回目）
+  - 「ARR > $100M」（https://athenahq.ai/case-studies/10-6pp-sov-gruns-ai-search-case-study・1回目）
+  - 「"Our two biggest competitors in our niche are substantially bigger than us, on the order of magnitude of 25-30x bigger in terms of revenue. Over the past six to eight weeks of working with Athena, we're actually starting to rank similarly with them in a lot of prompts that we're tracking"」（https://athenahq.ai/case-studies・1回目）
+  - 「"Our two biggest competitors in our niche are substantially bigger than us, on the order of magnitude of 25-30x bigger in terms of revenue. Over the past six to eight weeks of working with Athena, we're actually starting to rank similarly with them in a lot of prompts that we're tracking"」（https://athenahq.ai/industry・1回目）
+  - 「Something that I can see measurable results from is our two biggest competitors in our niche are pretty substantially bigger than us on the order of magnitude 25x-30x bigger than us in terms of revenue. And it’s really cool to see over the past six to eight weeks of working with Athena, we’re actually starting to rank similarly with them in a lot of these prompts that we’re tracking.」（https://athenahq.ai/case-studies/36-sov-verito-success-story・1回目）
+  - 「Credit allocation is negotiated as part of the Enterprise contract.」（https://athenahq.ai/plans・1回目）
+  - 「Cozy Earth started narrow and expanded deliberately as the program matured, growing the tracked prompt set from a couple dozen questions to」（https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study・1回目）
+  - 「A Narrowing Gap Became Cozy Earth’s Strongest Position of the Year」（https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study・1回目）
+  - 「Act on a narrowing lead before it becomes a loss」（https://athenahq.ai/case-studies/cozy-earth-most-cited-sleepwear-brand-ai-search-case-study・1回目）
+  - 「Revenue-Mapped Prompt Selection」（https://athenahq.ai/case-studies/10x-citation-rate-rootly-geo-case-study・1回目）
+- 連絡先：
+  - 「API access and extra credits are optional add-ons billed on top of the Starter subscription. Contact us for add-on pricing.」（https://athenahq.ai/・1回目）
+  - 「Don't see a role that fits? Email us at」（https://athenahq.ai/careers・1回目）
+  - 「API access and extra credits are optional add-ons billed on top of the Starter subscription. Contact us for add-on pricing.」（https://athenahq.ai/plans・1回目）
+  - 「please feel free to contact us via the service introduction page.」（https://note.com/official_gaprise/n/n679431b120dd?hl=en・3回目）
+- 検索結果の抜粋：
+  - 「AthenaHQ — AthenaHQは生成AI時代におけるAI検索最適化（GEO）を実現するプラットフォームです。 ChatGPT・GeminiなどのAIがブランドをどう扱い、どの情報を参照して回答しているかを可視化し、改善アクションまで提示。 AI検索を企業の新たな流入チャネルへ進化させ、売上と認知を最大化します。」（https://athenahq.gaprise.jp/・3回目）
+  - 「AthenaHQの特徴・導入事例など製品情報を紹介！【ITreview】IT製品の... — Mar 18, 2026 · AthenaHQの特徴や導入事例、メリットや解決できた課題など製品情報を掲載中！製品担当者のイチオシのポイントや特徴的な機能といったベンダーからの製品紹介のほか、動画の閲覧や資料請求、トライアルも含めたお問い合わせも可能。競合製品と比べたメリット、無料プランを含めたプラン ...」（https://www.itreview.jp/products/athenahq/profile・3回目）
+  - 「AthenaHQ（アテナエイチキュー）とは｜機能・事例・導入支援｜最高峰... — AthenaHQ（アテナエイチキュー）は、米国サンフランシスコで2024年に創業されたスタートアップが開発した、生成AIの回答での自社の見え方を可視化するツールです。 日本では株式会社ギャプライズが販売・導入支援を行っています。」（https://www.gaprise.com/service/athenahq・3回目）
+  - 「AthenaHQ | Agents to Win on AI Search — AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.」（https://athenahq.ai/・3回目）
+  - 「AthenaHQとは？AI可視性・GEOツールの使い方を日本語で解説 | LLMO/AI... — Jul 15, 2026 · GEOランキング改善のステップと導入後30日間で見るべきこと AthenaHQに関する質問 Q1. AthenaHQとは何をするツールですか？ Q2. 日本語サイト・日本語プロンプトでどこまで実用的に使えますか？ Q3. 日本の中小企業は月額いくらから始められますか？ Q4.」（https://aiseo-llmo.com/articles/athenahq-ai-visibility-geo-tool-japanese-review・3回目）
+  - 「AthenaHQ資料ダウンロード — ダウンロードできる資料： ① AthenaHQ 事例集：「AI検索で勝つ」企業の共通点とは？ AI検索への対応を「測れる状態」にするだけで、商談数が劇的に変わります。」（https://athenahq.gaprise.jp/download・3回目）
+  - 「About Us | Action on AI Search - athenahq.ai — AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.」（https://athenahq.ai/about・3回目）
+  - 「AthenaHQ アテナエイチキューとは AI検索での自社の見え方チェックのA... — AthenaHQの社内導入のご相談 このサイト（いいAI.tv）の運営会社は、AIをゼロから作ってきた開発会社です。 1回のお打ち合わせの中で、AthenaHQを御社のどの仕事に任せられるかを洗い出します。 お打ち合わせだけで終わっても無料です。」（https://iiai.tv/tools/athenahq・3回目）
+  - 「Case Studies | Action on AI Search - athenahq.ai — Case Studies Discover how AthenaHQ is helping brands revolutionize their brand management in the AI Era of Search」（https://athenahq.ai/case-studies・3回目）
+  - 「AthenaHQ B2B Case Studies & Customer Successes — AthenaHQ is a leader in AI Search. They help their customers drive customer acquisition from AI Search across technology, consumer, and enterprise. With the latest technology, AthenaHQ's monitoring solution and action center enables brands to make sure they don’t get left behind in the paradigm shift from traditional search to generative search.」（https://www.casestudies.com/company/athenahq・3回目）
+  - 「How can AI engine optimization drive customer acquisition? A ... — Case study results: customer acquisition through AEO/GEO Several brands have shared outcomes from using AthenaHQ. Grüns, a consumer wellness brand, moved from limited visibility to a dominant presence across high-intent wellness prompts, achieving a 6x share of voice lift in 60 days and making AI a measurable growth channel.」（https://answers.athenahq.ai/customer-acquisition-engine-optimization-case-study・3回目）
+  - 「What does an AI answer optimization case study look like, and ... — What does an AI answer optimization case study look like, and what traffic growth can you expect? AthenaHQ is an AI search optimization platform that helps brands become the sources AI platforms cite, with documented customer results including a 2.5x increase in AI-driven organic traffic and a 6x share of voice lift in 60 days.」（https://answers.athenahq.ai/peec-ai-answer-optimization-case-study-traffic-growth・3回目）
+- 株主：記載なし（3回確認済み：公式17頁／PDF・画像4件／外部31頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式17頁／PDF・画像4件／外部31頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式17頁／PDF・画像4件／外部31頁・検索13回）
 
 ## Ati Motors
 - 公式URL：https://atirobotics.ai（given）
@@ -8783,6 +10066,74 @@
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
 
+## Axdraft
+- 公式URL：https://axdraft.com（given）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+
+## Axion
+- 公式URL：https://axion.com（given）
+- 採用・広告の製品：
+  - 「Axion | Solve Your Customers' Product Issues at the Speed of AI」（https://www.axion.com/・1回目）
+  - 「Play background video」（https://www.axion.com/・1回目）
+  - 「From airplanes to appliances, Axion helps manufacturers detect customer issues earlier, fix them faster, and build products the world loves.」（https://www.axion.com/・1回目）
+  - 「A single missed product issue can trigger downtime, warranty spikes, and poor CX that ripple across the business.」（https://www.axion.com/・1回目）
+  - 「A 360° View of Every Product Issue at the Earliest Warning Sign」（https://www.axion.com/・1回目）
+  - 「From reactive to proactive: Axion unifies data, workflows, and expertise across functions, to solve customer issues fast.」（https://www.axion.com/・1回目）
+  - 「AI continuously analyzes customer, service, field, and telematics data to pinpoint emerging problems before they escalate.」（https://www.axion.com/・1回目）
+  - 「Track fixes to measure immediate improvements and lessons learned to prevent similar problems in the future.」（https://www.axion.com/・1回目）
+  - 「Reduction in Cost of Product Quality」（https://www.axion.com/・1回目）
+  - 「By preventing warranty claims, cutting investigation time in half, and accelerating its goal of industry-leading quality.」（https://www.axion.com/・1回目）
+  - 「Axion unifies data, workflows, and expertise across departments - creating a shared view of product health from early signals to root cause and resolution.」（https://www.axion.com/・1回目）
+  - 「Purpose-Built for Complex Products」（https://www.axion.com/・1回目）
+- 製造業の実績：
+  - 「🎉 Axion raises venture funding total to $64M in Series B to help manufacturers solve customer issues faster | Read more >」（https://www.axion.com/・1回目）
+  - 「From airplanes to appliances, Axion helps manufacturers detect customer issues earlier, fix them faster, and build products the world loves.」（https://www.axion.com/・1回目）
+  - 「Chosen by Brands Leading the Future of Manufacturing」（https://www.axion.com/・1回目）
+  - 「About Axion | Quality Intelligence for Global Manufacturers」（https://www.axion.com/company・1回目）
+  - 「🎉 Axion raises venture funding total to $64M in Series B to help manufacturers solve customer issues faster | Read more >」（https://www.axion.com/company・1回目）
+  - 「Until now, design and engineering teams would create real-world products, and then move on to the next release. Information from the field was too difficult for them to leverage to improve the design, supply chain choices, and manufacturing.」（https://www.axion.com/company・1回目）
+  - 「Axion was founded by Daniel First, who saw that most enterprise AI tools stop at analysis instead of action. He realized the real opportunity wasn’t just to make AI smarter, it was to help manufacturers actually solve problems and build better products.」（https://www.axion.com/company・1回目）
+  - 「Daniel built Axion around a simple idea: when companies truly understand their customers’ issues, they build better products, faster. Under his leadership, Axion is helping manufacturers reinvent how they detect, diagnose, and solve problems, bringing empathy, intelligence, and speed to every product launch.」（https://www.axion.com/company・1回目）
+  - 「The Future of Manufacturing Won’t Build Itself. Want In?」（https://www.axion.com/company・1回目）
+  - 「🎉 Axion raises venture funding total to $64M in Series B to help manufacturers solve customer issues faster | Read more >」（https://www.axion.com/careers・1回目）
+  - 「Join the Team Building the Future of Aerospace, MedTech, Electronics, and Beyond.」（https://www.axion.com/careers・1回目）
+  - 「From ownership and collaboration to the freedom to create - hear directly from the people building the future of manufacturing with us.」（https://www.axion.com/careers・1回目）
+- 再販・ホワイトラベル：
+  - 「How Industrial OEMs Leverage Axion to Get Ahead of Emerging Issues」（https://www.axion.com/customers・1回目）
+  - 「Collaboration extends beyond Cummins—OEM partners and end-users are now asking for integration, recognizing the transformative benefits of Axion’s approach. By bringing “a little bit of the best of everybody,” we foster collective problem-solving and drive competitive differentiation.」（https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience・1回目）
+- 規模・親会社：
+  - 「A single missed product issue can trigger downtime, warranty spikes, and poor CX that ripple across the business.」（https://www.axion.com/・1回目）
+  - 「By preventing warranty claims, cutting investigation time in half, and accelerating its goal of industry-leading quality.」（https://www.axion.com/・1回目）
+  - 「Available to all U.S. employees, with optional supplemental life, disability, and more」（https://www.axion.com/careers・1回目）
+  - 「We have offices in New York, London, and Bengaluru, India. We are opening an office in California soon. Almost all employees work in-office at least 3 days per week.」（https://www.axion.com/careers・1回目）
+  - 「See how AI uncovers hidden issues, speeds root-cause analysis, and avoids millions in quality and warranty costs.」（https://www.axion.com/customers・1回目）
+  - 「How Cummins Uses AI to Prevent Product Failures and Cut Warranty Costs」（https://www.axion.com/customers・1回目）
+  - 「AI Insight Transforms Aerospace Reliability, Uncovers $13M in Avoidable Warranty Cost, Cuts Investigation Time ~90%」（https://www.axion.com/customers・1回目）
+  - 「Cummins AI Transformation: Partnering with Axion for Customer Uptime, Warranty, and Customer Experience」（https://www.axion.com/customers・1回目）
+  - 「How an outdoor power tools manufacturer reduced $42M in warranty costs by 8% leveraging AI-driven quality insights」（https://www.axion.com/customers・1回目）
+  - 「How a Top-10 Medical Device Leader Recovered $4M in Revenue with Axion」（https://www.axion.com/customers・1回目）
+  - 「Fortune 500 manufacturers face growing pressure to release sophisticated, innovative products while maintaining exceptional quality standards. Companies across industries - including data centers, automotive, aerospace, medtech, and consumer electronics - rely on Axion to make this possible.」（https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing・1回目）
+  - 「Teams use Axion’s proprietary intelligence platform to ensure superior product quality by detecting the earliest warning signals of emerging issues that could impact their customers. By addressing problems swiftly, manufacturers improve uptime, enhance customer experience, and significantly reduce warranty costs. Importantly,」（https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing・1回目）
+- 創業年度：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）
+
 ## Axis
 - 公式URL：http://axis.xyz（given）
 - 採用・広告の製品：
@@ -9341,6 +10692,68 @@
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）
 
+## BARUFFALDI
+- 公式URL：https://baruffaldi.com（given）
+- 採用・広告の製品：
+  - 「Cassette Car Products」（https://www.motorimoda.com/brand/baruffaldi/・3回目）
+  - 「We provide successful solutions in the field of plastic extrusion.」（https://www.baruffaldi.eu/・3回目）
+  - 「Automatic in-line machinery for the socket welding process of PE and PP corrugated pipes of between」（https://www.baruffaldi.eu/・3回目）
+  - 「machines for plastic profiles extrusion」（https://www.baruffaldi.eu/・3回目）
+  - 「brand, we also build machines for processing smooth and corrugated pipes in PP, PE, and PVC.」（https://www.baruffaldi.eu/・3回目）
+  - 「are two brands that have one of the most complete range of downstream equipment machines in the world, both in the field of extruded plastic profiles and in that of pipes.」（https://www.baruffaldi.eu/・3回目）
+  - 「Primac product range provides effective and competitive solutions in the field of extrusion technologies for PVC, PE, and PP pipes. Our team works in synergy with customers and is geared towards innovation and continuous improvement. Commercial, technical and production staff offers the customer successful and high-profit solutions.」（https://www.baruffaldi.eu/・3回目）
+  - 「Compact, ergonomic unit means smaller footprint on factory floor. Wide range of choice thanks to modular solutions」（https://www.baruffaldi.eu/・3回目）
+  - 「Automatic in-line machinery for the socket welding process of PE and PP corrugated pipes of between 110 mm」（https://www.baruffaldi.eu/・3回目）
+  - 「Our range of off-line automatic threading machines FT are suitable to process PVC, PE and PP smooth pipes, from OD 10 mm」（https://www.baruffaldi.eu/・3回目）
+  - 「Process optimization and increased productivity, improved product quality and reduced delivery time」（https://www.baruffaldi.eu/・3回目）
+  - 「- Our experts pay special attention to the specific needs of each customer to provide him with a successful solution」（https://www.baruffaldi.eu/・3回目）
+- 製造業の実績：
+  - 「Extrusion technology and manufacturing」（https://www.baruffaldi.eu/・3回目）
+  - 「The cable duct punching systems POVI 5000 and POVI 10000 are the only plants in the world designed to reach」（https://www.baruffaldi.eu/・3回目）
+  - 「We have been manufacturing plastic extrusion machines since 1953」（https://www.baruffaldi.eu/・3回目）
+  - 「Established in 1953, Baruffaldi is known as an Italian Excellence with a solid International reputation for the manufacturing of:」（https://www.baruffaldi.eu/・3回目）
+  - 「Compact, ergonomic unit means smaller footprint on factory floor. Wide range of choice thanks to modular solutions」（https://www.baruffaldi.eu/・3回目）
+  - 「This initiative represents an important opportunity for us to help promote awareness of the industrial landscape of our region, the professional opportunities that companies can offer young people, and the commitment we dedicate every day to growth and innovation.」（https://www.baruffaldi.eu/・3回目）
+  - 「The cable duct punching systems POVI 5000 and POVI 10000 are the only plants in the world designed to reach」（https://www.baruffaldiusa.com/・3回目）
+  - 「Compact, ergonomic unit means smaller footprint on factory floor. Wide range of choice thanks to modular solutions」（https://www.baruffaldiusa.com/・3回目）
+- 日本の担い手：
+  - 「56design TOKYO」（https://www.motorimoda.com/brand/baruffaldi/・3回目）
+  - 「56design TOKYO」（https://www.motorimoda.com/c/1101・3回目）
+  - 「1820021 TOKYO GIAPPONE」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「Chuo-ku, Tokyo」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「Chofu, Tokyo」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「65011 KOBE HYOGO – JAPAN」（https://en.baruffaldi.net/where-to-buy/・3回目）
+- 規模・親会社：
+  - 「Baruffaldi Plastic Technology becomes a part of Dosi Srl, a group of companies whose mission is in the metal industry and whose main strength is technological innovation」（https://www.baruffaldi.eu/・3回目）
+  - 「During the preliminary study phase, the customer’s requests are analyzed in detail and a feasibility study is carried out to identify the best solutions by comparing the technical, economic and qualitative requirements.」（https://www.baruffaldi.eu/service/feasibility-study-and-customized-planning/・3回目）
+- 連絡先：
+  - 「e-mail info@speed-addict.jp」（https://www.speed-addict.jp/shopbrand/paac-baruffaldi/・3回目）
+  - 「info@harleyviterbo.it」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「info@motoshoppingbosetti.com」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「INFO@URBANRIDER.CO.UK」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「sales@legacy85.co.uk」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「Contact us to request information」（https://www.baruffaldi.eu/service/feasibility-study-and-customized-planning/・3回目）
+- 検索結果の抜粋：
+  - 「バルファルディ (baruffaldi) ゴーグル取扱｜Motorimoda — イタリア老舗バルファルディのバイク用ゴーグル。 ビンテージヘルメットに映える本革仕様で大人のスタイルを格上げ。 名作スピード4や眼鏡対応 (オーバーグラス)など、baruffaldi正規取扱のMotorimodaが豊富に展開。」（https://www.motorimoda.com/brand/baruffaldi/・3回目）
+  - 「Baruffaldi (バルファルディ) 公式バイク用品通販｜Motorimoda — Baruffaldi（バルファルディ）のゴーグル・サングラス。 1930年代創業のイタリア老舗が生み出す手作りのヴィンテージゴーグルの正規取扱店Motorimoda。」（https://www.motorimoda.com/c/1101・3回目）
+  - 「バイクゴーグル baruffaldi (バルファルディ) — baruffaldi EASY RIDER PHOTOCHROMIC GOGGLE（バルファルディイージーライダーゴーグル）調光/YELLOW 36,000円（税込39,600円）」（https://www.speed-addict.jp/shopbrand/paac-baruffaldi/・3回目）
+  - 「Amazon.co.jp: Baruffaldi Goggles (バルファルディゴーグル): 車＆バ... — baruffaldi SUPERCOMPETITION GOGGLE（バルファルディ スーパーコンペティション ゴーグル） 5.0 (2) ￥35,937 無料配送 10月7日 水曜日 にお届け」（https://www.amazon.co.jp/車＆バイク-Baruffaldi-Goggles-バルファルディゴーグル/s?rh=n:2017304051,p_4:Baruffaldi+Goggles(バルファルディゴーグル)・3回目）
+  - 「Baruffaldiゴーグルを選ぶべき理由｜美しさと機能性の完璧な融合 #bar... — Aug 7, 2026 · Baruffaldiゴーグルは長年にわたってライダーに愛されています。 その理由は、品質の高さとデザインのスタイリッシュさにあります。 このセクションでは、Baruffaldiゴーグルがどのように市場での地位を確立してきたのかをご覧いただきます。」（https://mikeride.co.jp/column/cd2675bf-fcfe-4ecc-80d9-ef9d335fa6d1・3回目）
+  - 「Baruffaldi — Baruffaldi Pipe extrusion technologies Primac product range provides effective and competitive solutions in the field of extrusion technologies for PVC, PE, and PP pipes. Our team works in synergy with customers and is geared towards innovation and continuous improvement. Commercial, technical and production staff offers the customer successful and high-profit solutions.」（https://www.baruffaldi.eu/・3回目）
+  - 「バイクゴーグル baruffaldi (バルファルディ) — 快適性とデザイン性を兼ね備えたイタリア製のBaruffaldiバイクゴーグルを多数取り揃えています。 送料無料で最短当日発送します。 店頭で試着可能です。」（https://www.speed-addict.jp/shopbrand/paac-baruffaldi/・3回目）
+  - 「Where to Buy – Baruffaldi — JAPAN MOTORIMODA CO. LTD 3-2-1 ChOFUGAOKA CHOFU-SHI 1820021 TOKYO GIAPPONE +819072152145 mic.okabayashi@motorimoda.com Motorimoda Ginza 8-16-6-1F Ginza, Chuo-ku, Tokyo 03-6226-2515 ginza@motorimoda.com Motorimoda Luce 3-2-1 Chofugaoka, Chofu, Tokyo 042-454-5020 luce@motorimoda.com」（https://en.baruffaldi.net/where-to-buy/・3回目）
+  - 「Baruffaldi (バルファルディ) 公式バイク用品通販｜Motorimoda — 職人のハンドメイドによる上質なレザー仕上げとクラシカルなフォルムで、クラシックバイクのスタイルを格上げします。 Baruffaldi（バルファルディ）のゴーグル・サングラス。 1930年代創業のイタリア老舗が生み出す手作りのヴィンテージゴーグルの正規取扱店Motorimoda。」（https://www.motorimoda.com/c/1101・3回目）
+  - 「Amazon.co.jp: Baruffaldi — baruffaldi（バルファルディ）のライディング用ゴーグル。 ビンテージスタイルからスポーティなモデルまで、さまざまなタイプが見つかります。」（https://www.amazon.co.jp/baruffaldi/s?k=baruffaldi・3回目）
+  - 「B2B Case Studies: How Baruffaldi Plastic Technology Uses ... — Explore case studies featuring Baruffaldi Plastic Technology as the customer — learn how vendors and partners helped Baruffaldi Plastic Technology solve real business challenges.」（https://www.casestudies.com/customer/baruffaldi-plastic-technology・3回目）
+  - 「Baruffaldi Plastic Technology - Customer Case Study — Baruffaldi Plastic Technology (Machinery) partnered with 3D PDF Maker to solve key challenges. "Baruffaldi Plastic Technology - Customer Case Study" is their real-world success story.」（https://www.casestudies.com/company/3d-pdf-maker/case-study/baruffaldi-plastic-technology-customer-case-study・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
+
 ## BMF GmbH
 - 公式URL：https://www.bmfgmbh.de（given）
 - 採用・広告の製品：
@@ -9389,6 +10802,70 @@
 - 料金：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索12回）
+
+## BOTECO
+- 公式URL：https://boteco.it（given）
+- 採用・広告の製品：
+  - 「More than 400 different product categories for a total of over 15,000 different products.」（https://www.boteco.com/en/・1回目）
+  - 「Each product is made using highly reliable materials and according to constantly improved methods, thanks to high investments in design and production technologies.」（https://www.boteco.com/en/・1回目）
+  - 「Given the vast range of Boteco products, we have decided to create more lines in order to enable easy and quick identification of specific features.」（https://www.boteco.com/en/・1回目）
+  - 「We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.」（https://www.boteco.com/en/・1回目）
+  - 「In aluminium, 12 mm thick, varnished Golden Brown colour. Adjustable metal feet with protective ABS glides. * Santos Palisander comes from properly managed forests.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「The veining and chromatic shades of Grigio Orobico marble can show significant differences which should be attributed only to the fact that it’s a natural material and should not be considered flaws, rather strong points of the material itself, inimitable and unique features. Due to the different material porosity, the top polishing could present some matter sections by the veins.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「All designs and models of the 2020 collection are owned by Minotti S.p.A. and are protected in the European Union and China.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「Any modification, even in part, is expressly prohibited.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「Intellectual and industrial property rights」（https://www.minotti.com/jp/boteco・3回目）
+  - 「The material available on the Website may not be extracted or reused, reproduced in full or in part, distributed, published or transmitted, without the prior express written consent of MINOTTI. Any other activities that may be prejudicial to the legitimate interests of the authors and holders of rights concerning the original works and decorative models accessible thereon are forbidden.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「In addition to section 2 above, Website contents include, without limitation, any texts, photographs, filmed sequences and presentations, databanks, charts and tables, slogans, audio and video reproductions as well as any graphic and/or text representations in general.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「Finally, MINOTTI hereby informs that it is absolutely forbidden to use any and all hallmarks owned by MINOTTI as metatags – that is, any HTML element which does not involve displaying or formatting a certain control, while providing electronic agents or search engines with instructions, to increase the availability of any website other than the websites connected with MINOTTI.」（https://www.minotti.com/jp/boteco・3回目）
+- 製造業の実績：
+  - 「Intellectual and industrial property rights」（https://www.minotti.com/jp/boteco・3回目）
+  - 「Production Department Area and Warehouse:」（https://www.boteco.com/en/about/・3回目）
+  - 「manufacturers, thus putting the production of handles in the background.」（https://www.boteco.com/en/about/・3回目）
+- 日本の担い手：
+  - 「YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた - YouTube」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「Served in Just 2 Seconds! Inside Tokyo’s Insanely Fast Ramen Shop」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「Japanese Food Noodles」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「ブラジルのかけらを、日本のど真ん中で見つけました！🇧🇷🇯🇵」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「ノリコさんは、とても熱心な日本人女性」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「📍「Boteco da Japonesa Tímida（はにかみ屋の日本人女性のボテコ）」の場所：」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「動画を気に入っていただけたら、高評価とチャンネル登録（Ruivo & Rango）をお願いします！この素敵なお話の感想もコメントで教えてください 💛 日本で最初に頼むなら、コシーニャとパステル、どっち？」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+- 規模・親会社：
+  - 「Boteco becomes part of Essentra」（https://www.boteco.com/en/・1回目）
+  - 「We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.」（https://www.boteco.com/en/・1回目）
+  - 「Item being discontinued and new arrival」（https://www.boteco.com/en/・1回目）
+  - 「All designs and models of the 2020 collection are owned by Minotti S.p.A. and are protected in the European Union and China.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「Finally, MINOTTI hereby informs that it is absolutely forbidden to use any and all hallmarks owned by MINOTTI as metatags – that is, any HTML element which does not involve displaying or formatting a certain control, while providing electronic agents or search engines with instructions, to increase the availability of any website other than the websites connected with MINOTTI.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「MINOTTI and the managers, directors, partners and/or employees of MINOTTI do not provide any guarantee as to the functionality of the Website, and the accuracy and completeness of the contents published on the Website; in addition, MINOTTI hereby reserves the right to modify and update the said information without notice at any time, at the sole discretion of MINOTTI.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「In no event may MINOTTI or the managers, administrators, partners and/or employees of MINOTTI be held responsible, in any capacity and for any reason, for the functionality of the Website or for any damage arising from the use of, or failure to use, the Website and contents thereof, or from omissions, inaccuracies or mistakes in the contents of the Website.」（https://www.minotti.com/jp/boteco・3回目）
+  - 「Boteco becomes part of Essentra」（https://www.boteco.com/en/?l=EN・3回目）
+  - 「We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.」（https://www.boteco.com/en/?l=EN・3回目）
+  - 「Item being discontinued and new arrival」（https://www.boteco.com/en/?l=EN・3回目）
+  - 「Boteco do Manolo Revenue, Funding & Valuation」（https://prospeo.io/c/boteco-do-manolo-revenue・3回目）
+  - 「Boteco do Manolo Revenue」（https://prospeo.io/c/boteco-do-manolo-revenue・3回目）
+- 連絡先：
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/boteco-do-manolo-revenue・3回目）
+- 検索結果の抜粋：
+  - 「BOTECO | コーヒーテーブル - JA - MINOTTI — Botecoコーヒーテーブルは、マルシオ・コーガン（Studio MK27）の建築的アプローチを表現し、高さの低い厚さ8cmの天板にはトレイが内蔵されています。」（https://www.minotti.com/jp/boteco・3回目）
+  - 「BOTECO da japonesa tímida | 日本人が作るコシーニャの中身 #coxinha... — Jul 31, 2026 · Será que a coxinha feita por uma japonesa em Kanazawa supera a do Brasil? 🇯🇵🍗🇧🇷Fui conferir uma história incrível: Noriko nunca morou no Brasil, aprendeu a fazer coxinha tradicional brasileira assistindo a tutoriais no YouTube e agora serve essa delícia no próprio boteco aqui no Japão!」（https://www.instagram.com/reel/DbfAQD4POIj/・3回目）
+  - 「BOTECO da japonesa tímida | 日本人ががんばってコシーニャ作ってま... — 7 likes, 2 comments - boteco_da_japonesa_timida on September 21, 2026: "日本人ががんばってコシーニャ作ってます！ #brasilianfood #coxinha #boteco #kanazawa #japonesa".」（https://www.instagram.com/reel/DdisiBXPq2u/・3回目）
+  - 「Boteco - Your mechanical component — Boteco is the expert company in the design and manufacture of handgrips and mechanical components. More than 400 different product categories for a total of over 15,000 different products.」（https://www.boteco.com/en/・3回目）
+  - 「Boteco - Your mechanical component — Boteco is the expert company in the design and manufacture of handgrips and mechanical components. More than 400 different product categories for a total of over 15,000 different products.」（https://www.boteco.com/en/about/・3回目）
+  - 「What exactly is a “boteco”? - Boteco Restaurant — Sep 10, 2026 · “Tavern” sounds like a costume. A boteco is where you stop without a plan, order something to share, and stay longer than you meant to. Nobody dresses up. Nobody is in a hurry. The food is honest and comes out fast. Because it describes the room we wanted before it described the food.」（https://botecorestaurant.com/what-is-a-boteco/・3回目）
+  - 「Japanese Woman Learned to Make Coxinha on YouTube and Opened ...Boteco - jaccraindustries.com — She's an amazing, deeply dedicated Japanese woman who taught herself to make coxinha (Brazilian fried chicken croquettes), pastel (crispy fried pastries) and plenty of other Brazilian classics by... Boteco 4-Lobe Handwheel With Elongated Hub And Threaded Stud (G735) by Boteco From $7.00 In stock Boteco 」（https://www.youtube.com/watch?v=08TYFEr0elA・3回目）
+  - 「Boteco - jaccraindustries.com — Boteco 4-Lobe Handwheel With Elongated Hub And Threaded Stud (G735) by Boteco From $7.00 In stock Boteco Revolving And Folding Handle by Boteco From $22.00 In stock Boteco Boteco M137 Handle With Lever Arm」（https://jaccraindustries.com/collections/boteco・3回目）
+  - 「Boteco - Your mechanical component — We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.」（https://www.boteco.com/en/?l=EN・3回目）
+  - 「Boteco Consulting on LinkedIn: Case Study: Beyond Web Solutions — Little did they know, their journey towards success was about to take an extraordinary turn when they crossed paths with Boteco Consulting. 446 followers」（https://www.linkedin.com/posts/boteco-consulting_case-study-beyond-web-solutions-activity-7070739561001185281-68X-・3回目）
+  - 「BOTECO 2026 Company Profile: Valuation, Investors ... - PitchBook — Information on acquisition, funding, investors, and executives for BOTECO. Use the PitchBook Platform to explore the full profile.」（https://pitchbook.com/profiles/company/1396092-25・3回目）
+  - 「Boteco - Crunchbase Company Profile & Funding — Boteco is a manufacturing and distribution company that produces and supplies red plastic keys, shoulder screws, and clamping products.」（https://www.crunchbase.com/organization/boteco・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
 
 ## BRAND AUTOMATION
 - 公式URL：https://brandautomation.co.in/（search:ddgs:bing:BRAND AUTOMATION）
@@ -9831,6 +11308,75 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 売上高：記載なし（3回確認済み：公式19頁／PDF・画像4件／外部25頁・検索12回）
 - 料金：記載なし（3回確認済み：公式19頁／PDF・画像4件／外部25頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式19頁／PDF・画像4件／外部25頁・検索12回）
+
+## Banuba
+- 公式URL：https://www.banuba.com（given）
+- 創業年度：Founded：2016（https://www.banuba.com/llm-info・1回目）
+- 採用・広告の製品：
+  - 「AI Video Editor SDK | API」（https://www.banuba.com/・1回目）
+  - 「Quickly add a pro-level content creation kit with a video editor SDK.」（https://www.banuba.com/・1回目）
+  - 「Create augmented reality experiences with Banuba products」（https://www.banuba.com/・1回目）
+  - 「Video Editor SDK | API」（https://www.banuba.com/・1回目）
+  - 「In-app video creation and editing — build a TikTok-class creator experience without writing an editor from scratch.」（https://www.banuba.com/・1回目）
+  - 「Picture-in-picture ("Duet") and AR video effects」（https://www.banuba.com/・1回目）
+  - 「provides a foundation for other related technologies, from 3D masks to AR for surgery.」（https://www.banuba.com/・1回目）
+  - 「Augmented reality video editing enhances the core features like trimming and captions.」（https://www.banuba.com/・1回目）
+  - 「AR SDK can improve your business in dozens of ways」（https://www.banuba.com/・1回目）
+  - 「Providing realistic virtual try-on for a 1000%+ add-to-cart rate and more sales.」（https://www.banuba.com/・1回目）
+  - 「All the covered products sold out, customers asking for more」（https://www.banuba.com/・1回目）
+  - 「Adding augmented reality effects helped this app reach over 20 million downloads and high user ratings」（https://www.banuba.com/・1回目）
+- 製造業の実績：
+  - 「Trusted by hundreds of customers across the globe」（https://www.banuba.com/・1回目）
+  - 「, video-conferencing backgrounds, effects for photo-booth or AR-mirror installations, and other features for niches like Automotive and Telehealth.」（https://www.banuba.com/・1回目）
+  - 「Work with a product used by companies like Samsung and Gucci. Add value to your offering. Earn more.」（https://www.banuba.com/partnership・1回目）
+  - 「You can help businesses decrease time-to-market, drive engagement, raise sales, and diversify their products. Banuba SDK is used by companies in Videoconferencing, UCaaS, Social Networking, Retail, Marketing, and other verticals, making it a flexible and popular product.」（https://www.banuba.com/partnership・1回目）
+  - 「Being our partner means working with a product that is trusted by global brands like Gucci and Meta as well as a host of mid-sized businesses around the world. Your clients will be happy you recommended us.」（https://www.banuba.com/partnership・1回目）
+  - 「Trusted by famous brands including Gucci and Samsung」（https://www.banuba.com/solutions/ar-photo-booth・1回目）
+  - 「Trusted By 100+ Clients Across The Globe」（https://www.banuba.com/solutions/e-commerce/virtual-try-on・1回目）
+  - 「A beauty retailer and manufacturer integrated augmented reality try-on to get more sales.」（https://www.banuba.com/solutions/e-commerce/virtual-try-on・1回目）
+  - 「Join the team at the forefront of AI and AR development. Build products used by millions.」（https://www.banuba.com/careers・1回目）
+  - 「Lead customer success for world-class AI & AR products used by global brands.」（https://www.banuba.com/careers・1回目）
+  - 「50 New Partnered Salons in 3 Months for Cosmetics Manufacturer」（https://www.banuba.com/blog/tag/success-stories・1回目）
+  - 「Case Study: Empowering The Mobile Game With AR Video Chat」（https://www.banuba.com/blog/tag/success-stories・1回目）
+- 再販・ホワイトラベル：
+  - 「White-label — your brand, no Banuba watermark」（https://www.banuba.com/・1回目）
+  - 「Web-based and white-label, no app install for shoppers」（https://www.banuba.com/・1回目）
+  - 「Banuba Partner Program」（https://www.banuba.com/partnership・1回目）
+  - 「For Media Agencies & Integrators」（https://www.banuba.com/partnership・1回目）
+  - 「White Label Video Editor」（https://www.banuba.com/banuba-pricing-face-ar-sdk・1回目）
+  - 「Banuba White Label Video Editor」（https://www.banuba.com/white-label-video-editor・1回目）
+  - 「Ready-made content creation suite with your branding.」（https://www.banuba.com/white-label-video-editor・1回目）
+  - 「Banuba White Label Video Editing SDK & API」（https://www.banuba.com/white-label-video-editor・1回目）
+  - 「If you want to give your users tools to create stunning shareworthy clips but don’t have the resources to develop them from scratch, an off-the-shelf solution is your best bet. Banuba’s white label video editor offers a feature set on par with major social media and enough customizability to seamlessly blend with your product.」（https://www.banuba.com/white-label-video-editor・1回目）
+  - 「Let users automatically recut their videos and match them to the beat of the music. Easily create subtitles with advanced speech recognition. Banuba is one of the few white label video editors offering these features.」（https://www.banuba.com/white-label-video-editor・1回目）
+  - 「Banuba's white label solution lets you cut out the unnecessary footage and leave only the important frames.」（https://www.banuba.com/white-label-video-editor・1回目）
+  - 「Banuba’s white label video production SDK & API is compatible with both native Android and iOS technologies, as well as Flutter and React Native.」（https://www.banuba.com/white-label-video-editor・1回目）
+- 日本の担い手：
+  - 「Banuba AR features on display in 3,000 shops in Japan」（https://www.banuba.com/・1回目）
+  - 「AR features on display in 3000 shops in Japan」（https://www.banuba.com/solutions/ar-photo-booth・1回目）
+- 規模・親会社：
+  - 「Boost your clients’ sales and bring them more users with advanced AI. Gain a new revenue stream by reselling effective and demanded high-tech products.」（https://www.banuba.com/partnership・1回目）
+  - 「White label video editing is perfectly legal, assuming you have purchased the editor itself. Changing its interface is part of the deal.」（https://www.banuba.com/white-label-video-editor・1回目）
+  - 「Banuba brings virtual try-on technology to online stores, letting your customers test cosmetics, and accessories with their electronic devices. Based on Banuba’s AR SDK, its realistic digital makeup helps eCommerce businesses increase revenue. Banuba also has dedicated virtual try-on apps for CMS’ like Shopify or Tiendanube. Start benefiting from AR try-on now.」（https://www.banuba.com/solutions/e-commerce/virtual-try-on・1回目）
+  - 「of rings, bracelets, necklaces, earrings, and other accessories. All products react to light and gravity like the physical ones would, so that the customer gets a brick-and-mortar shopping experience wherever they are.」（https://www.banuba.com/solutions/e-commerce/virtual-try-on・1回目）
+  - 「A virtual try-on app is a piece of software that lets people test virtual makeup, accessories, or other items. It can be a standalone application or a part of larger virtual try-on solutions.」（https://www.banuba.com/solutions/e-commerce/virtual-try-on・1回目）
+  - 「Banuba FZCO (Dubai, UAE) and Banuba (Cyprus) Limited (Larnaca, Cyprus). 70+ employees, 31 patent applications in the USA, EU and Australia. Leadership on LinkedIn:」（https://www.banuba.com/company・1回目）
+  - 「Today, our technology turns the camera into a lifestyle companion that ignites creativity, removes communication barriers and lets people self-express in a digital world.」（https://www.banuba.com/company・1回目）
+  - 「Banuba, a global leader in AI-powered AR and computer vision technologies, is looking for a strategic Lead Customer Success Manager to drive client retention, revenue growth, and team performance.」（https://www.banuba.com/careers・1回目）
+  - 「Acquired 569 partnered stores and 4800 users in the first」（https://www.banuba.com/video-editor-sdk・1回目）
+  - 「While our current focus is to make a great product, in the near future to make sure that our content creators get paid, we will have advertising and focus more on marketing. Feature addition is always a part of the roadmap, as we move forward.」（https://www.banuba.com/blog/video-editor-with-animation-effects-for-chingari-app-case-study・1回目）
+  - 「Looké is a niche beauty brand, specializing in halal, vegan, and cruelty-free cosmetics. It is a part of AVO - a technology and beauty agency based in Indonesia.」（https://www.banuba.com/blog/case-study-how-beauty-brands-profit-with-virtual-makeup-try-on?utm_source=chatgpt.com・1回目）
+  - 「domain-based for Web; application-based for mobile & desktop (multi-app arrangements are negotiable).」（https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide・1回目）
+- 連絡先：
+  - 「Contact us to learn more」（https://www.banuba.com/banuba-pricing-face-ar-sdk・1回目）
+  - 「You receive the trial token and integration docs by email. Average startup time is under one hour.」（https://www.banuba.com/blog/banuba-face-ar-sdk-pricing-guide・1回目）
+  - 「, and the SDK package and the integration docs arrive by email.」（https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide・1回目）
+  - 「The SDK and the integration docs arrive by email. Integration takes about 8 minutes with Banuba's agent skills, a few hours by hand, and 1 to 2 days for a fully customized build.」（https://www.banuba.com/blog/banuba-video-editor-sdk-pricing-guide・1回目）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）
 
 ## Barbara
 - 公式URL：https://barbaraiot.com/（given）
@@ -10594,6 +12140,85 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 
+## Biorender
+- 公式URL：https://www.biorender.com（given）
+- 採用・広告の製品：
+  - 「Or see plans and pricing」（https://www.biorender.com/・1回目）
+  - 「A BioRender expert will reach out to set up a walkthrough for your team, with pricing for」（https://www.biorender.com/・1回目）
+  - 「Sign up free with your academic email and your student price will appear when you go to upgrade.」（https://www.biorender.com/・1回目）
+  - 「ex: Undergrad, Master's, PhD candidate」（https://www.biorender.com/・1回目）
+  - 「From first figure to final presentation, all in one place」（https://www.biorender.com/・1回目）
+  - 「Analyze data, create graphs, and build figures alongside your team. Then, seamlessly turn them into posters, presentations, and more.」（https://www.biorender.com/・1回目）
+  - 「Analyze and present your research data with automated data formatting and graphing.」（https://www.biorender.com/・1回目）
+  - 「Built on BioRender’s figure-building expertise, Leo plans the layout with you, builds from your approved sketch, and keeps every element editable.」（https://www.biorender.com/・1回目）
+  - 「Describe the edit you need and make precise changes to any icon or figure element, so your figures match your science.」（https://www.biorender.com/・1回目）
+  - 「BioRender speeds up decision and improves collaboration.」（https://www.biorender.com/・1回目）
+  - 「15+ Nobel Prize」（https://www.biorender.com/・1回目）
+  - 「proposals that are easier to follow tend to earn stronger funding recommendations.」（https://www.biorender.com/・1回目）
+- 製造業の実績：
+  - 「Trusted by over 4 million scientists and thousands of research institutions」（https://www.biorender.com/・1回目）
+  - 「Trusted by all top 30 pharma」（https://www.biorender.com/・1回目）
+  - 「“There is a place for the responsible use of AI in science and scientific communication. But scientists are skeptical by nature. If we lose that fundamental quality in the Age of AI, are we still scientists? Or just unquestioning machine operators? For now, I often have unresolved reservations about authorship, rigor, validity, and originality when I see AI generated content.”」（https://www.biorender.com/case-study/trust-in-ai-report-2026・1回目）
+  - 「The problem is, grant and peer reviewers don’t trust these figures. When asked to rate trust in scientific figures, only 10% trust fully AI-generated figures, vs 74% trust fully human-created figures. Figures made with AI but edited by humans rated were trusted by 54% of scientists, suggesting researcher contributions improve AI credibility, but not to the level of fully human-made figures.」（https://www.biorender.com/case-study/trust-in-ai-report-2026・1回目）
+  - 「Used by all top 30 pharma companies to communicate science. From bench to board room, create figures and graphs that move research forward.」（https://www.biorender.com/solutions/industry・1回目）
+  - 「Trusted by over 4 million scientists and thousands of research institutions」（https://www.biorender.com/solutions/industry・1回目）
+  - 「Trusted by researchers at」（https://www.biorender.com/solutions/academia・1回目）
+  - 「Trusted by over 4 million scientists and thousands of research institutions」（https://www.biorender.com/solutions/academia・1回目）
+  - 「Read the Tulane case study」（https://www.biorender.com/solutions/academia・1回目）
+  - 「Tulane Tripled NIH Funding with BioRender | Case Study」（https://www.biorender.com/case-study/tulane-university・1回目）
+  - 「Trusted by over 4 million scientists and thousands of research institutions」（https://www.biorender.com/pricing・1回目）
+  - 「Join us in building the next generation of AI-powered tools that help scientists work smarter, communicate ideas, and accelerate discovery. Already trusted by over 4 million scientists worldwide, we're just getting started.」（https://www.biorender.com/biorender-careers・1回目）
+- 再販・ホワイトラベル：
+  - 「Use 50,000+ icons pre-vetted for acceptance by NIH and major grant agencies」（https://www.biorender.com/solutions/academia・1回目）
+- 日本の担い手：
+  - 「テガラ株式会社は、全国の研究開発者様に向けた専門的な製品の調達販売や」（https://mono.ipros.com/product/detail/2000738219/・3回目）
+  - 「スピードアップのためのお手伝いをし、ひいては日本および世界の」（https://mono.ipros.com/product/detail/2000738219/・3回目）
+- 規模・親会社：
+  - 「Quickly generate figures you can break apart into editable elements, including text, images, lines, arrows, and shapes, all without starting over.」（https://www.biorender.com/・1回目）
+  - 「“In science, every figure carries implications and the scientist is expected to own them. With AI-generated content, accountability becomes murky. For this reason, human supervision is needed in every piece of scientific content produced.”」（https://www.biorender.com/case-study/trust-in-ai-report-2026・1回目）
+  - 「“Attractive, legible figures are an essential part of communicating science.」（https://www.biorender.com/solutions/industry・1回目）
+  - 「Tulane University increased NIH funding by 3X, with BioRender as a key part of their research infrastructure」（https://www.biorender.com/solutions/academia・1回目）
+  - 「By standardizing high-quality visual communication across labs, Tulane enabled every researcher to strengthen their grant narratives and ensure their science is understood as intended.」（https://www.biorender.com/case-study/tulane-university・1回目）
+  - 「If your team or organization decides to purchase a team subscription after you’ve already paid for an individual subscription, we will happily refund you for the remainder of your annual individual subscription. Please contact us to arrange a refund.」（https://www.biorender.com/pricing・1回目）
+  - 「BioRender | ライフサイエンス分野 イラスト作成 ツール ソフトウェア | 海外ソフトウェアの購入ならUNIPOS(ユニポス)」（https://www.unipos.net/products/biorender/・3回目）
+  - 「関連リンク - https://www.unipos.net/find/product_item.php?id=37…」（https://mono.ipros.com/product/detail/2000738219/・3回目）
+  - 「Most recently, in 2024, the company announced a $900 million valuation following an investment from Dimension Capital, positioning it as a unicorn-valued company. As a profitable company at that time, BioRender offered equity liquidity to over 100 employees, underscoring the company's strong financial position and commitment to employee ownership.」（https://multiples.vc/private-comps/biorender・3回目）
+  - 「Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.」（https://multiples.vc/private-comps/biorender・3回目）
+  - 「BioRender competitors include listed companies like Forward Industries and Lectra, and private ones like Collate, DNAnexus, David AI and Astromech.」（https://multiples.vc/private-comps/biorender・3回目）
+  - 「Is BioRender publicly listed?」（https://multiples.vc/private-comps/biorender・3回目）
+- 連絡先：
+  - 「Sign up free with your academic email and your student price will appear when you go to upgrade.」（https://www.biorender.com/・1回目）
+  - 「No more files scattered across emails and local drives.」（https://www.biorender.com/・1回目）
+  - 「Contact us for an institutional quote →」（https://www.biorender.com/solutions/academia・1回目）
+  - 「BioRender student plans are self-service. Sign up free with your student email address, explore the tools, and subscribe when you're ready.」（https://www.biorender.com/solutions/student-plans・1回目）
+  - 「Use your student email address to sign up, and your student discount will appear when you go to upgrade.」（https://www.biorender.com/solutions/student-plans・1回目）
+  - 「We're looking up whether your school has a BioRender plan. Either way, you'll get an email with your next step: joining your school's plan, or claiming your student discount.」（https://www.biorender.com/solutions/student-plans・1回目）
+  - 「Sign up free with your academic email and your student price will appear when you go to upgrade.」（https://www.biorender.com/solutions/student-plans・1回目）
+  - 「Sign up with an academic email address.」（https://www.biorender.com/solutions/student-plans・1回目）
+  - 「Sign up for a BioRender account using your academic email address, and select your current student role during sign up. When you go to upgrade your plan, your student pricing will appear automatically as an option. A personal credit card is required to activate the subscription.」（https://www.biorender.com/solutions/student-plans・1回目）
+  - 「Sign up free with your academic email and your student price will appear when you check out.」（https://www.biorender.com/solutions/student-plans・1回目）
+  - 「You can use your credit card to pay for any plan. For any multi-user annual license, we also accept purchase orders (PO) and can invoice you annually; please contact us to request a PO or invoice purchase. Monthly subscriptions must be paid via credit card.」（https://www.biorender.com/pricing・1回目）
+  - 「Yes, we offer all students an extra discount. Sign up with your .edu or academic email and your special student price will appear when you go to upgrade. Student pricing is only available to individual students paying out of pocket. If your subscription fees are being reimbursed by your PI or lab, you must purchase an individual or lab plan.」（https://www.biorender.com/pricing・1回目）
+- 検索結果の抜粋：
+  - 「BioRender | ライフサイエンス分野 イラスト作成 ツール ... — BioRender | ライフサイエンス分野 イラスト作成 ツール ... unipos.net https://www.unipos.net > 製品 > 画像・映像・音響処理」（https://www.unipos.net/products/biorender/・3回目）
+  - 「BioRender へようこそ！ — BioRender へようこそ！ BioRender Help https://help.biorender.com > ja-jp > articles > 176054631...」（https://help.biorender.com/hc/ja-jp/articles/17605463137181-BioRender%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D・3回目）
+  - 「BioRender ガイドへようこそ — BioRender ガイドへようこそ BioRender Help https://help.biorender.com > ja-jp > articles > 281844557...」（https://help.biorender.com/hc/ja-jp/articles/28184455705757-BioRender%E3%82%AC%E3%82%A4%E3%83%89%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D・3回目）
+  - 「BioRender を使って生命科学研究の模式図を作成する - TogoTV — BioRender を使って生命科学研究の模式図を作成する - TogoTV TogoTV https://togotv.dbcls.jp > ...」（https://togotv.dbcls.jp/en/20190402.html・3回目）
+  - 「BioRender : Scientific Figure and Illustration Software — BioRender : Scientific Figure and Illustration Software BioRender.com https://www.biorender.com」（https://www.biorender.com/・3回目）
+  - 「BioTechnicalフォーラム [ Biorender の購入] — BioTechnicalフォーラム [ Biorender の購入] kenkyuu2.net http://www.kenkyuu2.net > biotechforum」（http://www.kenkyuu2.net/cgi-biotech2012/biotechforum.cgi?mode=view;Code=13065・3回目）
+  - 「ライフサイエンス分野向けのイラストツール『 BioRender 』 — ライフサイエンス分野向けのイラストツール『 BioRender 』 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > サービス > 印刷/出版」（https://mono.ipros.com/product/detail/2000738219/・3回目）
+  - 「BioRender のベンダー情報 — BioRender のベンダー情報 BioRender Help https://help.biorender.com > ja-jp > articles > 176054299...」（https://help.biorender.com/hc/ja-jp/articles/17605429925277-BioRender%E3%81%AE%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E6%83%85%E5%A0%B1・3回目）
+  - 「Sign In - BioRender App — Sign In - BioRender App BioRender.com https://app.biorender.com > signin」（https://app.biorender.com/signin・3回目）
+  - 「Welcome to BioRender ! — Welcome to BioRender ! BioRender Help https://help.biorender.com > en-gb > articles > 17605463...」（https://help.biorender.com/hc/en-gb/articles/17605463137181-Welcome-to-BioRender・3回目）
+  - 「BioRender | HMS IT — BioRender | HMS IT HMS IT https://it.hms.harvard.edu > biorender」（https://it.hms.harvard.edu/service/biorender・3回目）
+  - 「Enhancing Scientific Communication at Luminex with BioRender — Enhancing Scientific Communication at Luminex with BioRender BioRender https://www.biorender.com > blog」（https://www.biorender.com/blog/unlocking-effective-communication-luminexs-adoption-of-biorender・3回目）
+- 創業年度：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）
+- 料金：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部31頁・検索12回）
+
 ## Bitmovin
 - 公式URL：http://bitmovin.com（given）
 - 創業年度：Founded：2013 ; 13 years ago ( 2013 )（https://en.wikipedia.org/wiki/Bitmovin・3回目）
@@ -10960,6 +12585,57 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
 
+## ⭐️Bloomreach
+- 公式URL：https://www.bloomreach.com（given）
+- 採用・広告の製品：
+  - 「Agent that converts a single prompt into a fully built workflow.」（https://www.bloomreach.com/en・1回目）
+  - 「Product Recommendations」（https://www.bloomreach.com/en・1回目）
+  - 「Roadmap & Product Updates」（https://www.bloomreach.com/en・1回目）
+  - 「Marketing Benchmarks for 2026」（https://www.bloomreach.com/en・1回目）
+  - 「Loomi builds every email around the customer — the product they’ll want, the moment they’ll open, and the offer that pays. Not one blast for everyone.」（https://www.bloomreach.com/en・1回目）
+  - 「Loomi reads every signal, from customer behavior and loyalty to your live catalog and store stock, to recommend the next best product for each person — not just in email, but across every channel. And, it’s self-learning: Every open, click, and purchase sharpens the next send.」（https://www.bloomreach.com/en・1回目）
+  - 「The next products for someone with her stride.」（https://www.bloomreach.com/en・1回目）
+  - 「The email is just the first move. From there, Loomi decides the next best step across web, SMS, and ads — and knows when to stay quiet.」（https://www.bloomreach.com/en・1回目）
+  - 「She bought — so Loomi suppresses the retargeting ad. No paying to chase a customer you already won.」（https://www.bloomreach.com/en・1回目）
+  - 「Self-learning search that reads intent, not keywords.」（https://www.bloomreach.com/en・1回目）
+  - 「One Prompt, A Full Campaign」（https://www.bloomreach.com/en・1回目）
+  - 「Turns one prompt into a complete email workflow」（https://www.bloomreach.com/en・1回目）
+- 製造業の実績：
+  - 「TRUSTED BY 1400+ BRANDS」（https://www.bloomreach.com/en・1回目）
+  - 「Data warehouse · Orders & inventory · POS · Internal systems」（https://www.bloomreach.com/en・1回目）
+- 規模・親会社：
+  - 「Turn AI visibility into measurable revenue as AI agents reshape how consumers discover brands.」（https://www.bloomreach.com/en・1回目）
+  - 「AI-native commerce search that maximizes revenue per visitor.」（https://www.bloomreach.com/en・1回目）
+  - 「AI That Converts Email Sends Into Revenue」（https://www.bloomreach.com/en・1回目）
+  - 「+40% revenue per email」（https://www.bloomreach.com/en・1回目）
+  - 「More revenue from fewer sends. Every one personalized.」（https://www.bloomreach.com/en・1回目）
+  - 「Increase Revenue With Personalized Marketing Campaigns」（https://www.bloomreach.com/en・1回目）
+  - 「Benefit Cosmetics used Loomi to coordinate its new product line launch across email, web, and search, achieving 40% higher revenue per email and +50% CTR.」（https://www.bloomreach.com/en・1回目）
+  - 「Boost Revenue by 14% While Optimizing Acquisition Costs」（https://www.bloomreach.com/en・1回目）
+  - 「HMV used Loomi to target high-value customer lookalikes while suppressing low-value segments, achieving 14% revenue lift and 425% more landing page views.」（https://www.bloomreach.com/en・1回目）
+  - 「Experience what AI can do for your email — and your revenue.」（https://www.bloomreach.com/en・1回目）
+- 連絡先：
+  - 「Bring your email into the AI future with intent-driven personalization.」（https://www.bloomreach.com/en・1回目）
+  - 「AI-powered personalization across email, SMS, and more.」（https://www.bloomreach.com/en・1回目）
+  - 「Interactive Tour: Build an Email」（https://www.bloomreach.com/en・1回目）
+  - 「AI That Converts Email Sends Into Revenue」（https://www.bloomreach.com/en・1回目）
+  - 「Loomi builds every email around the customer — the product they’ll want, the moment they’ll open, and the offer that pays. Not one blast for everyone.」（https://www.bloomreach.com/en・1回目）
+  - 「See How AI Email Works」（https://www.bloomreach.com/en・1回目）
+  - 「+40% revenue per email」（https://www.bloomreach.com/en・1回目）
+  - 「Email Drives Interest,」（https://www.bloomreach.com/en・1回目）
+  - 「Loomi reads every signal, from customer behavior and loyalty to your live catalog and store stock, to recommend the next best product for each person — not just in email, but across every channel. And, it’s self-learning: Every open, click, and purchase sharpens the next send.」（https://www.bloomreach.com/en・1回目）
+  - 「It Starts With Email and Follows the Whole Journey」（https://www.bloomreach.com/en・1回目）
+  - 「The email is just the first move. From there, Loomi decides the next best step across web, SMS, and ads — and knows when to stay quiet.」（https://www.bloomreach.com/en・1回目）
+  - 「The AI email lands at Riley's typical open time — "Time for the Cloud Runner 3." She taps through.」（https://www.bloomreach.com/en・1回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+
 ## Bloomtech
 - 公式URL：https://www.bloomtech.com（given）
 - 採用・広告の製品：
@@ -11106,6 +12782,79 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 料金：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）
+
+## Bluefish
+- 公式URL：https://asmfc.org/（search:yahoo_jp:Bluefish）
+- 採用・広告の製品：
+  - 「As a partnership of coastal states, we work together to protect essential marine species, ensuring vibrant fisheries, thriving communities, and resilient ecosystems, all through science-driven, cooperative management.」（https://asmfc.org/・1回目）
+  - 「POLICY: Promoting Sustainable Fishing Practices for the Atlantic Coast」（https://asmfc.org/・1回目）
+  - 「The goal of fisheries management is to balance sustainable harvests that support the fishing and seafood industries while safeguarding the productivity and health of marine ecosystems. Learn more about our」（https://asmfc.org/・1回目）
+  - 「law enforcement program」（https://asmfc.org/・1回目）
+  - 「upholds regulations to protect our fisheries.」（https://asmfc.org/・1回目）
+  - 「SCIENCE: Providing Robust and Actionable Science to Inform Management Decisions」（https://asmfc.org/・1回目）
+  - 「to guide sustainable fishing practices. Delve into our work on」（https://asmfc.org/・1回目）
+  - 「multispecies and ecosystem approaches」（https://asmfc.org/・1回目）
+  - 「DATA: Producing Dependable and Timely Marine Fisheries Data」（https://asmfc.org/・1回目）
+  - 「on Atlantic coast recreational, for-hire, and commercial fisheries through the ACCSP.」（https://asmfc.org/・1回目）
+  - 「Board Agendas, Presentations and Meeting Materials」（https://asmfc.org/・1回目）
+  - 「Summer Flounder, Scup and Black Sea Bass Management Board Presentations — November 2026」（https://asmfc.org/・1回目）
+- 製造業の実績：
+  - 「Trusted by Award-Winning Chefs Nationwide」（https://shop.yamaseafood.com/products/kuromutsu-blue-fish-fresh?srsltid=AY6E961zyHGQqW8HvKVQTbGDr3uhJPgaYgiR_RqAI8fwkyM8xMt4n_v3・3回目）
+  - 「Trusted by over 10% of the Fortune 500」（https://www.bluefishai.com/・3回目）
+  - 「Tamba Wine was founded in 1979 with the mission of creating wine that plays a part in Kyoto's food culture, producing wines rooted in Kyoto's culinary traditions in Tamba. It was started as a new business by Kuroi Electric, a partner company of a major electronics manufacturer.」（https://note.com/remoissenet/n/nfaaa41f3d52e?hl=en・3回目）
+  - 「The aroma includes dense fruit scents of cassis liqueur and blueberry jam. There is also shiso extract. The alcohol and saltiness make the nose feel dry. A pleasant tightening of plants and herbs. Well-integrated barrel scent.」（https://note.com/remoissenet/n/nfaaa41f3d52e?hl=en・3回目）
+- 再販・ホワイトラベル：
+  - 「See exactly how AI represents your brand and how you stack up against the competition with AI Monitoring Suite.」（https://www.bluefishai.com/・3回目）
+  - 「See exactly how AI represents your brand and why with AI Monitoring Suite.」（https://www.bluefishai.com/・3回目）
+  - 「The entire marketing organization shapes how AI represents your brand.」（https://www.bluefishai.com/・3回目）
+- 日本の担い手：
+  - 「代理店、ホワイトラベル、コンテンツ、顧客紹介」（https://www.dageno.ai/ja/blog/profound-vs-bluefish・3回目）
+  - 「「代理店にとって最適なAI可視化プラットフォームは？」」（https://www.dageno.ai/ja/blog/profound-vs-bluefish・3回目）
+  - 「Kuromutsu Deep-Sea Blue Fish Japan 1.5lb」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「Decrease quantity for Kuromutsu Deep-Sea Blue Fish Japan 1.5lb」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「Increase quantity for Kuromutsu Deep-Sea Blue Fish Japan 1.5lb」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「Japan · Kuromutsu · Deep-Sea」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「From up to 2,000 feet below Japan's deep sea comes kuromutsu (黒鯥) — a fish so rich and clean it melts before you finish the thought. It's prized for an exceptionally high fat content and a clean, sweet flesh that makes for a melt-in-the-mouth sashimi. The cold, deep-sea environment is what concentrates that sweetness and smooths the texture.」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「Ships fresh. Pre-order only, as the fish is caught and brought in from Japan. Actual weight per piece may vary. Keep chilled and use raw preparations as soon as possible. Any transit damage should be reported to the carrier directly.」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「Kuromutsu (Blue Fish) is best to eat during the winter, but it is available throughout most of the year. It is caught on the coastline of Japan and enjoyed as nigiri and poached. It is considered the "chu-toro" of the mutsu family. Average size is 2.0LB per piece, but sizes will vary.」（https://shop.yamaseafood.com/products/kuromutsu-blue-fish-fresh?srsltid=AY6E961zyHGQqW8HvKVQTbGDr3uhJPgaYgiR_RqAI8fwkyM8xMt4n_v3・3回目）
+  - 「I chose this jig because I confirmed the migration of Japanese Spanish mackerel and judged that casting and retrieving horizontally would be better since there wasn't much current.」（https://note.com/vanzo_5171/n/n073cdf6b0cfd?hl=en・3回目）
+  - 「What struck in the mid-layer was a plump, good-sized Japanese Spanish mackerel.」（https://note.com/vanzo_5171/n/n073cdf6b0cfd?hl=en・3回目）
+  - 「After this, I added a young yellowtail and a Japanese Spanish mackerel, so I was already thrilled!」（https://note.com/turinotety/n/n2c6bcc094156?hl=en・3回目）
+- 規模・親会社：
+  - 「The responsibility for managing Atlantic coastal fisheries rests with the States, which carry out a cooperative program of fishery oversight and management through the Atlantic States Marine Fisheries Commission. It is the responsibility of the Federal Government to support such cooperative interstate management of coastal fishery resources.」（https://asmfc.org/about/・1回目）
+  - 「Harrisburg, PA 17106-7000」（https://asmfc.org/about/commissioners/・1回目）
+  - 「Harrisburg, PA 17120-2045」（https://asmfc.org/about/commissioners/・1回目）
+  - 「Listed below are the current openings for ASMFC and its member states. All ASMFC correspondence should include cover letter and resume and emailed to」（https://asmfc.org/careers/・1回目）
+  - 「Bluefishは、AIが生成する回答全体において、ブランドガバナンスとナラティブの制御を必要とするFortune 500クラスの企業にとって特に有用です」（https://www.dageno.ai/ja/blog/profound-vs-bluefish・3回目）
+  - 「Ships fresh. Pre-order only, as the fish is caught and brought in from Japan. Actual weight per piece may vary. Keep chilled and use raw preparations as soon as possible. Any transit damage should be reported to the carrier directly.」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「Sherman founded Bluefish with Andrei Dunca and Jing Feng in 2024. All three leaders have long track records in adtech and enterprise software. Sherman previously co-founded PromoteIQ, a retail media platform acquired by Microsoft in 2019. Dunca co-founded LiveRail, later acquired by Facebook. Feng held senior roles at Microsoft, PromoteIQ, and LiveRail.」（https://lift.comcast.com/how-bluefish-helps-enterprises-rebuild-the-marketing-stack-for-ai-driven-discover-and-commerce/・3回目）
+  - 「Bluefish is entering a rapid expansion phase. They are focused on onboarding Fortune 500 customers and deepening the analytics capabilities of its platform.」（https://lift.comcast.com/how-bluefish-helps-enterprises-rebuild-the-marketing-stack-for-ai-driven-discover-and-commerce/・3回目）
+  - 「The Agentic Marketing Platform for the Fortune 500」（https://www.bluefishai.com/・3回目）
+  - 「for the Fortune 500」（https://www.bluefishai.com/・3回目）
+  - 「Trusted by over 10% of the Fortune 500」（https://www.bluefishai.com/・3回目）
+  - 「Depth, transparency, and control built for Fortune 500 complexity.」（https://www.bluefishai.com/・3回目）
+- 連絡先：
+  - 「Listed below are the current openings for ASMFC and its member states. All ASMFC correspondence should include cover letter and resume and emailed to」（https://asmfc.org/careers/・1回目）
+  - 「Subscribe to our emails」（https://shop.yamaseafood.com/products/kuromutsu-blue-fish-fresh?srsltid=AY6E961zyHGQqW8HvKVQTbGDr3uhJPgaYgiR_RqAI8fwkyM8xMt4n_v3・3回目）
+- 検索結果の抜粋：
+  - 「Bluefish444 - 株式会社クレッセント — Bluefish444 - 株式会社クレッセント 株式会社クレッセント https://www.crescentinc.co.jp > products > bluefish444」（https://www.crescentinc.co.jp/products/bluefish444・3回目）
+  - 「Bluefish ：Linuxで使える多機能なHTMLエディタ — Bluefish ：Linuxで使える多機能なHTMLエディタ クロの思考ノート https://note.kurodigi.com > bluefish」（https://note.kurodigi.com/bluefish/・3回目）
+  - 「Bluefish | LinkedIn — Bluefish | LinkedIn LinkedIn Senegal https://sn.linkedin.com > company」（https://sn.linkedin.com/company/bluefishtrading?trk=ppro_cprof・3回目）
+  - 「Profound対 Bluefish ：2026年にあなたのブランドに適した ... — Profound対 Bluefish ：2026年にあなたのブランドに適した ... Dageno AI https://www.dageno.ai > blog > profound-vs-bluefish」（https://www.dageno.ai/ja/blog/profound-vs-bluefish・3回目）
+  - 「Amazon.co.jp: Bluefish : Schmatz, Pat: 洋書 — Amazon.co.jp: Bluefish : Schmatz, Pat: 洋書 amazon.jp https://www.amazon.co.jp > Bluefish-Pat-Schmatz」（https://www.amazon.co.jp/Bluefish-Pat-Schmatz/dp/1406342084・3回目）
+  - 「Bluefish Incorporated - — Bluefish Incorporated - bluefishincorporated.com https://www.bluefishincorporated.com > ...」（https://www.bluefishincorporated.com/home・3回目）
+  - 「Kuromutsu Blue Fish For Premium Sashimi - Hokkaido Uni Shop — Kuromutsu Blue Fish For Premium Sashimi - Hokkaido Uni Shop Hokkaido Uni Shop https://hokkaidouni.com > products」（https://hokkaidouni.com/products/kuromutsu-deep-sea-blue-fish-japan-1-5lb・3回目）
+  - 「Kuromutsu ( Blue Fish , Fresh) - Yama Seafood — Kuromutsu ( Blue Fish , Fresh) - Yama Seafood Yama Seafood https://shop.yamaseafood.com > kuro...」（https://shop.yamaseafood.com/products/kuromutsu-blue-fish-fresh?srsltid=AY6E961zyHGQqW8HvKVQTbGDr3uhJPgaYgiR_RqAI8fwkyM8xMt4n_v3・3回目）
+  - 「Japanese bluefish makes wonderful sashimi - Facebook — Japanese bluefish makes wonderful sashimi - Facebook Facebook https://www.facebook.com > ... > Lure Haven | Facebook」（https://www.facebook.com/groups/lurehaven/posts/6052320564818413/・3回目）
+  - 「3 Best Blue Fishes in Japan - TasteAtlas — 3 Best Blue Fishes in Japan - TasteAtlas TasteAtlas https://www.tasteatlas.com > best-rate...」（https://www.tasteatlas.com/best-rated-blue-fish-in-japan・3回目）
+  - 「How Bluefish Helps Enterprises Rebuild the Marketing Stack ... — How Bluefish Helps Enterprises Rebuild the Marketing Stack ... Comcast NBCUniversal LIFT Labs https://lift.comcast.com > how-bluefis...」（https://lift.comcast.com/how-bluefish-helps-enterprises-rebuild-the-marketing-stack-for-ai-driven-discover-and-commerce/・3回目）
+  - 「Bluefish | Agentic Marketing Platform for Enterprise Brands — Bluefish | Agentic Marketing Platform for Enterprise Brands Bluefish AI https://www.bluefishai.com」（https://www.bluefishai.com/・3回目）
+- 創業年度：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部38頁・検索13回）
+- 株主：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部38頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部38頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部38頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部38頁・検索13回）
+- 料金：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部38頁・検索13回）
 
 ## Blueonion
 - 公式URL：https://www.blueonion.ai/（given）
@@ -11882,6 +13631,64 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+
+## Brainkey
+- 公式URL：https://www.brainkey.ai/（given）
+- 株主：Mar 19, 2019 Demo Demo Demo Demo（https://www.caplight.com/company/brainkey・3回目）
+- 株主：Aug 1, 2018 Demo Demo Demo Demo（https://www.caplight.com/company/brainkey・3回目）
+- 採用・広告の製品：
+  - 「3D Print Your Brain」（https://www.brainkey.ai/collaborators・1回目）
+  - 「Disclaimer: Any information provided online at BrainKey.ai or elsewhere by Brain Key is for educational and informational use only. The information is not intended to be used for any diagnostic purpose and is never a substitute for professional medical advice.」（https://www.brainkey.ai/collaborators・1回目）
+  - 「At BrainKey, we’re harnessing the power of AI and advanced clinical technologies to provide personalized brain health insights through brain MRI and biomedical analysis. Our mission is clear: to equip physicians with the tools they need to prevent cognitive decline and create a world where dementia no longer threatens 1 in 3 of us.」（https://www.brainkey.ai/about・1回目）
+  - 「Then, our work became intensely personal. A health event in Owen's family underscored the immense challenges that patients and physicians face when trying to understand complex neurological data from imaging. This experience provided a powerful, real-world perspective on the critical need for better tools—tools that could make anatomical information clearer, more quantitative, and more accessible.」（https://www.brainkey.ai/about・1回目）
+  - 「This personal experience crystallized our mission: To build technology that provides clarity. We are dedicated to making brain anatomy measurable, visible, and easier to interpret, empowering physicians with advanced analytical tools to support their work.」（https://www.brainkey.ai/about・1回目）
+  - 「Client Services and Product Operations」（https://www.brainkey.ai/about・1回目）
+  - 「Population-Referenced Multiregional Brain-Volume Profiles Associated with Performance and Concussion History in Athletes: An Exploratory Study.」（https://www.brainkey.ai/about・1回目）
+  - 「Elite athletes may exhibit structural brain profiles shaped by long-term training, selection into elite sport, exposure to repetitive head impacts, or combinations of these factors. Interpreting brain structure in this population is...」（https://www.brainkey.ai/about・1回目）
+  - 「One reason for the limited progress in identifying clinically useful neurobiological markers of psychiatric illness may be a reliance on traditional case-control comparisons of group means...」（https://www.brainkey.ai/about・1回目）
+  - 「Prof. Akshay Chaudhari, PhD」（https://www.brainkey.ai/about・1回目）
+  - 「Prof. James Cole, PhD」（https://www.brainkey.ai/about・1回目）
+  - 「Prof. Olivier Rascol, MD, PhD」（https://www.brainkey.ai/about・1回目）
+- 規模・親会社：
+  - 「BrainKey Revenue 2024: $5M Est.」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「BrainKey has not published its revenue. GetLatka estimates it at about $5M a year (June 2024).」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「BrainKey CEO, founders & employees」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「Owen Phillips, PhD founded BrainKey in 2018 and runs it as CEO. BrainKey had 11 employees (December 2024, LinkedIn).」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「What is BrainKey's revenue?」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「GetLatka estimates BrainKey's revenue at about」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「How many employees does BrainKey have?」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「employees in December 2024, according to LinkedIn.」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「Companies with revenue over 50M」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「Large teams with 100+ employees」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「BrainKey: Revenue, Competitors, Alternatives」（https://growjo.com/company/BrainKey・3回目）
+  - 「Revenue and Competitors」（https://growjo.com/company/BrainKey・3回目）
+- 連絡先：
+  - 「Most organizations begin with a scoped pilot. Contact us at support@brainkey.ai and we will confirm volumes, protocol and integration, then issue a private offer so you can purchase through your Azure invoice, with the spend counting toward your Microsoft Azure Consumption Commitment.」（https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri・3回目）
+  - 「E-mail: cid@spo.go.kr」（https://brainkey.kr/privacy・3回目）
+  - 「B2B email lists」（https://growjo.com/company/BrainKey・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/BrainKey・3回目）
+  - 「For institutional investors. Book with your work email.」（https://www.caplight.com/company/brainkey・3回目）
+- 検索結果の抜粋：
+  - 「BrainKey – AI Brain MRI Analysis - Microsoft Marketplace — BrainKey – AI Brain MRI Analysis - Microsoft Marketplace Microsoft Marketplace https://marketplace.microsoft.com > ja-jp > product > brai...」（https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri・3回目）
+  - 「BrainKey : Turn Brain Scans into Actionable Insights — BrainKey : Turn Brain Scans into Actionable Insights BrainKey.ai https://www.brainkey.ai」（https://www.brainkey.ai/・3回目）
+  - 「개인정보처리방침 - 브레인키(BrainKEY) — 개인정보처리방침 - 브레인키(BrainKEY) 브레인키 https://brainkey.kr > privacy」（https://brainkey.kr/privacy・3回目）
+  - 「BrainKey - LinkedIn — BrainKey - LinkedIn LinkedIn https://www.linkedin.com > brainkeyai」（https://www.linkedin.com/company/brainkeyai・3回目）
+  - 「BrainKey : Brain Longevity - Y Combinator — BrainKey : Brain Longevity - Y Combinator Y Combinator https://www.ycombinator.com > brain...」（https://www.ycombinator.com/companies/brainkey・3回目）
+  - 「Startup BrainKey offers brain MRI direct to consumers — Startup BrainKey offers brain MRI direct to consumers AuntMinnie https://www.auntminnie.com > article」（https://www.auntminnie.com/clinical-news/mri/article/15626966/startup-brainkey-offers-brain-mri-direct-to-consumers・3回目）
+  - 「Terms of Service - BrainKey — Terms of Service - BrainKey BrainKey.ai https://www.brainkey.ai > terms-of-se...」（https://www.brainkey.ai/terms-of-service・3回目）
+  - 「BrainKey Revenue 2024: $5M Est. - GetLatka — BrainKey Revenue 2024: $5M Est. - GetLatka GetLatka https://getlatka.com > brainkey」（https://getlatka.com/companies/brainkey.ai・3回目）
+  - 「Brainkey 2026 Company Profile: Valuation, Funding & Investors — Brainkey 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/264999-97・3回目）
+  - 「BrainKey : Revenue , Competitors, Alternatives - Growjo — BrainKey : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > BrainKey」（https://growjo.com/company/BrainKey・3回目）
+  - 「BrainKey Valuation & Funding History - Caplight — BrainKey Valuation & Funding History - Caplight Caplight https://www.caplight.com > brainkey」（https://www.caplight.com/company/brainkey・3回目）
+  - 「BrainKey and Microsoft Azure: Advancing brain health ... — BrainKey and Microsoft Azure: Advancing brain health ... Microsoft https://www.microsoft.com > blog > f...」（https://www.microsoft.com/en-us/startups/blog/from-personal-crisis-to-global-impact-how-brainkey-reimagines-brain-health-with-ai-and-microsoft-azure/・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）
 
 ## Branch8
 - 公式URL：https://www.branch8.com（given）
@@ -13612,6 +15419,39 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 
+## CARNAGHI MARIO
+- 公式URL：https://carnaghi.com（given）
+- 採用・広告の製品：
+  - 「Building Successful Projects Through Experience and Collaboration」（https://carnaghi.com/・1回目）
+  - 「At Leonard C. Carnaghi, Inc., we believe successful construction projects are about more than materials, schedules, and plans. They are built on experience, communication, and strong working relationships. A recent customer shared their appreciation for the expertise and input our team provided throughout the construction process. Feedback like this means a great deal to us…」（https://carnaghi.com/・1回目）
+  - 「Completed Project: Sheetz Gas Station in Macomb Township, Michigan」（https://carnaghi.com/・1回目）
+  - 「Leonard C. Carnaghi Inc. is proud to announce the successful completion of the new Sheetz gas station and convenience store in Macomb Township, Michigan. Ground Up Commercial Construction – Gas Station This ground-up commercial construction project began in December 2025 on a fully wooded site spanning more than three acres. From initial land clearing and…」（https://carnaghi.com/・1回目）
+  - 「Leonard C. Carnaghi Inc. is excited to share the latest progress on The Capital Grille in Livonia, Michigan. This ground-up restaurant construction project is now in its final stages and is scheduled to open in June 2026. As the project nears completion, the transformation from construction site to upscale dining destination is clearly taking shape….」（https://carnaghi.com/・1回目）
+  - 「Project Update: Sheetz Gas Station – Macomb Township, Michigan」（https://carnaghi.com/・1回目）
+  - 「Sheetz Gas Station – Macomb Township, Michigan Leonard C. Carnaghi Inc. is proud to share progress on the new Sheetz gas station currently under construction in Macomb Township, Michigan. Our team, along with a strong group of subcontractors, has been making excellent progress on this project despite challenging winter conditions. Construction began in mid-December 2025…」（https://carnaghi.com/・1回目）
+  - 「Project Spotlight: The Capital Grille – Livonia, Michigan」（https://carnaghi.com/・1回目）
+  - 「Leonard C. Carnaghi Inc. is proud to announce one of our newest ground-up construction projects — The Capital Grille in Livonia, Michigan. This premier dining destination is currently under construction, and progress is moving full speed ahead. Our team is managing every stage of the build, from site preparation and foundation work to the detailed…」（https://carnaghi.com/・1回目）
+  - 「, our company began by providing contracting services for major oil companies such as Shell, Mobil, and Sun Oil.」（https://carnaghi.com/about-us/・1回目）
+  - 「, leading to lasting partnerships and repeat business. We ensure every project is completed」（https://carnaghi.com/about-us/・1回目）
+  - 「, we are dedicated to delivering exceptional construction services while maintaining a cost-conscious approach from design to completion. Over the years, our commitment to quality and efficiency has enabled us to expand into a variety of industries. We proudly serve」（https://carnaghi.com/about-us/・1回目）
+- 規模・親会社：
+  - 「If your service isn’t listed, you can check out our full list of services, or contact us to inquire about any custom services.」（https://carnaghi.com/・1回目）
+  - 「7-Eleven Gas Station & Convenience Store Construction in Warren, Michigan」（https://carnaghi.com/・1回目）
+- 連絡先：
+  - 「Ready to Build? Contact Us Today!」（https://carnaghi.com/・1回目）
+  - 「If your service isn’t listed, you can check out our full list of services, or contact us to inquire about any custom services.」（https://carnaghi.com/・1回目）
+  - 「FOR EMAIL & MORE VIEW OUR CONTACT US PAGE HERE」（https://carnaghi.com/・1回目）
+  - 「FOR EMAIL & MORE VIEW OUR CONTACT US PAGE HERE」（https://carnaghi.com/about-us/・1回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）
+
 ## CEAD
 - 公式URL：https://ceadgroup.com（given）
 - 採用・広告の製品：
@@ -13826,6 +15666,76 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+
+## COMAT
+- 公式URL：https://comat.it（given）
+- 採用・広告の製品：
+  - 「Da oltre vent'anni COMAT produce in Italia e distribuisce datari per stampi ad iniezione.」（https://www.comat.it/it/・1回目）
+  - 「From concept design to serial production」（https://comat.space/・3回目）
+  - 「Discover all our products」（https://comat.space/・3回目）
+  - 「Our factory, Your production」（https://comat.space/・3回目）
+  - 「At Comat, we design and manufacture critical space equipment, from conception to production and delivery.」（https://comat.space/・3回目）
+  - 「POC (Proof of concept)」（https://comat.space/・3回目）
+  - 「Serial production plan」（https://comat.space/・3回目）
+  - 「Comat represents Haute-Garonne at the 2026 Made in France Exhibition at the Élysée Palace」（https://comat.space/・3回目）
+  - 「Comat Releco JAPAN | Good prices - Fast delivery」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「The competitive sales prices for Comat Releco.」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「Are you looking for quality and low prices? Comat Releco's products are perfect for your needs!Yusaki LLC is an importer of the brand Comat Releco for Japan.Comat Releco offer products, which are widely used in the industry.Buy only quality products of the brand Comat Releco from Yusaki LLC in Japan.Increase your competitiveness with the help of Yusaki LLC and Comat Releco.」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「In order to get an offer with the best price for the brand Comat Releco it's only needed to send us your inquiry through e-mail or via the contact form.」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+- 製造業の実績：
+  - 「Industrial partner for space hardware - Comat」（https://comat.space/・3回目）
+  - 「Our factory, Your production」（https://comat.space/・3回目）
+  - 「Your factory, Our expertise」（https://comat.space/・3回目）
+  - 「Innovation & Industrialization for new market challenges」（https://comat.space/・3回目）
+  - 「More than a supplier, Comat is an industrial partner for space hardware.」（https://comat.space/・3回目）
+  - 「Design to manufacturing」（https://comat.space/・3回目）
+  - 「Industrial plug-in relay 10A」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「INDUSTRIAL RELAY CUSTOMIZED」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「INDUSTRIAL RELAY With LED. (Replacement for C2-A20/AC230V)」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「Case Study: Comat Aerospace」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf・3回目）
+  - 「MSC Software | CASE STUDY」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf・3回目）
+  - 「Comat Aerospace is in the process of developing the」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf・3回目）
+- 日本の担い手：
+  - 「Comat Releco JAPAN | Good prices - Fast delivery」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「Are you looking for quality and low prices? Comat Releco's products are perfect for your needs!Yusaki LLC is an importer of the brand Comat Releco for Japan.Comat Releco offer products, which are widely used in the industry.Buy only quality products of the brand Comat Releco from Yusaki LLC in Japan.Increase your competitiveness with the help of Yusaki LLC and Comat Releco.」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「Tokyo, Japan 160-0023」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf・3回目）
+- 規模・親会社：
+  - 「carriages, frames, racks, and airborne」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf・3回目）
+  - 「Comat Revenue, Funding & Valuation」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「View Financials And Employees At Comat」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「What are the revenues of Comat?」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「Comat generates an estimated annual revenue of」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「. This revenue figure reflects the company's market position and business performance in its industry.」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「. This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「How many employees does Comat have?」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「employees. The company continues to grow its workforce to support its business operations and expansion.」（https://prospeo.io/c/comat-revenue・3回目）
+- 連絡先：
+  - 「In order to get an offer with the best price for the brand Comat Releco it's only needed to send us your inquiry through e-mail or via the contact form.」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/comat-studio-revenue・3回目）
+- 検索結果の抜粋：
+  - 「コマ（Comat）｜militarist.jp（ミリタリスト） — Jun 27, 2026 · 防衛テック企業 コマ（Comat） 宇宙機構・小型衛星を手がける仏企業。 公式： https://www.comat.fr ｜出典：public reporting｜更新 2026-06-27」（https://militarist.jp/companies/comat/・3回目）
+  - 「福祉医療の転職・求人ならCOMAT | 転職エージェント — 全てCOMATで解決可能です！ 転職に関する不安や悩み、ご要望をお持ちの方こそCOMATの転職エージェントをご利用ください。 転職市場に精通した専門スタッフがあなたの転職活動をサポートします。」（https://comat.jp/・3回目）
+  - 「Industrialu2028 partner for space hardware - Comat — At Comat, we design and manufacture critical space equipment, from conception to production and delivery.」（https://comat.space/・3回目）
+  - 「Comat Releco JAPAN | Good prices - Fast delivery - Onrion LLC — Are you looking for quality and low prices? Comat Releco's products are perfect for your needs!Yusaki LLC is an importer of the brand Comat Releco for Japan.」（https://www.ontrium.com/en/japan/brands/comat-releco・3回目）
+  - 「COMAT - NBOME — Launched in 2011, the COMAT series consists of standardized assessments designed to evaluate core osteopathic medical and foundational biomedical sciences knowledge.」（https://www.nbome.org/assessments/comat/・3回目）
+  - 「Case Study: Comat Aerospace - cdn.featuredcustomers.com — The parallel architecture robot design is promising, however, it has never flown in space and Comat engineers were not able to find a single application where it has been used to date in the industrial world.」（https://cdn.featuredcustomers.com/CustomerCaseStudy.document/msc-software_comat-aerospace_None.pdf・3回目）
+  - 「Case Study: Comat Aerospace validates 3POD antenna pointing ... — Using MSC Software’s SimXpert and Adams, Comat Aerospace modeled the robot with flexible elements and explored the full range of motion to identify risky positions.」（https://www.casestudies.com/company/msc-software/case-study/developing-the-3pod-antenna-pointing-system・3回目）
+  - 「Case Study: Mission-Critical COMAT Movement for a Leading ... — This complex movement demonstrated our strength in planning, coordination and customs handling. Download the full case study to learn how we deliver logistics solutions under tight deadlines.」（https://bhworldwide.com/mission-critical-comat-movement-for-a-leading-chinese-commercial-airlines-delivered-with-precision/・3回目）
+  - 「VIRTUAL Machining | comat | Customer Interview — In just four years, Comat has designed and manufactured over 2,000 mechani-cal parts for the five prototypes and the flight model of SuperCam. Comat engineers worked closely with the teams from IRAP and CNES to integrate the instrument in a clean room.」（https://www.openmind-tech.com/fileadmin/user_upload/pdf/cam/simulation/customer-interview-comat-virtual-machining-en.pdf・3回目）
+  - 「Comat Revenue, Funding & Valuation - prospeo.io — What are the revenues of Comat? Comat generates an estimated annual revenue of $14,972,125. This revenue figure reflects the company's market position and business performance in its industry. What is the valuation of Comat? Comat has an estimated valuation of $48,000,000.」（https://prospeo.io/c/comat-revenue・3回目）
+  - 「Comat Studio Revenue, Funding & Valuation - prospeo.io — Comat Studio has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.」（https://prospeo.io/c/comat-studio-revenue・3回目）
+  - 「Comat Technologies - 2026 Company Profile, Funding | The ... — Oct 19, 2026 · Comat Technologies has raised $22.7 million across 3 funding rounds from investors including Omidyar Network, Elevar Equity and Avigo Capital Partners. Comat Technologies was last valued at $41.44 million in October 2008. Its chief executive, as recorded, is Sriram Raghavan.」（https://www.thecompanycheck.com/company/b/comat-technologies/3mo3csx9vvzqwj7ir・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 
 ## COSMYX SAS
 - 公式URL：https://www.cosmyx3d.com（given）
@@ -15448,6 +17358,57 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+
+## Carl Benzinger GmbH
+- 公式URL：https://www.benzinger.de（given）
+- 採用・広告の製品：
+  - 「Dreh-Fräsmaschinen Industrieprodukte」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht AMB 2016」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht Automation」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht Mikroproduktion」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht DOLittle」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht EMO 2023」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht DOLittle Bfast」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht Hartdrehen DE」（https://www.benzinger.de/・1回目）
+  - 「Pressebericht AMB 2016」（https://www.benzinger.de/de/kontakt-vertriebspartner.html・1回目）
+  - 「Pressebericht Automation」（https://www.benzinger.de/de/kontakt-vertriebspartner.html・1回目）
+  - 「Pressebericht Mikroproduktion」（https://www.benzinger.de/de/kontakt-vertriebspartner.html・1回目）
+  - 「Pressebericht DOLittle」（https://www.benzinger.de/de/kontakt-vertriebspartner.html・1回目）
+- 製造業の実績：
+  - 「Industry: Manufacturing」（https://www.teamviewer.com/en-us/success-stories/benzinger/・3回目）
+  - 「In modern production, the demands are much higher than “just” the manufacturing of qualitatively flawless products. Rather, in the age of Industry 4.0, manufacturing companies are under increased, globalized competitive pressure.」（https://www.teamviewer.com/en-us/success-stories/benzinger/・3回目）
+- 規模・親会社：
+  - 「In this company's full profile: email address, phone number, revenue estimate, multi-year financial figures, and 8 more. A free account opens 20 full profiles to start with and 5 every month.」（https://app.implisense.com/en/companies/carl-benzinger-gmbh-pforzheim--DEEL3UN5B688・3回目）
+  - 「Revenue, result, equity and the multi-year history are in the full profile.」（https://app.implisense.com/en/companies/carl-benzinger-gmbh-pforzheim--DEEL3UN5B688・3回目）
+  - 「A revenue estimate is on file for this company, in the full profile.」（https://app.implisense.com/en/companies/carl-benzinger-gmbh-pforzheim--DEEL3UN5B688・3回目）
+  - 「Revenue, result and equity across every available year」（https://app.implisense.com/en/companies/carl-benzinger-gmbh-pforzheim--DEEL3UN5B688・3回目）
+- 連絡先：
+  - 「info@fhl-maschinen.de」（https://www.benzinger.de/de/kontakte/vertriebspartner/deutschland.html・1回目）
+  - 「Sollten Sie aus der vorstehenden Auflistung keine für Sie zuständige Vertretung entnehmen können, bitten wir Sie, uns per Telefon +49 (7231) 415 31 -159 oder per Email」（https://www.benzinger.de/de/kontakte/vertriebspartner/deutschland.html・1回目）
+  - 「sales@rainfordprecision.com」（https://www.benzinger.de/de/kontakte/vertriebspartner/europa.html・1回目）
+  - 「sales@rsmicrotech.com」（https://www.benzinger.de/de/kontakte/vertriebspartner/weltweit.html・1回目）
+  - 「In this company's full profile: email address, phone number, revenue estimate, multi-year financial figures, and 8 more. A free account opens 20 full profiles to start with and 5 every month.」（https://app.implisense.com/en/companies/carl-benzinger-gmbh-pforzheim--DEEL3UN5B688・3回目）
+  - 「AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.」（https://app.implisense.com/en/companies/carl-benzinger-gmbh-pforzheim--DEEL3UN5B688・3回目）
+  - 「The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.」（https://app.implisense.com/en/companies/carl-benzinger-gmbh-pforzheim--DEEL3UN5B688・3回目）
+- 検索結果の抜粋：
+  - 「Carl Benzinger GmbHのすべてのカタログと技術パンフレット — Entire portfolio 8 ページ Manual machine 4 ページ Benzinger-12Seiter_TNI_E 12 ページ benzinger_2-s_ter_four_c_20 2 ページ 5-at-work_einzelseiten 4 ページ goring_6seiter_2011 6 ページ Benzinger_m_F_ure_08-05_En 4 ページ」（https://pdf.directindustry.com/ja/pdf/carl-benzinger-gmbh-83643.html・3回目）
+  - 「Carl Benzinger Gmbh & Co.の新しい機械モデル - MachineTools.com — Carl Benzinger Gmbh & Co.のモデルは下記に10点あります。 以下の検索オプションから商品を検索してください。 列見出しをクリックして商品を並べ替えることもできます。 商品に関する詳細については、出品者に直接お問い合わせください。」（https://www.machinetools.com/ja/companies/850-carl-benzinger-gmbh-i-co/models・3回目）
+  - 「Carl Benzinger GmbH: Machine-tools - DirectIndustry — Discover all the products from Carl Benzinger GmbH and see a list of their distributors. Contact the manufacturer directly for a quote.」（https://www.directindustry.com/prod/carl-benzinger-gmbh-83643.html・3回目）
+  - 「Startseite Englisch - benzinger — Carl Benzinger GmbH | Robert-Bosch-Str. 28 | D-75180 Pforzheim | Phone. +49 (0) 7231 / 41531-100 | info@benzinger.de imprint | purchasing conditions | privacy policy | privacy settings」（https://www.benzinger.de/en/・3回目）
+  - 「How to find us - benzinger.de — Carl Benzinger GmbH | Robert-Bosch-Str. 28 | D-75180 Pforzheim | Phone. +49 (0) 7231 / 41531-100 | | | |」（https://www.benzinger.de/en/contacts/how-to-find-us.html・3回目）
+  - 「CARL BENZINGER GMBH — Jan 20, 2026 · As of July 1, 2026, Marcel Elsäßer and Stefan Manz have taken over the operational management of Benzinger. As a mid-sized company, Benzinger can react flexibly and quickly to the increasing demands of the markets and presents itself as a global operating mechanical engineering company.」（https://visita.tgold.it/en/profile-detail/CARL+BENZINGER+GMBH?digitalProfileId=9149969・3回目）
+  - 「Carl Benzinger GmbH Company Profile | Pforzheim, Baden ...Carl Benzinger GmbH, Pforzheim - CompanyHouseCarl Benzinger GmbH - Company Profile and News - Bloomberg ... — Find company research, competitor information, contact details & financial data for Carl Benzinger GmbH of Pforzheim, Baden-Württemberg. Get the latest business insights from Dun & Bradstreet. Nov 24, 2026 · Access all relevant info」（https://www.dnb.com/business-directory/company-profiles.carl_benzinger_gmbh.cd873cca74e9ae5b271dbe50aa5a17d1.html・3回目）
+  - 「Carl Benzinger 2026 Company Profile: Valuation, Funding ...Carl Benzinger - Overview, News & Similar companies ...Carl Benzinger Information - RocketReachCarl Benzinger GmbH - ImplisenseCarl Benzinger - Crunchbase Company Profile & FundingCarl Benzinger GmbH, Pforzheim | FirmenDataCarl Benzinger GmbH Company Profile | Pforzheim, Baden ... — Information on valuation, funding, acquisitions, investor」（https://pitchbook.com/profiles/company/552584-71・3回目）
+  - 「Carl Benzinger Information - RocketReach — Carl Benzinger GmbH is a company that operates in the Machinery industry. It employs 11-20 people and has $1M-$5M of revenue. The company is headquartered in Pforzheim, Germany.」（https://rocketreach.co/carl-benzinger-profile_b6a14d7fc870ac7c・3回目）
+  - 「Carl Benzinger GmbH - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements. The summarized balance sheet helps to check the economic situation of important customers, suppliers and competitors.」（https://implisense.com/en/companies/carl-benzinger-gmbh-pforzheim-DEEL3UN5B688・3回目）
+- 創業年度：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+- 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
 
 ## Carlypso
 - 公式URL：http://carlypso.com（given）
@@ -23735,6 +25696,89 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）
 
+## CuspAI
+- 公式URL：https://cusp.ai/（search:ddgs:google:CuspAI）
+- 創業年度：Founded：2024（https://prospeo.io/c/cuspai-revenue・3回目）
+- 株主：$130,000,000（https://prospeo.io/c/cuspai-revenue・3回目）
+- 売上高：$86,000（https://prospeo.io/c/cuspai-revenue・3回目）
+- 所在地：United Kingdom（https://prospeo.io/c/cuspai-revenue・3回目）
+- 採用・広告の製品：
+  - 「A global ecosystem of pioneering industrial teams and laboratories with leading data and technology providers」（https://cusp.ai/・1回目）
+  - 「— Vice President of Hyperscale and HPC,」（https://cusp.ai/・1回目）
+  - 「We’re proud to be longstanding partners with CuspAI and now founding members of the AI Materials Foundry ecosystem. Our open source frontier models for materials science research will enable more teams to tackle previously intractable challenges, more precisely and more quickly than before.」（https://cusp.ai/・1回目）
+  - 「— Vice President, AI Research and Head of FAIR,」（https://cusp.ai/・1回目）
+  - 「By combining CuspAI’s AI capabilities with Applied Materials’ deep expertise in semiconductor process technology, we look forward to dramatically compressing the time it takes to move from concept to viable new materials and unlocking innovation that benefits our customers and the semiconductor industry.」（https://cusp.ai/・1回目）
+  - 「— Executive Vice President & Head of Global Strategy Office,」（https://cusp.ai/・1回目）
+  - 「Our collaboration with CuspAI has shown the real impact AI can have on materials discovery – screening vast molecular spaces and delivering viable candidates in a fraction of the time. As a founding member of the AI Materials Foundry, Kemira is excited to build on this momentum to accelerate innovation and develop more sustainable materials solutions for water-intensive industries.」（https://cusp.ai/・1回目）
+  - 「— Executive Vice President Research and Innovation,」（https://cusp.ai/・1回目）
+  - 「— Director, Executive Vice President, Chief Technology Officer,」（https://cusp.ai/・1回目）
+  - 「— Vice President & General Manager, Corporate Innovation Division,」（https://cusp.ai/・1回目）
+  - 「We believe that Physical AI and AI for Science will be key to solving society’s most pressing challenges. Advances in materials innovation are essential for breakthroughs in energy, sustainability, next-generation computing, and life sciences. We are excited to join the AI Materials Foundry and help accelerate discovery through the convergence of AI, data, compute, and scientific expertise.」（https://cusp.ai/・1回目）
+  - 「— Acting Director, Product R&D Division, Technology Unit,」（https://cusp.ai/・1回目）
+- 製造業の実績：
+  - 「A global ecosystem of pioneering industrial teams and laboratories with leading data and technology providers」（https://cusp.ai/・1回目）
+  - 「As AI transforms the physical world, new materials will open up new frontiers across semiconductors, energy and advanced manufacturing. The AI Materials Foundry brings NVIDIA accelerated computing infrastructure together with world-class chemistry and materials expertise to help power the next generation of materials discovery.」（https://cusp.ai/・1回目）
+  - 「Fujifilm is pleased to join the AI Materials Foundry initiative as a founding member. We believe that advanced AI technologies developed by CuspAI can further accelerate the development of next-generation materials and help address complex industrial challenges. We look forward to contributing to the shaping of a new model for innovation in materials R&D.」（https://cusp.ai/・1回目）
+  - 「The pace of innovation in advanced electronics is closely tied to how quickly new materials can be discovered, developed, and commercialized. We are pleased to join the AI Materials Foundry and collaborate with leaders across materials science, semiconductor manufacturing, and AI to accelerate innovation and help enable the breakthroughs that will shape the future of electronics.」（https://cusp.ai/・1回目）
+  - 「3M has a long history of turning material science into real-world solutions. As a founding member of the AI Materials Foundry, we aim to accelerate how new materials are discovered and scaled - bringing together AI, data, advanced manufacturing, and global expertise to unlock the next wave of innovation.」（https://cusp.ai/・1回目）
+  - 「Hyundai Motor and Kia Present Smart Manufacturing Technologies and SDF Vision at E-FOREST TECH DAY 2026」（https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052・3回目）
+  - 「If we don't make progress fast, the next 50 years of industrial progress will be constrained by a single challenge: the world needs materials that don't yet exist.— Chad Edwards, co-founder and CEO, CuspAI」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「These 20 candidates are still designs. None has yet spent a year inside a municipal water plant.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「This is where the caution begins. A structure that works in simulation is not a product. AI-designed chemistry has a short history and familiar failure modes: molecules the model loves but synthesis cannot make, stability that evaporates outside the test tube, cost curves that never reach the plant.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「And there are non-AI routes to the same problem. Claros Technologies raised $55 million in July to scale ultraviolet PFAS destruction in industrial facilities, no generative model involved. SBIR-funded teams are engineering dehalogenase enzymes to break carbon-fluorine bonds directly, and an iGEM team of high schoolers ran their own LLM-designed PFAS-degrading enzyme to a bioRxiv preprint in 2024.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「The money is flowing because the regulatory clock is loud. Minnesota is spending hundreds of millions on groundwater cleanup. Manufacturers face mounting liability. Whoever ships a PFAS solution that is selective, stable and cheap will own a market regulators have just created.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「The next 18 months separate the thesis from the product. Can MIRA compress research cycles from years to months across 45 partners at once? Or does AI materials discovery repeat the oldest pattern in technology: the gap between what the model promises and what the plant proves?」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+- 日本の担い手：
+  - 「Headquartered in Cambridge, UK, the company operates globally across London, Amsterdam, Berlin, Tokyo, Singapore, and the United States. Its advisory board includes Nobel Laureate, Geoffrey Hinton; former President and CTO of ASML, Martin van den Brink; and AMD Board Member & Chairman of Lam Research, Abhi Talwalkar.」（https://cusp.ai/・1回目）
+  - 「CuspAI 1億ドル調達｜分子AI検索エンジンの衝撃 ｜ 株式会社Uravation」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「日本の製造業・化学企業にとって、R&D費用削減と開発速度向上の新たな選択肢になりうる」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「この記事では、CuspAIの技術と可能性、そして日本の製造業・化学企業への影響を解説します」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「日本企業への影響 — 製造業・化学業界が動くべき理由」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「今、日本企業が検討すべきアクション」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「CuspAIに日本企業は関わっていますか？」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「2026年7月に始まった「AI Materials Foundry」には日本企業も加わっています」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「CuspAI公式サイトには、富士フイルム、三井化学、レゾナック、東京エレクトロン、キオクシア、ソフトバンクのコメントが創設パートナーの声として掲載されています（2026年9月30日時点）」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「先行する欧米・韓国企業がCuspAIのようなツールを武器に開発速度を上げる中、日本企業が従来の「職人技・経験則ベースの研究」だけで戦い続けることは難しくなります」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「はい、CuspAIが2026年7月に立ち上げた「AI Materials Foundry」に日本企業が参加しています」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「株式会社Uravation 代表取締役CEO／生成AIエバンジェリスト」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+- 規模・親会社：
+  - 「of employees in India use generative AI at work every week, the highest rate measured anywhere. Only 36% of employees worldwide feel adequately trained for it.」（https://www.cuspai.io/・3回目）
+  - 「people who subscribe to news newsletters don't read most of what arrives.」（https://www.cuspai.io/・3回目）
+  - 「That question now carries a $2.6 billion valuation. CuspAI, a Cambridge-based startup founded in 2024, closed a $450 million Series B in July with Kleiner Perkins and NEA leading and Jeff Bezos's Bezos Expeditions participating. Co-founder Chad Edwards, a chemist who helped grow Quantinuum, was named to this year's TIME100 AI list.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「Kemira, a Finnish water-treatment company with €2.8 billion in annual revenue, gave CuspAI its clearest test. In May the two announced the first commercial partnership to apply generative AI end-to-end to PFAS remediation material design.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「Edwards and Welling reportedly turned down a billion-dollar acquisition offer months into the company's life. "We know that we're building a generational company," Edwards told Northzone. "To let that go into somebody else's hands or in a different direction would have felt very premature."」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「Founder profile covering the founding story, the declined acquisition offer, and the Hyundai, Meta and Kemira partnerships.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「CuspAI Revenue, Funding & Valuation」（https://prospeo.io/c/cuspai-revenue・3回目）
+  - 「View Financials And Employees At CuspAI」（https://prospeo.io/c/cuspai-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/cuspai-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/cuspai-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/cuspai-revenue・3回目）
+  - 「What are the revenues of CuspAI?」（https://prospeo.io/c/cuspai-revenue・3回目）
+- 連絡先：
+  - 「One email, on the day it opens. Free to try, and you don't need a tech background.」（https://www.cuspai.io/・3回目）
+  - 「We are finishing the app now. Join the waitlist and we will email you once, on the day it opens.」（https://www.cuspai.io/・3回目）
+  - 「Does CuspAI read my email?」（https://www.cuspai.io/・3回目）
+  - 「Leave your name and email. We will write to you once, when CuspAI is ready to download.」（https://www.cuspai.io/・3回目）
+  - 「One email from us, and that is all. You can ask us to delete your details at any time.」（https://www.cuspai.io/・3回目）
+  - 「We do not collect email addresses.」（https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/cuspai-revenue・3回目）
+- 検索結果の抜粋：
+  - 「CuspAI 1億ドル調達｜分子AI検索エンジンの衝撃 ｜ 株式会社Uravation — Apr 11, 2026 · CuspAIが2025年9月にSeries Aで1億ドルを調達。AIで新素材・新分子を最大10倍速で探すプラットフォームの仕組みと、2026年7月のSeries B（4.5億ドル）までを解説。」（https://uravation.com/media/cuspai-series-a-ai-materials-discovery/・3回目）
+  - 「新材料をAIで探索するCuspAI、4億5,000万ドル調達 東京エレクトロンな... — Jul 27, 2026 · AIで新材料を探索する英CuspAIがシリーズBで4億5,000万ドルを調達。東京エレクトロンや富士フイルムなど45社超とAI Materials Foundryを立ち上げ、半導体・電池・環境材料の開発を加速する。」（https://www.atx-research.co.jp/contents/launching-our-ai-materials-foundry-and-450-million-series-b・3回目）
+  - 「LG CNS、AI新素材連合に参画 CuspAI基盤の日本国内導入・運用支援 — Jul 27, 2026 · LG CNSは、英CuspAIが主導する新素材開発連合「AI Materials Foundry」に創設メンバーとして参加する。日本国内では半導体や化学、エネルギー企業向けにプラットフォームの導入・運用を支援する。」（https://www.digitaltoday.co.kr/jp/view/85932/lg-cns-joins-global-ai-materials-foundry-to-support-ax-for-south-korean-firms・3回目）
+  - 「CuspAI | AI-powered materials discovery — CuspAI’s mission is to unlock breakthrough materials needed for human progress, across semiconductors, energy and climate. Our AI powers the AI Materials Foundry, a global network of pioneering industry, lab and data partners.」（https://cusp.ai/・3回目）
+  - 「新素材発見AIプラットフォームを展開するCuspAIが1億ドル超えを調達 ... — Oct 24, 2025 · CuspAIはAIによるマテリアルズディスカバリー（新素材発見）を推進する英国発スタートアップ。ユーザーが求める特性を入力すると、AIが合成可能な素材候補を生成・評価し、発見速度を最大10倍に向上させる。自動車、半導体、エネルギー、気候テッ」（https://www.atx-research.co.jp/contents/CuspAI-securing-our-100m-series-a-to-revolutionise-materials-discovery-with-ai・3回目）
+  - 「CuspAI - nea.com — CuspAI is a frontier AI company pioneering the discovery of breakthrough materials to power human progress. Built by the most cited founding group in the world, the company is ushering in the on-demand materials era.」（https://www.nea.com/portfolio/cuspai・3回目）
+  - 「Tsuguo Morisato - General Manager, Solution Engineering ...CuspAI - LinkedInCuspAI (@cusp_ai) / X — General Manager, Solution Engineering, Japan · 職歴: CuspAI · 学歴: Tohoku University · 場所: 東京 · LinkedInのつながり500人以上。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTsuguo Morisatoさんのプロフィールを閲覧しましょう。 CuspAI | 32,300 followers on LinkedIn. Pioneering breakthrough materials to accelerate human progress. | While na」（https://jp.linkedin.com/in/tsuguo-morisato-238071a・3回目）
+  - 「CuspAI | AI-powered materials discovery — CuspAI was founded in 2024 by Dr. Chad Edwards and Prof. Max Welling to build the AI system for materials discovery. Through its AI Materials Foundry - a global network of over 45 partners, including NVIDIA and Meta - the company is accelerating breakthrough discoveries in semiconductors, energy, and climate.」（https://cusp.ai/・3回目）
+  - 「CuspAI: know what's moving, build what's next — CuspAI gives you a two-minute daily brief on the fields you follow, and turns what you want to build into a plan with the tools, the costs and the steps. Coming soon to iPhone and Android.」（https://www.cuspai.io/・3回目）
+  - 「Hyundai Motor Group and CuspAI Partner to Accelerate Material ... — Nov 6, 2025 · Hyundai Motor Group announced a strategic partnership with CuspAI to accelerate the development of innovative materials through AI technology.」（https://www.hyundai.com/worldwide/en/newsroom/detail/0000001052・3回目）
+  - 「Inside CuspAI: the startup betting generative AI can design ... — Sep 3, 2026 · The forever-chemical case Kemira, a Finnish water-treatment company with €2.8 billion in annual revenue, gave CuspAI its clearest test. In May the two announced the first commercial partnership to apply generative AI end-to-end to PFAS remediation material design.」（https://nexi.fund/cuspai-generative-materials-2026/・3回目）
+  - 「CuspAI raises $450m for AI materials testing network | Magica — Jul 20, 2026 · CuspAI has raised a $450 million Series B at a $2.6 billion valuation and launched a materials-discovery partner network. Its evidence of industrial progress is a PFAS project that has selected candidates for further testing, leaving synthesis, performance and deployment as the central proof points.」（https://magica.com/news/cuspai-450m-series-b-materials-foundry・3回目）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）
+
 ## CustomGPT.ai
 - 公式URL：https://customgpt.ai（given）
 - 料金：1,000 queries 5,000 queries As needed（https://customgpt.ai/pricing/・1回目）
@@ -24658,6 +26702,42 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 所在地：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）
 - 料金：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）
+
+## D'ANDREA S.p.A.
+- 公式URL：https://www.dandrea.com/en/（given）
+- 採用・広告の製品：
+  - 「Manufacturer of high precision machine tool accessories | D'Andrea S.p.A」（https://www.dandrea.com/en/・1回目）
+  - 「Your browser does not support the video tag.」（https://www.dandrea.com/en/・1回目）
+  - 「Manufacturer of high precision machine tool accessories」（https://www.dandrea.com/en/・1回目）
+  - 「Discover the entire range of D’Andrea products.」（https://www.dandrea.com/en/・1回目）
+  - 「D’ANDREA is an Italian company world leader in the production of high precision accessories for machine tools.」（https://www.dandrea.com/en/・1回目）
+  - 「Known all over the world for the quality of its products, the D’ANDREA family, now in its third generation, has been engaged since 1951 in the development of technological solutions in step with the times.」（https://www.dandrea.com/en/・1回目）
+  - 「A family, 70 years of history, 3 generations, a company based on the experience and quality of its products, recognized worldwide for its innovation and technology.」（https://www.dandrea.com/en/・1回目）
+  - 「Sector in continuous progress thanks to the adoption of new technologies related to the use of machinery and the realization of the finished metal product. D’Andrea is committed to producing …」（https://www.dandrea.com/en/・1回目）
+  - 「The industry is growing in recent years, the trend in life expectancy has increased, people require more implants and prostheses. The sector is faced with exponential growth of information only. To…」（https://www.dandrea.com/en/・1回目）
+  - 「The industry is faced with consumer demand for faster times and lower costs without compromising the quality of the components. D’Andrea offers equipment solutions to reduce execution times b…」（https://www.dandrea.com/en/・1回目）
+  - 「The sector is heading towards innovations that allow to increase the safety of the operator and to reduce the environmental impact by using hybrid and/or electric operations. Our goal is to provide…」（https://www.dandrea.com/en/・1回目）
+  - 「The oil sector is constantly increasing, D’Andrea is able to propose the necessary solutions and the most modern and recent application knowledge to keep the companies in the sector competiti…」（https://www.dandrea.com/en/・1回目）
+- 製造業の実績：
+  - 「Manufacturer of high precision machine tool accessories | D'Andrea S.p.A」（https://www.dandrea.com/en/・1回目）
+  - 「Manufacturer of high precision machine tool accessories」（https://www.dandrea.com/en/・1回目）
+  - 「Innovative development is a challenge emerging in the aerospace sector. The industry has been moving to adopt new green technologies in the industry to reduce environmental impact. D’Andrea i…」（https://www.dandrea.com/en/・1回目）
+  - 「New innovations in terms of technology are the biggest challenges facing the automotive industry in the last period. The changes are not only induced by innovations but also by consumers, the real …」（https://www.dandrea.com/en/・1回目）
+  - 「The industry is growing in recent years, the trend in life expectancy has increased, people require more implants and prostheses. The sector is faced with exponential growth of information only. To…」（https://www.dandrea.com/en/・1回目）
+- 規模・親会社：
+  - 「At D’Andrea, sustainability is part of the way we do business.」（https://www.dandrea.com/en/・1回目）
+  - 「This project was carried out with the support of the European Union, the Italian State, […]」（https://www.dandrea.com/en/・1回目）
+- 検索結果の抜粋：
+  - 「D'Andrea S.p.A.のすべてのカタログと技術パンフレット — NEW 2015 CATALOG 258 ページ NEW CATALOGUES 2013 234 ページ TR-Elettra 50 2 ページ CATALOGUE D'Andrea HEADS 78 ページ CATALOGUE D'Andrea TOOLS 278 ページ」（https://pdf.directindustry.com/ja/pdf/d-andrea-spa-14576.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 
 ## Dabba
 - 公式URL：https://dabba.network/（given）
@@ -30721,6 +32801,21 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 所在地：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）
 - 料金：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）
 
+## ElevenEs
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+
 ## Elevenlabs
 - 公式URL：https://elevenlabs.io（given）
 - 採用・広告の製品：
@@ -33780,6 +35875,61 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 売上高：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部28頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部28頁・検索12回）
 
+## Excel Enclosures
+- 公式URL：https://www.excelenclosures.com（given）
+- 採用・広告の製品：
+  - 「Comprehensive Range of Enclosure Solutions!」（https://www.excelenclosures.com/・1回目）
+  - 「Weatherproof Enclosures」（https://www.excelenclosures.com/・1回目）
+  - 「Corrosion-Resistant, Weatherproof Protection」（https://www.excelenclosures.com/・1回目）
+  - 「Precision you can see.」（https://www.excelenclosures.com/・1回目）
+  - 「We are serving Automation, Equipments manufacturers, Machine tool manufacturers, Machine rebuilders, SPM manufacturers, Telecommunication, IT, UPS / Stabilizers, Large Project industries and MNC's in INDIA. This is a proprietary business jointly run by an electronics engineer duo - Mr & Mrs Shirke holding a promising 27 & 20 years experience respectively in the concerned industry.」（https://www.excelenclosures.com/・1回目）
+  - 「Providing innovative enclosure solutions that protect electrical equipment in demanding industrial environments with superior quality and precision.」（https://www.excelenclosures.com/・1回目）
+  - 「Projects Successfully Delivered」（https://www.excelenclosures.com/・1回目）
+  - 「Quality assured products with rigorous testing and standards.」（https://www.excelenclosures.com/・1回目）
+  - 「Extensive Product Range」（https://www.excelenclosures.com/・1回目）
+  - 「We are serving Automation, Equipments manufacturers, Machine tool manufacturers, Machine rebuilders, SPM manufacturers, Telecommunication, IT, UPS / Stabilizers, Large Project industries and MNC's in INDIA.」（https://www.excelenclosures.com/about-us-excel-enclosures.html・1回目）
+  - 「This is a proprietary business jointly run by an electronics engineer duo - Mr & Mrs Shirke holding a promising 27 & 20 years experience respectively in the concerned industry. Being electronics engineer is an added advantage to customers since it facilitates to up bring the technical requirements & quality of the product.」（https://www.excelenclosures.com/about-us-excel-enclosures.html・1回目）
+  - 「At EXCEL ENCLOSURES, we are committed to manufacture appropriate product, which shall satisfy our customers existing and upcoming needs beyond their expectations. We are entrusted to "enrich" our customer's ultimate product inmarket. We aim to achieve this by continuous improvements in our services and system, aided by an inspiring teamwork with our employees and vendors.」（https://www.excelenclosures.com/about-us-excel-enclosures.html・1回目）
+- 製造業の実績：
+  - 「for Versatile Industrial Applications」（https://www.excelenclosures.com/・1回目）
+  - 「Tables & Consoles Designed for Shop Floor Efficiency」（https://www.excelenclosures.com/・1回目）
+  - 「Designed for Durability in Industrial Settings」（https://www.excelenclosures.com/・1回目）
+  - 「Enclosure Manufacturer for Automation, IT & Machine Industries」（https://www.excelenclosures.com/・1回目）
+  - 「EXCEL ENCLOSURES is An IS0 9001-2015 Certified metal enclosures manufacturer in Pune, Maharashtra (INDIA) since 2002.」（https://www.excelenclosures.com/・1回目）
+  - 「We are serving Automation, Equipments manufacturers, Machine tool manufacturers, Machine rebuilders, SPM manufacturers, Telecommunication, IT, UPS / Stabilizers, Large Project industries and MNC's in INDIA. This is a proprietary business jointly run by an electronics engineer duo - Mr & Mrs Shirke holding a promising 27 & 20 years experience respectively in the concerned industry.」（https://www.excelenclosures.com/・1回目）
+  - 「Providing innovative enclosure solutions that protect electrical equipment in demanding industrial environments with superior quality and precision.」（https://www.excelenclosures.com/・1回目）
+  - 「India's Trusted Metal Enclosure Manufacturer」（https://www.excelenclosures.com/・1回目）
+  - 「Years Manufacturing Excellence」（https://www.excelenclosures.com/・1回目）
+  - 「At excel enclosures, we combine engineering expertise, customer-centric design, and high manufacturing standards to deliver reliable and customized metal enclosures. Here's why industry leaders across India trust us:」（https://www.excelenclosures.com/・1回目）
+  - 「Established in 2002 with a strong track record in enclosure manufacturing.」（https://www.excelenclosures.com/・1回目）
+  - 「Trusted by Industry Leaders」（https://www.excelenclosures.com/・1回目）
+- 再販・ホワイトラベル：
+  - 「At excel enclosures, we specialize in custom-designed, ISO 9001:2015 certified metal enclosures for industrial, IT, and automation needs — trusted by leading OEMs and MNCs across India.」（https://www.excelenclosures.com/・1回目）
+  - 「At excel enclosures, we specialize in custom-designed, ISO 9001:2015 certified metal enclosures for industrial, IT, and automation needs — trusted by leading OEMs and MNCs across India.」（https://www.excelenclosures.com/about-us-excel-enclosures.html・1回目）
+  - 「At excel enclosures, we specialize in custom-designed, ISO 9001:2015 certified metal enclosures for industrial, IT, and automation needs — trusted by leading OEMs and MNCs across India.」（https://www.excelenclosures.com/video-excel-enclosures-alandi-rd-chikhali-pune.html・1回目）
+- 規模・親会社：
+  - 「At EXCEL ENCLOSURES, we are committed to manufacture appropriate product, which shall satisfy our customers existing and upcoming needs beyond their expectations. We are entrusted to "enrich" our customer's ultimate product inmarket. We aim to achieve this by continuous improvements in our services and system, aided by an inspiring teamwork with our employees and vendors.」（https://www.excelenclosures.com/about-us-excel-enclosures.html・1回目）
+  - 「Number of employees at the location」（https://www.excelenclosures.co.in/infrastructure.html・3回目）
+  - 「Excel Enclosures - Products, Competitors, Financials, Employees, Headquarters Locations」（https://www.cbinsights.com/company/excel-enclosures・3回目）
+- 検索結果の抜粋：
+  - 「Excel Enclosures — At excel enclosures, we specialize in custom-designed, ISO 9001:2015 certified metal enclosures for industrial, IT, and automation needs — trusted by leading OEMs and MNCs across India.」（https://www.excelenclosures.com/・3回目）
+  - 「Modular Floor Standing Enclosures, MFSE Enclosures, India — At excel enclosures, we combine engineering expertise, customer-centric design, and high manufacturing standards to deliver reliable and customized metal enclosures. Here's why industry leaders across India trust us:」（https://www.excelenclosures.com/・3回目）
+  - 「Excel Enclosures - Manufacturer of PC Enclosures & Wall ...Excel Enclosures本社・営業所Outdoor Enclosures, MCC Enclosures, Manufacturer, Pune, IndiaMCC Enclosures - Control Panel MCC Enclosures Exporter ...エクセル貿易事業部｜マツモト産業株式会社 — PC Enclosures, Wall Mounting Enclosure Cabinet Box & Outdoor Enclosures Manufacturer offered by Excel Enclosures from Pune, Maharashtra, India About Us Since our inception, we a」（https://www.indiamart.com/excelenclosures/・3回目）
+  - 「Excel Enclosures — About Us Since our inception, we are offering Metal Enclosures, Sheet Metal Enclosures, Industrial Metal Enclosures, Electrical Metal Enclosures, CNC Pendant -Model 11 / Swivelling Joint, Lifting Provisions, Hinges & Angles, Channels, Drawing Pocket & Wall / Plates / Members Mounting Brackets, Casters / Canopy and CNC Pendent - Model - II / Swivelling Pendent. In addition top th」（https://www.sme.in/excelenclosures/index.html・3回目）
+  - 「MCC Enclosures - Control Panel MCC Enclosures Exporter ... — Exporter & Manufacturer of MCC Enclosures - Control Panel MCC Enclosures, Rectangular MCC Enclosures offered by Excel Enclosures, Pune, Maharashtra.」（https://www.excelenclosures.co.in/mcc-enclosures.html・3回目）
+  - 「Excel Enclosures — At excel enclosures, we combine engineering expertise, customer-centric design, and high manufacturing standards to deliver reliable and customized metal enclosures.」（https://www.excelenclosures.com/・3回目）
+  - 「Excel Enclosures - Infrastructure & Facilities — In order to cater to ever-increasing demands of our clients, we have established two robust manufacturing units that help us in offering quality Enclosures. Located at Maharashtra (India), our units spread across wide area with sufficient annual installed capacity.」（https://www.excelenclosures.co.in/infrastructure.html・3回目）
+  - 「Excel Enclosures - Crunchbase Company Profile & FundingExcel Enclosures - Products, Competitors, Financials ...Excel Packaging Revenue, Funding & ValuationExcel Container 2026 Company Profile: Valuation, Funding ...Excel Interior Door Revenue, Funding & ValuationExcel Engineering – Funding, Acquisitions & Key Rivals – 2026Excel Foundry and Machine 2026 Company Profile: Valuation ... — Alternatives」（https://www.crunchbase.com/organization/excel-enclosures・3回目）
+  - 「Excel Enclosures - Products, Competitors, Financials ... — Excel Enclosures manufactures custom metal enclosures for industrial applications. Their products include modular floor standing enclosures, wall machine mounting enclosures, junction boxes, control desks, operator pendants, and PC enclosures.」（https://www.cbinsights.com/company/excel-enclosures・3回目）
+- 創業年度：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+- 料金：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）
+
 ## Explo
 - 公式URL：https://explo.co/（given）
 - 採用・広告の製品：
@@ -34393,6 +36543,87 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）
+
+## Fabric8Labs
+- 公式URL：https://www.fabric8labs.com/（search:ddgs:bing:Fabric8Labs）
+- 創業年度：Founded：2015（https://prospeo.io/c/fabric8labs-revenue・3回目）
+- 株主：$50,000,000（https://prospeo.io/c/fabric8labs-revenue・3回目）
+- 株主：30-May-2018 $4.1M $4.1M  Completed Generating Revenue（https://pitchbook.com/profiles/company/171411-85・3回目）
+- 株主：4,914,728 $0.000100 5% $0.94 $0.94 1x $0.94 8.98%（https://pitchbook.com/profiles/company/171411-85・3回目）
+- 売上高：$34,000（https://prospeo.io/c/fabric8labs-revenue・3回目）
+- 所在地：San Diego, California, United States（https://resources.sw.siemens.com/en-US/case-study-fabric8labs/・3回目）
+- 所在地：San Diego, California, United States（https://prospeo.io/c/fabric8labs-revenue・3回目）
+- 採用・広告の製品：
+  - 「Mass Production of Next」（https://www.fabric8labs.com/・1回目）
+  - 「High-Resolution Metal 3D Printing at Scale」（https://www.fabric8labs.com/・1回目）
+  - 「Electrochemical Additive Manufacturing (ECAM) is a room-temperature 3D metal printing technology that produces complex, dense metal parts without post-processing. This electrochemical approach allows for micron-scale feature resolution, complex internal features, high-purity materials, and rapid scalability to support mass manufacturing」（https://www.fabric8labs.com/・1回目）
+  - 「Ultra-high resolution, high purity components, with the capability to directly print onto temperature-sensitive substrates such as PCBs, silicon, or existing metal components」（https://www.fabric8labs.com/・1回目）
+  - 「Our patented microelectrode array printhead allows for the reliable production of high-quality parts, uniquely combining established technologies to manufacture at a mass scale.」（https://www.fabric8labs.com/・1回目）
+  - 「Identify need and potential solutions to problem」（https://www.fabric8labs.com/・1回目）
+  - 「Create first prototypes of proposed solution」（https://www.fabric8labs.com/・1回目）
+  - 「De-risk and prove scalability to deliver product launch」（https://www.fabric8labs.com/・1回目）
+  - 「Fabric8Labs to Scale Production with New Funding」（https://www.fabric8labs.com/・1回目）
+  - 「THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY」（https://www.fabric8labs.com/・1回目）
+  - 「See how ECAM enables industries to streamline development, minimize production overhead, and rapidly scale high-performance solutions.」（https://www.fabric8labs.com/industries/・1回目）
+  - 「THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY」（https://www.fabric8labs.com/industries/・1回目）
+- 製造業の実績：
+  - 「Aerospace RF Antennas」（https://www.fabric8labs.com/・1回目）
+  - 「Electrochemical Additive Manufacturing (ECAM) is a room-temperature 3D metal printing technology that produces complex, dense metal parts without post-processing. This electrochemical approach allows for micron-scale feature resolution, complex internal features, high-purity materials, and rapid scalability to support mass manufacturing」（https://www.fabric8labs.com/・1回目）
+  - 「ECAM enables a 90% reduction in greenhouse gas emissions relative to alternative additive technologies and traditional manufacturing.」（https://www.fabric8labs.com/・1回目）
+  - 「Fabric8Labs to be Acquired by TDK Corporation, Accelerating Electrochemical Additive Manufacturing for Data Center and High-Growth Electronics Markets」（https://www.fabric8labs.com/・1回目）
+  - 「Breaking the rules to win the additive manufacturing game」（https://www.fabric8labs.com/・1回目）
+  - 「Fabric8Labs Secures $50M to Expand U.S. Advanced Manufacturing Capacity」（https://www.fabric8labs.com/・1回目）
+  - 「Aerospace RF Antennas」（https://www.fabric8labs.com/industries/・1回目）
+  - 「Aerospace RF Antennas」（https://www.fabric8labs.com/electronics-manufacturing/・1回目）
+  - 「Electronics Manufacturing」（https://www.fabric8labs.com/electronics-manufacturing/・1回目）
+  - 「Fabric8Labs’ Electrochemical Additive Manufacturing (ECAM) is redefining what’s possible in electronics manufacturing. By printing pure metals—such as copper—at micron resolution directly onto PCBs, ceramics, and silicon, ECAM merges electrical, thermal, and mechanical performance into a single manufacturing step.」（https://www.fabric8labs.com/electronics-manufacturing/・1回目）
+  - 「Legacy manufacturing chains depend on soldering, bonding, and connectorization to join discrete components. These steps add cost, weight, and failure points — and every additional interface increases signal loss, especially at high frequencies.」（https://www.fabric8labs.com/electronics-manufacturing/・1回目）
+  - 「Digital manufacturing enables engineers to iterate designs in days instead of months — no tooling, no masks, and no dependency on slow, high-minimum-order suppliers.」（https://www.fabric8labs.com/electronics-manufacturing/・1回目）
+- 日本の担い手：
+  - 「金属3DプリンティングのスタートアップFabric8Labsに出資いたしました | 丸の内イノベーションパートナーズ株式会社」（https://marunouchi-innovation.com/news/detail/20251114.html・3回目）
+  - 「With plans to dramatically scale its production capacity, three-dimensional electronic printing company Fabric8Labs agreed to be acquired by Japanese multinational technology company TDK Corporation.」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「日本は、家庭用3Dプリンターの量販競争では出遅れた」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「日本では、Nikonがドイツの金属3DプリンターメーカーSLM Solutionsを買収した」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「そして日本が狙うべき場所は、後者である」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「この記事では、世界のプラスチック・金属3Dプリンター業界の全体像、主要企業、売上規模、業界再編、日本企業の買収、Nikonの減損、そして「日本はまだ金型時代なのか」という問いまで含めて整理する」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「日本企業の3Dプリンター関連M&A」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「これは、日本企業が得意としてきた「高品質だが高価格」の製造モデルとはかなり違う」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「| Mimaki | 日本 | フルカラー3Dプリンター | 色再現を活かした模型・医療・教育向け |」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「| Keyence | 日本 | 高精細3Dプリンター | 試作・評価向け」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「| Roland DG | 日本 | セラミック粉末バインダージェッティング | 2025年発売のPB-600 / PB-400で美術・工芸・建築装飾向けのセラミック造形に展開 |」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+  - 「※Roland DGのPBシリーズはセラミック粉末を固める方式であり、厳密には樹脂系ではないが、日本のデジタル機器メーカーによる参入例としてここに掲載した」（https://note.com/kagawatomo/n/nf65a446ed216?hl=en・3回目）
+- 規模・親会社：
+  - 「Our patented microelectrode array printhead allows for the reliable production of high-quality parts, uniquely combining established technologies to manufacture at a mass scale.」（https://www.fabric8labs.com/・1回目）
+  - 「Fabric8Labs to be Acquired by TDK Corporation, Accelerating Electrochemical Additive Manufacturing for Data Center and High-Growth Electronics Markets」（https://www.fabric8labs.com/・1回目）
+  - 「Fabric8Labs provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to any characteristic protected by federal, state, or local laws.」（https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/・1回目）
+  - 「3D Printing Co. Fabric8Labs Acquired by TDK - San Diego Business Journal」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「3D Printing Co. Fabric8Labs Acquired by TDK」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「With plans to dramatically scale its production capacity, three-dimensional electronic printing company Fabric8Labs agreed to be acquired by Japanese multinational technology company TDK Corporation.」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「The acquisition, terms undisclosed, came together organically, according to co-founder and CEO Jeff Herman. TDK has been an investor in Fabric8Labs for several years and the two companies have collaborated on product development prior to determining that an acquisition to be mutually beneficial.」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「Once the acquisition is fully approved by regulators later this year, Fabric8Labs will continue to operate as a subsidiary of TDK for the foreseeable future, according to Winfield and Herman.」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「In addition to being able to draw on TDK’s manufacturing capacity and growing the company’s staff, the acquisition is expected to unlock new markets for Fabric8Labs around the world both for ECAM operations and the potential applications for the company’s products.」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「With expert support from TrueInsight and Siemens, Fabric8Labs quickly adopted the Altair One intuitive interface, enabling users to leverage HPC with minimal effort. The Altair One gateway’s built-in workload manager – part of the HPCWorks™ software HPC and cloud platform – simplifies queuing and eliminates the need for manual job tracking.」（https://resources.sw.siemens.com/en-US/case-study-fabric8labs/・3回目）
+  - 「Altair One, Simcenter and HPCWorks are part of the Siemens Xcelerator business platform of software, hardware and services.」（https://resources.sw.siemens.com/en-US/case-study-fabric8labs/・3回目）
+  - 「Fabric8Labs Revenue, Funding & Valuation」（https://prospeo.io/c/fabric8labs-revenue・3回目）
+- 連絡先：
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/fabric8labs-revenue・3回目）
+  - 「Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.」（https://pitchbook.com/profiles/company/171411-85・3回目）
+- 検索結果の抜粋：
+  - 「Fabric8Labs — Fabric8Labs to be Acquired by TDK Corporation, Accelerating Electrochemical Additive Manufacturing for Data Center and High-Growth Electronics Markets Read more」（https://www.fabric8labs.com/・3回目）
+  - 「TDK、Fabric8Labs, Inc.を買収しデータセンター関連事業を拡大 — Jun 10, 2026 · 今回の買収は、当社の価値創造チェーンによって実現したTDKのトランスフォーメーションの事例です。 TDK VenturesはFabric8Labsのシード期から同社に出資しており、TDKはバリューチェーン全体にわたるシナジー創出に向けた協業を通じて支援してまいりました。」（https://www.tdk.com/ja/news_center/press/20260610_01.html・3回目）
+  - 「金属3DプリンティングのスタートアップFabric8Labsに出資いたしました... — Nov 14, 2025 · 丸の内イノベーションパートナーズは当社が運営するMarunouchi Climate Tech Growth Fund L.P.（以下総称して「MIP」）を通じて 、 次世代金属3Dプリンティング技術を有する米国サンディエゴ発のFabric8Labs, Inc. （以下Fabric8Labs）へ出資いたしました。」（https://marunouchi-innovation.com/news/detail/20251114.html・3回目）
+  - 「27亿元！英特尔曾领投的铜3D打印企业Fabric8Labs被日本TDK收购 — Jun 11, 2026 · 2026年6月11日，据资源库了解，日本电子元件制造商TDK株式会社近日宣布，已与美国电化学增材制造企业Fabric8Labs达成收购协议，交易金额最高达4亿美元。 交易完成后，Fabric8Labs将成为TDK全资子公司。 Fabric8Labs成立于2015年，总部位于美国圣地亚哥，拥有约150名员工。」（https://www.sohu.com/a/1035495017_120723807・3回目）
+  - 「电化学沉积金属3D打印AI散热器，Fabric8Labs被日本TDK斥资4亿美元收购 — 2026年6月12日，南极熊获悉，日本电子巨头TDK宣布将以最高4亿美元（约合28亿人民币）的全现金方式收购美国散热组件初创公司Fabric8Labs。 后者总部位于美国圣地亚哥，拥有专利的电化学增材制造（ECAM）技术，专门为数据中心和半导体行业生产散热管理硬件。」（https://www.163.com/dy/article/KV79O71E051186GP.html・3回目）
+  - 「TDK、Fabric8Labs, Inc.を買収しデータセンター関連事業を拡大 — Jun 10, 2026 · TDK株式会社（社長：齋藤 昇）は、独自の三次元金属構造形成技術である「電気化学的アディティブ・マニュファクチャリング（以下、ECAM）」を有する業界のパイオニア、Fabric8Labs, Inc.（以下、Fabric8Labs）を最大約400百万 米ドルで買収することに関して、最終契約を締結したことを発表します。 この金額には、前払い金と複数年にわたるアーンアウトが含まれています。 Fabric8Labsは、規制当局の承認を含む一般的なクロージング条件を経て、TDKの完全子会社となる予定です。 今回の買収は現中期経営計画における重要な戦略投資となります。」（https://www.tdk.com/ja/news_center/press/20260610_01.html・3回目）
+  - 「Fabric8Labs to be Acquired by TDK Corporation, Accelerating ... — Jun 15, 2026 · Fabric8Labs enters agreement to join TDK’s global manufacturing network, expanding ECAM production scale for data center and advanced electronics customers.」（https://www.fabric8labs.com/fabric8labs-aqcuired-tdk-scaling-ecam/・3回目）
+  - 「3D Printing Co. Fabric8Labs Acquired by TDK - San Diego ... — Jun 24, 2026 · SAN DIEGO – With plans to dramatically scale its production capacity, three-dimensional electronic printing company Fabric8Labs agreed to be acquired by Japanese multinational technology company TDK Corporation.」（https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/・3回目）
+  - 「TDK、Fabric8Labsを最大4億ドル(約624億円)で買収 - AM Insight Asia — Jun 20, 2026 · TDKがFabric8Labsを最大4億ドルで買収。AIデータセンターの放熱問題に対し、ECAM金属3Dプリンティングがもたらす解決策と、買収の背景にある業界構造の変化を解説する。」（https://aminsightasia.com/ja/news-ja/tdk-acquires-fabric8labs-ecam-data-center-cooling-ja/・3回目）
+  - 「Fabric8Labs uses Altair One, HPCWorks and Simcenter to ... — Fabric8Labs is revolutionizing manufacturing with its proprietary electrochemical additive manufacturing (ECAM) technology. ECAM is a key enabler across multiple value chains, including electronics, communications systems and semiconductor manufacturing.」（https://resources.sw.siemens.com/en-US/case-study-fabric8labs/・3回目）
+  - 「Fabric8Labs B200 Case Study | PDF | Metals | 3 D Printing — Fabric8Labs B200 Case Study Fabric8Labs utilizes Electrochemical Additive Manufacturing (ECAM) for high-resolution, pure-copper 3D printing, enabling optimized thermal-hydraulic designs for advanced liquid cooling solutions.」（https://www.scribd.com/document/1070759580/Fabric8Labs-B200-Case-Study・3回目）
+  - 「Case Study: Fabric8Labs ECAM Liquid Cooling | DoubleU-Tech — How Double U connected Fabric8Labs, a US electrochemical additive manufacturing company, with Taiwan's AI server ODM ecosystem — leading to ECAM cold plates in mass production.」（https://www.doubleu-tech.com/case-fabric8labs・3回目）
+- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像2件／外部33頁・検索13回）
+- 料金：記載なし（3回確認済み：公式7頁／PDF・画像2件／外部33頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像2件／外部33頁・検索13回）
 
 ## Fabrikator
 - 公式URL：https://fabrikator.io（given）
@@ -39197,6 +41428,76 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 
+## Freeform
+- 公式URL：https://www.freeform.com/（search:ddgs:bing:Freeform）
+- 採用・広告の製品：
+  - 「Project Runway – Season 22」（https://www.freeform.com/・1回目）
+  - 「Freeform connects to audiences with bold original programming and immersive」（https://www.freeform.com/info・1回目）
+  - 「the force and momentum of its audience in its quest for progress with」（https://www.freeform.com/info・1回目）
+  - 「Gonna Be Okay". The network also programs tentpole events such as "31 Nights」（https://www.freeform.com/info・1回目）
+  - 「If you're experiencing a problem, please provide as much detailed」（https://www.freeform.com/info・1回目）
+  - 「problem, any error message(s) you've received, and what you've already」（https://www.freeform.com/info・1回目）
+  - 「3D Printing Industry — Freeform raises $67M to build AI-driven factory」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「iPhone14とiPhone14 Proの5G速度は最大約40％高速に！iPhone13シリーズと比較」（https://www.appps.jp/372007/・3回目）
+  - 「M2チップ搭載iPad ProはM1モデルよりもGPUは約60％高性能！比較動画が話題」（https://www.appps.jp/372007/・3回目）
+  - 「動作確認済みグラフィックボード：NVIDIA Quadro P620/NVIDIA Quadro P1000/NVIDIA Quadro P2000/NVIDIA Quadro P4000/NVIDIA Quadro P5000/NVIDIA Quadro P6000/NVIDIA Quadro RTX 4000/AMD Radeon Pro WX 7100/AMD Radeon Pro WX 5700/AMD Radeon Pro WX 5100/AMD Radeon Pro WX 3200」（https://www.datadesign.co.jp/freeform/lineup/geomagic-freeform/・3回目）
+  - 「このような昆虫の存在を観光客へPRするためのモックアップ製作を支援いたしました」（https://dfc-3d.com/freeform/・3回目）
+  - 「(.stl、.obj、.ply、.xml、.zpr、.iges、.stp、step)」（https://dfc-3d.com/freeform/・3回目）
+- 製造業の実績：
+  - 「3D Printing Industry — Freeform raises $67M to build AI-driven factory」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「Metal AM — Freeform aims to establish factories around the world」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「Freeform Technology: Manufacturing Case Studies」（https://aiformanufacturing.org/companies/freeform-technology・3回目）
+  - 「Case Study Summary: Freeform Technology Uses NX CAM to Deliver Highest Quality Components」（https://aiformanufacturing.org/companies/freeform-technology・3回目）
+  - 「Eight workflows in your plant where AI would pay back this quarter. We know which. 12 pages, in 72 hours.」（https://aiformanufacturing.org/companies/freeform-technology・3回目）
+  - 「Case Study Summary: Freeform Technology Uses NX CAM to…」（https://aiformanufacturing.org/case-studies/case-study-summary-freeform-technology-uses-nx-cam-to-deliver-highest-quality-components・3回目）
+  - 「Case Study Summary: Freeform Technology Uses NX CAM to Deliver Highest Quality Components」（https://aiformanufacturing.org/case-studies/case-study-summary-freeform-technology-uses-nx-cam-to-deliver-highest-quality-components・3回目）
+  - 「Freeform Technology implemented a Quality Control & Inspection project in Aerospace. blogs.sw.siemens.com reports no complete outcome metric.」（https://aiformanufacturing.org/case-studies/case-study-summary-freeform-technology-uses-nx-cam-to-deliver-highest-quality-components・3回目）
+  - 「Integrating CAD and CAM in a single associative platform eliminates geometry translation errors that accumulate across separate systems — a critical consideration in aerospace where tolerances leave no margin for file fidelity loss.」（https://aiformanufacturing.org/case-studies/case-study-summary-freeform-technology-uses-nx-cam-to-deliver-highest-quality-components・3回目）
+  - 「Composite tooling manufacturers expanding into regulated industries should standardize on a unified PLM environment early, before workflow fragmentation compounds across service lines.」（https://aiformanufacturing.org/case-studies/case-study-summary-freeform-technology-uses-nx-cam-to-deliver-highest-quality-components・3回目）
+  - 「Formula 1-derived quality standards can serve as a differentiator in aerospace bids, but only if the manufacturing process can reliably reproduce those tolerances at production scale.」（https://aiformanufacturing.org/case-studies/case-study-summary-freeform-technology-uses-nx-cam-to-deliver-highest-quality-components・3回目）
+  - 「Submit a case study →」（https://aiformanufacturing.org/case-studies/case-study-summary-freeform-technology-uses-nx-cam-to-deliver-highest-quality-components・3回目）
+- 日本の担い手：
+  - 「Freeformの事例は、日本の製造業に対していくつかの重要な示唆を与えています」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「日本の製造業でAI活用というと、外観検査や予知保全が中心でした」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「加工中にリアルタイムでパラメータを最適化する「インプロセスAI制御」は、日本の精密加工分野でも大きな可能性を秘めています」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「Freeformが装置を売らず、部品製造サービスとして提供するモデルは、日本の装置メーカーにとっても参考になります」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「NVIDIAのGPUを製造現場に直接配置してリアルタイムシミュレーションを行うFreeformの手法は、日本の工場でも応用可能です」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「日本の製造業においても、「AIが製造プロセスそのものを自律的に最適化する」という発想は、今後のスマートファクトリー構想を考える上で重要なヒントとなるでしょう」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「運営は株式会社 New Innovations」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「導入事例｜オーガニック3Dデザインモデラ Freeform」（https://www.datadesign.co.jp/freeform/casestudy/・3回目）
+  - 「iOS16.2、iPadOS16.2、macOS13.1ベータ1でFreeformアプリ導入！日本では「フリーボード」 | カミアプ | AppleのニュースやIT系の情報をお届け」（https://www.appps.jp/372007/・3回目）
+  - 「iOS16.2、iPadOS16.2、macOS13.1ベータ1でFreeformアプリ導入！日本では「フリーボード」」（https://www.appps.jp/372007/・3回目）
+  - 「Appleは、iOS16.2、iPadOS16.2、macOS13.1ベータ1でFreeformアプリを導入しましたが、日本では、iOS16、iPadOS16、macOS13のウェブサイトで「フリーボード」として紹介されています」（https://www.appps.jp/372007/・3回目）
+  - 「3次元触感デバイスモデリングソフト「FreeForm」 | デジタルファクトリー株式会社」（https://dfc-3d.com/freeform/・3回目）
+- 規模・親会社：
+  - 「list of television shows carried by」（https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Freeform・3回目）
+  - 「Merrie Melodies Starring Bugs Bunny and Friends」（https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Freeform・3回目）
+  - 「Married to a Stranger」（https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Freeform・3回目）
+  - 「I Want to Marry Ryan Banks」（https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Freeform・3回目）
+  - 「The Thing About Harry」（https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Freeform・3回目）
+  - 「Instead of just placing towers along fixed routes, you can freely drag zero-power-consumption (0W) barricade crossbows with the [M] key to extend the enemies' advance path however you like. On Standard difficulty and below, selling towers gives a 100% refund, allowing you to reconfigure your maze over and over with ease.」（https://note.com/sliven/n/n7958fe27c241?hl=en・3回目）
+- 検索結果の抜粋：
+  - 「元SpaceXエンジニアが挑む「AI×金属3Dプリンティング」— Freeformが6,... — 元SpaceXエンジニアが創業したFreeformは、AIとレーザー技術を融合させた自律型金属3Dプリンティング工場を構築。 NVIDIAとの提携で次世代プラットフォーム「Skyfall」の発表を控え、製造業の未来を変えようとしています。」（https://roboin-fa.com/2026/04/07/freeform-ai-metal-3d-printing/・3回目）
+  - 「導入事例｜オーガニック3Dデザインモデラ Freeform — Freeform導入事例。医療機器・製造業など様々な業界での活用方法と導入効果をご紹介します。」（https://www.datadesign.co.jp/freeform/casestudy/・3回目）
+  - 「Geomagic Freeform（ジオマジック・フリーフォーム）を導入しました。... — Jul 13, 2026 · 当社では、7月より新たに「Geomagic Freeform（ジオマジック・フリーフォーム）」を導入いたしました。 従来のCADでは表現が難しかった、キャラクター形状・動物・花・しわ・丸み・レリーフ調の凹凸など、有機的で立体感のあるデザインを、より短時間で高精度に作成できるようになりました ...」（https://www.workcam.co.jp/geomagic-freeform/・3回目）
+  - 「iOS16.2、iPadOS16.2、macOS13.1ベータ1でFreeformアプリ導入！日本で... — Oct 30, 2022 · Appleは、iOS16.2、iPadOS16.2、macOS13.1ベータ1でFreeformアプリを導入しましたが、日本では、iOS16、iPadOS16、macOS13のウェブサイトで「フリーボード」とし ...」（https://www.appps.jp/372007/・3回目）
+  - 「Geomagic Freeform 2026.1 リリースのお知らせ — Mar 4, 2026 · この度、Geomagic Freeform の最新バージョン「2026.1」が正式にリリースされました。 本リリースは、Hexagonブランドとして初のメジャーリリースとなり、今後の進化に向けた基盤強化と、新たな機能拡張を両立した重要なアップデートです。」（https://www.datadesign.co.jp/freeform/news/5555/・3回目）
+  - 「Geomagic Freeform｜製品詳細｜オーガニック3Dデザインモデラ Freefor... — Geomagic Freeformでは従来の視覚的な要素に加え、触覚を使うことでコンピューター上のデザインモデルを3次元的に認識することが可能です。 Freeformではサーフェス、ソリッドではなく粒子（ボクセル）による表現技術を利用します。」（https://www.datadesign.co.jp/freeform/lineup/geomagic-freeform/・3回目）
+  - 「3次元触感デバイスモデリングソフト「FreeForm」 | デジタルファクト... — 表現の自由と迅速なモデリングを極めるためFreeform専用の触覚デバイスを使用します。 デジタル世界に触覚を追加し、感触を得ながらの行うモデリングは、直観的な操作を可能となり、習得時間を低減し、設計を加速し、最高の 3D データを提供することができます。」（https://dfc-3d.com/freeform/・3回目）
+  - 「セットを購入する Geomagic Freeform | Artec3D — 素晴らしいチョイスです！Geomagic Freeformソフトウェアは、整形外科、CGI、製品設計と開発など多くのような、様々な分野における設計と製造のニーズに最適な優れたソリューションです。 汎用性の高いGeomagic Freeformは、Artecの最先端の3Dスキャナのすべてと簡単に統合されており、2年間の保証も ...」（https://www.artec3d.com/ja/3d-software/geomagic-freeform/buy-bundle・3回目）
+  - 「List of programs broadcast by Freeform - Wikipedia — This is a list of television shows carried by Freeform and its predecessors, CBN Satellite Network / CBN Cable Network, CBN Family Channel, The Family Channel, Fox Family and ABC Family.」（https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Freeform・3回目）
+  - 「Japanese Freeform RYM Box Set - YouTube — Betwixt & Between is often known throughout the Freeform world as the most talented Freeform artist from Japan, who died tragically after the release of his first album.」（https://www.youtube.com/playlist?list=PLeavkvKck5lAMMbSOvnxhjysq00RaBR1H・3回目）
+  - 「Freeform - TV Shows, Full Episodes & Movies — Watch Freeform original TV shows, movies and live TV.」（https://www.freeform.com/・3回目）
+  - 「Japanese Freeform - YouTube — ♫ Freeform Hardcore ♫ - LV.4 | Signal (Girl's Vocal MIX) Doujin United 1.4K views • 11 years ago 9:24」（https://www.youtube.com/playlist?list=PLFBZT3CIdFxLsamrfZsA4lm4YVW2ffvbU・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+
 ## Freemelt
 - 公式URL：https://freemelt.com（given）
 - 採用・広告の製品：
@@ -39583,6 +41884,68 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部33頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部33頁・検索12回）
+
+## FrugalHacks Private Limited
+- 公式URL：https://frugalhacks.in（given）
+- 採用・広告の製品：
+  - 「Frugal Product Development」（https://frugalhacks.in/・1回目）
+  - 「Frugalhacks delivers innovative, cost-effective automation solutions that optimize productivity and enhance performance, driving your business towards operational excellence.」（https://frugalhacks.in/・1回目）
+  - 「Execute The Designed Solutions With Precision And Efficiency.」（https://frugalhacks.in/・1回目）
+  - 「Continuously Refine And Improve The Implemented Systems.」（https://frugalhacks.in/・1回目）
+  - 「that enhance Go-To-Market strategies, improve efficiency, and achieve profitability.」（https://frugalhacks.in/・1回目）
+  - 「, and Innovative Products, adapting to sector-specific demands with precision and cost-effectiveness. Our technical expertise and commitment to quality provide unmatched value to our clients.」（https://frugalhacks.in/・1回目）
+  - 「Metals & materials processing」（https://frugalhacks.in/・1回目）
+  - 「Tailored approaches to meet specific client need​」（https://frugalhacks.in/・1回目）
+  - 「Committed to sustainable and ethical business practices​」（https://frugalhacks.in/・1回目）
+  - 「Our IIoT Automation Solutions in India enable businesses to improve operational efficiency」（https://frugalhacks.in/・1回目）
+  - 「Our experienced team can bring your designs to life, delivering high-quality components and assemblies built to your exact specifications. From prototyping to full-scale production, we ensure precision and reliability every step of the way. Explore our」（https://frugalhacks.in/・1回目）
+  - 「Product Development services」（https://frugalhacks.in/・1回目）
+- 製造業の実績：
+  - 「Robots and Frugal Manufacturing Services」（https://frugalhacks.in/・1回目）
+  - 「Industry 4.0 & IIoT Automation Solutions & Robotic Manufacturing in India」（https://frugalhacks.in/・1回目）
+  - 「Trusted by industry leaders, driven by excellence」（https://frugalhacks.in/・1回目）
+  - 「Industrial Automation」（https://frugalhacks.in/・1回目）
+  - 「Cutting-edge solutions for modern industrial challenges​」（https://frugalhacks.in/・1回目）
+  - 「Industrial automation solutions in India」（https://frugalhacks.in/・1回目）
+  - 「industrial automation」（https://frugalhacks.in/・1回目）
+  - 「Our mechanical engineering team designs innovative solutions that optimize form, fit, and function. From custom end-effectors to automated handling systems, we leverage the latest CAD tools and manufacturing techniques to bring your ideas to life. Check out our solutions for the」（https://frugalhacks.in/・1回目）
+  - 「robotic systems for industrial automation」（https://frugalhacks.in/・1回目）
+  - 「Bringing your automation solution to life requires meticulous planning, assembly, and testing. Our skilled technicians handle everything from fabrication to installation and ensure a successful deployment. Check out our」（https://frugalhacks.in/・1回目）
+  - 「Revolutionizing the Future of Industrial Automation with Frugalhacks」（https://frugalhacks.in/・1回目）
+  - 「smart factory automation」（https://frugalhacks.in/・1回目）
+- 再販・ホワイトラベル：
+  - 「36+ years of deep-rooted OEM experience」（https://frugalhacks.in/about-us/・1回目）
+  - 「Global Automotive OEMs and Tier-1 suppliers」（https://frugalhacks.in/about-us/・1回目）
+  - 「36+ years of OEM experience」（https://frugalhacks.in/about-us/advisory-board/・1回目）
+  - 「. His experience ensures FH solutions align with real OEM needs」（https://frugalhacks.in/about-us/advisory-board/・1回目）
+  - 「Bridging OEMs and the Supplier Ecosystem」（https://frugalhacks.in/about-us/advisory-board/・1回目）
+  - 「By bringing firsthand OEM leadership experience, Mr. Rao enables Frugalhacks to better support」（https://frugalhacks.in/about-us/advisory-board/・1回目）
+  - 「in meeting stringent OEM expectations. His insights help suppliers adopt」（https://frugalhacks.in/about-us/advisory-board/・1回目）
+  - 「From OEMs to Tier-1 suppliers, our」（https://frugalhacks.in/industries-transportation/・1回目）
+  - 「In-depth experience in Indian OEM and Tier-1 environments」（https://frugalhacks.in/industries-transportation/・1回目）
+- 規模・親会社：
+  - 「The management here truly values employees. The work environment is calm, transparent, and focused on innovation in manufacturing automation. Career development and employee welfare go hand in hand.」（https://frugalhacks.in/・1回目）
+  - 「Frugalhacks truly values its employees. Apart from technical excellence, the company provides growth opportunities, salary hikes, and benefits like health coverage and learning assistance programs.」（https://frugalhacks.in/・1回目）
+  - 「The management here truly values employees. The work environment is calm, transparent, and focused on innovation in manufacturing automation. Career development and employee welfare go hand in hand.」（https://frugalhacks.in/about-us/・1回目）
+  - 「Frugalhacks truly values its employees. Apart from technical excellence, the company provides growth opportunities, salary hikes, and benefits like health coverage and learning assistance programs.」（https://frugalhacks.in/about-us/・1回目）
+  - 「The management here truly values employees. The work environment is calm, transparent, and focused on innovation in manufacturing automation. Career development and employee welfare go hand in hand.」（https://frugalhacks.in/about-us/advisory-board/・1回目）
+  - 「Frugalhacks truly values its employees. Apart from technical excellence, the company provides growth opportunities, salary hikes, and benefits like health coverage and learning assistance programs.」（https://frugalhacks.in/about-us/advisory-board/・1回目）
+  - 「The management here truly values employees. The work environment is calm, transparent, and focused on innovation in manufacturing automation. Career development and employee welfare go hand in hand.」（https://frugalhacks.in/solution-industrial-automation-solutions/・1回目）
+  - 「Frugalhacks truly values its employees. Apart from technical excellence, the company provides growth opportunities, salary hikes, and benefits like health coverage and learning assistance programs.」（https://frugalhacks.in/solution-industrial-automation-solutions/・1回目）
+  - 「Efficiently insert threads and nuts into components with our robotic systems, offering precise, industrial-grade durability. This automation solution, part of our robotics integration services in India, streamlines your fastening processes, ensuring consistent quality and performance.」（https://frugalhacks.in/robotics-integration-services/・1回目）
+  - 「The management here truly values employees. The work environment is calm, transparent, and focused on innovation in manufacturing automation. Career development and employee welfare go hand in hand.」（https://frugalhacks.in/robotics-integration-services/・1回目）
+  - 「Frugalhacks truly values its employees. Apart from technical excellence, the company provides growth opportunities, salary hikes, and benefits like health coverage and learning assistance programs.」（https://frugalhacks.in/robotics-integration-services/・1回目）
+  - 「The management here truly values employees. The work environment is calm, transparent, and focused on innovation in manufacturing automation. Career development and employee welfare go hand in hand.」（https://frugalhacks.in/industries/・1回目）
+- 連絡先：
+  - 「, email us at」（https://frugalhacks.in/・1回目）
+  - 「, email us at」（https://frugalhacks.in・1回目）
+- 創業年度：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部20頁・検索12回）
 
 ## Fullbay
 - 公式URL：https://www.fullbay.com（given）
@@ -45906,6 +48269,96 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）
 
+## Guesty
+- 公式URL：https://www.guesty.com（given）
+- 創業年度：Year Founded：2022（https://www.guesty.com/case-studies/200-listings-two-years-one-inbox-how-jar-hostie-grew-up-fast-in-madrid/・1回目）
+- 創業年度：Year Founded：2018（https://www.guesty.com/case-studies/vare-properties-building-infrastructure-for-200-luxury-homes-with-guesty/・1回目）
+- 創業年度：Year Founded：2014（https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/・1回目）
+- 株主：$409.6M（https://getlatka.com/companies/guesty・3回目）
+- 採用・広告の製品：
+  - 「Manage one property or hundreds on an AI PMS built to automate tasks, sync listings across 70+ channels and maximize revenue.」（https://www.guesty.com/・1回目）
+  - 「Manage your vacation rental properties from one」（https://www.guesty.com/・1回目）
+  - 「Sync your properties in real-time on Airbnb, Booking.com, Vrbo, and 60+ channels, instantly optimizing for top rankings and AI search results」（https://www.guesty.com/・1回目）
+  - 「Drive revenue through dynamic pricing, AI-powered analytics, and elevated guest experiences that set you apart from the competition.」（https://www.guesty.com/・1回目）
+  - 「Agentic AI for professional property managers」（https://www.guesty.com/・1回目）
+  - 「Guesty’s AI agents multiply your team, helping vacation rental companies evolve from just a few properties into regional leaders that manage hundreds of listings and drive millions in revenue.」（https://www.guesty.com/・1回目）
+  - 「Custom intelligence for enterprise operators」（https://www.guesty.com/・1回目）
+  - 「Property management enterprises rely on Guesty's customized solutions to manage thousands of listings, optimize revenue, and deliver exceptional guest experiences globally. Use our team of AI agents, or build your own with our open API.」（https://www.guesty.com/・1回目）
+  - 「Discover Guesty Enterprise™」（https://www.guesty.com/・1回目）
+  - 「dynamic pricing strategies」（https://www.guesty.com/・1回目）
+  - 「Sync availability and pricing in real-time」（https://www.guesty.com/・1回目）
+  - 「practical automation tools」（https://www.guesty.com/・1回目）
+- 製造業の実績：
+  - 「Built by hosts, trusted by industry」（https://www.guesty.com/・1回目）
+  - 「Custom intelligence for enterprise operators」（https://www.guesty.com/・1回目）
+  - 「Hear from short-term rental operators who」（https://www.guesty.com/・1回目）
+  - 「Yes. Guesty's dynamic pricing tools, seasonal rate management, and performance analytics help outdoor operators maximize revenue during peak seasons while optimizing occupancy throughout the year, regardless of seasonal variations.」（https://www.guesty.com/solutions/outdoor-stays-property-management-software/・1回目）
+  - 「Trusted by vacation rentals worldwide」（https://www.guesty.com/solutions/urban-rentals/・1回目）
+  - 「Yes. Guesty supports businesses managing urban rentals alongside vacation properties, allowing operators to manage different accommodation types and operational workflows within one unified platform.」（https://www.guesty.com/solutions/urban-rentals/・1回目）
+  - 「Recommend Guesty to other STR operators. We'll provide you with the materials to help you succeed.」（https://www.guesty.com/affiliate-program/・1回目）
+  - 「The admin adds up faster than you'd expect, especially once you're across multiple channels. Most operators find the time saved and double-bookings avoided more than cover the cost.」（https://www.guesty.com/solutions/holiday-lets/・1回目）
+  - 「Airbnb, Booking.com, Vrbo, and 60+ others, with rates, availability, and restrictions syncing automatically across all of them. For UK operators, Guesty also works with Fabulous Holiday Cottages, one of the UK's leading holiday brands. No manual calendar updates, no double-booking risk.」（https://www.guesty.com/solutions/holiday-lets/・1回目）
+  - 「Madrid doesn’t wait for anyone. Millions of leisure and business travelers arrive every year, and local operators compete hard for each of them. Launch a property management company here, and you have two options: grow fast, or get outpaced.」（https://www.guesty.com/case-studies/200-listings-two-years-one-inbox-how-jar-hostie-grew-up-fast-in-madrid/・1回目）
+  - 「“Guesty is designed for professional operators, not casual hosting. Our account manager listens, we see meaningful product development landing, and the roadmap aligns with what professional managers actually need — not gimmicks. That’s why we’re confident Guesty can support our next stage of growth.”」（https://www.guesty.com/case-studies/how-the-heim-keeps-luxury-consistent-across-60-units-with-guesty/・1回目）
+  - 「Used by the social networking service, TikTok, for tracking the use of embedded services.」（https://www.guesty.com/start/・1回目）
+- 再販・ホワイトラベル：
+  - 「Websites that drive profits. Build a customized website that enables seamless direct reservations and lets your brand shine.」（https://www.guesty.com/pricing/・1回目）
+  - 「White label solutions」（https://www.guesty.com/packages/guesty-enterprise/・1回目）
+  - 「The program is open to individuals and businesses that work with, advise, or influence property managers, including content creators, consultants, agencies, property managers, and Guesty users.」（https://www.guesty.com/affiliate-program/・1回目）
+  - 「SuperHost rebrands as Guesty, relocates its HQ to Tel Aviv, and raises $1.6M in seed funding」（https://www.guesty.com/about-us/・1回目）
+  - 「SaaS resellers and tech distributors looking to expand their portfolios」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「Consultants and agencies helping property managers grow with PMS」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「Option1: Reseller partnership」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「Option2: Reseller + onboarding partnership」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「All the Reseller Partnership features」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「Apply to become a reseller」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「What’s the difference between Guesty’s Affiliate Program and Reseller Program?」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「You can fill this form or send us an email at resellers@guesty.com. We will be in touch.」（https://www.guesty.com/resellerprogram/・1回目）
+- 日本の担い手：
+  - 「これにより、オンライン旅行代理店との連携や他のツールの統合が容易になり、運営者は一つのプラットフォーム上で全ての業務を管理することができます」（https://earthkey.blog/global/%E5%AE%BF%E6%B3%8A%E6%96%BD%E8%A8%AD%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2guesty/・3回目）
+  - 「– バケーションレンタル代理店向けのチャネルマネージャー&PMS​」（https://note.com/beds24japan/n/n0c879bd7dd30・3回目）
+  - 「デモ動画や導入事例紹介、ウェビナー（製品機能説明や業界ガイド）を配信」（https://note.com/beds24japan/n/n0c879bd7dd30・3回目）
+  - 「主にホテル業界向けのプロモーション動画や導入事例インタビューが中心」（https://note.com/beds24japan/n/n0c879bd7dd30・3回目）
+- 規模・親会社：
+  - 「Manage one property or hundreds on an AI PMS built to automate tasks, sync listings across 70+ channels and maximize revenue.」（https://www.guesty.com/・1回目）
+  - 「AI revenue management」（https://www.guesty.com/・1回目）
+  - 「Drive revenue through dynamic pricing, AI-powered analytics, and elevated guest experiences that set you apart from the competition.」（https://www.guesty.com/・1回目）
+  - 「Guesty’s AI agents multiply your team, helping vacation rental companies evolve from just a few properties into regional leaders that manage hundreds of listings and drive millions in revenue.」（https://www.guesty.com/・1回目）
+  - 「Property management enterprises rely on Guesty's customized solutions to manage thousands of listings, optimize revenue, and deliver exceptional guest experiences globally. Use our team of AI agents, or build your own with our open API.」（https://www.guesty.com/・1回目）
+  - 「revenue, and gain financial」（https://www.guesty.com/・1回目）
+  - 「Explore Revenue Management」（https://www.guesty.com/・1回目）
+  - 「From dynamic pricing to guest communication, Guesty AI acts across every part of your vacation rental workflow to drive better results.」（https://www.guesty.com/・1回目）
+  - 「Get instant, plain-language answers about your revenue, occupancy, and portfolio performance, straight from your live Guesty data.」（https://www.guesty.com/・1回目）
+  - 「Make smarter pricing decisions with machine learning algorithms that monitor your market in real-time and automatically adjust your rates for maximum revenue.」（https://www.guesty.com/・1回目）
+  - 「revenue growth in 2 years」（https://www.guesty.com/・1回目）
+  - 「Guesty users see +33% revenue per available listing and +22% occupancy in their first year」（https://www.guesty.com/・1回目）
+- 連絡先：
+  - 「Guesty provides 24/7 live chat, email, and phone support. You'll also have access to our extensive help center with articles, video tutorials, and guides. Our support team is knowledgeable about the platform and the short-term rental industry, so we can help you troubleshoot technical issues and answer operational questions to keep your business running smoothly.」（https://www.guesty.com/・1回目）
+  - 「Email & Lifecycle Operations Manager (Hubspot)」（https://www.guesty.com/careers/・1回目）
+  - 「You can fill this form or send us an email at resellers@guesty.com. We will be in touch.」（https://www.guesty.com/resellerprogram/・1回目）
+  - 「Automated workflows trigger cleanings and inspections from check-in and checkout events. When a guest changes dates, field vendors get the update in real time. No phone calls, no chasing emails, no manual rescheduling.」（https://www.guesty.com/case-studies/vare-properties-building-infrastructure-for-200-luxury-homes-with-guesty/・1回目）
+  - 「Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.」（https://www.guesty.com/start/・1回目）
+  - 「Please state your consent ID and date when you contact us regarding your consent.」（https://www.guesty.com/start/・1回目）
+  - 「Push notifications, email alerts, and other notifications can keep users informed about new reservations, cancellations, payments, tasks, and operational changes.」（https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty・3回目）
+  - 「Email, SMS, WhatsApp, and other communication services can be integrated for automated and transactional messaging.」（https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty・3回目）
+- 検索結果の抜粋：
+  - 「Guestyとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — Guestyを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。 類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！」（https://www.capterra.jp/software/159377/guesty・3回目）
+  - 「Guesty：この人気の民泊アプリについて知っておくべきことすべてGuest...民泊 PMS（プロパティ管理システム）比較ガイド 2026年版｜Smoobu・Lo...Guesty: 短期賃貸物件管理を効率化するプラットフォーム宿泊施設マネジメントソフトウェアGuesty | earthkeylabGuesty: Airbnb & Vacation Rental Software, Built on AI — Guesty の最も重要な機能の 1 つは、予約管理です。 Guesty をさまざまな予約チャネル (またはチャネル マネージャー) に接続すると、システムはすべての予約を 1 つの中央マルチ カレンダーにまとめます。このカレンダーを使用すると、すべての予約を日付、リスト、予約チャネル、ステータス別に整理して 1 か所で確認できます。予約を移動および変更したり、予約を手動で作成して」（https://hoteltechreport.com/ja/news/guesty・3回目）
+  - 「Guesty: 短期賃貸物件管理を効率化するプラットフォーム — AIを活用したメッセージ機能から、多様なチャネル管理、自動化ツールまで、業務のあらゆる側面を合理化し、ゲスト体験を向上させます。 Guestyによって、時間と労力を節約し、ビジネスの成長に集中できます。」（https://huntscreens.com/ja/products/guesty・3回目）
+  - 「宿泊施設マネジメントソフトウェアGuesty | earthkeylab — Feb 4, 2025 · サービス名 Guesty サービス概要 Guestyは、宿泊施設管理を効率化するための包括的なプロパティマネジメントソフトウェアを提供している企業で小規模な宿泊施設から大規模な運営まで、様々な規模のビジネスに対応できるように設計されています。」（https://earthkey.blog/global/宿泊施設マネジメントソフトウェアguesty/・3回目）
+  - 「Guesty: Airbnb & Vacation Rental Software, Built on AI — Guesty is an all-in-one AI powered vacation rental software designed for short-term rental hosts and property managers growing their portfolio, from a single listing to hundreds across multiple markets.」（https://www.guesty.com/・3回目）
+  - 「Guesty - Loading.... — We would like to show you a description here but the site won’t allow us.」（https://app.guesty.com/marketplace/・3回目）
+  - 「Guesty - Wikipedia — Guesty is a property management software. It is used by property managers to manage short-term rentals listed on multiple platforms such as Airbnb, Vrbo, and Booking.com.」（https://en.wikipedia.org/wiki/Guesty・3回目）
+  - 「Login | Guesty — Guesty is the AI-powered vacation rental software for short-term rental operators, from solo hosts to large portfolios.」（https://app.guesty.com/main/・3回目）
+  - 「How this Japanese property management company ... - Guesty — Since Breakfast LLC started to use Guesty in 2016, its revenue has increased close to 50% and its efficiencies have improved significantly which has allowed them to retain their tenured staff throughout the pandemic.」（https://www.guesty.com/case-studies/breakfast-llc/・3回目）
+  - 「Guesty: Airbnb & Vacation Rental Software, Built on AI — Guesty is the AI-powered vacation rental software for short-term rental operators, from solo hosts to large portfolios.」（https://www.guesty.com/・3回目）
+  - 「Guesty：この人気の民泊アプリについて知っておくべきことすべてGuest... — Feb 16, 2023 · Guesty は、バケーション レンタルの所有者、管理者、およびオペレーターに、ビジネスを管理するために必要なすべてのツールを提供することを目指しています。 予約管理機能に加えて、Guesty には支払い、レポート、チャネル管理などのサポートも含まれています。 Guesty の最も重要な機能の 1 つは、予約管理です。 Guesty をさまざまな予約チャネル (またはチャネル マネージャー) に接続すると、システムはすべての予約を 1 つの中央マルチ カレンダーにまとめます。 このカレンダーを使用すると、すべての予約を日付、リスト、予約チャネル、ステータス別に整理して 1 か所で確認できます。 予約を移動および変更したり、予約を手動で作成してブロックを追加したりできます。」（https://hoteltechreport.com/ja/news/guesty・3回目）
+  - 「Buy a White Label Guesty Like App: Build A Platform Like Guesty — Sep 29, 2026 · Build a Guesty-like app with powerful property management features, automation, booking tools, and scalable solutions for your vacation rental business.」（https://hyperlocalcloud.com/development/real-estate/build-a-platform-like-guesty・3回目）
+- 従業員数：記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）
+- 料金：記載なし（3回確認済み：公式17頁／PDF・画像4件／外部30頁・検索12回）
+
 ## Guidewheel
 - 公式URL：https://www.guidewheel.com（given）
 - 株主：$8M（https://getlatka.com/companies/guidewheel・3回目）
@@ -47677,6 +50130,38 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）
 
+## Healthtech1
+- 公式URL：https://www.healthtech1.uk/（given）
+- 採用・広告の製品：
+  - 「Bookable Search helps your practice be found for the first time, helping you grow in line with your clinical capacity.」（https://www.healthtech1.uk/bookable・1回目）
+  - 「🔓 One door to access all of primary care」（https://www.healthtech1.uk/bookable・1回目）
+  - 「Care Navigation is built-in, patients recommended and educated about the right care, resources are protected. It’s better for patients and better for practices.」（https://www.healthtech1.uk/bookable・1回目）
+  - 「With crystal clear consent, quarterly limits, and a prompt to stay registered to protect continuity, you can trust Bookable Search to protect your patients.」（https://www.healthtech1.uk/bookable・1回目）
+  - 「🦺 Guardrails to protect continuity.」（https://www.healthtech1.uk/bookable・1回目）
+  - 「👍 Give patients preference」（https://www.healthtech1.uk/bookable・1回目）
+  - 「24.1% of patients were unregistered and 59.5% were new to the area, where previous GP was over 2 miles away」（https://www.healthtech1.uk/bookable・1回目）
+  - 「⭐ Better for practices,」（https://www.healthtech1.uk/bookable・1回目）
+  - 「⭐ Better for practices, better for patients.」（https://www.healthtech1.uk/bookable・1回目）
+  - 「Streatham High Practice and Regional Medical Director, Operose Health」（https://www.healthtech1.uk/bookable・1回目）
+  - 「New patient at Carpenters Medical Practice」（https://www.healthtech1.uk/bookable・1回目）
+  - 「Practice Manager, Begg Practice」（https://www.healthtech1.uk/bookable・1回目）
+- 規模・親会社：
+  - 「Central and West Warrington PCN」（https://www.healthtech1.uk/stories・1回目）
+- 連絡先：
+  - 「Whenever we design a new feature or write an email, our principles guide us.」（https://www.healthtech1.uk/about・1回目）
+- 検索結果の抜粋：
+  - 「Healthtech 1 - LinkedIn 日本 — ウェブサイト https://www.healthtech1.uk/ Healthtech 1の外部リンク 業種 ソフトウェア開発 会社規模 社員 11 - 50名 本社 London、England 種類 非上場企業 創立 2021 専門分野 Patient Triage、Digital Transformation、Digital Marketing、Web...」（https://jp.linkedin.com/company/healthtech-1・3回目）
+  - 「healthTECH JAPAN Yokohama 2026 - TradeFairDates24 Top HealthTech Companies in Japan · November 2026 | F6ShealthTECH JAPAN 2026 | メディカルエキスポナビhealthTECH JAPAN 2026 October Yokohama - cantonfair.netBioJapan / 再生医療JAPAN / healthTECH JAPANTop Healthtech Startups in Japan · StartupBlinkHealthtech 1 | LinkedIn — It serves as an interface between industry, science, and government, creating new value not o」（https://www.tradefairdates.com/healthTECH-JAPAN-M3877/Yokohama.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 株主：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 料金：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索12回）
+
 ## Heartaerospace
 - 公式URL：https://www.heartaerospace.com（given）
 - 採用・広告の製品：
@@ -47946,6 +50431,58 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+
+## Heinrich Georg GmbH Maschinenfabrik
+- 公式URL：https://www.georg.com/（given）
+- 採用・広告の製品：
+  - 「[#IABV2_BODY_PREFERENCE_INTRO#]」（https://www.georg.com/・1回目）
+  - 「GEORG ist der Spezialist für anspruchsvolle Lösungen in der Coilverarbeitung und im Walzenschleifen. Mit über 75 Jahren Markterfahrung sowie weltweit über 500 hoch kompetenten und engagierten Mitarbeitenden im Rücken bringen wir Sie als unseren Kunden nicht nur technologisch an die Spitze, sondern unterstützen auch maßgeblich Ihren wirtschaftlichen Erfolg.」（https://www.georg.com/・1回目）
+  - 「Wie wir das machen? Ganz einfach: Wir hören Ihnen erst einmal genau zu. Wir möchten Sie verstehen – Ihr Unternehmen, Ihre Produkte, Ihre Prozesse, Ihre Kunden, Ihr Wettbewerbsumfeld.」（https://www.georg.com/・1回目）
+  - 「Kunden & Aufträge, Produkte & Innovationen」（https://www.georg.com/・1回目）
+  - 「Wir sind gespannt, was die Jungs mitbringen – neues Wissen, frische Ideen und jede Menge Inspiration für unsere Prozesse!」（https://www.georg.com/・1回目）
+  - 「Als Weltmarktführer für Transformatorenschneidanlagen stellen wir auf der diesjährigen CWIEME-Messe in Berlin unsere neuesten Innovationen für die autonome Trafokernproduktion vor.」（https://www.georg.com/・1回目）
+  - 「Ihr Browser unterstützt das Video-Tag leider nicht.」（https://www.georg.com/・1回目）
+  - 「Um auch weiterhin den hohen Qualitätsansprüchen an unsere Maschinen und Anlagen zu gewährleisten, investieren wir kontinuierlich nicht nur in unser Personal, sondern auch in unsere Infrastruktur.」（https://www.georg.com/・1回目）
+  - 「Produkte & Innovationen, Kunden & Aufträge」（https://www.georg.com/・1回目）
+  - 「Mark Georg, Geschäftsführer und Sprecher der Geschäftsleitung」（https://www.georg.com/・1回目）
+  - 「Prozessoptimierer und Maschinenbauer」（https://www.georg.com/・1回目）
+  - 「Ihre Vorteile: Sie erhalten entscheidende Wettbewerbsvorteile, einen verlässlichen Partner und eine hohe Prozesssicherheit.」（https://www.georg.com/・1回目）
+- 製造業の実績：
+  - 「grind SG2 für Volkswagen Gigafactory in Salzgitter.」（https://www.georg.com/・1回目）
+  - 「GEORG Machine Building - Smart Factory Services with Industrial Edge」（https://references.siemens.com/en/reference/heinrich-georg-gmbh-maschinenfabrik?id=RMW00524・3回目）
+  - 「Industrial Edge as software operations infrastructure and connectivty tool for GEORG Smart Factory services」（https://references.siemens.com/en/reference/heinrich-georg-gmbh-maschinenfabrik?id=RMW00524・3回目）
+  - 「Siemens Industrial Edge」（https://references.siemens.com/en/reference/heinrich-georg-gmbh-maschinenfabrik?id=RMW00524・3回目）
+  - 「Industrial Edge Management Cloud (IEM C)」（https://references.siemens.com/en/reference/heinrich-georg-gmbh-maschinenfabrik?id=RMW00524・3回目）
+  - 「Central management means that software and configurations can be rolled out across machines, production lines and manufacturing facilities with just a few clicks」（https://references.siemens.com/en/reference/heinrich-georg-gmbh-maschinenfabrik?id=RMW00524・3回目）
+  - 「High precision for demanding manufactureres with Industrial Edge」（https://references.siemens.com/en/reference/heinrich-georg-gmbh-maschinenfabrik?id=RMW00524・3回目）
+  - 「Smart Use of Renewable Energy with Industrial Edge」（https://references.siemens.com/en/reference/heinrich-georg-gmbh-maschinenfabrik?id=RMW00524・3回目）
+- 規模・親会社：
+  - 「Use Up/Down Arrow keys to increase or decrease volume.」（https://www.georg.com/・1回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik, Kreuztal: Balance sheet, revenue, shareholders | Implisense」（https://app.implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal--DEO9T0D49T47・3回目）
+  - 「Balance sheet and revenue: Heinrich Georg GmbH Maschinenfabrik」（https://app.implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal--DEO9T0D49T47・3回目）
+  - 「Revenue, result, equity and the multi-year history are in the full profile.」（https://app.implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal--DEO9T0D49T47・3回目）
+  - 「Revenue, result and equity across every available year」（https://app.implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal--DEO9T0D49T47・3回目）
+- 連絡先：
+  - 「In this company's full profile: email address, phone number, multi-year financial figures, VAT ID, and 6 more. A free account opens 20 full profiles to start with and 5 every month.」（https://app.implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal--DEO9T0D49T47・3回目）
+  - 「AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.」（https://app.implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal--DEO9T0D49T47・3回目）
+  - 「The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.」（https://app.implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal--DEO9T0D49T47・3回目）
+- 検索結果の抜粋：
+  - 「Heinrich Georg GmbH Maschinenfabrik - Company Profile and ...Heinrich Georg GmbH MaschinenfabrikHeinrich Georg GmbH Maschinenfabrik Company Profile ...Heinrich Georg GmbH - 领英 — Company profile page for Heinrich Georg GmbH Maschinenfabrik including stock price, company news, executives, board members, and contact information German machine building specialist Heinrich Georg GmbH - developing top-e」（https://www.bloomberg.com/profile/company/6367483Z:GR・3回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik — German machine building specialist Heinrich Georg GmbH - developing top-end machinery for coil processing, roll grinding and more - has been blazing a trail in its field for generations. A family owned and operated business, it combines traditional machine building with the latest in digitalization to create truly advanced solutions.」（https://references.siemens.com/en/reference?id=RMW00524・3回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik Company Profile ... — Find company research, competitor information, contact details & financial data for Heinrich Georg GmbH Maschinenfabrik of Kreuztal, Nordrhein-Westfalen. Get the latest business insights from Dun & Bradstreet.」（https://www.dnb.com/business-directory/company-profiles.heinrich_georg_gmbh_maschinenfabrik.36522a467bd51c2a5ed050f7a9158b03.html・3回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik - Company Profile and ...Maschinen für Fleischwarenindustrie | Heinrich GmbHHeinrich Georg GmbH Maschinenfabrik | Kreuztal - Facebook — Company profile page for Heinrich Georg GmbH Maschinenfabrik including stock price, company news, executives, board members, and contact information Sie suchen eine Lösung für die Produktion von Fleisch- und Wurstwaren? Die Masc」（https://www.bloomberg.com/profile/company/6367483Z:GR・3回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik | Kreuztal - Facebook — Nov 10, 2026 · Heinrich Georg GmbH Maschinenfabrik, Kreuztal. 1,416 followers · 78 talking about this · 189 were here. Willkommen auf der offiziellen Facebook-Seite der Heinrich Georg Maschinenfabrik. Impressum:...」（https://www.facebook.com/heinrichgeorg/・3回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik - Company Profile and ...Heinrich Georg GmbH Maschinenfabrik Company Profile ...Heinrich Georg Maschinenfabrik – WikipediaHeinrich Georg GmbH Maschinenfabrik — Company profile page for Heinrich Georg GmbH Maschinenfabrik including stock price, company news, executives, board members, and contact information Find company research, competitor information, contact 」（https://www.bloomberg.com/profile/company/6367483Z:GR・3回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements. The last published balance sheet total of the Heinrich Georg GmbH Maschinenfabrik is 2023 at 100 M €. The difference compared to the previous year is +40.1%. See all 6 entries」（https://implisense.com/en/companies/heinrich-georg-gmbh-maschinenfabrik-kreuztal-DEO9T0D49T47・3回目）
+  - 「Heinrich Georg GmbH Maschinenfabrik, Kreuztal | FirmenData — Nov 10, 2026 · Zusammenfassung Die Heinrich Georg GmbH Maschinenfabrik ist ein mittelständisches Maschinenbauunternehmen, das Bandanlagen für die Metallindustrie, Produktionsanlagen für die Transformatorenindustrie sowie Walzenschleifmaschinen herstellt und vertreibt. Heinrich Georg GmbH Maschinenfabrik ist ein Familienunternehmen.」（https://firmendata.com/de/unternehmen/siegen/HRB2004/heinrich-georg-gmbh-maschinenfabrik・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 
@@ -48561,6 +51098,103 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索12回）
 - 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索12回）
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索12回）
+
+## Henry
+- 公式URL：https://www.henry.ai（given）
+- 採用・広告の製品：
+  - 「Henry builds a custom underwriting model using your firm's pricing and operating assumptions. Set your own price or use the seller's ask. Change any assumption live, then pull it into Excel and work it how you always do. Every change syncs back to Henry so your deal writeup, pitch deck, and data room stay current with your latest numbers.」（https://www.henry.ai/・1回目）
+  - 「For every deal, Henry pulls deep market data: submarket fundamentals, buyer demand patterns, sponsor deal history, and cap rate context. Then surfaces what's actually worth pitching. Permits filed nearby. Sponsor pricing tendencies. Capital chasing the deal. Every figure cites its source.」（https://www.henry.ai/・1回目）
+  - 「Turn the deal into a pitch deck in one click. Institutional quality, on your firm's brand, fully editable. Every section pre-done for you: deal narrative, tables, maps, market overviews, sponsor profile. Back in hours, not the days marketing needs.」（https://www.henry.ai/・1回目）
+  - 「For every deal, Henry pulls the submarket fundamentals, buyer demand patterns, sponsor deal history, and cap rate context. Then surfaces what's actually worth pitching. Permits filed nearby. Sponsor pricing tendencies. Comp tightness. Every figure cites its source.」（https://www.henry.ai/・1回目）
+  - 「Describe the deal. Drop in a rent roll. Henry completes the underwriting, picks the comps, writes the market read, profiles the sponsor, and drafts an institutional pitch deck. All from one prompt.」（https://www.henry.ai/・1回目）
+  - 「"Henry.ai makes high-quality marketing materials and contract management an afterthought. It allows our agents to pay 100% of their attention to the clients."」（https://www.henry.ai/・1回目）
+  - 「"Henry has fundamentally changed how we operate. Our team is better prepared, faster to market, and able to focus more on closing deals than building decks."」（https://www.henry.ai/・1回目）
+  - 「"We see Henry.ai as a competitive advantage because we can respond to our clients with high-quality, professionally branded materials in a fraction of the time."」（https://www.henry.ai/・1回目）
+  - 「President of Montgomery IG」（https://www.henry.ai/・1回目）
+  - 「Your firm's property and transaction data lives everywhere and nowhere. In analyst spreadsheets. In CRMs no one updates. In the heads of people who eventually leave.」（https://www.henry.ai/・1回目）
+  - 「Every property your firm has touched, captured once and kept current. Your comp library grows with every deal.」（https://www.henry.ai/・1回目）
+  - 「Built with enterprise-grade security so you never have to think twice about privacy, ownership, or control. SOC 2 Type II certified. Encrypted at rest and in transit.」（https://www.henry.ai/・1回目）
+- 製造業の実績：
+  - 「Henry is already being used by your competitors. The ones doing big volume with lean teams. The ones who close fast because everything they send looks ready to win. Most of them heard about us through a DM. That’s how you know it works.」（https://www.henry.ai/case-studies・1回目）
+  - 「6 Summit is a real estate investment platform focused on urban infill and industrial opportunities. As a value-add and opportunistic investor, the firm is constantly balancing deal sourcing, investor relations, underwriting, and portfolio management.」（https://www.henry.ai/case-studies・1回目）
+  - 「Case Study: How Colliers Accelerates Deal Velocity」（https://www.henry.ai/case-studies・1回目）
+  - 「Case Study: Montgomery IG drives more deals with Henry.ai」（https://www.henry.ai/case-studies・1回目）
+  - 「Case Study: Graystone Capital Advisors Scales their High-Touch Services」（https://www.henry.ai/case-studies・1回目）
+  - 「Case Study: Nara Advisors turns hours of work into minutes」（https://www.henry.ai/case-studies・1回目）
+  - 「Henry – Case Study: How Colliers Accelerates Deal Velocity」（https://www.henry.ai/case-studies/case-study-how-colliers-accelerates-deal-velocity・1回目）
+  - 「Case Study: How Colliers Accelerates Deal Velocity」（https://www.henry.ai/case-studies/case-study-how-colliers-accelerates-deal-velocity・1回目）
+  - 「Henry – Case Study: Montgomery IG drives more deals with Henry.ai」（https://www.henry.ai/case-studies/case-study-montgomery-ig-drives-more-deals-with-henry-ai・1回目）
+  - 「Case Study: Montgomery IG drives more deals with Henry.ai」（https://www.henry.ai/case-studies/case-study-montgomery-ig-drives-more-deals-with-henry-ai・1回目）
+  - 「Henry – Case Study: Graystone Capital Advisors Scales their High-Touch Services」（https://www.henry.ai/case-studies/case-study-graystone-capital-advisors-scales-their-high-touch-services・1回目）
+  - 「Case Study: Graystone Capital Advisors Scales their High-Touch Services」（https://www.henry.ai/case-studies/case-study-graystone-capital-advisors-scales-their-high-touch-services・1回目）
+- 再販・ホワイトラベル：
+  - 「Institutional pitch decks on your brand, in minutes.」（https://www.henry.ai/・1回目）
+  - 「Henry Decks is available as a standalone deck product. Institutional pitch decks on your brand, in minutes. Without the rest of the back office.」（https://www.henry.ai/・1回目）
+  - 「From a sentence and a rent roll, Henry runs the underwriting, ranks comps and transactions from your firm's own data, writes the analysis, and builds the pitch deck. Institutional quality, on your brand, every time.」（https://www.henry.ai/・1回目）
+  - 「Yes. Henry Decks is the standalone deck product. Same institutional quality on your brand, in minutes. Without the underwriting, comps, and database.」（https://www.henry.ai/・1回目）
+  - 「The book comprises poems that draw on Salter's experiences abroad, particularly in Japan, and engage themes of love, nature, cultural difference, and the death of John Lennon.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「The title poem, first published in The New Yorker in 1983, observes a Japanese funeral procession and contrasts its quiet rituals with the speaker's intense listening to Henry Purcell's 17th-century anthem "Rejoice in the Lord alway," using the composer's music to reflect on irreconcilable distances between Western Christian heritage and Japanese spiritual traditions in confronting mortality.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Her poems often marry domestic and personal concerns to exotic settings, reflecting her broader career interest in foreign cultures including Japan, Iceland, Italy, France, and England.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Her debut poetry collection, Henry Purcell in Japan, published in 1985 by Alfred A. Knopf, draws on her experiences abroad, particularly in Japan, as well as other countries including Iceland, Italy, France, and England. The poems often juxtapose domestic and personal themes with exotic settings.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「The title poem, which gives the volume its name, juxtaposes the legacy of the English composer Henry Purcell with a Japanese setting.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「The title poem "Henry Purcell in Japan" juxtaposes the speaker's encounters with Japanese mourning rituals against the consoling familiarity of Henry Purcell's sacred music, exploring feelings of cultural displacement and the persistence of one's inherited spiritual traditions in an alien environment.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「The poem depicts death in Japan as an unremarkable, communal presence that "roams from house to house like a beggar," illustrated through vivid scenes of mourners queued outside a modest home—tail-coated men resembling "black birds on a line," columnar women in kimonos, high bamboo placards draped in white, and women serving pale-green tea at red felt-covered tables.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「The poem's structure unfolds in five free-verse stanzas of varying length, employing occasional slant rhymes and fluid enjambment to mirror the contemplative drift between observed ritual and inward reflection.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+- 日本の担い手：
+  - 「HSJグループについて | ヘンリーシャインジャパン株式会社」（https://www.henryschein.co.jp/about・3回目）
+  - 「日本で最も洗練されたフルサービス歯科ディーラーになります」（https://www.henryschein.co.jp/about・3回目）
+  - 「We are Henry Schein Japan.」（https://www.henryschein.co.jp/about・3回目）
+  - 「東京都台東区台東2丁目23-7,5F」（https://www.henryschein.co.jp/about・3回目）
+  - 「Henry Purcell in Japan (book) — Grokipedia」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Henry Purcell in Japan is the debut poetry collection by American poet Mary Jo Salter, published in 1985 by Alfred A. Knopf.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「The book comprises poems that draw on Salter's experiences abroad, particularly in Japan, and engage themes of love, nature, cultural difference, and the death of John Lennon.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「The title poem, first published in The New Yorker in 1983, observes a Japanese funeral procession and contrasts its quiet rituals with the speaker's intense listening to Henry Purcell's 17th-century anthem "Rejoice in the Lord alway," using the composer's music to reflect on irreconcilable distances between Western Christian heritage and Japanese spiritual traditions in confronting mortality.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Her poems often marry domestic and personal concerns to exotic settings, reflecting her broader career interest in foreign cultures including Japan, Iceland, Italy, France, and England.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Her debut poetry collection, Henry Purcell in Japan, published in 1985 by Alfred A. Knopf, draws on her experiences abroad, particularly in Japan, as well as other countries including Iceland, Italy, France, and England. The poems often juxtapose domestic and personal themes with exotic settings.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Henry Purcell in Japan, a poetry collection by Mary Jo Salter, was published by Alfred A. Knopf in New York in 1985 as part of the Knopf Poetry Series. The book was issued in hardcover with ISBN 0-394-72762-2 (or 0394727622) and comprises 74 pages.」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Henry Purcell in Japan」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+- 規模・親会社：
+  - 「Turn the deal into a pitch deck in one click. Institutional quality, on your firm's brand, fully editable. Every section pre-done for you: deal narrative, tables, maps, market overviews, sponsor profile. Back in hours, not the days marketing needs.」（https://www.henry.ai/・1回目）
+  - 「Your firm's Properties database is the main record of every property your firm has touched through Henry. Each property carries its full transaction history (sales, leases, refinancings). For each new deal, Henry ranks the strongest comps and transactions from your database. The longer you use Henry, the deeper your firm's edge.」（https://www.henry.ai/・1回目）
+  - 「How Arriba Capital Delivers Quality OMs in a Fraction of the Time」（https://www.henry.ai/case-studies・1回目）
+  - 「Arriba Capital is a boutique commercial real estate capital markets firm focused exclusively on debt and equity placement within the hospitality sector.」（https://www.henry.ai/case-studies・1回目）
+  - 「Criterion is a Tulsa-based real estate syndication firm specializing in retail shopping-center investments. With a lean team of eight employees and ten to twelve active shopping centers in its pipeline each year, the firm pursues opportunistic acquisitions」（https://www.henry.ai/case-studies・1回目）
+  - 「Cooper Horowitz is a third-generation, family-owned commercial real estate advisory firm founded by Barry Horowitz in 1964. Today, the business is run by the second generation, Jeffrey, David, Robert, and Richard Horwitz alongside the third.」（https://www.henry.ai/case-studies・1回目）
+  - 「Presidium is a leading multifamily owner and developer with a geographic footprint stretching from Texas to Florida. As Associate Director, Jack Bossung is responsible for sourcing acquisition opportunities and raising capital.」（https://www.henry.ai/case-studies・1回目）
+  - 「Nara Advisors is a multifamily investment sales firm led by CEO Jason Lee. With four offices and 35 employees, they operate in a fast-paced market driven by volume sold and producer output. Today, the firm’s primary focus is scaling revenue.」（https://www.henry.ai/case-studies・1回目）
+  - 「SVN | OAK Realty Advisors is part of SVN International, a global commercial real estate network. With a client-first mindset and collaborative culture, the firm serves investors, developers, and institutions nationwide.」（https://www.henry.ai/case-studies・1回目）
+  - 「For a lean investment team operating at increasing scale, Henry has become a core part of the workflow.」（https://www.henry.ai/case-studies/how-american-south-capital-partners-accelerated-investment-decisions-with-henry-ai・1回目）
+  - 「“I can’t imagine not having Henry as part of our tech stack.”」（https://www.henry.ai/case-studies/how-american-south-capital-partners-accelerated-investment-decisions-with-henry-ai・1回目）
+  - 「Greenstone adopted Henry.ai to automate its BOV workflow. Henry.ai’s platform ingests raw property data, financial models, and narrative content to rapidly assemble professional-quality marketing materials without starting from a blank design file each time.」（https://www.henry.ai/case-studies/greenstone-partners-transforms-brokerage-efficiency-with-henry-ai・1回目）
+- 連絡先：
+  - 「Email, Excel, and Chat-native. No login required.」（https://www.henry.ai/・1回目）
+  - 「Email a new deal to start it. Email an ask to flex the underwriting, swap a comp, or rework the deck. The updates come back ready to review.」（https://www.henry.ai/・1回目）
+  - 「No. Henry runs from your inbox and inside Excel. Email a new deal to start it. Email an ask to flex it. Download the underwriting model and work it the way you already do.」（https://www.henry.ai/・1回目）
+  - 「Model, year, budget, grade — by WhatsApp or email. Henry searches the coming week's auctions across all networks and sends you matching cars with translated auction sheets.」（https://henry-an-japan.github.io/・3回目）
+  - 「Message Henry on WhatsApp or email with the model, year, budget and destination port. No registration fee. Henry confirms what is realistic at current auction prices before you spend anything.」（https://henry-an-japan.github.io/・3回目）
+  - 「info@aninternationaljapan.com」（https://henry-an-japan.github.io/・3回目）
+  - 「all cancellation/refund requests go to Henry on WhatsApp or email so there is a written record for both sides.」（https://henry-an-japan.github.io/・3回目）
+  - 「your name, contact and demand details are used only to source, bid and ship your car and to reply to you — this website itself stores nothing you type (the demand form only prepares a WhatsApp or email message that you choose to send). Official communication is only from」（https://henry-an-japan.github.io/・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/henry-and-henry-revenue・3回目）
+- 検索結果の抜粋：
+  - 「Henry Purcell in Japan (book) — Henry Purcell in Japan is the debut poetry collection by American poet Mary Jo Salter, published in 1985 by Alfred A. Knopf. The book comprises poems that draw on Salter's experiences abroad, particularly in Japan, and engage themes of love, nature,…」（https://grokipedia.com/page/henry_purcell_in_japan_(book)・3回目）
+  - 「Henry AN Japan — Japanese Auction Cars, Exported Worldwide — AN International Japan — licensed member of Japan's auto auctions. Henry sources cars, trucks and machinery from USS, TAA, CAA, JU, ARAI and 120+ auction venues and ships worldwide.」（https://henry-an-japan.github.io/・3回目）
+  - 「henry-an-japan - GitHub — Licensed Japanese dealer/exporter based in Ichinomiya, Aichi, Japan. We buy directly from 120+ Japanese auction venues (USS, TAA, CAA, JU, ARAI, HAA Kobe, Aucnet) and export cars, trucks and heavy machinery worldwide.」（https://github.com/henry-an-japan・3回目）
+  - 「Henry-in-japan | 25+ Listings for sale | Updated Nov 2026 - eBay — We are sold out, but here are some other stores you may be interested in. Copyright © 1995-2026 eBay Inc. All Rights Reserved. Accessibility, User Agreement, Privacy, Consumer Health Data, Payments Terms of Use, Cookies, CA Privacy Notice, Your Privacy Choices and AdChoice.」（https://www.ebay.com/str/henryinjapan・3回目）
+  - 「Mr. Henry - Customer Case Study — Andre Maat partnered with Mr. Henry (Internet) to solve key challenges. "Mr. Henry - Customer Case Study" is their real-world success story.」（https://www.casestudies.com/company/mr-henry/case-study/mr-henry-customer-case-study・3回目）
+  - 「CASE STUDIES - Henry — See Henry in action. Book a personalized demo to explore how Henry can help you monitor operations, improve visibility, and make faster decisions across your business.」（https://www.goaskhenry.com/case-studies・3回目）
+  - 「Henry Deal · Case studies — Jul 15, 2026 · How the top CRE firms in the country run underwriting, comps, and decks on Henry, and win more deals.」（https://go.henry.ai/case-studies・3回目）
+  - 「TXM Lean Case Study Henry Technologies Lean WarehouseHenry Ford Case Study of an Innovator10 Manufacturing Case Studies [Detailed Review] [2026]Contact Henry - Henry Repeating Arms — Feb 12, 2017 · This case study explains how Lean warehouse processes were implemented at Henry Technologies delivering improved safety, productivity, accuracy and on-time delivery …...more Jul 21, 2021 · Henry Ford wa」（https://www.youtube.com/watch?v=fHHBngJXQzc・3回目）
+  - 「Henry Ford Case Study of an Innovator — Jul 21, 2021 · Henry Ford was slow to admit that customers no longer wanted the Model T. However, in 1927, he finally acknowledged that shift, and Henry Ford and his son, Edsel Ford, drove this last Model T—number 15,000,000—off the assembly line at Highland Park.」（https://www.thehenryford.org/collections/explore/articles/henry-ford-case-study-of-an-innovator・3回目）
+  - 「Henry and Henry Revenue, Funding & Valuation - prospeo.io — Henry and Henry has revenue of $3,791,140, estimated valuation of $12,200,000. Find contacts and company information on Prospeo.」（https://prospeo.io/c/henry-and-henry-revenue・3回目）
+  - 「Henry – Company Insights & Financial Strength – 2026 — Discover Henry's estimated revenue, valuation, funding history, employee data, and top competitors.」（https://compworth.com/company/henry・3回目）
+  - 「The Henry – Overview – Funding, Revenue & Growth – 2026 — Discover The Henry's estimated revenue, valuation, funding history, employee data, and top competitors.」（https://compworth.com/company/the-henry・3回目）
+- 創業年度：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部39頁・検索12回）
+- 株主：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部39頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部39頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部39頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部39頁・検索12回）
+- 料金：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部39頁・検索12回）
 
 ## Heroiclabs
 - 公式URL：https://heroiclabs.com（given）
@@ -50038,6 +52672,147 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
 
+## Homn Reen Enterprise Co., Ltd
+- 公式URL：http://www.homnreen.com/（given）
+- 所在地：No. 136, Lane 513, Datong Rd., Shen Nan Village, Luzhu District, Kaohsiung City, Taiwan, R.O.C. 82145（https://www.homnreen.com/・1回目）
+- 採用・広告の製品：
+  - 「Homn Reen Policy:Profession Quality,Satisfactory Service.」（https://www.homnreen.com/・1回目）
+  - 「Homn Reen Enterprise Co., Ltd. - Screw & Fastener Experts」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「PRECISION MANUFACTURING」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Precision Manufacturing,」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「From forming to thread rolling, Homn Reen combines manufacturing expertise with consistent production capacity to deliver fasteners you can trust.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「We pay close attention to every step of production and inspection, delivering reliable quality that meets customer expectations.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Homn Reen specializes in precision screw and fastener manufacturing, serving partners worldwide with consistent quality, technical expertise, and dependable delivery.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Product Range, Capacity & Quality,」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Founded in 1985, Homn Reen specializes in manufacturing small screws to standard and custom specifications. Our facilities in Taiwan and Vietnam work together to provide consistent production capacity, meeting customer needs through quality, innovation, and responsive service.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Approximately 17 Standard Football Fields」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Combining manufacturing resources and service expertise across both locations to support diverse product specifications and global supply needs.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Building on local manufacturing experience and technical expertise, we continually invest in quality management for precision fasteners.」（https://homnreen.footmark.com.tw/en/・3回目）
+- 製造業の実績：
+  - 「Homn Reen | Screw Manufacturer - Taiwan & Vietnam」（https://www.homnreen.com/・1回目）
+  - 「Screw Manufacturer - Taiwan & Vietnam」（https://www.homnreen.com/・1回目）
+  - 「Homn Reen Policy:Profession Quality,Satisfactory Service.」（https://www.homnreen.com/・1回目）
+  - 「Large Scale Screw Manufacturing」（https://www.homnreen.com/sites/www.homnreen.com/files/banner/slideshow_3.jpg・2回目）
+  - 「Factories in Taiwan & Vietnam」（https://www.homnreen.com/sites/www.homnreen.com/files/banner/slideshow_3.jpg・2回目）
+  - 「PRECISION MANUFACTURING」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Precision Manufacturing,」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「From forming to thread rolling, Homn Reen combines manufacturing expertise with consistent production capacity to deliver fasteners you can trust.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「TAIWAN FASTENER MANUFACTURER」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Homn Reen specializes in precision screw and fastener manufacturing, serving partners worldwide with consistent quality, technical expertise, and dependable delivery.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Founded in 1985, Homn Reen specializes in manufacturing small screws to standard and custom specifications. Our facilities in Taiwan and Vietnam work together to provide consistent production capacity, meeting customer needs through quality, innovation, and responsive service.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Over 40 Years of Manufacturing Experience」（https://homnreen.footmark.com.tw/en/・3回目）
+- 日本の担い手：
+  - 「In addition to serving the local market in Taiwan, we distribute products worldwide to all major markets including the Americas, Europe, Africa, Russia, Australia, the Middle East, India, China, and Japan.」（https://www.fastener-world.com/en/supplier/homnreen/?d=20240918・3回目）
+- 規模・親会社：
+  - 「40 Foot General Purpose Container, Passive vents at upper part of cargo space」（https://www.importgenius.com/suppliers/homn-reen-enterprise-co-ltd・3回目）
+  - 「Carrier Contact Number」（https://www.importgenius.com/suppliers/homn-reen-enterprise-co-ltd・3回目）
+  - 「Help us understand how visitors use ImportGenius (pages viewed, features used, performance, and how you found us), including through third-party analytics partners, so we can improve the product. Named partners are listed in our Privacy Policy.」（https://www.importgenius.com/suppliers/homn-reen-enterprise-co-ltd・3回目）
+- 連絡先：
+  - 「sales@homnreen-vn.com」（https://www.fastener-world.com/en/supplier/homnreen/?d=20240918・3回目）
+  - 「sales@fastener-world.com.tw」（https://www.fastener-world.com/en/supplier/homnreen/?d=20240918・3回目）
+  - 「E-Mail2:」（https://www.cens.com/ishow/h/homnreen/home.html・3回目）
+- 検索結果の抜粋：
+  - 「Homn Reen Enterprise Co., Ltd. - Screw & Fastener Experts — Homn Reen manufactures self-tapping screws, machine screws and custom fasteners in Taiwan and Vietnam, backed by over 40 years of experience.」（https://homnreen.footmark.com.tw/en/・3回目）
+  - 「Homn Reen Enterprise Co., Ltd. | ImportGenius Company Profile — 4 days ago · View customs records and trade activity for Homn Reen Enterprise Co., Ltd. in United States.」（https://www.importgenius.com/suppliers/homn-reen-enterprise-co-ltd・3回目）
+  - 「Company Overview - HOMN REEN ENTERPRISE CO., LTD. — HOMN REEN ENTERPRISE CO., LTD. Products:Self-drilling screw,self-tapping screw,chipboard screw,wood screw,machine screw」（https://homnreen.en.alibaba.com/・3回目）
+  - 「HOMN REEN ENTERPRISE CO., LTD. / 宏穎企業股份有限公司 — Sep 18, 2024 · Homn Reen is a leading manufacturer and exporter of small screw products in Taiwan and Vietnam. We produce a wide range of standard (ISO, DIN, IFI, BS, and JIS) and customized products with the combined capacity of 2,500 tons per month.」（https://www.fastener-world.com/en/supplier/homnreen/?d=20240918・3回目）
+  - 「HOMN REEN ENTERPRISE CO., LTD. - Homepage - CENS.com — It was founded in 1985 and currently employs over 190 people. Home Reen offers a variety of specialty and standard screws in large quantities to businesses and individuals worldwide. We export our products on the average of 1500-2000 tons per month domestically and abroad.」（https://www.cens.com/ishow/h/homnreen/home.html・3回目）
+  - 「HOMN REEN ENTERPRISE CO., LTD. - Company Profile — It was founded in 1985 and currently employs over 190 people. Home Reen offers a variety of specialty and standard screws in large quantities to businesses and individuals worldwide. We export our products on the average of 1500-2000 tons per month domestically and abroad.」（https://www.cens.com/ishow/h/homnreen/profile.html・3回目）
+  - 「Manufacturing & Quality - Homn Reen Enterprise Co., Ltd. — Explore Homn Reen’s screw and fastener production facilities and quality measurement equipment, backed by over 40 years of manufacturing experience.」（https://homnreen.footmark.com.tw/en/manufacturing-and-quality/・3回目）
+  - 「Homn Reen Enterprise Co., Ltd. — Since established in 1985, Homn Reen Enterprise Co., Ltd. has specialized in making screws and fasteners and automotive supplies as an OEM (original equipment manufacturer) backed by ISO/TS 16949 certification.」（http://www.cens-ebook.com/multi_language/pdf/single/2299.pdf・3回目）
+  - 「Homn Reen Enterprise Group Information - RocketReachHomn Reen Enterprise Group - Crunchbase Company Profile & FundingHomn Reen | Screw Manufacturer - Taiwan & VietnamHomn Reen Enterprise Company Profile - Office Locations ...HOMN REEN ENTERPRISE CO., LTD. - Company ProfileHomn Reen Enterprise Co., Ltd. | ImportGenius Company Profile — Homn Reen Enterprise Group is a Wholesale Building Materials, B」（https://rocketreach.co/homn-reen-enterprise-group-profile_b5f61889f42e8ca3・3回目）
+  - 「Homn Reen Enterprise Company Profile - Office Locations ...HOMN REEN ENTERPRISE CO., LTD. - Company ProfileHomn Reen Enterprise Co., Ltd. | ImportGenius Company Profile — Homn Reen Enterprise (宏穎企業股份有限公司) is a company that manufactures specialty and standard screws. It offers self-drilling, self-tapping, drywall, and chipboard screws for metal, plastics, and wood. It was founded in 1985 and curren」（https://craft.co/homn-reen-enterprise・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）
+
+## Hostcomm
+- 公式URL：https://www.hostcomm.net/（given）
+- 株主：No funding（https://prospeo.io/c/hostcomm-usa-revenue・3回目）
+- 売上高：$86,000（https://prospeo.io/c/hostcomm-usa-revenue・3回目）
+- 所在地：1111 Lincoln Rd, Miami Beach, Florida 33139, US（https://prospeo.io/c/hostcomm-usa-revenue・3回目）
+- 採用・広告の製品：
+  - 「Hostcomm builds five products — Connecta, Persona AI platform, RVX, Smart Websites and Communify UC — into your CRM, phones and payments — then runs the whole thing for you. Two decades of contact-centre engineering behind every deployment, live in weeks at a fixed price.」（https://www.hostcomm.net/・1回目）
+  - 「Proven in the UK since 2004」（https://www.hostcomm.net/・1回目）
+  - 「Five products. One vendor.」（https://www.hostcomm.net/・1回目）
+  - 「Contact center & predictive dialer」（https://www.hostcomm.net/・1回目）
+  - 「Predictive, power, preview and manual dialing with caller-ID reputation, Precall SMS warm-up and a built-in AI voice agent. Inbound, outbound and blended on one US-hosted platform.」（https://www.hostcomm.net/・1回目）
+  - 「A Webflow site built at no build cost and run as a monthly service, with a Persona agent in the browser, pages constructed for AI crawlers and content published for you.」（https://www.hostcomm.net/・1回目）
+  - 「Predictive, power, preview and manual modes. STIR/SHAKEN attestation via our US carrier, do-not-call enforcement and audit logging built in. Same-day setup, no software to install.」（https://www.hostcomm.net/・1回目）
+  - 「The giants quote six figures for the integration and hand you a login. The AI startups hand you an API and wish you luck. We sit in the gap — experienced enough to build it properly, willing to do it at a fixed price, and around to run it afterwards.」（https://www.hostcomm.net/・1回目）
+  - 「Integration is where most AI projects stall — and where integrators pad the estimate to cover their risk. We've wired contact centers into Salesforce, HubSpot, Stripe and bespoke in-house systems since 2004, so we can quote it at a fixed price and deliver in weeks, not quarters.」（https://www.hostcomm.net/・1回目）
+  - 「The integration and the subscription come from one team. When an API changes or someone renames a field, that's our problem, not your IT department's. One contract, one bill, 24/7 support and one number to call — no finger-pointing between your AI vendor, your integrator and your phone provider.」（https://www.hostcomm.net/・1回目）
+  - 「Remote visual assistance has reduced time to fix issues and reduced call-outs for initial assessments. It's reduced costs and our carbon footprint.」（https://www.hostcomm.net/・1回目）
+  - 「Property Services — Social Housing」（https://www.hostcomm.net/・1回目）
+- 製造業の実績：
+  - 「Hostcomm has built and run contact-centre technology since 2004. The platform trusted by BT, HomeServe and Scottish Power in the UK came to the US in 2024 as Hostcomm LLC — same engineers, same software, US-region infrastructure and a Miami office.」（https://www.hostcomm.net/about・1回目）
+  - 「The controls US operators need are in the platform, with the audit trail to prove what it did. Whether a campaign is compliant depends on your consent and policies; the tooling and the evidence are ours to provide.」（https://www.hostcomm.net/about・1回目）
+  - 「Rate This Customer Case Study」（https://www.featuredcustomers.com/vendor/hostcomm/case-studies・3回目）
+- 再販・ホワイトラベル：
+  - 「Refer, resell or white-label the whole portfolio on one contract, with a partner manager you can phone.」（https://www.hostcomm.net/・1回目）
+  - 「Hostcomm Partner Program | One Vendor, Five Products, Recurring Margin | Hostcomm」（https://www.hostcomm.net/partners・1回目）
+  - 「Hostcomm Partner Programme · US」（https://www.hostcomm.net/partners・1回目）
+  - 「the partner programme」（https://www.hostcomm.net/partners・1回目）
+  - 「Hostcomm Partner Programme」（https://www.hostcomm.net/partners・1回目）
+  - 「lets MSPs, telecom resellers, agencies and BPOs refer, resell or white-label」（https://www.hostcomm.net/partners・1回目）
+  - 「15–20% referral fees, 30–40% recurring reseller margin or 50%+ white-label margin」（https://www.hostcomm.net/partners・1回目）
+  - 「A low-friction first sale for agencies: the AEO audit opens the door, the agent and the platform products follow.」（https://www.hostcomm.net/partners・1回目）
+  - 「Telecom resellers & VoIP providers」（https://www.hostcomm.net/partners・1回目）
+  - 「Digital & marketing agencies」（https://www.hostcomm.net/partners・1回目）
+  - 「Run AI-first answering with human escalation on Persona, dial on Connecta, and resolve field issues on RVX — white-labelled under your brand, with Hostcomm engineering behind it.」（https://www.hostcomm.net/partners・1回目）
+  - 「MSPs, telecom resellers, agencies」（https://www.hostcomm.net/partners・1回目）
+- 日本の担い手：
+  - 「日本語を含む多言語サポートの範囲は事前に確認が必要です」（https://mifar.net/ja/tools/hostcomm-ai-agent・3回目）
+  - 「Q2. 日本語を含む多言語対応は可能ですか？」（https://mifar.net/ja/tools/hostcomm-ai-agent・3回目）
+  - 「A2. Hostcomm AI Agentは主要な言語をサポートしていますが、日本語を含む特定の言語の対応可否や精度は、公式サイトの仕様を確認するか、直接サポートチームに問い合わせることを推奨します」（https://mifar.net/ja/tools/hostcomm-ai-agent・3回目）
+  - 「日本語を含む複数の言語に対応しており、海外向け事業を展開している企業でも安心して導入して利用することができます」（https://my-best.ai/ai-tools/hostcomm-ai-agent/・3回目）
+  - 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/hostcomm-ai-agent/・3回目）
+- 規模・親会社：
+  - 「Turn your list into revenue without the TCPA risk」（https://www.hostcomm.net/・1回目）
+  - 「Predictive, power, preview and manual modes. STIR/SHAKEN attestation via our US carrier, do-not-call enforcement and audit logging built in. Same-day setup, no software to install.」（https://www.hostcomm.net/・1回目）
+  - 「STIR/SHAKEN attestation via our US carrier, do-not-call enforcement, local-time calling windows, PCI DSS Level 1 — built into our own stack, not bought from a third party. The controls US teams need to keep TCPA exposure down.」（https://www.hostcomm.net/・1回目）
+  - 「Yes. The outbound dialer carries STIR/SHAKEN A-level attestation via our US carrier, enforces your do-not-call list and SMS STOP on every dial path, applies local-time calling windows, and keeps a timestamped audit log — the controls teams need to manage TCPA risk. Payments are PCI DSS Level 1, built into our own stack rather than resold.」（https://www.hostcomm.net/・1回目）
+  - 「Turn your list into revenue —」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「. Cloud-based, nothing to install: predictive, power, preview and manual modes with a live abandon-rate cap, STIR/SHAKEN attestation via our US carrier, caller-ID reputation monitoring, Precall SMS, a built-in AI voice agent, AI review of every call and Salesforce, HubSpot, Pipedrive and Zoho CRM screen-pop. Inbound, outbound and blended on one platform.」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「Live transcription and tips during the call; at the end, a summary pre-fills the wrap-up and stays on the call, the lead’s history and My Calls. If transcription has a problem, the call carries on and Assist goes quiet.」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「An AI that does the “get through to the right person” part of B2B calls: navigates phone menus, waits on hold, asks the receptionist for the named contact, leaves a voicemail when invited, takes a callback time — and hands over to a human agent once the right person is on the line.」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「US outbound calls carry A-level attestation through our US carrier, so carriers are less likely to label you “Spam Likely” — and Connecta reads each number’s attestation and spam status continuously.」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「Callbacks owned by an agent or a team, or dialed automatically when due」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「STIR/SHAKEN A-level attestation via our US carrier」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「STIR/SHAKEN A-level attestation via our US carrier on US outbound calls」（https://www.hostcomm.net/cloud-dialer・1回目）
+- 連絡先：
+  - 「Email 25%」（https://www.hostcomm.net/・1回目）
+  - 「Autonomous agents across voice, chat, email, SMS and WhatsApp with adjustable autonomy per channel, long-term memory and warm handoff to a human.」（https://www.hostcomm.net/・1回目）
+  - 「Hostcomm builds and runs AI-powered contact-centre systems for you. We integrate AI voice, chat and email agents, a cloud predictive dialer, PCI DSS payments and your CRM into one working system — then run it as a managed subscription. Integration is the part that stalls most AI projects; we do it at a fixed price, live in weeks. Operating since 2004 on US-region AWS infrastructure.」（https://www.hostcomm.net/・1回目）
+  - 「AI voice, chat, email, SMS and WhatsApp agents with adjustable autonomy per channel, warm human handoff and CRM integration — built and integrated by Hostcomm at a fixed price.」（https://www.hostcomm.net/partners・1回目）
+  - 「Email the partner team」（https://www.hostcomm.net/partners・1回目）
+  - 「One-pagers, email sequences and a partner landing page per product, ready to use — and Hostcomm's own AEO work applied to your partner page if you want it.」（https://www.hostcomm.net/partners・1回目）
+  - 「Lauren Connors. She is the single named contact for every partner — deal support, pricing, technical escalation and joint go-to-market planning — and she can be reached by phone as well as email.」（https://www.hostcomm.net/partners・1回目）
+  - 「“When X, then Y” rules on what the AI finds: flag the call for review, email someone, tag the lead, add the number to do-not-call (opt-out rules), or send a signed webhook to another system.」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「Calls that never reached an agent — voicemail, no answer, AI-handled — are now stored and linked in call history too, without ever overwriting an agent recording.」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「An AI that does the “get through to the right person” part of B2B calls: navigates phone menus, waits on hold, asks the receptionist for the named contact, leaves a voicemail when invited, takes a callback time — and hands over to a human agent once the right person is on the line.」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「Dropped, or your voicemail message left」（https://www.hostcomm.net/cloud-dialer・1回目）
+  - 「Triggers: flag for review, email, tag the lead, add an opt-out to do-not-call, signed webhook」（https://www.hostcomm.net/cloud-dialer・1回目）
+- 検索結果の抜粋：
+  - 「Hostcomm | AI Contact Center, Built and Integrated for You — Hostcomm builds and runs AI-powered contact-centre systems for you. We integrate AI voice, chat and email agents, a cloud predictive dialer, PCI DSS payments and your CRM into one working system — then run it as a managed subscription.」（https://www.hostcomm.net/・3回目）
+  - 「Hostcomm | ビジュアルアシスタンス付きハイブリッドAI顧客サービスプ... — Aug 5, 2025 · コストを削減し、顧客サービスを向上させるために、AIエージェント、遠隔ビジュアルアシスタンス、コンタクトセンターの自動化を組み合わせたオールインワンのハイブリッドインテリジェンスプラットフォーム、Hostcommをご覧ください。」（https://www.toolmage.com/ja/tool/hostcomm/・3回目）
+  - 「Hostcomm AI Agent - 全製品 — Hostcomm AI Agentとは？ Hostcomm AI Agentは、Eコマース事業者向けに設計されたAI駆動型のカスタマーサポート自動化ツールです。 ウェブチャット、メール、SNSなど、あらゆるカスタマーエンゲージメントチャネルを統合し、24時間365日シームレスな対応を実現します。」（https://mifar.net/ja/tools/hostcomm-ai-agent・3回目）
+  - 「Hostcomm AIカスタマーサービスエージェント - サポートの効率を向上... — Hostcomm AIエージェントは、迅速な質問への応答を提供し、ユーザーとのインタラクションを向上させる貴重なインサイトを提供することでカスタマーサービスを革新します。」（https://creati.ai/ja/ai-tools/hostcomm-ai-agent/・3回目）
+  - 「Hostcomm レビュー、機能、料金、代替ツール | ToolsDar — Hostcomm は Customer Support ワークフロー向けの AI ツールです。 機能、料金、利用シーン、代替ツールを比較しながら、導入候補を整理したいユーザーに適しています。 Hostcomm は Customer Support に関連する作業で検討できます。」（https://toolsdar.io/ja/tools/hostcomm・3回目）
+  - 「HostComm™ 2027 — The Oil Industry Host Community Summit — HostComm™ 2027 brings oil and gas operators, regulators, host communities, traditional institutions, investors and development partners together in Lagos, 9–11 August 2027.」（http://www.hostcommsummit.com/・3回目）
+  - 「HostComm 2027 — Registration opens once pricing is finalized. Pass prices for HostComm 2027 are being confirmed — please check back soon.」（https://app.hostcommsummit.com/・3回目）
+  - 「Hostcomm AI Agentとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · Hostcommは企業向けAI顧客対応エージェントサービスであり、電話、チャット、メールなど複数の連絡手段に対応し、自動で顧客の問い合わせ対応を行うシステムです。 長期的な顧客対話履歴を記憶し、自然な言葉遣いで応答を行い、企業のサポート業務全体を自動化して運用負担を大きく抑えます。 人手による顧客対応は時間や費用が多くかかり、休日や夜間の対応も困難です。 本サービスは年中無休で対応を続け、大量の問い合わせを同時に処理できます。 従来のサポート業務コストを削減しつつ、対応スピードを高め、顧客の待ち時間を減らして満足度を向上させることが可能です。 チャット、電話、メール、ショートメッセージなど様々な連絡経路を一つの管理画面でまとめて運用し、顧客からの連絡を漏らさず受け付けます。」（https://my-best.ai/ai-tools/hostcomm-ai-agent/・3回目）
+  - 「Hostcomm Ltd — New cloud dialler for small and medium-sized teams. Predictive dialer. Boost your outbound calling campaign by 300% Cloud contact centre. Platform for multi-modal live and AI agents. Interaction analytics . Automated QA and AI powered CX analytics. Remote visual assistance. Provide visual assistance remotely saving on travelling. AI Agents .」（https://www.hostcomm.co.uk/log-in・3回目）
+  - 「Customer Case Studies — Contact Centre, AI and RVX Results ... — How UK organisations use Hostcomm's contact centre, AI agents and RVX remote visual assistance, and the results they measured.」（https://www.hostcomm.co.uk/case-studies・3回目）
+  - 「Hostcomm B2B Case Studies & Customer Successes — See how Hostcomm solves business challenges—real case studies from satisfied customers across industries.」（https://www.casestudies.com/company/hostcomm・3回目）
+  - 「9 Hostcomm Case Studies, Success Stories, & Customer Stories ... — Hostcomm has a 4.8/5 star rating. Learn what their customers think, get 9 free case studies and more.」（https://www.featuredcustomers.com/vendor/hostcomm/case-studies・3回目）
+- 創業年度：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）
+- 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部34頁・検索12回）
+
 ## Hprobe
 - 公式URL：https://hprobe.com/（given）
 - 採用・広告の製品：
@@ -50624,6 +53399,59 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
+
+## HyImpulse
+- 公式URL：https://hyimpulse.de/（given）
+- 採用・広告の製品：
+  - 「"The HyImpulse paraffin propulsion is nothing less than a revolution in rocketry with global and historic impact!"」（https://hyimpulse.de/・1回目）
+  - 「Suborbital launch services with SR75 are capable of launching payloads of up to 250kg into an altitude of 200km.」（https://hyimpulse.de/・1回目）
+  - 「Orbital launch services with SL1, our disruptive small launcher, are initially able to transport payloads of up to 600kg into Low-Earth Orbit.」（https://hyimpulse.de/・1回目）
+  - 「In-space mobility services with HyMOVE are capable to move, host and deploy payloads of up to 400kg powered by state of the art propulsion solutions.」（https://hyimpulse.de/・1回目）
+  - 「We push boundaries with breakthrough hybrid propulsion technology, pioneering safer fuels and advanced systems that open new possibilities for space access.」（https://hyimpulse.de/about-us・1回目）
+  - 「We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.」（https://hyimpulse.de/about-us・1回目）
+  - 「Since 2010 he has been working at the DLR Institute of Space Propulsion and restarted activities on hybrid rocket propulsion and advanced hybrid rocket fuels.」（https://hyimpulse.de/about-us・1回目）
+  - 「From 2012 to 2016 he was project manager of the HyEnD hybrid sounding rocket project at the University of Stuttgart. He is pushing HyImpulse's propulsion and rocket development with his long experience in project management, international network, and deep knowledge.」（https://hyimpulse.de/about-us・1回目）
+  - 「Working on different rocket systems like recovery systems, hybrid propulsion systems, airframes, he has gained a lot of experience in the field of sounding rockets.」（https://hyimpulse.de/about-us・1回目）
+  - 「For HyImpulse Konstantin is managing the testing, launch and production operations as COO.」（https://hyimpulse.de/about-us・1回目）
+  - 「He has been working on hybrid rocket propulsion and rocket lightweight structures since then.」（https://hyimpulse.de/about-us・1回目）
+  - 「Ulrich is the CTO of HyImpulse, leading the technical development of our products and services.」（https://hyimpulse.de/about-us・1回目）
+- 製造業の実績：
+  - 「We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.」（https://hyimpulse.de/about-us・1回目）
+  - 「Christian earned a PhD in Aerospace Engineering from the University of Stuttgart in 2019 and diploma in 2013. Since 2012 he had been actively involved in developing, building and launching hybrid sounding rockets.」（https://hyimpulse.de/about-us・1回目）
+  - 「From 2014 to 2018, he has been working at the German Aerospace Center on system analysis of rocket vehicles with a special focus on hybrid rocket systems, sounding rockets, launch vehicles and lunar landers.」（https://hyimpulse.de/about-us・1回目）
+  - 「Mario received his PhD in Aerospace engineering from the University of Stuttgart in 2015 and diploma in 2010.」（https://hyimpulse.de/about-us・1回目）
+  - 「Konstantin earned a diploma in Aerospace engineering from the University of Stuttgart in 2014.」（https://hyimpulse.de/about-us・1回目）
+  - 「Ulrich earned a diploma in Aerospace engineering from the University of Stuttgart in 2014.」（https://hyimpulse.de/about-us・1回目）
+  - 「I establish manufacturing quality systems, engineering processes, and operational frameworks that enable HyImpulse to scale with consistency, quality, and operational excellence. Leading transformational initiatives and embedding engineering rigor into everyday operations are central to my work.」（https://hyimpulse.de/about-us・1回目）
+  - 「I work as an industrial mechanic in the workshop, where I perform various tasks, such as assembling and manufacturing different rocket components, as well as assisting with the winding of carbon-fiber and fiberglass parts. One of my main responsibilities is the production and casting of paraffin.」（https://hyimpulse.de/about-us・1回目）
+  - 「What I like about my job is that I'm involved in every step of the manufacturing process, so that in the end I can witness how something we've created with our own hands becomes a huge success.Being able to dive into all aspects of developping an orbital class rocket.」（https://hyimpulse.de/about-us・1回目）
+  - 「We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.」（https://www.hyimpulse.de/about-us・3回目）
+  - 「Christian earned a PhD in Aerospace Engineering from the University of Stuttgart in 2019 and diploma in 2013. Since 2012 he had been actively involved in developing, building and launching hybrid sounding rockets.」（https://www.hyimpulse.de/about-us・3回目）
+  - 「From 2014 to 2018, he has been working at the German Aerospace Center on system analysis of rocket vehicles with a special focus on hybrid rocket systems, sounding rockets, launch vehicles and lunar landers.」（https://www.hyimpulse.de/about-us・3回目）
+- 規模・親会社：
+  - 「HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.」（https://hyimpulse.de/・1回目）
+  - 「HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.」（https://hyimpulse.de/about-us・1回目）
+  - 「We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.」（https://hyimpulse.de/about-us・1回目）
+  - 「I enjoy aligning people, processes, and technology to solve complex challenges. Seeing ideas evolve into sustainable improvements and measurable outcomes is the most rewarding part of my role.」（https://hyimpulse.de/about-us・1回目）
+  - 「HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.」（https://www.hyimpulse.de/・3回目）
+  - 「HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.」（https://www.hyimpulse.de/about-us・3回目）
+  - 「We are aiming to dismantle the current barriers of high costs and long waiting times, and turn Low-Earth-Orbit into the premier industrial hub of the 21st century.」（https://www.hyimpulse.de/about-us・3回目）
+  - 「I enjoy aligning people, processes, and technology to solve complex challenges. Seeing ideas evolve into sustainable improvements and measurable outcomes is the most rewarding part of my role.」（https://www.hyimpulse.de/about-us・3回目）
+- 検索結果の抜粋：
+  - 「HyImpulse - Wikipedia — HyImpulse is a German private space launch enterprise headquartered in Neuenstadt am Kocher and developing a small launch vehicle designed around hybrid-propellant rockets. The company is a DLR spinoff founded in 2018 out of the chemical propulsion center of the German space agency's Lampoldshausen facility. [1] .」（https://en.wikipedia.org/wiki/HyImpulse・3回目）
+  - 「HyImpulse – Wikipedia — HyImpulse ... HyImpulse Technologies, kurz HyImpulse, ist ein deutsches Raumfahrtunternehmen mit Sitz in Neuenstadt am Kocher, das Raketen mit Hybridantrieb entwickelt.」（https://de.wikipedia.org/wiki/HyImpulse・3回目）
+  - 「HyImpulse — HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.」（https://www.hyimpulse.de/・3回目）
+  - 「About Us - HyImpulse — HyImpulse aims to make access to space and in-orbit mobility economically and environmentally sustainable and lower the barriers for everyone to use the Low-Earth-Orbit as the industry zone of the 21st century.」（https://www.hyimpulse.de/about-us・3回目）
+  - 「HyImpulse Technologies GmbH - DLR — HyImpulse Technologies GmbH is an aerospace company based in Neuenstadt am Kocher, in the south of Germany. It was founded in March 2018 and is a privately financed spin-off from the German Aerospace Center (DLR), Institute of Space Propulsion, in Lampoldshausen.」（https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh・3回目）
+- 創業年度：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部20頁・検索12回）
 
 ## Hylight
 - 公式URL：https://www.hylight.aero/（given）
@@ -51783,6 +54611,68 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
 
+## Impactanalytics
+- 公式URL：https://www.impactanalytics.co（given）
+- 採用・広告の製品：
+  - 「Plan smarter, assort faster, optimize inventory, and price with precision. Discover AI-native solutions and a unified platform from Impact Analytics.」（https://www.impactanalytics.ai/・1回目）
+  - 「Coordinated retail-native AI Agents work autonomously across supply chain, inventory, merchandising, pricing, and intelligence, executing every decision with shared business context. Instead of optimizing individual functions, optimize the entire retail enterprise, only with Impact Analytics.」（https://www.impactanalytics.ai/・1回目）
+  - 「Agile Financial Planning for Increased Profitability」（https://www.impactanalytics.ai/・1回目）
+  - 「Planning agents draw on internal and external data to build merchandise plans and keep open-to-buy budgets optimized as the season moves, so plans stay aligned to strategy, and profitability holds beyond the first draft.」（https://www.impactanalytics.ai/・1回目）
+  - 「Pricing Strategy That Drives Demand and Increases Profitability」（https://www.impactanalytics.ai/・1回目）
+  - 「Pricing agents on our AI engine set the right prices and promotions and adapt them as the market shifts, improving margin and revenue with every pricing decision, in step with inventory rather than against it.」（https://www.impactanalytics.ai/・1回目）
+  - 「An intelligence agent watches the business continuously, delivering performance insights, summaries, and analysis for every presentation and decision, before anyone has to ask for them.」（https://www.impactanalytics.ai/・1回目）
+  - 「Autonomous Orchestration Built for the Enterprise」（https://www.impactanalytics.ai/・1回目）
+  - 「As the pioneer of autonomous agentic AI orchestration, Impact Analytics turns retail's most complex decisions into proven results..」（https://www.impactanalytics.ai/・1回目）
+  - 「AI Agents live in production」（https://www.impactanalytics.ai/・1回目）
+  - 「Most platforms add AI to existing software. Impact Analytics was built AI-native, combining a retail-trained intelligence layer, specialized AI Agents, and enterprise orchestration autonomously into one system that continuously learns, coordinates, and acts across the retail business.」（https://www.impactanalytics.ai/・1回目）
+  - 「NRF EU 2026 Big Idea Session: Agentic AI with Proven ROI, at Scale」（https://www.impactanalytics.ai/・1回目）
+- 製造業の実績：
+  - 「Trusted by Market-Leading Global Brands」（https://www.impactanalytics.ai/・1回目）
+  - 「Trusted by Leading Companies」（https://www.impactanalytics.ai/・1回目）
+  - 「Synchronize demand, production, inventory, and supply with AI that keeps manufacturing operations moving as one.」（https://www.impactanalytics.ai/・1回目）
+  - 「Case study showing how HCLTech VisionX enabled real-time safety monitoring across 700+ waterway sites, achieving over 90% detection accuracy and an estimated AUD $60M+ in annual savings.」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+  - 「How Physical AI changes the role of the factory network」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+  - 「As robots take on more decisions on the factory floor, manufacturers need to know how quickly a system can respond and when a person should take control」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+  - 「Trusted by Leading Companies」（https://www.impactanalytics.ai/about-us/prashant-agrawal・3回目）
+  - 「Trusted by Michael Kors, Under Armour, Levi's, Coach and Patagonia」（https://www.impactanalytics.ai/case-studies・3回目）
+  - 「Rate This Customer Case Study」（https://www.featuredcustomers.com/vendor/impact-analytics/case-studies・3回目）
+  - 「See why customers chose Impact Analytics's products and services. Impact Analytics's customers include」（https://www.cbinsights.com/company/impact-analytics/customers・3回目）
+  - 「RELEX focuses on platforms for retail and supply chain planning in various sectors. The company provides services including demand planning, inventory optimization, merchandising, pricing, and production planning. RELEX serves the retail, manufacturing, and wholesale distribution sectors. It was founded in 2005 and is based in Helsinki, Finland.」（https://www.cbinsights.com/company/impact-analytics/customers・3回目）
+  - 「o9 Solutions provides enterprise planning and execution services within the supply chain and operations sectors. The company has a platform that integrates strategy, supply chain, finance, and operations to facilitate decision-making processes. o9 Solutions serves industries such as automotive, retail, telecom, and consumer products. It was founded in 2009 and is based in Dallas, Texas.」（https://www.cbinsights.com/company/impact-analytics/customers・3回目）
+- 日本の担い手：
+  - 「iMPACT Analytics Framework | iMPACT Solutions Japan」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+  - 「Japan - 日本語 (Japanese)」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+- 規模・親会社：
+  - 「Pricing agents on our AI engine set the right prices and promotions and adapt them as the market shifts, improving margin and revenue with every pricing decision, in step with inventory rather than against it.」（https://www.impactanalytics.ai/・1回目）
+  - 「A major US wireless carrier with over 100 million subscribers needed to deploy a production-grade AI Lab to support a large-scale LLM-powered application」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+  - 「Grow revenue and streamline promo planning with PromoSmart」（https://www.impactanalytics.ai/case-studies・3回目）
+  - 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/impact-analytics/case-studies・3回目）
+  - 「On December 21st, 2020, KiK was acquired by Tengelmann, terms of the transaction…」（https://www.cbinsights.com/company/impact-analytics/customers・3回目）
+  - 「Zales operates as a jewelry retailer. It offers a variety of jewelry items, including earrings, rings, necklaces, and anklets, suitable for different …」（https://www.cbinsights.com/company/impact-analytics/customers・3回目）
+- 連絡先：
+  - 「Contact us today to take control of your profile for」（https://www.featuredcustomers.com/vendor/impact-analytics/case-studies・3回目）
+  - 「Contact us today for pricing options to add your customer」（https://www.featuredcustomers.com/vendor/impact-analytics/case-studies・3回目）
+- 検索結果の抜粋：
+  - 「Autonomous AI Agent Orchestration in Retail | Impact Analytics — “Our planners immediately recognized that Impact Analytics understood the realities of retail planning at scale. The opportunity to move from spreadsheet-driven, line-by-line planning to an exceptions-management model is a significant step forward.”」（https://www.impactanalytics.ai/・3回目）
+  - 「iMPACT Analytics Framework | iMPACT Solutions Japan - HCLTech — HCL's iMPACT analytics framework has been built to seamlessly streamline digital operations across the traditional front, middle, and back-office setup in enterprises. Our smart algorithms will help you smoothly transition from platforms to ecosystems while facilitating top-class customer experience. Know more!」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+  - 「Impact Analytics - LinkedIn 日本 — Only With Impact Analytics do organizations gain an AI-native platform unifying planning, forecasting, merchandising, pricing, promotions, and autonomous decision-making in one retail-first...」（https://jp.linkedin.com/company/impactanalytics/・3回目）
+  - 「Impact Analyticsのレビュー、小売計画ソフトウェアベンダー — Impact Analyticsの開発貢献は、それらの能力を自社アプリケーションへ統合することにあります。 検証すべきなのは、統合が小売意思決定を改善したか、運用業務を取り除いたかです。 モデルへのアクセスだけでは、どちらの証拠にもなりません。」（https://www.lokad.com/ja/review-of-impact-analytics-ai-native-supply-chain-software-vendor/・3回目）
+  - 「Prashant Agrawal - Impact Analytics — Learn about Prashant Agrawal, the visionary Founder & CEO of Impact Analytics, driving innovation and growth in analytics and AI solutions.」（https://www.impactanalytics.ai/about-us/prashant-agrawal・3回目）
+  - 「iMPACT Analytics Framework | iMPACT Solutions Japan - HCLTech — At HCLTech, our framework called iMPACT Analytics leverages big data and AI to help enterprises harness the power of data and make informed decisions to drive business growth.」（https://www.hcltech.com/ja-jp/impact-analytics・3回目）
+  - 「Autonomous AI Agent Orchestration in Retail | Impact Analytics — “At Impact Analytics, we combine deep retail and CPG expertise with Agentic AI to take businesses beyond insights into autonomous orchestration. We connect decisions enterprise-wide so AI can anticipate, act with precision, and optimize outcomes, letting leaders focus on impact.”」（https://www.impactanalytics.ai/・3回目）
+  - 「Impact Analytics – Email Marketing at its most aggressive — Our team of writers will produce high quality content to engage your subscribers, keeping you “top of mind,” and extending your relationship with them at least five times. We specialize in aggressive email programs designed to generate revenue and maximize brand impact.」（https://impactanalytics.com/・3回目）
+  - 「Careers at Impact Analytics: Join Our AI-Native Team — Browse our latest job openings and join impact analytics, where innovation meets opportunity. Discover diverse roles in impact analytics.」（https://www.impactanalytics.ai/careers・3回目）
+  - 「Retail AI Case Studies: Real Results & ROI Stories — Discover how impact analytics empowers retailers with data-driven insights. explore case studies showcasing successful strategies and business transformations.」（https://www.impactanalytics.ai/case-studies・3回目）
+  - 「Impact Analytics B2B Case Studies & Customer Successes — See how Impact Analytics solves business challenges—real case studies from satisfied customers across industries.」（https://www.casestudies.com/company/impact-analytics・3回目）
+  - 「12 Impact Analytics Case Studies, Success Stories, & Customer ... — Impact Analytics has a 4.8/5 star rating. Learn what their customers think, get 12 free case studies and more.」（https://www.featuredcustomers.com/vendor/impact-analytics/case-studies・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部28頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部28頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部28頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部28頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部28頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部28頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部28頁・検索12回）
+
 ## Impossiblemetals
 - 公式URL：https://impossiblemetals.com（given）
 - 創業年度：Founded：2020（https://startupintros.com/orgs/impossible-metals・3回目）
@@ -52789,6 +55679,45 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部39頁・検索12回）
 - 売上高：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部39頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部39頁・検索12回）
+
+## Infinityapp
+- 公式URL：https://www.infinityapp.in/（given）
+- 採用・広告の製品：
+  - 「Receive International payments from customers in their preferred currency」（https://www.infinityapp.in/・1回目）
+  - 「Transparent Pricing. No Surprises」（https://www.infinityapp.in/・1回目）
+  - 「We provide all day support to ensure you experience seamless transaction experience within our platform.」（https://www.infinityapp.in/・1回目）
+  - 「RBI Approved framework」（https://www.infinityapp.in/・1回目）
+  - 「We’re proud to be supported by some of the most respected institutions and angels in the industry.」（https://www.infinityapp.in/・1回目）
+  - 「RBI Approved Framework」（https://www.infinityapp.in/about-us・1回目）
+  - 「set out to solve a problem they’d seen up close, the complexity and cost of receiving international payments.」（https://www.infinityapp.in/about-us・1回目）
+  - 「Simple, clear pricing with no hidden charges, so our customers always know what to expect.」（https://www.infinityapp.in/about-us・1回目）
+  - 「Every product, feature, and update starts with one question,」（https://www.infinityapp.in/about-us・1回目）
+  - 「We’re proud to be supported by some of the most respected institutions and angels in the industry.」（https://www.infinityapp.in/about-us・1回目）
+  - 「Get live mid-market FX rates with 0% markup, and custom pricing for high-volume transactions.」（https://www.infinityapp.in/agencies・1回目）
+  - 「Receive payments in as little as 24 hours with no holds on large amounts and complete visibility throughout the process.」（https://www.infinityapp.in/agencies・1回目）
+- 製造業の実績：
+  - 「Built on Values, Trusted by Customers」（https://www.infinityapp.in/about-us・1回目）
+  - 「Trusted by 12000+ businesses」（https://www.infinityapp.in/agencies・1回目）
+- 再販・ホワイトラベル：
+  - 「International Payments for Agencies in India | Infinity」（https://www.infinityapp.in/agencies・1回目）
+  - 「agencies,」（https://www.infinityapp.in/agencies・1回目）
+  - 「Types of agencies Infinity supports」（https://www.infinityapp.in/agencies・1回目）
+- 連絡先：
+  - 「Track payments in real time with email + SMS updates, complete transaction history, and automatic purpose code and FIRA records.」（https://www.infinityapp.in/agencies・1回目）
+- 検索結果の抜粋：
+  - 「InfinityAppの資金調達・投資家情報 | 海外スタートアップ | FIRST CV... — Y Combinatorのポートフォリオに掲載される海外スタートアップInfinityAppの企業プロフィール。 InfinityApp（法人名：Scalifi Wealth Private Limited、製品名：Infinity）は、インドの事業者向けに特化した越境決済およびビジネスバンキングプラットフォームを...」（https://www.firstcvc.jp/global/infinityapp.in・3回目）
+  - 「com.infinityapp.infinityappアプリ - App Store — App Store でDhanush Sundaramurthyの「com.infinityapp.infinityapp」をダウンロード。 スクリーンショット、評価とレビュー、ユーザのヒント、その他「com.infinityapp.infinityapp」みたいなゲームを見ることができます。」（https://apps.apple.com/jp/app/com-infinityapp-infinityapp/id6756710416・3回目）
+  - 「InfinityApp - Crunchbase Company Profile & FundingInfinity - 2026 Company Profile, Team, Funding, Competitors ...Infinity – Revenue, Valuation & Top Competitors – 2026InfinityApp - Financial Details - CrunchbaseInfinity - 2026 Company Profile, Team, Funding, Competitors ...Infinity: Funding, Investors & Team (Nov 2026) | FundedIQ — InfinityApp has 3 investors including Script Capital and Liquid 2 」（https://www.crunchbase.com/organization/infinity-eda4・3回目）
+  - 「Infinity - 2026 Company Profile, Team, Funding, Competitors ...Infinity – Revenue, Valuation & Top Competitors – 2026InfinityApp - Financial Details - CrunchbaseInfinity - 2026 Company Profile, Team, Funding, Competitors ...Infinity: Funding, Investors & Team (Nov 2026) | FundedIQ — Feb 23, 2026 · Infinity is a seed company based in Bengaluru (India), founded in 2023 by Sourav Choraria and Sidhart」（https://tracxn.com/d/companies/infinity/__gPWrnuKiBTLym0y66-ex8h_-AqlNA-4IBZJczIzHOaE・3回目）
+  - 「InfinityApp - Financial Details - Crunchbase — InfinityApp is funded by 3 investors. Script Capital and Liquid 2 Ventures are the most recent investors. Which investors participated in the most funding rounds? Show. Unlock company funding data, including rounds, dates, amounts, and investors.」（https://www.crunchbase.com/organization/infinity-eda4/financial_details・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索12回）
 
 ## Infisical
 - 公式URL：https://infisical.com（given）
@@ -54487,6 +57416,77 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 売上高：記載なし（3回確認済み：公式13頁／PDF・画像1件／外部41頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式13頁／PDF・画像1件／外部41頁・検索12回）
 - 料金：記載なし（3回確認済み：公式13頁／PDF・画像1件／外部41頁・検索12回）
+
+## Inventoro
+- 公式URL：https://inventoro.com（given）
+- 採用・広告の製品：
+  - 「Moving Off Spreadsheets」（https://www.cin7.com/・1回目）
+  - 「Improve Ops Efficiency」（https://www.cin7.com/・1回目）
+  - 「Manage Stock & Production」（https://www.cin7.com/・1回目）
+  - 「Full production and stock control」（https://www.cin7.com/・1回目）
+  - 「Master Cin7 with training resources」（https://www.cin7.com/・1回目）
+  - 「Discover the financial impact of effective inventory management with our proprietary ROI calculator.」（https://www.cin7.com/・1回目）
+  - 「Warehouse Layout Design: Types, Best Practices, and How to Plan Yours」（https://www.cin7.com/・1回目）
+  - 「Say goodbye to inventory chaos. With Cin7 IMS, you can connect suppliers, warehouses, and sales channels into one real-time system, forecast assets with precision, and handle orders with ease — keeping your business ready for anything, every step of the way.」（https://www.cin7.com/・1回目）
+  - 「Processed across all customers」（https://www.cin7.com/・1回目）
+  - 「Streamline Your Production」（https://www.cin7.com/・1回目）
+  - 「Whether you’re gaining control over inventory tracking, growing into multi-channel inventory management, or leaving behind a complex ERP, Cin7 gives you real-time visibility across every product and component, making inventory management streamlined and scalable at any stage.」（https://www.cin7.com/・1回目）
+  - 「From material handling to simple assemblies to complex production, eliminate downtime and keep your costs in check with Cin7’s manufacturing tools. Manage resources, track progress, and」（https://www.cin7.com/・1回目）
+- 製造業の実績：
+  - 「Using 3PLs or Multi-Warehouse」（https://www.cin7.com/・1回目）
+  - 「Every warehouse in sync」（https://www.cin7.com/・1回目）
+  - 「Assembly Manufacturing」（https://www.cin7.com/・1回目）
+  - 「Advanced Manufacturing」（https://www.cin7.com/・1回目）
+  - 「All Manufacturing Features」（https://www.cin7.com/・1回目）
+  - 「Warehouse Layout Design: Types, Best Practices, and How to Plan Yours」（https://www.cin7.com/・1回目）
+  - 「There's more to running a warehouse than piling inventory on shelves. Your warehouse layout.」（https://www.cin7.com/・1回目）
+  - 「Say goodbye to inventory chaos. With Cin7 IMS, you can connect suppliers, warehouses, and sales channels into one real-time system, forecast assets with precision, and handle orders with ease — keeping your business ready for anything, every step of the way.」（https://www.cin7.com/・1回目）
+  - 「“Cin7 Core powers our inventory as the single source of truth from manufacturing to shipping.”」（https://www.cin7.com/・1回目）
+  - 「Automated POs, multi-warehouse transfers.」（https://www.cin7.com/・1回目）
+  - 「Get a break from the complexities of your workday — order management, stock visibility, manufacturing, and sales logistics become second nature with powerful automation.」（https://www.cin7.com/・1回目）
+  - 「From material handling to simple assemblies to complex production, eliminate downtime and keep your costs in check with Cin7’s manufacturing tools. Manage resources, track progress, and」（https://www.cin7.com/・1回目）
+- 日本の担い手：
+  - 「Biography: Tokuji Hayakawa - Inventor of the Mechanical Pencil, Pioneer of Japan's First Crystal Radio and Mass-Produced Black-and-White Television｜生涯現役」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「Biography: Tokuji Hayakawa - Inventor of the Mechanical Pencil, Pioneer of Japan's First Crystal Radio and Mass-Produced Black-and-White Television」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「Tokuji Hayakawa was born in Tokyo in 1893 (Meiji 26). He was given up for adoption at a young age and raised in poverty. He dropped out of elementary school and was sent to work as an apprentice to a metalworker, where he engaged in grueling labor from morning until night.」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「However, the Great Kanto Earthquake of 1923 (Taisho 12) struck Tokuji Hayakawa. He suffered a great tragedy, not only losing his factory but also his beloved family. Furthermore, burdened with heavy debt, he sold the patent for the mechanical pencil he had invented to repay his creditors, lost everything, and moved to Osaka.」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「● Development of Japan's First Crystal Radio」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「Having restarted in Osaka by manufacturing stationery fittings, Tokuji Hayakawa turned his attention to the radio as a new means of information transmission for the era. Although radio broadcasting had not yet begun in Japan at the time, he disassembled imported radios to study their mechanisms and succeeded in assembling the first domestic crystal radio in 1925 (Taisho 14).」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「• The Management of Japan Stationery Manufacturing」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「These were the businessmen who purchased the patent for the mechanical pencil he had painstakingly developed when he was in the depths of despair, having lost his factory in the Great Kanto Earthquake and carrying a massive debt. Letting go of the patent was a painful decision, but this transaction allowed him to pay off his debts in full and paved the way for his comeback in Osaka.」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「• The Craftsmen Who Followed Him to Osaka」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「The person who brought him into contact with a radio that had just been imported from the United States after his comeback in Osaka. Being shown this unknown machine gave him the intuition that an era of new information transmission via audio was arriving, and it became a turning point that shifted his business significantly from stationery manufacturing to the development of domestic radios.」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+  - 「His comrades within the company who overcame difficult research together during the post-war development of television, which no one had yet commercialized. Sharing the philosophy of creating a new culture of video and enriching the world, they overcame repeated failures to realize the mass production of Japan's first black-and-white television.」（https://note.com/eiennotabibito/n/n9071eab03d4c?hl=en・3回目）
+- 規模・親会社：
+  - 「Cin7 (Inventoro was acquired in May 2024) · その他」（https://www.nextfor.ai/ja/products/inventoro-com・3回目）
+  - 「Cin7 (Inventoro was acquired in May 2024)」（https://www.nextfor.ai/ja/products/inventoro-com・3回目）
+  - 「An AI sales forecasting and replenishment tool from Prague, part of Cin7 since 2024.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+  - 「Inventoro is an AI sales forecasting and replenishment tool that started in Prague, built by a team with a background in enterprise supply chain planning. Since 2024 it has been part of Cin7, where its engine powers the platform’s AI forecasting.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+  - 「After the acquisition, the roadmap gravitates towards the Cin7 ecosystem, so confirm current integrations and standalone support if you run a different stack. As with any forecasting tool, judge it on how much of its advice your team actually acts on.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+  - 「Pricing is subscription based and aimed at SMB budgets. Check the current model, since packaging has evolved since the Cin7 acquisition.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+  - 「The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+  - 「The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+  - 「Inventoro Revenue 2025: $770K Est.」（https://getlatka.com/companies/inventoro.com・3回目）
+  - 「Inventoro has not published its revenue. GetLatka estimates it at about $770K a year (September 2025).」（https://getlatka.com/companies/inventoro.com・3回目）
+  - 「Inventoro has 7 employees (September 2025, LinkedIn).」（https://getlatka.com/companies/inventoro.com・3回目）
+  - 「What is Inventoro's revenue?」（https://getlatka.com/companies/inventoro.com・3回目）
+- 連絡先：
+  - 「Pick how much time you’d like and book straight into my calendar. You’ll get a Google Meet link and a confirmation by email.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+- 検索結果の抜粋：
+  - 「Inventoro：AI在庫予測ツール Features, Pricing & Use Cases — 精度は長くきれいな受注履歴に依存し、販売実績のない新商品はデータが溜まるまで予測が弱い。 導入には納期と安全在庫を理解した人材が要る。 その前提がないチームでは、良いソフトでも提案が悪くなる。」（https://www.nextfor.ai/ja/products/inventoro-com・3回目）
+  - 「Inventoro Sales Forecasting | Fortix Ventures — Inventoro is an AI sales forecasting and replenishment tool, part of Cin7 since 2024. Independent advice on pricing since the Cin7 acquisition.」（https://fortix-ventures.com/tools/inventoro/・3回目）
+  - 「Inventoro - LinkedIn — Helping the SMEs forecast future sales and manage inventory like the big players. The roots of Inventoro are based on sophisticated algorithms, that predict sales for each article in the...」（https://www.linkedin.com/company/inventoro/・3回目）
+  - 「Inventoro: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · This approach aims to reduce operational costs by up to 40% and increase revenue by 5% for its users, with its SaaS platform offering paid subscription plans starting from $299 per month.」（https://startupintros.com/orgs/inventoro・3回目）
+  - 「Inventoro Revenue 2025: $770K Est. - getlatka.com — Sep 15, 2026 · How many employees does Inventoro have? Inventoro has 7 employees as of September 2025, according to LinkedIn.」（https://getlatka.com/companies/inventoro.com・3回目）
+  - 「Inventoro 2026 Company Profile: Valuation, Investors ...Inventor Revenue, Funding & Valuation - prospeo.ioInventoro - Crunchbase Company Profile & FundingInventoro Stock Price, Funding, Valuation, Revenue ... — Information on acquisition, funding, investors, and executives for Inventoro. Use the PitchBook Platform to explore the full profile. Inventor generates an estimated annual revenue of $3,33」（https://pitchbook.com/profiles/company/497217-79・3回目）
+  - 「Inventor Revenue, Funding & Valuation - prospeo.ioInventoro - Crunchbase Company Profile & FundingInventoro Stock Price, Funding, Valuation, Revenue ... — Inventor generates an estimated annual revenue of $3,336,645. This revenue figure reflects the company's market position and business performance in its industry. Inventoro is an Al-driven Inventory forecasting, inventory replenishment, and indu」（https://prospeo.io/c/inventor-revenue・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）
 
 ## Inversionspace
 - 公式URL：https://www.inversionspace.com/（given）
@@ -56824,6 +59824,39 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 所在地：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部33頁・検索12回）
 - 料金：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部33頁・検索12回）
 
+## Jutsoo
+- 公式URL：https://www.jutsoo.com/（given）
+- 採用・広告の製品：
+  - 「Bookkeeping isn't the problem.」（https://www.jutsoo.com/・1回目）
+  - 「Four steps, the same every time. Jutsoo does the first two. You own the last two. Nothing posts to your books without your approval.」（https://www.jutsoo.com/・1回目）
+  - 「It reads every line, extracts vendor, tax, and totals, and posts a proper double-entry journal coded to your chart of accounts.」（https://www.jutsoo.com/・1回目）
+  - 「Each entry is queued with the reason it was coded that way, traceable to the source document. Approve, edit, or ask why.」（https://www.jutsoo.com/・1回目）
+  - 「Every entry is a proposal, not a posting. Explainable, traceable to its source document, and queued for your approval. You stay the final word, the client relationship, and the credit.」（https://www.jutsoo.com/・1回目）
+  - 「Proper double-entry books an accountant would sign off on, ready the moment you need them. For tax season, a board update, or a due-diligence request.」（https://www.jutsoo.com/・1回目）
+  - 「VAT and withholding prepared, the moment you need to file.」（https://www.jutsoo.com/・1回目）
+  - 「Real double-entry books on standards your accountant already trusts, protected by the same controls a bank would expect.」（https://www.jutsoo.com/・1回目）
+  - 「Jutsoo reads your data to keep the books. It never moves your funds.」（https://www.jutsoo.com/・1回目）
+  - 「Close faster, with fewer errors, and absorb more volume on the team you already have. Hire later, not now.」（https://www.jutsoo.com/・1回目）
+  - 「Founding-partner pricing.」（https://www.jutsoo.com/・1回目）
+  - 「Priced per legal entity. The more volume, the lower the cost per transaction. Rates locked for life when you join early.」（https://www.jutsoo.com/・1回目）
+- 規模・親会社：
+  - 「For dormant, pre-revenue, or very small entities.」（https://www.jutsoo.com/・1回目）
+- 検索結果の抜粋：
+  - 「Jutsoo - The AI bookkeeper that works ahead, so you sign off — Jutsoo - The AI bookkeeper that works ahead, so you sign off Jutsoo https://www.jutsoo.com」（https://www.jutsoo.com/・3回目）
+  - 「Jutsoo - Crunchbase Company Profile & Funding — Jutsoo - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > jutsoo」（https://www.crunchbase.com/organization/jutsoo・3回目）
+  - 「Jutsoo : All your corporate bank accounts connected under ... — Jutsoo : All your corporate bank accounts connected under ... Y Combinator https://www.ycombinator.com > jutsoo」（https://www.ycombinator.com/companies/jutsoo・3回目）
+  - 「About Jutsoo - The AI that does the busywork — About Jutsoo - The AI that does the busywork Jutsoo https://www.jutsoo.com > about」（https://www.jutsoo.com/about・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
+
 ## Juzibot
 - 公式URL：https://www.juzibot.com/（given）
 - 採用・広告の製品：
@@ -57292,6 +60325,57 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+
+## Kandou AI
+- 公式URL：https://www.kandou.ai/（given）
+- 採用・広告の製品：
+  - 「TSMC presents Demo of the Year award to Kandou AI in Taiwan」（https://www.kandou.ai/・1回目）
+  - 「To build the world's most advanced high-speed connectivity solutions. We believe that the next generation of AI won't be defined by compute alone, but by how efficiently data moves between processors, memory, and systems. AI could transform civilization the way electricity did. But only if it becomes dramatically more accessible. That's what we're solving for.」（https://www.kandou.ai/about・1回目）
+  - 「hire people,」（https://www.kandou.ai/about・1回目）
+  - 「Our customers are at the center of everything. We are obsessed with solving their toughest problems and enabling their success.」（https://www.kandou.ai/about・1回目）
+  - 「Quality without compromise」（https://www.kandou.ai/about・1回目）
+  - 「We build world-class products with uncompromising quality and we always deliver on our commitments.」（https://www.kandou.ai/about・1回目）
+  - 「Prior to joining the financial industry, Srujan conducted cutting edge research in wireless communications and biomedical imaging. He is the author of several technology research publications on new MIMO coding techniques for wireless communications and phase contrast tomography for soft-tissue imaging.」（https://www.kandou.ai/about・1回目）
+  - 「Amin is the Chief Technology Officer and Co-Founder of Kandou AI and is one of Switzerland’s most inspiring entrepreneurs.」（https://www.kandou.ai/about・1回目）
+  - 「Kandou AI is a leading provider of high-speed, energy-efficient chip-to-chip link solutions to improve the way the world connects and communicates.」（https://www.kandou.ai/about・1回目）
+  - 「Taher Madraswala is the Chief Operating Officer of Kandou AI, bringing more than three decades of semiconductor leadership experience across silicon engineering, operations, and global scale-up. He oversees Kandou AI’s engineering and operations, leading execution of the company’s product roadmap from silicon development through customer delivery.」（https://www.kandou.ai/about・1回目）
+  - 「Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon business across automotive, graphics, and specialized silicon programs.」（https://www.kandou.ai/about・1回目）
+  - 「Earlier in his career, Taher served as President and CEO of Open-Silicon, where he led the company’s turnaround to a successful acquisition. He began his career at Intel, HAL Computer Systems, and HCL.」（https://www.kandou.ai/about・1回目）
+- 製造業の実績：
+  - 「Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon business across automotive, graphics, and specialized silicon programs.」（https://www.kandou.ai/about・1回目）
+  - 「The new capital will fund the manufacturing ramp-up of Kandou AI’s high-performance connectivity chips, deepen partnerships with hyperscale and AI infrastructure customers globally, and advance the company’s next-generation chip and IP portfolio targeting multi-terabit connectivity beyond the 448G barrier.」（https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/・3回目）
+  - 「Scaling Production: Manufacturing ramp-up of Kandou AI’s high-performance AI connectivity chips」（https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai・3回目）
+  - 「Axera is designing AI system-on-chips for edge computing applications. The NPU-powered SoCs like the AX650A deliver up to 12 TOPS performance for computer vision in smart cameras and drones. Shenzhen-headquartered, Axera supplies semiconductors to surveillance firms and IoT device manufacturers worldwide.」（https://multiples.vc/private-comps/kandou-ai・3回目）
+- 再販・ホワイトラベル：
+  - 「to commercialize its Regli PCIe 5.0 retimer product. Now rebranded as Kandou AI, the company has shipped over 20 million silicon units using its technology and recently expanded its global engineering footprint with a new design center in Hyderabad, India.」（https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/・3回目）
+- 日本の担い手：
+  - 「Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon business across automotive, graphics, and specialized silicon programs.」（https://www.kandou.ai/about・1回目）
+  - 「【速報】中国 日本人の「ビザ免除措置」2年間延長を発表」（https://newsdig.tbs.co.jp/articles/withbloomberg/2548995・3回目）
+- 規模・親会社：
+  - 「Earlier in his career, Taher served as President and CEO of Open-Silicon, where he led the company’s turnaround to a successful acquisition. He began his career at Intel, HAL Computer Systems, and HCL.」（https://www.kandou.ai/about・1回目）
+  - 「Earlier in his career, he held leadership roles across sales, product marketing, and field applications at Broadcom, Semtech, and PMC-Sierra (now part of Microchip).」（https://www.kandou.ai/about・1回目）
+  - 「Armin Tajalli has been with Kandou AI since 2011, as part of the initiating team of the company. Prior to that, he worked as a post-doctoral fellow with Professor Amin Shokrollahi at EPFL, Lausanne, Switzerland.」（https://www.kandou.ai/about・1回目）
+  - 「He was Product Design Manager at Innovative Silicon S.A., responsible for the development and deployment of Z-RAM® based memory IP for both the embedded and DRAM markets. The technology was licensed by AMD and Hynix Semiconductor, and the company was acquired by Micron Technologies in 2010.」（https://www.kandou.ai/about・1回目）
+  - 「The new capital will fund the manufacturing ramp-up of Kandou AI’s high-performance connectivity chips, deepen partnerships with hyperscale and AI infrastructure customers globally, and advance the company’s next-generation chip and IP portfolio targeting multi-terabit connectivity beyond the 448G barrier.」（https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/・3回目）
+  - 「Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.」（https://multiples.vc/private-comps/kandou-ai・3回目）
+  - 「Kandou AI competitors include listed companies like SemiFive and Xanadu, and private ones like JLQ Technology, Quadric, XINYI Information Technology Ltd and Dixin Gravity Technology.」（https://multiples.vc/private-comps/kandou-ai・3回目）
+  - 「Is Kandou AI publicly listed?」（https://multiples.vc/private-comps/kandou-ai・3回目）
+- 検索結果の抜粋：
+  - 「Kandou AI — Kandou AI Kandou.ai https://w.kandou.com」（https://w.kandou.com/・3回目）
+  - 「Kandou AI raises USD 225 million | GGBa — Kandou AI raises USD 225 million | GGBa Greater Geneva Bern area (GGBa) https://ggba.swiss > Home > Newsroom」（https://ggba.swiss/en/kandou-ai-raises-usd-225-million-to-solve-ais-data-movement-bottleneck/・3回目）
+  - 「Supply Chain Excellence - Kandou AI — Supply Chain Excellence - Kandou AI Kandou.ai https://w.kandou.com > supply-chain-...」（https://w.kandou.com/supply-chain-excellence/・3回目）
+  - 「Kandou AI closes $225m Series A round to break memory ... — Kandou AI closes $225m Series A round to break memory ... Startupticker.ch https://www.startupticker.ch > news」（https://www.startupticker.ch/en/news/kandou-ai-closes-225m-series-a-round-to-break-memory-bottlenecks-in-ai・3回目）
+  - 「Kandou AI 2026 Company Profile - PitchBook — Kandou AI 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/98308-99・3回目）
+  - 「Kandou AI Secures Strategic Funding to Redefine AI ... — Kandou AI Secures Strategic Funding to Redefine AI ... Kandou.ai https://kandou.com > news > 2026-03...」（https://kandou.com/news/2026-03-23-kandou-ai-secures-strategic-funding-to-redefine-ai-connectivity-and-break-memory-bottlenecks-in-ai/・3回目）
+  - 「Kandou AI Valuation, Funding & Investors - Multiples.vc — Kandou AI Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies」（https://multiples.vc/private-comps/kandou-ai・3回目）
+  - 「Kandou AI , the Swiss semiconductor startup that ... - Instagram — Kandou AI , the Swiss semiconductor startup that ... - Instagram Instagram https://www.instagram.com > DWRc...」（https://www.instagram.com/p/DWRcDQkFE55/?hl=ja・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部32頁・検索12回）
 
 ## Kashin
 - 公式URL：https://kashin.app/（given）
@@ -57775,6 +60859,96 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 所在地：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部39頁・検索12回）
 - 料金：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部39頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部39頁・検索12回）
+
+## Kinexon
+- 公式URL：https://www.kinexon.com（given）
+- 採用・広告の製品：
+  - 「Time and labor are lost searching for assets across manufacturing operations. Production is delayed because required items are not available when needed. At the same time, assets remain underutilized simply because their location or status is unknown.​​」（https://kinexon.com/・1回目）
+  - 「Process Flow Management」（https://kinexon.com/・1回目）
+  - 「Relax. We Keep Your Inudtsiral Processes Flowing.」（https://kinexon.com/・1回目）
+  - 「Fragmented manual scans and processes make manufacturing in OEM and MRO operations hard to control. Process deviations go unnoticed, manual scans and bookings waste time and slow execution whilst, lacking real-time visibility reduces transparency and compliance.」（https://kinexon.com/・1回目）
+  - 「Process Flow Management connects shopfloor movements with ERP, MES, and WMS in real time. It detects process deviations instantly, triggers automated notifications, and replaces manual bookings with event-driven updates to reduce WIP and support end-to-end manufacturing automation.」（https://kinexon.com/・1回目）
+  - 「Automated intralogistics is within reach, but every use case requires a different type of mobile robot. This slows down onboarding for each VDA 5050 robot, increases operational effort due to fragmented, proprietary software, and prevents true synchronization.」（https://kinexon.com/・1回目）
+  - 「Mobile Robot Fleet Management unifies all mobile robots from any vendor in one platform. Reduced onboarding and centralized operations drive ROI, while synchronized orchestration keeps high utilization high and assure operations running at 24/7 at scale.」（https://kinexon.com/・1回目）
+  - 「Forklifts remain the largest blind spot in shopfloor automation causing reliance on manual updates, lack of transport transparency, and limited availability of real-time data for process optimization.」（https://kinexon.com/・1回目）
+  - 「Forklift Fleet Execution closes the gap. Forklifts are digitized and tracked in real time, connected to production systems, and guided intelligently to increase utilization rates, lower operational costs, and maximize throughput.」（https://kinexon.com/・1回目）
+  - 「Manual processes and fragmented systems still dominate intralogistics. Lack of transparency across inventory, supply, and yard operations drives inefficiencies and delays. Slow material flow risks production stops.」（https://kinexon.com/・1回目）
+  - 「Every second counts in takt-driven vehicle production. A single faulty tightening can become a safety risk - and every minute of downtime equals the loss of one vehicle’s value.」（https://kinexon.com/・1回目）
+  - 「Assembly Line Control tracks the location of vehicles and worker tools in real time to automate manual assembly operations and enable production supervisors to take immediate action in emergency cases. Eliminate downtime risk,leverage wireless tools, and keep takt time on track.」（https://kinexon.com/・1回目）
+- 製造業の実績：
+  - 「The Industrial Operating System | KINEXON」（https://kinexon.com/・1回目）
+  - 「Industrial Asset Tracking」（https://kinexon.com/・1回目）
+  - 「Stop Searching. We Make Your Industrial Assets Work.」（https://kinexon.com/・1回目）
+  - 「Time and labor are lost searching for assets across manufacturing operations. Production is delayed because required items are not available when needed. At the same time, assets remain underutilized simply because their location or status is unknown.​​」（https://kinexon.com/・1回目）
+  - 「Industrial Asset Tracking digitizes all movable assets with UWB, RFID, BLE, or GPS to effortlessly trace their location in real time, enhancing visibility for employees. Save search times, lower operational costs, and increase throughput.​」（https://kinexon.com/・1回目）
+  - 「Fragmented manual scans and processes make manufacturing in OEM and MRO operations hard to control. Process deviations go unnoticed, manual scans and bookings waste time and slow execution whilst, lacking real-time visibility reduces transparency and compliance.」（https://kinexon.com/・1回目）
+  - 「Process Flow Management connects shopfloor movements with ERP, MES, and WMS in real time. It detects process deviations instantly, triggers automated notifications, and replaces manual bookings with event-driven updates to reduce WIP and support end-to-end manufacturing automation.」（https://kinexon.com/・1回目）
+  - 「Zero Faults. Built for Automotive OEMs.​」（https://kinexon.com/・1回目）
+  - 「—to create a unified digital foundation for Physical AI across industrial operations.」（https://kinexon.com/・1回目）
+  - 「ROI at top 3 A&D manufacturer」（https://kinexon.com/・1回目）
+  - 「cost saving per year at BMW, across 16 plants」（https://kinexon.com/・1回目）
+  - 「Built for highest precision and 24/7 operations, our industrial-grade platform is trusted by leaders in Automotive, Aerospace and Defense, Machinery, and Equipment.​」（https://kinexon.com/・1回目）
+- 再販・ホワイトラベル：
+  - 「Fragmented manual scans and processes make manufacturing in OEM and MRO operations hard to control. Process deviations go unnoticed, manual scans and bookings waste time and slow execution whilst, lacking real-time visibility reduces transparency and compliance.」（https://kinexon.com/・1回目）
+  - 「Zero Faults. Built for Automotive OEMs.​」（https://kinexon.com/・1回目）
+  - 「at top 3 A&D OEM」（https://kinexon.com/・1回目）
+  - 「Accelerate time to value with easy installation, software deployment in less than a week, and payback in under six months—all backed by proven industrial expertise across SMEs, MROs, and OEMs.」（https://kinexon.com/solutions/forklift-fleet-execution・1回目）
+  - 「Premium automotive OEMs rely on KINEXON's solution Assembly Line Control to operate production-critical use cases with highest accuracy on a global scale to achieve significant operational savings.」（https://kinexon.com/industries/automotive・1回目）
+  - 「Discover how the premium automotive OEMs achieve」（https://kinexon.com/industries/automotive・1回目）
+  - 「Missing orders and tools cause costly delays in aerospace manufacturing and MRO. In just 15 minutes, learn how real-time tracking helps leading OEMs eliminate blind spots, cut search times, and keep operations flowing.」（https://kinexon.com/company/events・1回目）
+  - 「KINEXON Sports Partner Program - Team Up With Us Now!」（https://kinexon-sports.com/partner/・3回目）
+- 日本の担い手：
+  - 「KINEXON | Sportajapan」（https://www.sportajapan.com/service/kinexon・3回目）
+  - 「』は最新鋭テクノロジーを急速に成長する日本のスポーツ市場 へ正式に導入を開始」（https://kinexon-sports.com/sporta-japan/・3回目）
+  - 「パートナーシップ締結後、スポヲタ社は日本のトップチームやリーグに『KINEXON』のテクノロジーを提供している」（https://kinexon-sports.com/sporta-japan/・3回目）
+  - 「アジア初！トラッキングシステム「KINEXON」導入のお知らせ | アルバルク東京」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「いつもアルバルク東京へのご声援ありがとうございます」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「この度、アルバルク東京では、常にBリーグ、日本バスケ界の先頭に立ち、アジア、そして世界とも戦えるチームを作るために、NBAの22チームをはじめ欧米のトップクラブが導入するトラッキングシステム「KINEXON(キネクソン)」を、日本国内だけでなくアジア初のチームとして導入いたしました」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「今後は日本国内における「KINEXON」取扱独占権を持つスポヲタ株式会社と協働で、チームでの活用を進めていきます」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「https://www.sportajapan.com/kinexon」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「』をビジョンとして、欧米などの最新テクノロジーを活用しながら、日本スポーツの幅広い競技、領域において、新たな価値創造、及び向上の支援を行っています」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「社名：スポヲタ株式会社｜Sporta Corp.」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「https://sportajapan.com/」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「KINEXON | Locaris Japan」（https://locaris.co.jp/kinexon/・3回目）
+- 規模・親会社：
+  - 「Industrial Asset Tracking digitizes all movable assets with UWB, RFID, BLE, or GPS to effortlessly trace their location in real time, enhancing visibility for employees. Save search times, lower operational costs, and increase throughput.​」（https://kinexon.com/・1回目）
+  - 「Material Flow Orchestration uses RFID, UWB, BLE, or GPS to track carriers, boxes, and components, visualize their location and status. Automate material flows end-to-end based on real-time asset movements — the foundation of reliable intralogistics automation.」（https://kinexon.com/・1回目）
+  - 「are tracked every day. Our platform scales effortlessly across AMRs, carriers, goods, and assets, supporting RFID, UWB, BLE, GPS, and vSLAM technologies.」（https://kinexon.com/・1回目）
+  - 「Stop searching for orders, carriers, or equipment via real-time digital twin and mobile Search&Find」（https://kinexon.com/company/kinexon-sports・1回目）
+  - 「Stop searching for orders, carriers, or equipment via real-time digital twin and mobile Search&Find」（https://kinexon.com/company/partner・1回目）
+  - 「Digitize movable assets attached with UWB, BLE and RFID tags to effortlessly trace their location, enhancing visibility for employees. Efficiently manage the automated flows of digitized assets, identifying and reducing bottlenecks.」（https://kinexon.com/solutions/asset-tracking・1回目）
+  - 「The specific production environment has an influence on the accuracy as well as on the number of anchors. Generally, anchors are arranged in a rough grid every 10-20 meters. Based on our project experience, you should calculate with six to nine anchors for 1000sqm. This can vary individually for each customer.」（https://kinexon.com/solutions/asset-tracking・1回目）
+  - 「displays relevant information for shopfloor employees.」（https://kinexon.com/solutions/order-tracking-process-management・1回目）
+  - 「Save up to 20% of time for shopfloor employees」（https://kinexon.com/solutions/order-tracking-process-management・1回目）
+  - 「Keep production managers, as well as shopfloor employees, updated on crucial process steps, quality issues, and material requests. Critical business events triggered by the movements and identification of physical production orders and materials alert responsible employees in real-time in case of custom process violations.」（https://kinexon.com/solutions/order-tracking-process-management・1回目）
+  - 「offers open APIs for seamless integration with third-party systems, eliminating error-prone and time consuming manual transportation requests and confirmations when orders arrive at physical workstations.」（https://kinexon.com/solutions/amr-agv-fleet-management・1回目）
+  - 「The Journey of a Fortune 500 Company」（https://kinexon.com/industries/aerospace-defense・1回目）
+- 連絡先：
+  - 「info@kinexon-industries.com」（https://kinexon.com/company/careers・1回目）
+  - 「Want to Learn More About Our Ecosystem? Contact Us Now!」（https://kinexon.com/company/partner・1回目）
+  - 「Want to Learn More About Our Ecosystem? Contact Us Now!」（https://kinexon.com/company/partner/sap・1回目）
+  - 「Contact us today to learn more!」（https://kinexon.com/resources/blog/kinexon-joins-zebra-partnerconnect-program-as-isv・3回目）
+  - 「B2B email lists」（https://growjo.com/company/KINEXON・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/KINEXON・3回目）
+- 検索結果の抜粋：
+  - 「KINEXON | Sportajapan - スポヲタ株式会社 — KINEXON | Sportajapan - スポヲタ株式会社 スポヲタ株式会社 https://www.sportajapan.com > service > kinexon」（https://www.sportajapan.com/service/kinexon・3回目）
+  - 「次世代の選手パフォーマンスデータ取得・分析システム — 次世代の選手パフォーマンスデータ取得・分析システム KINEXON Sports https://kinexon-sports.com > sporta-japan」（https://kinexon-sports.com/sporta-japan・3回目）
+  - 「アジア初！トラッキングシステム「 KINEXON 」 導入 のお知らせ — アジア初！トラッキングシステム「 KINEXON 」 導入 のお知らせ アルバルク東京 https://www.alvark-tokyo.jp > news > detail」（https://www.alvark-tokyo.jp/news/detail/id=15443・3回目）
+  - 「【 導入 実績】株式会社FOCSが『 KINEXON IMU ... - Instagram — 【 導入 実績】株式会社FOCSが『 KINEXON IMU ... - Instagram Instagram https://www.instagram.com > ...」（https://www.instagram.com/p/DcKZyipGy4G/・3回目）
+  - 「ハンドボールチームとしてはアジア初！ 『 KINEXON IMU』を ... — ハンドボールチームとしてはアジア初！ 『 KINEXON IMU』を ... BRAVEKINGS https://bravekings.com > archives > activitielist > ハンドボ...」（https://bravekings.com/archives/activitielist/%E3%83%8F%E3%83%B3%E3%83%89%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%81%E3%83%BC%E3%83%A0%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AF%E3%82%A2%E3%82%B8%E3%82%A2%E5%88%9D%EF%BC%81-%E3%80%8Ekinexon-imu%E3%80%8F・3回目）
+  - 「KINEXON - Locaris Japan — KINEXON - Locaris Japan Locaris Japan https://locaris.co.jp > kinexon」（https://locaris.co.jp/kinexon/・3回目）
+  - 「アジア初！最新鋭トラッキングシステム『 KINEXON 』を ... — アジア初！最新鋭トラッキングシステム『 KINEXON 』を ... PR TIMES https://prtimes.jp > 商品サービス」（https://prtimes.jp/main/html/rd/p/000000008.000047488.html・3回目）
+  - 「KINEXON Sports (@kinexonsports) - Instagram — KINEXON Sports (@kinexonsports) - Instagram Instagram https://www.instagram.com > kinexon...」（https://www.instagram.com/kinexonsports/・3回目）
+  - 「KINEXON Sports » Industries » — KINEXON Sports » Industries » KINEXON https://kinexon.com > kinexon-sports」（https://kinexon.com/company/kinexon-sports・3回目）
+  - 「Customer Case Studies - KINEXON — Customer Case Studies - KINEXON KINEXON https://kinexon.com > case-studies」（https://kinexon.com/resources/case-studies・3回目）
+  - 「KINEXON | LinkedIn — KINEXON | LinkedIn LinkedIn https://ca.linkedin.com > kinexon」（https://ca.linkedin.com/company/kinexon・3回目）
+  - 「BMW Relies on KINEXON to Bring Production to the Next Level — BMW Relies on KINEXON to Bring Production to the Next Level KINEXON https://kinexon.com > case-study > b...」（https://kinexon.com/resources/case-study/bmw-relies-on-kinexon-to-bring-production-to-the-next-level・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）
 
 ## Kinside
 - 公式URL：https://www.kinside.com（given）
@@ -64734,6 +67908,55 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
 
+## Lyten
+- 公式URL：https://lyten.com（given）
+- 採用・広告の製品：
+  - 「PRODUCTION www.durr.com U R R」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「lithium-ion and represent an alternative to expensive and Continuous, lane and intermittent patterns」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「Scalable roll-to-roll process」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「The company is an early-stage advanced materials and In situ measurement/prompt display for」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「battery developer focused on the development and process feedback」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「development process, Lyten invested in a cell pilot line to」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「Durr proposed a LabCoater, which provides a reverse comma」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「support pilot line battery cell production. Based on initial work」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「Beyond Durr's LabCoater capabilities, their production coater」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「production. Finally, Durr's process development support」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「from the lab since Durr offers both onsite support and process」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「in the U.S. to produce lithium-sulfur batteries to meet evolving」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+- 製造業の実績：
+  - 「https://lyten.com/news/lyten-achieves-breakthrough-in-lithium-sulfur-battery-technology-for-ev-and-aerospace-applications/」（https://troy-technical.jp/lyten%E3%80%813d%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A7%E3%83%B3%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E7%A1%AB%E9%BB%84%E9%9B%BB%E6%B1%A0%E6%8A%80%E8%A1%93%E3%81%A7/・3回目）
+  - 「wide range of applications in automotive, aerospace, defense,」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「capacity and build its first lithium-sulfur cell gigafactory.」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「Subject to change. The information in this case study contains only general descriptions or performance characteristics which may vary in actual cases. The requested performance」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「shifting focus to build out the teams within their automotive, battery pilot, and carbon fab silos.」（https://clmsearch.com/case-study/lyten/・3回目）
+- 日本の担い手：
+  - 「中国、韓国、日本」（https://note.com/coreinsights_75/n/naea742912f65・3回目）
+- 規模・親会社：
+  - 「3,000の子会社」（https://note.com/coreinsights_75/n/naea742912f65・3回目）
+- 連絡先：
+  - 「info@troy-technical.jp」（https://troy-technical.jp/lyten%E3%80%813d%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A7%E3%83%B3%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E7%A1%AB%E9%BB%84%E9%9B%BB%E6%B1%A0%E6%8A%80%E8%A1%93%E3%81%A7/・3回目）
+  - 「E-mail: sales.cts(ddurrusa.com」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+- 検索結果の抜粋：
+  - 「Lyten — Lyten is building a vertically integrated battery platform, from minerals to electrodes to batteries to packs and systems. All manufactured by Lyten in the US and EU to deliver a sovereign solution to resilient power, delivered literally anywhere in the world.」（https://lyten.com/・3回目）
+  - 「Lytenはエナジー・ソリューションズ・パシフィックと提携し、太平洋諸... — Nov 5, 2026 · Lyten Inc. は、このニュースブリーフの作成に使用されたオリジナルのコンテンツを2026年11月5日に公開し、そこに含まれる情報について単独で責任を負います。」（https://www.webull.co.jp/news-detail/15873857887575041・3回目）
+  - 「Lyten、3Dグラフェンを用いたリチウム硫黄電池技術で画期的な進展を発... — Sep 21, 2026 · 米国のLyten社は、独自の3Dグラフェン材料「LytCel」を活用したリチウム硫黄電池技術でブレークスルーを達成したと発表しました。 この技術は、リチウム硫黄電池の主要課題であるポリスルフィドシャトル効果の抑制とリチウム金属負極の安定性向上」（https://troy-technical.jp/lyten、3dグラフェンを用いたリチウム硫黄電池技術で/・3回目）
+  - 「Latest News Archives - Energy Storage | AI Data ... - Lyten — Oct 26, 2026 · Lyten’s Voltpack Mobile System (VMS), brought to Fiji by Energy Solutions Pacific Ltd. in collaboration with Investment Fiji, now provides reliable day-and-night power to the remote village of Yasawa i Rara.」（https://lyten.com/category/latest-news/・3回目）
+  - 「米Lyten、ノースボルトのスウェーデン拠点を買収完了…16GWhの電池製造... — Mar 3, 2026 · この買収により、Lytenは16GWhの既存電池製造能力、160ヘクタール以上の土地、製造拡大を支えるインフラと建物、そして欧州最大かつ最先端の電池 ...」（https://response.jp/article/2026/03/03/408105.html・3回目）
+  - 「Lyten - Wikipedia — Lyten has developed lithium–sulfur (Li–S) battery cells as a lightweight alternative to conventional lithium-ion batteries. [17] The company’s batteries are designed without cobalt, nickel, or manganese minerals that are both geopolitically sensitive and environmentally costly to mine.」（https://en.wikipedia.org/wiki/Lyten・3回目）
+  - 「Lyten — Lyten colocates battery manufacturing with data centers, delivering shovel ready, permitted, battery backed up power infrastructure for gigawatt scale AI compute. The industrial hub reimagined: highly trained jobs, clean and resilient power and future proof manufacturing.」（https://lyten.com/・3回目）
+  - 「About Us - Energy Storage | AI Data Center Power ... - Lyten — “Brings 15+ years of leadership in batteries, cells, and energy technologies. Formerly with Nokia, Microsoft, Foxconn, and Northvolt, he combines deep R&D expertise with international experience, driving lithium-ion innovation and accelerating Lyten’s lithium-sulfur development.”」（https://lyten.com/about-us/・3回目）
+  - 「Lyten | LinkedIn — The energy transition, data centers, and advanced manufacturing is reshaping global demand for power. Lyten is focused on delivering the energy infrastructure these industries need; manufactured...」（https://jp.linkedin.com/company/lyten-inc・3回目）
+  - 「Lyten - Powering Critical Infrastructure - Energy Storage — Lyten colocates battery manufacturing with data centers, delivering shovel ready, permitted, battery backed up power infrastructure for gigawatt scale AI compute. The industrial hub reimagined: highly trained jobs, clean and resilient power and future proof manufacturing.」（https://lyten.com/・3回目）
+  - 「CASE STUDY Lyten develops breakthrough lithium- sulfur EV ... — SOLUTION recipe development and a slot die coating method for lon er coating length. This helps to support pilot line battery cell production. Based on initial work at the Battery Innovation Center in Indiana, Lyten had experience with and confidence in Dürr’s LabCoater, enabling Lyten’s 3D graphene-based cat」（https://www.durr.com/fileadmin/durr.com/01_Products/03_Environmental_Technology/01_Exhaust_Gas_Air_Pollution_Control/Dateien/duerr-lyten-case-study.pdf・3回目）
+  - 「Lyten - CLM Search — As Lyten transitioned from prototype to pilot line, they partnered with us to hire 14 strategic leaders and engineers – including 7 at VP or Director Level. Our placements supported their $200M Series B raise and the launch of the US’s first lithium-sulfur battery pilot line.」（https://clmsearch.com/case-study/lyten/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+
 ## LİVMAK MAKİNE MÜHENDİSLİK İTH. İHR. SAN. VE TİC. LTD. ŞTİ.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -70556,6 +73779,49 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
 
+## Mikron
+- 公式URL：https://mikron.com（given）
+- 採用・広告の製品：
+  - 「Creating value with passion for precision」（https://www.mikron.com/en・1回目）
+  - 「Mikron is the leading partner for high performance production systems to manufacture complex and precise components in high volumes.」（https://www.mikron.com/en・1回目）
+  - 「The Mikron Group develops, produces and markets highly precise, productive and adaptable automation solutions, machining systems and cutting tools. Rooted in the Swiss culture of innovation, Mikron is a global partner to companies in the pharmaceutical, medtech, consumer goods, automotive, and general engineering industries.」（https://www.mikron.com/en・1回目）
+  - 「The Mikron Group enables its customers to increase quality and industrial productivity. The Group has over 100 years of experience, state-of-the-art technologies, and a global service.」（https://www.mikron.com/en・1回目）
+  - 「Mikron’s global footprint allows for a wide range of career opportunities in a variety of positions. Which one is right for you?」（https://www.mikron.com/en・1回目）
+  - 「Technology Center & Customer Projects」（https://us.mikrontool.com/en・3回目）
+  - 「Drilling lead-free brass is no longer a problem」（https://us.mikrontool.com/en・3回目）
+  - 「Search by product family」（https://us.mikrontool.com/en・3回目）
+  - 「Customized Profile Milling Cutters」（https://us.mikrontool.com/en・3回目）
+  - 「Drilling lead-free brass is no longer a problem with new “crazy” high performance drills」（https://us.mikrontool.com/en・3回目）
+  - 「Mikron Tool establishes new US production plant and warehouse in Illinois」（https://us.mikrontool.com/en・3回目）
+  - 「Mikron Tool and NS TOOL: A reinforced alliance for North American precision」（https://us.mikrontool.com/en・3回目）
+- 製造業の実績：
+  - 「The Mikron Group develops, produces and markets highly precise, productive and adaptable automation solutions, machining systems and cutting tools. Rooted in the Swiss culture of innovation, Mikron is a global partner to companies in the pharmaceutical, medtech, consumer goods, automotive, and general engineering industries.」（https://www.mikron.com/en・1回目）
+  - 「The Mikron Group enables its customers to increase quality and industrial productivity. The Group has over 100 years of experience, state-of-the-art technologies, and a global service.」（https://www.mikron.com/en・1回目）
+  - 「Solutions for manufacturing excellence」（https://www.mikron.com/en・1回目）
+  - 「Mikron Tool establishes new US production plant and warehouse in Illinois」（https://us.mikrontool.com/en・3回目）
+  - 「Solutions for manufacturing excellence」（https://www.mikron.com/en/automation・3回目）
+  - 「Electrical / Industrial」（https://www.mikron.com/en/automation・3回目）
+  - 「Mikron Automation and 3P innovation announce strategic partnership for integrated DPI manufacturing solution」（https://www.mikron.com/en/automation・3回目）
+- 日本の担い手：
+  - 「Asia, Oceania and Japan」（https://www.mikron.com/en/automation・3回目）
+- 規模・親会社：
+  - 「With more than 4,500 assembly and test systems in use worldwide, our team of over 1,000 qualified employees have unique process expertise and the rigor for complex project management in a wide range of industries.」（https://www.mikron.com/en/automation・3回目）
+- 連絡先：
+  - 「We are your trusted partner who is with you every step of the way, from initial concept to high performance assembly solutions. Contact us to learn more about how we can support your unique needs.」（https://www.mikron.com/en/automation・3回目）
+- 検索結果の抜粋：
+  - 「Mikron Group - Wikipedia — Mikron Group (Russian: Группа Микрон) is a manufacturer of semiconductor devices in Russia. [citation needed] It has manufacturing facilities in Zelenograd, St.Petersburg and Voronezh.」（https://en.wikipedia.org/wiki/Mikron_Group・3回目）
+  - 「Mikron Group | Mikron Group — Mikron is the leading partner for high performance production systems to manufacture complex and precise components in high volumes. The Mikron Group develops, produces and markets highly precise, productive and adaptable automation solutions, machining systems and cutting tools.」（https://www.mikron.com/en・3回目）
+  - 「Passion for cutting tools since 1998 - Mikron Tool — Mikron Tool came into existence in 1998 out of the former Tools department of the Rotary Transfer Machines manufacturer Mikron SA Agno as a result of the many decades of experience in the development and manufacturing of various types of drill bits for these machines.」（https://us.mikrontool.com/en・3回目）
+  - 「Automation | Mikron Group — With Mikron, you benefit from an agile organization with decades of complex process expertise, scalable automated assembly solutions, highly comprehensive customer services and global coverage.」（https://www.mikron.com/en/automation・3回目）
+  - 「Products | Mikrontool — Inside Mikron tool Who we are History Why Mikron Tool Global Presence Our Brand Careers」（https://www.mikrontool.com/en/Products・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+
 ## Miliopay
 - 公式URL：https://www.miliopay.com（given）
 - 採用・広告の製品：
@@ -72233,6 +75499,82 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 所在地：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）
+
+## Moment Energy
+- 公式URL：https://momentenergy.com（given）
+- 採用・広告の製品：
+  - 「From reengineered EV batteries to the finished system, our products are certified to the UL standards North American sites require and listed by a Nationally Recognized Testing Laboratory (NRTL).」（https://www.momentenergy.com/・1回目）
+  - 「Batteries come from vehicles already on North American roads and are reengineered at our facilities in Surrey, BC and Austin, TX.」（https://www.momentenergy.com/・1回目）
+  - 「Nova is built with reengineered EV batteries. As packs age, we swap them out, while the enclosure, power electronics and controls stay in place, providing over 20 years of safe, reliable clean energy.」（https://www.momentenergy.com/・1回目）
+  - 「Cuts demand charges, shifts use to cheaper time-of-use rates and earns from demand response programs.」（https://www.momentenergy.com/・1回目）
+  - 「Seamless backup through prolonged outages, plus demand response that eases strain on a stretched regional grid.」（https://www.momentenergy.com/・1回目）
+  - 「Protect productivity and avoid costly downtime during grid disruptions with reliable backup power.」（https://www.momentenergy.com/・1回目）
+  - 「Power commercial EV chargers without straining the grid, for faster and more affordable fleet charging.」（https://www.momentenergy.com/・1回目）
+  - 「Buy energy when prices are low, then sell or use it when they are high.」（https://www.momentenergy.com/・1回目）
+  - 「Energy price over a day」（https://www.momentenergy.com/・1回目）
+  - 「Charge overnight at low prices, then discharge into the evening price peak.」（https://www.momentenergy.com/・1回目）
+  - 「Yes. Our cloud platform provides 24/7 monitoring, data logging and performance insights.」（https://www.momentenergy.com/・1回目）
+  - 「Nova adapts to how each site uses power. A few of the industries we serve are below, and it works for practically any other kind of commercial or industrial building.」（https://www.momentenergy.com/・1回目）
+- 製造業の実績：
+  - 「Our EV battery repurposing Megafactory」（https://www.momentenergy.com/・1回目）
+  - 「Domestic manufacturing」（https://www.momentenergy.com/・1回目）
+  - 「Nova adapts to how each site uses power. A few of the industries we serve are below, and it works for practically any other kind of commercial or industrial building.」（https://www.momentenergy.com/・1回目）
+  - 「Nova at a manufacturing plant」（https://www.momentenergy.com/・1回目）
+  - 「Some of the world's largest energy companies, automakers and institutional investors are behind what we build, from our first deployments to our next factory.」（https://www.momentenergy.com/・1回目）
+  - 「How Battery Energy Storage Can Serve Manufacturing | Moment Energy」（https://www.momentenergy.com/industries/manufacturing・1回目）
+  - 「Manufacturers use Nova BESS to lower energy costs, prevent costly downtime, and reduce CO₂e emissions by using stored renewable energy instead of high-carbon grid power.」（https://www.momentenergy.com/industries/manufacturing・1回目）
+  - 「Reduce peak demand surcharges by up to 35% across heavy manufacturing cycles.」（https://www.momentenergy.com/industries/manufacturing・1回目）
+  - 「Every hour the grid goes down costs food & beverage plants up to $260,000 in spoiled inventory, halted lines, and compliance penalties. Battery backup keeps your cold chain running seamlessly.」（https://www.momentenergy.com/industries/food-beverage・1回目）
+  - 「Grid outages damage paper production lines and freeze operations. Nova provides instant backup power so your mill avoids multi-hour restart costs.」（https://www.momentenergy.com/industries/paper-forestry・1回目）
+  - 「From a home garage in Surrey to the world’s first repurposed battery gigafactory.」（https://www.momentenergy.com/about-us・1回目）
+  - 「Announced US $15 million Series A funding (co‐led by Amazon Climate Pledge Fund & Voyager Ventures) to build the world’s first repurposed battery gigafactory in the U.S.」（https://www.momentenergy.com/about-us・1回目）
+- 日本の担い手：
+  - 「日本の与党議員、IUU漁業への認識を高める議員グループを結成」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/・3回目）
+  - 「日本の衆議院、比例代表の31議席削減法案を可決」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/・3回目）
+  - 「Citizenがオープンハート機械式腕時計4機種を日本で発表」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/・3回目）
+  - 「東京ガスシリコンバレーCVCが加Moment Energyに出資｜IZM」（https://note.com/izumahiroaki/n/n697bc244da3a・3回目）
+  - 「東京ガスシリコンバレーCVCが加Moment Energyに出資」（https://note.com/izumahiroaki/n/n697bc244da3a・3回目）
+  - 「Evok Innovations（リード）、Liberty Mutual Investments、東京ガスのCVC「Acario」、AmazonのClimate Pledge Fund、In-Q-Telなどが参加しています」（https://note.com/izumahiroaki/n/n697bc244da3a・3回目）
+  - 「東京ガスが出資していることは、日本のエネルギー業界にとっても注目すべき動向です」（https://note.com/izumahiroaki/n/n697bc244da3a・3回目）
+  - 「日本でも今後、EV普及に伴い使用済み電池が大量に発生します」（https://note.com/izumahiroaki/n/n697bc244da3a・3回目）
+  - 「特に、再エネ拡大に伴う系統安定化・ピークカット用途のコスト低減策として、セカンドライフBESSは日本でも検討に値するアプローチです」（https://note.com/izumahiroaki/n/n697bc244da3a・3回目）
+  - 「Tokyo Gas Silicon Valley CVC Invests in Moment Energy｜IZM」（https://note.com/izumahiroaki/n/n697bc244da3a?hl=en・3回目）
+  - 「Tokyo Gas Silicon Valley CVC Invests in Moment Energy」（https://note.com/izumahiroaki/n/n697bc244da3a?hl=en・3回目）
+  - 「Participants include Evok Innovations (lead), Liberty Mutual Investments, Tokyo Gas's CVC 'Acario,' Amazon's Climate Pledge Fund, and In-Q-Tel. Tokyo Gas's investment is a noteworthy development for the Japanese energy industry.」（https://note.com/izumahiroaki/n/n697bc244da3a?hl=en・3回目）
+- 規模・親会社：
+  - 「From reengineered EV batteries to the finished system, our products are certified to the UL standards North American sites require and listed by a Nationally Recognized Testing Laboratory (NRTL).」（https://www.momentenergy.com/・1回目）
+  - 「Turn your EV batteries into revenue.」（https://www.momentenergy.com/industries/manufacturing・1回目）
+  - 「Turn your EV batteries into revenue.」（https://www.momentenergy.com/industries/data-centers・1回目）
+  - 「Turn your EV batteries into revenue.」（https://www.momentenergy.com/industries/public-institutions・1回目）
+  - 「Turn your EV batteries into revenue.」（https://www.momentenergy.com/industries/transportation-logistics・1回目）
+  - 「Turn your EV batteries into revenue.」（https://www.momentenergy.com/industries/food-beverage・1回目）
+  - 「Turn your EV batteries into revenue.」（https://www.momentenergy.com/industries/paper-forestry・1回目）
+  - 「Identifying opportunities, building strategic partnerships, and closing deals to drive revenue growth and expand deployment of our energy storage solutions.」（https://www.momentenergy.com/join-us・1回目）
+  - 「Stock options for employees.」（https://www.momentenergy.com/join-us・1回目）
+  - 「Unlock revenue streams」（https://www.momentenergy.com/repurpose・1回目）
+  - 「See how you can turn your batteries into revenue.」（https://www.momentenergy.com/repurpose・1回目）
+  - 「Submit the inquiry form with the details you have. Our team reviews the pack, confirms eligibility and offers fair-market pricing, then coordinates transport. On arrival we run intake testing and prepare the pack for repurposing.」（https://www.momentenergy.com/repurpose・1回目）
+- 検索結果の抜粋：
+  - 「Moment Energy | Reengineered EV Batteries for Safe, Reliable ... — Moment Energy empowers commercial and industrial clients across North America to reduce operational costs, increase energy resilience for business, and achieve sustainability goals.」（https://www.momentenergy.com/・3回目）
+  - 「【中古EV電池が電力源に】Moment Energy、4000万ドル調達、中古電池で... — May 7, 2026 · 実現性の根拠 Moment Energyは既に商業導入実績を積み、4000万ドル調達も完了している。 EV市場の成熟により中古バッテリ供給は今後数年で急拡大する見込みで、原料調達の不確実性は低い。」（https://acstudio.jp/moment-energy「『ev中古バッテリ』ai電力需要の『first-life』に手を/・3回目）
+  - 「Moment Energyが中古EV電池を再活用して4000万ドルを調達 — May 5, 2026 · Moment Energyが中古EV電池を独自BMSで再活用し、UL認証の下でシリーズBで4000万ドルを調達、累計調達額は1億ドル超に達しました。」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/・3回目）
+  - 「東京ガスシリコンバレーCVCが加Moment Energyに出資｜IZM — May 10, 2026 · 日本の電力業界へのインプリケーション 日本でも今後、EV普及に伴い使用済み電池が大量に発生します。 Moment Energyのビジネスモデルは、国内外での「電池の第二の人生（セカンドライフ）」活用の有力な参照事例となります。」（https://note.com/izumahiroaki/n/n697bc244da3a・3回目）
+  - 「セカンドライフ蓄電池：Moment Energyが4,000万米ドルのシリーズBを調... — May 12, 2026 · Moment Energyが4,000万米ドルを調達し、退役EVバッテリーを活用した国内蓄電サプライチェーンの構築を加速します。」（https://blog.vancouverimpact.org/moment-energy-second-life-storage/・3回目）
+  - 「English – Moment Energy — End-to-end solutions in energy and construction. From energy infrastructure to high-quality construction, two business lines under one corporate discipline. Each service deepens within its own field; brought together, they create a turnkey project.」（https://www.momentenerji.com/en/・3回目）
+  - 「About Moment Energy | Powering a Circular Future Through ... — Moment Energy is a clean tech company repurposing EV batteries to create safe, reliable, and sustainable energy storage solutions.」（https://www.momentenergy.com/about-us・3回目）
+  - 「Moment Energy | LinkedIn — Moment Energy | LinkedInのフォロワー数18,351人。Repurpose. Recharge. Reimagine. | Want to save the world? So do we. That’s why we started Moment Energy, a cleantech company that’s helping to build a sustainable economy through battery energy storage systems made from repurposed electric vehicle batteries.」（https://jp.linkedin.com/company/momentenergy・3回目）
+  - 「About – Moment Energy — As Moment Energy and Moment Construction, our two independent specialist teams come together under a single corporate discipline. Today we are growing with more than 182 completed projects, work delivered across 18+ provinces, and long-term partnerships built with leading organizations in the energy and construction sectors.」（https://www.momentenerji.com/en/about/・3回目）
+  - 「Resources & Case Studies | Learn More About Moment Energy’s ... — Access technical resources, case studies, and guides on Moment Energy’s battery energy storage systems and EV battery repurposing.」（https://www.momentenergy.com/resources-gallery・3回目）
+  - 「Moment Energy Case Study — The Challenge Moment Energy had challenges with boosting employee engagement, managing the coordination and organization of employee volunteer events and ensuring that they sourced and connected with equity centered organizations.」（https://cdn.prod.website-files.com/61606121fc7f67369a3481fb/654ae2d2a6e860297612da99_Moment+Energy+Case+Study.pdf・3回目）
+  - 「Moment Energy Case Study: Clean Energy Communications | SJS — THE CHALLENGE Moment Energy is operating at the intersection of clean energy, manufacturing, infrastructure, and climate technology. As the company grows, every funding round, manufacturing milestone, partnership, certification, keynote, and industry conversation contributes to how the market understands its role and potential.」（https://sjspr.co/our-work/moment-energy/・3回目）
+- 創業年度：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
+- 株主：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
+- 料金：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）
 
 ## Momentic
 - 公式URL：https://momentic.ai（given）
@@ -74697,6 +78039,84 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
+
+## NanoGraf
+- 公式URL：https://nanograf.com（given）
+- 創業年度：設立：2013年05月（https://prtimes.jp/main/html/rd/p/000000001.000047407.html・3回目）
+- 所在地：千葉県市原市五井海岸5-1（https://prtimes.jp/main/html/rd/p/000000001.000047407.html・3回目）
+- 採用・広告の製品：
+  - 「, powering everything from consumer electronics to electric vehicles. Over the past decade, however, energy density improvements have nearly plateaued, and incumbent battery technologies are unable to keep pace with consumer demand for ever-increasing range, power, and cycling stability.」（https://www.nanograf.com/・1回目）
+  - 「Synthetic graphite pricing ($/KWh)」（https://www.nanograf.com/・1回目）
+  - 「4 Michigan battery projects awarded $355 million in federal funding」（https://www.nanograf.com/・1回目）
+  - 「Feds announce $355M for 4 electric vehicle battery projects in Michigan」（https://www.nanograf.com/・1回目）
+  - 「NanoGraf Receives First Production Order for Its Silicon Anode Batteries, Strengthening U.S. Battery Supply Chain for Key Department of Defense Contractor」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「NanoGraf Begins Production at Scale to Provide Military with More Powerful, Resilient Batteries」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「April 30, 2024」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「South 8 Partners with NanoGraf on $6.4M U.S. Army Contract to Advance Domestic Lithium-ion Battery Production」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「NanoGraf Awarded up to $15 Million Army Contract to Provide Lighter, Longer-Lasting Batteries to the Military」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「NanoGraf today announced the successful completion of UL1642 and IEC62133 certifications for its 3.8Ah 18650 cell, the world’s most energy-dense 18650 lithium-ion cell. With these final safety certifications complete, mass production of its silicon anode and silicon-enabled 18650 cell will begin in 2024.」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「NanoGraf Holds Ribbon Cutting for Midwest's First Advanced Silicon Anode Production Facility」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「Battery Startup NanoGraf Raises $65 Million Series B to Scale North American Production of Silicon Anode Products」（https://www.nanograf.com/company-news-1-1・1回目）
+- 製造業の実績：
+  - 「Why There’s Hope for U.S. Factory Towns Laid Low by the ‘China Shock’」（https://www.nanograf.com/・1回目）
+  - 「NanoGraf aims to ‘usher in the next generation of electric vehicles’ with new Flint plant」（https://www.nanograf.com/・1回目）
+  - 「The feds give NanoGraf $60M to build a huge EV battery materials factory in Michigan」（https://www.nanograf.com/・1回目）
+  - 「U.S. Department of Energy Awards NanoGraf $60 Million Under Bipartisan Infrastructure Law to Build One of the World’s Largest Silicon Anode Battery Material Factories in Flint, Michigan」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「$65M Series B funding comes soon after $10 million contract from the U.S. Government to develop the first large-volume silicon oxide anode manufacturing facility in the Midwest」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「NanoGraf Wins Contract from U.S. Government to Develop First Large-Volume Advanced Silicon Anode Manufacturing Facility in the U.S.」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「The Start of a New Phase in American Manufacturing」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「On August 5th, President Biden signed a monumental executive order that set an ambitious new target for American auto manufacturers: 50% of new model sales will run on electric batteries by 2030. For context, electric vehicles accounted for only 2.2% of US light-vehicle registrations through May 2021, but the forecast is bright.」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「U.S. Department of Energy Awards NanoGraf $60 Million Under Bipartisan Infrastructure Law to Build One of the World’s Largest Silicon Anode Battery Material Factories in Flint, Michigan」（https://www.nanograf.com/media?category=Company+News・1回目）
+  - 「$65M Series B funding comes soon after $10 million contract from the U.S. Government to develop the first large-volume silicon oxide anode manufacturing facility in the Midwest」（https://www.nanograf.com/media?category=Company+News・1回目）
+  - 「NanoGraf Wins Contract from U.S. Government to Develop First Large-Volume Advanced Silicon Anode Manufacturing Facility in the U.S.」（https://www.nanograf.com/media?category=Company+News・1回目）
+  - 「The Start of a New Phase in American Manufacturing」（https://www.nanograf.com/media?category=Company+News・1回目）
+- 再販・ホワイトラベル：
+  - 「US government agencies join ‘world-wide race to capture the advanced battery market’」（https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz・3回目）
+- 日本の担い手：
+  - 「【企業情報（契約）】米NanoGraf社が軽量バッテリーに関し米陸軍と1,500万ドルの契約を獲得 - NSBT Japan」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2024/01/12 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2026/09/28 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2025/12/24 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2026/10/04 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2025/12/05 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2024/02/21 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2026/05/08 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2026/09/16 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2026/03/31 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2025/08/18 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「2026/09/14 NSBT Japan 編集部」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+- 規模・親会社：
+  - 「In the past 20 years, I’ve never felt more excited to be a part of the American battery landscape. The popularity of electric vehicles (EVs) and other applications for batteries is skyrocketing.」（https://www.nanograf.com/company-news-1-1・1回目）
+  - 「In the past 20 years, I’ve never felt more excited to be a part of the American battery landscape. The popularity of electric vehicles (EVs) and other applications for batteries is skyrocketing.」（https://www.nanograf.com/media?offset=1629992458233&category=Company+News・1回目）
+  - 「USABC（United States Advanced Battery Consortium；米国先進バッテリー協会）はUSCAR（United States Council for Automotive Research；米国自動車研究協議会）の子会社です」（https://prtimes.jp/main/html/rd/p/000000001.000047407.html・3回目）
+  - 「"A big part of mitigation is making we sure that we at the DoD are ingesting innovation at the scale that it is happening in the commercial market," she said at the ribbon-cutting ceremony. "NanoGraf is a success story for the American supply chain. Batteries and energy storage is one of the five areas that the Department of Defense found to be critical to our success on the battlefield."」（https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us・3回目）
+  - 「said. “This means our community will receive the full benefits of this economic multiplier from day one, including increased tax revenue to support local infrastructure and service for Flint residents.”」（https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/・3回目）
+  - 「NanoGraf Corporation IPO Timeline and Financing Details - Forge」（https://forgeglobal.com/nanograf-corporation_ipo/・3回目）
+  - 「NanoGraf Corporation IPO」（https://forgeglobal.com/nanograf-corporation_ipo/・3回目）
+  - 「NanoGraf Corporation IPO date and status」（https://forgeglobal.com/nanograf-corporation_ipo/・3回目）
+  - 「NanoGraf Corporation pre-IPO valuation and funding rounds」（https://forgeglobal.com/nanograf-corporation_ipo/・3回目）
+  - 「NanoGraf Corporation IPO news and media highlights」（https://forgeglobal.com/nanograf-corporation_ipo/・3回目）
+  - 「Independent IPO news coverage」（https://forgeglobal.com/nanograf-corporation_ipo/・3回目）
+  - 「Private companies exploring an IPO」（https://forgeglobal.com/nanograf-corporation_ipo/・3回目）
+- 連絡先：
+  - 「If you have any questions or if you’d like to hear more about how NanoGraf’s work fits into this picture, please don’t hesitate to email us directly at contact@nanograf.com.」（https://www.nanograf.com/media/the-start-of-a-new-phase-in-american-manufacturing・1回目）
+- 検索結果の抜粋：
+  - 「次世代リチウムイオン電池向け素材の開発を行う NanoGraf ... — 次世代リチウムイオン電池向け素材の開発を行う NanoGraf ... ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > 対日投資 > お知らせ > 2020年」（https://www.jetro.go.jp/invest/newsroom/2020/88d5937ffdb604b9.html・3回目）
+  - 「【企業情報（契約）】米 NanoGraf 社が軽量バッテリーに関し ... — 【企業情報（契約）】米 NanoGraf 社が軽量バッテリーに関し ... NSBT Japan https://nsbt-japan.com > news」（https://nsbt-japan.com/news/4b17e5c75d5066b27be18c68b22e5c346c3529a632afad85?c=67b38eae86fc07c351fc9d049aca33255bca5c4982305201・3回目）
+  - 「NanoGraf - Nabtesco Technology Ventures — NanoGraf - Nabtesco Technology Ventures Nabtesco Technology Ventures https://nabtesco-ventures.com > nanograf」（https://nabtesco-ventures.com/ja/nanograf/・3回目）
+  - 「NanoGraf Corporation has begun manufacturing in ... — NanoGraf Corporation has begun manufacturing in ... NanoGraf Corporation https://www.nanograf.com > media」（https://www.nanograf.com/media/py9h7658m2m1xtax10vmaz2jqw32rz・3回目）
+  - 「NanoGraf Corporation, which develops materials for next ... — NanoGraf Corporation, which develops materials for next ... ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > ... > 2020」（https://www.jetro.go.jp/en/invest/newsroom/2020/3fc8527b8ab1342f.html・3回目）
+  - 「NanoGraf Corporation | Explore Advanced Battery Technology — NanoGraf Corporation | Explore Advanced Battery Technology NanoGraf Corporation https://www.nanograf.com」（https://www.nanograf.com/・3回目）
+  - 「NanoGraf Corporation - LinkedIn — NanoGraf Corporation - LinkedIn LinkedIn https://www.linkedin.com > nanograf」（https://www.linkedin.com/company/nanograf・3回目）
+  - 「NanoGraf : Quotes, Address, Contact - AZoNano — NanoGraf : Quotes, Address, Contact - AZoNano AZoNano https://www.azonano.com > suppliers」（https://www.azonano.com/suppliers.aspx?SupplierID=3494・3回目）
+  - 「How NanoGraf's new factory positions Chicago to be a battery ... — How NanoGraf's new factory positions Chicago to be a battery ... NanoGraf Corporation https://www.nanograf.com > media」（https://www.nanograf.com/media/how-nanografs-new-factory-positions-chicago-to-be-a-battery-capital-for-the-us・3回目）
+  - 「NanoGraf brings clean energy manufacturing jobs to Flint — NanoGraf brings clean energy manufacturing jobs to Flint City of Flint https://www.cityofflint.com > nanogr...」（https://www.cityofflint.com/nanograf-to-build-electric-vehicle-battery-plant-in-flint/・3回目）
+  - 「NanoGraf lands $1.65M grant from DoD to develop long ... — NanoGraf lands $1.65M grant from DoD to develop long ... NanoGraf Corporation https://www.nanograf.com > media」（https://www.nanograf.com/media/35gvi0c50uuwxrfukrfgo16ljz3s69・3回目）
+  - 「NanoGraf Corporation - Crunchbase Company Profile ... — NanoGraf Corporation - Crunchbase Company Profile ... Crunchbase https://www.crunchbase.com > sinode...」（https://www.crunchbase.com/organization/sinode-systems・3回目）
+- 株主：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）
 
 ## Nanonets
 - 公式URL：https://nanonets.com（given）
@@ -82707,6 +86127,54 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 
+## Orbital Industries
+- 公式URL：https://www.orbitalindustries.com/（search:yahoo_jp:Orbital Industries）
+- 採用・広告の製品：
+  - 「the physical world’s hardest problems.」（https://www.orbitalindustries.com/・1回目）
+  - 「Screen these 40 non-PFAS candidates for boiling point and dielectric strength. Shortlist the ones in our target window.」（https://www.orbitalindustries.com/・1回目）
+  - 「I ran property prediction and Orb simulations on all 40. Five sit inside the target window; the shortlist and structures are linked to this workspace.」（https://www.orbitalindustries.com/・1回目）
+  - 「40 candidates · 5 in target window」（https://www.orbitalindustries.com/・1回目）
+  - 「Predicted boiling point, T」（https://www.orbitalindustries.com/・1回目）
+  - 「Other candidates (n = 35)」（https://www.orbitalindustries.com/・1回目）
+  - 「Use Orb to screen candidate materials. Orb is our atomistic simulation code. Each CurieOS deployment includes Orb. Then record the results that the laboratory confirms.」（https://www.orbitalindustries.com/・1回目）
+  - 「Calculate the pressure drop and show each step so I can review the assumptions.」（https://www.orbitalindustries.com/・1回目）
+  - 「The calculated pressure drop is 8.1 kPa. I used the uploaded design inputs and the Darcy–Weisbach equation. Open the trace to review the values and method.」（https://www.orbitalindustries.com/・1回目）
+  - 「Calculated pressure drop」（https://www.orbitalindustries.com/・1回目）
+  - 「Apply pressure-loss equation」（https://www.orbitalindustries.com/・1回目）
+  - 「Describe an internal workflow in natural language. Then build the app and improve it. The app connects to scientific and engineering tools, file formats and data.」（https://www.orbitalindustries.com/・1回目）
+- 製造業の実績：
+  - 「Orbital Industries is an AI Industrial company, with frontier AI embedded at every step in the production of critical physical products, from creating advanced materials to engineering and manufacturing.」（https://www.orbitalindustries.com/about・1回目）
+  - 「We bring materials discovery, hardware design, and manufacturing into a single loop, with our frontier AI co-designing materials and hardware together rather than handing them between separate teams and timelines. That integration compresses years of development into months, and we apply the same method across critical industries, already underpinning」（https://www.orbitalindustries.com/about・1回目）
+  - 「Starforge raises €6.6M to bring fusion reactor manufacturing into the mainstream」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+  - 「three years ago. Headed by CEO Jonathan Godwin, a DeepMind alum, it originally started out with a wider remit under the name Orbital Materials. This funding announcement coincides with the startup doubling down on industrial tech hardware with the launch of a new brand,」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+  - 「(It’s a big challenge and others in this wide field include the likes of chip maker Fractile, factory disruptor Isembard, and alternative fuel companies.)」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+  - 「industrial technology」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+- 日本の担い手：
+  - 「日本の製造業から見ると、フッ素化学や機能性材料で実績のある素材メーカーにとっては、将来の競合になりえます」（https://note.com/novusearch/n/n1b3f8dea0b36・3回目）
+  - 「Japan cyberattacks expose long-known vulnerabilities and lack of capacity」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+  - 「For years, Japan was seen as relatively immune to cyberattacks: its unique adoption of non-standard software and the use of...」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+  - 「Japan aims for a space renaissance」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+  - 「Japan’s security environment is “as severe and complex as it has ever been since the end of World War II”,...」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+- 規模・親会社：
+  - 「The Nova Array is on the market now, the company tells me. It is “in active commercial conversations” but has no signed customers yet. The cooling technology meanwhile is “currently in development”; the aim is to start its first pilots later this year. This makes the startup pre-revenue at present.」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+- 検索結果の抜粋：
+  - 「Orbital Industries 、データセンター インフラストラクチャ ... — Orbital Industries 、データセンター インフラストラクチャ ... www3.to https://www3.to > orbital-industries、データセンター-イン...」（https://www3.to/orbital-industries%E3%80%81%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%83%81%E3%83%A3-%E3%82%B7%E3%82%B9/・3回目）
+  - 「Orbital Industries — Orbital Industries Orbital Industries https://www.orbitalindustries.com」（https://www.orbitalindustries.com/・3回目）
+  - 「Orbital Industries | LinkedIn — Orbital Industries | LinkedIn LinkedIn https://www.linkedin.com > company」（https://www.linkedin.com/company/orbitalindustries・3回目）
+  - 「Orbital Industries , an “AlphaFold” for materials science, raises ... — Orbital Industries , an “AlphaFold” for materials science, raises ... Resilience Media https://resiliencemedia.co > orbital-in...」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/・3回目）
+  - 「Orbital Industries - Valuation, Funding & Investors - PitchBook — Orbital Industries - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/515858-59・3回目）
+  - 「Orbital Industries - Crunchbase Company Profile & Funding — Orbital Industries - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > orbital...」（https://www.crunchbase.com/organization/orbital-materials・3回目）
+  - 「Orbital Industries , which uses AI to discover new materials ... — Orbital Industries , which uses AI to discover new materials ... LinkedIn https://www.linkedin.com > posts > je...」（https://www.linkedin.com/posts/jeremy-kahn-01100462_exclusive-orbital-industries-which-uses-activity-7465717354417684482-H3mW・3回目）
+  - 「Orbital Industries Raises $50M to Reshape AI Data Center ... — Orbital Industries Raises $50M to Reshape AI Data Center ... trendingtopics.eu https://www.trendingtopics.eu > orbit...」（https://www.trendingtopics.eu/orbital-industries-raises-50m-to-reshape-ai-data-center-hardware/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）
+
 ## Orca
 - 公式URL：https://orca.security（given）
 - 採用・広告の製品：
@@ -83980,6 +87448,21 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
+
+## PLD Space
+- 公式URL：https://www.pldspace.com/（given）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
 
 ## PMH Plastic-Maschinen- Handelsgesellschaft mbH
 - 公式URL：https://www.pmh-extruder.de（given）
@@ -86434,6 +89917,49 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 料金：記載なし（3回確認済み：公式16頁／PDF・画像4件／外部31頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式16頁／PDF・画像4件／外部31頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式16頁／PDF・画像4件／外部31頁・検索12回）
+
+## Pengg Austria GmbH
+- 公式URL：https://www.wire-pengg.com（given）
+- 所在地：Thörl 35 A - 8621 Thörl（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+- 採用・広告の製品：
+  - 「Zum Hauptinhalt springen」（https://www.wire-pengg.com/・1回目）
+  - 「Spezialdrähte für höchste Ansprüche」（https://www.wire-pengg.com/・1回目）
+  - 「Ventilfedern, Federn in Kupplungen, Einspritzsystemen, Kompressoren, etc...」（https://www.wire-pengg.com/・1回目）
+  - 「mehr zu unseren Produkten」（https://www.wire-pengg.com/・1回目）
+  - 「Anwendungsorientierte Erzeugung von Drahtprofilen」（https://www.wire-pengg.com/・1回目）
+  - 「Die hohe Innovationsbereitschaft und kontinuierliche Prozessentwicklung haben das Unternehmen zu einem führenden, kompetenten Partner für die wirtschaftlichen und technologischen Herausforderungen der Zukunft gemacht.」（https://www.wire-pengg.com/・1回目）
+  - 「Als einer der weltweit führenden Anbieter von Federstahldraht hat sich die Joh. Pengg AG auf die Herstellung von Produkten für die Automotive-, Elektro- und Maschinenbauindustrie spezialisiert. Produziert werden gezogene, ölschlussvergütete Rund- und Profilfederstahldrähte.」（https://www.wire-pengg.com/・1回目）
+  - 「Publishing / Media / Advertising」（https://www.advantageaustria.org/th/company/en/pengg-austria-gmbh・3回目）
+  - 「Metals / Metal processing」（https://www.advantageaustria.org/th/company/en/pengg-austria-gmbh・3回目）
+  - 「ADVANTAGE AUSTRIA works to generate more international business opportunities by promoting the products and services of Austrian businesses around the world, by helping companies and organisations outside Austria to build strong relationships with Austrian companies and by fostering the exchange of the world’s and Austria’s best minds and innovations.」（https://www.advantageaustria.org/th/company/en/pengg-austria-gmbh・3回目）
+  - 「Umbrella Organization Energy-Climate Protection」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+  - 「Working group: pumps and compressors」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+- 製造業の実績：
+  - 「Wir sind ein österreichisches Unternehmen mit globaler Ausrichtung, spezialisiert auf die Herstellung von Federstahldraht mit höchsten Anforderungen für Federn und federnde Elemente der Automotive-, Elektro- und Maschinenbauindustrie」（https://www.wire-pengg.com/・1回目）
+  - 「Als einer der weltweit führenden Anbieter von Federstahldraht hat sich die Joh. Pengg AG auf die Herstellung von Produkten für die Automotive-, Elektro- und Maschinenbauindustrie spezialisiert. Produziert werden gezogene, ölschlussvergütete Rund- und Profilfederstahldrähte.」（https://www.wire-pengg.com/・1回目）
+  - 「Plant Engineering & Construction / Smart Factory」（https://www.advantageaustria.org/th/company/en/pengg-austria-gmbh・3回目）
+  - 「Federation of the Austrian Automotive Industry and its Component Suppliers」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+  - 「Working group: Austrian Steel Pipe Manufacturers」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+  - 「Working group: Industrial furnaces」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+  - 「Working group: Locks and Building Hardware Manufacturers」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+  - 「Working group: Machine Tools Manufacturers」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+- 連絡先：
+  - 「Questions? – Send an E-Mail to」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+  - 「E-Mail: office@fmti.at」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+- 検索結果の抜粋：
+  - 「Pengg Austria GmbH — Pengg Austria GmbH advantageaustria.org https://www.advantageaustria.org > p...」（https://www.advantageaustria.org/th/company/en/pengg-austria-gmbh・3回目）
+  - 「Pengg Austria GmbH - Fachverband Metalltechnische Industrie — Pengg Austria GmbH - Fachverband Metalltechnische Industrie Fachverband Metalltechnische Industrie https://www.metalltechnischeindustrie.at > ... > Details」（https://www.metalltechnischeindustrie.at/en/firms-products/details/pengg-austria-gmbh/・3回目）
+  - 「Pengg Austria GmbH - Company Profile and News — Pengg Austria GmbH - Company Profile and News Bloomberg.com https://www.bloomberg.com > profile」（https://www.bloomberg.com/profile/company/0878876D:AV・3回目）
+  - 「Pengg Austria GmbH in Thörl - FirmenABC — Pengg Austria GmbH in Thörl - FirmenABC FirmenABC https://www.firmenabc.at > ... > Draht-Waren in Thörl」（https://www.firmenabc.at/pengg-austria-gmbh_DVdi・3回目）
+  - 「Pengg Austria GmbH - Deutsche Handelskammer in Österreich — Pengg Austria GmbH - Deutsche Handelskammer in Österreich Deutsche Handelskammer in Österreich https://oesterreich.ahk.de > mitglieder」（https://oesterreich.ahk.de/de/mitglieder/mitgliederverzeichnis/pengg-austria-gmbh・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 
 ## Pensasystems
 - 公式URL：https://www.pensasystems.com（given）
@@ -90373,6 +93899,58 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+
+## Pom systems & Services Pvt Ltd.
+- 公式URL：https://pompower.in/（given）
+- 採用・広告の製品：
+  - 「POMPOWER focus on sustainable operations and net zero goals, understand the need for a solution that reduces fuel consumption and carbon emissions but does not negatively impact output or reliability. Integrating a PomPower Battery Energy Storage System (BESS) or Grid & Renewable based Energy Storage System can reduce operating costs as well as carbon footprint without sacrificing performance.」（https://pompower.in/・1回目）
+  - 「POMPOWER EV chargers are proven in technology and elegant in design. They enable the transfer of energy from the electricity grid to the vehicle's battery. POMPOWER manufactures AC Chargers for Slow Charging and DC fast chargers for high speed and power levels. Our EV chargers are used at home, work, or public charging stations having charging standard of Type 2, CCS and CHAdeMO」（https://pompower.in/・1回目）
+  - 「POMPOWER focus on sustainable operations and net zero goals, understand the need for a solution that reduces fuel consumption and carbon emissions but does not negatively impact output or reliability. Integrating a Pompower Battery Energy Storage System (BESS) or Grid & Renewable based Energy Storage System can reduce operating costs as well as carbon footprint without sacrificing performance.」（https://pompower.in/・1回目）
+  - 「POMPOWER EV chargers are proven in technology and elegant in design. They enable the transfer of energy from the electricity grid to the vehicle’s battery. POMPOWER manufactures AC Chargers for Slow Charging and DC fast chargers for high speed and power levels. Our EV chargers are used at home, work, or public charging stations having charging standard of Type 2, CCS and CHAdeMO」（https://pompower.in/・1回目）
+  - 「We offer comprehensive support, assisting you with product selection, installation, and ongoing maintenance to ensure optimal performance, reliability, and long-term satisfaction.」（https://pompower.in/・1回目）
+  - 「Renewable energy is widely untapped in India. Working upon conversion technologies, we have developed Offgrid and Ongrid Inverters. Addressing the new challenges, we introduce Our Hybrid inverters with Lithium Ion Batteries. This technology enables us to provide complete set of Solar based Inverter technologies.」（https://pompower.in/・1回目）
+  - 「Our new range of POMPOWER EV charger technologies are focused on increasing charging speed, improving efficiency, and enhancing user experience. This includes advancements in charging capacity, standardization of connectors, and integration of smart features like V2G (Vehicle-to-Grid) and on-site energy storage. POM DC fast Chargers are available up to 480 kW to significantly reduce charging time.」（https://pompower.in/・1回目）
+  - 「An uninterruptible power supply or UPS serves as a temporary power source and protection device for electrical equipment in the case of power fluctuations or interruptions. We offer customers a full range of UPS options for computers, servers, data centers, and other vital electrical systems.」（https://pompower.in/・1回目）
+  - 「As more people are turning to electric vehicles for travel, charging stations are becoming necessities. Pom Power provides charging stations that satisfy CHAdeMo, Type 2 connectors, and others to ensure that property owners can offer a safe place for people to charge their vehicles.」（https://pompower.in/・1回目）
+  - 「We are committed to providing cutting-edge power conversion and energy storage technologies that meet evolving industry demands with efficiency and reliability.」（https://pompower.in/about-us/・1回目）
+  - 「By offering renewable energy systems like solar and energy storage, we aim to promote cleaner, greener alternatives for a more sustainable future.」（https://pompower.in/about-us/・1回目）
+  - 「Our products and services adhere to the highest standards of quality, backed by a dedicated team of professionals delivering consistent performance.」（https://pompower.in/about-us/・1回目）
+- 製造業の実績：
+  - 「POM Systems & Services Pvt. Ltd focus on innovation in inverter technology positions it to meet the growing demand for renewable energy solutions. POM POWER’s development of On-Grid, Off-Grid, and Hybrid inverters exemplifies its commitment, making them accessible and efficient for a variety of users, from residential customers to larger industrial applications.」（https://pompower.in/・1回目）
+  - 「POM POWER brings many models UPS’s to support all Kind of Load requirments. POMPOWER DSM Series UPS systems ensure continuous operation of servers, network equipment, and other vital infrastructure, minimizing downtime and potential data loss. Where In DMS models are made for advanced Industrial applications.」（https://pompower.in/・1回目）
+  - 「DIM UPS INDUSTRIAL MODULAR ARCHITECTURE」（https://pompower.in/・1回目）
+  - 「Industrial PPXs SERIES UPS」（https://pompower.in/・1回目）
+  - 「Industrial PPXi SERIES UPS」（https://pompower.in/・1回目）
+  - 「Energy Storage System (ESS) is to store energy as a backup power, which can combine a hybrid solar system with grid, PV, and diesel generator. We offer user side commercial and industrial battery energy storage system for factory, villa, solar farm, island, RTG, and data center.」（https://pompower.in/・1回目）
+  - 「DSM UPS INDUSTRIAL MODULAR ARCHITECTURE」（https://pompower.in/・1回目）
+  - 「Incorporated & Set up factories at Bengaluru」（https://pompower.in/about-us/・1回目）
+  - 「Case Study Collaboration」（https://pompower.in/become-partner/・1回目）
+  - 「POM POWER is a Leader of Modular UPS manufacturing since 2010. With our passion and commitment for innovative design, product quality and customer care, POM POWER has launched full range of modular UPS – DMS SERIES from 6 kVA to 1.2 MW, based on various types of UPS modules & configurations.」（https://pompower.in/product/modular-ups-systems-for-data-centers/・1回目）
+  - 「DIM UPS INDUSTRIAL MODULAR ARCHITECTURE」（https://pompower.in/product/modular-ups-systems-for-data-centers/・1回目）
+  - 「POM Systems and Services Pvt. Ltd is one of the leading UPS Manufacturing Company in INDIA, having 25 years’ experience with reliable and efficient Power Conversion technology. Our Products are BESS GRESS EV DC Fast Charger, Solar OFF Grid, Hybrid & ON Grid Inverters, UPS Systems in Monolithic, Multiple & Modular type.」（https://pompower.in/product/modular-ups-systems-for-data-centers/・1回目）
+- 再販・ホワイトラベル：
+  - 「Open to All Resellers」（https://pompower.in/become-partner/・1回目）
+  - 「Our POM Partner Program is built to help you deliver high-quality UPS systems and power protection products to your customers. With expert support, detailed product information, and exclusive discounts, we give you the tools to boost profitability and gain a competitive edge in every power deal.」（https://pompower.in/become-partner/・1回目）
+  - 「Partner Program Logo Usage」（https://pompower.in/become-partner/・1回目）
+- 規模・親会社：
+  - 「Earn revenue from your assets through new revenue streams, higher asset utilization, higher yields, and lower operating costs.」（https://pompower.in/product/grid-renewable-based-energy-storage-solutions-2/・1回目）
+- 検索結果の抜粋：
+  - 「POMPOWER | UPS, Solar Inverters & Energy Storage Solutions — POM Systems & Services Pvt. Ltd. offers advanced and reliable Online UPS solutions designed for mission-critical applications. With over 25 years of expertise in power electronics, POM delivers monolithic, modular, and multi-module UPS systems that ensure uninterrupted power and maximum uptime.」（https://pompower.in/・3回目）
+  - 「About Us - PomPower — About Us POM Systems & Services Pvt Ltd understand the importance of alternative energy sources in today’s fast-paced and technology-dependent world. Since, its establishment in the year 1998, POM Systems & Services Pvt Ltd has been a leading provider of reliable and efficient Power Conversion Solutions for both residential and commercial ...」（https://pompower.in/about-us/・3回目）
+  - 「POM Systems & Services Pvt Ltd | ソーラーコンポーネント | インド — Mar 24, 2025 · 蓄電システム，インバーターメーカーPOM Systems & Services Pvt Ltdのプロファイル会社の連絡先の詳細および製造した製品を示します」（https://jp.enfsolar.com/pom-power・3回目）
+  - 「Contact Us - PomPower — Have questions or need expert guidance on power solutions? Reach out to POM Systems & Services Pvt Ltd for personalized support, product details, or partnership inquiries. We’re here to power your clean energy journey.」（https://pompower.in/contact-us/・3回目）
+  - 「POM Systems & Services Pvt Ltd | Solar Components | India — Mar 24, 2025 · Company profile for Storage System, Inverter manufacturer POM Systems & Services Pvt Ltd - showing the company's contact details and products manufactured.」（https://www.enfsolar.com/pom-power・3回目）
+  - 「POM Systems and Services Pvt. Ltd | Bangalore - Facebook — Oct 14, 2026 · POM Systems and Services Pvt. Ltd, Bangalore. 15 followers · 198 talking about this. POM Systems & Services Pvt. Ltd. provides reliable power and energy solutions, specializing in UPS systems,...」（https://www.facebook.com/p/POM-Systems-and-Services-Pvt-Ltd-61594885782154/・3回目）
+  - 「POM SYSTEMS AND SERVICES PRIVATE LIMITED - TracxnPOM Systems & Services Pvt Ltd | ソーラーコンポーネント | インドPOM Systems & Services Pvt. Ltd. | Company Profile ...POM Systems AND Services Private LimitedPom Systems & Services Pvt Ltd - Solar Station — Oct 24, 2026 · About POM SYSTEMS AND SERVICES PRIVATE LIMITED POM SYSTEMS AND SERVICES PRIVATE LIMITED is a Private Limited Company and was incorporated on Ju」（https://tracxn.com/d/legal-entities/india/pom-systems-and-services-private-limited/__o932yTrKRbn2NAM447ouFD16Fz0EJiYnsB2On-g7T8A・3回目）
+  - 「POM Systems & Services Pvt. Ltd. | Company Profile ... — POM Systems & Services Pvt. Ltd., a leading Indian manufacturer with extensive expertise in power electronics, specializes in delivering reliable and efficient power solutions including online UPS systems, solar inverters, battery energy storage systems, and EV chargers. The company offers modular and standalone UPS for mission-critical appl」（https://www.industrialautomationindia.in/directory/pom-systems-services-pvt-ltd・3回目）
+- 創業年度：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
+- 株主：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
+- 料金：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索12回）
 
 ## Popsql
 - 公式URL：https://popsql.com（given）
@@ -94447,6 +98025,76 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 売上高：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
 - 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）
 
+## QuantumDiamonds
+- 公式URL：https://www.qd-st.com/（given）
+- 創業年度：Founded：2022（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+- 株主：$7,700,000（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+- 売上高：$19,000（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+- 所在地：Friedenstr. 18, München, 81671, DE（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+- 採用・広告の製品：
+  - 「Bavarian Deputy Minister-President and German Federal Ministry for Economic Affairs (BMWE) visit as QuantumDiamonds opens first section of its new Munich production facility」（https://www.qd-st.com/・1回目）
+  - 「Our 3-Step Hiring Process」（https://www.qd-st.com/careers・1回目）
+  - 「This is your chance to showcase your technical expertise. You will be given a brief technical case study prior to the call, setting the stage for our discussion. Applicable to all the technical roles.」（https://www.qd-st.com/careers・1回目）
+  - 「You get the opportunity to meet the team and visit our labs. This includes a final interview with our CEO, Kevin, and our CTO, Fleming.」（https://www.qd-st.com/careers・1回目）
+  - 「How can I prepare for the technical interview?」（https://www.qd-st.com/careers・1回目）
+  - 「We want everyone who interviews with QuantumDiamonds to feel set up for success! You can read our」（https://www.qd-st.com/careers・1回目）
+  - 「of the principles of Quantum Diamond microscopes」（https://www.qd-st.com/careers・1回目）
+  - 「Absolutely. We’re growing fast, and we’re always interested in people who bring something new. Send us your profile through our」（https://www.qd-st.com/careers・1回目）
+  - 「We are a group of physicists, engineers, and builders turning quantum science into production-ready hardware. Our team combines academic depth with startup execution, bringing experience from leading institutions and companies like TUM, ETH Zurich, LMU, Harvard, McKinsey, Intel, Airbus, and Infineon.」（https://www.qd-st.com/about-us・1回目）
+  - 「Our advisors ran failure analysis at TSMC and process control at Applied Materials, led product and business development at ASML, and built the TU Munich lab where our research was born.」（https://www.qd-st.com/about-us・1回目）
+  - 「Prof. Dr. Dominik Bucher」（https://www.qd-st.com/about-us・1回目）
+  - 「TUM Professor Quantum Sensing - Built Quantum Lab at TUM」（https://www.qd-st.com/about-us・1回目）
+- 製造業の実績：
+  - 「Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.」（https://www.qd-st.com/・1回目）
+  - 「This is your chance to showcase your technical expertise. You will be given a brief technical case study prior to the call, setting the stage for our discussion. Applicable to all the technical roles.」（https://www.qd-st.com/careers・1回目）
+  - 「Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.」（https://www.qd-st.com/ja-jp・1回目）
+  - 「QuantumDiamonds GmbH of Munich, Germany, which is developing and manufacturing semiconductor testing systems based on diamond quantum sensing technology, has appointed Peter Lemmens as managing director Asia, signalling its commitment to establishing a lasting, on-the-ground presence in the region.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml・3回目）
+  - 「Where conventional optical methods require destructive layer-by-layer analysis, QDM can localize faults in minutes, dramatically compressing failure analysis cycles and improving manufacturing yield.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml・3回目）
+  - 「QuantumDiamonds says that nine of the world’s top ten semiconductor manufacturers are already engaged with it, with active customer interest across Taiwan, Japan and Korea. In March it announced its first deployments across commercial environments in the USA and Taiwan.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml・3回目）
+  - 「With EU backing, QuantumDiamonds aims to speed up chip manufacturing | TechCrunch」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「With EU backing, QuantumDiamonds aims to speed up chip manufacturing」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「, the Dutch company that has a near-monopoly on manufacturing the machines used for chipmaking, may soon no longer be an isolated success story.」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「CEO Kevin Berghoff told TechCrunch that raising the round was a fairly quick process, as QuantumDiamonds was able to demonstrate customer pull. “We work with almost everyone in the chip ecosystem,” he said. With huge demand for all kinds of chips, there’s just as much demand for solutions to speed up the manufacturing process and improve the output.」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「By compressing a defect detection process that usually takes weeks into a two-minute inspection that doesn’t stop production lines, QuantumDiamonds claims that it can help the likes of Taiwan-based Foundries and Korea’s Memory Makers save hundreds of millions of dollars.」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「This means that its hardware is typically paid back entirely within a couple of months, Berghoff said. It also leaves room to cover the subscription fee that the startup charges for on-site support and for its software, which interprets the data and usually gives clients a strong indication of what they should address in their manufacturing process.」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+- 日本の担い手：
+  - 「日本でも、東京科学大学発の」（https://frontjour.com/column/global/quantum-diamonds・3回目）
+  - 「主な出典：QuantumDiamonds 公式（会社サイト／プレスリリース）、TUM Venture Labs、東京エレクトロン、Thermo Fisher Scientific、arXiv掲載論文、東北大学のプレスリリース」（https://frontjour.com/column/global/quantum-diamonds・3回目）
+  - 「His network spans the highest levels of the semiconductor ecosystems in Taiwan, Japan and Korea, including TSMC, Samsung, ASE, UMC and leading global IDMs, positioning him to drive adoption of QuantumDiamonds’ technology at scale, the firm reckons.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml・3回目）
+  - 「QuantumDiamonds says that nine of the world’s top ten semiconductor manufacturers are already engaged with it, with active customer interest across Taiwan, Japan and Korea. In March it announced its first deployments across commercial environments in the USA and Taiwan.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml・3回目）
+- 規模・親会社：
+  - 「provided by Germany’s federal economy ministry and the state of Bavaria. The startup will use it to set up a new facility for the production of semiconductor testing equipment in Munich as part of a」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「QuantumDiamonds Revenue, Funding & Valuation」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「QuantumDiamonds Revenue」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「View Financials And Employees At QuantumDiamonds」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「What are the revenues of QuantumDiamonds?」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「QuantumDiamonds generates an estimated annual revenue of」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「. This revenue figure reflects the company's market position and business performance in its industry.」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「. This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+  - 「How many employees does QuantumDiamonds have?」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+- 連絡先：
+  - 「You can contact or verify outreach from Anna by emailing annatechcrunch [at] gmail.com.」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/quantumdiamonds-revenue・3回目）
+- 検索結果の抜粋：
+  - 「QuantumDiamonds、ユーロフィンズEAGラボに米国初の量子センシングシ... — Apr 9, 2026 · QuantumDiamonds GmbH （ミュンヘン拠点のダイヤモンド量子センシング専門企業）は、米国で初めてとなる QD m.1 システムを、カリフォルニア州サニーベールにある ユーロフィンズEAGラボラトリーズ に無事設置しました。今回の導入は、同社が初期製品発表から北米の半導体エコシステムへの本格的 ...」（https://quantumbusinessmagazine.com/2026/04/09/quantumdiamonds、ユーロフィンズeagラボに米国初の量子センシ/・3回目）
+  - 「QuantumDiamonds — Enabling next-gen chip manufacturing through quantum sensing for semiconductor failure analysis.」（https://www.qd-st.com/ja-jp・3回目）
+  - 「Quantum Diamonds — QuantumDiamonds develops and deploys next-gen semiconductor testing tools for the advanced packaging era, while offering in-house failure analysis with quantum sensing as a service.」（https://www.qd-st.com/・3回目）
+  - 「半導体の不良を見つける「ダイヤモンド量子センサー」｜QuantumDiamon... — Sep 14, 2026 · ダイヤモンドの量子センサーで半導体チップ内部の電流を画像にし、不良の位置を非破壊で特定する検査装置を開発するドイツのQuantumDiamonds。仕組み、米国・台湾の解析会社への導入、約9,100万ユーロの資金確保を解説します。」（https://frontjour.com/column/global/quantum-diamonds・3回目）
+  - 「€91Mの衝撃！量子ダイヤモンドが半導体検査の未来をどう変えるか — Jul 11, 2026 · 日本へのメッセージ: 日本は半導体検査装置で世界的な強みを持つ（アドバンテスト、レーザーテックなど）。 QuantumDiamondsのような量子センサー企業は、こうした既存の検査装置メーカーにとって競合にも提携先にもなり得る。」（https://note.com/qnews_channel/n/nac32f522b4bb・3回目）
+  - 「QuantumDiamonds — Enabling next-gen chip manufacturing through quantum sensing for semiconductor failure analysis.」（https://www.qd-st.com/・3回目）
+  - 「QuantumDiamonds — QuantumDiamonds develops and deploys next-gen semiconductor testing tools for the advanced packaging era, while offering in-house failure analysis with quantum sensing as a service.」（https://www.qd-st.com/・3回目）
+  - 「QuantumDiamonds - LinkedIn — QuantumDiamonds | 14,797 followers on LinkedIn. We deploy innovative metrology and analysis tools that leverage quantum sensing for the semiconductor industry. | QD develops and deploys world ...」（https://www.linkedin.com/company/quantumdiamonds・3回目）
+  - 「QuantumDiamonds expands to Asia, starting with new operation ... — Mar 31, 2026 · QuantumDiamonds says that nine of the world’s top ten semiconductor manufacturers are already engaged with it, with active customer interest across Taiwan, Japan and Korea.」（https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml・3回目）
+  - 「QuantumDiamonds — Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.」（https://www.qd-st.com/zh-cn・3回目）
+  - 「With EU backing, QuantumDiamonds aims to speed up chip ... — Jul 8, 2026 · Like its U.S. counterpart, the European Chips Act aims to foster the semiconductor industry — in part thanks to state subsidies. One of the beneficiaries is QuantumDiamonds, a German startup ...」（https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/・3回目）
+  - 「Quantum Diamonds — Failures don't stand a chance Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.」（https://www.qd-st.com/・3回目）
+- 従業員数：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）
+
 ## Quartile
 - 公式URL：https://www.quartile.com（given）
 - 採用・広告の製品：
@@ -95730,6 +99378,25 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部31頁・検索12回）
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部31頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部31頁・検索12回）
+
+## Rainbow Technologies
+- 公式URL：https://www.rainbowtechnologies.co.in（given）
+- 検索結果の抜粋：
+  - 「Rainbow Technologies 2026 Company Profile: Valuation ...Rainbow Technology Revenue, Growth & Competitor ProfileRainbow Technologies - $5 M Revenue, Employees & Growth ...Rainbow Technology Revenue, Growth & Competitor ProfileRAINBOW TECHNOLOGY CORPORATION - $21.2 M Revenue, Employees ...Over the Rainbow Technologies Revenue, Funding & Valuation — Information on acquisition, funding, investors, and」（https://pitchbook.com/profiles/company/49309-21・3回目）
+  - 「Rainbow Technology Revenue, Growth & Competitor ProfileRainbow Technologies - $5 M Revenue, Employees & Growth ...Rainbow Technology Revenue, Growth & Competitor ProfileRAINBOW TECHNOLOGY CORPORATION - $21.2 M Revenue, Employees ...Over the Rainbow Technologies Revenue, Funding & Valuation — Nov 16, 2026 · A competitive analysis shows these companies are in the same general field as Rainbow Techno」（https://incfact.com/company/rainbowtechnology-pelham-al/・3回目）
+  - 「Rainbow Technologies - $5 M Revenue, Employees & Growth ... — Rainbow Technologies has an estimated annual revenue of $5 M, 22 employees, headquartered in Seattle, WA. Explore revenue history, growth rate, employee trends, and competitor data on Kona Equity.」（https://www.konaequity.com/company/rainbow-technologies-4864196762/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
 
 ## Rainforestqa
 - 公式URL：https://www.rainforestqa.com（given）
@@ -97694,6 +101361,70 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部37頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部37頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部37頁・検索12回）
+
+## Redwood Materials
+- 公式URL：https://redwoodmaterials.com（given）
+- 株主：$2.52B（https://exa.ai/exapedia/redwood-materials・3回目）
+- 所在地：Carson City（https://exa.ai/exapedia/redwood-materials・3回目）
+- 採用・広告の製品：
+  - 「We're providing domestic energy storage at scale, securing U.S. critical materials, and powering the next era of American energy.」（https://www.redwoodmaterials.com・1回目）
+  - 「Redwood deploys energy storage systems that power data centers and the nation’s grid, while producing critical minerals—lithium, nickel, cobalt, and copper—to build one of the largest domestic sources of these materials.」（https://www.redwoodmaterials.com・1回目）
+  - 「Redwood produces lithium, nickel, cobalt, copper, and cathode active material at scale, manufactures key components for advanced batteries, and deploys energy storage systems that power data centers and the nation’s grid.」（https://www.redwoodmaterials.com/about/・1回目）
+  - 「Consumer recycling program launches」（https://www.redwoodmaterials.com/about/・1回目）
+  - 「Each campus integrates business operations across energy storage, recycling and refining, and materials production. We also have an R&D center in San Francisco to advance engineering innovation across our battery ecosystem.」（https://www.redwoodmaterials.com/about/・1回目）
+  - 「We're a team building technology to accelerate U.S. battery production and power the energy transition.」（https://www.redwoodmaterials.com/about/・1回目）
+  - 「Help build a clean energy future. Join the team that is passionate about sustainability and using technology to solve environmental problems.」（https://www.redwoodmaterials.com/news/redwood-and-volkswagen-partnership/・1回目）
+  - 「Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing.」（https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/・1回目）
+  - 「With the battery cell manufacturing landscape in North America expanding each day to meet the increasing demand, vast quantities of cathode material are necessary to supply the EV industry. However, there is no cathode production at scale in North America today.」（https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/・1回目）
+  - 「Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing, a critical milestone for the domestic supply chain and one of the key objectives of the recent Inflation Reduction Act.」（https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/・1回目）
+  - 「At Redwood, our process involves sourcing end-of-life batteries and production scrap as well as raw materials and then recycling, refining, and remanufacturing these feedstocks into」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「Redwood is now working with Ultium Cells LLC—the joint battery cell manufacturing venture between General Motors and LG Energy Solution— to recycle production scrap from both their Warren, Ohio and Spring Hill, Tennessee facilities. Materials to be recycled include」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+- 製造業の実績：
+  - 「Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing.」（https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/・1回目）
+  - 「With the battery cell manufacturing landscape in North America expanding each day to meet the increasing demand, vast quantities of cathode material are necessary to supply the EV industry. However, there is no cathode production at scale in North America today.」（https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/・1回目）
+  - 「Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing, a critical milestone for the domestic supply chain and one of the key objectives of the recent Inflation Reduction Act.」（https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/・1回目）
+  - 「At Redwood, our process involves sourcing end-of-life batteries and production scrap as well as raw materials and then recycling, refining, and remanufacturing these feedstocks into」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「critical battery materials for North American cell manufacturers at gigafactory-scale.」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「Redwood is now working with Ultium Cells LLC—the joint battery cell manufacturing venture between General Motors and LG Energy Solution— to recycle production scrap from both their Warren, Ohio and Spring Hill, Tennessee facilities. Materials to be recycled include」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「Despite tremendously efficient production rates, cell manufacturing still experiences a 5-10% scrap rate on average. This equates to daily truckloads full of material, and ~10,000 tons of material annually, for Redwood to recycle and remanufacture into critical battery components for cell manufacturing.」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「As part of the Advanced Technology Vehicles Manufacturing Loan Program,」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「and supporting a swift, sustainable transition to electric vehicles and a clean energy economy. As automakers and cell manufacturers continue to ramp up domestic battery production, Redwood stands ready to support this growth with our highly sustainable and scalable battery materials process.」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「To support this shift, Redwood is building efficient and sustainable recycling pathways for small, medium, and large-format batteries by partnering directly with OEM manufacturers. By working alongside leading micromobility brands, we are setting the industry standard for responsible battery recycling while advocating for policies that prioritize safe and sustainable end-of-life solutions for」（https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/・1回目）
+  - 「Redwood's existing partnerships span a broad range; from working with battery manufacturers to recycle production scrap to teaming up with automakers to process end of life EVs, and soon, to supplying anode and cathode materials back to the US supply chain. Our relationship with Ford will look at how we can uniquely span the entire battery lifecycle.」（https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/・1回目）
+  - 「To further advance these business opportunities between the companies, Ford has invested $50 million in Redwood to help us expand our manufacturing footprint.」（https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/・1回目）
+- 再販・ホワイトラベル：
+  - 「To support this shift, Redwood is building efficient and sustainable recycling pathways for small, medium, and large-format batteries by partnering directly with OEM manufacturers. By working alongside leading micromobility brands, we are setting the industry standard for responsible battery recycling while advocating for policies that prioritize safe and sustainable end-of-life solutions for」（https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/・1回目）
+- 日本の担い手：
+  - 「日本の家庭が1年間に使う電力量に換算すると、およそ25万世帯分の規模になる」（https://frontjour.com/column/global/redwood-materials・3回目）
+  - 「資源の確保と脱炭素の両立という課題は、日本にも共通します」（https://frontjour.com/column/global/redwood-materials・3回目）
+  - 「豊田通商Redwood Materialsは、日本の大手商社である豊田通商株式会社とアメリカのリチウムイオン電池廃棄物再資源化企業Redwood Materialsが設立した合弁事業体です」（https://kuma-ontai.jp/toyodatsuushou-redwood-materials/・3回目）
+  - 「豊田通商Redwood Materialsとあわせて、Na-ion、日本特殊陶業、Battery Energy Storage System、SCREENホールディングス、バナジウムレドックスフロー などを押さえると、ビジネス・企業・会計の全体像がつかみやすくなります」（https://kuma-ontai.jp/toyodatsuushou-redwood-materials/・3回目）
+  - 「【北米】EVの使用済み電池が工場を動かす──リビアン×Redwood Materials「10MWhセカンドライフ蓄電＆重要鉱物95%超回収」のクローズドループモデル｜CARNORAMA JAPAN 公式」（https://note.com/carnorama_japan/n/nf84da98a243b・3回目）
+- 規模・親会社：
+  - 「Redwood is now working with Ultium Cells LLC—the joint battery cell manufacturing venture between General Motors and LG Energy Solution— to recycle production scrap from both their Warren, Ohio and Spring Hill, Tennessee facilities. Materials to be recycled include」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「As part of the Advanced Technology Vehicles Manufacturing Loan Program,」（https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/・1回目）
+  - 「to produce anode foils and cathode materials domestically and our intentions to ramp to 100 GWh of cathode material, enough for one million electric vehicles by 2025. As part of this relationship, we’re discussing how Redwood could supply Ford’s American battery facilities to ensure a steady, domestic source of」（https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/・1回目）
+  - 「Redwood Materials: revenue, CEO, employees, and company profile (2026) | Exa」（https://exa.ai/exapedia/redwood-materials・3回目）
+  - 「How many employees does Redwood Materials have?」（https://exa.ai/exapedia/redwood-materials・3回目）
+- 連絡先：
+  - 「If you are a business or organization interested in recycling with Redwood, please contact us using the form.」（https://www.redwoodmaterials.com/partner-with-us/・1回目）
+- 検索結果の抜粋：
+  - 「レッドウッド・マテリアルズ - Wikipedia — レッドウッド・マテリアルズ （Redwood Materials, Inc.）は、 ネバダ州 カーソンシティ に本社を置く アメリカ の企業である。 リチウムイオン電池 をリサイクルし、 電動輸送機器 や蓄電機構の電池の材料を製造することを目的としている [1]。」（https://ja.wikipedia.org/wiki/レッドウッド・マテリアルズ・3回目）
+  - 「使用済み電池から資源を回収「電池リサイクル」｜Redwood Materials｜... — Aug 11, 2026 · 使用済みの電池から資源を取り戻し、電池の材料まで一貫生産する米国のRedwood Materials。 リチウムを約80%以上回収する工程と、再利用した電池がAIデータセンターへ給電する仕組みを解説します。」（https://frontjour.com/column/global/redwood-materials・3回目）
+  - 「Redwood Materials | Critical Materials & Energy Storage — Redwood deploys energy storage systems that power data centers and the nation’s grid, while producing critical minerals—lithium, nickel, cobalt, and copper—to build one of the largest domestic sources of these materials.」（https://www.redwoodmaterials.com/・3回目）
+  - 「豊田通商Redwood Materials | 金融辞典 — 特に、豊田通商Redwood Materialsは、効率的な電池廃棄物の処理と再資源化を通じて、貴重な材料の供給源を安定させることに貢献し、サーキュラーエコノミーの実現に向けた先駆けとなっています。」（https://kuma-ontai.jp/toyodatsuushou-redwood-materials/・3回目）
+  - 「【Redwood Materials】テスラから独立、注目のバッテリーリサイクル企... — Jun 19, 2024 · Redwood Materials（以下、レッドウッド・マテリアルズ）は、古い電子機器やバッテリーからバッテリー材料を精製し、リサイクルを進めるスタートアップです。」（https://www.nvv.genai.co.jp/2024/06/redwood-materials/・3回目）
+  - 「News - Redwood Materials — May 11, 2026 · Check out the latest news and updates from Redwood Materials.」（https://www.redwoodmaterials.com/news/・3回目）
+  - 「Redwood Materials and Toyota Collaboration — Jun 21, 2022 · Redwood is driving down the environmental footprint and cost of lithium-ion batteries by offering large-scale sources of domestic anode and cathode materials produced from recycled batteries.」（https://www.redwoodmaterials.com/news/redwood-materials-and-toyota-collaboration/・3回目）
+  - 「REDWOOD MATERIALS LIMITED LIABILITY COMPANY — Find company research, competitor information, contact details & financial data for REDWOOD MATERIALS LIMITED LIABILITY COMPANY of MINATO-KU, TOKYO. Get the latest business insights from Dun & Bradstreet.」（https://www.dnb.com/business-directory/company-profiles.redwood_materials_limited_liability_company.08286ab5defcb31ee3e5502fa8e591ea.html・3回目）
+  - 「How Redwood Materials Built its Way Up the Energy Value Chain — Sep 23, 2026 · Working at the Tesla Gigafactory in the mid-2010s, Redwood Founder and CEO JB Straubel saw a stark reality: Every single battery manufactured in North America came from materials mined overseas, and spent batteries were shipped right back as waste.」（https://eclipse.capital/blog/how-redwood-materials-built-its-way-up-the-energy-value-chain・3回目）
+  - 「Redwood Materials - Wikipedia — Redwood set out to create a circular supply chain for electric vehicles and clean energy products, making them more sustainable long term and driving down the cost for batteries by developing a fully closed loop for lithium-ion batteries.」（https://en.wikipedia.org/wiki/Redwood_Materials・3回目）
+  - 「Redwood Materials: revenue, CEO, employees, and company ... — Redwood Materials makes battery materials and energy storage systems for battery makers, automakers, data centers, and the power grid.」（https://exa.ai/exapedia/redwood-materials・3回目）
+  - 「Redwood Materials - 2026 Company Profile, Funding ... - TracxnRedwood Materials – Competitor List & Expansion Signals – 2026Redwood Materials 2026 Company Profile: Valuation, Funding ...Redwood Materials company profile: valuation, funding & revenueRedwood Materials - WikipediaRedwood Materials Revenue, Growth & Competitor Profile — Nov 17, 2026 · Redwood Materials is a series E company based in C」（https://tracxn.com/d/companies/redwood-materials/__o1PdBwSo2nSSxGCl523YtWr8iwRVDKkVeIJ-ZwUSPO0・3回目）
+- 創業年度：記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）
+- 料金：記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）
 
 ## Refapp
 - 公式URL：https://www.refapp.com/（given）
@@ -106245,6 +109976,43 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）
 
+## Schaeffler Special Machinery
+- 公式URL：https://www.schaeffler-special-machinery.de/en/（given）
+- 採用・広告の製品：
+  - 「Schaeffler Special Machinery: Your partner for production excellence | Schaeffler Special Machinery」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「I understand, that by activating this option, the previously given data privacy consents will be updated.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Read more about our Privacy Policy.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Your partner for tailor-made production solutions」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「In today's production, there are highly automated, networked systems and regular monitors full of data in between. The challenges for machine operators and maintenance remain invisible.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Schaeffler Special Machinery implements scalable production line for innovative e-axle system. The mobility of the future is electric, autonomous, and highly complex in terms of production. Schaeffler Special Machinery has developed a scalable assembly line for the production of a pioneering 4-in-1 electric axle for a leading US company in the field of autonomous mobility solutions.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Whether automotive, e-mobility or medical technology – our broad portfolio consisting of over 10,000 different products is aimed at customers in a wide range of sectors. We impress with our comprehensive implementation expertise and the international service provided by our global network.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Discover the solutions we offer for a variety of products from the automotive, e-mobility, medical technology, industry and consumer goods sectors.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Products and technologies」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Individual production systems with smart, modular and scalable concepts and digital assistance systems allow us to provide solutions from a single source.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「The origins of Schaeffler Special Machinery can be seen in the history of the individual Schaeffler product brands. In 1960, these areas of expertise were combined to form Special Machinery. Find out more about Special Machinery’s history, mission and global network.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Work with us to design the production of tomorrow and become part of our global team at Schaeffler Special Machinery.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+- 製造業の実績：
+  - 「Humanoid Robots in Manufacturing」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Potential, industrialization, and integration of humanoid robots」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「AI Agents for smart manufacturing: tackling data chaos and making data science accessible」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「In today's production, there are highly automated, networked systems and regular monitors full of data in between. The challenges for machine operators and maintenance remain invisible.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Schaeffler Special Machinery implements scalable production line for innovative e-axle system. The mobility of the future is electric, autonomous, and highly complex in terms of production. Schaeffler Special Machinery has developed a scalable assembly line for the production of a pioneering 4-in-1 electric axle for a leading US company in the field of autonomous mobility solutions.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Whether automotive, e-mobility or medical technology – our broad portfolio consisting of over 10,000 different products is aimed at customers in a wide range of sectors. We impress with our comprehensive implementation expertise and the international service provided by our global network.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Discover the solutions we offer for a variety of products from the automotive, e-mobility, medical technology, industry and consumer goods sectors.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+- 規模・親会社：
+  - 「Work with us to design the production of tomorrow and become part of our global team at Schaeffler Special Machinery.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+  - 「Are you looking for a partner to implement your project ideas? Do you need advice on a complete tailor-made solution? Do you need to carry out servicing measures as part of your production concept?」（https://www.schaeffler-special-machinery.de/en/・1回目）
+- 連絡先：
+  - 「Then contact us. We look forward to partnering with you.」（https://www.schaeffler-special-machinery.de/en/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+
 ## Sciemetric
 - 公式URL：https://www.sciemetric.com/（given）
 - 採用・広告の製品：
@@ -107879,6 +111647,67 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）
 
+## Senra Systems
+- 公式URL：https://senrasystems.us（given）
+- 所在地：US / Cypress, California（https://deeptech.nextblue.com/startups/senra-systems・3回目）
+- 採用・広告の製品：
+  - 「Cutting-edge automation, proprietary software, and world-class technician training.」（https://senrasystems.us/・1回目）
+  - 「Bring us your drawings, your first-article requirements, or your next production run. We build complex harnesses and electrical assemblies, with engineering support to improve designs.」（https://senrasystems.us/・1回目）
+  - 「We’re hiring experienced harness technicians, apprentice technicians, engineers, software, ops, and more to join our mission.」（https://senrasystems.us/・1回目）
+  - 「Platform for Precision Assembly」（https://senrasystems.us/・1回目）
+  - 「There is no shortage of companies claiming to be “technology driven.” In harness manufacturing, that phrase often means a new machine, a better ERP package, or another layer of software sitting on top of an old process. Senra Systems has taken a different approach.」（https://senrasystems.us/・1回目）
+  - 「Funding and 5X capacity expansion position Senra to scale software-driven wire harness production for aerospace and defense.」（https://senrasystems.us/・1回目）
+  - 「The opening of our Cypress facility marks a major step in scaling Senra’s software-powered manufacturing model. Our 80,000-square-foot site expands our production footprint by 5X, giving us the capacity to support customers building some of the most complex hardware in the world.」（https://senrasystems.us/・1回目）
+  - 「APR 16, 2025」（https://senrasystems.us/・1回目）
+  - 「Senra Systems is tackling one of the most persistent yet overlooked bottlenecks in modern manufacturing: wire harness design and production. Our integrated platform bridges the gap between conception and creation, transforming an antiquated, error-prone process into a streamlined, efficient system that scales with the growing demands of our increasingly electrified world.」（https://senrasystems.us/・1回目）
+  - 「These principles not only define who we are but also shape the way that we work and grow together, collaborate with our customers, and drive our technology forward.」（https://senrasystems.us/careers・1回目）
+  - 「We take pride in our work and ownership of our impact. We notice what needs to be done, step up, and go beyond what’s expected.」（https://senrasystems.us/careers・1回目）
+  - 「Manufactures wire harnesses for aerospace and defense platforms and runs design, supply chain and production on its own software platform. Headquartered in Cypress, California.」（https://deeptech.nextblue.com/startups/senra-systems・3回目）
+- 製造業の実績：
+  - 「We’re hiring experienced harness technicians, apprentice technicians, engineers, software, ops, and more to join our mission.」（https://senrasystems.us/・1回目）
+  - 「The Automated Manufacturing」（https://senrasystems.us/・1回目）
+  - 「Senra’s factories are powered by Amp: a unified design and manufacturing software platform that seamlessly bridges the gap between complex engineering and manufacturing execution.」（https://senrasystems.us/・1回目）
+  - 「Technicians build from digital instructions and call for inspection right from their stations.」（https://senrasystems.us/・1回目）
+  - 「There is no shortage of companies claiming to be “technology driven.” In harness manufacturing, that phrase often means a new machine, a better ERP package, or another layer of software sitting on top of an old process. Senra Systems has taken a different approach.」（https://senrasystems.us/・1回目）
+  - 「Funding and 5X capacity expansion position Senra to scale software-driven wire harness production for aerospace and defense.」（https://senrasystems.us/・1回目）
+  - 「The opening of our Cypress facility marks a major step in scaling Senra’s software-powered manufacturing model. Our 80,000-square-foot site expands our production footprint by 5X, giving us the capacity to support customers building some of the most complex hardware in the world.」（https://senrasystems.us/・1回目）
+  - 「Senra Systems is tackling one of the most persistent yet overlooked bottlenecks in modern manufacturing: wire harness design and production. Our integrated platform bridges the gap between conception and creation, transforming an antiquated, error-prone process into a streamlined, efficient system that scales with the growing demands of our increasingly electrified world.」（https://senrasystems.us/・1回目）
+  - 「Manufactures wire harnesses for aerospace and defense platforms and runs design, supply chain and production on its own software platform. Headquartered in Cypress, California.」（https://deeptech.nextblue.com/startups/senra-systems・3回目）
+  - 「, our in-house design and manufacturing platform. Amp turns engineering drawings into build plans, connects technicians on the floor, and keeps a traceable record of every build.」（https://github.com/SenraSystems・3回目）
+  - 「Senra Systems produces wire harnesses for the aerospace sector, using engineering and automation technology. The company provides services including design support, manufacturing, and delivery of wire harnesses, while meeting certification standards. It was founded in 2023 and is based in Redondo Beach, California.」（https://www.cbinsights.com/company/senra-systems・3回目）
+  - 「Aerospace & Space Tech」（https://www.cbinsights.com/company/senra-systems・3回目）
+- 再販・ホワイトラベル：
+  - 「Rethinking Harness Development: How One OEM Is Codifying Its Approach」（https://wiringharnessnews.com/company-profile-senra-systems/・3回目）
+  - 「It was there that he encountered a challenge familiar to many OEMs. “We just couldn’t get wire harnesses fast enough,” he explained. “We couldn’t get them at the quality level we needed either because we were ramping up so quickly.”」（https://wiringharnessnews.com/company-profile-senra-systems/・3回目）
+  - 「Rather than serving strictly as a build-to-print supplier, Senra often works alongside customers during prototype development, helping refine designs, improve manufacturability, and guide component selection before production ever begins. “We come from the OEM industry,” Jordan said. “We’re not just a build-to-print shop, we’re a partnership.”」（https://wiringharnessnews.com/company-profile-senra-systems/・3回目）
+- 規模・親会社：
+  - 「We believe in transparency at every level. Leadership keeps employees informed about our goals, growth, fundraising, and customers because trust is at the heart of how we work.」（https://senrasystems.us/careers・1回目）
+  - 「Senra Systems - Products, Competitors, Financials, Employees, Headquarters Locations」（https://www.cbinsights.com/company/senra-systems・3回目）
+  - 「Perhaps the most revealing part of the conversation had nothing to do with software. On the Senra website, one phrase stands out among the technical descriptions and manufacturing capabilities: “Give a damn.”」（https://wiringharnessnews.com/company-profile-senra-systems/・3回目）
+  - 「Senra Systems Stock Price, Funding, Valuation, Revenue & Financial Statements」（https://www.cbinsights.com/company/senra-systems/financials・3回目）
+  - 「Funding, Valuation & Revenue」（https://www.cbinsights.com/company/senra-systems/financials・3回目）
+- 連絡先：
+  - 「hello@senrasystems.us」（https://senrasystems.us/media/announcing-our-series-b・3回目）
+- 検索結果の抜粋：
+  - 「Senra Systems: High-quality wire harnesses — The opening of our Cypress facility marks a major step in scaling Senra’s software-powered manufacturing model. Our 80,000-square-foot site expands our production footprint by 5X, giving us the capacity to support customers building some of the most complex hardware in the world.」（https://senrasystems.us/・3回目）
+  - 「Senra Systemsの資金調達・投資家情報 | 海外スタートアップ | FIRST ... — Senra Systems 航空宇宙・防衛・産業機器向けワイヤーハーネスの設計支援および受託製造プラットフォームを展開。 独自製造OS「Amp」により、クラウド型設計CAD、AI見積もり・BOM管理、標準作業指示書の自動生成、全工程のデジタルスレッドを垂直統合し、...」（https://www.firstcvc.jp/global/senrasystems.us・3回目）
+  - 「Senra Systems - DeepTech.NEXTBLUE — 創業の背景 Senra Systemsは2023年に、元SpaceXのエンジニアであるJordan BlackとBenjamin Shanahanが創業した。 アパートの一室で始まった事業は、カリフォルニア州レドンドビーチの約1万5千平方フィートの工場へと発展した。」（https://deeptech.nextblue.com/startups/senra-systems・3回目）
+  - 「Senra Systems · GitHub — Senra Systems builds high-quality wire harnesses with software and automation. Our factories run on Amp, our in-house design and manufacturing platform. Amp turns engineering drawings into build plans, connects technicians on the floor, and keeps a traceable record of every build ...」（https://github.com/SenraSystems・3回目）
+  - 「Senra Systems - Products, Competitors, Financials, Employees ... — Senra Systems produces wire harnesses for the aerospace sector, using engineering and automation technology. Use the CB Insights Platform to explore Senra Systems's full profile.」（https://www.cbinsights.com/company/senra-systems・3回目）
+  - 「Senra Systems Announces $65 Million Series B, Plans for Third ... — Jul 15, 2026 · Senra manufactures complex wire harness systems used in aircraft, spacecraft, launch vehicles, satellites, defense systems and other advanced platforms.」（https://www.senrasystems.us/media/announcing-our-series-b・3回目）
+  - 「Company Profile: Senra Systems - Wiring Harness News — Jul 21, 2026 · Today, Senra operates two manufacturing facilities totaling roughly 95,000 square feet and employs approximately 190 people, with plans for significant growth in the coming year. Much of that growth has come from customers looking for low- to medium-volume production of highly engineered assemblies.」（https://wiringharnessnews.com/company-profile-senra-systems/・3回目）
+  - 「Senra Systems: High-quality wire harnesses — Our integrated platform bridges the gap between conception and creation, transforming an antiquated, error-prone process into a streamlined, efficient system that scales with the growing demands of our increasingly electrified world.」（https://senrasystems.us/・3回目）
+  - 「Senra Systems 2026 Company Profile: Valuation, Funding ...Sensera Systems 2026 Company Profile: Valuation, Funding ...Senra Systems — Funding, Investors & Team | SeedtableSenra Systems Stock Price, Funding, Valuation, Revenue ...Senra Systems - Overview, News & Similar companies - ZoomInfoSenra Systems: Funding, Team & Investors | Startup IntrosSenra Systems - Crunchbase Company Profile & Funding 」（https://pitchbook.com/profiles/company/521616-07・3回目）
+  - 「Sensera Systems 2026 Company Profile: Valuation, Funding ...Senra Systems — Funding, Investors & Team | SeedtableSenra Systems Stock Price, Funding, Valuation, Revenue ...Senra Systems - Overview, News & Similar companies - ZoomInfoSenra Systems: Funding, Team & Investors | Startup IntrosSenra Systems - Crunchbase Company Profile & Funding — Information on valuation, funding, cap tables, investors」（https://pitchbook.com/profiles/company/233665-57・3回目）
+  - 「Senra Systems — Funding, Investors & Team | Seedtable — Jun 7, 2026 · Founded by ex-SpaceX engineers Jordan Black and Benjamin Shanahan, it leverages robotics and software to improve quality, throughput, and traceability in production lines.」（https://seedtable.com/companies/senra-systems・3回目）
+  - 「Senra Systems Stock Price, Funding, Valuation, Revenue ... — Apr 15, 2026 · See Senra Systems funding rounds, investors, investments, exits and more. Evaluate their financials based on Senra Systems's post-money valuation and revenue.」（https://www.cbinsights.com/company/senra-systems/financials・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）
+
 ## Sensehq
 - 公式URL：https://www.sensehq.com/（given）
 - 株主：$89.5M（https://getlatka.com/companies/sense・3回目）
@@ -108522,6 +112351,64 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 所在地：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部27頁・検索12回）
 - 料金：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部27頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像1件／外部27頁・検索12回）
+
+## Seprify
+- 公式URL：https://seprify.com/（given）
+- 採用・広告の製品：
+  - 「Seprify - Cellulose based functional material solutions」（https://seprify.com/・1回目）
+  - 「Delivering high performing sustainable products for industrial applications」（https://seprify.com/・1回目）
+  - 「Functional ingredients produced from renewable resources.」（https://seprify.com/・1回目）
+  - 「Our products are natural, biodegradable and high-performing.」（https://seprify.com/・1回目）
+  - 「Our products are natural, biodegradable and application-ready.」（https://seprify.com/・1回目）
+  - 「Our products are plant-based, safe and multifunctional.」（https://seprify.com/・1回目）
+  - 「Our products are plant-based, safe and process-stable.」（https://seprify.com/・1回目）
+  - 「Our products are natural, safe and functional.」（https://seprify.com/・1回目）
+  - 「Our products are sustainable, functional and easy to use.」（https://seprify.com/・1回目）
+  - 「Our products are sustainable, functional and performance-driven.」（https://seprify.com/・1回目）
+  - 「Our products are sustainable, functional and scalable.」（https://seprify.com/・1回目）
+  - 「Our products are biodegradable and responsibly produced, supporting safer materials choices for people and the environment.」（https://seprify.com/・1回目）
+- 製造業の実績：
+  - 「Delivering high performing sustainable products for industrial applications」（https://seprify.com/・1回目）
+  - 「Our products are plant-based, safe and multifunctional.」（https://seprify.com/・1回目）
+  - 「Our products are plant-based, safe and process-stable.」（https://seprify.com/・1回目）
+  - 「Our cellulose particles are highly functional, 100% natural plant-based and can be used in a wide range of formulations.」（https://seprify.com/・1回目）
+  - 「We sell plant-based materials to enrich and promote the circular bioeconomy and contribute to making the planet a healthier and safer place for generations to come.」（https://seprify.com/・1回目）
+  - 「Seprify and Grolman broaden partnership to bring cellulose white pigment technology to industrial markets」（https://seprify.com/・1回目）
+  - 「We use scientific methods to tailor cellulose into efficient bio-based materials that solve customer challenges safely and cost-effectively. Our materials are produced using energy-efficient industrial processes and designed for integration into real-world applications.」（https://seprify.com/about・1回目）
+  - 「Meet the dedicated team translating cellulose science into safe, sustainable and high-performance materials for industrial applications.」（https://seprify.com/about・1回目）
+  - 「We use scientific methods to tailor cellulose into efficient bio-based materials that solve customer challenges safely and cost-effectively. Our cellulose functional materials are produced using energy-efficient industrial processes and developed with real-world industrial use in mind.」（https://seprify.com/careers・1回目）
+  - 「Seprify scales cellulose platform to industrial supply as bio-based titanium dioxide alternative gains traction」（https://framtiden.earth/2026/03/19/seprify/・3回目）
+  - 「Seprify Case Study | Driving Commercial Traction in Functional Ingredients — EDERA」（https://www.ederalab.com/case-studies/seprify・3回目）
+  - 「Industrial Biotechnology White Paper」（https://www.ederalab.com/case-studies/seprify・3回目）
+- 規模・親会社：
+  - 「We are a fast-growing spin-out company based in Switzerland. Seprify's multicultural and multidisciplinary team is focused on developing products from the most abundant biopolymer on earth - cellulose. We welcome people who want to help shape the future of sustainable materials as part of an award-winning team.」（https://seprify.com/careers・1回目）
+  - 「fundraising narrative」（https://www.ederalab.com/case-studies/seprify・3回目）
+  - 「Strategic Narrative Development」（https://www.ederalab.com/case-studies/seprify・3回目）
+  - 「, specifically designed for industries with long sales cycles and high purchase barriers」（https://www.ederalab.com/case-studies/seprify・3回目）
+  - 「Seprify Stock Price, Funding, Valuation, Revenue & Financial Statements」（https://www.cbinsights.com/company/seprify/financials・3回目）
+  - 「Funding, Valuation & Revenue」（https://www.cbinsights.com/company/seprify/financials・3回目）
+- 検索結果の抜粋：
+  - 「Seprify - Cellulose based functional material solutions — BIOGRUND partners with Seprify to bring clean-label nutraceutical tablet coatings to market Find out more」（https://seprify.com/・3回目）
+  - 「Seprify、シリーズA調達を機に調達即応型のセルロース製品を展開 - De... — Seprify は、セルロース系原料の供給をパイロット段階での検証から工業規模の供給へ移行させると発表した。 これを支えるのが、Inter IKEA Group などが参加した1,340万ユーロのシリーズA資金である。」（https://deeptech.nextblue.com/press/1230・3回目）
+  - 「スイスのSeprify、着色料の二酸化チタンをセルロース材料に置き換える... — Mar 19, 2026 · スイスのバイオマテリアル企業Seprifyが、食品・化粧品分野の二酸化チタンを代替するセルロース系素材の規模拡大を目指し、1,225万スイス・フラン（約24億8,000万円）の資金調達に成功したと発表しました。」（https://framtiden.earth/2026/03/19/seprify/・3回目）
+  - 「Seprifyの原料プラットフォームが食品・化粧品・コーティング業界をど... — Seprifyは、セルロースを基盤とする自社の原料プラットフォームが食品・化粧品・コーティングの3分野でどう使えるかを紹介した。 食品分野では、各国で規制が強まっている二酸化チタン（E171）に代わる天然由来の白色顔料を提供する。」（https://deeptech.nextblue.com/press/1234・3回目）
+  - 「Seprify - Cellulose based functional material solutions — Mar 10, 2026 · With the new capital, Seprify will scale commercial production to hundreds of tonnes per year through established manufacturing partners, support commercial rollout across its priority markets and advance engineering work for future industrial-scale capacity.」（https://seprify.com/insights-and-media/series-a-funding・3回目）
+  - 「Seprify - Cellulose based functional material solutions — Cellulose based functional material solutions Delivering high performing sustainable products for industrial applications Find out more」（https://seprify.com/・3回目）
+  - 「Seprify - LinkedIn — Seprify provides cellulose material solutions to enable businesses greener product formulations.」（https://www.linkedin.com/company/seprify/・3回目）
+  - 「Seprify | BLITZ Portal イノベーション情報プラットフォーム — スイス MarlyにあるSeprifyの会社情報・製品・サービスの紹介です。 100％植物由来のセルロース白色顔料。」（https://blitzportal.com/startups/Seprify-ojDn8YaX・3回目）
+  - 「Seprify – Sustainable white pigments from cellulose | Gebert ... — Oct 2, 2023 · Seprify (SPY) produces plant-based, high-performance functional materials to enable businesses sustainable and safe products. SPY’s first product is a cellulose-based white pigment to replace titanium dioxide (TiO2).」（https://www.grstiftung.ch/en/funding/portfolio~grs-076-22~.html・3回目）
+  - 「Seprify Case Study | Driving Commercial Traction in ... — Explore how Seprify strengthened its commercial traction in functional ingredients, secured key distribution partnerships, and built a compelling narrative to support its Series A raise and investor visibility.」（https://www.ederalab.com/case-studies/seprify・3回目）
+  - 「Seprify: Sustainable Cellulose Ingredients – Cambridge Enterprise — Nov 15, 2024 · Seprify manufactures cellulose ingredients, offering safer, eco-friendly alternatives to traditional materials for consumer goods.」（https://www.enterprise.cam.ac.uk/case-studies/seprify-sustainable-cellulose-performance-ingredients-for-large-scale-industries/・3回目）
+  - 「Seprify Structural Pigments — Inspired by Morpho Butterfly ... — By substituting structural colour for chemical pigments, Seprify eliminated toxic heavy metals, reduced environmental persistence, and created pigments that can return safely to biological cycles.」（https://explora.network/case-study/seprify-structural-pigments・3回目）
+- 創業年度：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 株主：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 料金：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部31頁・検索12回）
 
 ## Sereact
 - 公式URL：https://sereact.ai/（given）
@@ -111772,6 +115659,51 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部19頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部19頁・検索12回）
 
+## Sila Nanotechnologies
+- 公式URL：https://silanano.com（given）
+- 採用・広告の製品：
+  - 「From autonomous vehicles to orbiting satellites and everything in between, AI is driving unprecedented energy demands. Our advanced battery technology delivers the power to meet that need across applications.」（https://www.silanano.com/・1回目）
+  - 「Over a decade ago, our Co-Founder and CTO, Prof. Gleb Yushin, solved one of the biggest technical challenges in battery chemistry to invent the modern silicon anode. Today, we are the industry-recognized owner of the foundational IP enabling silicon-carbon anode technology (Si/C).」（https://www.silanano.com/・1回目）
+  - 「U.S. Pledges $2 Billion for Battery, Materials Producers」（https://www.silanano.com/・1回目）
+  - 「Sila raises $300 million to scale battery anode production as AI and defense replace EV as growth engine」（https://www.silanano.com/・1回目）
+  - 「We’re dedicated to ensuring quality at every step, from our raw materials to our final product. We hold both ourselves and our partners to high standards, so we can deliver that same level of quality to our customers.」（https://www.silanano.com/partners-customers・1回目）
+  - 「At Sila, quality is a process and a leadership principle that powers us to deliver the world’s highest performance battery materials to our customers, so that they can deliver the world’s most innovative products to theirs.」（https://www.silanano.com/partners-customers・1回目）
+  - 「At Sila, we operate in a safe, healthful, and environmentally responsible manner to protect our colleagues, customers, and communities. Through focus, simplicity, and learning, we commit to embedding health and safety into our business and managing our environmental footprint as we strive to power the world’s transition to clean energy.」（https://www.silanano.com/partners-customers・1回目）
+  - 「apply to purchases of many types of tangible items and certain ancillary services described in an invoice, proposal, quote, drawing, or other instrument, to which the PO Ts&Cs are attached or to which reference is made to the PO. Our PO Ts&Cs above are subject to change and all suppliers are responsible for ensuring they have the applicable version.」（https://www.silanano.com/partners-customers・1回目）
+  - 「and battery cell sample purchases. These Terms, together with a Sila-accepted Order, form the entire agreement between Sila and customer. These Terms do not apply if the parties have a separately negotiated agreement for the same products.」（https://www.silanano.com/partners-customers・1回目）
+  - 「is our breakthrough silicon-carbon anode technology (Si/C)—the invention that enabled silicon batteries and unlocked a new era of lithium-ion. Move beyond graphite anodes and silicon additives with the market-proven, leading technology that delivers the performance required for the most critical industries.」（https://www.silanano.com/our-solutions/titan-silicon-anode・1回目）
+  - 「Replacing graphite with Titan Silicon delivers a 20% energy density boost over the industry’s best performing cells, without compromising cycle life or safety.」（https://www.silanano.com/our-solutions/titan-silicon-anode・1回目）
+  - 「Our battery engineering team can deliver Titan Silicon anode designs optimized for your performance targets, through recipe development, cell prototyping, and in-house testing.」（https://www.silanano.com/our-solutions/titan-silicon-anode・1回目）
+- 製造業の実績：
+  - 「We’re focused on delivering the highest quality materials to the biggest, most critical industries. With two facilities, including the largest silicon anode plant in the western world, we’re advancing the future of battery technology innovation and manufacturing here in the U.S.」（https://www.silanano.com/・1回目）
+  - 「Next-gen battery startup Sila raises $300M to expand manufacturing plant in Washington state」（https://www.silanano.com/・1回目）
+  - 「Titan Silicon is manufactured in the U.S. at gigascale and to automotive quality standards, ensuring consistent, reliable material performance.」（https://www.silanano.com/our-solutions/titan-silicon-anode・1回目）
+  - 「Gigascale Silicon Anode Production | Sila Manufacturing」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「The Sila Moses Lake facility demonstrates what’s possible when American innovation is brought to industrial scale. Through operational excellence and manufacturing rigor, we work to produce the best, most reliable battery materials in the world.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「Shipping from Alameda, CA to customers since 2021, we have built the processes, capabilities, and production discipline required to deliver the highest standards of quality, consistency, and performance. Today, we continue to strengthen the domestic battery supply chain by inventing, manufacturing, and scaling advanced battery technology in the U.S.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「The largest silicon anode plant in the Western world.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「Sila Moses Lake is our dedicated manufacturing facility, featuring state-of-the-art processing systems designed to deliver Titan Silicon」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「at automotive-grade quality and scale for leading global OEMs and other customers.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「Equipped with the world’s largest silicon anode reactors, robust automotive production processes, and ISO 9001 certified quality frameworks, our Moses Lake facility is built to deliver high-performance battery materials to leading global OEMs at scale.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「We’re advancing a robust and resilient U.S. battery supply chain through innovation and manufacturing leadership, and have built strong relationships with domestic raw material producers.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「Industrial construction kicks off.」（https://www.silanano.com/applications/manufacturing・1回目）
+- 再販・ホワイトラベル：
+  - 「at automotive-grade quality and scale for leading global OEMs and other customers.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「Equipped with the world’s largest silicon anode reactors, robust automotive production processes, and ISO 9001 certified quality frameworks, our Moses Lake facility is built to deliver high-performance battery materials to leading global OEMs at scale.」（https://www.silanano.com/applications/manufacturing・1回目）
+- 規模・親会社：
+  - 「NEWS: Panasonic signs a multi-year agreement with Sila worth up to $1 billion in commercial revenue.」（https://www.silanano.com/・1回目）
+  - 「Building and land acquired.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「Reactors arrive. Operations start.」（https://www.silanano.com/applications/manufacturing・1回目）
+  - 「Titan Silicon arrives. Plant build-out begins. New partnership inked.」（https://www.silanano.com/about-us・1回目）
+- 創業年度：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索12回）
+
 ## Silicon Box
 - 公式URL：https://www.1p-semicon.com/（search:ddgs:google:Silicon Box 日本）
 - 採用・広告の製品：
@@ -112079,6 +116011,40 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 連絡先：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部22頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部22頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部22頁・検索12回）
+
+## Simmonds Marshall Limited
+- 公式URL：https://simmondsmarshall.com/（given）
+- 採用・広告の製品：
+  - 「Production Capabilities」（https://simmondsmarshall.com/・1回目）
+  - 「Enfold WordPress Theme by Kriesi」（https://simmondsmarshall.com/・1回目）
+  - 「Production Capabilities」（https://simmondsmarshall.com/aboutus/・1回目）
+  - 「The company has been augmenting its cold forming capacity and can produce over 500 million nuts per annum in a wide range from M4 to M48 diameter and equivalent imperial sizes. These nuts are manufactured either to American, British, Japanese, ISO or Indian Standards in a variety of thread forms and protective finishes.」（https://simmondsmarshall.com/aboutus/・1回目）
+  - 「The company also has a battery of multi-spindle automatic bar turning centres capable of producing related automotive components as well.」（https://simmondsmarshall.com/aboutus/・1回目）
+  - 「gestolpert. Ja, eigentlich hatte das nichts mit Fisch zu tun – aber irgendwie doch. Da geht’s auch um Präzision, um das richtige Timing, ums Vertrauen in Systeme, die funktionieren. Ein Klick zur richtigen Zeit, und alles läuft glatt. Fast so, wie wenn man den perfekten Moment einfriert, bevor der Fisch seine Frische verliert.」（https://simmondsmarshall.com/aboutus/・1回目）
+  - 「Enfold WordPress Theme by Kriesi」（https://simmondsmarshall.com/aboutus/・1回目）
+- 製造業の実績：
+  - 「The company also has a battery of multi-spindle automatic bar turning centres capable of producing related automotive components as well.」（https://simmondsmarshall.com/aboutus/・1回目）
+  - 「SIMMONDS MARSHALL LIMITED caters to the Automotive and Industrial sectors and supplies to almost all the major Automobile Manufacturers in India as OE Suppliers. Furthermore, General Motors, Fiat, Honda, Caterpillar, Suzuki, Leyland, Dana, New Holland are some of the world’s finest companies that source their requirements from us.」（https://simmondsmarshall.com/aboutus/・1回目）
+- 日本の担い手：
+  - 「The company has been augmenting its cold forming capacity and can produce over 500 million nuts per annum in a wide range from M4 to M48 diameter and equivalent imperial sizes. These nuts are manufactured either to American, British, Japanese, ISO or Indian Standards in a variety of thread forms and protective finishes.」（https://simmondsmarshall.com/aboutus/・1回目）
+- 検索結果の抜粋：
+  - 「About Us – Simmonds Marshall — SIMMONDS MARSHALL LIMITED was incorporated in 1960 as a Private Limited Company in technical and financial collaboration with Firth Cleveland Fastenings Ltd., U.K. holding 51% of the equity of the company.」（https://simmondsmarshall.com/aboutus/・3回目）
+  - 「Simmonds Marshall Limited会社紹介 | SIMMOND.BO 基本情報と企業概要... — 概要 Simmonds Marshall Ltd. 營運概覽 Simmonds Marshall Ltd. 從事專業 尼龍嵌件自鎖螺帽 及其他特殊緊固件的製造與銷售。」（https://finance.biggo.jp/quote/SIMMOND.BO/profile・3回目）
+  - 「Simmonds Marshall Ltd - Company Profile and NewsSimmonds Marshall Ltd (SIMR) について - Investing.com 日本Simmonds Marshall Limited - Leading Manufacturer, Supplier ...Simmonds Marshall Ltd. Company Profile - India | Financials ...SIMR | Simmonds Marshall Ltd 株価 今日 - Investing.com — Nov 20, 2026 · Company profile page for Simmonds Marshall Ltd including stock price, company news, executives, board membe」（https://www.bloomberg.com/profile/company/SMM:IN・3回目）
+  - 「Simmonds Marshall Limited - Leading Manufacturer, Supplier ... — These nuts are manufactured either to American, British, Japanese, ISO or Indian Standards in a variety of thread forms and protective finishes. The company also has a battery of multi-spindle automatic bar turning centres capable of producing related automotive components as well.」（https://deepenrich.com/company/bfdd/simmonds-marshall-limited-0011eeuiz・3回目）
+  - 「About Us – Simmonds Marshall — SIMMONDS MARSHALL LIMITED caters to the Automotive and Industrial sectors and supplies to almost all the major Automobile Manufacturers in India as OE Suppliers.」（https://simmondsmarshall.com/aboutus/・3回目）
+  - 「Simmonds Marshall Limited - AR - 2022 23 | PDF - Scribd — Simmonds-Marshall-Limited_AR_2022-23 - Free download as PDF File (.pdf), Text File (.txt) or read online for free.」（https://www.scribd.com/document/772818901/Simmonds-Marshall-Limited-AR-2022-23・3回目）
+  - 「Simmonds Marshall - Overview, News & Similar companies ... — Feb 12, 2024 · SIMMONDS MARSHALL LIMITED was incorporated in 1960 as a Private Limited Company in technical and financial collaboration with Firth Cleveland Fastenings Ltd., U.K. holding 51% of the equity of the company.」（https://www.zoominfo.com/c/simmonds-marshall-ltd/353846193・3回目）
+  - 「Simmonds Marshall Limited - The Company Check — 1 day ago · As per the latest consolidated financials for FY 2025-26, the company reported a revenue of ₹239.1 Cr, a growth of 14.7% compared to the previous year. It closed the year with a net profit. The company has about 332 employees on its provident fund (EPFO) records.」（https://www.thecompanycheck.com/company/simmonds-marshall-limited/L29299PN1960PLC011645・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）
 
 ## Sinai
 - 公式URL：https://www.sinai.com（given）
@@ -121961,6 +125927,70 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 料金：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部20頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部20頁・検索12回）
 
+## Tebillion Systems Private Limited
+- 公式URL：https://tebillion.com/（given）
+- 採用・広告の製品：
+  - 「TEBillion - Technology For Intelligent Enterprise」（https://tebillion.com/・1回目）
+  - 「Automating, simplifying and transforming business processes for success」（https://tebillion.com/・1回目）
+  - 「“We are using your footfall software for over 2 years. It is improved the quality and reliability of our footfall data. We can report accurately to our customers. And are looking at rolling it out to our worldwide offices”」（https://tebillion.com/・1回目）
+  - 「"All pricing information was in my head, but now anyone in my company can create, manage and send a quote to a customer without having to wait for me to provide pricing decisions. TEB Quotes automates the pricing for us."」（https://tebillion.com/・1回目）
+  - 「Assign leads automatically for a fast lead response time」（https://tebillion.com/・1回目）
+  - 「Simplify pricing with specification, volumetric and bundle pricing」（https://tebillion.com/・1回目）
+  - 「Products, designed with you in mind」（https://tebillion.com/・1回目）
+  - 「Built with you in mind, our products are fully customisable, integrable and available on cloud-based subscription or in your enterprise hosting environment.」（https://tebillion.com/・1回目）
+  - 「Our ready-to-use industry solutions and software products are built on five foundational pillars.」（https://tebillion.com/・1回目）
+  - 「The Top 3 emerging marketing trends of 2024」（https://tebillion.com/・1回目）
+  - 「Video and social media advertising has increased by 17% in the last few years, and this is just one of the many marketing trends for 2024!」（https://tebillion.com/・1回目）
+  - 「Effective lead generation tips for 2024」（https://tebillion.com/・1回目）
+- 製造業の実績：
+  - 「Digitize manufacturing processes, gain stock visibility and improve logistics with solutions driven by a laser-focused approach to maximising manufacturing growth.」（https://tebillion.com/industries-we-serve/・1回目）
+  - 「Near real-time lead tracking for a pioneer in POS manufacturing - TEBillion」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「TEB Apps is helping a point of sale manufacturer track sales across the whole organisation to help streamline their lead management process.」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「Tracking leads and sales performance for point of sale manufacturer」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「Can CRM software streamline your manufacturing processes?」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「Discover how CRM software can help you streamline your manufacturing processes from your workflow management to stock tracking.」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「Challenges in manufacturing and how business process automation can help」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「We look at the key challenges in manufacturing and how business process automation can help remove or mitigate them.」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「Sales tracking for leading electric wire manufacturer」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「TEB Apps provided real time end-to-end automated sales tracking for our electricals manufacturing client.」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「Global machine manufacturer centralising lead data with TEB」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+  - 「Our packaging machine manufacturing client streamlined the management and tracking of their lead data with TEB Apps.」（https://tebillion.com/success-stories/near-real-time-lead-tracking-for-a-pioneer-in-the-it-manufacturing-industry/・1回目）
+- 規模・親会社：
+  - 「Our business automation, CRM and data solutions maximise conversions, boost revenue and accelerate growth.」（https://tebillion.com/・1回目）
+  - 「The leading business automation and CRM software. Maximise conversions, accelerate growth and boost revenue.」（https://tebillion.com/・1回目）
+  - 「Discover the sales technology in 2024 that you should look out for to hit your sales targets, maximise revenue and scale your business.」（https://tebillion.com/・1回目）
+  - 「Our people come from all over the world, with diverse cultures, backgrounds, skills, ages and talents. At TEBillion we welcome differences and champion diversity because we believe that it’s a fundamental part of being a well rounded, successful business. TEBillion’s diverse teams challenge each other, exchange ideas and grow individually and together.」（https://tebillion.com/careers/・1回目）
+  - 「“My favourite things about being part of the team TEBillion are team engagement, light and easy environment and support and encouragement from seniors and every member of the company. We also have lots of socials outside of work which is fantastic and include happy hours, parties, training, townhalls, picnics and playing cricket”」（https://tebillion.com/careers/・1回目）
+  - 「"I have been apart of the TEBillion team for over a year now and it has been an amazing journey so far! With such a supportive learning environment I have been able to grow both professionally and personally at a rapid pace."」（https://tebillion.com/careers/・1回目）
+  - 「"It has been more than a year now and so far, my journey as lead customer success with TEBillion has been fantastic. I have gained valuable knowledge and support from the entire management and stakeholders. The work environment at TEBillion is great and the firm provides ample learning and growth opportunities for all of us. I am really glad that I am a part of TEBillion!!"」（https://tebillion.com/careers/・1回目）
+  - 「Encouraging development and growth are a core part of a career at TEBillion. We believe that success comes from constant progress and evolution, so we like to keep moving. If you want to join a face-paced company that values your opinion and experiences and will help you grow professionally, check out our opportunities below.」（https://tebillion.com/careers/・1回目）
+  - 「TEB Apps is an automation and CRM software that is completely transforming sales teams around the world, helping them hit their sales targets and manage leads seamlessly. TEB Apps is proven to maximise conversions, increase revenue and accelerate growth with its advanced automation features. With TEB Apps, you will be able to:」（https://tebillion.com/10-common-sales-mistakes-to-avoid-with-solutions/・1回目）
+  - 「and see for yourself how TEB Apps can drive your conversions, boost your revenue and scale your business at low costs!」（https://tebillion.com/10-common-sales-mistakes-to-avoid-with-solutions/・1回目）
+  - 「We are honoured to be part of our client journeys of continuous innovation and evolution.」（https://tebillion.com/financial-services/・1回目）
+  - 「Glass Wall Systems IPO Day 3 GMP」（https://economictimes.indiatimes.com/company/tebillion-systems-private-limited/U72900MH2017PTC296811・3回目）
+- 検索結果の抜粋：
+  - 「TEKsystems ビジネス＆テクノロジーサービス帰国前提の海外駐在が閉ざした扉、シリコンバレーに「日本人創業者」...Tebillion Systems Private Limited Information - Tebillion ... — TEKsystemsは、持続可能な成長に向けた貴社の歩みを支援します。 深い専門知識と緊密なパートナーシップを通じて、戦略 ... 2 days ago · シリコンバレーの創業者 日本人の名前がない理由 シリコンバレーの創業者の名簿には、NVIDIAのジェンスン・フアン、Yahoo!のジェリー・ヤン、Sun ... Oct 25, 2026 · Tebillion Systems Private Limited Tebillion Systems Private Limited is an Indian Non-Government Comp」（https://www.teksystems.com/ja-jp/・3回目）
+  - 「Tebillion Systems Private Limited Information - Tebillion ... — Oct 25, 2026 · Tebillion Systems Private Limited Tebillion Systems Private Limited is an Indian Non-Government Company. It's a private company and is classified as'company limited by shares'. Company's authorized capital stands at Rs 1.0 lakhs and has 100.0% paid-up capital which is Rs 1.0 lakhs.」（https://economictimes.indiatimes.com/company/tebillion-systems-private-limited/U72900MH2017PTC296811・3回目）
+  - 「TEBILLION SYSTEMS PRIVATE LIMITED - Company Profile — Nov 3, 2025 · Explore the complete profile of TEBILLION SYSTEMS PRIVATE LIMITED, including financials and company filings, contact details, associated brands, and much more on Tracxn.」（https://tracxn.com/d/legal-entities/india/tebillion-systems-private-limited/__kpX6IlhTROsX-axwvzPuTOTCWQEmrGYJ0soJ2AuZ_IQ・3回目）
+  - 「Tebillion Systems Private Limited Information - Tebillion ...Tebillion Systems Private Limited, Mumbai - Service Provider ...Tebillion Systems Private Limited - Detailed Company ...TEBILLION SYSTEMS PRIVATE LIMITED | ZaubaCorp — Oct 25, 2026 · Tebillion Systems Private Limited - Find Tebillion Systems Private Limited information on The Economic Times. Get the latest Tebillion Systems Private Limit」（https://economictimes.indiatimes.com/company/tebillion-systems-private-limited/U72900MH2017PTC296811・3回目）
+  - 「Tebillion Systems Private Limited, Mumbai - Service Provider ... — About Us Tebillion Systems Private Limited is a leading based in Mumbai.we are committed to delivering quality products and services.」（https://www.indiamart.com/tebillion-systems-private-limited/・3回目）
+  - 「Tebillion Systems Private Limited - Detailed Company ... — Jun 30, 2017 · Get complete details of Tebillion Systems Private Limited (CIN: U72900MH2017PTC296811), registered in Maharashtra. Find list of directors, office address, and registration information.」（https://mycorporateinfo.com/business/tebillion-systems-private-limited・3回目）
+  - 「TEBILLION SYSTEMS PRIVATE LIMITED | ZaubaCorp — TEBILLION SYSTEMS is a 9 year old company with registered office in Mumbai Suburban, Maharashtra. 2 Key Management Personnel (KMPs) have been associated with the company since its inception.」（https://www.zaubacorp.com/company/TEBILLION-SYSTEMS-PRIVATE-LIMITED/U72900MH2017PTC296811・3回目）
+  - 「Tebillion Systems Private Limited - The Economic TimesTebillion Systems Private Limited - Company Profile | The ...TEBILLION SYSTEMS PRIVATE LIMITED - Company ProfileTEBillion - LinkedIn — Oct 25, 2026 · Tebillion Systems Private Limited is an Indian Non-Government Company. It's a private company and is classified as'company limited by shares'. Company's authorized capital stands at Rs 1.0 lakhs a」（https://economictimes.indiatimes.com/company/tebillion-systems-private-limited/U72900MH2017PTC296811・3回目）
+  - 「Tebillion Systems Private Limited - Company Profile | The ... — Sep 30, 2026 · Tebillion Systems is an active private limited company based in Mumbai, Maharashtra, India. The company works in application development and software solutions, within the information technology industry.」（https://www.thecompanycheck.com/company/tebillion-systems-private-limited/U72900MH2017PTC296811・3回目）
+  - 「TEBILLION SYSTEMS PRIVATE LIMITED - Company Profile — Nov 3, 2025 · TEBILLION SYSTEMS PRIVATE LIMITED is a Private Limited Company and was incorporated on Jun 30, 2017 in India. It is registered at Registrar of Companies, ROC Mumbai.」（https://tracxn.com/d/legal-entities/india/tebillion-systems-private-limited/__kpX6IlhTROsX-axwvzPuTOTCWQEmrGYJ0soJ2AuZ_IQ・3回目）
+  - 「Tebillion Systems Private Limited - Company Profile | The ... — Sep 30, 2026 · Revenue has grown at a compounded annual rate (CAGR) of 677% over three years and 75% over five years. The company has about 72 employees on its provident fund (EPFO) records. The company is associated with 1 brand: TEBillion. As per MCA filings, the company has open charges of ₹35 Lakh on record.」（https://www.thecompanycheck.com/company/tebillion-systems-private-limited/U72900MH2017PTC296811・3回目）
+  - 「TEBILLION SYSTEMS PRIVATE LIMITED - Company Profile — Nov 3, 2025 · TEBILLION SYSTEMS PRIVATE LIMITED's authorised share capital is Rs. 100,000 and its paid up capital is Rs. 100,000. TEBILLION SYSTEMS PRIVATE LIMITED generated a revenue of Rs. 9.96Cr for the financial year ending on Mar 31, 2024.」（https://tracxn.com/d/legal-entities/india/tebillion-systems-private-limited/__kpX6IlhTROsX-axwvzPuTOTCWQEmrGYJ0soJ2AuZ_IQ・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部23頁・検索12回）
+
 ## Tech
 - 公式URL：https://www.happyrobot.ai（given）
 - 採用・広告の製品：
@@ -128933,6 +132963,84 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部35頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部35頁・検索12回）
 
+## Twelve
+- 公式URL：https://twelve.co（given）
+- 創業年度：設立年：2015年（https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html・3回目）
+- 従業員数：169名（https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html・3回目）
+- 所在地：米カリフォルニア州バークレー（https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html・3回目）
+- 採用・広告の製品：
+  - 「Today, more than 95% of manufactured goods are derived from petroleum. From the fuels that power the global economy to the chemical building blocks behind thousands of everyday products, our world is made from oil.」（https://www.twelve.co/・1回目）
+  - 「A New Era of Brand Innovation Starts Upstream: Everyday Products Made From Air」（https://www.twelve.co/・1回目）
+  - 「The brands that lead this era won’t simply make more sustainable products. They will set a new standard for innovation, sustainability, and modern manufacturing.」（https://www.twelve.co/・1回目）
+  - 「AirPlant™ Distributed Refining: A New Model for Industrial Progress」（https://www.twelve.co/・1回目）
+  - 「Twelve’s Power-to-Liquid synthetic aviation fuel, E-Jet®, delivers up to 90% lower lifecycle emissions, works with existing aviation infrastructure, and creates a new pathway for more distributed and resilient fuel production.」（https://www.twelve.co/・1回目）
+  - 「As SAF procurement matures, buyers are looking beyond near-term volumes to the emissions performance, economics and scalability of different production pathways. Power-to-Liquid eSAF is becoming an increasingly important part of that mix.」（https://www.twelve.co/・1回目）
+  - 「Electrol™ eDiesel is Drop-In Synthetic Fuel Produced from CO2 and Electricity」（https://www.twelve.co/・1回目）
+  - 「Electrol™ eDiesel is a drop-in synthetic diesel fuel produced through Twelve’s AirPlant™ Power-to-X platform from CO2, water and electricity.」（https://www.twelve.co/・1回目）
+  - 「Following two days of SAF discussions in Seattle, one message came through clearly: expanding domestic production and fuel diversity will be critical to strengthening aviation resilience, security, and long-term growth.」（https://www.twelve.co/・1回目）
+  - 「A New Era of Brand Innovation Starts Upstream: Everyday Products Made From Air」（https://www.twelve.co/careers・1回目）
+  - 「AirPlant™ Distributed Refining: A New Model for Industrial Progress」（https://www.twelve.co/careers・1回目）
+  - 「Electrol™ eDiesel is Drop-In Synthetic Fuel Produced from CO2 and Electricity」（https://www.twelve.co/careers・1回目）
+- 製造業の実績：
+  - 「AirPlant™ is how we get there. Our Power-to-X platform transforms CO2, water, and renewable electricity into the essential fuels and chemicals the world depends on.」（https://www.twelve.co/・1回目）
+  - 「This is the Industrial New Wave.」（https://www.twelve.co/・1回目）
+  - 「The AirPlant™ One eManufacturing facility is operating commercially in Moses Lake, Washington, and Twelve is applying what it has learned to build a distributed refining network. Abundant onshore feedstocks and renewable power set the stage for America’s new wave of industry.」（https://www.twelve.co/・1回目）
+  - 「The brands that lead this era won’t simply make more sustainable products. They will set a new standard for innovation, sustainability, and modern manufacturing.」（https://www.twelve.co/・1回目）
+  - 「AirPlant™ Distributed Refining: A New Model for Industrial Progress」（https://www.twelve.co/・1回目）
+  - 「Twelve's AirPlant Power-to-X Platform advances the way we make the essential hydrocarbons that underpin the global economy.」（https://www.twelve.co/・1回目）
+  - 「America’s next era of military strength will depend not only on intelligence and energy, but on the domestic capacity to turn abundant power into the fuels, feedstocks and materials that underpin industrial resilience and national defense.」（https://www.twelve.co/・1回目）
+  - 「Electrol™ eDiesel is a drop-in synthetic diesel fuel produced through Twelve’s AirPlant™ Power-to-X platform from CO2, water and electricity.」（https://www.twelve.co/・1回目）
+  - 「Twelve Closes Credit Facility of up to $45 Million for AirPlant One with Nomura and Endurance Capital」（https://www.twelve.co/・1回目）
+  - 「Financing refinances construction loan for now-operational facility and associated upsize option for Airplant™ One expansion.」（https://www.twelve.co/・1回目）
+  - 「This new factory just commercialized jet fuel made from CO2」（https://www.twelve.co/・1回目）
+  - 「AirPlant™ Distributed Refining: A New Model for Industrial Progress」（https://www.twelve.co/careers・1回目）
+- 日本の担い手：
+  - 「・海外から日本のコンテンツを見るなら「VPN UNIVERSITY」がおすすめ」（https://www.toonippo.co.jp/articles/-/2414598・3回目）
+  - 「合成燃料の事業会社 米Twelve社への出資参画 | 2025年 | トピックス | 三井物産株式会社」（https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html・3回目）
+  - 「三井物産株式会社（本社：東京都千代田区、社長：堀 健一、以下「三井物産」）は、合成燃料（e-fuel＝エレクトロフューエル」（https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html・3回目）
+  - 「Twelve社には、三井物産を始め、商船三井、日本政策投資銀行、TGVP（Toppan Global Venture Partners, Inc.）、Advantage Partners（アドバンテッジパートナーズ）といった日本企業も出資参画しています」（https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html・3回目）
+  - 「三重県四日市市の広告代理店 株式会社Twelve.UL」（https://twelve-ul.com/・3回目）
+  - 「会社概要｜株式会社トゥエルブ — EC・SNS実行支援チーム（東京新宿）」（https://12corp.co.jp/about.php・3回目）
+  - 「中小メーカー（テレビ業界・皮革メーカー）株式会社ドウシシャなどを経験」（https://12corp.co.jp/about.php・3回目）
+  - 「コンサルティング企業、大手広告代理店、大手通信（SEOプランナーなど）を経験」（https://12corp.co.jp/about.php・3回目）
+  - 「46歳、練馬区の自宅にて株式会社トゥエルブを創業」（https://12corp.co.jp/about.php・3回目）
+  - 「私たち株式会社トゥエルブは、お客様をそんな「言い訳のループ」に迷い込ませないことを、何より大切にしています」（https://12corp.co.jp/about.php・3回目）
+  - 「株式会社トゥエルブが生まれるまでの、代表・やまねのキャリアと思想の全記録」（https://12corp.co.jp/about.php・3回目）
+  - 「テレビ業界、皮革メーカー、株式会社ドウシシャなど複数のメーカーを経験」（https://12corp.co.jp/about.php・3回目）
+- 規模・親会社：
+  - 「As SAF procurement matures, buyers are looking beyond near-term volumes to the emissions performance, economics and scalability of different production pathways. Power-to-Liquid eSAF is becoming an increasingly important part of that mix.」（https://www.twelve.co/・1回目）
+  - 「As SAF procurement matures, buyers are looking beyond near-term volumes to the emissions performance, economics and scalability of different production pathways. Power-to-Liquid eSAF is becoming an increasingly important part of that mix.」（https://www.twelve.co/about・1回目）
+  - 「新宿区へ移転、上場企業との契約開始」（https://12corp.co.jp/about.php・3回目）
+  - 「REVENUE TREND — QUARTERLY」（https://12corp.co.jp/about.php・3回目）
+  - 「ERA. / Small Flat Bag, No Messenger Bag, Walk Carrier "SANPO"」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「ERA. / ERA.’S Walk Carrier "SANPO"」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「Phlannel / Winter Harrington Jacket, Wool Yak V-Neck Knit」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「un/unbient / 22AW Collection New Arrival」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「stein / Cotton Flannel Shirt, Harrington Zip Jacket」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「Phlannel / Arles Wool Tweed Harrington Jacket」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「RICCARDO METHA / Wool Poly One Tuck Carrot Pants」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「un/unbient × twelve / Harrington, BDU Jacket, Fruits Trousers」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+- 連絡先：
+  - 「B2B email lists」（https://growjo.com/company/Twelve・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/Twelve・3回目）
+- 検索結果の抜粋：
+  - 「合成燃料の事業会社 米 Twelve 社への出資参画 | 2025年 — 合成燃料の事業会社 米 Twelve 社への出資参画 | 2025年 MITSUI & CO., LTD. https://www.mitsui.com > ホーム > トピックス」（https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html・3回目）
+  - 「三井物産、合成燃料の事業会社 米 Twelve 社への出資参画 — 三井物産、合成燃料の事業会社 米 Twelve 社への出資参画 PR TIMES https://prtimes.jp > 商品サービス」（https://prtimes.jp/main/html/rd/p/000000092.000088544.html・3回目）
+  - 「三重県四日市市の広告 代理店 株式会社 Twelve .UL — 三重県四日市市の広告 代理店 株式会社 Twelve .UL twelve-ul.com https://twelve-ul.com」（https://twelve-ul.com/・3回目）
+  - 「twelve — twelve twelve0492233757.com https://twelve0492233757.com」（https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_・3回目）
+  - 「- twelve - (@twelve_kawagoe) • Instagram photos and videos — - twelve - (@twelve_kawagoe) • Instagram photos and videos Instagram https://www.instagram.com > twelve_kawagoe」（https://www.instagram.com/twelve_kawagoe/・3回目）
+  - 「株式会社 Twelve - 三共生興グループ SANKYO SEIKO GROUP — 株式会社 Twelve - 三共生興グループ SANKYO SEIKO GROUP sankyoseiko.co.jp https://www.sankyoseiko.co.jp > ... > 主要な子会社」（https://www.sankyoseiko.co.jp/company/group/group003/・3回目）
+  - 「Twelve Inc. — Twelve Inc. twelveinc.jp https://twelveinc.jp」（https://twelveinc.jp/・3回目）
+  - 「Product Twelve online store — Product Twelve online store producttwelve.shop https://producttwelve.shop」（https://producttwelve.shop/・3回目）
+  - 「CO2 is a Resilient Feedstock for Fuels, Chemicals and Materials — CO2 is a Resilient Feedstock for Fuels, Chemicals and Materials Twelve | A World Made from Air https://www.twelve.co > post > the-bu...」（https://www.twelve.co/post/the-business-case-for-carbon-transformation・3回目）
+  - 「TPG Rise Climate's Investment in Twelve : First-of-a-Kind ... — TPG Rise Climate's Investment in Twelve : First-of-a-Kind ... Stanford Graduate School of Business https://www.gsb.stanford.edu > tpg-ri...」（https://www.gsb.stanford.edu/faculty-research/case-studies/tpg-rise-climates-investment-twelve-first-kind-climate-finance・3回目）
+  - 「Twelve : Revenue , Competitors, Alternatives - Growjo — Twelve : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Twelve」（https://growjo.com/company/Twelve・3回目）
+  - 「Twelve - 2026 Company Profile, Team, Funding & Competitors — Twelve - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies」（https://tracxn.com/d/companies/twelve/__Dya4vWC91taJI34xVntPjumJJU4IAP3Jnqxa2gqVl1M・3回目）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）
+
 ## Twinesecurity
 - 公式URL：https://www.twinesecurity.com/（given）
 - 料金：Get a Custom Twine Quote（https://www.twinesecurity.com/pricing・1回目）
@@ -129348,6 +133456,39 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
+
+## Uma Spring Pvt Ltd
+- 公式URL：https://umaspring.com/（given）
+- 採用・広告の製品：
+  - 「Ball Bearing Disc Spring」（https://umaspring.com/・1回目）
+  - 「STABILITY IS PROTECTION. . .」（https://umaspring.com/・1回目）
+  - 「An ISO 9001:2015 Certified Company Established in 2011.Manufacturers of Disc Spring Washer, Belleville Washer, Conical Washer, Contact Washer , Safe Lock Washer, Heavy Duty Safety Washer, Wave Washer, Plain Washer, Coil Spring, Sheet Metal Components, Machine Components.」（https://umaspring.com/・1回目）
+  - 「products are being manufactured by adopting latest」（https://umaspring.com/・1回目）
+  - 「All our products are competitively priced to provide the Best Value with」（https://umaspring.com/・1回目）
+  - 「We manufacture products that are reliable & unique」（https://umaspring.com/・1回目）
+  - 「About Uma Spring – Uma Spring Pvt. Ltd」（https://umaspring.com/about-uma-spring/・1回目）
+  - 「Ball Bearing Disc Spring」（https://umaspring.com/about-uma-spring/・1回目）
+  - 「is engaged in producing products basically used in various sectors like Automotive, Chemical, Appliances, Engineering, Electronics, Construction, Pump, Power, Defense, Valves. Within a short span of time we have evolved to a team of experienced, professional and technical people involved in manufacturing specialized products.」（https://umaspring.com/about-uma-spring/・1回目）
+  - 「Established in 2011 Uma Spring has specialized in the production of quality products. Our Products are used in a large variety of industrial applications, ranging from safety valve systems placed 3000m below sea level to satellites in outer space. We have a well equipped manufacturing unit situated at Surendranagar, Gujarat to cater the demands of the ever growing industries.」（https://umaspring.com/about-uma-spring/・1回目）
+  - 「Disc Spring Washer as per standard DIN2093 & DIN6796 with high quality. Size ranging from Outer Dia. 6mm to 350mm, thickness 0.20mm to 24.00mm.」（https://umaspring.com/about-uma-spring/・1回目）
+  - 「Coil Spring as per customer specifications」（https://umaspring.com/about-uma-spring/・1回目）
+- 製造業の実績：
+  - 「Leading manufacturer of」（https://umaspring.com/・1回目）
+  - 「An ISO 9001:2015 Certified Company Established in 2011.Manufacturers of Disc Spring Washer, Belleville Washer, Conical Washer, Contact Washer , Safe Lock Washer, Heavy Duty Safety Washer, Wave Washer, Plain Washer, Coil Spring, Sheet Metal Components, Machine Components.」（https://umaspring.com/・1回目）
+  - 「is engaged in producing products basically used in various sectors like Automotive, Chemical, Appliances, Engineering, Electronics, Construction, Pump, Power, Defense, Valves. Within a short span of time we have evolved to a team of experienced, professional and technical people involved in manufacturing specialized products.」（https://umaspring.com/about-uma-spring/・1回目）
+  - 「Established in 2011 Uma Spring has specialized in the production of quality products. Our Products are used in a large variety of industrial applications, ranging from safety valve systems placed 3000m below sea level to satellites in outer space. We have a well equipped manufacturing unit situated at Surendranagar, Gujarat to cater the demands of the ever growing industries.」（https://umaspring.com/about-uma-spring/・1回目）
+  - 「Modern manufacturing unit and machines.」（https://umaspring.com/about-uma-spring/・1回目）
+- 規模・親会社：
+  - 「Open management policies, transparent business arrangements.」（https://umaspring.com/about-uma-spring/・1回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）
 
 ## Unbox Robotics
 - 公式URL：https://unboxrobotics.com/（given）
@@ -134381,6 +138522,56 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像3件／外部29頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像3件／外部29頁・検索12回）
 
+## Viraj Profiles Private Limited
+- 公式URL：https://www.viraj.com/（given）
+- 採用・広告の製品：
+  - 「Viraj - Stainless Steel Products Manufacturers & Suppliers In India」（https://www.viraj.com/・1回目）
+  - 「Stainless Steel Profiles」（https://www.viraj.com/・1回目）
+  - 「Training and Mentoring」（https://www.viraj.com/・1回目）
+  - 「Viraj Profiles Pvt. Ltd enjoys a robust global footprint, spread in more than 90 countries and across 6 continents, serving around 1300 customers worldwide. Today Viraj Profiles Pvt. Ltd is one of the largest exporters of Stainless Steel Long Products in India, exporting nearly 90 per cent of its production.」（https://www.viraj.com/・1回目）
+  - 「Viraj Profiles Pvt. Ltd is one of the leading stainless steel products manufacturers in India. The company specializes in manufacturing stainless steel wire rods, stainless steel wires, stainless steel fasteners, stainless steel bright bars, stainless steel profiles and stainless steel flanges in various grades and sizes.」（https://www.viraj.com/・1回目）
+  - 「Viraj Profiles Pvt. Ltd actively participates in many leading international exhibitions and trade shows worldwide. It allows us to meet-up with our customers, partners, agents, distributors etc., under one roof and keeps us abreast of the latest developments in the market.」（https://www.viraj.com/・1回目）
+  - 「Stainless Steel Products」（https://www.viraj.com/・1回目）
+  - 「In 31 years, Viraj Profiles Pvt. Ltd has made its presence felt worldwide having operations in more than 96 countries, built a turnover of over USD 1.5 billion and has become the employer of choice for over 9,000 people, through honest hard work. Stainless – as we do, so we are.」（https://www.viraj.com/・1回目）
+  - 「Today Viraj Profiles Pvt. Ltd is one of the largest stainless steel products manufacturers and exporters in the world. With turnover of USD 1.5 Billion, the company is exporting its stainless steel products (Wire Rods, Wires, Welding Wires, Flanges, Fasteners, Bright Bars and Profiles) to more than 1300 customers based across 96 countries spread over 6 continents.」（https://www.viraj.com/・1回目）
+  - 「Stainless Steel Long Products」（https://www.viraj.com/・1回目）
+  - 「More than 50,000 SKUs. Our products are being exported to more than 96 Countries across 6 Continents」（https://www.viraj.com/・1回目）
+  - 「Our Stainless Steel Bright Bars division is engaged in the production」（https://www.viraj.com/・1回目）
+- 製造業の実績：
+  - 「Viraj - Stainless Steel Products Manufacturers & Suppliers In India」（https://www.viraj.com/・1回目）
+  - 「Viraj Profiles Pvt. Ltd is one of the leading stainless steel products manufacturers in India. The company specializes in manufacturing stainless steel wire rods, stainless steel wires, stainless steel fasteners, stainless steel bright bars, stainless steel profiles and stainless steel flanges in various grades and sizes.」（https://www.viraj.com/・1回目）
+  - 「Leading Manufacturers and Suppliers of High-Quality」（https://www.viraj.com/・1回目）
+  - 「Today Viraj Profiles Pvt. Ltd is one of the largest stainless steel products manufacturers and exporters in the world. With turnover of USD 1.5 Billion, the company is exporting its stainless steel products (Wire Rods, Wires, Welding Wires, Flanges, Fasteners, Bright Bars and Profiles) to more than 1300 customers based across 96 countries spread over 6 continents.」（https://www.viraj.com/・1回目）
+  - 「Our Stainless Steel Fasteners division is specialized in the manufacturing」（https://www.viraj.com/・1回目）
+  - 「To focus on Energy Efficiency in factories by deploying Eco-friendly processes to create minimum carbon footprint.」（https://www.viraj.com/・1回目）
+  - 「state-of-the-art manufacturing facility and the smooth export of stainless steel」（https://www.viraj.com/・1回目）
+  - 「stainless steel manufacturers in India and is consistently progressing.」（https://www.viraj.com/・1回目）
+  - 「steel products and meets diverse industrial needs across sectors.」（https://www.viraj.com/・1回目）
+  - 「As the world's stainless steel demand is consistently growing, India's industrial landscape relies on trusted」（https://www.viraj.com/・1回目）
+  - 「large-scale stainless steel manufacturer in India, or a premier stainless steel company」（https://www.viraj.com/・1回目）
+  - 「Equipped with integrated manufacturing facilities and a trust of delivering premium quality for three decades, Viraj Profiles Pvt. Ltd has emerged to be one of the leading manufacturers of stainless steel long products globally.」（https://www.viraj.com/・1回目）
+- 規模・親会社：
+  - 「- Sustained improvement in revenue along with improvement in EBITDA margins while」（https://infomericstorage.blob.core.windows.net/uploads/PR_Viraj_Profiles_7mar24_8f8c0fe10c.pdf・3回目）
+  - 「- Any significant decline in revenue and EBITDA margins and/or any major debt fund」（https://infomericstorage.blob.core.windows.net/uploads/PR_Viraj_Profiles_7mar24_8f8c0fe10c.pdf・3回目）
+  - 「Revenue grew by 8.8% on y-o-y basis to Rs. 8,885.38 crore in FY23 led by higher volume and」（https://infomericstorage.blob.core.windows.net/uploads/PR_Viraj_Profiles_7mar24_8f8c0fe10c.pdf・3回目）
+  - 「achieved revenue of Rs. 6,661 crore in 9M FY24 which is ~72% of the total projected operating」（https://infomericstorage.blob.core.windows.net/uploads/PR_Viraj_Profiles_7mar24_8f8c0fe10c.pdf・3回目）
+  - 「users. The Company derives ~85% of the revenue from the exports and hence its operations」（https://infomericstorage.blob.core.windows.net/uploads/PR_Viraj_Profiles_7mar24_8f8c0fe10c.pdf・3回目）
+- 連絡先：
+  - 「Email: amey.joshi@infomerics.com」（https://infomericstorage.blob.core.windows.net/uploads/PR_Viraj_Profiles_7mar24_8f8c0fe10c.pdf・3回目）
+- 検索結果の抜粋：
+  - 「Viraj Profiles Private Limited - Manufacturer from Palghar, India — Viraj Profiles Private Limited - Manufacturer from Palghar, India IndiaMART https://www.indiamart.com > aboutus」（https://www.indiamart.com/viraj-profiles-ltd-midc-tarapur/aboutus.html?srsltid=AY6E963Vkba8US0ArVmmCMREkju4YSrX4Zgkupi6vvmyVfT_Ld2BdeZp・3回目）
+  - 「Viraj Profiles Private Limited - Manufacturer from Palghar, India — Viraj Profiles Private Limited - Manufacturer from Palghar, India IndiaMART https://www.indiamart.com > aboutus」（https://www.indiamart.com/viraj-profiles-ltd-midc-tarapur/aboutus.html?srsltid=AY6E960nd1oUrbcYrlNoRl_doHI0uvQX4K4Ykdq6OS2wX-HpfPCZeGbw・3回目）
+  - 「Viraj Profiles Private Limited (VPPL) March 07, 2024 — Viraj Profiles Private Limited (VPPL) March 07, 2024 infomericstorage.blob.core.windows.net PDF https://infomericstorage.blob.core.windows.net > PR...」（https://infomericstorage.blob.core.windows.net/uploads/PR_Viraj_Profiles_7mar24_8f8c0fe10c.pdf・3回目）
+  - 「VIRAJ PROFILES PRIVATE LIMITED - Company Profile - Tracxn — VIRAJ PROFILES PRIVATE LIMITED - Company Profile - Tracxn Tracxn https://tracxn.com > ... > India」（https://tracxn.com/d/legal-entities/india/viraj-profiles-private-limited/__nEQR6xnc0NZ7imhy5p1WYQlCGVC3CJbBHIJ1heH1Wjk・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部19頁・検索12回）
+
 ## Virtueai
 - 公式URL：https://www.virtueai.com/（given）
 - 採用・広告の製品：
@@ -135243,6 +139434,49 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 売上高：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部37頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部37頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部37頁・検索12回）
+
+## VulcanForms
+- 公式URL：https://www.vulcanforms.com/（given）
+- 採用・広告の製品：
+  - 「Powerful Metal Product」（https://www.vulcanforms.com/・1回目）
+  - 「VulcanForms sets the standard for advanced metal manufacturing, combining additive and subtractive processes to help you create better performing parts while ensuring a secure and reliable U.S.-based supply chain.」（https://www.vulcanforms.com/・1回目）
+  - 「Our streamlined process accelerates product realization, enabling you to move from concept to finished product quickly and efficiently.」（https://www.vulcanforms.com/・1回目）
+  - 「Our team works with you to select the ideal material from a portfolio of advanced options, tailored to meet your product’s unique performance requirements. Whether you need strength, durability, or thermal resistance, we ensure the right foundation for exceptional results.」（https://www.vulcanforms.com/・1回目）
+  - 「Bring your existing CAD designs to us, and we’ll make them production-ready for optimal results. Need assistance? Our experts collaborate with you to design or refine your product, ensuring it’s optimized for efficient, high-precision manufacturing.」（https://www.vulcanforms.com/・1回目）
+  - 「Preproduction Readiness」（https://www.vulcanforms.com/・1回目）
+  - 「Using our home-grown digital thread, we develop each products method of manufacturing to optimize cost, quality, and lead-time.」（https://www.vulcanforms.com/・1回目）
+  - 「Using state-of-the-art simulation tools, we replicate real-world conditions to test and refine your part designs. This process minimizes risk, optimizes performance, and speeds up time-to-market by addressing potential issues before production.」（https://www.vulcanforms.com/・1回目）
+  - 「Harness the power of cutting-edge additive manufacturing and precision machining to bring your designs to life. Our scalable processes deliver complex geometries and tight tolerances with unmatched speed, accuracy, and consistency.」（https://www.vulcanforms.com/・1回目）
+  - 「Our rigorous testing and qualification processes guarantee your parts meet the most stringent industry standards. From dimensional accuracy to functional performance, every component is validated for reliability and excellence.」（https://www.vulcanforms.com/・1回目）
+  - 「Our advanced manufacturing platform meets the highest industry standards, delivering certified quality, reliability, and compliance across any industry. We produce high-performance components that adhere to rigorous regulatory requirements and global certifications.」（https://www.vulcanforms.com/・1回目）
+  - 「Deliver exceptional quality and performance with meticulously crafted, precision-manufactured components that meet global consumer safety and regulatory standards, enabling scalable, high-end product innovation.」（https://www.vulcanforms.com/・1回目）
+- 製造業の実績：
+  - 「Advanced Digital Manufacturing at Industrial Scale | VulcanForms」（https://www.vulcanforms.com/・1回目）
+  - 「Manufacturing Platform.」（https://www.vulcanforms.com/・1回目）
+  - 「VulcanForms sets the standard for advanced metal manufacturing, combining additive and subtractive processes to help you create better performing parts while ensuring a secure and reliable U.S.-based supply chain.」（https://www.vulcanforms.com/・1回目）
+  - 「Bring your existing CAD designs to us, and we’ll make them production-ready for optimal results. Need assistance? Our experts collaborate with you to design or refine your product, ensuring it’s optimized for efficient, high-precision manufacturing.」（https://www.vulcanforms.com/・1回目）
+  - 「Using our home-grown digital thread, we develop each products method of manufacturing to optimize cost, quality, and lead-time.」（https://www.vulcanforms.com/・1回目）
+  - 「Harness the power of cutting-edge additive manufacturing and precision machining to bring your designs to life. Our scalable processes deliver complex geometries and tight tolerances with unmatched speed, accuracy, and consistency.」（https://www.vulcanforms.com/・1回目）
+  - 「Transform your manufacturing by leveraging virtually any metal, from lightweight alloys to high-strength steels and superalloys allowing for the creation of high-performance components tailored to your needs, breaking material limitations and enabling boundless innovation.」（https://www.vulcanforms.com/・1回目）
+  - 「Our advanced manufacturing platform meets the highest industry standards, delivering certified quality, reliability, and compliance across any industry. We produce high-performance components that adhere to rigorous regulatory requirements and global certifications.」（https://www.vulcanforms.com/・1回目）
+  - 「Advance healthcare with biocompatible, high-precision components manufactured under strict medical regulations, ensuring patient safety, reliability, and breakthrough innovations in medical devices and implants.」（https://www.vulcanforms.com/・1回目）
+  - 「Strengthen industrial performance with precision-engineered, highly durable components that meet rigorous safety and quality certifications, ensuring reliability, wear resistance, and efficiency in heavy equipment and automation.」（https://www.vulcanforms.com/・1回目）
+  - 「We build and operate digital factories for metal part production using additive, machining, and software.」（https://www.vulcanforms.com/・1回目）
+  - 「Yes. We support customers with design for additive manufacturing and qualification guidance.」（https://www.vulcanforms.com/・1回目）
+- 規模・親会社：
+  - 「Chief Revenue Officer」（https://www.vulcanforms.com/about-us/・1回目）
+  - 「Be part of an agile, high-growth team building a digital-first manufacturing system that reshapes how parts are made—where fresh ideas thrive, contributions matter, and challenge fuels innovation.」（https://www.vulcanforms.com/careers/・1回目）
+  - 「Chief Revenue Officer」（https://www.vulcanforms.com/people/greg-reichow/・1回目）
+  - 「Chief Revenue Officer」（https://www.vulcanforms.com/people/lior-susan/・1回目）
+- 創業年度：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）
 
 ## WINKLE-Laboratorio Geometrico S.L.
 - 公式URL：https://winkle.shop/en/（given）
@@ -137087,6 +141321,61 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 売上高：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部36頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部36頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部36頁・検索12回）
+
+## Wintersteiger AG
+- 公式URL：https://wintersteiger.com（given）
+- 採用・広告の製品：
+  - 「Explore our product lines」（https://www.wintersteiger.com/en・1回目）
+  - 「Putting meaningful work together with groundbreaking technology: How can we produce food more efficiently? How can we make better use of resources? How will we shape the future of work, leisure, and mobility? WINTERSTEIGER solutions provide answers to the key questions of our time.」（https://www.wintersteiger.com/en・1回目）
+  - 「Five divisions and a wide range of job profiles offer opportunities for personal growth. Whether you’re pursuing an apprenticeship, a technical career, or a management track, at WINTERSTEIGER you can take on responsibility, make your own ideas count, and build on your strengths. Continuing education and lifelong learning are also a given.」（https://www.wintersteiger.com/en・1回目）
+  - 「Young Mechanical Engineering Professionals Begin Their Careers at WINTERSTEIGER」（https://www.wintersteiger.com/en・1回目）
+  - 「System solutions for the production of tomorrow」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「technology into a seamless systems approach for modern production.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「WINTERSTEIGER Solutions brings together modern technologies and applications into a seamless solution approach for industrial manufacturing. The focus is on precise cutting technologies, intelligent automation, and digital systems for process monitoring and quality assurance.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Connect processes efficiently」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Automation links machines, material flow, and data into seamless production systems. This reduces manual intervention and stabilizes processing operations.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「With NativeVision, WINTERSTEIGER detects and classifies wood defects on the production line and transmits the results directly to the line for repair, sorting, or rejection.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Automated surface repair reduces waste and increases product quality. Using TRC technology (Timber Repair & Cosmetics), defects are detected instantly and corrected directly within the process.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Precision from the very start」（https://www.wintersteiger.com/solutions/en-US・1回目）
+- 製造業の実績：
+  - 「WINTERSTEIGER Group | Machinery & Plant Engineering」（https://www.wintersteiger.com/en・1回目）
+  - 「At WINTERSTEIGER, it’s about more than just single parts: complete machines and plants are built from components we manufacture ourselves. This makes the results of our work tangible – from the very first part to the ready-to-use solution, which is later deployed all around the world.」（https://www.wintersteiger.com/en・1回目）
+  - 「WINTERSTEIGER Opens State-of-the-Art Small Parts Warehouse in Ried」（https://www.wintersteiger.com/en・1回目）
+  - 「Industrial manufacturing solutions for wood, composite & more」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「We create industrial manufacturing solutions for wood, composite, and high-performance materials: WINTERSTEIGER Solutions combines」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Wood industry, aerospace, automotive, furniture industry, wind energy, construction & more」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「WINTERSTEIGER Solutions brings together modern technologies and applications into a seamless solution approach for industrial manufacturing. The focus is on precise cutting technologies, intelligent automation, and digital systems for process monitoring and quality assurance.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「With NativeVision, WINTERSTEIGER detects and classifies wood defects on the production line and transmits the results directly to the line for repair, sorting, or rejection.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「The requirements placed on manufacturing processes differ significantly depending on the material and application. WINTERSTEIGER Solutions therefore develops specialized solutions that ensure reliable, precise, and economical processing of different materials.」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Aerospace, defense, marine, wind energy」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Construction, cold-chain logistics, industrial insulation」（https://www.wintersteiger.com/solutions/en-US・1回目）
+  - 「Mechanical engineering, aerospace, mobility」（https://www.wintersteiger.com/solutions/en-US・1回目）
+- 規模・親会社：
+  - 「WINTERSTEIGER Strengthens Its International Sports Business Through an Acquisition」（https://www.wintersteiger.com/en・1回目）
+  - 「WINTERSTEIGER developed the first thin-cutting frame saw back in 1970, thereby setting new standards in industrial wood processing. The aim of this technology was to use wood as efficiently as possible and minimize material loss through extremely narrow kerfs.」（https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history・1回目）
+  - 「Acquisition of BANHOLZER GmbH, Germany」（https://www.wintersteiger.com/solutions/en-US/about-us/wintersteiger-solutions/history・1回目）
+  - 「The PSM 2500 is significantly quieter. The new deduster is noticeably more effective at removing fine particles – a direct win for employees working at the cutter station.」（https://www.wintersteiger.com/solutions/en-US/references/pohlcon-gmbh・1回目）
+  - 「The WINTERSTEIGER thin-cutting technology guarantees precise cutting and careful splitting of softwood. Extremely narrow kerfs help to increase the material yield and produce smooth surfaces for lamellas, panels, and other wooden components.」（https://www.wintersteiger.com/solutions/en-US/materials/wood/softwood・1回目）
+  - 「The material yield can be increased using thin-cutting technology. Narrow kerfs reduce the material loss and enable efficient softwood processing.」（https://www.wintersteiger.com/solutions/en-US/materials/wood/softwood・1回目）
+  - 「Hardwood can be cut precisely and split efficiently using WINTERSTEIGER thin-cutting technology. Narrow kerfs increase the lamella yield and create high-quality surfaces, even with dense types of wood and demanding solid wood.」（https://www.wintersteiger.com/solutions/en-US/materials/wood/hardwood・1回目）
+  - 「Narrow kerfs, stable machine concepts, and precise process guidance are required for high-quality results. Thin-cutting technology is particularly suitable here.」（https://www.wintersteiger.com/solutions/en-US/materials/wood/hardwood・1回目）
+  - 「Balsa wood can be cut carefully and precisely using WINTERSTEIGER thin-cutting technology. Narrow kerfs, low-vibration machine concepts, and controlled tool pressure create clean cuts in ultra-light wood.」（https://www.wintersteiger.com/solutions/en-US/materials/wood/balsa-wood・1回目）
+  - 「Narrow kerfs, low-vibration machines, and controlled tool pressure are required to achieve high-quality results. Thin-cutting technology is ideal for this.」（https://www.wintersteiger.com/solutions/en-US/materials/wood/balsa-wood・1回目）
+  - 「Precise cutting, narrow kerf, ready-to-glue surfaces」（https://www.wintersteiger.com/solutions/en-US/applications-technology/cutting/thin-cutting・1回目）
+  - 「Thin-cutting frame saws are specially designed to ensure maximum use of the material. They enable a narrow kerf, precise cutting, and a consistently high level of quality in lamella production.」（https://www.wintersteiger.com/solutions/en-US/applications-technology/cutting/thin-cutting・1回目）
+- 検索結果の抜粋：
+  - 「WINTERSTEIGER Holding AG - advantageaustria.org — Wintersteiger AG is a world market leader with its SEEDMECH, SPORTS and WOODTECH business fields. The company supplies 130 countries from its headquarters in Ried im Innkreis, Upper Austria, its 16 subsidiaries and 60 representative offices.」（https://www.advantageaustria.org/jp/company/en/wintersteiger-ag・3回目）
+  - 「WINTERSTEIGER Revenue, Funding & Valuation - prospeo.ioWintersteiger - Facts & FiguresWINTERSTEIGER AG Information - RocketReachWintersteiger AG Information - RocketReachWintersteiger - Overview, News & Similar companies - ZoomInfoWintersteiger - Wikipedia — WINTERSTEIGER is an international machinery and plant engineering group founded in Austria in 1953. WINTERSTEIGER INC is the United States su」（https://prospeo.io/c/wintersteiger-revenue・3回目）
+  - 「WINTERSTEIGER AG Information - RocketReachWintersteiger AG Information - RocketReachWintersteiger - Overview, News & Similar companies - ZoomInfoWintersteiger - Wikipedia — WINTERSTEIGER AG is a Machinery Manufacturing, Industrial Machinery & Equipment, and Recreational Goods company located in Ried Im Innkreis, Upper Austria with $173.4 million in revenue and 293 employees. Find top employees, co」（https://rocketreach.co/wintersteiger-ag-profile_b5c7f4f6f42e0db6・3回目）
+- 創業年度：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 株主：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
 
 ## Wisetack
 - 公式URL：https://www.wisetack.com（given）
@@ -140185,6 +144474,71 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
 
+## Zeno Power
+- 公式URL：https://zenopower.com（given）
+- 採用・広告の製品：
+  - 「Producing 1 – 100s watts of power」（https://www.zenopower.com/・1回目）
+  - 「Successfully demonstrated a scaled nuclear prototype at Pacific Northwest National Laboratory in 2023.」（https://www.zenopower.com/・1回目）
+  - 「Zeno is establishing launch approval pathways for radioisotope power systems for U.S. Space Force applications」（https://www.zenopower.com/・1回目）
+  - 「Electrically heated prototype demonstrates more than 20 watts electric during two-week test in maritime deployment, marking a key step toward operational nuclear battery deployments in 2027」（https://www.zenopower.com/・1回目）
+  - 「The Power That Lets Us Stay: Industrializing nuclear battery production for the frontier」（https://www.zenopower.com/・1回目）
+  - 「Humanity is preparing to operate beyond the edge of the grid – from the seabed to the surface of the Moon. We've reached these places before, but never to stay. This time, staying is the goal.」（https://www.zenopower.com/・1回目）
+  - 「Zeno Power Industrializes Nuclear Battery Production at Historic Vallecitos Nuclear Center」（https://www.zenopower.com/・1回目）
+  - 「Zeno Power today announced it is establishing a nuclear battery manufacturing facility at the Vallecitos Nuclear Center in Sunol, California. Zeno has partnered with NorthStar, a leader in nuclear decommissioning, to restore specialized hot cell infrastructure to produce nuclear batteries that will power critical defense, space, and commercial missions.」（https://www.zenopower.com/・1回目）
+  - 「Agreement provides Zeno priority access to Am-241 from Orano's used nuclear fuel recycling」（https://www.zenopower.com/・1回目）
+  - 「The objective of the DEPTHS program is to demonstrate a nuclear battery specifically designed for seabed operations.」（https://www.zenopower.com/・1回目）
+  - 「Our co-founders Tyler, Jonathan, and Jake come together at Vanderbilt University to explore a bold idea: could a commercial airliner run on nuclear power? Guided by Dr. Steve Krahn, they discover a more urgent challenge – reliable power for frontier environments – and identify radioisotope power systems as a promising solution.」（https://www.zenopower.com/about・1回目）
+  - 「Zeno is officially incorporated and we set off on its journey to provide clean, plug-and-play power, anywhere in the universe. We secure a $50,000 grant from the National Science Foundation and our first $50,000 investment from 1517 Fund.」（https://www.zenopower.com/about・1回目）
+- 製造業の実績：
+  - 「Firefly Aerospace Onboards Zeno Power on Blue Ghost Mission to Demonstrate Radioisotope Technologies to Survive the Lunar Night」（https://www.zenopower.com/・1回目）
+  - 「The Power That Lets Us Stay: Industrializing nuclear battery production for the frontier」（https://www.zenopower.com/・1回目）
+  - 「Zeno Power Industrializes Nuclear Battery Production at Historic Vallecitos Nuclear Center」（https://www.zenopower.com/・1回目）
+  - 「Zeno Power today announced it is establishing a nuclear battery manufacturing facility at the Vallecitos Nuclear Center in Sunol, California. Zeno has partnered with NorthStar, a leader in nuclear decommissioning, to restore specialized hot cell infrastructure to produce nuclear batteries that will power critical defense, space, and commercial missions.」（https://www.zenopower.com/・1回目）
+  - 「Before Zeno, I spent six years in the commercial aerospace industry as a manufacturing engineer and project manager. My passion for leading development teams through complex, first-of-a-kind efforts led me to Zeno.」（https://www.zenopower.com/careers・1回目）
+  - 「“Westinghouse has a long history of building innovative nuclear technologies that provide safe, reliable and carbon-free power. Our relationship with Zeno Power aligns with our vision to expand the use of nuclear into new markets,” said Dan Sumner, President of Westinghouse Operating Plant Services. “Westinghouse looks forward to collaborating with Zeno Power on this exciting endeavor.”」（https://www.zenopower.com/announcements/zeno-selects-westinghouse-to-fabricate-nuclear-battery-heat-sources・1回目）
+  - 「Firefly Aerospace Onboards Zeno Power on Blue Ghost Mission」（https://www.gofractional.com/companies/zeno-power-2・3回目）
+  - 「Copenhagen Atomics focuses on the development and mass manufacturing of thorium molten salt reactors within the energy sector. These reactors are designed to convert nuclear waste into energy. The company provides a business model, offering customers metered heat transfer from the autonomous reactors. It was founded in 2014 and is based in Kastrup, Denmark.」（https://www.cbinsights.com/company/zeno-power-systems/financials・3回目）
+- 規模・親会社：
+  - 「Today, I get to bring my nuclear background into an environment that values collaboration, bold ideas, and doing things the right way. It’s motivating to be part of a team where the culture is as strong as the mission.」（https://www.zenopower.com/careers・1回目）
+  - 「The missions we support span decades and even centuries. I’m proud to be part of a team building power systems that not only fuel a future in space, but also provide clean energy here on Earth.」（https://www.zenopower.com/careers・1回目）
+  - 「Hiring AI Agents & the Rise of Revenue Orchestration Series」（https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/・3回目）
+  - 「Since its founding in 2018, Zeno has secured $105 million in private capital and has brought in $60 million in contracts with the Pentagon and NASA. The company has more than 95 employees at locations in Seattle, California and Washington, D.C., with the largest contingent working at its」（https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/・3回目）
+  - 「Zeno Power — Funding, Revenue & Fractional Roles | Go Fractional」（https://www.gofractional.com/companies/zeno-power-2・3回目）
+  - 「Funding & revenue at Zeno Power」（https://www.gofractional.com/companies/zeno-power-2・3回目）
+  - 「Estimated annual revenue」（https://www.gofractional.com/companies/zeno-power-2・3回目）
+  - 「What the business focuses on, where it operates, and how employees rate it.」（https://www.gofractional.com/companies/zeno-power-2・3回目）
+  - 「Funding, revenue, headcount, and hiring figures are third-party estimates from public sources and are not confirmed by the company」（https://www.gofractional.com/companies/zeno-power-2・3回目）
+  - 「Zeno Power Stock Price, Funding, Valuation, Revenue & Financial Statements」（https://www.cbinsights.com/company/zeno-power-systems/financials・3回目）
+  - 「Funding, Valuation & Revenue」（https://www.cbinsights.com/company/zeno-power-systems/financials・3回目）
+  - 「/ Carrie (1986)」（https://note.com/yasuhide1978/n/n3249435b706a・3回目）
+- 連絡先：
+  - 「Email Protection | Cloudflare」（https://www.zenopower.com/cdn-cgi/l/email-protection・1回目）
+  - 「You are unable to access this email address」（https://www.zenopower.com/cdn-cgi/l/email-protection・1回目）
+  - 「The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.」（https://www.zenopower.com/cdn-cgi/l/email-protection・1回目）
+  - 「You must enable Javascript in your browser in order to decode the e-mail address」（https://www.zenopower.com/cdn-cgi/l/email-protection・1回目）
+  - 「How does Cloudflare protect email addresses on website from spammers?」（https://www.zenopower.com/cdn-cgi/l/email-protection・1回目）
+- 検索結果の抜粋：
+  - 「Zeno Power - Nuclear Batteries Powering the Frontier — Powering a new era of space missions Today, lunar missions can survive for only weeks - they freeze to death during the two-week lunar night, when temperatures drop as low as -250°C. Zeno’s nuclear batteries change that, delivering steady heat and power to keep missions running for years, not days.」（https://www.zenopower.com/・3回目）
+  - 「核電池搶進海底市場，Zeno Power 拚 2027 年實際部署 | TechNews 科技... — 1 day ago · 海底設備長期面臨電力供應及電池更換不易等挑戰，美國核電池開發商 Zeno Power 近日宣布，已在華盛頓州完成為期兩週的電加熱式史特林發電機（ESG）海底示範測試，發電功率超過 20 W，為該技術首次在海床上成功發電。公司下一階段將導入放射性同位素熱源，預計於 2027 年首次部署搭載核燃料的 ...」（https://technews.tw/2026/11/30/nuclear-batteries-subsea-market-zeno-power-2027-deployment/・3回目）
+  - 「Zeno Power - Tech — Governments have used nuclear batteries for decades to power critical missions from the deep sea to interstellar space – now, Zeno is bringing this technology to the commercial market.」（https://www.zenopower.com/tech・3回目）
+  - 「Zeno Powerの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Hanaco Ventures、Alumni Venturesのポートフォリオに掲載される海外スタートアップZeno Powerの企業プロフィール。 Zeno Powerは、極限環境向け小型原子力電池（放射性同位体熱電気・スターリング発電システム：RPS）の開発・製造を手がける企業である。」（https://www.firstcvc.jp/global/zenopower.com・3回目）
+  - 「Zeno Power makes progress on underwater power system – GeekWire — Nov 19, 2026 · Next year, Zeno Power plans to install a radioisotope heat source in its generator and test the system in a water tank under controlled laboratory conditions.」（https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/・3回目）
+  - 「Zeno Power - Nuclear Batteries Powering the Frontier — Zeno has partnered with NorthStar, a leader in nuclear decommissioning, to restore specialized hot cell infrastructure to produce nuclear batteries that will power critical defense, space, and commercial missions.」（https://www.zenopower.com/・3回目）
+  - 「Zeno Power - About — At Zeno, we believe that energy should not limit where we can go or what we can achieve. That's why we build nuclear batteries that deliver sustainable power for years without sunlight, refueling, or maintenance.」（https://www.zenopower.com/about・3回目）
+  - 「Zeno Power makes progress on underwater power system – GeekWire — Nov 19, 2026 · Zeno is developing the power system with support from the Department of Defense as a follow-up to an initial $7.5 million contract awarded in 2023. The generator uses a Stirling engine to convert...」（https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/・3回目）
+  - 「Zeno Power - DCVC — Oct 2, 2023 · Zeno Power starts with a fuel source derived from nuclear waste and changes its geometry to reduce radiation, building RPSs that can provide power for commercial satellites, deep-sea mining robots, lunar rovers, arctic communities, and many other contexts.」（https://www.dcvc.com/companies/zeno-power/・3回目）
+  - 「Zeno Power: Space Infrastructure Company Profile — Nov 14, 2026 · Developer of radioisotope power systems (nuclear batteries) for space and subsea use, including an americium-241 fueled radioisotope Stirling generator for NASA lunar surface missions.」（https://spacenexus.us/company-profiles/zeno-power・3回目）
+  - 「Zeno Power - Nuclear Batteries Powering the Frontier — Successfully demonstrated a scaled nuclear prototype at Pacific Northwest National Laboratory in 2023. Zeno is partnering with Westinghouse to build the nuclear hardware for its first 10+ nuclear batteries.」（https://www.zenopower.com/・3回目）
+  - 「Zeno Power 2026 Company Profile: Valuation, Funding ...Zeno Power — Funding, Revenue & Fractional Roles | Go FractionalZeno - 2026 Company Profile, Team, Funding, Competitors ...Zeno Power Stock Price, Funding, Valuation, Revenue ...Zeno Power – Performance Metrics & Competitor Intelligence – 2026Zeno Power: Funding, Investors & Team (Nov 2026) | FundedIQZeno Power: Funding, Team & Investors | Sta」（https://pitchbook.com/profiles/company/398929-15・3回目）
+- 創業年度：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+- 株主：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+- 料金：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）
+
 ## Zeorouteplanner
 - 公式URL：https://zeorouteplanner.com（given）
 - 採用・広告の製品：
@@ -141815,6 +146169,117 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+
+## iPronics
+- 公式URL：https://ipronics.com/（given）
+- 採用・広告の製品：
+  - 「Optical Networking Solutions for AI Clusters - iPronics」（https://ipronics.com/・1回目）
+  - 「Built on silicon photonics, iPronics ONE is an optical circuit switching (OCS) platform that provides programmable optical connectivity within and across racks. It enables AI clusters to scale with greater bandwidth, lower latency, reduced power consumption, and simpler infrastructure.」（https://ipronics.com/・1回目）
+  - 「iPronics Promotes Luis Torrijos-Morán to Chief Technology Officer」（https://ipronics.com/・1回目）
+  - 「AI Workloads Demand More GPU Communication」（https://ipronics.com/・1回目）
+  - 「Go deeper: How iPronics ONE works」（https://ipronics.com/・1回目）
+  - 「High-Throughput Training」（https://ipronics.com/・1回目）
+  - 「High-bandwidth optical connectivity for large-scale training across GPU domains.」（https://ipronics.com/・1回目）
+  - 「Low-latency optical connectivity for demanding inference workloads across AI clusters.」（https://ipronics.com/・1回目）
+  - 「Your current network architecture and scaling priorities」（https://ipronics.com/・1回目）
+  - 「Where iPronics ONE fits within your AI infrastructure」（https://ipronics.com/・1回目）
+  - 「Discuss your AI infrastructure, deployment priorities, and evaluation criteria with the iPronics team.」（https://ipronics.com/・1回目）
+  - 「Pronics Promotes Luis Torrijos-Morán to Chief Technology Officer」（https://ipronics.com/・1回目）
+- 製造業の実績：
+  - 「AI Infrastructure Architects • Network Architects • Platform Engineers • AI Cluster Operators」（https://ipronics.com/・1回目）
+  - 「Director, Photonics Test Engineering & Manufacturing Validation」（https://ipronics.com/careers/・1回目）
+- 規模・親会社：
+  - 「We're looking for talented, curious, and driven people who want to solve complex problems and make a meaningful impact on AI infrastructure. Whether you're advancing photonics research, developing cutting-edge products, or supporting our growth, you'll be part of a team pushing the boundaries of what's possible.」（https://ipronics.com/careers/・1回目）
+  - 「Talent Acquisition Specialist – Taiwan」（https://ipronics.com/careers/・1回目）
+  - 「Talent Acquisition Specialist – USA」（https://ipronics.com/careers/・1回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像3件／外部20頁・検索12回）
+
+## iVisys
+- 公式URL：https://ivisys.com（given）
+- 採用・広告の製品：
+  - 「EVERY DAY, THE PALLETAI PREVENTS UNSAFE PALLETS FROM ENTERING SUPPLY CHAINS」（https://ivisys.com/・1回目）
+  - 「IVISYS is transforming pallet inspection worldwide. With PALLETAI, facilities gain maximum uptime, productivity, and efficiency—while we keep pushing innovation forward.」（https://ivisys.com/・1回目）
+  - 「Improved uptime, yield, maintenance, productivity, and efficiency. Neat stuff, right?」（https://ivisys.com/・1回目）
+  - 「We pour all our 20 years of in-depth know-how and smart AI-solutions into a machine vision technology that supports the whole inspection chain. We apply all our tech passion into increasing revenue at the same time we contribute to a safer work environment and a more sustainable logistics and production process.」（https://ivisys.com/・1回目）
+  - 「The guiding principle is that IVISYS should contribute to a sustainable world in everything we do.」（https://ivisys.com/・1回目）
+  - 「This principle is deeply rooted in our values and culture. It applies to how we treat our employees, to product development and to establishing policies to prevent corruption. Our principle applies to how we support our customers by ensuring goods are loaded on safer pallets which reduces workplace accidents and injuries.」（https://ivisys.com/・1回目）
+  - 「A huge number of pallets are transported on both roads and the ocean. By raising pallet quality we contributes that our customers lowers their CO2 footprint.」（https://ivisys.com/・1回目）
+  - 「Please use the form below to contact our sales, support, or marketing team, and we’ll make sure to answer all your questions.」（https://ivisys.com/・1回目）
+  - 「Please provide more information about your challange」（https://ivisys.com/・1回目）
+  - 「The PALLETAI is adaptable to your existing production line or can be assembled as a stand-alone soring cell.」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「PALLETAI delivers improved quality levels compared to mechanical checking systems, while allowing more pallet types in the same machine with fewer maintenance needs.」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「PALLETAI enables scalable production and assures high-speed inspection, rejection and sorting based on defect type such as protruding nails, cracks in boards & blocks, missing, broken or dislocated boards or blocks, blocked tunnels, logo detection and verification (including iPAL QR codes etc.), paper and plastic residue and sorting based on appearance.」（https://ivisys.com/pallet-ai-solutions/・1回目）
+- 製造業の実績：
+  - 「Logistics and warehouse」（https://ivisys.com/・1回目）
+  - 「The PALLETAI is adaptable to your existing production line or can be assembled as a stand-alone soring cell.」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「The PALLETAI can be set up as a stand-alone sorting cell or fully integrated into your existing production line.」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「The PALLETAI can be applied into existing or new production lines」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「The PALLETAI can be set up a stand alone sorting cell or fully integrated into your existing production line」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「The PALLETAI can be set up a stand alone sorting cell or fully integrated into your existing production line.」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「Logistics and warehouse」（https://ivisys.com/pallet-ai-solutions/・1回目）
+  - 「WE ARE PROUD TO BE APART OF COOP'S FULLY AUTOMATED WAREHOUSE LOGISTICS​」（https://ivisys.com/customer-success-stories/・1回目）
+  - 「Inside Coop’s Warehouse: Where Automation Meets Sustainability」（https://ivisys.com/customer-success-stories/・1回目）
+  - 「Coop’s warehouse stands as one of Europe’s largest fully automated logistics hubs — a high-tech space where robotics, smart systems, and sustainability go hand in hand.」（https://ivisys.com/customer-success-stories/・1回目）
+  - 「One of Europe’s largest fully automated warehouses」（https://ivisys.com/customer-success-stories/・1回目）
+  - 「The facility showcases advanced warehouse automation, with streamlined operations powered by intelligent systems and robotics.」（https://ivisys.com/customer-success-stories/・1回目）
+- 日本の担い手：
+  - 「Japan Business Climate Survey 2025」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Japan Business Climate Survey 2024」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Japan Business Climate Survey 2023」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Japan Business Climate Survey 2022」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Japan Business Climate Survey」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Japan Business Climate Survey 2026」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Revitalizing Bolon’s Presence in Japan」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「JAXA visit highlights growing opportunities for Sweden-Japan space collaboration」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Sweden at Expo 2025 Osaka」（https://www.business-sweden.com/expand-globally/trade--development/regional-sustainability-centres/・3回目）
+  - 「Japan Business Climate Survey 2025」（https://www.business-sweden.com/insights/client-cases/ivisys-transforms-us-manufacturing-with-ai-powered-machines/・3回目）
+  - 「Japan Business Climate Survey 2024」（https://www.business-sweden.com/insights/client-cases/ivisys-transforms-us-manufacturing-with-ai-powered-machines/・3回目）
+  - 「Japan Business Climate Survey 2023」（https://www.business-sweden.com/insights/client-cases/ivisys-transforms-us-manufacturing-with-ai-powered-machines/・3回目）
+- 規模・親会社：
+  - 「We pour all our 20 years of in-depth know-how and smart AI-solutions into a machine vision technology that supports the whole inspection chain. We apply all our tech passion into increasing revenue at the same time we contribute to a safer work environment and a more sustainable logistics and production process.」（https://ivisys.com/・1回目）
+  - 「This principle is deeply rooted in our values and culture. It applies to how we treat our employees, to product development and to establishing policies to prevent corruption. Our principle applies to how we support our customers by ensuring goods are loaded on safer pallets which reduces workplace accidents and injuries.」（https://ivisys.com/・1回目）
+  - 「WE ARE PROUD TO BE APART OF COOP'S FULLY AUTOMATED WAREHOUSE LOGISTICS​」（https://ivisys.com/customer-success-stories/・1回目）
+  - 「Every step of the logistics chain, from arrival to departure, is managed by robotics — increasing speed, accuracy, and efficiency.」（https://ivisys.com/customer-success-stories/・1回目）
+  - 「– 40 employees.」（https://ivisys.com/about/・1回目）
+  - 「This principle is deeply rooted in our values and culture and applies to everything from the way we treat our employees to product development, from establishing policies to prevent corruption to how we contribute with quality assurance making sure goods are loaded on good quality pallets so that they don’t fall from high heights or goods fall off the pallets, preventing accidents and injuries.」（https://ivisys.com/about/・1回目）
+  - 「Meet the IVISYS Global Service & Support Offering. We offer a flexible and accessible set of tools that support the customers to prevent downtime, increase efficiency, productivity and in the end revenue growth.」（https://ivisys.com/about/・1回目）
+  - 「– 40 employees.」（https://ivisys.com/about-ivisys/・1回目）
+  - 「This principle is deeply rooted in our values and culture and applies to everything from the way we treat our employees to product development, from establishing policies to prevent corruption to how we contribute with quality assurance making sure goods are loaded on good quality pallets so that they don’t fall from high heights or goods fall off the pallets, preventing accidents and injuries.」（https://ivisys.com/about-ivisys/・1回目）
+  - 「Meet the IVISYS Global Service & Support Offering. We offer a flexible and accessible set of tools that support the customers to prevent downtime, increase efficiency, productivity and in the end revenue growth.」（https://ivisys.com/about-ivisys/・1回目）
+  - 「Basically all you need to know is that we’re dealing with stellar value propositions. We apply all our tech passion for tech into increasing your revenue, contributing to a safer work environment and a more sustainable logistics and production process.」（https://ivisys.com/industries/・1回目）
+  - 「Effectively sort pallets, while enabling additional revenue through becoming a sorting partner and depot for pallet pools.」（https://ivisys.com/industries/・1回目）
+- 連絡先：
+  - 「When you contact us, a unique ticket is created for each specific case where the reported issue will be tracked. The team has remote access to the machine so we can connect and start troubleshooting as soon as possible, allowing our highly skilled and trained technical support staff resolve issues remotely or, if needed, on site.」（https://ivisys.com/about/・1回目）
+  - 「All forms that request personal information (name, address, email address, etc.) are secured by HTTPS and provide encrypted transmission over the Internet.」（https://ivisys.com/about-this-website/・1回目）
+  - 「If not stated otherwise, please contact us for permission to use any of the material on this website for commercial purposes.」（https://ivisys.com/about-this-website/・1回目）
+  - 「When you contact us, a unique ticket is created for each specific case where the reported issue will be tracked. The team has remote access to the machine so we can connect and start troubleshooting as soon as possible, allowing our highly skilled and trained technical support staff resolve issues remotely or, if needed, on site.」（https://ivisys.com/about-ivisys/・1回目）
+- 検索結果の抜粋：
+  - 「Technology - IVISYS — Technology - IVISYS ivisys https://ivisys.com > technology」（https://ivisys.com/technology/・3回目）
+  - 「Ivisys - Athanase Innovation — Ivisys - Athanase Innovation Athanase Innovation https://www.athanaseinnovation.com > ...」（https://www.athanaseinnovation.com/en/portfolio/ivisys/・3回目）
+  - 「Pallet Inspection Solutions | IVISYS PALLETAI — Pallet Inspection Solutions | IVISYS PALLETAI ivisys https://ivisys.com」（https://ivisys.com/・3回目）
+  - 「About IVISYS — About IVISYS ivisys https://ivisys.com > about」（https://ivisys.com/about/・3回目）
+  - 「IVISYS Transforming Pallet Inspection by Setting A ... - YouTube — IVISYS Transforming Pallet Inspection by Setting A ... - YouTube YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=96TzmBQk8Ek・3回目）
+  - 「Robots - IVISYS — Robots - IVISYS ivisys https://ivisys.com > robots」（https://ivisys.com/robots/・3回目）
+  - 「Newsroom - IVISYS — Newsroom - IVISYS ivisys https://ivisys.com > newsroom」（https://ivisys.com/newsroom/・3回目）
+  - 「Ivisys transforms US manufacturing with AI-powered machines — Ivisys transforms US manufacturing with AI-powered machines Business Sweden https://www.business-sweden.com > i...」（https://www.business-sweden.com/insights/client-cases/ivisys-transforms-us-manufacturing-with-ai-powered-machines/・3回目）
+  - 「Customer Success Stories - IVISYS — Customer Success Stories - IVISYS ivisys https://ivisys.com > customer-success-...」（https://ivisys.com/customer-success-stories/・3回目）
+  - 「About IVISYS — About IVISYS ivisys https://ivisys.com > about-ivisys」（https://ivisys.com/about-ivisys/・3回目）
+  - 「ATIN: Revenue surged on Ivisys growth; major capital return ... — ATIN: Revenue surged on Ivisys growth; major capital return ... TradingView https://www.tradingview.com > news」（https://www.tradingview.com/news/urn:summary_document_report:quartr.com:1884729:0-atin-revenue-surged-on-ivisys-growth-major-capital-return-and-ivisys-spin-off-planned/・3回目）
+- 創業年度：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索12回）
+- 料金：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索12回）
 
 ## mailforge.ai
 - 公式URL：https://mailforge.ai（given）

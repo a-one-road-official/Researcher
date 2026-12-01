@@ -1,0 +1,2277 @@
+{
+ "name": "Abnormal",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:33:16.853848+00:00",
+ "official_url": "https://abnormal.ai",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Lexington, KY, USA",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "label": "Headquarters",
+    "value": "Mentor, Ohio",
+    "url": "https://abnormal.ai/ja/customers/stories/avery-dennison-case-study",
+    "pass": 1
+   },
+   {
+    "label": "Headquarters",
+    "value": "Houston, TX",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "label": "Headquarters",
+    "value": "Melbourne, VIC, Australia",
+    "url": "https://abnormal.ai/ja/customers/stories/rea-group",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "アメリカ, サンフランシスコ",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "pass": 3
+   },
+   {
+    "label": "HQ City",
+    "value": "Los Angeles, CA",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "Re:Payment Status",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2018年",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Investors",
+    "value": "Jeremy Yap, Innovation Global Capital + 2 Jeremy Yap; Innovation Global Capital; NJF Capital; Great Oaks Venture Capital",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "bpotter@enterprise.com",
+    "url": "https://abnormal.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Your team stops vendor invoice fraud and supply chain compromise targeting AP and procurement staff — deployed via API in minutes, no MX changes.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced attacks one Fortune 500 manufacturer prevented in 90 days",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Vendor Invoice Fraud Inside Existing Payment Threads",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Attackers compromise a supplier's email account and reply within a legitimate invoice conversation with updated bank routing details.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Compromised Supplier Credentials Used for Lateral Phishing",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Once inside a vendor's mailbox, attackers send credential harvesting links to your procurement team disguised as shared BOMs, RFQs, or shipping documents.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Payment Redirect Requests Timed to Production Deadlines",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Attackers study your procurement cycles and send bank-detail change requests days before a major raw materials payment is due.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Internal Account Takeover Spreading Fraudulent POs Across Plants",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A compromised procurement account sends fraudulent purchase orders to multiple plant locations simultaneously.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Know the Moment a Vendor Account Is Compromised",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "VendorBase builds behavioral baselines for every supplier relationship — communication patterns, typical financial requests, normal contacts, expected timing. When a compromised vendor account deviates from these patterns, Abnormal detects it even though every traditional indicator looks clean.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal monitors internal-to-internal email through API access — detecting compromised procurement accounts sending fraudulent POs or lateral phishing across plant locations. A gateway sitting in the mail flow literally cannot see this traffic.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal shows the value of velocity through their speed to ROI, which was important to our leadership. We implemented it quickly, received protection immediately, and continue to receive value in terms of productivity and innovation. Our investment in Abnormal was a smart decision.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How does Abnormal detect vendor email compromise when the sending domain is legitimate?",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Can Abnormal protect our environment if we have hundreds of active vendor relationships?",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See how Abnormal AI’s behavioral AI capabilities map to 32 CMMC Level 2 practices—and what DIB contractors need to know about closing the detection gap.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the AI-based email security platform that protects manufacturers from the full spectrum of email attacks.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See the Vendor Compromises Your Gateway Is Missing Right Now",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "dunnhumby Protects Its People with Abnormal AI",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "A U.S. Department of Energy national laboratory closes gaps its native email protection defenses miss with behavioral AI.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal is a key ingredient in the company’s mission to deploy future-proof solutions for efficiency, security, and trust.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Materials science and digital identification leader saves time and protects vendor relationships with Abnormal for Google Workspace.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal replaces the global manufacturer's SEG to protect its connected operational technology products, systems, and customers.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Leading mortgage originator replaces its SEG with Abnormal to protect its innovative ecosystem from advanced threats.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Major truck manufacturer picks Abnormal AI for holistic protection from evolving attacks designed to exploit human behavior.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Save the Children Protects Its Mission with Abnormal Security",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Global nonprofit secures data and operations with human behaviour AI and optimises security processes with AI automation.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "REA Group Partners With Abnormal AI to Secure Email and Improve…",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioural AI for REA's M365 and Google email systems protects employees and brokers.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Abnormal's holistic email protection lets TaylorMade's people trust their email and focus on the brand's core mission.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Get a personalized demo mapped to your industry and risk profile.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "“Attackers already use AI for greater impact, so you need solutions that improve as attacks evolve. Abnormal’s been ahead of the behavioral AI game, and as attacks become more refined, Abnormal will be there to help us.”",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, with AI Security Mailbox, users receive quick, personalized replies to their report submissions, improving threat awareness and encouraging ongoing reporting. The Abnormal dashboard also allows the team to identify attack trends, and Abnormal’s seamless integration with other tools like Valvoline’s SIEM supports cross-platform data utilization.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "“People want to do their jobs without having to worry about being compromised, and Abnormal’s behavioral AI stops attacks from reaching our people. My eggs are all in the Abnormal basket. My trust in them is huge.”",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal is a key ingredient in the company’s mission to deploy future-proof solutions for efficiency, security, and trust.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Leading MENA omnichannel retail group protects its business operations, vendors, and customers by partnering with Abnormal AI.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Global fashion group adopts behavioural AI-based approach to address a flood of advanced email attacks, graymail, and spam.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Get a personalized demo mapped to your industry and risk profile.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Programs | Resell & Refer Abnormal AI",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Channel, technology, and MSSP partners delivering behavioral AI security to enterprises worldwide. Resell, integrate, or manage — there is a path built for how you go to market.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal works with industry leaders to deliver integrated protection and joint customer value.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "CRN Sales and Marketing Award",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Access to qualified leads and co-marketing opportunities",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Co-selling programs with Abnormal account teams accelerate pipeline and increase average deal size.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive, protected margins that reward partner-led growth.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Full playbooks, training, and deal protection for registered opportunities.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Co-marketing development funds",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Submit your partnership application through our partner portal. We review applications within 5 business days and match you with the right program.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Meet with the Abnormal partner team to align on goals, program fit, and joint customer strategy. We scope the partnership around how you sell.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Access sales playbooks, technical training, and certification programs. Everything you need to position, demo, and deliver Abnormal.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "What is the Abnormal partner program?",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join the ecosystem delivering behavioral AI security to enterprises worldwide.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Channel Referral Program | Earn by Referring Abnormal AI",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal’s Channel Referral Program",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Boost your earnings by referring the leading AI-native human behavior security platform. Introduce opportunities from your network — Abnormal handles the sales process, and you earn rewards on every successful referral.",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal Security is redefining the future of email security, making AI the core of our mission to protect humans from cybercrime—including those attacks powered by AI. This unyielding focus has earned Abnormal recognition as a Leader in",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "for Email Security Platforms, delivering unmatched protection against the full spectrum of email attacks.",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Fortune 500企業の30%",
+    "url": "https://abnormal.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced attacks one Fortune 500 manufacturer prevented in 90 days",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500企業の30%",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioural AI for REA's M365 and Google email systems protects employees and brokers.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal is part of Microsoft's AI Inner Circle Partner Program, collaborating closely with Microsoft to advance AI-native security and deliver joint innovation to our shared customers.",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Awards tell part of the story.",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500企業の30%",
+    "url": "https://abnormal.ai/ja/solutions/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500企業の30%",
+    "url": "https://abnormal.ai/ja/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Financial Institutions and Over 30% of the Fortune 500",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "A vendor email arrives with no link and no payload, just new bank details. Training won’t catch it, and your people can already click “send payment.” Email security has to flag the account change the moment it happens.",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "High efficacy is important to us. We need to protect our employees and clients from all angles. We had multiple layers of email security, but it wasn’t enough… we needed Abnormal to catch what others missed.",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 Financial Services Company",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "A phishing page mimics your Epic or Cerner SSO portal and arrives via a clean URL with no prior reputation.",
+    "url": "https://abnormal.ai/ja/solutions/industry/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Impersonation Targeting Revenue Cycle Teams",
+    "url": "https://abnormal.ai/ja/solutions/industry/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500企業の30%",
+    "url": "https://abnormal.ai/ja/solutions/industry/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています",
+    "url": "https://abnormal.ai/ja/solutions/industry/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Attackers send PDF attachments mimicking carrier delivery updates with embedded QR codes that redirect store managers to credential-harvesting pages on",
+    "url": "https://abnormal.ai/ja/solutions/industry/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Catch the Attacks That Carry Zero Indicators",
+    "url": "https://abnormal.ai/ja/solutions/industry/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500企業の30%",
+    "url": "https://abnormal.ai/ja/solutions/industry/retail",
+    "pass": 1
+   },
+   {
+    "quote": "AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています",
+    "url": "https://abnormal.ai/ja/solutions/industry/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Barracuda 2025 Email Threats Report",
+    "url": "https://abnormal.ai/ja/solutions/industry/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Know When Your Vendors Are Compromised before the Attack Email Arrives",
+    "url": "https://abnormal.ai/ja/solutions/industry/technology",
+    "pass": 1
+   },
+   {
+    "quote": "VendorBase federates vendor risk intelligence across 30% of the Fortune 500. When a vendor is compromised at any Abnormal customer, that signal protects your organization immediately — cross-customer behavioral intelligence that no internal security engineering team can replicate alone.",
+    "url": "https://abnormal.ai/ja/solutions/industry/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500企業の30%",
+    "url": "https://abnormal.ai/ja/solutions/industry/technology",
+    "pass": 1
+   },
+   {
+    "quote": "AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています",
+    "url": "https://abnormal.ai/ja/solutions/industry/technology",
+    "pass": 1
+   },
+   {
+    "quote": "That’s what I really liked. It really didn’t take more than five hours to kind of really get it up and running, to kind of fine-tune it. All the process took about a week. Boy, that’s quick. In pure honesty, I was planning to cut costs, and cutting Abnormal would be part of that cost-cutting.",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "AbnormalはFortune 500の30%を含む5,000社のお客様にご利用いただいています",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Before the Fraudulent Invoice Arrives",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "VendorBase maintains a federated database of vendor compromise indicators across all Abnormal customers, including 30% of the Fortune 500.",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "The ability to detect compromised vendors is critical for stronger security and relationships. “When Abnormal detects a vendor compromise, we contact those vendors and let them know. It happens fairly often because they tend not to have the same level of security controls as a Fortune 500 company like Avery Dennison,” Smith said.",
+    "url": "https://abnormal.ai/ja/customers/stories/avery-dennison-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "After ArmorBlox was acquired, JBPCO looked for other AI alternatives. \"A SEG isn't viable in today's world because it can't catch new email attack methods. The priority for me was finding a solution that could remediate all these email threats and accelerate time to value,\" he said.",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "—John Barrow, CISO",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "The JBPCO team requested a proof of value from Abnormal AI and found the experience enlightening. The ease and speed of the API-based integration made a positive first impression. Then came the evidence of efficacy. \"Abnormal showed us a lot of ugly stuff our previous solution had missed, like BEC attacks and QR code attacks targeting our CFO,\" Barrow said.",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal's real-time attack visibility also proved valuable even before JBPCO became a customer. \"Just before we met with our CFO for approval to invest in Abnormal, he was targeted with a sophisticated threat. I was able to show him the attack in the Abnormal dashboard, and he immediately agreed that we needed this solution,” Barrow said.",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "In addition, Abnormal's Email Productivity module saved 547 hours in 30 days by filtering more than 300,000 graymail messages. Abnormal’s AI model has helped JBPCO get more comfortable with leveraging AI for other use cases, Barrow said. JBPCO has also been able to help its customers and vendors with security issues, using findings from Abnormal.",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "JBPCO now has a reliable, future-focused partner for security and productivity. “Abnormal is constantly improving and maturing the product. They're super responsive and always showing me new things, so it's a true partnership,” Barrow said.",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal has been a great partner to my company. The amount of malicious emails my employees used to receive is staggering. Abnormal helped reduce our exposure by more than 99.95%. It was an eye opener when we activated it and saw the first report.",
+    "url": "https://abnormal.ai/ja/customers/love",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal gives us a robust suite of phishing examples that we can use to train our employees, and it’s not just about training them for their corporate world, but also for their home lives.",
+    "url": "https://abnormal.ai/ja/customers/love",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioural AI for REA's M365 and Google email systems protects employees and brokers.",
+    "url": "https://abnormal.ai/ja/customers/stories/rea-group",
+    "pass": 1
+   },
+   {
+    "quote": "（NASDAQ: CRWD）の日本法人であるクラウドストライク合同会社（本社：東京都港区、カントリー・マネージャー：尾羽沢 功、以下クラウドストライク）は本日、同社の戦略的投資事業体である",
+    "url": "https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Holdings Inc.（Nasdaq：CRWD）は、サイバーセキュリティのグローバルリーダーであり、エンドポイント、クラウドワークロード、アイデンティティ、データを含む企業におけるリスクを考える上で重要な領域を保護する世界最先端のクラウドネイティブのプラットフォームにより、現代のセキュリティを再定義しています",
+    "url": "https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Pop singer Kyary Pamyu Pamyu will be touring Europe this November. Part of her KYARY PAMYU PAMYU 10TH ANNIVERS […]",
+    "url": "https://syncnet.work/archives/15757",
+    "pass": 3
+   },
+   {
+    "quote": "systemic vessels supplying the sequestered lower part of the right lung were embolized using catheter-inserted coils.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "Click on the arrows to change the translation direction.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Warranty; Disclaimer; Support.",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal will provide any warranty to Customer in accordance with the Cloud Terms. Abnormal makes no warranty directly to Partner regarding the Service. Any refund provided as a remedy pursuant to the Cloud Terms will be provided in accordance with Section 3.8 (Refunds; Credits).",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "Disclaimer of Warranties.",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "WILL HAVE ANY LIABILITY ARISING OUT OF RELATED TO THIS AGREEMENT FOR ANY LOSS OF USE, DATA, PROFITS, REVENUE OR GOODWILL, FAILURE OF SECURITY MECHANISMS, BUSINESS INTERRUPTION, OR OTHER INTANGIBLE LOSSES OR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, COVER, PUNITIVE OR EXEMPLARY DAMAGES OF ANY KIND (EVEN IF ADVISED OF THEIR POSSIBILITY IN ADVANCE).",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "” means any training, enablement or other technical services provided by Abnormal related to the Service, as identified in an Order. Technical Services do not form a part of the Service.",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "For years, identity security was seen as the responsibility of the IT department. Ensure employees can log in, manage user permissions, and protect administrator accounts. The landscape seemed relatively straightforward. That reality no longer exists.",
+    "url": "https://www.nomios.com/partners/abnormal-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI Revenue, Valuation, Funding & Investors | Multiples",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, Valuation, Funding & Investors",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI is valued at $5.1B as of August 2024, a 25.5x revenue multiple. Abnormal AI revenue was $200M, as disclosed with its latest round.",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI is a San Francisco-headquartered cybersecurity company providing an AI-native platform that analyzes human behavior to block email attacks and detect account compromises. It protects enterprises across email, cloud apps, and collaboration tools for clients including Fortune 500 firms.",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI's latest recorded revenue is $200M, as of its Series D in August 2024. At a $5.1B valuation, that implies a 25.5x revenue multiple.",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI revenue by funding round",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI revenue and valuation multiple by funding round",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "* Revenue (or ARR) figures are the values recorded alongside each funding round. Typically run-rate revenue at the time of the deal, or a reported LTM (last 12 months) revenue.",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Behavioral AI for Email, Identity, and AI Security | Abnormal AI",
+    "url": "https://abnormal.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Inbound Email Security",
+    "url": "https://abnormal.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Email Security | Stop Fraud | Abnormal AI",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Your Gateway Passes Every Vendor Fraud Email That Costs You Millions",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Attackers compromise a supplier's email account and reply within a legitimate invoice conversation with updated bank routing details.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Malicious emails are automatically remediated from inboxes in under 6 seconds — no SOC analyst intervention, no manual triage queue. For manufacturers running lean security teams of 1-5 staff, this eliminates the operational burden that makes legacy SEGs unsustainable.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal monitors internal-to-internal email through API access — detecting compromised procurement accounts sending fraudulent POs or lateral phishing across plant locations. A gateway sitting in the mail flow literally cannot see this traffic.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Before Abnormal, when we analyzed a message and determined that it was malicious, we had to login to our other security tools to put blocks in place. Then we had to search for and remediate each instance of the message in our email system. It was very time-consuming, but with Abnormal, there’s no longer a need for our security team to manually manage those emails.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How does Abnormal detect vendor email compromise when the sending domain is legitimate?",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What happens if Abnormal incorrectly flags a legitimate vendor email?",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the AI-based email security platform that protects manufacturers from the full spectrum of email attacks.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Customer Stories | Email Security Case Studies | Abnormal AI",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Serta Simmons Bedding Fortifies Email Defense and Security Awareness with Abnormal AI",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Consumer data science leader automates inbound email threat detection and reduces analyst burden.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. Department of Energy National Lab Strengthens Email Defenses with Abnormal's Behavioral AI",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "A U.S. Department of Energy national laboratory closes gaps its native email protection defenses miss with behavioral AI.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Avery Dennison Automates Email Investigation and Response, Enhances…",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "McLaren Construction Group Builds Layered Email Defense with Abnormal…",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "International construction firm uses Abnormal to stop email threats, harden Microsoft 365, and shut down account takeovers.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "REA Group Partners With Abnormal AI to Secure Email and Improve…",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioural AI for REA's M365 and Google email systems protects employees and brokers.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Human Behavior AI Ups TaylorMade's Email Security Game",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Abnormal's holistic email protection lets TaylorMade's people trust their email and focus on the brand's core mission.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Analyst hours saved per month on email and solution management",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "The Valvoline Inc. Email Security Challenge",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "It was clear that Valvoline needed a different cloud email security solution—one that could more effectively detect and stop malicious emails, deploy easily, and automate tasks so Kaemming’s team could spend less time on manual investigation and remediation.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Landmark Group Transforms Its Email Security Posture with Human Behaviour AI",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Boohoo Fashions a New Email Security Ethos with Abnormal",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Global fashion group adopts behavioural AI-based approach to address a flood of advanced email attacks, graymail, and spam.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioral AI integrated with Microsoft 365 email, identity, and collaboration.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Bi-directional integration across email, endpoint, and identity response.",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal Security is redefining the future of email security, making AI the core of our mission to protect humans from cybercrime—including those attacks powered by AI. This unyielding focus has earned Abnormal recognition as a Leader in",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "for Email Security Platforms, delivering unmatched protection against the full spectrum of email attacks.",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Introduce organizations in your network that are evaluating modern email and AI-native security.",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "You already work with organizations evaluating modern email and AI-native security.",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal AI + CrowdStrike | Email & Endpoint Security",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Merge risk signals from identity, endpoint and email tools in one solution.",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Discover and Remediate Compromised Email Accounts and Endpoints",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Enrich CrowdStrike Detection with Email Account Takeover Signals",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "When Abnormal detects a potentially compromised email account, CrowdStrike will automatically add the account to a Watched Users list. Security analysts may configure Falcon Fusion workflows for Watched Users that automate response actions to mitigate downstream risk of email account takeovers, such as enforcing multifactor authentication.",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly ingest Abnormal's advanced email attack detections into the CrowdStrike platform to improve cross-domain visibility of email-based attacks. This integration ingests key indicators about Abnormal attack detections from Threat Log, alerts of new, potentially compromised vendors in Vendor Cases, and user-reported phishing emails within Abuse Mailbox Automation.",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Only Abnormal and CrowdStrike can tie together a consolidated view of employee behavior across endpoint, Active Directory, and email solutions—empowering high-fidelity, cross-functional security investigations.",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Unify your email and endpoint security with bi-directional threat intelligence.",
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal AI + Microsoft | Strengthen M365 Email Security",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Email: Re:Payment Status",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud-First Approach to Email Security",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Most organizations have moved from on-premises email to the cloud, resulting in the need for cloud-based security. Abnormal protects Microsoft 365 customers with a precise, scalable, and effective cloud-native email security supplement.",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Address your organization’s risks across email, identity, and AI. Stop social engineering and account compromise, govern AI adoption, and protect the people, agents, and cloud environments behind your business.",
+    "url": "https://abnormal.ai/ja/solutions/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Email Account Takeover",
+    "url": "https://abnormal.ai/ja/solutions/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Can Abnormal replace my secure email gateway?",
+    "url": "https://abnormal.ai/ja/solutions/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Wire redirects, vendor invoices, and account takeovers look like normal business and can slip past traditional SEGs. Abnormal learns what’s normal for every identity and catches what isn’t, across email, identity, and AI.",
+    "url": "https://abnormal.ai/ja/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Your gateway sees a clean email. Abnormal sees an out-of-pattern request.",
+    "url": "https://abnormal.ai/ja/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioral AI Email Security for Government Agencies",
+    "url": "https://abnormal.ai/ja/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioral AI and Email Security for Financial Services | Abnormal AI",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Wire redirects, vendor invoices, and account takeovers look like normal business and can slip past traditional SEGs. Abnormal learns what’s normal for every identity and catches what isn’t, across email, identity, and AI.",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Lost to business email compromise in 2025, the #2 crime type by losses",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "A vendor email arrives with no link and no payload, just new bank details. Training won’t catch it, and your people can already click “send payment.” Email security has to flag the account change the moment it happens.",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Small teams hand-review dozens of user-reported emails a day. Abnormal gives those hours back, and the same behavioral AI extends to identity and AI security, so a small team covers more from one platform.",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Protection Across Email, Identity, and AI",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Email Security for Financial Services",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Email Security | Stop Fraud | Abnormal AI",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Of all ransomware attacks target manufacturing — most attacked sector three years running",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Year-over-year increase in BEC attacks targeting manufacturers",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced attacks one Fortune 500 manufacturer prevented in 90 days",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Impersonation Targeting Plant Controllers",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Internal Account Takeover Spreading Fraudulent POs Across Plants",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A compromised procurement account sends fraudulent purchase orders to multiple plant locations simultaneously.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioral AI for Manufacturing",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Malicious emails are automatically remediated from inboxes in under 6 seconds — no SOC analyst intervention, no manual triage queue. For manufacturers running lean security teams of 1-5 staff, this eliminates the operational burden that makes legacy SEGs unsustainable.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal monitors internal-to-internal email through API access — detecting compromised procurement accounts sending fraudulent POs or lateral phishing across plant locations. A gateway sitting in the mail flow literally cannot see this traffic.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What Manufacturing Leaders Are Saying About Abnormal AI",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How Abnormal AI Supports CMMC Compliance for Defense Industrial Base Contractors",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal for Manufacturers",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the AI-based email security platform that protects manufacturers from the full spectrum of email attacks.",
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal positions automotive services giant Valvoline to stay ahead of sophisticated attacks and accelerate its AI initiatives.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal replaces the global manufacturer's SEG to protect its connected operational technology products, systems, and customers.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Major truck manufacturer picks Abnormal AI for holistic protection from evolving attacks designed to exploit human behavior.",
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal positions automotive services giant Valvoline to stay ahead of sophisticated attacks and accelerate its AI initiatives.",
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "pass": 1
+   },
+   {
+    "quote": "Protect the business from financial fraud, operational disruption, and reputational damage caused by increasingly sophisticated attacks.",
+    "url": "https://abnormal.ai/ja/solutions/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Manufacturing",
+    "url": "https://abnormal.ai/ja/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Financial Institutions and Over 30% of the Fortune 500",
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal replaces the global manufacturer's SEG to protect its connected operational technology products, systems, and customers.",
+    "url": "https://abnormal.ai/ja/customers/stories/avery-dennison-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Major truck manufacturer picks Abnormal AI for holistic protection from evolving attacks designed to exploit human behavior.",
+    "url": "https://abnormal.ai/ja/customers/stories/avery-dennison-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Major truck manufacturer picks Abnormal AI for holistic protection from evolving attacks designed to exploit human behavior.",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal replaces the global manufacturer's SEG to protect its connected operational technology products, systems, and customers.",
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "pass": 1
+   },
+   {
+    "quote": "” means (a) with respect to Partner’s liability, any claims arising out of or related to Sections 2 (Partner Activities) or 4 (Partner Obligations), (b) amounts payable to third parties under Partner’s obligations in Section 9 (Indemnification), (c) breach of Section 5 (Ownership; Confidential Information), and (d) death, bodily injury, or damage to real property caused by either Party.",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "Regardless of the manufacturers involved, customers are provided with a single point of contact, clear lines of responsibility and defined escalation procedures. This service proposition is already a key component of Nomios’s customer pitch",
+    "url": "https://www.nomios.com/partners/abnormal-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "This error is caused by data anomalies in the construction facilities related to the expansion plan in the Land of Izan.",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner Programs | Resell & Refer Abnormal AI",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "What is the Abnormal partner program?",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Who can become a partner?",
+    "url": "https://abnormal.ai/ja/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Channel Referral Program | Earn by Referring Abnormal AI",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal’s Channel Referral Program",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "How the Referral Program Works",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies & technology advisors",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "What is the Abnormal Channel Referral Program?",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "How is a referral partner different from a reseller?",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Abnormal Channel Referral Program — a simple, low-lift way to bring leading AI-native security to your network and get rewarded for every successful referral.",
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "pass": 1
+   },
+   {
+    "quote": "AI Inner Circle Partner Program",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal is part of Microsoft's AI Inner Circle Partner Program, collaborating closely with Microsoft to advance AI-native security and deliver joint innovation to our shared customers.",
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioral AI Email Security for Government Agencies",
+    "url": "https://abnormal.ai/ja/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "VendorBase builds behavioral profiles for every vendor communicating with your organization — pharma suppliers, staffing agencies, device companies, billing intermediaries.",
+    "url": "https://abnormal.ai/ja/solutions/industry/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Behavioral AI Email Security for Government Agencies",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Adversaries are already using AI to scale their attacks. Most agencies haven't caught up.",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "James Yeager, VP of Public Sector at Abnormal AI, works with federal agencies to close that gap — making the threat concrete and showing them exactly what to do about it.",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Attackers impersonate federal program officers and send emails to state agencies with \"updated\" disbursement instructions.",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how AI is enabling attackers to outpace government defenses by accelerating phishing, credential theft, and targeted intrusions—and what agencies are doing to respond.",
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Abnormal AI Reseller Terms",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "Online Reseller Terms",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": ": THIS IS A LEGAL DOCUMENT; PLEASE READ IT CAREFULLY. THESE ONLINE RESELLER TERMS (“",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "These Terms do not grant any exclusivity to Partner and nothing in these Terms will be deemed to prohibit Abnormal from entering into any reseller, customer, services or other agreement with any other party during or after the Term.",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "As an authorized reseller of the Service, Partner will be entitled to register opportunities for sale of the Service to Customers (each, a “",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "At all times, Abnormal will have the unrestricted right to use or act upon any suggestions, ideas, enhancement requests, feedback and recommendations provided by Partner relating to the Service or Abnormal’s partner program.",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI | Partners & resellers | Nomios Group",
+    "url": "https://www.nomios.com/partners/abnormal-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "An \"Abnormal Situation\" [Poem]｜桑島明大",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An \"Abnormal Situation\" [Poem]",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Abnormal AI - ユーザー事例 - アイカ工業株式会社様",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年12月中旬以降、社長になりすまし「今、会社にいますか」などとメールするビジネスメール詐欺（BEC）が日本で急増しています",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "pass": 3
+   },
+   {
+    "quote": "AIで進化する“ビジネス詐欺メール” 2025年、日本企業を狙う最新サイバー攻撃 AIの攻撃は、AIで守れ！ 導入は60秒、自動化でコスト削減も - 日経ビジネス電子版 Special",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年5月に確認されたフィッシングメールなどの詐欺メールのうち、実に8割が日本を標的にしたものというのだ",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "米Abnormal AIの日本におけるカントリーマネージャー、光山慶氏にお話を伺った",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Country Manager",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "35か国でサービスを展開し、2025年6月25日には日本での事業開始も発表している",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "BEC（ビジネスメール詐欺）の件数も増加しており、海外に拠点を持つ多くの日本企業も被害に遭っています",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "また従来は、日本語のBECは言葉が不自然で見破りやすかった",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし生成AIの進展で、自然な日本語によるBECが作成できるようになりました",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "それで今、日本を標的とした攻撃が非常に増加しているのです」",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "だからこそ日本で今、Abnormal AIの事業を展開する理由もある",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本語を始めとするマルチバイトの言語を分析できるようになったことが1つのきっかけです",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "「もともとグローバルに事業を展開している日本企業のお客様もいました",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし日本を標的としたメールによるサイバー攻撃が増えている今、日本国内のお客様にもサービスを積極的に展開していきたいと考えています」（光山氏）",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "マクニカ、米Abnormal AIと国内における販売代理店契約を締結 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マクニカ（本社 : 神奈川県横浜市、代表取締役社長 : 原 一将、以下マクニカ）は、Abnormal AI,INC.（本社 : アメリカ サンフランシスコ州、CEO : Evan Reiser、以下Abnormal AI（アブノーマルエーアイ））と国内における販売代理店契約を締結し、AIを活用してメール・コミュニケーションツール、ID管理といったクラウドアプリケーション全体のセキュリティを強化する「Abnormal AI」の取り扱いを開始することを本日発表いたします",
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "pass": 3
+   },
+   {
+    "quote": "近年日本では、フィッシング攻撃やビジネスメール詐欺（BEC）といったメール経由の高度な攻撃が増加しています",
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "pass": 3
+   },
+   {
+    "quote": "数年前までは、攻撃者が日本語をうまく使いこなせない、日本語対応してもスケールしないといった言語の問題から、日本では海外に比べ、メール経由での攻撃があまり多くありませんでした",
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、AIの精度が上がり攻撃者がより簡単に日本語を使えるようになったことで、違和感のない日本語での攻撃が増え、正規ドメインを乗っ取った攻撃や添付ファイルのないファイルレス攻撃が実際に企業に着弾しています",
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "pass": 3
+   },
+   {
+    "quote": "世界が恋した日本の広告 「SATO 2531」（2025年）",
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "pass": 3
+   },
+   {
+    "quote": "（NASDAQ: CRWD）の日本法人であるクラウドストライク合同会社（本社：東京都港区、カントリー・マネージャー：尾羽沢 功、以下クラウドストライク）は本日、同社の戦略的投資事業体である",
+    "url": "https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/",
+    "pass": 3
+   },
+   {
+    "quote": "How to say abnormal in Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-3f7308c74bf51eb302b2c67d794a42a7c795be60.html",
+    "pass": 3
+   },
+   {
+    "quote": "More Japanese words for abnormal",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-3f7308c74bf51eb302b2c67d794a42a7c795be60.html",
+    "pass": 3
+   },
+   {
+    "quote": "Translate to Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-3f7308c74bf51eb302b2c67d794a42a7c795be60.html",
+    "pass": 3
+   },
+   {
+    "quote": "Wakusei Abnormal | SYNC NETWORK JAPAN",
+    "url": "https://syncnet.work/archives/15757",
+    "pass": 3
+   },
+   {
+    "quote": "ABNORMAL in Japanese - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "– English–Japanese dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "| GLOBAL English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "GLOBAL English–Japanese",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "Trend Micro Inc provides antivirus and other security products that protect the flow of information on PCs, file servers, e-mail servers, and the Internet gateway. The company operates through four geographic segments: Japan, North America, Europe, and Asia-Pacific.",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Customer support email for Japanese users (please replace ★ with @)",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Global customer support email for non-Japanese users (please replace ★ with @)",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Behavioral AI for Email, Identity, and AI Security - Abnormal AI — Behavioral AI for Email, Identity, and AI Security - Abnormal AI Abnormal AI https://abnormal.ai > ...",
+    "url": "https://abnormal.ai/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI - マクニカ — Abnormal AI - マクニカ 株式会社マクニカ https://www.macnica.co.jp > ... > 取扱メーカー",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI 、 日本 語ビジネスコミュニケーション向け脅威 ... — Abnormal AI 、 日本 語ビジネスコミュニケーション向け脅威 ... Business Wire https://www.businesswire.com > news > home",
+    "url": "https://www.businesswire.com/news/home/20251111574908/ja",
+    "pass": 3
+   },
+   {
+    "quote": "AIで守れ！ 導入 は60秒、自動化でコスト削減も - 日経ビジネス ... — AIで守れ！ 導入 は60秒、自動化でコスト削減も - 日経ビジネス ... 日経BP Special https://special.nikkeibp.co.jp > ONB > abnormal_ai0728",
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドストライク、 Abnormal Securityへの投資と新しい ... — クラウドストライク、 Abnormal Securityへの投資と新しい ... CrowdStrike https://www.crowdstrike.com > ja-jp > press-releases > cro...",
+    "url": "https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/",
+    "pass": 3
+   },
+   {
+    "quote": "マクニカ、米 Abnormal AIと国内における販売 代理店 契約を締結 — マクニカ、米 Abnormal AIと国内における販売 代理店 契約を締結 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AIが日本での事業展開を開始 - Business Wire — Abnormal AIが日本での事業展開を開始 - Business Wire Business Wire https://www.businesswire.com > news > home",
+    "url": "https://www.businesswire.com/news/home/20250624964838/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AIの日本進出可能性・営業としての魅力・企業研究 — Abnormal AIの日本進出可能性・営業としての魅力・企業研究 genbajapan.com https://genbajapan.com > 企業一覧",
+    "url": "https://genbajapan.com/companies/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How to say abnormal in Japanese - WordHippo — How to say abnormal in Japanese - WordHippo WordHippo https://www.wordhippo.com > what-is > the > japanese-w...",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-3f7308c74bf51eb302b2c67d794a42a7c795be60.html",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal in Japanese - Facebook — Abnormal in Japanese - Facebook Facebook https://www.facebook.com > abnormal-in-japanese",
+    "url": "https://www.facebook.com/fb-answers/abnormal-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "Wakusei Abnormal - SYNC NETWORK JAPAN — Wakusei Abnormal - SYNC NETWORK JAPAN SYNC NETWORK JAPAN https://syncnet.work > archives",
+    "url": "https://syncnet.work/archives/15757",
+    "pass": 3
+   },
+   {
+    "quote": "ABNORMAL in Japanese - Cambridge Dictionary — ABNORMAL in Japanese - Cambridge Dictionary Cambridge Dictionary https://dictionary.cambridge.org > dictionary > abnormal",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories | Email Security Case Studies - Abnormal AI — Customer Stories | Email Security Case Studies - Abnormal AI Abnormal AI https://abnormal.ai > customers > stories",
+    "url": "https://abnormal.ai/customers/stories",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Programs | Resell & Refer Abnormal AI — Partner Programs | Resell & Refer Abnormal AI Abnormal AI https://abnormal.ai > partners",
+    "url": "https://abnormal.ai/partners",
+    "pass": 3
+   },
+   {
+    "quote": "Channel Referral Program | Earn by Referring Abnormal AI — Channel Referral Program | Earn by Referring Abnormal AI Abnormal AI https://abnormal.ai > partners > chann...",
+    "url": "https://abnormal.ai/partners/channel-referral-program",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI Reseller Terms — Abnormal AI Reseller Terms Abnormal AI https://legal.abnormalsecurity.com > a...",
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI | Partners & resellers | Nomios Group — Abnormal AI | Partners & resellers | Nomios Group Nomios Group https://www.nomios.com > abnormal-ai",
+    "url": "https://www.nomios.com/partners/abnormal-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI Revenue , Valuation, Funding & Investors | Multiples — Abnormal AI Revenue , Valuation, Funding & Investors | Multiples Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal - 2026 Company Profile & Team - Tracxn — Abnormal - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/abnormal/__xDk-lzJxpw5jXA1WjdLoyJqk3yDRCgmDKWXWA7fxxYI",
+    "pass": 3
+   },
+   {
+    "quote": "AI-Native Human Behavior Security Leader ... - Abnormal AI — AI-Native Human Behavior Security Leader ... - Abnormal AI Abnormal AI https://abnormal.ai > press-releases",
+    "url": "https://abnormal.ai/newsroom/press-releases/series-d-5b-valuation",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal Security Revenue 2024: $200M Est., $5.1B Valuation — Abnormal Security Revenue 2024: $200M Est., $5.1B Valuation GetLatka https://getlatka.com > companies > ab...",
+    "url": "https://getlatka.com/companies/abnormal-security",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal Security Hits $4B Valuation in 4 Years — Abnormal Security Hits $4B Valuation in 4 Years menlovc.com https://menlovc.com > perspective > a...",
+    "url": "https://menlovc.com/perspective/abnormal-security-hits-major-milestone-hitting-4b-valuation-in-4-years-building-the-worlds-best-ai-powered-email-defense-platform/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "How to fix the ' Abnormal data detected' error in Home housing ... How to fix the ' Abnormal data detected' error in Home housing ... note https://note.com > ゲーム > ゲーム",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An \" Abnormal Situation\" [Poem]｜桑島明大 - note An \" Abnormal Situation\" [Poem]｜桑島明大 - note note https://note.com > 創作系 > 詩",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What does ' abnormal ' mean in diagnostic imaging AI? - note What does ' abnormal ' mean in diagnostic imaging AI? - note note https://note.com > ... > AI・機械学習",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "How to fix the 'Abnormal data detected' error in Home housing ver2.10 Infinity Nikki Housing error Abnormal data detected Home Island｜HABANERO3 ♡インフィニティニキ攻略wiki ブログ♡",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How to fix the 'Abnormal data detected' error in Home housing ver2.10 Infinity Nikki Housing error Abnormal data detected Home Island",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "HABANERO3 ♡インフィニティニキ攻略wiki ブログ♡",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal data detected. Please move to the construction area of the expansion project content and delete all problematic objects in the [Placed List].",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal data detected. Please go to the construction area in Expansion and delete all problematic objects from the Placed List before starting Home Construction.",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Background of this error display",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This error started appearing in the latter half of the ver2.10 update. Many players are unable to use housing due to this false error message, even though their data is normal.",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A patch was released the following day, and this false error bug has been fixed.",
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An \"Abnormal Situation\" [Poem]｜桑島明大",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An \"Abnormal Situation\" [Poem]",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The girl I'm interested in",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "and on both of her hands",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "she has five fingers.",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What's more, on her face she has two eyes,",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How can such an abnormal thing exist!",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On her head, hair grows thick,",
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What does 'abnormal' mean in diagnostic imaging AI?｜にっち",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What does 'abnormal' mean in diagnostic imaging AI?",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I previously researched the introduction of AI into cancer screening and wrote an article titled",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Can cancer screening work with AI plus doctors?",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In March 2026, a verification plan for AI introduction presented at a Ministry of Health, Labour and Welfare study group was quite peculiar.",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If the AI indicates 'abnormal shadow present,' a doctor decides whether a detailed examination is necessary without going through image reading. On the other hand, if it indicates 'no abnormal shadow,' a double reading by two doctors is performed as usual.",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the Ministry of Health, Labour and Welfare's document (page 11)",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "stated that it was based on the workflow of the fecal occult blood test for colorectal cancer screening.",
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Abnormal AI - X Abnormal AI - X X https://x.com > Abnormal",
+    "url": "https://x.com/Abnormal",
+    "pass": 3
+   },
+   {
+    "quote": "Today, @ Abnormal is launching a new AI Security product ... - X Today, @ Abnormal is launching a new AI Security product ... - X X https://x.com > @evanreiser",
+    "url": "https://x.com/evanreiser/status/2103234595839701435",
+    "pass": 3
+   },
+   {
+    "quote": "AnthropicAI has filed a lawsuit against @ Abnormal claiming ... AnthropicAI has filed a lawsuit against @ Abnormal claiming ... X https://x.com > @evanreiser",
+    "url": "https://x.com/evanreiser/status/2074577564006519020",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI - X Abnormal AI - X X https://x.com > @Abnormal",
+    "url": "https://x.com/Abnormal_AI_Inc/status/1795802386134335759",
+    "pass": 3
+   },
+   {
+    "quote": "\"Absolutely loving the Abnormal Adult Woman battle going ... - X \"Absolutely loving the Abnormal Adult Woman battle going ... - X X https://x.com > @pixieeelocks",
+    "url": "https://x.com/pixieeelocks/status/2056507902492381672",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Abnormal AI - LinkedIn Abnormal AI - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/abnormal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal AI: Jobs - LinkedIn Abnormal AI: Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/abnormal-ai/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Sanjay Jeyakumar - Co-Founder & Board Director, Abnormal ... Sanjay Jeyakumar - Co-Founder & Board Director, Abnormal ... LinkedIn https://www.linkedin.com > sanjay-je...",
+    "url": "https://www.linkedin.com/in/sanjay-jeyakumar",
+    "pass": 3
+   },
+   {
+    "quote": "Mike B. - Abnormal AI - LinkedIn Mike B. - Abnormal AI - LinkedIn LinkedIn https://www.linkedin.com > mrbritton",
+    "url": "https://www.linkedin.com/in/mrbritton",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Abnormal AI (@AbnormalAI) - Facebook Abnormal AI (@AbnormalAI) - Facebook Facebook https://www.facebook.com > AbnormalAI",
+    "url": "https://www.facebook.com/AbnormalAI/",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal Beer Company | San Diego CA - Facebook Abnormal Beer Company | San Diego CA - Facebook Facebook https://www.facebook.com > ... > Restaurant",
+    "url": "https://www.facebook.com/AbnormalBeerCo/",
+    "pass": 3
+   },
+   {
+    "quote": "Abnormal (@weareabnormal) - Facebook Abnormal (@weareabnormal) - Facebook Facebook https://www.facebook.com > ... > Brand > Clothing (Brand)",
+    "url": "https://www.facebook.com/weareabnormal/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://abnormal.ai/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/industry/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/customers/stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/customers/stories/valvoline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/partners/channel-referral-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/partners/crowdstrike",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/partners/microsoft",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/partners/openai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/industry/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/industry/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/industry/retail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/industry/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/solutions/industry/public-sector",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/customers/stories/avery-dennison-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/customers/stories/jb-poindexter",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/customers/love",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abnormal.ai/ja/customers/stories/rea-group",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://abnormal.ai/_next/image?url=https%3A%2F%2Fimages.contentstack.io%2Fv3%2Fassets%2Fblt3a076cfd9753fa1f%2Fblted907fc504b31405%2F6a1e41f7768093b251401711%2FManufacturing_2.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://abnormal.ai/_next/image?url=https%3A%2F%2Fimages.contentstack.io%2Fv3%2Fassets%2Fblt7299c7d8ec45054b%2Fbltc2c7cee63cd2ec13%2F698e64068251e400086ef806%2FB_10.18.22-Abnormal-for-Manufacturing.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.contentstack.io/v3/assets/blt7299c7d8ec45054b/blta176d50b94769726/6a554312294eb2c100640e18/idS3-a1HLp_logos.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://abnormal.ai/logos/OAI_OpenAI_Wordmark_Black.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20251111574908/ja",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20250624964838/ja",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-3f7308c74bf51eb302b2c67d794a42a7c795be60.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/abnormal-in-japanese/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://syncnet.work/archives/15757",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960UXbSa7RiANiCxJOHVTxCDGe_BUsKA-RPB6AgGbbPDjpxPeS0v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nomios.com/partners/abnormal-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/abnormal-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/abnormal/__xDk-lzJxpw5jXA1WjdLoyJqk3yDRCgmDKWXWA7fxxYI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/abnormal-security",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Abnormal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/evanreiser/status/2103234595839701435",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/evanreiser/status/2074577564006519020",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Abnormal_AI_Inc/status/1795802386134335759",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/abnormal-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/abnormal-ai/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sanjay-jeyakumar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/mrbritton",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AbnormalAI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AbnormalBeerCo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/weareabnormal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pixieeelocks/status/2056507902492381672",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Abnormal 日本 導入",
+   "results": [
+    "https://abnormal.ai/ja",
+    "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "https://www.businesswire.com/news/home/20251111574908/ja",
+    "https://special.nikkeibp.co.jp/atclh/ONB/25/abnormal_ai0728/",
+    "https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/",
+    "https://japan.zdnet.com/article/35234764/",
+    "https://cloud.watch.impress.co.jp/docs/news/2032024.html",
+    "https://solution.uniadex.co.jp/service/product/abnormal_ai.html",
+    "https://www.atpress.ne.jp/news/630335"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Abnormal 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.macnica.co.jp/business/security/manufacturers/abnormal/",
+    "https://www.nikkei.com/article/DGXZRSP694099_X10C25A7000000/",
+    "https://www.crowdstrike.com/ja-jp/press-releases/crowdstrike-invests-in-abnormal-security/",
+    "https://www.businesswire.com/news/home/20250624964838/ja",
+    "https://genbajapan.com/companies/abnormal-ai",
+    "https://forbesjapan.com/articles/detail/38604",
+    "https://kyodonewsprwire.jp/release/202511128925",
+    "https://cloud.watch.impress.co.jp/docs/news/2032024.html",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Abnormal Japan",
+   "results": [
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-3f7308c74bf51eb302b2c67d794a42a7c795be60.html",
+    "https://www.facebook.com/fb-answers/abnormal-in-japanese/",
+    "https://syncnet.work/archives/15757",
+    "https://dictionary.cambridge.org/dictionary/english-japanese/abnormal",
+    "https://japan-forward.com/interview-how-japanese-band-shacalanda-use-social-media-to-reach-new-heights/",
+    "https://www.collinsdictionary.com/dictionary/english-japanese/abnormal",
+    "https://www.youtube.com/@abnormal_avocado",
+    "https://www.tunecore.co.jp/artists?id=569463&lang=en",
+    "https://www.abroadinjapan.com/category-weirdandwonderful"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Abnormal manufacturing customer case study",
+   "results": [
+    "https://abnormal.ai/customers/stories",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960UXbSa7RiANiCxJOHVTxCDGe_BUsKA-RPB6AgGbbPDjpxPeS0v",
+    "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "https://assets.contentstack.io/v3/assets/blt7299c7d8ec45054b/blte7e9e4663b83a63c/6a553be21ef576c86c154f3d/Buhler-Group-Case-Study.pdf",
+    "https://appliedmfg.com/case-studies/",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://eightgen.ai/case-studies/case-study-4",
+    "https://www.linkedin.com/top-content/innovation/innovation-in-manufacturing-processes/case-studies-on-successful-manufacturing-innovations/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Abnormal white label OR reseller OR partner program",
+   "results": [
+    "https://abnormal.ai/partners",
+    "https://abnormal.ai/partners/channel-referral-program",
+    "https://legal.abnormalsecurity.com/legal-hub/abnormal-security-reseller-terms-72919c7a",
+    "https://www.nomios.com/partners/abnormal-ai/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://webinone.com/reseller-program",
+    "https://www.isomsp.business/",
+    "https://www.linkedin.com/company/abnormal-ai"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Abnormal founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/abnormal-ai",
+    "https://tracxn.com/d/companies/abnormal/__xDk-lzJxpw5jXA1WjdLoyJqk3yDRCgmDKWXWA7fxxYI",
+    "https://abnormal.ai/newsroom/press-releases/series-d-5b-valuation",
+    "https://getlatka.com/companies/abnormal-security",
+    "https://menlovc.com/perspective/abnormal-security-hits-major-milestone-hitting-4b-valuation-in-4-years-building-the-worlds-best-ai-powered-email-defense-platform/",
+    "https://growjo.com/company/Abnormal_Security",
+    "https://www.linkedin.com/posts/jefftrue1_abnormal-security-just-passed-200m-arr-at-activity-7226764882526752768-LlMD",
+    "https://www.cnbc.com/2025/06/10/abnormal-ai-cnbc-disruptor-50.html",
+    "https://research.contrary.com/company/abnormal-security"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Abnormal",
+   "results": [
+    "https://note.com/kaketani/n/na47f8e3561e4?hl=en",
+    "https://note.com/habanero_3/n/nd33737df3338?hl=en",
+    "https://note.com/akki_kji/n/n0f4ebd031859?hl=en",
+    "https://note.com/nicchinicchi/n/n04020d41cf2b?hl=en",
+    "https://note.com/migiwamasari/n/n2f585cac03b9",
+    "https://note.com/kujiramocchi/n/n477f450e7f7f?hl=en",
+    "https://note.com/gay_raven8048/n/nef8a43e08c1e?hl=en",
+    "https://note.com/nuno40801/n/nf2f8ea138d49?hl=en",
+    "https://note.com/inkscape_memo/n/nbfb4f1b4f98b?hl=en",
+    "https://note.com/legit_raven3477/n/n541a2cf97b11?hl=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Abnormal",
+   "results": [
+    "https://x.com/Abnormal",
+    "https://x.com/evanreiser/status/2103234595839701435",
+    "https://x.com/evanreiser/status/2074577564006519020",
+    "https://x.com/Abnormal_AI_Inc/status/1795802386134335759",
+    "https://x.com/evanreiser",
+    "https://x.com/bbm010",
+    "http://x.com/pitchfork/status/1607650000296706049",
+    "https://x.com/DrJoeAbah/status/1167102094916104192",
+    "https://x.com/NashSevereWx/status/2099878031850365186",
+    "https://x.com/thestrokes/status/1380914152592539650"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Abnormal",
+   "results": [
+    "https://www.linkedin.com/company/abnormal-ai",
+    "https://www.linkedin.com/company/abnormal-ai/jobs",
+    "https://www.linkedin.com/in/sanjay-jeyakumar",
+    "https://www.linkedin.com/in/mrbritton",
+    "https://www.linkedin.com/in/evanreiser",
+    "https://www.linkedin.com/in/tommycastellanos",
+    "https://www.linkedin.com/in/yuzhoulee",
+    "https://www.linkedin.com/products/abnormal-ai-abnormal-behavior-platform/",
+    "https://www.linkedin.com/in/haleyck",
+    "https://www.linkedin.com/in/albertstaley"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Abnormal",
+   "results": [
+    "https://www.facebook.com/AbnormalAI/",
+    "https://www.facebook.com/AbnormalBeerCo/",
+    "https://www.facebook.com/groups/TickTalkCommunity/posts/26441402628795238/",
+    "https://www.facebook.com/weareabnormal/",
+    "https://www.facebook.com/groups/waywordradio/posts/10157413670058584/",
+    "https://www.facebook.com/ABNORMALHUMANSOFFICIAL/",
+    "https://www.facebook.com/groups/RulesOfGolf/posts/26984091701219837/",
+    "https://www.facebook.com/groups/25703085542698068/posts/28484692574537337/",
+    "https://www.facebook.com/groups/BYUI.Students/posts/27332087033078220/",
+    "https://www.facebook.com/groups/golfrules/posts/1345081623252509/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Abnormal note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Abnormal X 投稿",
+   "results": [
+    "https://x.com/pixieeelocks/status/2056507902492381672",
+    "https://www.bbc.com/japanese/48009220",
+    "https://www.reddit.com/r/Creality/comments/1qzc9gj/cm2789_abnormal_resistance_of_the_xaxis_creality/",
+    "https://jsimd.net/post_paper.html",
+    "https://mainichi.jp/articles/20260823/k00/00m/010/130000c",
+    "https://www.asahi.com/articles/ASR1B2TGGR1BUHBI006.html",
+    "https://note.com/aprinotlfool/n/nd70843487856",
+    "https://x.com/pictochat3/status/1999037325897347376"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）"
+ }
+}

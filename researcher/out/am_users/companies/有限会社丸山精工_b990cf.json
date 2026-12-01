@@ -1,0 +1,429 @@
+{
+ "name": "有限会社丸山精工",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T08:39:13.667985+00:00",
+ "official_url": "http://maruyama-seikou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "丸山英征",
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒３４９-０２２５ 埼玉県白岡市太田新井６６６－５ TEL＆FAX. ０４８０-９３-４０１８",
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒349-0225 埼玉県白岡市太田新井６６６－５",
+    "url": "http://maruyama-seikou.co.jp/access.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "２名（2021年4月現在）",
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プリント基板実装機械関連の部品加工 精密機械部品加工 金型部品の２次加工 各種治工具類設計・製作",
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "NC加工に不向きな特注品、単品、小ロット加工に対応",
+    "url": "http://maruyama-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作部品、又、治工具類の製作を手がけてきました",
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "これらはほとんどが多品種少量の為、常に汎用的な",
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "特注ノズルの試作品、ドリルで穴加工後パイプとピンを圧入して長さを研削加工(±0.01)",
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "これら以外にも、各種オーダーメイドで対応いたします",
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "■精密機械部品、各種治工具類、プリント基板実装機械関連の部品及び特注ディスペンサーノズル",
+    "url": "https://mono.ipros.com/company/detail/22933/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "加工治具類の製作は、工程や単価を考慮し常に「シンプルイズベスト」を心がけています",
+    "url": "http://maruyama-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品の２次加工",
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は40年以上にわたり汎用フライスや平面研削盤、放電加工機などを用いて順送金型部品、樹脂金型部品、プリント基板実装機械関連の部品、各種治工具、測定工具の製作など、様々な加工に取り組んでまいりました",
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では長年にわたり金型部品や手のひらサイズの",
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ｍ２ネジ加工治具（傾斜角45度）",
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "1.0幅の溝加工治具",
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・東北自動車道・蓮田スマートICから約6km",
+    "url": "http://maruyama-seikou.co.jp/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "・東北自動車道・岩槻ICから約12km",
+    "url": "http://maruyama-seikou.co.jp/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "ディスペンサーノズル)や金型部品の加工をしています",
+    "url": "https://mono.ipros.com/company/detail/22933/",
+    "pass": 3
+   },
+   {
+    "quote": "誠実、信頼をモットーとし、自社設計製作の加工治具を駆使して",
+    "url": "https://mono.ipros.com/company/detail/22933/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社は40年以上にわたり汎用フライスや平面研削盤、放電加工機などを用いて順送金型部品、樹脂金型部品、プリント基板実装機械関連の部品、各種治工具、測定工具の製作など、様々な加工に取り組んでまいりました",
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/22933/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/22933/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "丸山精工 | 企業 情報 | イプロスものづくり — 丸山精工 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/22933/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 有限会社丸山精工 — 会社概要 - 有限会社丸山精工 maruyama-seikou.co.jp https://maruyama-seikou.co.jp > company",
+    "url": "https://maruyama-seikou.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社 丸山精工 | しんきん相談ステーション - 全国の信用金庫 — 有限 会社 丸山精工 | しんきん相談ステーション - 全国の信用金庫 全国の信用金庫 https://www.shinkin.co.jp > sk-matching > exhibitor > detail",
+    "url": "https://www.shinkin.co.jp/sk-matching/exhibitor/detail/?cid=343",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 |フライス加工の専門工場｜長野県岡谷市の有限 会社 ... — 事業内容 |フライス加工の専門工場｜長野県岡谷市の有限 会社 ... 有限会社 丸山精工 https://www.maruyamaseikou.com > details",
+    "url": "https://www.maruyamaseikou.com/details",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社丸山精工 | 加工 会社 ナビ - 営業製作所 — 有限 会社丸山精工 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 埼玉県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/HC7KcRSq2uf0",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社丸山精工 — お問い合わせ - 有限会社丸山精工 maruyama-seikou.co.jp https://maruyama-seikou.co.jp > contact",
+    "url": "https://maruyama-seikou.co.jp/contact.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://maruyama-seikou.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://maruyama-seikou.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://maruyama-seikou.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://maruyama-seikou.co.jp/access.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/22933/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinkin.co.jp/sk-matching/exhibitor/detail/?cid=343",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maruyama.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maruyamasanki.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "丸山精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.zen.co.jp/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.hasuda-maruyamass.co.jp/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.maruyamaseikou.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "丸山精工 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/22933/",
+    "https://maruyama-seikou.co.jp/company.html",
+    "https://www.shinkin.co.jp/sk-matching/exhibitor/detail/?cid=343",
+    "https://www.maruyamaseikou.com/details",
+    "https://eigyo-mfg.com/service/navi/company/HC7KcRSq2uf0",
+    "https://www.atengineer.com/pr/maruyama-seikou/company",
+    "https://compalyze.co.jp/company/3030002038801",
+    "https://www.mkseiko.co.jp/corporate/message/",
+    "https://www.maruyama.co.jp/company/group.html",
+    "https://www.maruyamaseikou.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "丸山精工 お問い合わせ メール",
+   "results": [
+    "https://www.maruyama.co.jp/contact/",
+    "https://maruyama-seikou.co.jp/contact.html",
+    "https://maruyamasanki.co.jp/inquiry/",
+    "https://maruyama-support.jp/contact-g/",
+    "https://www.maru-yama.jp/contact_mail/",
+    "https://www.maruyama-sangyo.co.jp/contact",
+    "https://www.maruyamaseikou.com/contactus",
+    "https://official.maruyamacoffee.com/contact/",
+    "http://maruyama-r.co.jp/contact/form/",
+    "https://www.maruyama-seikou.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 丸山精工",
+   "results": [
+    "https://note.com/kentrue1106/n/nfdc85814dd92",
+    "https://note.com/kurasurooms/n/nd9ba93d82254",
+    "https://note.com/asialink/n/n77d9b3f3dd59",
+    "https://note.com/we_nagano/n/n6f5901f9272b",
+    "https://note.com/gacchiri/n/n83bb61eeadc3",
+    "https://note.com/yudainakata/n/n426370476903",
+    "https://note.com/we_nagano/n/nb1853779711d",
+    "https://note.com/aurora453/n/n3a40fa748754",
+    "https://note.com/tag/vm/investment_money/company-6316",
+    "https://note.com/maruyama_kenji"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 丸山精工",
+   "results": [
+    "https://x.com/maruyamakumiko/status/1973615580939973055/photo/1",
+    "https://x.com/wed_camp/reposts",
+    "https://x.com/JAMTA19590914",
+    "https://x.com/machaafro/status/2118859461771325739",
+    "https://x.com/Pelican_Blog/status/2079359048902959602",
+    "https://x.com/financial_lens/status/2121386366210871451",
+    "https://x.com/machaafro",
+    "https://x.com/3rd_lehman_bros/status/2086788266217652344",
+    "https://x.com/hw_ashikaga/status/2094694914328232354"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 丸山精工",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E5%8D%9A/%E4%B8%B8%E5%B1%B1",
+    "https://jp.linkedin.com/pub/dir/%E5%8D%9A/%E4%B8%B8%E5%B1%B1",
+    "https://www.linkedin.com/in/li-yao-lin-64490210b",
+    "https://jp.linkedin.com/in/satomi-sudo-26b55a13a",
+    "https://jp.linkedin.com/in/shinichi-sekimoto-48317ba1",
+    "https://jp.linkedin.com/in/takanori-sato",
+    "https://jp.linkedin.com/in/motohiko-maruyama-796807120",
+    "https://jp.linkedin.com/in/%E6%98%AD%E4%B8%80-%E5%A4%A7%E5%B1%8B-b7734b170",
+    "https://jp.linkedin.com/in/miharu-uchiyama-87b23516b",
+    "https://jp.linkedin.com/in/博-丸山-7147056a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 丸山精工",
+   "results": [
+    "https://m.facebook.com/100056374431498/photos/1088175493071588/",
+    "https://www.facebook.com/public/%E4%B8%B8%E5%B1%B1%E6%99%8B%E5%B9%B3/?locale=is_IS",
+    "https://www.facebook.com/TERAOKASEIKOjp/posts/welcome-to-teraoka-group-%E6%9C%AC%E6%97%A5%E5%AF%BA%E5%B2%A1%E7%B2%BE%E5%B7%A5-%E6%9C%AC%E7%A4%BE%E3%81%A7teraoka%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE-%E5%85%A5%E7%A4%BE%E5%BC%8F-%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A%E5%B9%B4%E3%82%82%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E5%85%A8%E4%BD%93%E3%81%A7100%E5%90%8D%E8%BF%91%E3%81%8F%E3%81%AE%E6%96%B0%E5%85%A5%E7%A4%BE%E5%93%A1/976054898014755/",
+    "https://www.facebook.com/Aida.mecsys/posts/%E3%81%82%E3%81%91%E3%81%BE%E3%81%97%E3%81%A6%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-2026%E5%B9%B4%E3%81%8C%E7%9A%86%E3%81%95%E3%81%BE%E3%81%AB%E3%81%A8%E3%81%A3%E3%81%A6-%E3%82%88%E3%82%8A%E8%89%AF%E3%81%841%E5%B9%B4%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%82%88%E3%81%86%E3%81%AB-%E6%9C%AC%E5%B9%B4%E3%82%82%E3%81%A9%E3%81%86%E3%81%9E%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F-%E3%81%8A%E9%A1%98%E3%81%84%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E5%B2%A1%E5%B1%B1%E7%9C%8C-%E7%BE%8E%E4%BD%9C%E5%B8%82-%E3%82%A2%E3%82%A4%E3%83%80%E3%83%A1%E3%82%AB%E3%82%B7%E3%82%B9/1500294015436605/",
+    "https://www.facebook.com/hello.smile.coco/posts/%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%AF%E7%A0%94%E4%BF%AE%E8%AC%9B%E5%B8%AB%E3%81%AE%E3%81%B2%E3%81%A8%E3%81%93%E3%81%A8%E3%81%A7%E3%81%97%E3%81%9F-%E3%82%84%E3%82%93%E3%81%8B%E3%82%8F%E3%81%95%E3%82%93%E3%81%99%E3%81%94%E3%81%84%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%81%97%E3%81%A6%E3%81%BE%E3%81%99%E3%82%88%E3%81%A3%E3%81%A6%E7%B5%B6%E5%AF%BE%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%81%97%E3%81%9F%E6%96%B9%E3%81%8C%E3%82%88%E3%81%84%E3%81%A7%E3%81%99-%E8%8B%A5%E6%89%8B%E7%A0%94%E4%BF%AE%E8%AC%9B%E5%B8%AB-%E8%83%BD%E7%99%BB-%E3%81%99%E3%81%BF%E3%82%8C-%E3%81%A1%E3%82%83%E3%82%93%E3%81%AB%E5%BE%8C%E6%8A%BC%E3%81%97%E9%A0%82%E3%81%8D-%E6%9C%AC%E6%97%A5%E6%9D%B1/3642538705943678/",
+    "https://www.facebook.com/Aida.mecsys/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E4%B8%B8%E5%B1%B1%E7%90%86%E6%81%B5%E3%81%A7%E3%81%99-%E7%AC%AC%E4%BA%8C%E5%9B%9E%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%A5%B3%E5%AD%90%E3%83%9B%E3%83%B3%E3%83%8D%E3%83%88%E3%83%BC%E3%82%AF%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%B5%90%E5%A9%9A%E5%87%BA%E7%94%A3%E8%82%B2%E5%85%90%E4%BB%95%E4%BA%8B%E4%BB%8B%E8%AD%B7-%E4%BA%BA%E7%94%9F%E3%81%AE%E4%B8%AD%E3%81%A7%E8%87%AA%E5%88%86%E3%81%AE%E7%82%BA%E3%81%A0%E3%81%91%E3%81%AB-%E4%BD%BF%E3%81%88%E3%82%8B%E6%99%82%E9%96%93%E3%81%AE%E3%81%AA%E3%82%93%E3%81%A8%E5%B0%91%E3%81%AA%E3%81%84%E4%BA%8B%E3%81%8B-%E3%81%A7%E3%82%82%E3%81%9D%E3%82%8C%E3%81%A0/3980855642007838/",
+    "https://www.facebook.com/100037509198681/posts/%E3%82%AF%E3%83%9C%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%BA16%E5%8F%B7%E3%81%8C%E7%99%BA%E8%A1%8C%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%BD%93%E7%A4%BE%E3%81%AF%E5%83%8D%E3%81%8D%E3%82%84%E3%81%99%E3%81%95%E3%81%A8%E5%83%8D%E3%81%8D%E3%81%8C%E3%81%84%E3%81%AE%E3%81%82%E3%82%8B%E4%BC%81%E6%A5%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6%E3%81%BE%E3%81%84%E3%82%8A%E3%81%BE%E3%81%99%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%82%82%E5%AE%9C%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E8%87%B4%E3%81%97%E3%81%BE%E3%81%99%EF%B8%8Eqr%E5%8B%95%E7%94%BB%E3%82%82%E3%81%8A%E6%A5%BD%E3%81%97%E3%81%BF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1275826960344265/",
+    "https://www.facebook.com/yegjp/posts/%E5%87%BA%E5%B1%95%E8%80%85%E7%B4%B9%E4%BB%8B-yeg-business-expo-2026%E5%9C%B0%E5%9F%9F%E7%99%BA-%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%81%8C%E3%81%93%E3%81%93%E3%81%AB%E9%9B%86%E3%81%86%E5%85%A8%E5%9B%BD%E3%81%AEyeg%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%BC%81%E6%A5%AD%E3%81%8C%E9%9B%86%E3%81%BE%E3%82%8B%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%9D%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%99%E3%82%8B%E4%BC%81%E6%A5%AD%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B/1608280348010174/",
+    "https://www.facebook.com/TERAOKASEIKOjp/posts/%E5%AF%BA%E5%B2%A1%E7%B2%BE%E5%B7%A5-100%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%83%AD%E3%82%B4%E3%81%AE%E3%83%92%E3%83%9F%E3%83%84-%E5%AF%BA%E5%B2%A1%E7%B2%BE%E5%B7%A5%E3%81%AF%E5%89%B5%E6%A5%AD100%E5%91%A8%E5%B9%B4%E3%82%92%E8%A8%98%E5%BF%B5%E3%81%97%E3%81%A6%E7%89%B9%E5%88%A5%E3%81%AA%E3%83%AD%E3%82%B4%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE%E8%A8%98%E5%BF%B5%E3%83%AD%E3%82%B4%E3%81%AB%E3%81%AF%E5%89%B5%E6%A5%AD%E8%80%85%E5%88%9D%E4%BB%A3%E7%A4%BE%E9%95%B7-%E5%AF%BA%E5%B2%A1%E8%B1%8A%E6%B2%BB%E3%81%8C%E7%99%BA%E6%98%8E%E3%81%97%E3%81%9F/1150390410581202/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "丸山精工 note 社長",
+   "results": [
+    "https://note.com/maruyamaofficial",
+    "https://www.nikkei.com/article/DGXNASDD020ED_S2A200C1TJ2000/",
+    "https://www.mkseiko.co.jp/corporate/message/",
+    "https://note.com/maruyamaofficial/m/m7edafc9c0a90/hashtag/%E7%A4%BE%E5%93%A1%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC",
+    "https://bsrweb.jp/article/059642?srsltid=AY6E960ZkmaOo9FcsmgFzd61bHv0hl6kjJQRobhueQCwsUONYjqHWe3U",
+    "https://www.nikkan.co.jp/articles/view/786760",
+    "https://career.nagano.jp/interview/sp/00246_000274.html",
+    "https://maruyama-seikou.co.jp/blog.html",
+    "https://www.maruyamaseikou.com/",
+    "https://note.com/_maruyama"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "丸山精工 X 投稿",
+   "results": [
+    "https://www.maruyamaseikou.com/",
+    "https://maruyama-seikou.co.jp/",
+    "https://x.com/maruyamamfg",
+    "https://suwa.monozukuri.or.jp/detail/01148/",
+    "https://mono.ipros.com/product/detail/2000345505/",
+    "https://www.youtube.com/watch?v=WoIaAE71Wls",
+    "https://www.shinkin.co.jp/sk-matching/exhibitor/detail/?cid=343",
+    "https://www.youtube.com/channel/UCfvSNkvuRsfeaoVoDR7bB-g"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

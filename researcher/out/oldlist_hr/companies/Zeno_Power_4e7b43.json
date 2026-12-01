@@ -1,0 +1,1037 @@
+{
+ "name": "Zeno Power",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-01T09:03:11.044992+00:00",
+ "official_url": "https://zenopower.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Producing 1 – 100s watts of power",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Successfully demonstrated a scaled nuclear prototype at Pacific Northwest National Laboratory in 2023.",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zeno is establishing launch approval pathways for radioisotope power systems for U.S. Space Force applications",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrically heated prototype demonstrates more than 20 watts electric during two-week test in maritime deployment, marking a key step toward operational nuclear battery deployments in 2027",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Power That Lets Us Stay: Industrializing nuclear battery production for the frontier",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Humanity is preparing to operate beyond the edge of the grid – from the seabed to the surface of the Moon. We've reached these places before, but never to stay. This time, staying is the goal.",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zeno Power Industrializes Nuclear Battery Production at Historic Vallecitos Nuclear Center",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zeno Power today announced it is establishing a nuclear battery manufacturing facility at the Vallecitos Nuclear Center in Sunol, California. Zeno has partnered with NorthStar, a leader in nuclear decommissioning, to restore specialized hot cell infrastructure to produce nuclear batteries that will power critical defense, space, and commercial missions.",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agreement provides Zeno priority access to Am-241 from Orano's used nuclear fuel recycling",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The objective of the DEPTHS program is to demonstrate a nuclear battery specifically designed for seabed operations.",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our co-founders Tyler, Jonathan, and Jake come together at Vanderbilt University to explore a bold idea: could a commercial airliner run on nuclear power? Guided by Dr. Steve Krahn, they discover a more urgent challenge – reliable power for frontier environments – and identify radioisotope power systems as a promising solution.",
+    "url": "https://www.zenopower.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Zeno is officially incorporated and we set off on its journey to provide clean, plug-and-play power, anywhere in the universe. We secure a $50,000 grant from the National Science Foundation and our first $50,000 investment from 1517 Fund.",
+    "url": "https://www.zenopower.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We raise $1.5M in seed funding and open our first office in D.C. – a few desks and room to grow. Prototype development kicks off.",
+    "url": "https://www.zenopower.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We hire our first team member, Harsh S. Desai, as our Chief Commercialization Officer. We win a $30M STRATFI contract from DOD to build two nuclear batteries – one for space, one for the seabed.",
+    "url": "https://www.zenopower.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Nuclear battery production facility",
+    "url": "https://www.zenopower.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Zeno secures hot cell infrastructure at Vallecitos Nuclear Center to produce nuclear batteries.",
+    "url": "https://www.zenopower.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "When we say we are providing power anywhere, we also mean to anyone. To do that well, we need a team that’s representative of the communities we seek to serve. We are conscious of the history of epistemic and institutional exclusion in our industry, and committed to playing a leadership role in the fight to make our company and industry more inclusive.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We embrace the fact that our success as a company is dependent upon the collective energy, contributions, and well-being of each of our teammates. So we show up for each other personally and professionally. We do this by listening, empathizing, and providing each other with open, honest, and direct feedback - even when it’s tough to do so.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "On multiple occasions since our founding, we’ve taken on and overcome hurdles that skeptics told us were insurmountable. We are motivated by taking a new look at problems that others have failed at solving, and perform our best in the face of adversity. At the same time, we recognize our limitations, and believe that no door is too intimidating to knock on for advice.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The people powering our progress",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The missions we support span decades and even centuries. I’m proud to be part of a team building power systems that not only fuel a future in space, but also provide clean energy here on Earth.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Before Zeno, I spent six years in the commercial aerospace industry as a manufacturing engineer and project manager. My passion for leading development teams through complex, first-of-a-kind efforts led me to Zeno.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Today, I oversee the design, fabrication, and testing of our integrated power systems for our Harmonia Project with NASA. I work closely with our team and partners to ensure everything is aligned and moving forward. It’s incredibly rewarding to know the work we do today will help power the future of space exploration.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Technical Project Manager",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our Seattle office and lab is where our engineering and projects teams are designing and testing core components of our nuclear batteries, while the business operations team supports Zeno’s growth.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission patches celebrate the major milestones we achieve as a team. We proudly commemorate accomplishments on patch jackets given to each Zeno employee.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Senior/Principal Structural Analyst",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Senior/Principal Technical Project Manager",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "– Zeno Power selects Westinghouse Electric Company to process radioisotopes to fabricate its heat sources – the core building block for its radioisotope power systems (RPSs).",
+    "url": "https://www.zenopower.com/announcements/zeno-selects-westinghouse-to-fabricate-nuclear-battery-heat-sources",
+    "pass": 1
+   },
+   {
+    "quote": "“Working with Westinghouse, we will build the nuclear hardware for our RPSs to provide reliable power in the most critical domains of the 21st century – from the depths of the oceans to the surface of the Moon,” said Tyler Bernstein, Co-Founder and CEO of Zeno Power.",
+    "url": "https://www.zenopower.com/announcements/zeno-selects-westinghouse-to-fabricate-nuclear-battery-heat-sources",
+    "pass": 1
+   },
+   {
+    "quote": "“Westinghouse has a long history of building innovative nuclear technologies that provide safe, reliable and carbon-free power. Our relationship with Zeno Power aligns with our vision to expand the use of nuclear into new markets,” said Dan Sumner, President of Westinghouse Operating Plant Services. “Westinghouse looks forward to collaborating with Zeno Power on this exciting endeavor.”",
+    "url": "https://www.zenopower.com/announcements/zeno-selects-westinghouse-to-fabricate-nuclear-battery-heat-sources",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "If you have a website and are interested in protecting it in a similar way, you can",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Three systems engineered for any mission profile",
+    "url": "https://www.zenopower.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Constructed from durable materials to house and protect the power system in extreme conditions; highly customizable design based on space or terrestrial application.",
+    "url": "https://www.zenopower.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Heat from the radioisotope heat sources drives a piston back and forth inside a sealed Stirling engine. That motion powers a generator to produce electricity, significantly increasing power efficiency.",
+    "url": "https://www.zenopower.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Heat from the radioisotope creates a temperature difference across solid-state materials in the thermoelectric generator, producing electricity directly – no moving parts required.",
+    "url": "https://www.zenopower.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Stay tuned for updates on our progress as we build nuclear batteries to power the frontier.",
+    "url": "https://www.zenopower.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power makes progress on underwater power system – GeekWire",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "presented by GeekWork Recruiting",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "presented by Accenture",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Hiring AI Agents & the Rise of Revenue Orchestration Series",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "presented by Outreach",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "presented by Carnegie Mellon University",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Reprints & Permissions",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power makes progress on an underwater power system that will eventually go nuclear",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power’s prototype Stirling generator undergoes testing in Washington state’s waters. (Zeno Power Photo)",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "The startup said today that it successfully demonstrated an electrically heated Stirling generator in a controlled maritime setting in Washington state. The two-week demonstration produced electrical power outputs in excess of 20 watts, said Lindsey Boles, Zeno’s chief product officer.",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "For the recent demonstration, the prototype device relied on an electric heating element. Future devices will instead rely on heat generated by the radioactive decay of strontium-90, a radioisotope that can be",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": ", primarily for space missions ranging from the",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": ". But the batteries being developed by Zeno Power promise to be at least four times more efficient than traditional radioisotope thermoelectric generators, Boles said.",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": ". “This is the moment our team has been building toward: proof that this technology works outside the lab.”",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power’s prototype is lowered into the water for testing. (Zeno Power Photo)",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "“Protecting maritime infrastructure and powering distributed systems at sea requires energy; energy that lasts for years, not days or months,” Richardson said in a written statement. “As competition intensifies in contested domains, powered subsea systems will help keep us ahead. Zeno Power has steadily reduced risk, proven its technology, built a supply chain, and prepared to scale production.”",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "The maritime battery isn’t Zeno’s only product. The company is also working on a nuclear-powered heater system for spacecraft, with a demonstration on the lunar surface",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": ". Zeno’s broader vision is to provide long-lasting, reliable power on the moon and Mars, and in extreme environments on Earth.",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Since its founding in 2018, Zeno has secured $105 million in private capital and has brought in $60 million in contracts with the Pentagon and NASA. The company has more than 95 employees at locations in Seattle, California and Washington, D.C., with the largest contingent working at its",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "GeekWire Partner Content",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Firefly Aerospace Onboards Zeno Power on Blue Ghost Mission to Demonstrate Radioisotope Technologies to Survive the Lunar Night",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Power That Lets Us Stay: Industrializing nuclear battery production for the frontier",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zeno Power Industrializes Nuclear Battery Production at Historic Vallecitos Nuclear Center",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zeno Power today announced it is establishing a nuclear battery manufacturing facility at the Vallecitos Nuclear Center in Sunol, California. Zeno has partnered with NorthStar, a leader in nuclear decommissioning, to restore specialized hot cell infrastructure to produce nuclear batteries that will power critical defense, space, and commercial missions.",
+    "url": "https://www.zenopower.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Before Zeno, I spent six years in the commercial aerospace industry as a manufacturing engineer and project manager. My passion for leading development teams through complex, first-of-a-kind efforts led me to Zeno.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "“Westinghouse has a long history of building innovative nuclear technologies that provide safe, reliable and carbon-free power. Our relationship with Zeno Power aligns with our vision to expand the use of nuclear into new markets,” said Dan Sumner, President of Westinghouse Operating Plant Services. “Westinghouse looks forward to collaborating with Zeno Power on this exciting endeavor.”",
+    "url": "https://www.zenopower.com/announcements/zeno-selects-westinghouse-to-fabricate-nuclear-battery-heat-sources",
+    "pass": 1
+   },
+   {
+    "quote": "Firefly Aerospace Onboards Zeno Power on Blue Ghost Mission",
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "pass": 3
+   },
+   {
+    "quote": "Copenhagen Atomics focuses on the development and mass manufacturing of thorium molten salt reactors within the energy sector. These reactors are designed to convert nuclear waste into energy. The company provides a business model, offering customers metered heat transfer from the autonomous reactors. It was founded in 2014 and is based in Kastrup, Denmark.",
+    "url": "https://www.cbinsights.com/company/zeno-power-systems/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Today, I get to bring my nuclear background into an environment that values collaboration, bold ideas, and doing things the right way. It’s motivating to be part of a team where the culture is as strong as the mission.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The missions we support span decades and even centuries. I’m proud to be part of a team building power systems that not only fuel a future in space, but also provide clean energy here on Earth.",
+    "url": "https://www.zenopower.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Hiring AI Agents & the Rise of Revenue Orchestration Series",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Since its founding in 2018, Zeno has secured $105 million in private capital and has brought in $60 million in contracts with the Pentagon and NASA. The company has more than 95 employees at locations in Seattle, California and Washington, D.C., with the largest contingent working at its",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power — Funding, Revenue & Fractional Roles | Go Fractional",
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "pass": 3
+   },
+   {
+    "quote": "Funding & revenue at Zeno Power",
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated annual revenue",
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "pass": 3
+   },
+   {
+    "quote": "What the business focuses on, where it operates, and how employees rate it.",
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, revenue, headcount, and hiring figures are third-party estimates from public sources and are not confirmed by the company",
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/zeno-power-systems/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/zeno-power-systems/financials",
+    "pass": 3
+   },
+   {
+    "quote": "/ Carrie (1986)",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "/ Re-Arranged (1999)",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "/ Arriving Somewhere But Not Home (2005)",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Zeno Power - Nuclear Batteries Powering the Frontier — Powering a new era of space missions Today, lunar missions can survive for only weeks - they freeze to death during the two-week lunar night, when temperatures drop as low as -250°C. Zeno’s nuclear batteries change that, delivering steady heat and power to keep missions running for years, not days.",
+    "url": "https://www.zenopower.com/",
+    "pass": 3
+   },
+   {
+    "quote": "核電池搶進海底市場，Zeno Power 拚 2027 年實際部署 | TechNews 科技... — 1 day ago · 海底設備長期面臨電力供應及電池更換不易等挑戰，美國核電池開發商 Zeno Power 近日宣布，已在華盛頓州完成為期兩週的電加熱式史特林發電機（ESG）海底示範測試，發電功率超過 20 W，為該技術首次在海床上成功發電。公司下一階段將導入放射性同位素熱源，預計於 2027 年首次部署搭載核燃料的 ...",
+    "url": "https://technews.tw/2026/11/30/nuclear-batteries-subsea-market-zeno-power-2027-deployment/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power - Tech — Governments have used nuclear batteries for decades to power critical missions from the deep sea to interstellar space – now, Zeno is bringing this technology to the commercial market.",
+    "url": "https://www.zenopower.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Powerの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Hanaco Ventures、Alumni Venturesのポートフォリオに掲載される海外スタートアップZeno Powerの企業プロフィール。 Zeno Powerは、極限環境向け小型原子力電池（放射性同位体熱電気・スターリング発電システム：RPS）の開発・製造を手がける企業である。",
+    "url": "https://www.firstcvc.jp/global/zenopower.com",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power makes progress on underwater power system – GeekWire — Nov 19, 2026 · Next year, Zeno Power plans to install a radioisotope heat source in its generator and test the system in a water tank under controlled laboratory conditions.",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power - Nuclear Batteries Powering the Frontier — Zeno has partnered with NorthStar, a leader in nuclear decommissioning, to restore specialized hot cell infrastructure to produce nuclear batteries that will power critical defense, space, and commercial missions.",
+    "url": "https://www.zenopower.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power - About — At Zeno, we believe that energy should not limit where we can go or what we can achieve. That's why we build nuclear batteries that deliver sustainable power for years without sunlight, refueling, or maintenance.",
+    "url": "https://www.zenopower.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power makes progress on underwater power system – GeekWire — Nov 19, 2026 · Zeno is developing the power system with support from the Department of Defense as a follow-up to an initial $7.5 million contract awarded in 2023. The generator uses a Stirling engine to convert...",
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power - DCVC — Oct 2, 2023 · Zeno Power starts with a fuel source derived from nuclear waste and changes its geometry to reduce radiation, building RPSs that can provide power for commercial satellites, deep-sea mining robots, lunar rovers, arctic communities, and many other contexts.",
+    "url": "https://www.dcvc.com/companies/zeno-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power: Space Infrastructure Company Profile — Nov 14, 2026 · Developer of radioisotope power systems (nuclear batteries) for space and subsea use, including an americium-241 fueled radioisotope Stirling generator for NASA lunar surface missions.",
+    "url": "https://spacenexus.us/company-profiles/zeno-power",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power - Nuclear Batteries Powering the Frontier — Successfully demonstrated a scaled nuclear prototype at Pacific Northwest National Laboratory in 2023. Zeno is partnering with Westinghouse to build the nuclear hardware for its first 10+ nuclear batteries.",
+    "url": "https://www.zenopower.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power 2026 Company Profile: Valuation, Funding ...Zeno Power — Funding, Revenue & Fractional Roles | Go FractionalZeno - 2026 Company Profile, Team, Funding, Competitors ...Zeno Power Stock Price, Funding, Valuation, Revenue ...Zeno Power – Performance Metrics & Competitor Intelligence – 2026Zeno Power: Funding, Investors & Team (Nov 2026) | FundedIQZeno Power: Funding, Team & Investors | Sta",
+    "url": "https://pitchbook.com/profiles/company/398929-15",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power — Funding, Revenue & Fractional Roles | Go Fractional — Nov 18, 2026 · Funding, revenue, headcount, and hiring figures are third-party estimates from public sources and are not confirmed by the company. Last refreshed November 18, 2026.",
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power Stock Price, Funding, Valuation, Revenue ... — Aug 4, 2026 · See Zeno Power funding rounds, investors, investments, exits and more. Evaluate their financials based on Zeno Power's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/zeno-power-systems/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power – Performance Metrics & Competitor Intelligence – 2026 — Discover Zeno Power's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/zeno-power",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "メタルバラード230選 Heavy Metallic Power Ballads 230 Jun 22, 2024 · Zeno / Love Will Live (1986) Fates Warning / Guardian (1986) Metal Church / Watch the Children Pray (1986) Metallica / Welcome Home (Sanitarium) (1986) Candlemass / Under the Oak (1986) Europe / Carrie (1986) Helloween / A Tale That Wasn't Right (1987) Manilla Road / Mystification (1987) Crimson Glory / Lonley (1988) 220 Volt / Love Is Al",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "ispace Weekly Report (2025年4月第2週) ｜宇宙企業レポート Apr 14, 2025 · 放射性同位体電源に関するZeno Powerとの協業は、月面での越夜（約14日間）という技術的課題に対する明確なソリューションを提供するものであり、長期滞在型ミッションや月面基地建設に向けた重要な布石となる。",
+    "url": "https://note.com/space_report/n/ne88ee6ed9afb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "メタルバラード230選 Heavy Metallic Power Ballads 230｜ヴァジュラ𝔦𝔡",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "メタルバラード230選 Heavy Metallic Power Ballads 230",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "以前書いていたシリーズ。初回記事にも書きましたが、以下のコンセプトでメタルバラードを選びました。",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "メタル・バラードとは何か。「バラード」というのは「",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "音楽で、語り物的な歌。また、そのような内容・感情を器楽曲に移したもの、譚詩曲",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "」とオクスフォード辞典では定義されています。wikiでは「",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "ゆったりしたテンポ、静かな楽想、美しいメロディラインやハーモニー",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   },
+   {
+    "quote": "、そしてラヴソングを中心とした感傷的な歌詞を音楽的な主軸とし、楽式的には、",
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Zeno Power (@zeno_power) / X Zeno has been named to the 2026 NatSec100 by @SVDG_official. The seabed, the Arctic, and the lunar surface are critical contested domains in today's great power competition, and they all share the same problem: no reliable power source exists for them.",
+    "url": "https://x.com/zeno_power",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power Jun 18, 2026 · Zeno Power (@zeno_power). 646 likes 29 replies. Beginning today, we are industrializing nuclear battery production at the historic Vallecitos Nuclear Center. With this facility, we will deliver our first nuclear battery to customers in 2027 and scale production in 2028 - powering critical missions from the seabed to the lunar surface.",
+    "url": "https://x.com/zeno_power/status/2067625005354299902",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power on X: \"Our Co-Founder and CEO @tybernstein went to ... Oct 15, 2026 · He co-founded Zeno to help solve it. Now we’re building nuclear batteries for @NASA and the @DeptofWar, with our first Moon mission planned for 2028 and work underway to support @NASAMoonBase.",
+    "url": "https://x.com/zeno_power/status/2110751441014907302",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power Jun 11, 2026 · Zeno Power (@zeno_power). 110 likes 11 replies. Not every mission needs a megawatt. Nuclear batteries will power the next frontier – beginning in 2027.",
+    "url": "https://x.com/zeno_power/status/2065102004427604163",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Zeno Power - LinkedIn Zeno Power | 11,722 followers on LinkedIn. Nuclear batteries powering the frontier. | Harnessing radioisotope decay to generate years of reliable energy for frontiers from deep sea to deep...",
+    "url": "https://www.linkedin.com/company/zeno-power",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno - LinkedIn We provide power - to move, to live, to hustle. Take Charge. | Billions of people deal with rough roads, expensive fuel, and unreliable energy every day, making their journeys unnecessarily hard.",
+    "url": "https://www.linkedin.com/company/zenoearth",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Renewables - LinkedIn Get Solar Powered | Zeno Renewables is an award-winning solar provider and one of Canada’s most trusted clean-energy companies, serving residential and commercial clients across Alberta and...",
+    "url": "https://ca.linkedin.com/company/zenorenewables",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Power Jobs in United States (10,000+ Open Roles) | LinkedIn Today’s top 10,000+ Zeno Power jobs in United States. Leverage your professional network, and get hired. New Zeno Power jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/zeno-power-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Zeno Power - Facebook Zeno Power is on Facebook. Join Facebook to connect with Zeno Power and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/people/Zeno-Power/100076470702298/",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Zeno Power - Facebook Zeno power refers to two very different things: the Dragon Ball character Zeno, the Omni-King who can erase entire universes with a thought, and Zeno...",
+    "url": "https://www.facebook.com/fb-answers/what-is-zeno-power/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Renewables | Calgary AB - FacebookZeno Abilities and Powers Explained - FacebookZeno Power Level Explained - FacebookZeno Powers and Limitations - FacebookZeno Sama Abilities Explained - Facebook Zeno Energy offers electricity and natural gas plans for Alberta businesses, commercial properties and farms - giving you more choice in how you manage one of your ongoing operating costs. 50 people ",
+    "url": "https://www.facebook.com/ZenoRenewables/",
+    "pass": 3
+   },
+   {
+    "quote": "Zeno Abilities and Powers Explained - Facebook 50 people talking about this Zeno, the Omni-King in Dragon Ball Super, can erase entire universes with a single thought. He has no combat skills or physical strength — his only power is absolute erasure, making him the highest authority in the multiverse.",
+    "url": "https://www.facebook.com/fb-answers/zeno-abilities-and-powers/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zenopower.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/announcements/zeno-selects-westinghouse-to-fabricate-nuclear-battery-heat-sources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.zenopower.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://technews.tw/2026/11/30/nuclear-batteries-subsea-market-zeno-power-2027-deployment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/zenopower.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dcvc.com/companies/zeno-power/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenopower.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenogroup.com/work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/zeno-group/case-study/bausch-lomb-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/product-creation-studio/case-study/zeno-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://no.co/become-a-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/398929-15",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gofractional.com/companies/zeno-power-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/zeno/__diqnDRt-HgpMYbMroU0faKFR9k-nbLojKlILLxZmlZY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/zeno-power-systems/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yasuhide1978/n/n3249435b706a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/space_report/n/ne88ee6ed9afb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/zeno_power",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zeno_power/status/2067625005354299902",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zeno_power/status/2110751441014907302",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zeno_power/status/2065102004427604163",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/zeno-power",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/zenoearth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/zenorenewables",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/zeno-power-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Zeno-Power/100076470702298/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/what-is-zeno-power/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZenoRenewables/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/zeno-abilities-and-powers/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Zeno Power 日本 導入",
+   "results": [
+    "https://www.zenopower.com/",
+    "https://technews.tw/2026/11/30/nuclear-batteries-subsea-market-zeno-power-2027-deployment/",
+    "https://www.zenopower.com/tech",
+    "https://www.firstcvc.jp/global/zenopower.com",
+    "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "https://fabscene.com/new/news/zeno-power-nuclear-battery-vallecitos-manufacturing/",
+    "https://www.jaif.or.jp/journal/oversea/30038.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zeno Power 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Zeno Power Japan",
+   "results": [
+    "https://www.zenopower.com/",
+    "https://www.zenopower.com/about",
+    "https://www.geekwire.com/2026/zeno-power-underwater-power-system-nuclear/",
+    "https://www.dcvc.com/companies/zeno-power/",
+    "https://spacenexus.us/company-profiles/zeno-power",
+    "https://zeno.earth/about/index.html",
+    "https://zeno.earth/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zeno Power manufacturing customer case study",
+   "results": [
+    "https://www.zenopower.com/",
+    "https://www.zenogroup.com/work",
+    "https://www.casestudies.com/company/zeno-group/case-study/bausch-lomb-customer-case-study",
+    "https://www.casestudies.com/company/product-creation-studio/case-study/zeno-customer-case-study",
+    "https://www.featuredcustomers.com/vendor/zeno-group/case-studies",
+    "https://www.zenopower.com/tech",
+    "https://zeno360.com/case-study-category/case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zeno Power white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://no.co/become-a-reseller",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zeno Power founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/398929-15",
+    "https://www.gofractional.com/companies/zeno-power-2",
+    "https://tracxn.com/d/companies/zeno/__diqnDRt-HgpMYbMroU0faKFR9k-nbLojKlILLxZmlZY",
+    "https://www.cbinsights.com/company/zeno-power-systems/financials",
+    "https://compworth.com/company/zeno-power",
+    "https://fundediq.co/zeno-power-zenopower-com-funding/",
+    "https://startupintros.com/orgs/zeno-power"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Zeno Power",
+   "results": [
+    "https://note.com/suzuken0331/n/nc0fd12741605",
+    "https://note.com/yasuhide1978/n/n3249435b706a",
+    "https://note.com/makuring/n/n4720eae9b0ea",
+    "https://note.com/space_report/n/ne88ee6ed9afb",
+    "https://note.com/qzaq/n/n91f1cc7375bd?hl=en",
+    "https://note.com/novel_cobra4472/n/nc94604a68697?hl=en",
+    "https://note.com/ryfura/n/n2ba10914e622?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Zeno Power",
+   "results": [
+    "https://x.com/zeno_power",
+    "https://x.com/zeno_power/status/2067625005354299902",
+    "https://x.com/zeno_power/status/2110751441014907302",
+    "https://x.com/zeno_power/status/2065102004427604163",
+    "https://x.com/zeno_power/status/2123808917402661284",
+    "https://x.com/zeno_power/status/2055287090473050314",
+    "https://x.com/zeno_power/status/2103558076586418241"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Zeno Power",
+   "results": [
+    "https://www.linkedin.com/company/zeno-power",
+    "https://www.linkedin.com/company/zenoearth",
+    "https://ca.linkedin.com/company/zenorenewables",
+    "https://www.linkedin.com/jobs/zeno-power-jobs",
+    "https://www.linkedin.com/in/tyler-bernstein",
+    "https://www.linkedin.com/in/jonathangsegal",
+    "https://www.linkedin.com/jobs/view/chief-of-staff-at-zeno-power-4482028804"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Zeno Power",
+   "results": [
+    "https://www.facebook.com/people/Zeno-Power/100076470702298/",
+    "https://www.facebook.com/fb-answers/what-is-zeno-power/",
+    "https://www.facebook.com/ZenoRenewables/",
+    "https://www.facebook.com/fb-answers/zeno-abilities-and-powers/",
+    "https://www.facebook.com/fb-answers/zeno-power-level-explained/",
+    "https://www.facebook.com/fb-answers/zeno-powers-and-limitations/",
+    "https://www.facebook.com/fb-answers/zeno-sama-abilities-explained/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zeno Power note 社長",
+   "results": [
+    "https://www.zenopower.com/",
+    "https://www.zenopower.com/our-team",
+    "https://note.com/zeno_note",
+    "https://payloadspace.com/tyler-bernstein-zeno-power/",
+    "https://www.linkedin.com/company/zeno-power",
+    "https://www.linkedin.com/in/tyler-bernstein",
+    "https://siliconvalleyinvestclub.com/id/companies/zenopower/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zeno Power X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

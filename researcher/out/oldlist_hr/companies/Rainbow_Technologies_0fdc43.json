@@ -1,0 +1,416 @@
+{
+ "name": "Rainbow Technologies",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Software / CAD-CAM-PLM｜未接触",
+ "researched_at": "2026-12-01T09:00:35.625421+00:00",
+ "official_url": "https://www.rainbowtechnologies.co.in",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Rainbow Technologies 2026 Company Profile: Valuation ...Rainbow Technology Revenue, Growth & Competitor ProfileRainbow Technologies - $5 M Revenue, Employees & Growth ...Rainbow Technology Revenue, Growth & Competitor ProfileRAINBOW TECHNOLOGY CORPORATION - $21.2 M Revenue, Employees ...Over the Rainbow Technologies Revenue, Funding & Valuation — Information on acquisition, funding, investors, and",
+    "url": "https://pitchbook.com/profiles/company/49309-21",
+    "pass": 3
+   },
+   {
+    "quote": "Rainbow Technology Revenue, Growth & Competitor ProfileRainbow Technologies - $5 M Revenue, Employees & Growth ...Rainbow Technology Revenue, Growth & Competitor ProfileRAINBOW TECHNOLOGY CORPORATION - $21.2 M Revenue, Employees ...Over the Rainbow Technologies Revenue, Funding & Valuation — Nov 16, 2026 · A competitive analysis shows these companies are in the same general field as Rainbow Techno",
+    "url": "https://incfact.com/company/rainbowtechnology-pelham-al/",
+    "pass": 3
+   },
+   {
+    "quote": "Rainbow Technologies - $5 M Revenue, Employees & Growth ... — Rainbow Technologies has an estimated annual revenue of $5 M, 22 employees, headquartered in Seattle, WA. Explore revenue history, growth rate, employee trends, and competitor data on Kona Equity.",
+    "url": "https://www.konaequity.com/company/rainbow-technologies-4864196762/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Rainbow Technologies | LinkedIn The primary focus of Rainbow Technologies is on helping product design and manufacturing companies to innovate by using the best CAD/CAM solutions that are Easy to Learn and Use, Faster,...",
+    "url": "https://in.linkedin.com/company/rainbowtechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Rainbow Technologies - LinkedIn Rainbow Technologies | 39 followers on LinkedIn. Rainbow Technology, Printed Circuit Board Manufacturer specialising innovative solutions in Printed Circuit Board manufacturer, Design and...",
+    "url": "https://www.linkedin.com/company/rainbow-technologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Rainbow Technology | Pelham AL - FacebookRainbow Technologies - FacebookRainbow-Tech Systems | Lipa City - FacebookRainbow Technologies | Bikramganj - FacebookRainbow Optimum Technologies | Lanham MD - FacebookRainbow Technologies | Ludhiana - FacebookRainbow Technologies | Erode - Facebook Oct 22, 2021 · Rainbow Technology, Pelham. 539 followers · 1 talking about this · 60 were here. Specialists ",
+    "url": "https://www.facebook.com/rainbowtechcorp/",
+    "pass": 3
+   },
+   {
+    "quote": "Rainbow Technologies - Facebook Mar 29, 2022 · Rainbow Technologies. 306 likes. We are Value added Chanel Partner to Siemens for Design Software's Like SolidEdge and NX/ Unigraphic",
+    "url": "https://www.facebook.com/profile.php/?id=100063713934217",
+    "pass": 3
+   },
+   {
+    "quote": "Rainbow Technologies | Bikramganj - Facebook Jun 24, 2022 · Rainbow Technologies, Bikramganj. 575 likes · 48 were here. We provide computer repairing, network insfrastructure solution, CCTV, biometric service at...",
+    "url": "https://www.facebook.com/rainbowtechnologies/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.rainbowtechnologies.co.in",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://rainbow-dynamics.ai/ja/media/rainbow-dynamics%E3%80%81%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E3%81%AE%E6%9C%AC%E6%A0%BC%E5%B1%95%E9%96%8B%E3%82%92%E9%96%8B%E5%A7%8B-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rainbow-dynamics.ai/ja/rainbow-dynamics%E3%80%81%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA%E3%82%92%E8%A8%AD%E7%AB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lnews.jp/2026/07/s0707704.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asfares.com/archives/4683",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rainbowtechstore.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ga-tech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rainbowjp.net/?transactionid=9b586ec958527ed7fb43867edba4adaffd3a83ef",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.rainbow_technology_japan_limited_liability_company.c349d2281255c7af69b8afc00a9e34f4.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rainbowtech.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.x-rainbow.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rainbowinc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rainbow-robotics.com/en/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rainbow-robotics.com/en/case-study/?mod=document&uid=90",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fantich-media/case-study/rainbow-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rainbowsecure.com/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/rainbow-technology",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/49309-21",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/rainbowtechnology-pelham-al/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/rainbow-technologies-4864196762/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://in.linkedin.com/company/rainbowtechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rainbow-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rainbowtechcorp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100063713934217",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rainbowtechnologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Rainbow Technologies 日本 導入",
+   "results": [
+    "https://rainbow-dynamics.ai/ja/media/rainbow-dynamics、日本市場への本格展開を開始-2/",
+    "https://rainbow-dynamics.ai/ja/rainbow-dynamics、日本法人を設立/",
+    "https://www.lnews.jp/2026/07/s0707704.html",
+    "https://asfares.com/archives/4683",
+    "https://rainbowinc.co.jp/",
+    "http://rainbowtech.co.jp/",
+    "http://rainbowtech.co.jp/service.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rainbow Technologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://rainbowtechstore.com/",
+    "https://www.ga-tech.co.jp/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.rainbowjp.net/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.aon.com/japan/company-overview",
+    "https://job.mynavi.jp/28/pc/search/corp77451/outline.html",
+    "https://www.jtc-i.co.jp/company/partner.html",
+    "https://distymap.com/distributors",
+    "https://metoree.com/companies/3396/distributors/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Rainbow Technologies Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.rainbow_technology_japan_limited_liability_company.c349d2281255c7af69b8afc00a9e34f4.html",
+    "https://rainbowtech.net/",
+    "https://www.x-rainbow.com/company/",
+    "https://rainbowinc.co.jp/",
+    "https://www.x-rainbow.com/",
+    "http://rainbowtech.co.jp/",
+    "http://rainbowtech.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rainbow Technologies manufacturing customer case study",
+   "results": [
+    "https://rainbow-robotics.com/en/case-study/",
+    "https://rainbow-robotics.com/en/case-study/?mod=document&uid=90",
+    "https://www.casestudies.com/company/fantich-media/case-study/rainbow-customer-case-study",
+    "https://www.rainbowsecure.com/case-studies.html",
+    "https://rainbowconcepts.com/case-studies/",
+    "https://rainbowtech.net/",
+    "https://rainbow-dynamics.ai/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rainbow Technologies white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rainbow Technologies founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/rainbow-technology",
+    "https://pitchbook.com/profiles/company/49309-21",
+    "https://incfact.com/company/rainbowtechnology-pelham-al/",
+    "https://www.konaequity.com/company/rainbow-technologies-4864196762/",
+    "https://incfact.com/company/rainbowtechnology-birmingham-al/",
+    "https://www.konaequity.com/company/rainbow-technology-corporation-4395666419/",
+    "https://prospeo.io/c/over-the-rainbow-technologies-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Rainbow Technologies",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/rainbow_ribbon/n/n0d9a3a8bfb9c?hl=en",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Rainbow Technologies",
+   "results": [
+    "https://x.com/rainbowtechcorp",
+    "https://x.com/rainbowtechuk",
+    "https://x.com/RainbowCompTech",
+    "https://x.com/rainbowtechpl",
+    "https://x.com/ALUERainbow",
+    "https://x.com/RainbowCareTech",
+    "https://x.com/harrysrainbow"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Rainbow Technologies",
+   "results": [
+    "https://in.linkedin.com/company/rainbowtechnologies",
+    "https://www.linkedin.com/company/rainbow-technologies",
+    "https://www.linkedin.com/company/rainbowtechnology",
+    "https://uk.linkedin.com/company/rainbow-technology-systems",
+    "https://in.linkedin.com/company/rainbow-technology-pune",
+    "https://zw.linkedin.com/company/rainbow-technology-corporation",
+    "https://sg.linkedin.com/jobs/view/head-technology-at-rainbow-centre-4492260854"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Rainbow Technologies",
+   "results": [
+    "https://www.facebook.com/rainbowtechcorp/",
+    "https://www.facebook.com/profile.php/?id=100063713934217",
+    "https://www.facebook.com/rainbowtechsystems/",
+    "https://www.facebook.com/rainbowtechnologies/",
+    "https://www.facebook.com/roptimum/",
+    "https://www.facebook.com/RAINBOWLUDHIANA/",
+    "https://www.facebook.com/rainbowtecherd/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rainbow Technologies note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.wikipedia.org/?title=Rainbow_Technologies&redirect=no",
+    "https://www.cbinsights.com/company/rainbow-technologies/people",
+    "https://rainbowtech.net/",
+    "https://www.x-rainbow.com/company/",
+    "https://note.com/rainbowpower",
+    "https://rainbowinc.co.jp/about/officer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rainbow Technologies X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

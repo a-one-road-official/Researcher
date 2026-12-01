@@ -1,0 +1,874 @@
+{
+ "name": "Brainkey",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:32:45.531747+00:00",
+ "official_url": "https://www.brainkey.ai/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Seed",
+    "value": "Mar 19, 2019 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "label": "Pre Seed",
+    "value": "Aug 1, 2018 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "3D Print Your Brain",
+    "url": "https://www.brainkey.ai/collaborators",
+    "pass": 1
+   },
+   {
+    "quote": "Disclaimer: Any information provided online at BrainKey.ai or elsewhere by Brain Key is for educational and informational use only. The information is not intended to be used for any diagnostic purpose and is never a substitute for professional medical advice.",
+    "url": "https://www.brainkey.ai/collaborators",
+    "pass": 1
+   },
+   {
+    "quote": "At BrainKey, we’re harnessing the power of AI and advanced clinical technologies to provide personalized brain health insights through brain MRI and biomedical analysis. Our mission is clear: to equip physicians with the tools they need to prevent cognitive decline and create a world where dementia no longer threatens 1 in 3 of us.",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Then, our work became intensely personal. A health event in Owen's family underscored the immense challenges that patients and physicians face when trying to understand complex neurological data from imaging. This experience provided a powerful, real-world perspective on the critical need for better tools—tools that could make anatomical information clearer, more quantitative, and more accessible.",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "This personal experience crystallized our mission: To build technology that provides clarity. We are dedicated to making brain anatomy measurable, visible, and easier to interpret, empowering physicians with advanced analytical tools to support their work.",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Client Services and Product Operations",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Population-Referenced Multiregional Brain-Volume Profiles Associated with Performance and Concussion History in Athletes: An Exploratory Study.",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Elite athletes may exhibit structural brain profiles shaped by long-term training, selection into elite sport, exposure to repetitive head impacts, or combinations of these factors. Interpreting brain structure in this population is...",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "One reason for the limited progress in identifying clinically useful neurobiological markers of psychiatric illness may be a reliance on traditional case-control comparisons of group means...",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Akshay Chaudhari, PhD",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. James Cole, PhD",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Olivier Rascol, MD, PhD",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "As featured on the BBC. Reporter Lara Lewington with her 3D print.",
+    "url": "https://www.brainkey.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "BrainKey is a secure cloud platform. Data is encrypted in transit and at rest, and access is role-based and restricted to authorized providers.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "pass": 3
+   },
+   {
+    "quote": "Most organizations begin with a scoped pilot. Contact us at support@brainkey.ai and we will confirm volumes, protocol and integration, then issue a private offer so you can purchase through your Azure invoice, with the spend counting toward your Microsoft Azure Consumption Commitment.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "pass": 3
+   },
+   {
+    "quote": "https://privacy.kisa.or.kr/main.do",
+    "url": "https://brainkey.kr/privacy",
+    "pass": 3
+   },
+   {
+    "quote": "Stanford-trained entrepreneur and neuroscientist.",
+    "url": "https://www.ycombinator.com/companies/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "How to protect your brain from ageing",
+    "url": "https://www.ycombinator.com/companies/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey is a digital healthcare company that develops an AI-powered platform to analyze MRI scans, providing quantitative metrics and 3D visualizations to help clinicians and patients track brain health.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Seed, Pre Seed, Convertible Debt",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Seed, Pre Seed",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Pre Seed, Seed",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about BrainKey's valuation, stock price, and market status.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Is BrainKey a public or private company?",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey is a private company.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "What is the current stock price of BrainKey?",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey is a private company, so its shares have no public market price. Caplight tracks BrainKey's secondary market activity and provides MarketPrice™ estimates of its share price to Caplight users.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Join leading institutional investors using Caplight to access private market data, discover pricing, and execute secondary block trades.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Most organizations begin with a scoped pilot. Contact us at support@brainkey.ai and we will confirm volumes, protocol and integration, then issue a private offer so you can purchase through your Azure invoice, with the spend counting toward your Microsoft Azure Consumption Commitment.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail: cid@spo.go.kr",
+    "url": "https://brainkey.kr/privacy",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BrainKey – AI Brain MRI Analysis - Microsoft Marketplace — BrainKey – AI Brain MRI Analysis - Microsoft Marketplace Microsoft Marketplace https://marketplace.microsoft.com > ja-jp > product > brai...",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey : Turn Brain Scans into Actionable Insights — BrainKey : Turn Brain Scans into Actionable Insights BrainKey.ai https://www.brainkey.ai",
+    "url": "https://www.brainkey.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "개인정보처리방침 - 브레인키(BrainKEY) — 개인정보처리방침 - 브레인키(BrainKEY) 브레인키 https://brainkey.kr > privacy",
+    "url": "https://brainkey.kr/privacy",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey - LinkedIn — BrainKey - LinkedIn LinkedIn https://www.linkedin.com > brainkeyai",
+    "url": "https://www.linkedin.com/company/brainkeyai",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey : Brain Longevity - Y Combinator — BrainKey : Brain Longevity - Y Combinator Y Combinator https://www.ycombinator.com > brain...",
+    "url": "https://www.ycombinator.com/companies/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "Startup BrainKey offers brain MRI direct to consumers — Startup BrainKey offers brain MRI direct to consumers AuntMinnie https://www.auntminnie.com > article",
+    "url": "https://www.auntminnie.com/clinical-news/mri/article/15626966/startup-brainkey-offers-brain-mri-direct-to-consumers",
+    "pass": 3
+   },
+   {
+    "quote": "Terms of Service - BrainKey — Terms of Service - BrainKey BrainKey.ai https://www.brainkey.ai > terms-of-se...",
+    "url": "https://www.brainkey.ai/terms-of-service",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey Revenue 2024: $5M Est. - GetLatka — BrainKey Revenue 2024: $5M Est. - GetLatka GetLatka https://getlatka.com > brainkey",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Brainkey 2026 Company Profile: Valuation, Funding & Investors — Brainkey 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/264999-97",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey : Revenue , Competitors, Alternatives - Growjo — BrainKey : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > BrainKey",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey Valuation & Funding History - Caplight — BrainKey Valuation & Funding History - Caplight Caplight https://www.caplight.com > brainkey",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey and Microsoft Azure: Advancing brain health ... — BrainKey and Microsoft Azure: Advancing brain health ... Microsoft https://www.microsoft.com > blog > f...",
+    "url": "https://www.microsoft.com/en-us/startups/blog/from-personal-crisis-to-global-impact-how-brainkey-reimagines-brain-health-with-ai-and-microsoft-azure/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "BrainKey Revenue 2024: $5M Est.",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey has not published its revenue. GetLatka estimates it at about $5M a year (June 2024).",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey CEO, founders & employees",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Owen Phillips, PhD founded BrainKey in 2018 and runs it as CEO. BrainKey had 11 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is BrainKey's revenue?",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates BrainKey's revenue at about",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does BrainKey have?",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/BrainKey",
+    "pass": 3
+   },
+   {
+    "quote": "Will BrainKey IPO soon?",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for BrainKey.",
+    "url": "https://www.caplight.com/company/brainkey",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BrainKey - LinkedIn BrainKey - LinkedIn LinkedIn https://www.linkedin.com > brainkeyai",
+    "url": "https://www.linkedin.com/company/brainkeyai",
+    "pass": 3
+   },
+   {
+    "quote": "Owen Phillips, Ph.D. - CEO of BrainKey - LinkedIn Owen Phillips, Ph.D. - CEO of BrainKey - LinkedIn LinkedIn https://www.linkedin.com > owenrob...",
+    "url": "https://www.linkedin.com/in/owenrobertphillips",
+    "pass": 3
+   },
+   {
+    "quote": "Kevin Aquino, Ph.D. - CSO at BrainKey - LinkedIn Kevin Aquino, Ph.D. - CSO at BrainKey - LinkedIn LinkedIn Australia https://au.linkedin.com > kevin-m-aq...",
+    "url": "https://au.linkedin.com/in/kevin-m-aquino",
+    "pass": 3
+   },
+   {
+    "quote": "Nathan Strong, PhD - BrainKey - LinkedIn Nathan Strong, PhD - BrainKey - LinkedIn LinkedIn https://www.linkedin.com > nathan-st...",
+    "url": "https://www.linkedin.com/in/nathan-strong-phd-12781732",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BrainKey (@BrainKeyAI) - Facebook BrainKey (@BrainKeyAI) - Facebook Facebook https://www.facebook.com > ... > Other > Brand > Software",
+    "url": "https://www.facebook.com/BrainKeyAI/",
+    "pass": 3
+   },
+   {
+    "quote": "BrainKey (@BrainKeyrajasthan) - Facebook BrainKey (@BrainKeyrajasthan) - Facebook Facebook https://www.facebook.com > ... > Businesses > Education",
+    "url": "https://www.facebook.com/BrainKeyrajasthan/",
+    "pass": 3
+   },
+   {
+    "quote": "Brain Key - Know Your Self | Mehsana - Facebook Brain Key - Know Your Self | Mehsana - Facebook Facebook https://www.facebook.com > ... > Businesses > Education",
+    "url": "https://www.facebook.com/brainkeyKYS/",
+    "pass": 3
+   },
+   {
+    "quote": "Brainkey - Học tiếng Anh tại nhà cho cả gia đình - Facebook Brainkey - Học tiếng Anh tại nhà cho cả gia đình - Facebook Facebook https://www.facebook.com > ... > Education website",
+    "url": "https://www.facebook.com/brainkeyvn/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.brainkey.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brainkey.ai/collaborators",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brainkey.ai/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.brainkey.ai/assets/images/partners/stanford-medicine.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.brainkey.ai/assets/images/partners/penn-state.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.brainkey.ai/assets/images/partners/cyber-valley.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.brainkey.ai/assets/images/partners/alzheimers-association.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brain.fandom.com/ja/wiki/%E8%A8%98%E5%8F%B7%E3%83%BB%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AE%E5%85%A5%E5%8A%9B%E6%96%B9%E6%B3%95",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://brainminds.jp/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brainkey.kr/privacy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hoken.brain-marks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brains.co.jp/contents.php?path=content/support/agency.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nri.com/jp/knowledge/publication/chitekishisan_202212/08.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/brainkeyai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/brainkey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963zpN_HGGq6I2hfv5aKsFDHnDJIVlxkJwpPBe8Ab9MYqfUK2prT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fourjaw.com/tell-your-manufacturing-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beyondkey.com/casestudy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brainbit.com/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/brainkey.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/264999-97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/BrainKey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/brainkey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/brainkeyai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/owenrobertphillips",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/kevin-m-aquino",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/nathan-strong-phd-12781732",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BrainKeyAI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BrainKeyrajasthan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/brainkeyKYS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/brainkeyvn/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/brainkeyai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BrainKeyAI/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Brainkey 日本 導入",
+   "results": [
+    "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "https://www.brainkey.ai/",
+    "https://brain.fandom.com/ja/wiki/%E8%A8%98%E5%8F%B7%E3%83%BB%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AE%E5%85%A5%E5%8A%9B%E6%96%B9%E6%B3%95",
+    "https://brainminds.jp/en",
+    "https://www.jri.co.jp/file/advanced/advanced-technology/pdf/14522.pdf",
+    "https://www.teldevice.co.jp/dx/column/brain-machine-interface/",
+    "https://www.brain-net.co.jp/en.html",
+    "https://brainjapan.ai/",
+    "https://www.youtube.com/watch?v=8slHXiHIso0",
+    "https://renaissance-hotels.marriott.com/?aff=MARUS&affname=1011l4162&co=US&nt=PH"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Brainkey 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://brainkey.kr/privacy",
+    "https://hoken.brain-marks.com/",
+    "https://www.brains.co.jp/content/support/agency.html",
+    "https://www.nri.com/jp/knowledge/publication/chitekishisan_202212/08.html",
+    "https://msbrain.net/",
+    "https://brains-factory.co.jp/",
+    "https://www.brain-net.co.jp/en.html",
+    "https://www.brainvision.co.jp/company/distributors/",
+    "https://www.brainpad.co.jp/news/2012/11/27/1443",
+    "https://myturbotax.intuit.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "Brainkey Japan",
+   "results": [
+    "https://www.brainkey.ai/",
+    "https://www.linkedin.com/company/brainkeyai",
+    "https://www.ycombinator.com/companies/brainkey",
+    "https://marketplace.microsoft.com/ja-jp/product/brainkey.brainkey-brain-mri",
+    "https://www.auntminnie.com/clinical-news/mri/article/15626966/startup-brainkey-offers-brain-mri-direct-to-consumers",
+    "https://www.brainkey.ai/terms-of-service",
+    "https://www.brainkeyeducation.com/our-students",
+    "https://healthcarediscovery.ai/companies/brainkey/",
+    "https://www.facebook.com/BrainKeyAI/",
+    "https://www.xvideos.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "Brainkey manufacturing customer case study",
+   "results": [
+    "https://c3.ai/customers",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963zpN_HGGq6I2hfv5aKsFDHnDJIVlxkJwpPBe8Ab9MYqfUK2prT",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.beyondkey.com/casestudy",
+    "https://www.blueprism.com/resources/case-studies/",
+    "https://go.perceptyx.com/customer-stories",
+    "https://freshbi.com/case-studies/",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://www.stratasys.com/en/resources/case-studies/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Brainkey white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://brainbit.com/white-label/",
+    "https://webinone.com/reseller-program",
+    "https://www.brainkey.ai/terms-of-service",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://genie9.com/partners",
+    "https://sales-mind.ai/en/white-label/saas",
+    "https://www.hotels.com/de1496517/hotels-dearborn-heights-michigan/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Brainkey founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/brainkey.ai",
+    "https://pitchbook.com/profiles/company/264999-97",
+    "https://growjo.com/company/BrainKey",
+    "https://www.caplight.com/company/brainkey",
+    "https://www.microsoft.com/en-us/startups/blog/from-personal-crisis-to-global-impact-how-brainkey-reimagines-brain-health-with-ai-and-microsoft-azure/",
+    "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26",
+    "https://jessli.medium.com/on-building-the-23andme-for-brains-with-brainkey-founder-owen-phillips-eb624728a5ec",
+    "https://www.ycombinator.com/companies/brainkey",
+    "https://www.auntminnie.com/clinical-news/mri/article/15626966/startup-brainkey-offers-brain-mri-direct-to-consumers",
+    "https://en.wikipedia.org/wiki/Facebook"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 26
+  },
+  {
+   "query": "site:note.com Brainkey",
+   "results": [
+    "https://note.com/macromill/n/nce1a1acdc57d",
+    "https://note.com/toshi_nagata/n/n0c6ba594d057",
+    "https://note.com/book_reviewer_t/n/n55da87ab631e",
+    "https://www.detroitaxle.com/about",
+    "https://www.detroitaxle.com/",
+    "https://www.detroitaxle.com/help-center/warranties",
+    "https://www.detroitaxle.com/parts/rack-and-pinion",
+    "https://www.detroitaxle.com/parts",
+    "https://www.detroitaxle.com/parts/brake_rotors-drums",
+    "https://www.detroitaxle.com/parts/strut-assemblies"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com Brainkey",
+   "results": [
+    "https://x.com/DrGlorioso",
+    "https://x.com/Kevin_M_Aquino",
+    "https://x.com/drmarkhyman/status/2111396833251455225",
+    "https://x.com/acharya_munjal",
+    "https://x.com/MichaelOkun/status/1942571848274776493",
+    "https://x.com/thecitylion/status/2119061257596662115",
+    "https://x.com/MichaelOkun/status/2017594989526565122",
+    "https://x.com/hocyzon/status/2117229945340789011?lang=en",
+    "https://x.com/drmarkhyman",
+    "https://www.orangemailer.co/base/compare.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "site:linkedin.com Brainkey",
+   "results": [
+    "https://www.linkedin.com/company/brainkeyai",
+    "https://www.linkedin.com/in/owenrobertphillips",
+    "https://au.linkedin.com/in/kevin-m-aquino",
+    "https://www.linkedin.com/in/nathan-strong-phd-12781732",
+    "https://au.linkedin.com/in/bianca-aquino-00038a32",
+    "https://www.linkedin.com/in/cabeen",
+    "https://www.linkedin.com/in/benjamin-kummer-md-faan-1465405",
+    "https://ua.linkedin.com/in/uliana-khmel",
+    "https://uk.linkedin.com/in/braincameron",
+    "https://mashable.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com Brainkey",
+   "results": [
+    "https://www.facebook.com/BrainKeyAI/",
+    "https://www.facebook.com/BrainKeyrajasthan/",
+    "https://www.facebook.com/brainkeyKYS/",
+    "https://www.facebook.com/brainkeyvn/",
+    "https://www.facebook.com/brainkeyKYS/photos/brainkey-launches-its-operations-at-kashmirwith-branth-a-new-hopesrinagar-may-16/582929871740731/",
+    "https://www.facebook.com/brainkeyvn/videos/h%E1%BB%8Dc-ti%E1%BA%BFng-anh-c%E1%BA%ADp-nh%E1%BA%ADt-tr%E1%BB%8Dn-%C4%91%E1%BB%9Di-mi%E1%BB%85n-ph%C3%AD-v%C3%A0-t%E1%BA%B7ng-m%C3%A1y-t%C3%ADnh-b%E1%BA%A3ng-shorts-brainkey/1013731464373743/",
+    "https://www.facebook.com/brainkeyvn/posts/brainkey-gi%C3%BAp-m%C3%ACnh-t%E1%BB%B1-tin-luy%E1%BB%87n-n%C3%B3i-ti%E1%BA%BFng-anh-m%E1%BB%97i-ng%C3%A0y-chia-s%E1%BA%BB-tr%E1%BA%A3i-nghi%E1%BB%87m-h%E1%BB%8Dc-t/122205481202352108/",
+    "https://www.facebook.com/brainkeyvn/posts/%C4%91%E1%BB%93ng-nghi%E1%BB%87p-ai-c%C5%A9ng-b%E1%BA%AFn-ti%E1%BA%BFng-anh-nh%C6%B0-gi%C3%B3-c%C3%B2n-m%C3%ACnh-th%C3%AC-sao-%C3%A1p-l%E1%BB%B1c-c%C3%B4ng-vi%E1%BB%87c-khi%E1%BA%BF/122228199638352108/",
+    "https://www.facebook.com/groups/331139122093415/posts/1566166441924004/",
+    "https://glowcalculator.com/moon-position-calculator/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "Brainkey note 社長",
+   "results": [
+    "https://www.linkedin.com/company/brainkeyai",
+    "https://www.ycombinator.com/companies/brainkey",
+    "https://www.brainkey.ai/about",
+    "https://note.com/taraco_mom/n/n87d413bbe9e6",
+    "https://note.com/hrbrain/n/n0e53cce42fff",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/globalbrain",
+    "https://www.youtube.com/watch?v=QuMrCOUBFQw",
+    "https://x.com/yuki_99_s/status/1975884587890036804",
+    "https://www.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Brainkey X 投稿",
+   "results": [
+    "https://www.brainkey.ai/terms-of-service",
+    "https://www.ycombinator.com/companies/brainkey",
+    "https://www.facebook.com/BrainKeyAI/",
+    "https://x.com/Brain1878",
+    "https://www.brain-x.science/contact",
+    "https://www.brainkey.ai/auth/sign-in",
+    "https://marketplace.microsoft.com/es-sv/product/brainkey.brainkey-brain-mri?tab=DetailsAndSupport",
+    "https://longevity.technology/wp-content/uploads/2022/11/220914-BrainKey-Report_compressed.pdf",
+    "https://forums.elderscrollsonline.com/en/discussion/464712/where-are-the-potatoes",
+    "https://forums.elderscrollsonline.com/en/discussion/654454/fastest-way-to-farm-archival-fortunes"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部31頁・検索12回）"
+ }
+}

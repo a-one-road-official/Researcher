@@ -1,0 +1,1123 @@
+{
+ "name": "Accessowl",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:35:05.816970+00:00",
+ "official_url": "https://www.accessowl.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Automate SaaS access admin work across the employee lifecycle. Onboard new hires, cut off leavers, and breeze through access reviews in minutes. Works in harmony with your IdP.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding & Offboarding",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Review access, fix what’s wrong, and prove it to your auditor for SOC 2 or ISO 27001.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Access Requests & Approvals",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding is a spreadsheet and a wild goose chase for who can grant access. New hires wait days. And when someone leaves you’re left hoping you revoked every app.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic onboarding and offboarding triggers from your HR system",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Quarterly access reviews usually mean exporting user lists, stitching them into spreadsheets, and managers stamping ‘approvals’ without really knowing the context.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Managers approve or revoke in Slack, with provided context to decide",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Approve, deny, or adjust provisioning in one click",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every request and approval logged for compliance",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shadow IT is inevitable. Employees sign up for apps on their own — AI assistants, free tools, one time products — and many exist outside of your IdP.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Before companies hire dedicated IT admins, other personnel are “asked” to take on IAM tasks like offboarding and compliance documentation.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Manually logging access created anxiety over potential security risks, like forgetting to offboard leaving employees promptly.”",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Access reviews used to take 2–3 hours per app, spreadsheet to spreadsheet. Now I pull the live report and finalize the audit in 10–15 minutes.”",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate access management for the fraction of the cost compared to enterprise IdP.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl lives where your team already works. Employees self request access and approvers grant it all with Slack buttons.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl doesn’t require upgrades to enterprise plans for SCIM/SAML support. For 100 users on Slack and Notion alone, this adds $13.5k/yr in hidden costs (",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The preferred choice for lean fast growth teams",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Faster onboarding and zero seconds to offboard",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Tracking on/offboarding with a spreadsheet sucks. AccessOwl made that problem go away and more. All of this without paying the Single Sign On tax.”",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Reviews of Access can be compiled in minutes, rather than days. Easy interface for end users. Onboarding Templates are very useful.”",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“It turned out to be pretty magical. I would recommend AccessOwl to any company that is growing aggressively”",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Book a demo to see a tour of our platform. If it suits your needs, get a free trial with guided onboarding.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Access Requests & Approvals",
+    "url": "https://www.accessowl.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Account Provisioning Module",
+    "url": "https://www.accessowl.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Provisioning to 400+ Applications",
+    "url": "https://www.accessowl.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritized 24/7 Support",
+    "url": "https://www.accessowl.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Do I need SCIM or SAML for AccessOwl to offer automated provisioning?",
+    "url": "https://www.accessowl.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding and Offboarding",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Request and approve access in Slack",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Automated provisioning with no SCIM required",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Maxio achieves 12x faster onboarding and zero seconds to offboard",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Just Appraised cut time-to-access from a week to day one",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Motion cuts onboarding from 2 hours to under 30 minutes",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"It turned out to be pretty magical.”",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "SOC 2 or ISO 27001 access reviews are coming up. The spreadsheets won’t hold up, and pulling evidence from every app takes weeks.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Hiring Is Speeding Up",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "New hires start every week. Onboarding slows down when different app owners set up accounts by hand.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Spreadsheets drift, and SCIM requires expensive upgrades",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Spreadsheets go out of date the day you make them. Requests get lost among other work, and there’s no audit trail. Even with a ticketing system, tasks are still left for you to do manually or rely on other managers.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Most apps put SCIM on the enterprise plan, if they offer it at all. Upgrade enough apps and the SSO tax can cost more than Okta itself.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Provision & deprovision SaaS apps without SCIM",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl creates the account and sets the role in each app with integration accounts. No SCIM, no SAML and no enterprise upgrade.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "See how provisioning works →",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Automate accounts on the plans you already have. No enterprise upgrade for each app.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Let HR start onboarding from the HRIS",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "HR adds a new hire in the HR system. AccessOwl runs the onboarding on their start date. Access Templates match apps to department, role and location, so you’re not onboarding from scratch.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "See how onboarding works →",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Managers can add apps for their new hire before day one.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Remove leavers from every app, with proof",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Deprovision leavers in one step",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Leavers often have accounts in apps IT never approved. Shadow IT discovery puts every app they signed in to on their profile.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Every app a leaver signed in to is on their profile, including the ones they set up themselves.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Proof for your auditor",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Every access removed at offboarding is recorded, so you can prove leavers lost access.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Small IT teams can automate access in every app without enterprise upgrades",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "People request apps in Slack instead of posting in the IT channel. Owners approve, and access is granted. A web dashboard works too.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "BambooHR, HiBob, Personio, Rippling and more. Start and end dates drive onboarding and offboarding, over a read-only connection.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding and offboarding",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "It automates software access from first day to last. New hires get their accounts, leavers lose access in every app, and every change is logged for audits. It’s built for first IT hires, solo IT admins and small IT teams.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by modern IT & Security teams",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl is trusted by 120+ lean teams to run their access, from a first SOC 2 audit to scaling past 600 people.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study document pulls from a conversation between Philip Eller, CEO at AccessOwl, and Shane Fritts from Maxio.",
+    "url": "https://www.accessowl.com/customers/maxio",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "To ask for access employees usually guess who to DM and hope they reply. IT teams get flooded with “tickets” and team members get blocked from doing work.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees request access in a Slack app or web dashboard",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See every tool your employees signed up for",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shadow IT is inevitable. Employees sign up for apps on their own — AI assistants, free tools, one time products — and many exist outside of your IdP.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Manually logging access created anxiety over potential security risks, like forgetting to offboard leaving employees promptly.”",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Involuntary IT Admin for 77 SaaS apps across 54 employees.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Early IT Admin (2 person IT team) for 88 SaaS apps across 240 employees.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl lives where your team already works. Employees self request access and approvers grant it all with Slack buttons.",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees managed through AccessOwl during scale phase",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sary uses AccessOwl to quickly grow to over 600 employees",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "FinCompare on- and offboards employees with a single click",
+    "url": "https://www.accessowl.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Ex-Employees Still Have Access",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl fits companies with 30 to 1,000 employees. IT teams usually bring it in when an audit or a hiring push is coming up.",
+    "url": "https://www.accessowl.com/solutions/it",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl fits companies with 30 to 1,000 employees. When the People team runs it, the company usually has 50 to 170 people and little or no IT help.",
+    "url": "https://www.accessowl.com/solutions/hr",
+    "pass": 1
+   },
+   {
+    "quote": "Ex-Employees Still Have Access",
+    "url": "https://www.accessowl.com/solutions/operations",
+    "pass": 1
+   },
+   {
+    "quote": "After 30 employees, it rarely stays up to date. Things get missed, you waste time double-checking who has what, and there’s no record for the auditor.",
+    "url": "https://www.accessowl.com/solutions/operations",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl fits companies with 30 to 1,000 employees. When the operations team runs it, the company usually has 30 to 100 people.",
+    "url": "https://www.accessowl.com/solutions/operations",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl also revolutionized the onboarding and offboarding processes. Previously, new employees took up to a week to gain access to necessary tools. Now, access is granted on the first day, significantly improving productivity. \"It's much more professional. We look like a real company that has their act together,\" Harald notes.",
+    "url": "https://www.accessowl.com/customers/justappraised",
+    "pass": 1
+   },
+   {
+    "quote": "Employees managed through AccessOwl during scale phase",
+    "url": "https://www.accessowl.com/customers/justappraised",
+    "pass": 1
+   },
+   {
+    "quote": "Sary uses AccessOwl to quickly grow to over 600 employees - AccessOwl",
+    "url": "https://www.accessowl.com/customers/sary",
+    "pass": 1
+   },
+   {
+    "quote": "over 600 employees",
+    "url": "https://www.accessowl.com/customers/sary",
+    "pass": 1
+   },
+   {
+    "quote": "Managing access to new employees and leavers became a bottleneck for future growth of Sary.",
+    "url": "https://www.accessowl.com/customers/sary",
+    "pass": 1
+   },
+   {
+    "quote": "“We noticed that employees had to wait up to 5-10 days to get access to tools.” said Khalifah Alsadah. However, onboarding can still be considered the easy part of access management. “In one instance I found out that a former employee was still using a critical internal system 3 months after he left”.",
+    "url": "https://www.accessowl.com/customers/sary",
+    "pass": 1
+   },
+   {
+    "quote": "In this audio snippet, Shane discusses what manual offboarding actually looked like at 240 employees, why he’d been hunting for an access management tool for four years, and the budget conversations that kept it on the back burner.",
+    "url": "https://www.accessowl.com/customers/maxio",
+    "pass": 1
+   },
+   {
+    "quote": "Trellica (Acquired by 1Password):",
+    "url": "https://www.accessowl.com/customers/maxio",
+    "pass": 1
+   },
+   {
+    "quote": "Trellica has since been acquired by 1Password, and that rigidity is what led Shane to AccessOwl, where the team was actually open to building around how he works.",
+    "url": "https://www.accessowl.com/customers/maxio",
+    "pass": 1
+   },
+   {
+    "quote": "Employees managed through AccessOwl during scale phase",
+    "url": "https://www.accessowl.com/customers/maxio",
+    "pass": 1
+   },
+   {
+    "quote": "FinCompare on- and offboards employees with a single click - AccessOwl",
+    "url": "https://www.accessowl.com/customers/fincompare",
+    "pass": 1
+   },
+   {
+    "quote": "FinCompare on- and offboards employees",
+    "url": "https://www.accessowl.com/customers/fincompare",
+    "pass": 1
+   },
+   {
+    "quote": "Challenge: Too much time was spent on documentation and communicating between different stakeholders to on- and offboard employees.",
+    "url": "https://www.accessowl.com/customers/fincompare",
+    "pass": 1
+   },
+   {
+    "quote": "The back-and-forth communication was not only time consuming but also led to miscommunication, forgotten offboarded accounts and employees that waited for access. “Due to miscommunication we had a case where paid software licenses were not canceled for months without us realizing.”, says Robert. Besides the security risk these cases also lead to increased costs for unused software licenses.",
+    "url": "https://www.accessowl.com/customers/fincompare",
+    "pass": 1
+   },
+   {
+    "quote": "Where an offboarding could take up to several hours per employee it can now be done with a single click. And employees that used to ask around to get the right access to the right tool are now able to simply trigger a request in AccessOwl which is forwarded to the right person.",
+    "url": "https://www.accessowl.com/customers/fincompare",
+    "pass": 1
+   },
+   {
+    "quote": "How Motion's cofounder went from manually provisioning ~20 apps per hire to onboarding new employees in under 30 minutes with no IT team and full SOC 2 compliance.",
+    "url": "https://www.accessowl.com/customers/motion",
+    "pass": 1
+   },
+   {
+    "quote": "Ethan felt the pain of having to manually complete the onboarding process — including provisioning accounts; granting employees access to the company resources, and ensuring that they had the right permissions.",
+    "url": "https://www.accessowl.com/customers/motion",
+    "pass": 1
+   },
+   {
+    "quote": "\"I hired all our employees, and I had to provision all their accounts, set up their onboarding, and make sure that their experience ramping up in the company was a smooth one.\"",
+    "url": "https://www.accessowl.com/customers/motion",
+    "pass": 1
+   },
+   {
+    "quote": "\"[In terms of the] implementation, the biggest thing that changed was that there is a clear way for employees to request access,\" Ethan says. \"Before, there was a lot of confusion about who to talk to for what product, and it was always slow.\"",
+    "url": "https://www.accessowl.com/customers/motion",
+    "pass": 1
+   },
+   {
+    "quote": "AccessOwl: Managing your Employees' Access to SaaS | Y Combinator",
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "Managing your Employees' Access to SaaS",
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": ": Employees can now see the price tag on every seat and license before adding new software, keeping budgets on track from the start.",
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl: Automate SaaS access for your employees",
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl Revenue 2024: $2.1M Est.",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl has not published its revenue. GetLatka estimates it at about $2.1M a year (June 2024).",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl CEO, founders & employees",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "Philip Eller founded AccessOwl in 2022 and runs it as CEO. AccessOwl had 4–14 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "What is AccessOwl's revenue?",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AccessOwl's revenue at about",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AccessOwl have?",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl integrates with HRIS platforms to automate employee onboarding and offboarding. It also syncs all employees to AccessOwl, including details such as their title, department, and manager.",
+    "url": "https://docs.accessowl.com/integrations/overview",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Surface username/password signups via work inbox invitation emails",
+    "url": "https://www.accessowl.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Request access for anyone by email address, even people outside your directory.",
+    "url": "https://www.accessowl.com/solutions/operations",
+    "pass": 1
+   },
+   {
+    "quote": "Before AccessOwl, Maxio had almost no insight into shadow IT. Now Shane gets pinged whenever someone signs up for a new tool with their company email. He uses it as a buying signal: “Hey, we have eight people on Loom, and we’ve had ten others ask about it in our Slack channel. Is this something we want to look at investing in?”",
+    "url": "https://www.accessowl.com/customers/maxio",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AccessOwl — AccessOwl AccessOwl https://www.accessowl.com",
+    "url": "https://www.accessowl.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl | LinkedIn — AccessOwl | LinkedIn LinkedIn https://de.linkedin.com > accessowl",
+    "url": "https://de.linkedin.com/company/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl : Managing your Employees' Access to SaaS — AccessOwl : Managing your Employees' Access to SaaS Y Combinator https://www.ycombinator.com > acces...",
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl Reviews 2026: Details, Pricing, & Features - G2 — AccessOwl Reviews 2026: Details, Pricing, & Features - G2 G2 https://www.g2.com > reviews",
+    "url": "https://www.g2.com/products/accessowl/reviews",
+    "pass": 3
+   },
+   {
+    "quote": "Pricing - AccessOwl — Pricing - AccessOwl AccessOwl https://www.accessowl.com > pricing",
+    "url": "https://www.accessowl.com/pricing",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl - Crunchbase Company Profile & Funding — AccessOwl - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > access...",
+    "url": "https://www.crunchbase.com/organization/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl Revenue 2024: $2.1M Est. - GetLatka — AccessOwl Revenue 2024: $2.1M Est. - GetLatka GetLatka https://getlatka.com > accessowl",
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "pass": 3
+   },
+   {
+    "quote": "AccessOwl : Managing your Employees ' Access to SaaS — AccessOwl : Managing your Employees ' Access to SaaS Y Combinator https://www.ycombinator.com > acces...",
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "Overview - AccessOwl — Overview - AccessOwl AccessOwl https://docs.accessowl.com > overview",
+    "url": "https://docs.accessowl.com/integrations/overview",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AccessOwl (@AccessOwl) / Posts / X 🦉 @AccessOwl (YC S22) automates access management without needing SCIM or SAML APIs. With the launch of their Shadow IT scanner, you can easily discover which hidden SaaS apps are used in your organization and by whom.",
+    "url": "https://x.com/AccessOwl",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AccessOwl - LinkedIn AccessOwl - LinkedIn LinkedIn https://www.linkedin.com > accessowl",
+    "url": "https://www.linkedin.com/company/accessowl",
+    "pass": 3
+   },
+   {
+    "quote": "Philip Eller - CEO & Co-Founder at AccessOwl - LinkedIn Philip Eller - CEO & Co-Founder at AccessOwl - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/philip-eller-7667238b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Esok 2nd batch untuk dapatkan free access OWL ALGO ... Esok 2nd batch untuk dapatkan free access OWL ALGO ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/wan.owlfx/videos/esok-2nd-batch-untuk-dapatkan-free-access-owl-algo-indicator-barangg-padu-owlfx/1066710702687708/",
+    "pass": 3
+   },
+   {
+    "quote": "How to access owl faces on Heroforge for an owlin hexblade ... How to access owl faces on Heroforge for an owlin hexblade ... Facebook https://www.facebook.com > TiamatsTavern > posts",
+    "url": "https://www.facebook.com/groups/TiamatsTavern/posts/1338746799982610/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.accessowl.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/solutions/it",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/solutions/hr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/solutions/operations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/customers/justappraised",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/customers/sary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/customers/maxio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/customers/fincompare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accessowl.com/customers/motion",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.apple.com/jp/newsroom/2025/05/apple-unveils-powerful-accessibility-features-coming-later-this-year/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.access-company.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippon-access.co.jp/files/topics/1704_ext_07_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/nestle-jbcc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-dx.com/column/agency_dealer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://de.linkedin.com/company/accessowl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.g2.com/products/accessowl/reviews",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.outsystems.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://accesssciences.com/our-work/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/accessowl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/accessowl.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/accessowl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.accessowl.com/integrations/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AccessOwl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/accessowl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/philip-eller-7667238b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wan.owlfx/videos/esok-2nd-batch-untuk-dapatkan-free-access-owl-algo-indicator-barangg-padu-owlfx/1066710702687708/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/TiamatsTavern/posts/1338746799982610/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Accessowl 日本 導入",
+   "results": [
+    "https://www.apple.com/jp/newsroom/2025/05/apple-unveils-powerful-accessibility-features-coming-later-this-year/",
+    "https://www.access-company.com/",
+    "https://www.nippon-access.co.jp/files/topics/1704_ext_07_0.pdf",
+    "https://aws.amazon.com/jp/solutions/case-studies/nestle-jbcc/",
+    "https://accessadvance.com/ja/",
+    "https://cloud.google.com/products/spectrum-access-system?hl=ja",
+    "https://businessnetwork.jp/article/35507/",
+    "https://jp.accessible-code.com/",
+    "https://miloku.co.jp/column/accessdove/",
+    "https://www.accessowl.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accessowl 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://growth-dx.com/column/agency_dealer/",
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E7%89%B9%E7%B4%84%E5%BA%97%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E5%A5%91%E7%B4%84/%E7%89%B9%E7%B4%84%E5%BA%97%E4%BB%A3%E7%90%86%E5%95%86%E3%81%AE%E9%81%95%E3%81%84/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E3%83%BB%E7%89%B9%E7%B4%84%E5%BA%97%E3%83%BB%E4%BB%A3%E7%90%86%E5%95%86%E3%83%BB%E8%B2%A9%E5%A3%B2%E5%BA%97%E3%81%AE%E6%B3%95%E7%9A%84%E9%81%95%E3%81%84/",
+    "https://product.hiway.app/blog/distributor-business/",
+    "https://dairitenboshu.com/",
+    "https://www.provej.jp/column/distributor-vs-agent-2026/",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://dolphin-s.co.jp.siteindices.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accessowl Japan",
+   "results": [
+    "https://www.accessowl.com/",
+    "https://de.linkedin.com/company/accessowl",
+    "https://www.ycombinator.com/companies/accessowl",
+    "https://www.g2.com/products/accessowl/reviews",
+    "https://www.accessowl.com/pricing",
+    "https://www.crunchbase.com/organization/accessowl",
+    "https://guardiansofthemachineage.com/vendors/accessowl/",
+    "https://app.accessowl.io/",
+    "https://www.linkedin.com/company/accessowl",
+    "https://www.accessowl.com/contact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Accessowl manufacturing customer case study",
+   "results": [
+    "https://www.outsystems.com/case-studies",
+    "https://accesssciences.com/our-work/case-studies/",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://663810.fs1.hubspotusercontent-na1.net/hubfs/663810/2022%20-%20CLEVR%20Success%20Stories%20EBooks/CLEVR%20Success%20Stories%20-%20Manufacturing%20-%20ENG.pdf",
+    "https://go.perceptyx.com/customer-stories",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.l2l.com/case-studies",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://www.accessowl.com/customers"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accessowl white label OR reseller OR partner program",
+   "results": [
+    "https://www.accessowl.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://www.youtube.com/watch?v=AMYjabw_oEA",
+    "https://www.goodbarber.com/blog/7-best-app-builders-for-resellers-and-agencies-a1590/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accessowl founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/accessowl",
+    "https://getlatka.com/companies/accessowl.io",
+    "https://www.ycombinator.com/companies/accessowl",
+    "https://docs.accessowl.com/integrations/overview",
+    "https://houseofvoice.ai/saas/top50/",
+    "https://growjo.com/company/Access_Capital",
+    "https://www.owler.com/company/theaccessgroup",
+    "https://bullfincher.io/",
+    "https://www.theaccessgroup.com/media/xl3pgqgf/annual-report-and-consolidated-financial-accounts-2025.pdf",
+    "https://pitchbook.com/profiles/company/501454-90"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Accessowl",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/loyal_owl5720/n/n5e11e577d9f4?hl=en",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kinakomeda/n/n4bfdaf97b369",
+    "https://note.com/loyal_owl5720/n/n4397b485ade3?hl=en",
+    "https://note.com/q_owl/n/nf8b7db3b5cd3?hl=en",
+    "https://note.com/genaird/n/nf12e30b42e80?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Accessowl",
+   "results": [
+    "https://x.com/oneleet",
+    "https://x.com/uchy1217",
+    "https://x.com/exzuyazuya",
+    "https://x.com/AccessOwl",
+    "https://x.com/ycombinator/status/1808512325747683610",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/JLMelenchon/status/2111520781167431837",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Accessowl",
+   "results": [
+    "https://www.linkedin.com/company/accessowl",
+    "https://www.linkedin.com/in/philip-eller-7667238b",
+    "https://bj.linkedin.com/jobs/view/ai-enabled-senior-software-engineer-typescript-focus-at-accessowl-4391252138?position=2&pageNum=0&refId=Qwug1MIwITL8Z0bY%2BesPjA%3D%3D&trackingId=I9cqNMDnPcoF3vSrMRMvDw%3D%3D",
+    "https://ad.linkedin.com/jobs/view/ai-enabled-senior-software-engineer-typescript-focus-at-accessowl-4430838829",
+    "https://at.linkedin.com/in/sgoettschkes",
+    "https://rs.linkedin.com/in/relja-jovicevic-7a3222173",
+    "https://www.linkedin.com/posts/nikolayanev_this-is-how-yc-teaches-their-companies-to-activity-7201099794612674560-U7XN",
+    "https://ao.linkedin.com/jobs/view/senior-software-engineer-elixir-focus-at-accessowl-4388965556?refId=c8bEw21bPsOFVJ0FWn3cLw%3D%3D&trackingId=oylCyvJhSyRxdBRmgH7Hvw%3D%3D&position=10&pageNum=0",
+    "https://de.linkedin.com/company/accessowl",
+    "https://ph.linkedin.com/in/jomabriones001"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Accessowl",
+   "results": [
+    "https://www.facebook.com/wan.owlfx/videos/esok-2nd-batch-untuk-dapatkan-free-access-owl-algo-indicator-barangg-padu-owlfx/1066710702687708/",
+    "https://www.facebook.com/groups/TiamatsTavern/posts/1338746799982610/",
+    "https://www.facebook.com/groups/myleisuretime.global/posts/1400798581929251/",
+    "https://www.facebook.com/groups/myleisuretime.global/posts/1425996886076087/",
+    "https://www.facebook.com/GalwaySPCA/posts/owl-came-into-our-care-a-few-months-ago-with-her-tiny-babies-after-circumstances/1544533517719411/",
+    "https://www.facebook.com/groups/myleisuretime.global/posts/1429568405718935/",
+    "https://www.facebook.com/100090673943205/posts/around-nine-tonight-the-yard-will-have-more-voices-in-it-than-it-did-at-noonthe-/1054808620884926/",
+    "https://www.facebook.com/groups/myleisuretime.global/posts/1431082095567566/",
+    "https://www.facebook.com/groups/virginiabeachishorefishing/posts/2474351416748901/",
+    "https://www.facebook.com/groups/myleisuretime.global/posts/1447476940594748/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Accessowl note 社長",
+   "results": [
+    "https://note.com/shacho_homon/m/m1bd972cc202e",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.facebook.com/forkcorp/posts/note%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E8%A8%98%E5%BF%B5%E3%81%99%E3%81%B9%E3%81%8D%E7%AC%AC1%E5%9B%9E%E3%81%AF%E7%A4%BE%E9%95%B7%E4%BD%90%E8%97%A4%E3%81%B8%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%81%A7%E3%81%99note%E3%82%92%E9%96%8B%E8%A8%AD%E3%81%97%E3%81%9F%E7%90%86%E7%94%B1%E3%82%92%E3%81%AF%E3%81%98%E3%82%81ai%E6%99%82%E4%BB%A3%E3%81%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%8C%E7%9B%AE%E6%8C%87%E3%81%99%E9%80%B2%E5%8C%96%E3%82%84%E3%83%88%E3%83%83%E3%83%97%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%89%E3%81%97%E3%81%95%E3%81%9D/1686440980157176/",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Accessowl X 投稿",
+   "results": [
+    "https://publish.x.com/",
+    "https://github.com/AccessOwl",
+    "https://help.salesforce.com/s/articleView?id=000396136&language=ja&type=1",
+    "https://legalrequests.twitter.com/forms/landing_disclaimer",
+    "https://kuroco.app/ja/docs/tutorials/setting-up-twitter-integration/",
+    "https://chromewebstore.google.com/detail/xporter-%E2%80%94-free-xtwitter-e/jghmghialodmkmbcpfnhkgllkmjafmja?hl=ja",
+    "https://note.com/csfive/n/n3f8e15d981de",
+    "https://opentweet.io/ja/x-auto-post",
+    "https://qiita.com/miriwo/items/b80f9db156e1de4e5ca9",
+    "https://x.com/AccessOwl"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

@@ -1,0 +1,494 @@
+{
+ "name": "有限会社滝沢化成 本社・工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:46:49.546604+00:00",
+ "official_url": "http://www.takizawakasei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社・工場】 〒369-0131　埼玉県鴻巣市袋1081-6 TEL 048-548-3758 FAX 048-548-3798",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　黒澤伸介",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "12名",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "光学用プラスチック光学素子射出成形（インジェクション成形） 一般・精密各種 射出成形（インジェクション成形）",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業項目",
+    "value": "プラスチック光学素子製造：光学設計/金型設計/金型製作/試作（一般・ダイレクトカット）/射出成形（インジェクション成形）/二次加工 透明射出成形品製造：金型設計/金型製作/試作/射出成形（インジェクション成形） 精密成形品（着色含む）製造：金型設計/金型製作/試作/射出成形（インジェクション成形） その他成形品製造：金型設計/金型製作/試作/射出成形（インジェクション成形） ２次加工：蒸着（Al・Ar等）・重合蒸着・ハーフミラー・塗装・印刷（シルク・パット）・SUB－ASSY（組立）等 プラスチック光学素子事業品目 自由曲面レンズ（３次元曲面レンズ） 自由曲面ミラー（３次元曲面レンズ） 球面・非球面レンズ（回転軸・２次元レンズ） TIRレンズ（２.５次元レンズ） フレネルレンズ・レンチキュラーレンズ・リニアフレネル プリズム・プリズムレンズ レンズアレイ・フライアイレンズ シリンドリカルレンズ・トーリックレンズ 球面フレネルレンズ・フレネルフライ・アイレンズ・接合レンズ等 透明・一般・その他事業品目 ３次元形状品、2.5次元形状品、2次元形状品",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "光学用結像プラスチックレンズ、プリズム等の光学素子部品や精密成形部品を数多く生産、近年では、自動車向けメーターや計器内導光体等のLEＤ光源を用いた照明系プラスチックレンズ、導光板、導光体にも積極的に取り組み、公共向け道路灯、防犯灯、トンネル灯等の自由曲面（３次元）プラスチックレンズ・光学素子等の多種多様な案件にも対応しおります",
+    "url": "https://www.takizawakasei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製造技術（金型仕様書などの指示）",
+    "url": "https://www.takizawakasei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック光学素子製造：光学設計/金型設計/金型製作/試作（一般・ダイレクトカット）/射出成形（インジェクション成形）/二次加工",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "透明射出成形品製造：金型設計/金型製作/試作/射出成形（インジェクション成形）",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "精密成形品（着色含む）製造：金型設計/金型製作/試作/射出成形（インジェクション成形）",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "その他成形品製造：金型設計/金型製作/試作/射出成形（インジェクション成形）",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "2DデータDXF形式にてPC金型図面管理スタート",
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計及び金型鏡面加工部門を社内にて開始",
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車計器部品（メータリング）増産に伴い、電動射出成形機・ストッカー導入",
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "アメリカ合衆国の住宅バブル崩壊をきっかけとして、サブプライム住宅ローン危機から端を発し、プライムローン、オークション・レート証券、カードローン関連債券など多分野にわたる資産価格の暴落が起こり様々な経済影響を受ける",
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車計器部品からLED照明用レンズなど照明用プラスチック光学素子へ】",
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "アミューズメント向き導光板光学設計、金型、成形、受注",
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "光学用プラスチックレンズ各種、 金型鏡面研磨、各種成形組立",
+    "url": "https://www.takizawakasei.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "光学用プラスチックレンズ各種、 金型鏡面研磨、各種成形組立",
+    "url": "https://www.takizawakasei.co.jp/blog/",
+    "pass": 1
+   },
+   {
+    "quote": "光学用プラスチックレンズ各種、 金型鏡面研磨、各種成形組立",
+    "url": "https://www.takizawakasei.co.jp/blog/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%8A%A0%E5%B7%A5%E5%93%81%E3%83%96%E3%83%AD%E3%82%B0%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "光学用プラスチックレンズ各種・金型鏡面研磨・各種成形組立は当社にお任せ！",
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "pass": 3
+   },
+   {
+    "quote": "■光学設計・金型設計・試作（一般・ダイレクトカット）",
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "pass": 3
+   },
+   {
+    "quote": "■金型鏡面仕上げ研磨（球面、平面、非球面etc）",
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "主要製品・加工品の紹介 | 有限会社滝沢化成",
+    "url": "https://www.takizawakasei.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "尚、急なカーブやRの高さによっては製品測定並びに生産等出来かねる場合もございます",
+    "url": "https://www.takizawakasei.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "非球面レンズ（回転軸）などの高度な製品が大半を占めた為、測定器レーザー干渉計導入",
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2078397/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、１９７８年より開業しプラスチックレンズ及びプリズム等の光学製品を主として製造・生産して参りました",
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プラスチック光学素子製造：光学設計/金型設計/金型製作/試作（一般・ダイレクトカット）/射出成形（インジェクション成形）/二次加工",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "透明射出成形品製造：金型設計/金型製作/試作/射出成形（インジェクション成形）",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "精密成形品（着色含む）製造：金型設計/金型製作/試作/射出成形（インジェクション成形）",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "その他成形品製造：金型設計/金型製作/試作/射出成形（インジェクション成形）",
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "■光学設計・金型設計・試作（一般・ダイレクトカット）",
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ORCaME |P | SAGE | | トライ1",
+    "url": "https://www.takizawakasei.co.jp/images/products/products_flow.gif",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.takizawakasei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/blog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/blog/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%8A%A0%E5%B7%A5%E5%93%81%E3%83%96%E3%83%AD%E3%82%B0%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products_flow.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products01-1_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products01-2_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products01-3_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products01-4_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products01-5_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products02-1_s.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products02-2_s.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products02-3_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products03-1_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products03-2_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takizawakasei.co.jp/images/products/products03-3_s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2078397/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2078397/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdtk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taki-zawa.org/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "滝沢化成 本社・工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.takizawakasei.co.jp/",
+    "https://www.takizawakasei.co.jp/profile.html",
+    "https://mono.ipros.com/company/detail/2078397/catalog/",
+    "https://mono.ipros.com/company/detail/2078397/category/",
+    "https://www.karatsu-kasei.com/",
+    "https://www.tamakasei.co.jp/",
+    "https://www.big-advance.site/c/133/1373/service"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝沢化成 本社・工場 会社概要 事業内容",
+   "results": [
+    "https://www.takizawakasei.co.jp/profile.html",
+    "https://www.takizawakasei.co.jp/profile/",
+    "https://mono.ipros.com/company/detail/2078397/",
+    "https://compalyze.co.jp/company/9030002083833",
+    "https://baseconnect.in/companies/59a78eab-dddb-4517-a1bc-d68026de26f0",
+    "https://cdtk.co.jp/company/",
+    "https://www.takisawa.co.jp/company/info.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝沢化成 本社・工場 お問い合わせ メール",
+   "results": [
+    "https://www.takizawakasei.co.jp/contact/",
+    "https://cdtk.co.jp/contact/",
+    "https://taki-zawa.org/contact/",
+    "https://www.takizawasangyo.co.jp/pages/5/",
+    "https://daiwakasei.co.jp/contact/",
+    "https://www.takizawakasei.co.jp/",
+    "http://www.hci-n.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 滝沢化成 本社・工場",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/koueikasei",
+    "https://note.com/haretakizawa",
+    "https://note.com/koueikasei/n/n68710c008602",
+    "https://note.com/takizawabankin/n/nf6335299b37d",
+    "https://note.com/takizawabankin/n/nfc6ba334e740",
+    "https://note.com/fair_newt3416/n/nd3dec3e25d59"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 滝沢化成 本社・工場",
+   "results": [
+    "https://x.com/takizawa0914",
+    "https://x.com/BPowN0bOyBijBzY/status/2034164075899588758",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/BPowN0bOyBijBzY/status/2071414074127348201",
+    "https://x.com/takizawa0914/status/2082237452245422380",
+    "https://x.com/gomidesigner/status/1136956495382237186",
+    "https://x.com/gomiproject530/status/2066434656329924804"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 滝沢化成 本社・工場",
+   "results": [
+    "https://jp.linkedin.com/in/稲子-瀧澤-0bb914417",
+    "https://jp.linkedin.com/in/hiroshi-takizawa-0b8a8b28",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/in/edward-smith-6b23524",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://www.linkedin.com/jobs/faiszen-osu-jobs",
+    "https://sg.linkedin.com/jobs/view/director-business-development-capital-markets-at-equinix-4482284097"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 滝沢化成 本社・工場",
+   "results": [
+    "https://www.facebook.com/p/翔子滝沢-100006644824584/",
+    "https://www.facebook.com/tohokujuken/",
+    "https://www.facebook.com/takiban/",
+    "https://www.facebook.com/p/ウチノ建設株式会社滝沢工場-100054522997810/",
+    "https://www.facebook.com/100069679915008/posts/本社機能を川下工場に集約します2025年7月中山化成の本社を現在の川下工場に移します総務や経理などの間接部門をまとめることで経費を削減しその分を社員の皆様の給与/1018995270433127/",
+    "https://www.facebook.com/takiban/videos/投稿忘れてました昨日も毎月月初の地域清掃を本社風間工場合同で行いました来週開催のbpexpo2026innagannoの準備も進んでいます1010はぜひ戸倉上山/1494452815870486/",
+    "https://www.facebook.com/fresh.bousi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝沢化成 本社・工場 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/滝沢毅",
+    "https://www.takizawakasei.co.jp/profile/",
+    "https://www.takizawakasei.co.jp/",
+    "https://compalyze.co.jp/company/9030002083833",
+    "https://www.takiprit.com/outline.html",
+    "https://www.takizawaham.co.jp/corporate/company/message/",
+    "https://www.takizawaham.co.jp/corporate/company/info/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝沢化成 本社・工場 X 投稿",
+   "results": [
+    "https://www.takizawakasei.co.jp/",
+    "https://www.takizawakasei.co.jp/profile/",
+    "https://x.com/takizawa0914/status/2082237452245422380",
+    "https://x.com/takizawa0914/status/2099632429841744050",
+    "https://www.sponichi.co.jp/entertainment/news/2026/11/27/gazo/20261127s10041000114000p.html",
+    "https://www.takizawaham.co.jp/corporate/company/info/",
+    "https://www.tokyo-sports.co.jp/articles/-/400018"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像12件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像12件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像12件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式8頁／PDF・画像12件／外部4頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像12件／外部4頁・検索9回）"
+ }
+}

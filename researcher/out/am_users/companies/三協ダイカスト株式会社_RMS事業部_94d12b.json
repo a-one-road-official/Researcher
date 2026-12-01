@@ -1,0 +1,444 @@
+{
+ "name": "三協ダイカスト株式会社 RMS事業部",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:54:43.998861+00:00",
+ "official_url": "http://www.sankyodc.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "三協ダイカスト株式会社 | 三協ダイカスト株式会社は亜鉛、アルミダイカストの鋳造と加工、金型製作および３Dプリンタによる製作を行っている会社です",
+    "url": "http://www.sankyodc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "三協ダイカスト株式会社は亜鉛、アルミダイカストの鋳造と加工、金型製作および３Dプリンタによる製作を行っている会社です",
+    "url": "http://www.sankyodc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型量産を見越した３D設計も多数実績がございます",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品開発や試作のスピードが求められる今、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "RMS事業部では、粉末造形と高精度な貼り合わせ技術を組み合わせることで、大型製品の製作にも対応しています",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "自社ダイカスト部門での実績もあり、樹脂切削も対応可",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "形状・嵌合確認はもちろん、ヒンジやバックルなど、樹脂のしなやかさを活かした機能試作にも適しています",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "高品質な試作モデルをスピーディーにご提供します",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "電動工具やプロペラ、ボトル形状等の機能試作の実績も豊富です",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "SLS粉末造形に塗装や染色を施し、産業用部品から廃番パーツの復元まで少量量産を最適化します",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "形状・嵌合確認はもちろん、ヒンジやバックルなど、樹脂のしなやかさを活かした機能試作にも適しています",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "たわみを抑えたい部品や、強度・寸法安定性が求められる機能試作に適しています",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター造形による試作の20年のノウハウ",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発や試作のスピードが求められる今、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "貼り合わせ技術による大型造形や、造形から塗装・仕上げまでの一貫対応により、複雑な試作や高精度部品の製作もスムーズに進行できます",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期での3Dプリンター試作",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品から展示モデルまで、用途に応じた仕上げを一貫してサポートします",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から大型造形まで、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "三協ダイカスト株式会社 RMS事業部は、粉末造形（3Dプリンタ）を中心とした長年の技術と迅速な対応力で、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "複雑形状や軽量化など、従来では実現が難しい課題にも柔軟に対応し、最適な造形と仕上げをご提案することで、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "最適なレイアウト検討で造形効率を最大化します",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "ナイロンや高強度なガラス入りナイロンにて造形",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "SLS粉末造形に塗装や染色を施し、産業用部品から廃番パーツの復元まで少量量産を最適化します",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "リバースエンジニアリングから造形検証まで対応します",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "国内でも取り扱いの限られる、EOS製SLS方式ならではのガラス入りナイロン造形をご提供します",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "３Dプリント造形がしたい",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター造形による試作の20年のノウハウ",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末造形をはじめとする最新技術と確かな加工ノウハウで、お客様のアイデアを高精度に形にします",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "最適な造形方法・材料・仕上げ工程をトータル提案",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "貼り合わせ技術による大型造形や、造形から塗装・仕上げまでの一貫対応により、複雑な試作や高精度部品の製作もスムーズに進行できます",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "RMS事業部では、粉末造形の強みを生かし、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期での3Dプリンター試作",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "造形前に最適プロセスを提案することで無駄な工数を減らし、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "RMS事業部では、粉末造形と高精度な貼り合わせ技術を組み合わせることで、大型製品の製作にも対応しています",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "分割造形後も寸法精度や強度を確保し、一体品に近い品質を実現",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "造形から仕上げ・塗装までワンストップで対応",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "RMS事業部では、3Dプリンター造形だけでなく、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "用途に応じた材料選定や造形方法の提案も可能で、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "– ３D造形品お届けまで –",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "必要に応じて、造形に適するようデータの調整を行います",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様作成の３Dデータをそのまま造形することも可能ですが",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "３D造形・仕上げ",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによる造形はもちろん、",
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sankyodc.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sankyodc.com/rms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankyodc.co.jp/rms/whatyoucando/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2057550/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankyodc.co.jp/rms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyodc.com/rms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankyodc.co.jp/rms/whatyoucando/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankyodc.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyodc.com/rms/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三協ダイカスト RMS事業部 取扱製品 試作 小ロット",
+   "results": [
+    "https://sankyodc.com/rms/",
+    "https://www.sankyodc.co.jp/rms/whatyoucando/",
+    "https://www.ipros.jp/company/detail/2057550/category",
+    "https://mono.ipros.com/company/detail/2057550/catalog/",
+    "https://x.com/3d_rms",
+    "https://www.sankyodc.co.jp/rms/",
+    "http://www.sankyodc.com/rms/service.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三協ダイカスト RMS事業部 会社概要 事業内容",
+   "results": [
+    "https://www.sankyodc.co.jp/rms/",
+    "https://sankyodc.com/rms/",
+    "https://www.sankyodc.co.jp/rms/whatyoucando/",
+    "https://sankyodc.com/rms/service.html",
+    "https://mono.ipros.com/product/detail/2000304989/",
+    "https://www.ipros.com/product/detail/2000304989/",
+    "https://ja.nc-net.or.jp/company/87191/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三協ダイカスト RMS事業部 お問い合わせ メール",
+   "results": [
+    "https://www.sankyodc.com/rms/contact.html",
+    "https://www.sankyodc.co.jp/contact/",
+    "https://sankyodc.com/rms/",
+    "https://www.sankyokk.co.jp/pages/5/",
+    "https://x.com/3d_rms",
+    "https://www.sankyodc.co.jp/rms/",
+    "https://www.sankyokk.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三協ダイカスト RMS事業部",
+   "results": [
+    "https://note.com/qy_research/n/n1230a2061bfb",
+    "https://note.com/happy_hebe580/n/n9e8bb562e079",
+    "https://note.com/sankyo_material/n/n99bd20a29a39",
+    "https://note.com/diecast1981/n/n9d07dd971d5d",
+    "https://note.com/sankyokosan/n/n65c093ae2774",
+    "https://note.com/sankyokosan/n/nc92cb1f90a1b",
+    "https://note.com/kabutabi2000/n/nfddaeeb53a42"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三協ダイカスト RMS事業部",
+   "results": [
+    "https://x.com/3d_rms",
+    "https://x.com/3d_rms/status/1394883390214590464",
+    "https://x.com/3d_rms/status/1260136522646294531",
+    "https://x.com/sankyoMIRAI/status/1718192188541292580",
+    "https://x.com/sankyo_die",
+    "https://x.com/CVH_RMS",
+    "https://x.com/simozuki/status/1274656950806999041"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三協ダイカスト RMS事業部",
+   "results": [
+    "https://www.linkedin.com/pub/dir/眞吾/松浦",
+    "https://jp.linkedin.com/in/眞吾-松浦-a6bb75110",
+    "https://jp.linkedin.com/in/眞一-杉本-1b22aa185",
+    "https://www.linkedin.com/check/en",
+    "https://za.linkedin.com/in/sbonelo-terence-6b097733b",
+    "https://sg.linkedin.com/company/rms-marine-offshore-service-pte-ltd",
+    "https://sg.linkedin.com/jobs/view/senior-regional-commercial-director-apac-at-moneygram-4490298171"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三協ダイカスト RMS事業部",
+   "results": [
+    "https://www.facebook.com/seiji.matsuura.5/",
+    "https://www.facebook.com/sankyo.diecast.Corp/",
+    "https://www.facebook.com/sankyo.diecast.Corp/posts/907637584723796/",
+    "https://www.facebook.com/sankyo.diecast.Corp/photos/br.Abrkgpvib94v62XWZ3dOl5vTFASuLCGPrdZOmlvG-_mfNkOAw9Q3lDvy2RAK2Q1OL2EiMwJ-JpA2gQl-E-1fHufwPh3P32D9voLV7MMRCQiU_EHs7zsK_loVcYCVHgCgEFs/1267250250001490/",
+    "https://www.facebook.com/sankyo.diecast.Corp/photos/br.AbqDZJ-W8X6knvRd9rdR87PkTgP9x0_pWXAEhQE26cXJucormuKFHGz6wEkyUaNtwrudl3Q_Awfd8-Tc_EbnVuEPJdsU33elEP2PSu3QUGbcmDPHecaM4Giyx1MpZIHDPGs/1267250253334823/",
+    "https://www.facebook.com/sankyo.diecast.Corp/photos/br.AbooBpVwQHy-OJ-_ABGhZhFXYN1UpV6E4PTrLeZJi98FyenT-nLrgZ-HjSsaOnSJX2amvR_npDsXArJ_5KybAjhZ7mvy90_BA8dPCBKKc7r7yMC53sO3phUeMnWyeGg7x60/1267250270001488/",
+    "https://www.facebook.com/sankyo.diecast.Corp/posts/iso9001-品質目標報告会-bijiyogi-toda-shi/3208088185917677/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三協ダイカスト RMS事業部 note 社長",
+   "results": [
+    "https://www.sankyodc.co.jp/rms/",
+    "https://sankyodc.com/rms/",
+    "https://www.sankyodc.co.jp/rms/whatyoucando/",
+    "https://www.sankyodc.com/rms/concept.html",
+    "https://x.com/3d_rms",
+    "https://sites.google.com/sankyodc.com/recruit/rms事業部",
+    "https://ja.nc-net.or.jp/company/87191/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三協ダイカスト RMS事業部 X 投稿",
+   "results": [
+    "https://x.com/3d_rms",
+    "https://x.com/3d_rms/status/1394883390214590464",
+    "https://www.sankyodc.co.jp/rms/",
+    "https://sankyodc.com/rms/",
+    "https://www.sankyodc.com/rms/faq.html",
+    "https://sites.google.com/sankyodc.com/recruit/rms事業部",
+    "https://www.sankyodc.co.jp/rms/rmsqanda/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

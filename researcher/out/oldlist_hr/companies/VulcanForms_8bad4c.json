@@ -1,0 +1,804 @@
+{
+ "name": "VulcanForms",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T08:59:12.636953+00:00",
+ "official_url": "https://www.vulcanforms.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Powerful Metal Product",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VulcanForms sets the standard for advanced metal manufacturing, combining additive and subtractive processes to help you create better performing parts while ensuring a secure and reliable U.S.-based supply chain.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our streamlined process accelerates product realization, enabling you to move from concept to finished product quickly and efficiently.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team works with you to select the ideal material from a portfolio of advanced options, tailored to meet your product’s unique performance requirements. Whether you need strength, durability, or thermal resistance, we ensure the right foundation for exceptional results.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring your existing CAD designs to us, and we’ll make them production-ready for optimal results. Need assistance? Our experts collaborate with you to design or refine your product, ensuring it’s optimized for efficient, high-precision manufacturing.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Preproduction Readiness",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Using our home-grown digital thread, we develop each products method of manufacturing to optimize cost, quality, and lead-time.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Using state-of-the-art simulation tools, we replicate real-world conditions to test and refine your part designs. This process minimizes risk, optimizes performance, and speeds up time-to-market by addressing potential issues before production.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Harness the power of cutting-edge additive manufacturing and precision machining to bring your designs to life. Our scalable processes deliver complex geometries and tight tolerances with unmatched speed, accuracy, and consistency.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our rigorous testing and qualification processes guarantee your parts meet the most stringent industry standards. From dimensional accuracy to functional performance, every component is validated for reliability and excellence.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced manufacturing platform meets the highest industry standards, delivering certified quality, reliability, and compliance across any industry. We produce high-performance components that adhere to rigorous regulatory requirements and global certifications.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver exceptional quality and performance with meticulously crafted, precision-manufactured components that meet global consumer safety and regulatory standards, enabling scalable, high-end product innovation.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advance healthcare with biocompatible, high-precision components manufactured under strict medical regulations, ensuring patient safety, reliability, and breakthrough innovations in medical devices and implants.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Strengthen industrial performance with precision-engineered, highly durable components that meet rigorous safety and quality certifications, ensuring reliability, wear resistance, and efficiency in heavy equipment and automation.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We build and operate digital factories for metal part production using additive, machining, and software.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you sell 3D printers?",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No. We design and engineer our own systems but do not sell them. We deliver precision end-use parts and production services.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mission Systems, Equipment Industry, Consumer Goods, Medical, and Suppressors.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What makes your process different?",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We integrate LPBF, machining, inspection, and digital workflow into a single, scalable platform for end-to-end production.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. We’re producing parts for customers today.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "to begin the process.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From prototyping and pilot runs to full-scale, high-volume production.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Is VulcanForms hiring?",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We print metal parts.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "No tooling. No compromise. No limits.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "GEN 3: The Most Productive Metal Printer.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed and built by VulcanForms, GEN 3 offers industrial-scale metal laser powder bed fusion with a 40kW laser system (75 lasers at 550W). It prints mission-critical metal parts with unmatched speed, density, and repeatability. It runs 24/7, requires no tooling, and delivers production-quality parts at scale.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "GEN 3 prints fully dense metal parts with micron-level precision and exceptional surface finish. It delivers high-resolution detail, high-strength materials, and unmatched mechanical performance.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Consistent, high-quality parts produced at volume without sacrificing speed or reliability.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Micron-level precision enables sharp edges, thin walls, and fine surface finish.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tightly packed layouts maximize each build and reduce print cycles and machine time.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Full Visibility. Zero Surprises.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A centralized control system monitors every GEN 3 printer in real time, ensuring quality, uptime, and traceability at scale.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision machining with tight tolerances, smooth surface finishes, and reliable dimensional control. Our subtractive capabilities are built for production scale, supporting everything from critical features to final part finishing.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven software supports every stage of production, from build preparation and slicing to in-process monitoring and quality control. This ensures predictable outcomes, shorter lead times, and complete traceability.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Mass Production",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "We use premium-grade metals, including aluminum, titanium, copper, and stainless steel, selected for their durability, lightweight properties, and aesthetic appeal. These materials enable the production of wearables, smart devices, and high-end consumer products that meet strict quality, safety, and performance standards.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Superior thermal and electrical properties.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing for Consumer Goods Production",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Our high-precision additive solution enables the production of complex, lightweight, and durable components for the consumer goods industry. By integrating scalable additive manufacturing, we deliver premium-quality products with unmatched design flexibility, material efficiency, and consistency at scale.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Subtractive Manufacturing for Precision, Performance, and Scalability",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Our subtractive manufacturing capabilities ensure high-precision, repeatable production for complex components across demanding industries. By leveraging advanced machining, finishing, and post processing technologies, we deliver tight tolerances, superior surface finishes, and material efficiency at scale.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Through rigorous post manufacturing inspections, we validate dimensional accuracy, structural integrity, and material consistency, ensuring that each part aligns with design specifications and industry regulations. Combined with in-process monitoring, our end-to-end testing guarantees that every product is ready for market deployment.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "We utilize a range of medical-grade metals, including titanium, stainless steel, and cobalt-chrome, chosen for their biocompatibility, strength, and corrosion resistance. These materials enable the production of implants, surgical tools, and medical devices that meet the highest performance and safety standards.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Patient Outcomes with Precision Additive Manufacturing",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced additive manufacturing capabilities push the medical industry by enabling the production of high-performance components with unmatched accuracy and reliability. Using biocompatible materials and complex geometries, we manufacture custom implants, surgical instruments, and medical devices.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Subtractive Manufacturing for Medical Grade Components",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Our subtractive manufacturing capabilities ensure the precision, reliability, and consistency required for medical grade components. Using advanced CNC machining and post-processing techniques, we produce high-tolerance surgical instruments, implants, and medical device components that meet strict regulatory and quality standards.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Our digitally integrated production process ensures consistency, scalability, and compliance, empowering healthcare providers with innovative solutions that improve patient outcomes and enhance procedural success.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "We adhere to the strictest medical industry standards, ensuring every component meets regulatory, quality, and safety requirements. Our manufacturing processes comply with ISO 13485 and other global medical certifications, guaranteeing traceability, biocompatibility, and precision in every part we produce.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Machining & Tooling",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Scalable, Cost-Effective Production",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Our materials are engineered for the equipment industry, provide unmatched reliability and efficiency. Designed for strength and durability, our alloys enable machinery to withstand extreme conditions and operate flawlessly. With advanced metallurgical expertise, we optimize performance and extend equipment lifespan.",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Superior thermal and electrical properties.",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Equipment Production with Scalable Additive Manufacturing",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-End Equipment Production with Precision Subtractive Machining",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Our subtractive machining process offers an end-to-end solution for equipment production. From precision CNC machining to rigorous quality checks, we deliver parts with tight tolerances and superior finishes. This streamlined approach ensures reliable, high-performance components every time.",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid Production & Readiness",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Additively Manufactured Titanium Suppressors",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Advanced Digital Manufacturing at Industrial Scale | VulcanForms",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Platform.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VulcanForms sets the standard for advanced metal manufacturing, combining additive and subtractive processes to help you create better performing parts while ensuring a secure and reliable U.S.-based supply chain.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring your existing CAD designs to us, and we’ll make them production-ready for optimal results. Need assistance? Our experts collaborate with you to design or refine your product, ensuring it’s optimized for efficient, high-precision manufacturing.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Using our home-grown digital thread, we develop each products method of manufacturing to optimize cost, quality, and lead-time.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Harness the power of cutting-edge additive manufacturing and precision machining to bring your designs to life. Our scalable processes deliver complex geometries and tight tolerances with unmatched speed, accuracy, and consistency.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform your manufacturing by leveraging virtually any metal, from lightweight alloys to high-strength steels and superalloys allowing for the creation of high-performance components tailored to your needs, breaking material limitations and enabling boundless innovation.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced manufacturing platform meets the highest industry standards, delivering certified quality, reliability, and compliance across any industry. We produce high-performance components that adhere to rigorous regulatory requirements and global certifications.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advance healthcare with biocompatible, high-precision components manufactured under strict medical regulations, ensuring patient safety, reliability, and breakthrough innovations in medical devices and implants.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Strengthen industrial performance with precision-engineered, highly durable components that meet rigorous safety and quality certifications, ensuring reliability, wear resistance, and efficiency in heavy equipment and automation.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We build and operate digital factories for metal part production using additive, machining, and software.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. We support customers with design for additive manufacturing and qualification guidance.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing | VulcanForms",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed and built by VulcanForms, GEN 3 offers industrial-scale metal laser powder bed fusion with a 40kW laser system (75 lasers at 550W). It prints mission-critical metal parts with unmatched speed, density, and repeatability. It runs 24/7, requires no tooling, and delivers production-quality parts at scale.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Consumer Goods Manufacturing | VulcanForms",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Manufacturing for the Consumer GoodsIndustry",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing for Consumer Goods Production",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Our high-precision additive solution enables the production of complex, lightweight, and durable components for the consumer goods industry. By integrating scalable additive manufacturing, we deliver premium-quality products with unmatched design flexibility, material efficiency, and consistency at scale.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Subtractive Manufacturing for Precision, Performance, and Scalability",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Our subtractive manufacturing capabilities ensure high-precision, repeatable production for complex components across demanding industries. By leveraging advanced machining, finishing, and post processing technologies, we deliver tight tolerances, superior surface finishes, and material efficiency at scale.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Through rigorous post manufacturing inspections, we validate dimensional accuracy, structural integrity, and material consistency, ensuring that each part aligns with design specifications and industry regulations. Combined with in-process monitoring, our end-to-end testing guarantees that every product is ready for market deployment.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Medical Device Manufacturing | VulcanForms",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Smarter manufacturing.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Manufacturing for the Medical Industry",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "We utilize a range of medical-grade metals, including titanium, stainless steel, and cobalt-chrome, chosen for their biocompatibility, strength, and corrosion resistance. These materials enable the production of implants, surgical tools, and medical devices that meet the highest performance and safety standards.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Patient Outcomes with Precision Additive Manufacturing",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced additive manufacturing capabilities push the medical industry by enabling the production of high-performance components with unmatched accuracy and reliability. Using biocompatible materials and complex geometries, we manufacture custom implants, surgical instruments, and medical devices.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Subtractive Manufacturing for Medical Grade Components",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Our subtractive manufacturing capabilities ensure the precision, reliability, and consistency required for medical grade components. Using advanced CNC machining and post-processing techniques, we produce high-tolerance surgical instruments, implants, and medical device components that meet strict regulatory and quality standards.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "We adhere to the strictest medical industry standards, ensuring every component meets regulatory, quality, and safety requirements. Our manufacturing processes comply with ISO 13485 and other global medical certifications, guaranteeing traceability, biocompatibility, and precision in every part we produce.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Equipment Manufacturing | VulcanForms",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Manufacturing for the Equipment Industry",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Hybrid Manufacturing Expertise",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Equipment Production with Scalable Additive Manufacturing",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Defense Manufacturing Solutions | VulcanForms",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Manufacturing for the Defense Sector",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "We utilize a range of defense-grade metals, including titanium, high-strength steels, and nickel-based superalloys, chosen for their exceptional durability, heat resistance, and structural integrity. These materials enable the production of aerospace, land, and naval components that meet the most stringent military and defense standards for performance and reliability in extreme environments.",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortifying the Future of Defense Through Advanced Manufacturing",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Shaping Mission-Critical Defense Through Precision Subtractive Manufacturing",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced CNC machining and subtractive manufacturing processes produce mission-critical components for the defense sector.",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "About VulcanForms | Advanced Metal Manufacturing",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "As the U.S. prioritizes reshoring, supply chain resilience, and advanced manufacturing, VulcanForms has already built what others are now trying to catch up to. We operate advanced production facilities and are scaling additional factories to expand capacity, throughput, and geographic reach.",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The leadership team at VulcanForms includes pioneers in advanced manufacturing, engineering, and industrial innovation, shaping the future of digital production across a diverse group of industries.",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "VulcanForms’ Board of Directors is composed of industry leaders and seasoned executives who bring deep expertise in technology, manufacturing, and business strategy—guiding the company’s mission to redefine industrial production at scale.",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "VulcanForms is backed by a distinguished group of investors who recognize the transformative potential of digital manufacturing, bringing deep expertise in technology, industry, and global markets to fuel the company’s innovation and growth.",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Help Us Build The World’s Most Powerful Metal Product Manufacturing Platform.",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Careers in Advanced Manufacturing | VulcanForms",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Platform",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of an agile, high-growth team building a digital-first manufacturing system that reshapes how parts are made—where fresh ideas thrive, contributions matter, and challenge fuels innovation.",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "If you bring startup spirit—resourcefulness, bold thinking, and adaptability—thrive in a fast, collaborative environment, and want to industrialize additive manufacturing at scale, you’ve found your people.",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing in Boston, MA",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Devens, MA facility, VulcanOne, is a 160,000-sq-ft hub for industrial-scale additive manufacturing, housing advanced LPBF systems, robotics, and a central control center that powers end-to-end production.",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how VulcanForms can help you innovate faster with digital manufacturing at scale.",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.vulcanforms.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of an agile, high-growth team building a digital-first manufacturing system that reshapes how parts are made—where fresh ideas thrive, contributions matter, and challenge fuels innovation.",
+    "url": "https://www.vulcanforms.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.vulcanforms.com/people/greg-reichow/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.vulcanforms.com/people/lior-susan/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.vulcanforms.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/additive-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/industries/consumer-goods/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/industries/medical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/industries/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/people/greg-reichow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/people/lior-susan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vulcanforms.com/industries/defense/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.vulcanforms.com/wp-content/uploads/2026/11/additivemanufacturing.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.vulcanforms.com/wp-content/uploads/2025/04/Software-Nav-00.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.vulcanforms.com/wp-content/uploads/2026/11/industrial.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.vulcanforms.com/wp-content/uploads/2026/10/printer-grid-1.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "VulcanForms 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VulcanForms 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VulcanForms Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VulcanForms manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VulcanForms white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VulcanForms founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com VulcanForms",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com VulcanForms",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com VulcanForms",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com VulcanForms",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VulcanForms note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VulcanForms X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部0頁・検索12回）"
+ }
+}

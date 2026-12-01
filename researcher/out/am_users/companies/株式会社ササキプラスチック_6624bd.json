@@ -1,0 +1,764 @@
+{
+ "name": "株式会社ササキプラスチック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:32:28.059538+00:00",
+ "official_url": "http://sasapla.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒028-1101  岩手県上閉伊郡大槌町 吉里吉里第30地割9-1",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒028-1101 岩手県上閉伊郡大槌町吉里吉里第30地割9-1",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "佐々木　弘樹",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "3次元CAD/CAM、マシニングなどによる工業デザインモデル、ワーキングモデルの製作 プラスチック、アルミなどによる精密部品加工 光造形モデル作成 真空注型品およびマスターモデルの製作 治工具の製作 3次元可視化ソフトウェア 「Volume Extractor Ver.3.0」の販売およびサポート",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "15名　（男11人／女4人）",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "自動車関連メーカー 家電メーカー 空気圧機器メーカー 半導体製造装置関連メーカー",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "岩手銀行（大槌支店） 北日本銀行（大槌支店）",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "創業以来、家電製品・通信機器、自動車関連などの工業デザインモデルの試作を中心に、精密部品加工・治工具類の加工製作を得意としてまいりました",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で製作を行った、光造形モデルおよびプラスチック・アルミなどの加工品や3Dプリンターで製作した製品をご紹介いたします",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種マシニング、3DCAD/CAM、光造形システム、各種汎用機と豊富な設備で樹脂加工のエキスパートたちが高品質の製品をお届けいたします",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "光造形システムは3Dデータからダイレクトに、真空注型による複製品を作成することができます",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "積層法による高速造形のため、最短2日程度で製品を納品することも可能です",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連・家電、医療機器、食品機器を始めとする製品の試作加工も専門に行っております",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "今後もお客様の期待に応えるべく、日々技術の向上に努め、高品質の製品をお届けいたします",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "文具、レンズ、デザインモデル加工製品文具、レンズ、デザインモデル加工製品",
+    "url": "https://www.sasapla.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム製品1",
+    "url": "https://www.sasapla.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム製品2",
+    "url": "https://www.sasapla.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "図面、製品の設計図、形状・デザイン、仕様、サンプル品など、お客様から2次元データをいただきます",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "実際に製品を作成するための切削加工用プログラムは、強度設計、製品の大きさにより分解・貼りあわせが必要かどうかなど、細かな計算を行います",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "ピンなどの小物から大型ディスプレイなどの加工、または小ロット製品の加工まで当社にお任せください",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "創業以来、家電製品・通信機器、自動車関連などの工業デザインモデルの試作を中心に、精密部品加工・治工具類の加工製作を得意としてまいりました",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ササキプラスチックでは、高品質な試作モデル製作、各種精密部品加工を得意としております",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連・家電、医療機器、食品機器を始めとする製品の試作加工も専門に行っております",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "取扱い材料においては、ABS、MCナイロン、ベーク、ガラエポ、塩ビ、アルミなど、試作同様に数多くの材料を取り扱っております",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "ピンなどの小物から大型ディスプレイなどの加工、または小ロット製品の加工まで当社にお任せください",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "試作品においては、機構、モデル形状、概観など様々な角度から検査を繰り返します",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "工業デザインモデルの試作を中心に、省力化機械装置、半導体製造装置等の",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "創業以来、家電製品・通信機器、自動車関連などの工業デザインモデルの試作を中心に、精密部品加工・治工具類の加工製作を得意としてまいりました",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターにより、シリコンゴムの医療臓器モデルの製作を行っております",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場で、手術の研修やシミュレーションの際に実用されております",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザインモデル、ワーキングモデル、真空注型用マスターモデル、精密鋳造用マスターモデル、医療用モデルなど",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連・家電、医療機器、食品機器を始めとする製品の試作加工も専門に行っております",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置などの製造設備関係、省力化機械装置などの各種精密部品から、プロジェクター、FAX、プリンターなどの機構部品まで、多種多様の精密部品を製作しております",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "家庭電気機器、事務機器、通信機器、医療機器、自動車関連などの工業デザインモデルの製作を中心に、省力化機械装置、半導体製造装置などの精密樹脂部品、治工具類の加工製作を得意としております",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関係（フロントパネル、各種操作スイッチなど）、家電（携帯電話、テレビ、プリンター、FAX、コピー機器など）、医療機器、デザイン、ワーキングモデル、真空注型、精密鋳造マスターモデル",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置など、製造設備関係、省力化機械装置など精密部品、プロジェクター、FAX、コピー機など、機構部品、看板などきり文字加工",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "家庭電気機器、事務機器、通信機器、医療機器、自動車関連等の",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   },
+   {
+    "quote": "工業デザインモデルの試作を中心に、省力化機械装置、半導体製造装置等の",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "光造形システムを導入しているので、短納期・低コストの対応も可能です",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターにより、シリコンゴムの医療臓器モデルの製作を行っております",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形では、3次元CADデータを忠実に立体モデル化することができるので、機械加工では難しい複雑な形状でも製作が可能です",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "500×380～2,000×1,000のマシニングが計8台、3次元CAD/CAMは計10台、シーメット社製の光造形システム、各種汎用機と豊富な設備でご対応いたします",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形システムでは、切削加工が困難な形状（アンダーカット形状など）の製作が、短納期、低コストで可能です",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で製作を行った、光造形モデルおよびプラスチック・アルミなどの加工品や3Dプリンターで製作した製品をご紹介いたします",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種マシニング、3DCAD/CAM、光造形システム、各種汎用機と豊富な設備で樹脂加工のエキスパートたちが高品質の製品をお届けいたします",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "光造形システムは3Dデータからダイレクトに、真空注型による複製品を作成することができます",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "積層法による高速造形のため、最短2日程度で製品を納品することも可能です",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "光造形システム SOUPII 600 GS",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "光造形において、さらに詳しくはページ下部のバナーよりご参考ください",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "平成16年には工場を新設し、マシニング、光造形システムなどの設備を増設",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "sasaki-p@opal.famille.ne.jp",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD/CAM、マシニングなどによる工業デザインモデル、ワーキングモデルの製作",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.sasapla.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD／CAM",
+    "url": "https://www.sasapla.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAM",
+    "url": "https://www.sasapla.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "2.5次元CAD／CAM",
+    "url": "https://www.sasapla.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター用CAD",
+    "url": "https://www.sasapla.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "■3次元CAD/CAM、マシニング等による工業デザインモデル、ワーキングモデルの製作",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "各種マシニング、3DCAD/CAM、光造形システム、各種汎用機と豊富な設備で樹脂加工のエキスパートたちが高品質の製品をお届けいたします",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "材料におきましては、ABS、ポリカ、ジュラコン、アクリルなど多種多様の樹脂を取り扱っております",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "家庭電気機器、事務機器、通信機器、医療機器、自動車関連などの工業デザインモデルの製作を中心に、省力化機械装置、半導体製造装置などの精密樹脂部品、治工具類の加工製作を得意としております",
+    "url": "https://www.sasapla.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工においては、切削、接着、曲げ加工、穴あけなどの追加工まで一貫して行っております",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "精密樹脂部品、治工具類の加工製作を得意としております",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 ササキプラスチック ｜プラスチック加工はお任せくさい — 株式会社 ササキプラスチック ｜プラスチック加工はお任せくさい 株式会社ササキプラスチック https://www.sasapla.co.jp > プラスチック加工",
+    "url": "https://www.sasapla.co.jp/plastic",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ササキプラスチック の 事業内容 ｜高品質な試作モデル ... — 株式 会社ササキプラスチック の 事業内容 ｜高品質な試作モデル ... 株式会社ササキプラスチック https://www.sasapla.co.jp > 事業内容",
+    "url": "https://www.sasapla.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "ササキプラスチック | 企業 情報 - イプロス ものづくり — ササキプラスチック | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 樹脂・プラスチック",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   },
+   {
+    "quote": "HOME - 株式 会社ササキプラスチック — HOME - 株式 会社ササキプラスチック 株式会社ササキプラスチック https://www.sasapla.co.jp",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ササキプラスチック | 加工 会社 ナビ - 営業製作所 — 株式 会社ササキプラスチック | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 岩手県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/2Iq6VDL7znRJ",
+    "pass": 3
+   },
+   {
+    "quote": "企業詳細：株式 会社ササキプラスチック — 企業詳細：株式 会社ササキプラスチック ふるさといわて定住財団 https://www.furusato-i.or.jp > fit_search > view_company",
+    "url": "https://www.furusato-i.or.jp/fsystem/fit_search/view_company/129371813",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜株式会社 ササキプラスチック — お問い合わせ ｜株式会社 ササキプラスチック 株式会社ササキプラスチック https://www.sasapla.co.jp > お問い合わせ",
+    "url": "https://www.sasapla.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ササキプラスチック | 企業情報 - イプロス ものづくり — ササキプラスチック | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 樹脂・プラスチック",
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "pass": 3
+   },
+   {
+    "quote": "HOME - 株式会社 ササキプラスチック — HOME - 株式会社 ササキプラスチック 株式会社ササキプラスチック https://www.sasapla.co.jp",
+    "url": "https://www.sasapla.co.jp/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社ササキプラスチック",
+    "url": "https://www.sasapla.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SASAMO -（株） ササキプラスチック (@sasapla2019) / X SASAMO -（株） ササキプラスチック (@sasapla2019) / X X https://x.com > sasapla2019",
+    "url": "https://x.com/sasapla2019",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sasapla.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/plastic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/facility",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img008.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img009.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img010.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img011.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img012.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/wp-content/uploads/products_img013.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/plastic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasapla.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2071281/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sasaki-corp.jp/contact/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sasapla2019",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sasapla2019",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ササキプラスチック 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.sasapla.co.jp/plastic",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://shinko56.com/plastic.html",
+    "https://rockykasei.co.jp/lp2/index.html",
+    "https://kishimotokogyo.co.jp/archives/original-small-lot/",
+    "https://www.xeffect.com/small/",
+    "https://www.sasapla.co.jp/products"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ササキプラスチック 会社概要 事業内容",
+   "results": [
+    "https://www.sasapla.co.jp/business",
+    "https://mono.ipros.com/company/detail/2071281/",
+    "https://www.sasapla.co.jp/",
+    "https://eigyo-mfg.com/service/navi/company/2Iq6VDL7znRJ",
+    "https://www.furusato-i.or.jp/fsystem/fit_search/view_company/129371813",
+    "https://www.sasaki-mold.com/company/",
+    "https://living-in.otsuchi-iju.com/posts/sasamo",
+    "https://ja.nc-net.or.jp/company/78341/",
+    "https://www.sasapla.co.jp/facility",
+    "https://www.sasapla.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ササキプラスチック お問い合わせ メール",
+   "results": [
+    "https://www.sasapla.co.jp/contact",
+    "https://mono.ipros.com/company/detail/2071281/",
+    "https://sasaki-corp.jp/contact/",
+    "https://sasapla.shop-pro.jp/?mode=sk",
+    "https://www.sasapla.co.jp/",
+    "https://ja.nc-net.or.jp/company/78341/",
+    "https://www.sasa-ban.com/contact",
+    "https://www.sasaki-mold.com/",
+    "https://www.furusato-i.or.jp/fsystem/fit_search/view_company/129371813",
+    "https://sasapla.shop-pro.jp/customer/inquiries/new"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ササキプラスチック",
+   "results": [
+    "https://note.com/sayakatezuka/n/nfd2e3a915fda",
+    "https://note.com/suzzy_jullias/n/n6d18fddecddc",
+    "https://note.com/sasaki0306/n/nd7b982e1a718",
+    "https://note.com/sasa_webwriter/n/n3c9c845d44cc",
+    "https://note.com/hakuhodo_oi/n/nfab2910d0c7a",
+    "https://note.com/suzzy_jullias/n/nb11273e6738e",
+    "https://note.com/kurzjapan/n/nfef8e2fcaa44",
+    "https://note.com/kurinobut/n/n3540732b37a2",
+    "https://note.com/sasaki0306/n/n70b1a11708c6",
+    "https://note.com/genial_mint2400/n/n7ad29a8c9c1f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ササキプラスチック",
+   "results": [
+    "https://x.com/sasapla2019",
+    "https://x.com/minimalandism/status/2086634506673705292",
+    "https://x.com/morinoie_brook/status/2022863411403518070",
+    "https://x.com/sasaki_mutsumi/status/2112067935380636013",
+    "https://x.com/uchujin17/status/2035255775611035907",
+    "https://x.com/kaitosasaki222",
+    "https://x.com/sasaki_mutsumi/status/2058749434155196792",
+    "https://x.com/B2cqFa9CDuuokVD/status/2076878621713789411",
+    "https://x.com/jun5563/status/2018266588936638850",
+    "https://x.com/sasapla2019/status/1187266672458993665"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ササキプラスチック",
+   "results": [
+    "https://jp.linkedin.com/posts/%E9%9A%86%E4%B9%8B-%E7%AC%B9%E6%9C%A8-98554439_%E5%9B%BD%E5%86%85%E5%BE%AA%E7%92%B0%E5%88%A9%E7%94%A86%E3%81%AE%E8%AC%8E%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%82%92%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E5%A2%97%E3%82%84%E3%81%9B%E3%82%8B%E3%81%8B-activity-7296309624041783296-_kXt",
+    "https://jp.linkedin.com/pub/dir/Nobuaki/Sasaki/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/%E9%9A%86%E4%B9%8B-%E7%AC%B9%E6%9C%A8-98554439",
+    "https://jp.linkedin.com/in/tatsuki-sasaki-81182820a",
+    "https://jp.linkedin.com/in/haruno-sasaki-a98905326",
+    "https://my.linkedin.com/in/kyoko-sasaki-bb5573238",
+    "https://jp.linkedin.com/in/%E4%B8%87%E5%AF%BF%E7%94%B7-%E6%B8%A1%E9%83%A8-2a30b6192",
+    "https://jp.linkedin.com/in/kozue-sasaki-08a97b32b",
+    "https://jp.linkedin.com/in/shiho-sasaki-3451841",
+    "https://www.linkedin.com/news/story/%E5%86%8D%E7%94%9Fpet-%E9%96%A2%E9%80%A3%E4%BC%81%E6%A5%AD%E3%81%AE%E5%8B%95%E3%81%8D%E5%BA%83%E3%81%8C%E3%82%8B-4905908/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ササキプラスチック",
+   "results": [
+    "https://www.facebook.com/SasakiChemical/posts/%E9%AB%98%E6%A9%9F%E8%83%BD%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%B4%E3%83%A0%E5%B1%952023%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99-2%E6%9C%889%E6%97%A5%E6%9C%A810%E6%97%A5%E9%87%91%E3%81%AB-%E5%A4%A7%E9%98%AA%E7%94%A3%E6%A5%AD%E5%89%B5%E9%80%A0%E9%A4%A8%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8B-%E9%AB%98%E6%A9%9F%E8%83%BD%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%B4%E3%83%A0%E5%B1%952023%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E6%9C%AC%E5%B1%95%E7%A4%BA%E4%BC%9A%E3%81%AF%E3%83%97%E3%83%A9/512758697511655/",
+    "https://www.facebook.com/inspiral.seijo/posts/woow%E3%82%88%E3%82%8A%E3%82%AB%E3%83%A9%E3%83%95%E3%83%AB%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%81%AEblack-jack-%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B-%E3%82%B5%E3%82%A4%E3%83%89%E3%81%AB%E3%83%AF%E3%83%B3%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%8C%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AA%E3%81%93%E3%81%A1%E3%82%89-%E5%80%8B%E6%80%A7%E6%B4%BE%E5%A4%89%E5%BD%A2%E3%83%98%E3%82%AD%E3%82%B5%E3%82%B4%E3%83%B3%E3%81%A8%E3%83%95%E3%82%A7%E3%83%9F%E3%83%8B%E3%83%B3%E3%81%AA%E3%82%AD%E3%83%A3/1771364568332595/",
+    "https://www.facebook.com/SasakiChemical/posts/%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8A%E5%85%AC%E9%96%8B%E5%BD%93%E7%A4%BE%E8%A3%BD%E5%93%81%E3%83%89%E3%83%A9%E3%82%A4%E3%82%AD%E3%83%BC%E3%83%97%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB%E5%BD%93%E7%A4%BE%E3%81%AF7%E6%9C%8827%E6%97%A5%E6%B0%B47%E6%9C%8829%E6%97%A5%E9%87%91%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8B%E5%95%86%E5%93%81%E9%96%8B%E7%99%BA%E6%94%AF%E6%8F%B4%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%8C%85%E8%A3%85%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3expo%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E6%98%8E%E6%97%A5%E3%81%8B%E3%82%89%E3%81%AE%E9%96%8B%E5%82%AC/2177337159094845/",
+    "https://www.facebook.com/masahiko.sasaki.980/",
+    "https://www.facebook.com/SasakiChemical/posts/%E3%81%8A%E3%81%8B%E3%81%92%E3%81%95%E3%81%BE%E3%81%A7%E9%AB%98%E6%A9%9F%E8%83%BD%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%B4%E3%83%A0%E5%B1%952023%E3%81%AF%E7%9B%9B%E6%B3%81%E3%81%AE%E3%81%86%E3%81%A1%E3%81%AB%E7%B5%82%E4%BA%86%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F2023%E5%B9%B42%E6%9C%889%E6%97%A5%E6%B0%B410%E6%97%A5%E6%9C%A8%E5%A4%A7%E9%98%AA%E7%94%A3%E6%A5%AD%E5%89%B5%E9%80%A0%E9%A4%A8%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E9%AB%98%E6%A9%9F%E8%83%BD%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%B4%E3%83%A0%E5%B1%95/523350486452476/",
+    "https://www.facebook.com/kinjojapan/videos/no-plastic-no-glass-made-in-japan-this-summer-with-kinjo-japan-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%81%A7%E3%82%82%E3%81%AA%E3%81%84-%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%A7%E3%82%82%E3%81%AA/1023313906768053/",
+    "https://www.facebook.com/michimasa.sasaki/posts/%E5%B0%8F%E5%8D%83%E8%B0%B7-%E5%8D%94%E5%92%8C%E5%B7%A5%E6%A5%AD-%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99ipf-japan-%E5%9B%BD%E9%9A%9B%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%82%A2official-site/29052001021108525/",
+    "https://www.facebook.com/hammerrock.repair/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E9%9D%B4%E3%81%8B%E3%81%95%E3%81%8B%E3%81%B0%E3%82%93%E4%BF%AE%E7%90%86%E5%90%88%E3%82%AB%E3%82%AE%E4%BD%9C%E8%A3%BD%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%9E%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF%E3%81%A7%E3%81%99%E6%9C%AC%E6%97%A5%E3%81%AF%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%83%91%E3%83%BC%E3%83%84%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF2way%E3%83%90%E3%83%83%E3%82%B0%E3%81%AE%E3%83%97%E3%83%A9%E3%83%91%E3%83%BC%E3%83%84%E3%81%8C%E5%A3%8A%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%A8%E3%81%84%E3%81%86%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%A7/1095587292367533/",
+    "https://www.facebook.com/100063455143725/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%81%95%E3%81%95%E3%81%8D%E7%89%A7%E5%A0%B4%E3%82%AB%E3%83%95%E3%82%A7%E3%81%A7%E3%81%99%E6%9A%91%E3%81%84%E6%97%A5%E3%81%8C%E7%B6%9A%E3%81%84%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%AD%E7%86%B1%E4%B8%AD%E7%97%87%E3%82%84%E8%84%B1%E6%B0%B4%E7%97%87%E7%8A%B6%E3%81%AA%E3%81%A9%E3%81%8A%E6%B0%97%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%81%8A%E9%81%8E%E3%81%94%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%95%E3%81%A6%E3%81%84%E3%81%A4%E3%82%82%E3%81%95%E3%81%95%E3%81%8D%E7%89%9B%E4%B9%B3%E3%82%92%E3%81%94%E6%84%9B%E9%A3%B2%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%81%95%E3%81%95/1644545364337286/",
+    "https://www.facebook.com/sasapla.iwate/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ササキプラスチック note 社長",
+   "results": [
+    "https://www.sasapla.co.jp/",
+    "https://www.furusato-i.or.jp/fsystem/fit_search/view_company/129371813",
+    "https://living-in.otsuchi-iju.com/posts/sasamo",
+    "https://ja.nc-net.or.jp/company/78341/",
+    "https://mono.ipros.com/company/detail/2071281/",
+    "https://note.com/joseishacho/n/na87bdb270e5f",
+    "https://eigyo-mfg.com/service/navi/company/2Iq6VDL7znRJ",
+    "https://ameblo.jp/otsuchi-arifes/entry-12486986492.html",
+    "https://x.com/sasapla2019",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ササキプラスチック X 投稿",
+   "results": [
+    "https://x.com/sasapla2019",
+    "https://www.sasapla.co.jp/",
+    "https://living-in.otsuchi-iju.com/posts/sasamo",
+    "https://ja.nc-net.or.jp/company/78341/",
+    "https://www.furusato-i.or.jp/fsystem/fit_search/view_company/129371813",
+    "https://www.instagram.com/sasaki_modeling/",
+    "https://ameblo.jp/otsuchi-arifes/entry-12486986492.html",
+    "https://www.plaparts-medical.com/list/sasaki.html",
+    "https://x.com/sasapla2019/status/1187266672458993665",
+    "https://www.sasapla.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部11頁・検索9回）"
+ }
+}

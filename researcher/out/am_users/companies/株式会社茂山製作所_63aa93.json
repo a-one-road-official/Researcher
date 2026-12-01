@@ -1,0 +1,450 @@
+{
+ "name": "株式会社茂山製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:53:08.507285+00:00",
+ "official_url": "http://www.shigeyama-ss.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "本社工場 〒350-1155　埼玉県川越市下赤坂651-6",
+    "url": "https://www.shigeyama-ss.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "自動車、半導体、光ファイバー、事務機器、医療機器関連の精密切削加工及び プラスチック射出成形加工",
+    "url": "https://www.shigeyama-ss.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　茂山 裕一",
+    "url": "https://www.shigeyama-ss.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "切削加工品やプラスチック成形品の試作はもちろん、量産加工に関して、製造現場の観点より、より良いご提案をさせていただきます",
+    "url": "https://www.shigeyama-ss.com/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "SHIGEYAMA MANUFACTURING CO.,LTD.",
+    "url": "https://www.shigeyama-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SHIGEYAMA MANUFACTURING CO.,LTD.",
+    "url": "https://www.shigeyama-ss.com/%E3%81%8A%E5%95%8F%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "SHIGEYAMA MANUFACTURING CO.,LTD.",
+    "url": "https://www.shigeyama-ss.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "SHIGEYAMA MANUFACTURING CO.,LTD.",
+    "url": "https://www.shigeyama-ss.com/%E6%B2%BF%E9%9D%A9/",
+    "pass": 1
+   },
+   {
+    "quote": "SHIGEYAMA MANUFACTURING CO.,LTD.",
+    "url": "https://www.shigeyama-ss.com/%E8%A3%BD%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "quote": "SHIGEYAMA MANUFACTURING CO.,LTD.",
+    "url": "https://www.shigeyama-ss.com/%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.shigeyama-ss.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "SHIGEYAMA MANUFACTURING CO.,LTD.",
+    "url": "https://www.shigeyama-ss.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "https://shigeyamajpn.jimdo.com/会社概要/",
+    "url": "https://salesnow.jp/db/companies/jcbbaws85wef0med",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "電話またはFAXでのお問い合わせは下記までどうぞ！",
+    "url": "https://www.shigeyama-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 切削加工及びプラスチック加工は、㈱茂山製作所グループへ",
+    "url": "https://www.shigeyama-ss.com/%E3%81%8A%E5%95%8F%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "電話またはFAXでのお問い合わせは下記までどうぞ！",
+    "url": "https://www.shigeyama-ss.com/%E3%81%8A%E5%95%8F%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "電話またはFAXでのお問い合わせは下記までどうぞ！",
+    "url": "https://www.shigeyama-ss.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "電話またはFAXでのお問い合わせは下記までどうぞ！",
+    "url": "https://www.shigeyama-ss.com/%E6%B2%BF%E9%9D%A9/",
+    "pass": 1
+   },
+   {
+    "quote": "電話またはFAXでのお問い合わせは下記までどうぞ！",
+    "url": "https://www.shigeyama-ss.com/%E8%A3%BD%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "quote": "電話またはFAXでのお問い合わせは下記までどうぞ！",
+    "url": "https://www.shigeyama-ss.com/%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.shigeyama-ss.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.shigeyama-ss.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.shigeyama-ss.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.shigeyama-ss.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.shigeyama-ss.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "電話またはFAXでのお問い合わせは下記までどうぞ！",
+    "url": "https://www.shigeyama-ss.com/about/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車、半導体、光ファイバー、事務機器、医療機器関連の精密切削加工及び",
+    "url": "https://www.shigeyama-ss.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社茂山製作所は製造 / 車・乗り物 / 機械系 / 化学（細分類: 金属部品製造、自動車部品製造、半導体）に関連する企業として掲載されています",
+    "url": "https://salesnow.jp/db/companies/jcbbaws85wef0med",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社茂山製作所には精密機器部品製造事業、自動車部品製作事業、射出成型加工事業、金属加工事業、サンプル製造事業などの事業タグが紐づいています",
+    "url": "https://salesnow.jp/db/companies/jcbbaws85wef0med",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品 - 切削加工及びプラスチック加工は、㈱茂山製作所グループへ",
+    "url": "https://www.shigeyama-ss.com/%E8%A3%BD%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、高精度な加工技術を駆使して、さまざまな産業分野に対応できる製品を提供しています",
+    "url": "https://salesnow.jp/db/companies/jcbbaws85wef0med",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社茂山製作所 - 会社概要 — 企業プロフィール 企業名 株式会社茂山製作所 企業名かな しげやませいさくしょ 住所 〒350-1155 埼玉県川越市下赤坂651-6 代表者名 代表取締役 茂山剛廉 ホームページ 株式会社茂山製作所のホームページ",
+    "url": "https://www.atengineer.com/pr/shigecom/company",
+    "pass": 3
+   },
+   {
+    "quote": "茂山製作所は真鍮・ステンレスの切削加工 - 切削加工及びプラスチック... — サイズは、25トン～100トンです。 昨年、キーエンスの最新の画像測定器を導入し、検査精度を上げ、同時に生産の効率化をはかっております。 切削加工及びプラスチック射出成形は、埼玉県の㈱茂山製作所グループへお任せください。",
+    "url": "https://www.shigeyama-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社茂山製作所の会社概要・従業員15名【2026年最新】| SalesNow ... — Jul 29, 2025 · 株式会社茂山製作所の会社概要・事業内容。従業員数約15人（推定）、1969-04設立、未上場。SalesNow DBで最新の企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcbbaws85wef0med",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社茂山製作所（埼玉県川越市） 概要 - 企業情報 — Oct 5, 2015 · 株式会社茂山製作所 HOME 概要 所在地 〒350-1155 埼玉県川越市大字下赤坂651番地6 アクセス (Map) TEL FAX 従業員数 事業内容 茂山剛廉 049-263-6793 049-266-1178",
+    "url": "https://data-link-plus.com/jp/corporation/2030001054890",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 切削加工及びプラスチック加工は、㈱茂山製作所グルー... — フェイスブックページ開設しました What's New！ お問い合わせ・ご相談は お問い合わせメールフォーム e-mail でお問い合わせ yuichi@shigeyama-ss.com",
+    "url": "https://www.shigeyama-ss.com/お問合わせ/",
+    "pass": 3
+   },
+   {
+    "quote": "製品 - 切削加工及びプラスチック加工は、㈱茂山製作所グループへ — 金属加工の製品例です。 フェイスブックページ開設しました What's New！ お問い合わせ・ご相談は お問い合わせメールフォーム e-mail でお問い合わせ yuichi@shigeyama-ss.com",
+    "url": "https://www.shigeyama-ss.com/製品/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 茂山製作所、株式会社 新和技研 株式会社 茂山製作所、株式会社 新和技研 0likes 0followers Follow Posts",
+    "url": "https://www.facebook.com/株式会社-茂山製作所株式会社-新和技研-373040262754597/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Yuichi Shigeyama - Facebook Yuichi Shigeyama 株式会社 茂山製作所、株式会社 新和技研 · 城西大学付属川越高等学校 Works at 株式会社 茂山製作所、株式会社 新和技研",
+    "url": "https://www.facebook.com/yuichi.shigeyama/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.shigeyama-ss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigeyama-ss.com/%E3%81%8A%E5%95%8F%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigeyama-ss.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigeyama-ss.com/%E6%B2%BF%E9%9D%A9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigeyama-ss.com/%E8%A3%BD%E5%93%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigeyama-ss.com/%E8%A8%AD%E5%82%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigeyama-ss.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigeyama-ss.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=120x120:mode=crop:format=jpg/path/s05f8e70cca5ab995/image/i345101c22fafe5be/version/1391480288/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=120x120:mode=crop:format=jpg/path/s05f8e70cca5ab995/image/ieb9b02e2d5474948/version/1391480288/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=120x120:mode=crop:format=jpg/path/s05f8e70cca5ab995/image/i208d8090e4789129/version/1391480288/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=120x120:mode=crop:format=jpg/path/s05f8e70cca5ab995/image/ie9e628a01ce1c30f/version/1391480288/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=120x120:mode=crop:format=jpg/path/s05f8e70cca5ab995/image/ic9d686a709a47e35/version/1391480288/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=120x120:mode=crop:format=jpg/path/s05f8e70cca5ab995/image/i5c12a06fd753ef6b/version/1391480288/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=120x120:mode=crop:format=jpg/path/s05f8e70cca5ab995/image/ifff5ab496f46cd12/version/1391480288/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.atengineer.com/pr/shigecom/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesnow.jp/db/companies/jcbbaws85wef0med",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motoyama-cp.co.jp/inquire/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-茂山製作所株式会社-新和技研-373040262754597/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yuichi.shigeyama/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "茂山製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "茂山製作所 会社概要 事業内容",
+   "results": [
+    "https://www.atengineer.com/pr/shigecom/company",
+    "https://www.shigeyama-ss.com/",
+    "https://salesnow.jp/db/companies/jcbbaws85wef0med",
+    "https://www.motoyama-cp.co.jp/company/",
+    "https://data-link-plus.com/jp/corporation/2030001054890",
+    "https://www.shigeyama-ss.com/会社概要/",
+    "https://www.motoyama-cp.co.jp/company/corporate.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "茂山製作所 お問い合わせ メール",
+   "results": [
+    "https://www.shigeyama-ss.com/お問合わせ/",
+    "https://www.motoyama-cp.co.jp/inquire/",
+    "https://www.shigeyama-ss.com/製品/",
+    "https://www.maruyama.co.jp/contact/index.html",
+    "https://motoyama-seisaku.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/78598/inquiry/input/",
+    "https://www.shigeyamagumi.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 茂山製作所",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/ricksacknon/all",
+    "https://note.com/murata_pr/n/n654ef39cd8e3",
+    "https://note.com/semiconnavi/n/n5762f7547b71",
+    "https://note.com/semicontimes/n/n0ec8962447d2",
+    "https://note.com/rerere_workar/n/n79c069caf802"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 茂山製作所",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/l3c4ji",
+    "https://x.com/shigeru0909",
+    "https://x.com/dojishigeyama",
+    "https://x.com/IppeiShigeyama",
+    "https://x.com/club_soja",
+    "https://x.com/sos0075"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 茂山製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 茂山製作所",
+   "results": [
+    "https://www.facebook.com/株式会社-茂山製作所株式会社-新和技研-373040262754597/about/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/profile.php/?id=61566543327620",
+    "https://www.facebook.com/yuichi.shigeyama/",
+    "https://www.facebook.com/profile.php/?id=100004246621136",
+    "https://www.facebook.com/shigyama.mitsuo/",
+    "https://www.facebook.com/senzaburo/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "茂山製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "茂山製作所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部5頁・検索9回）"
+ }
+}

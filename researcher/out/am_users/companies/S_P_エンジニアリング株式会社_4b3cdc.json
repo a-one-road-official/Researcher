@@ -1,0 +1,342 @@
+{
+ "name": "S.P.エンジニアリング株式会社",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T08:37:30.363358+00:00",
+ "official_url": "http://www.sp-eng.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "新住所",
+    "value": "〒317-0073 茨城県日立市幸町2-6-13 弓山ビル3F 移転に伴い不通となっていた電話・ファックスは復旧し、従来どおりの番号でご利用いただけます",
+    "url": "https://www.sp-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "（本社）〒979-1308　福島県双葉郡大熊町大字下野上字清水 ２３０番地 （支店）〒317-0073　茨城県日立市幸町2丁目6番13号 弓山ビル3F",
+    "url": "https://www.sp-eng.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "大塚 和慶",
+    "url": "https://www.sp-eng.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「開発品なので少量対応してくれるメーカーがない」等々",
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "国立研究開発法人宇宙航空研究開発機構（ＪＡＸＡ）",
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "主なWeb会議アプリに対応（Zoom、M-Teams、G-Meet、Skype、他）",
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "S.P.エンジニアリング | 企業 情報 | イプロスものづくり — S.P.エンジニアリング | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - S.P.エンジニアリング株式会社 — 会社情報 - S.P.エンジニアリング株式会社 S.P.エンジニアリング株式会社 https://www.sp-eng.co.jp > about",
+    "url": "https://www.sp-eng.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "S.P.エンジニアリング 株式 会社 の企業 情報 | バフェット・コード — S.P.エンジニアリング 株式 会社 の企業 情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/817osva435/",
+    "pass": 3
+   },
+   {
+    "quote": "S.P.エンジニアリング 株式 会社 | お店やサービスを見つける ... — S.P.エンジニアリング 株式 会社 | お店やサービスを見つける ... Bizloop（ビズループ）サーチ https://www.bizloop.jp > ...",
+    "url": "https://www.bizloop.jp/n121693/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | S.P.エンジニアリング 株式会社 — お問い合わせ | S.P.エンジニアリング 株式会社 S.P.エンジニアリング株式会社 https://www.sp-eng.co.jp > contact",
+    "url": "https://www.sp-eng.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "S.P.エンジニアリング | 企業情報 | イプロスものづくり — S.P.エンジニアリング | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sp-eng.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sp-eng.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2004926/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/817osva435/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sp.staffservice-engineering.jp/form/inquiry/entry1.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eng.nipponsteel.com/enquete/all/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "S.P.エンジニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.zen.co.jp/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://sp-w.co.jp/performance/118",
+    "https://mono.ipros.com/company/detail/2004926/catalog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "S.P.エンジニアリング 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2004926/",
+    "https://www.sp-eng.co.jp/about/",
+    "https://www.buffett-code.com/company/817osva435/",
+    "https://jimo-navi.com/company/s-p-%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://www.bizloop.jp/n121693/",
+    "https://jobhakase.com/archives/67269",
+    "https://www.openwork.jp/company.php?m_id=a0C10000011FJd6",
+    "https://ja.nc-net.or.jp/company/84971/",
+    "https://www.jfe-eng.co.jp/information/company.html",
+    "https://sbengineering.co.jp/company/overview"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "S.P.エンジニアリング お問い合わせ メール",
+   "results": [
+    "https://www.sp-eng.co.jp/contact/",
+    "https://sp.staffservice-engineering.jp/form/inquiry/entry1.php",
+    "https://www.eng.nipponsteel.com/enquete/all/",
+    "https://www.agec.co.jp/contact/sunsep/",
+    "https://mono.ipros.com/company/detail/2004926/",
+    "https://central-eng.co.jp/contact",
+    "https://socialsolution.omron.com/field-engineering/inquiry/other.html",
+    "https://www.toyo-eng.com/jp/ja/contacts/",
+    "https://www.toyobo-eng.co.jp/contact-us/",
+    "https://www.spinc-jp.com/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com S.P.エンジニアリング",
+   "results": [
+    "https://note.com/iwatatool_mgzn/n/n259c7bbcfe8d",
+    "https://note.com/iwatatool_mgzn/n/n2aaa642705ee",
+    "https://note.com/hiramoto/n/nccf19ffd1781",
+    "https://note.com/iwatatool_mgzn/n/n71f114b7d223",
+    "https://note.com/iwatatool_mgzn",
+    "https://note.com/phonon_036/n/n181b3fb8cd5a",
+    "https://note.com/iwatatool_mgzn/n/n3c424a35ff7d",
+    "https://note.com/indy_amano_2020/n/n1e2484f4f211",
+    "https://note.com/tomyukz/n/n1a08225dc3f4",
+    "https://note.com/atelier_delta/n/n8fffd23e5c74"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com S.P.エンジニアリング",
+   "results": [
+    "https://x.com/nikkei_startup/status/2047088433945055589",
+    "https://x.com/g7z5e/status/2054020601074114599",
+    "https://x.com/USAndHyderabad/status/2077670240029376786",
+    "https://x.com/yokohama_koho/status/2118614881335394576",
+    "https://x.com/PennEngineers/status/2114713922150228139",
+    "https://x.com/har1101mony/status/2125061856528384122",
+    "https://x.com/spuvsn/status/2126618786581331993",
+    "https://x.com/Matsumoto_EG",
+    "https://x.com/IITKanpur/status/1838449013072495076",
+    "https://x.com/OrhanErgunCCDE/status/2096576673013432557"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com S.P.エンジニアリング",
+   "results": [
+    "https://www.linkedin.com/company/sp-engineering-inc",
+    "https://www.linkedin.com/company/sp-engineeringinc",
+    "https://www.linkedin.com/company/sp-engineers-ltd.",
+    "https://in.linkedin.com/company/sp-engineers",
+    "https://uk.linkedin.com/company/sp-engineering-ltd",
+    "https://in.linkedin.com/in/sp-engineering-432449241",
+    "https://am.linkedin.com/company/s-p-engineeringhk",
+    "https://www.linkedin.com/company/sp-projects-engineering-solutions",
+    "https://sg.linkedin.com/company/shapoorji-pallonji-energy",
+    "https://www.linkedin.com/in/shaukat-khan-63ba5811"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com S.P.エンジニアリング",
+   "results": [
+    "https://www.facebook.com/SPTUNED/",
+    "https://www.facebook.com/sp.engineering.inc/",
+    "https://www.facebook.com/p/SP-Engineering-100063521155980/",
+    "https://www.facebook.com/SP-Engineering-234013900569/community/?locale=ja_JP",
+    "https://www.facebook.com/Ramakantpathaksiwan/",
+    "https://www.facebook.com/p/SP-Engineering-Construction-61582620507071/",
+    "https://www.facebook.com/sp.engineering.consultancy/",
+    "https://www.facebook.com/105678902832430",
+    "https://www.facebook.com/p/SP-Engineering-and-Construction-100054450986448/",
+    "https://www.facebook.com/spautoeng/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "S.P.エンジニアリング note 社長",
+   "results": [
+    "https://note.com/mystar_group/all",
+    "https://www.sp-eng.co.jp/about/",
+    "https://note.com/mystar_group/n/n71657bc63530",
+    "https://note.com/sge_k_com/n/n5575936bb2ad",
+    "https://www.joyobank.co.jp/enterpri/monozukuri/2014/07/7-1-07-163.html",
+    "https://blog.styleport.co.jp/m/m7129aafafefa/hashtag/SP%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2",
+    "https://note.com/mystar_group/m/me84ab530d172",
+    "https://note.com/mystar_group/m/mba91700a1639",
+    "https://engineerteam.note.jp/",
+    "https://compalyze.co.jp/company/9380001035890"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "S.P.エンジニアリング X 投稿",
+   "results": [
+    "https://www.sp-eng.co.jp/",
+    "https://www.joyobank.co.jp/enterpri/monozukuri/2014/07/7-1-07-163.html",
+    "https://mono.ipros.com/company/detail/2004926/",
+    "https://x.com/sp",
+    "https://www.spacex.com/",
+    "https://www.sp-eng.co.jp/about/",
+    "https://zenn.dev/bitkey_dev/articles/0db9b5394b9ee0",
+    "https://www.aimspress.com/journal/mbe",
+    "https://x.com/FSengineering_0",
+    "https://x.com/SakamotoENG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

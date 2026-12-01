@@ -1,0 +1,948 @@
+{
+ "name": "QuantumDiamonds",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜未接触",
+ "researched_at": "2026-12-01T08:47:57.573460+00:00",
+ "official_url": "https://www.qd-st.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$19,000",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$7,700,000",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Friedenstr. 18, München, 81671, DE",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2022",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bavarian Deputy Minister-President and German Federal Ministry for Economic Affairs (BMWE) visit as QuantumDiamonds opens first section of its new Munich production facility",
+    "url": "https://www.qd-st.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our 3-Step Hiring Process",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This is your chance to showcase your technical expertise. You will be given a brief technical case study prior to the call, setting the stage for our discussion. Applicable to all the technical roles.",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You get the opportunity to meet the team and visit our labs. This includes a final interview with our CEO, Kevin, and our CTO, Fleming.",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "How can I prepare for the technical interview?",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We want everyone who interviews with QuantumDiamonds to feel set up for success! You can read our",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "of the principles of Quantum Diamond microscopes",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Absolutely. We’re growing fast, and we’re always interested in people who bring something new. Send us your profile through our",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are a group of physicists, engineers, and builders turning quantum science into production-ready hardware. Our team combines academic depth with startup execution, bringing experience from leading institutions and companies like TUM, ETH Zurich, LMU, Harvard, McKinsey, Intel, Airbus, and Infineon.",
+    "url": "https://www.qd-st.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our advisors ran failure analysis at TSMC and process control at Applied Materials, led product and business development at ASML, and built the TU Munich lab where our research was born.",
+    "url": "https://www.qd-st.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Dominik Bucher",
+    "url": "https://www.qd-st.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "TUM Professor Quantum Sensing - Built Quantum Lab at TUM",
+    "url": "https://www.qd-st.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Former Director of Process Control at Applied Materials",
+    "url": "https://www.qd-st.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Director Product Marketing & Business Dev. at ASML",
+    "url": "https://www.qd-st.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Official product launch of QDm.0 microscope",
+    "url": "https://www.qd-st.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Bavarian Deputy Minister-President and German Federal Ministry for Economic Affairs (BMWE) visit as QuantumDiamonds opens first section of its new Munich production facility",
+    "url": "https://www.qd-st.com/ja-jp",
+    "pass": 1
+   },
+   {
+    "quote": "Proceed to use case details",
+    "url": "https://www.qd-st.com/book-a-demo",
+    "pass": 1
+   },
+   {
+    "quote": "Return to previous step",
+    "url": "https://www.qd-st.com/book-a-demo",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Dominik Bucher",
+    "url": "https://www.qd-st.com/ja-jp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Proceed to use case details",
+    "url": "https://www.qd-st.com/ja-jp/book-a-demo",
+    "pass": 1
+   },
+   {
+    "quote": "Return to previous step",
+    "url": "https://www.qd-st.com/ja-jp/book-a-demo",
+    "pass": 1
+   },
+   {
+    "quote": "QuantumDiamonds GmbH of Munich, Germany, which is developing and manufacturing semiconductor testing systems based on diamond quantum sensing technology, has appointed Peter Lemmens as managing director Asia, signalling its commitment to establishing a lasting, on-the-ground presence in the region.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "Where conventional optical methods require destructive layer-by-layer analysis, QDM can localize faults in minutes, dramatically compressing failure analysis cycles and improving manufacturing yield.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "The race to produce more chips is on, and Europe is in.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": ", a German startup that applies a novel approach to inspecting chips.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "With the approval of the European Commission, it has been granted",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "provided by Germany’s federal economy ministry and the state of Bavaria. The startup will use it to set up a new facility for the production of semiconductor testing equipment in Munich as part of a",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "CEO Kevin Berghoff told TechCrunch that raising the round was a fairly quick process, as QuantumDiamonds was able to demonstrate customer pull. “We work with almost everyone in the chip ecosystem,” he said. With huge demand for all kinds of chips, there’s just as much demand for solutions to speed up the manufacturing process and improve the output.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "By compressing a defect detection process that usually takes weeks into a two-minute inspection that doesn’t stop production lines, QuantumDiamonds claims that it can help the likes of Taiwan-based Foundries and Korea’s Memory Makers save hundreds of millions of dollars.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "This means that its hardware is typically paid back entirely within a couple of months, Berghoff said. It also leaves room to cover the subscription fee that the startup charges for on-site support and for its software, which interprets the data and usually gives clients a strong indication of what they should address in their manufacturing process.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Behind the scenes, this happens to be one of the first actual use cases of quantum technology — unlike chips, quantum sensing is already operational in its ability to generate magnetic fields that detect defects with high precision, and that’s all customers care about. “They couldn’t care less about it being quantum,” Berghoff said with a laugh.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "As a freelance reporter at TechCrunch since 2021, she has covered a large range of startup-related topics including AI, fintech & insurtech, SaaS & pricing, and global venture capital trends.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Anna has moderated panels and conducted onstage interviews at industry events of all sizes, including major tech conferences such as TechCrunch Disrupt, 4YFN, South Summit, TNW Conference, VivaTech, and many more.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductors, Failure Analysis, Nondestructive Testing, Yield Improvement",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds has approximately",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.",
+    "url": "https://www.qd-st.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This is your chance to showcase your technical expertise. You will be given a brief technical case study prior to the call, setting the stage for our discussion. Applicable to all the technical roles.",
+    "url": "https://www.qd-st.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.",
+    "url": "https://www.qd-st.com/ja-jp",
+    "pass": 1
+   },
+   {
+    "quote": "QuantumDiamonds GmbH of Munich, Germany, which is developing and manufacturing semiconductor testing systems based on diamond quantum sensing technology, has appointed Peter Lemmens as managing director Asia, signalling its commitment to establishing a lasting, on-the-ground presence in the region.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "Where conventional optical methods require destructive layer-by-layer analysis, QDM can localize faults in minutes, dramatically compressing failure analysis cycles and improving manufacturing yield.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds says that nine of the world’s top ten semiconductor manufacturers are already engaged with it, with active customer interest across Taiwan, Japan and Korea. In March it announced its first deployments across commercial environments in the USA and Taiwan.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "With EU backing, QuantumDiamonds aims to speed up chip manufacturing | TechCrunch",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "With EU backing, QuantumDiamonds aims to speed up chip manufacturing",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": ", the Dutch company that has a near-monopoly on manufacturing the machines used for chipmaking, may soon no longer be an isolated success story.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "CEO Kevin Berghoff told TechCrunch that raising the round was a fairly quick process, as QuantumDiamonds was able to demonstrate customer pull. “We work with almost everyone in the chip ecosystem,” he said. With huge demand for all kinds of chips, there’s just as much demand for solutions to speed up the manufacturing process and improve the output.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "By compressing a defect detection process that usually takes weeks into a two-minute inspection that doesn’t stop production lines, QuantumDiamonds claims that it can help the likes of Taiwan-based Foundries and Korea’s Memory Makers save hundreds of millions of dollars.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "This means that its hardware is typically paid back entirely within a couple of months, Berghoff said. It also leaves room to cover the subscription fee that the startup charges for on-site support and for its software, which interprets the data and usually gives clients a strong indication of what they should address in their manufacturing process.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Large competitors including “100 billion market-capped U.S.-based inspection companies” will likely adapt at some point, but QuantumDiamonds has first-mover advantage, Berghoff said. “There is no U.S. or Asian company that has shipped those tools.” The startup is already out of the lab, and on its way to moving from its clients’ labs to their fabs — the semiconductor manufacturing plants.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor Manufacturing",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本でも、東京科学大学発の",
+    "url": "https://frontjour.com/column/global/quantum-diamonds",
+    "pass": 3
+   },
+   {
+    "quote": "主な出典：QuantumDiamonds 公式（会社サイト／プレスリリース）、TUM Venture Labs、東京エレクトロン、Thermo Fisher Scientific、arXiv掲載論文、東北大学のプレスリリース",
+    "url": "https://frontjour.com/column/global/quantum-diamonds",
+    "pass": 3
+   },
+   {
+    "quote": "His network spans the highest levels of the semiconductor ecosystems in Taiwan, Japan and Korea, including TSMC, Samsung, ASE, UMC and leading global IDMs, positioning him to drive adoption of QuantumDiamonds’ technology at scale, the firm reckons.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds says that nine of the world’s top ten semiconductor manufacturers are already engaged with it, with active customer interest across Taiwan, Japan and Korea. In March it announced its first deployments across commercial environments in the USA and Taiwan.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "QuantumDiamonds、ユーロフィンズEAGラボに米国初の量子センシングシ... — Apr 9, 2026 · QuantumDiamonds GmbH （ミュンヘン拠点のダイヤモンド量子センシング専門企業）は、米国で初めてとなる QD m.1 システムを、カリフォルニア州サニーベールにある ユーロフィンズEAGラボラトリーズ に無事設置しました。今回の導入は、同社が初期製品発表から北米の半導体エコシステムへの本格的 ...",
+    "url": "https://quantumbusinessmagazine.com/2026/04/09/quantumdiamonds、ユーロフィンズeagラボに米国初の量子センシ/",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds — Enabling next-gen chip manufacturing through quantum sensing for semiconductor failure analysis.",
+    "url": "https://www.qd-st.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "Quantum Diamonds — QuantumDiamonds develops and deploys next-gen semiconductor testing tools for the advanced packaging era, while offering in-house failure analysis with quantum sensing as a service.",
+    "url": "https://www.qd-st.com/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の不良を見つける「ダイヤモンド量子センサー」｜QuantumDiamon... — Sep 14, 2026 · ダイヤモンドの量子センサーで半導体チップ内部の電流を画像にし、不良の位置を非破壊で特定する検査装置を開発するドイツのQuantumDiamonds。仕組み、米国・台湾の解析会社への導入、約9,100万ユーロの資金確保を解説します。",
+    "url": "https://frontjour.com/column/global/quantum-diamonds",
+    "pass": 3
+   },
+   {
+    "quote": "€91Mの衝撃！量子ダイヤモンドが半導体検査の未来をどう変えるか — Jul 11, 2026 · 日本へのメッセージ: 日本は半導体検査装置で世界的な強みを持つ（アドバンテスト、レーザーテックなど）。 QuantumDiamondsのような量子センサー企業は、こうした既存の検査装置メーカーにとって競合にも提携先にもなり得る。",
+    "url": "https://note.com/qnews_channel/n/nac32f522b4bb",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds — Enabling next-gen chip manufacturing through quantum sensing for semiconductor failure analysis.",
+    "url": "https://www.qd-st.com/",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds — QuantumDiamonds develops and deploys next-gen semiconductor testing tools for the advanced packaging era, while offering in-house failure analysis with quantum sensing as a service.",
+    "url": "https://www.qd-st.com/",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds - LinkedIn — QuantumDiamonds | 14,797 followers on LinkedIn. We deploy innovative metrology and analysis tools that leverage quantum sensing for the semiconductor industry. | QD develops and deploys world ...",
+    "url": "https://www.linkedin.com/company/quantumdiamonds",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds expands to Asia, starting with new operation ... — Mar 31, 2026 · QuantumDiamonds says that nine of the world’s top ten semiconductor manufacturers are already engaged with it, with active customer interest across Taiwan, Japan and Korea.",
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds — Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.",
+    "url": "https://www.qd-st.com/zh-cn",
+    "pass": 3
+   },
+   {
+    "quote": "With EU backing, QuantumDiamonds aims to speed up chip ... — Jul 8, 2026 · Like its U.S. counterpart, the European Chips Act aims to foster the semiconductor industry — in part thanks to state subsidies. One of the beneficiaries is QuantumDiamonds, a German startup ...",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Quantum Diamonds — Failures don't stand a chance Our application notes come from anonymized, real customer measurements. Start with this case study of our non-destructive failure analysis of an integrated fan-out package-on-package chip.",
+    "url": "https://www.qd-st.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Quantum Diamonds: Secure IT Infrastructure with Zero Trust — Headquartered in Munich, QuantumDiamonds offers both in house testing services and innovative microscope solutions, aiming to expand into inline production level quality control in the semiconductor manufacturing process. Vist QuantumDiamonds Website Ready to protect your digital assets?",
+    "url": "https://rheintec.io/-quantumdiamonds-case-study-details",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds 2026 Company Profile: Valuation, Funding ...QuantumDiamonds Revenue, Funding & Valuation - prospeo.ioQuantumDiamonds - 2026 Company Profile, Team, Funding ...QuantumDiamonds — Funding, Investors & Team | SeedtableQuantumDiamonds funding and investors: $104M (Jul 2026)QuantumDiamonds: Valuation, Funding & Investors - TipRanksQuantumDiamonds Stock Price, Funding, Valuation, Revenue .",
+    "url": "https://pitchbook.com/profiles/company/515793-88",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds Revenue, Funding & Valuation - prospeo.ioQuantumDiamonds - 2026 Company Profile, Team, Funding ...QuantumDiamonds — Funding, Investors & Team | SeedtableQuantumDiamonds funding and investors: $104M (Jul 2026)QuantumDiamonds: Valuation, Funding & Investors - TipRanksQuantumDiamonds Stock Price, Funding, Valuation, Revenue ... — QuantumDiamonds has revenue of $654,000, estimated valu",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds - 2026 Company Profile, Team, Funding ...QuantumDiamonds — Funding, Investors & Team | SeedtableQuantumDiamonds funding and investors: $104M (Jul 2026)QuantumDiamonds: Valuation, Funding & Investors - TipRanksQuantumDiamonds Stock Price, Funding, Valuation, Revenue ... — Aug 4, 2026 · QuantumDiamonds is a seed company based in Munich (Germany), founded in 2021 by Kevin Berghoff, Do",
+    "url": "https://tracxn.com/d/companies/quantumdiamonds/___M03UZfIZE-Ik_cjnakQS6Oi6p5Mj1GsoeI6FF3c72o",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds — Funding, Investors & Team | Seedtable — Sep 19, 2026 · QuantumDiamonds: QuantumDiamonds is a Munich semiconductor-equipment company founded in 2022 that develops diamond-based quantum-sensing systems for non-destruc",
+    "url": "https://seedtable.com/companies/quantumdiamonds",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds funding and investors: $104M (Jul 2026) — QuantumDiamonds raised $104M on 9 July 2026, led by World Fund. Develops quantum-based diamond sensing technology for semiconductor inspection.",
+    "url": "https://fundraisebase.com/company/quantumdiamonds",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "provided by Germany’s federal economy ministry and the state of Bavaria. The startup will use it to set up a new facility for the production of semiconductor testing equipment in Munich as part of a",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds Revenue",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At QuantumDiamonds",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of QuantumDiamonds?",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does QuantumDiamonds have?",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "You can contact or verify outreach from Anna by emailing annatechcrunch [at] gmail.com.",
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "QuantumDiamonds (@Quant_Diamonds) / Posts / X QuantumDiamonds (@Quant_Diamonds) - Posts - Building next-gen chip equipment based on quantum sensors 💎 | X (formerly Twitter)",
+    "url": "https://x.com/Quant_Diamonds",
+    "pass": 3
+   },
+   {
+    "quote": "Lachlan Rogers (@quantumdiamonds) / Posts / X Lachlan Rogers (@quantumdiamonds) - Posts - Quantum diamond researcher, experimental physicist, technology enthusiast, home-battery hacker | X (formerly Twitter)",
+    "url": "https://x.com/quantumdiamonds",
+    "pass": 3
+   },
+   {
+    "quote": "\"#quantumdiamonds\" - Results on X | Live Posts & Updates Results for \"#quantumdiamonds\" on X (Twitter). Find the latest posts, discussions, and updates about #quantumdiamonds. 14 results found.",
+    "url": "https://x.com/hashtag/quantumdiamonds",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds @Quant_Diamonds Raises €91 Million to Set the ... QuantumDiamonds, the world's first commercially available quantum sensing system for semiconductor inspection, led by Dr. Fleming Bruckmaier and Kevin Berghoff, has announced the close of a €91 million funding round to scale production of its quantum-based semiconductor inspection technology.",
+    "url": "https://x.com/menlotimes/status/2075156165890347244",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds (@Quant_Diamonds) / Posts / X 1/🧬 @Quant_Diamonds Raises €7M: Seed funding propels QuantumDiamonds, specializing in nano-scale quantum sensors. Revolutionizing semiconductor manufacturing and medical diagnostics! 💡",
+    "url": "https://x.com/Quant_Diamonds",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "QuantumDiamonds - LinkedIn QuantumDiamonds | 14,797 followers on LinkedIn. We deploy innovative metrology and analysis tools that leverage quantum sensing for the semiconductor industry. | QD develops and deploys world ...",
+    "url": "https://www.linkedin.com/company/quantumdiamonds",
+    "pass": 3
+   },
+   {
+    "quote": "QuantumDiamonds: Jobs | LinkedIn QuantumDiamonds | 14,819 followers on LinkedIn. We deploy innovative metrology and analysis tools that leverage quantum sensing for the semiconductor industry. | QD develops and deploys world ...",
+    "url": "https://www.linkedin.com/company/quantumdiamonds/jobs/",
+    "pass": 3
+   },
+   {
+    "quote": "Kevin Berghoff – QuantumDiamonds | LinkedInRobert Blomberg – Doing things @QuantumDiamonds | LinkedInMarwa Garsi - Principal Emerging Verticals @QuantumDiamonds ...Peter Lemmens - We see the future. Together. Ever smaller ...QuantumDiamonds正在台北招募Product Manager (Asia) (f/m/d) | Linke... Making the invisible visible with quantum sensing! 💎 I am in charge of the… · Berufserfahrung: QuantumDiamonds ·",
+    "url": "https://de.linkedin.com/in/kevin-berghoff",
+    "pass": 3
+   },
+   {
+    "quote": "Robert Blomberg – Doing things @QuantumDiamonds | LinkedInMarwa Garsi - Principal Emerging Verticals @QuantumDiamonds ...Peter Lemmens - We see the future. Together. Ever smaller ...QuantumDiamonds正在台北招募Product Manager (Asia) (f/m/d) | Linke... Doing things @QuantumDiamonds · Berufserfahrung: QuantumDiamonds · Ausbildung: Technische Universität München · Standort: München · 500+ Kontakte auf Linke",
+    "url": "https://de.linkedin.com/in/robert-blomberg-436202284",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "QuantumDiamonds Raises €91 Million... - The Quantum Insider ... Jul 13, 2026 · QuantumDiamonds Raises €91 Million to Set The Global Standard For Next-Generation Chip Inspection",
+    "url": "https://www.facebook.com/100063747289927/posts/quantumdiamonds-raises-91-million-to-set-the-global-standard-for-next-generation/1596090555859172/",
+    "pass": 3
+   },
+   {
+    "quote": "Quantum Diamonds - Facebook Quantum Diamonds",
+    "url": "https://www.facebook.com/Quantum-Diamonds-353314507861205/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.qd-st.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qd-st.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qd-st.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qd-st.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qd-st.com/book-a-demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qd-st.com/ja-jp/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qd-st.com/ja-jp/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qd-st.com/ja-jp/book-a-demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://quantumbusinessmagazine.com/2026/04/09/quantumdiamonds%E3%80%81%E3%83%A6%E3%83%BC%E3%83%AD%E3%83%95%E3%82%A3%E3%83%B3%E3%82%BAeag%E3%83%A9%E3%83%9C%E3%81%AB%E7%B1%B3%E5%9B%BD%E5%88%9D%E3%81%AE%E9%87%8F%E5%AD%90%E3%82%BB%E3%83%B3%E3%82%B7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://frontjour.com/column/global/quantum-diamonds",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kenkengems.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nirvanastone.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/quantumdiamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dja/case-study/quantum-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/515793-88",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/quantumdiamonds-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/quantumdiamonds/___M03UZfIZE-Ik_cjnakQS6Oi6p5Mj1GsoeI6FF3c72o",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://seedtable.com/companies/quantumdiamonds",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Quant_Diamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/quantumdiamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/quantumdiamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/menlotimes/status/2075156165890347244",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/quantumdiamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/quantumdiamonds/jobs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/kevin-berghoff",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/robert-blomberg-436202284",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100063747289927/posts/quantumdiamonds-raises-91-million-to-set-the-global-standard-for-next-generation/1596090555859172/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Quantum-Diamonds-353314507861205/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Quant_Diamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/quantumdiamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "QuantumDiamonds 日本 導入",
+   "results": [
+    "https://quantumbusinessmagazine.com/2026/04/09/quantumdiamonds、ユーロフィンズeagラボに米国初の量子センシ/",
+    "https://www.qd-st.com/ja-jp",
+    "https://www.qd-st.com/",
+    "https://frontjour.com/column/global/quantum-diamonds",
+    "https://note.com/qnews_channel/n/nac32f522b4bb",
+    "https://blitzportal.com/startups/Quantum-Diamonds-gjoPpEAx",
+    "https://www.qd-japan.com/products/q-cat/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuantumDiamonds 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.qd-st.com/",
+    "https://www.kenkengems.com/",
+    "https://www.nirvanastone.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuantumDiamonds Japan",
+   "results": [
+    "https://www.qd-st.com/",
+    "https://www.linkedin.com/company/quantumdiamonds",
+    "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "https://www.qd-st.com/ja-jp",
+    "https://frontjour.com/column/global/quantum-diamonds",
+    "https://www.atx-research.co.jp/contents/press/series-a",
+    "https://www.qd-japan.com/products/q-cat/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuantumDiamonds manufacturing customer case study",
+   "results": [
+    "https://www.qd-st.com/zh-cn",
+    "https://www.casestudies.com/company/dja/case-study/quantum-customer-case-study",
+    "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+    "https://www.qd-st.com/",
+    "https://rheintec.io/-quantumdiamonds-case-study-details",
+    "https://thecreatorfund.com/case-studies/quantum-diamonds/",
+    "https://metrology.news/quantum-diamond-microscopy-solving-the-inspection-gap-in-advanced-packaging/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuantumDiamonds white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://www.nutanix.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuantumDiamonds founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/515793-88",
+    "https://prospeo.io/c/quantumdiamonds-revenue",
+    "https://tracxn.com/d/companies/quantumdiamonds/___M03UZfIZE-Ik_cjnakQS6Oi6p5Mj1GsoeI6FF3c72o",
+    "https://seedtable.com/companies/quantumdiamonds",
+    "https://fundraisebase.com/company/quantumdiamonds",
+    "https://www.tipranks.com/private-companies/quantumdiamonds",
+    "https://www.cbinsights.com/company/quantumdiamonds/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com QuantumDiamonds",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com QuantumDiamonds",
+   "results": [
+    "https://x.com/Quant_Diamonds",
+    "https://x.com/quantumdiamonds",
+    "https://x.com/hashtag/quantumdiamonds",
+    "https://x.com/menlotimes/status/2075156165890347244",
+    "https://x.com/quantumdiamonds/status/1777944349483110731",
+    "https://x.com/quantumdiamonds/status/1758417157787201690",
+    "https://x.com/qdti_diamond"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com QuantumDiamonds",
+   "results": [
+    "https://www.linkedin.com/company/quantumdiamonds",
+    "https://www.linkedin.com/company/quantumdiamonds/jobs/",
+    "https://de.linkedin.com/in/kevin-berghoff",
+    "https://de.linkedin.com/in/robert-blomberg-436202284",
+    "https://lu.linkedin.com/in/marwa-garsi/fr",
+    "https://tw.linkedin.com/jobs/view/product-manager-asia-f-m-d-at-quantumdiamonds-4389561037",
+    "https://tw.linkedin.com/in/peter-lemmens-5157084"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com QuantumDiamonds",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/100063747289927/posts/quantumdiamonds-raises-91-million-to-set-the-global-standard-for-next-generation/1596090555859172/",
+    "https://www.facebook.com/Quantum-Diamonds-353314507861205/",
+    "https://www.facebook.com/quantumdiamonds/",
+    "https://www.facebook.com/quantumdiamondtechnologies/",
+    "https://www.facebook.com/origincorporation/posts/982064047264813/",
+    "https://www.facebook.com/QDOLDAL/videos/attention-️it-takes-only-5-min-you-can-run-your-own-digital-platform-to-balance-/642602280596702/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuantumDiamonds note 社長",
+   "results": [
+    "https://www.qd-st.com/",
+    "https://www.semiconductor-today.com/news_items/2026/mar/quantum-diamonds-310326.shtml",
+    "https://www.cbinsights.com/company/quantumdiamonds/people",
+    "https://www.fundedstartupsdaily.com/company/quantumdiamonds/",
+    "https://www.therecursive.com/quantum-diamonds-atom-sized-sensors-precision-measurement-kevin-berghoff/",
+    "https://www.qd-st.com/zh-cn",
+    "https://www.theofficialboard.com/org-chart/quantum-diamonds"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuantumDiamonds X 投稿",
+   "results": [
+    "https://x.com/Quant_Diamonds",
+    "https://x.com/quantumdiamonds",
+    "https://www.qd-st.com/",
+    "https://quantumdiamonds.ai/",
+    "https://vocus.cc/article/693fbd27fd897800019dcb36",
+    "https://www.linkedin.com/company/quantumdiamonds",
+    "https://www.qd-st.com/zh-cn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

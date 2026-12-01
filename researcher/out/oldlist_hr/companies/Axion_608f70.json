@@ -1,0 +1,775 @@
+{
+ "name": "Axion",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜AI送信済み",
+ "researched_at": "2026-12-01T09:03:42.623756+00:00",
+ "official_url": "https://axion.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Axion | Solve Your Customers' Product Issues at the Speed of AI",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Play background video",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From airplanes to appliances, Axion helps manufacturers detect customer issues earlier, fix them faster, and build products the world loves.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A single missed product issue can trigger downtime, warranty spikes, and poor CX that ripple across the business.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A 360° View of Every Product Issue at the Earliest Warning Sign",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From reactive to proactive: Axion unifies data, workflows, and expertise across functions, to solve customer issues fast.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI continuously analyzes customer, service, field, and telematics data to pinpoint emerging problems before they escalate.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Track fixes to measure immediate improvements and lessons learned to prevent similar problems in the future.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduction in Cost of Product Quality",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By preventing warranty claims, cutting investigation time in half, and accelerating its goal of industry-leading quality.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Axion unifies data, workflows, and expertise across departments - creating a shared view of product health from early signals to root cause and resolution.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose-Built for Complex Products",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every deployment shows measurable, enterprise-level return within months.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade architecture with robust data protection and compliance.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: How SharkNinja Turns Customer Feedback into Better Products... Fast",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: How Axion Helps Teams Build Products the World Loves",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn Data Into Better Products",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join global leaders using Axion to accelerate product improvement, reduce field issues, and deliver exceptional customer experiences.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solve Your Customers' Product Issues at the Speed of AI",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Responsible Disclosure Program",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading the Future of Customer-Centric Product Development",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "The world’s best win by deeply understanding their customers’ issues and needs to build products that won’t let them down.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We are entering the era of customer-centric product development.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Until now, design and engineering teams would create real-world products, and then move on to the next release. Information from the field was too difficult for them to leverage to improve the design, supply chain choices, and manufacturing.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI platform enables teams to have a clear view of customer issues and priorities, so all teams can focus on solving the top problems impacting customers.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "From airplanes to appliances, our technology helps engineers, quality leaders, and executives bring safer, more reliable, more loved products to market.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We call it customer-centric product development - powered by AI that sees, learns, and acts.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "To help the world’s leading enterprises bring exceptional products to market",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "By building the intelligence layer to detect customer issues at the first signal and drive continuous improvement across every product launch.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Axion was founded by Daniel First, who saw that most enterprise AI tools stop at analysis instead of action. He realized the real opportunity wasn’t just to make AI smarter, it was to help manufacturers actually solve problems and build better products.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Daniel built Axion around a simple idea: when companies truly understand their customers’ issues, they build better products, faster. Under his leadership, Axion is helping manufacturers reinvent how they detect, diagnose, and solve problems, bringing empathy, intelligence, and speed to every product launch.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Daniel and Axion’s global leadership team bring together top talent from AI, engineering, and industry - united by a single goal: make real-world products more intelligent, responsive, innovative, and human-centered.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Solve Your Customers' Product Issues at the Speed of AI",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Responsible Disclosure Program",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Help us build AI that powers how the world’s best products are made - from airplanes to everyday essentials. Your work here will make a tangible impact on millions of people.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "At Axion, you’ll help make products safer, smarter, and more loved. Here’s what you can expect:",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Your work makes products safer, smarter, and more reliable.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Every person shapes our culture, product, and trajectory.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborating across disciplines to solve tough problems and advance AI",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Employee stock option program",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive healthcare coverage",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "100% of employee premiums covered and 70% for dependents.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "For candidates moving closer to one of our offices.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering, Product & Design",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This team builds the Axion platform itself - designing and developing the technology that makes our AI product possible and ensures it meets our clients’ needs.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The GTM team plays a critical role in scaling the business. They drive strategic outreach, connect with the right prospects, and fill the sales pipeline - acting as the intake valve of the company’s growth engine.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The Operations team keeps the company running smoothly. They focus on building the right organizational structure, people systems, and processes to help Axion operate efficiently and scale effectively.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The Data Ops team supports configuration, integration, and technical delivery of the product in partnership with the Solutions and Client teams, ensuring every implementation runs seamlessly.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "How does Axion support professional development?",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "People at Axion are builders at heart - curious, driven, and deeply motivated by solving real problems that matter. The pace is fast and the work is ambitious, but there’s a shared excitement about what we’re creating together. Everyone here takes pride in building technology that’s cutting-edge and tangible - AI that makes real products safer, higher quality, and better for millions of customers.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Grit, horsepower, and curiosity. Low-ego collaboration. Comfort with ambiguity. If you love solving big problems and creating clarity where none exists, you’ll thrive at Axion.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "What does the interview process look like?",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We believe interviews should be a two-way conversation. Our goal is to make the process simple, fast, and respectful of your time while helping you get to know us too. Most candidates go through",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A brief conversation with a recruiter or hiring manager to learn more about you and your interest in Axion.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A functional or technical discussion to understand your experience and approach to problem-solving.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "How to prepare for an interview with us",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Think about the achievements you’re most proud of, the outcomes you delivered, and where you took ownership or drove measurable results. Be ready to share specific examples that show your impact, how you work with others, and what excites you about joining Axion.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Solve Your Customers' Product Issues at the Speed of AI",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Responsible Disclosure Program",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Play video: AI Exposed Hidden Product Issues Costing Millions",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "🎉 Axion raises venture funding total to $64M in Series B to help manufacturers solve customer issues faster | Read more >",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From airplanes to appliances, Axion helps manufacturers detect customer issues earlier, fix them faster, and build products the world loves.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chosen by Brands Leading the Future of Manufacturing",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "About Axion | Quality Intelligence for Global Manufacturers",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "🎉 Axion raises venture funding total to $64M in Series B to help manufacturers solve customer issues faster | Read more >",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Until now, design and engineering teams would create real-world products, and then move on to the next release. Information from the field was too difficult for them to leverage to improve the design, supply chain choices, and manufacturing.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Axion was founded by Daniel First, who saw that most enterprise AI tools stop at analysis instead of action. He realized the real opportunity wasn’t just to make AI smarter, it was to help manufacturers actually solve problems and build better products.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Daniel built Axion around a simple idea: when companies truly understand their customers’ issues, they build better products, faster. Under his leadership, Axion is helping manufacturers reinvent how they detect, diagnose, and solve problems, bringing empathy, intelligence, and speed to every product launch.",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "The Future of Manufacturing Won’t Build Itself. Want In?",
+    "url": "https://www.axion.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "🎉 Axion raises venture funding total to $64M in Series B to help manufacturers solve customer issues faster | Read more >",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Team Building the Future of Aerospace, MedTech, Electronics, and Beyond.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "From ownership and collaboration to the freedom to create - hear directly from the people building the future of manufacturing with us.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in learning by doing. You’ll work directly with experienced teammates from high-growth SaaS, ex-MBB consulting firms, and leading manufacturers. We document playbooks to accelerate learning, share knowledge freely, and make sure every person is set up to thrive.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We work with some of the biggest manufacturers, and you can feel that energy across the company. The culture is focused, purposeful, and full of people who love to learn, push boundaries, and see their work make an impact in the real world.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Axion Customers and Manufacturing Success Stories",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "🎉 Axion raises venture funding total to $64M in Series B to help manufacturers solve customer issues faster | Read more >",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Global Manufacturers Transform Quality and ROI with Axion AI",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Elevating Product Quality for Global Manufacturers",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insight Transforms Aerospace Reliability, Uncovers $13M in Avoidable Warranty Cost, Cuts Investigation Time ~90%",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Industrial OEMs Leverage Axion to Get Ahead of Emerging Issues",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Quality Transformation of Vehicle Manufacturer: 90% Faster Insights, $18M Savings, and Unified Visibility Across 13 Teams",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How an outdoor power tools manufacturer reduced $42M in warranty costs by 8% leveraging AI-driven quality insights",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chosen by Brands Leading the Future of Manufacturing",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Axion Raises $37M Series B to Power the Future of American Manufacturing | Axion",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Axion Raises $37M Series B to Power the Future of American Manufacturing",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Axion’s $37M Series B, led by Salesforce Ventures with participation from Schneider Electric Ventures, Bessemer and others, brings total investment to $64M. This will fuel its AI-powered quality intelligence platform that helps manufacturers detect issues earlier, fix them faster, and bring higher‑quality products customers love to market.",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 manufacturers face growing pressure to release sophisticated, innovative products while maintaining exceptional quality standards. Companies across industries - including data centers, automotive, aerospace, medtech, and consumer electronics - rely on Axion to make this possible.",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Teams use Axion’s proprietary intelligence platform to ensure superior product quality by detecting the earliest warning signals of emerging issues that could impact their customers. By addressing problems swiftly, manufacturers improve uptime, enhance customer experience, and significantly reduce warranty costs. Importantly,",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": ", closing customer feedback loops and unifying data sets to enable manufacturers to ideate and develop the next generation of products, driving innovation across their entire product suite.",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "\"Axion gives manufacturers the power to detect and solve customer issues faster than ever before,” said Daniel First, CEO and founder of Axion. “With new investments from Salesforce Ventures and Schneider Electric Ventures, we're building the foundation for manufacturers to bring innovative products to market that customers love.\"",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Axion’s human-in-the-loop AI platform helps manufacturers detect customer issues earlier, fix them faster, and build products the world loves. It delivers concrete results in weeks and removes costly efforts to establish root causes of issues, which can take months and severely impact customer trust. This transforms how manufacturers ensure product quality by:",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "\"The best manufacturers compete on product quality and customer experience,” said James Ezhaya, VP Power Products Quality & Sustainability at Schneider Electric. “Axion gives quality teams the insights they need to ensure every product meets the highest standards, increasing uptime and reducing warranty costs.”",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The funding will enable Axion to expand its AI capabilities, accelerate product development, and support more manufacturers in their pursuit of delivering high-quality, reliable products.",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "\"We’re giving manufacturers the clarity and confidence to build world-class products,\" added First. \"By helping companies understand their customers’ top issues, their teams can bring to market the next generation of products that customers love.”",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Leadership Council: Axion's human-in-the-loop AI solutions are saving Cummins millions annually",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "At Axion, we are leading the future of customer-centric manufacturing. Traditional analytics can only tell you what already happened, but our solutions empower real-time risk identification and mitigation. This means equipment failures are resolved in hours rather than days. For field service teams, a faster diagnosis also lifts the",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": ", because technicians arrive with a likely root cause rather than a list of parts to try.",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Why Purpose-Built AI for Manufacturers Matters",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Generic cloud AI platforms offer broad utility, but manufacturing environments demand specialized expertise. Axion designs solutions that detect, investigate, and counter high-impact field issues alongside custom workflow integration for each industry. Axion’s value comes from two pillars:",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Rather than a one-size-fits-all model, every Axion deployment is built to fit the client’s environment, facilitating high levels of engagement and usability. The result is an agile, rapidly-adopted system that adapts as manufacturing needs evolve.",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Axion is proud to support manufacturers across verticals from electronics and aerospace to logistics and consumer products, with each deployment fine-tuned for reliability gains, warranty cost reduction, and iterative product improvement.",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Axion connects disparate data and surfaces insights that help manufacturing teams",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A single missed product issue can trigger downtime, warranty spikes, and poor CX that ripple across the business.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By preventing warranty claims, cutting investigation time in half, and accelerating its goal of industry-leading quality.",
+    "url": "https://www.axion.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Available to all U.S. employees, with optional supplemental life, disability, and more",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We have offices in New York, London, and Bengaluru, India. We are opening an office in California soon. Almost all employees work in-office at least 3 days per week.",
+    "url": "https://www.axion.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "See how AI uncovers hidden issues, speeds root-cause analysis, and avoids millions in quality and warranty costs.",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Cummins Uses AI to Prevent Product Failures and Cut Warranty Costs",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insight Transforms Aerospace Reliability, Uncovers $13M in Avoidable Warranty Cost, Cuts Investigation Time ~90%",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Cummins AI Transformation: Partnering with Axion for Customer Uptime, Warranty, and Customer Experience",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How an outdoor power tools manufacturer reduced $42M in warranty costs by 8% leveraging AI-driven quality insights",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How a Top-10 Medical Device Leader Recovered $4M in Revenue with Axion",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 manufacturers face growing pressure to release sophisticated, innovative products while maintaining exceptional quality standards. Companies across industries - including data centers, automotive, aerospace, medtech, and consumer electronics - rely on Axion to make this possible.",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Teams use Axion’s proprietary intelligence platform to ensure superior product quality by detecting the earliest warning signals of emerging issues that could impact their customers. By addressing problems swiftly, manufacturers improve uptime, enhance customer experience, and significantly reduce warranty costs. Importantly,",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Reducing warranty costs by millions, through proactive issue detection and resolution",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "\"The best manufacturers compete on product quality and customer experience,” said James Ezhaya, VP Power Products Quality & Sustainability at Schneider Electric. “Axion gives quality teams the insights they need to ensure every product meets the highest standards, increasing uptime and reducing warranty costs.”",
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Cummins AI Transformation: Partnering with Axion for Customer Uptime, Warranty, and Customer Experience | Axion",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Cummins AI Transformation: Partnering with Axion for Customer Uptime, Warranty, and Customer Experience",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Unplanned failures in those settings also tend to land on the warranty budget, so higher uptime and",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": ", because technicians arrive with a likely root cause rather than a list of parts to try.",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   },
+   {
+    "quote": "Axion is proud to support manufacturers across verticals from electronics and aerospace to logistics and consumer products, with each deployment fine-tuned for reliability gains, warranty cost reduction, and iterative product improvement.",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "How Industrial OEMs Leverage Axion to Get Ahead of Emerging Issues",
+    "url": "https://www.axion.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Collaboration extends beyond Cummins—OEM partners and end-users are now asking for integration, recognizing the transformative benefits of Axion’s approach. By bringing “a little bit of the best of everybody,” we foster collective problem-solving and drive competitive differentiation.",
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.axion.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axion.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axion.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axion.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axion.com/news/axion-raises-37m-series-b-to-power-the-future-of-american-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axion.com/news/cummins-ai-transformation-partnering-with-axion-for-customer-uptime-warranty-and-customer-experience",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.axion.com/hubfs/axion-theme/logos/salesforce-ventures.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.axion.com/hubfs/axion-theme/logos/bessemer-venture-partners.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.axion.com/hubfs/axion-theme/logos/amplo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.axion.com/hubfs/axion-theme/logos/se-ventures.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Axion 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Axion 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Axion Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Axion manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Axion white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Axion founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Axion",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Axion",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Axion",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Axion",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Axion note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Axion X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部0頁・検索12回）"
+ }
+}

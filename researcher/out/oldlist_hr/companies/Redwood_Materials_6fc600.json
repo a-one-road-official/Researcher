@@ -1,0 +1,1360 @@
+{
+ "name": "Redwood Materials",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-01T09:07:26.370672+00:00",
+ "official_url": "https://redwoodmaterials.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$2.52B",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Carson City",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We're providing domestic energy storage at scale, securing U.S. critical materials, and powering the next era of American energy.",
+    "url": "https://www.redwoodmaterials.com",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood deploys energy storage systems that power data centers and the nation’s grid, while producing critical minerals—lithium, nickel, cobalt, and copper—to build one of the largest domestic sources of these materials.",
+    "url": "https://www.redwoodmaterials.com",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood produces lithium, nickel, cobalt, copper, and cathode active material at scale, manufactures key components for advanced batteries, and deploys energy storage systems that power data centers and the nation’s grid.",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Consumer recycling program launches",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Each campus integrates business operations across energy storage, recycling and refining, and materials production. We also have an R&D center in San Francisco to advance engineering innovation across our battery ecosystem.",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We're a team building technology to accelerate U.S. battery production and power the energy transition.",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Help build a clean energy future. Join the team that is passionate about sustainability and using technology to solve environmental problems.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-and-volkswagen-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/",
+    "pass": 1
+   },
+   {
+    "quote": "With the battery cell manufacturing landscape in North America expanding each day to meet the increasing demand, vast quantities of cathode material are necessary to supply the EV industry. However, there is no cathode production at scale in North America today.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/",
+    "pass": 1
+   },
+   {
+    "quote": "Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing, a critical milestone for the domestic supply chain and one of the key objectives of the recent Inflation Reduction Act.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/",
+    "pass": 1
+   },
+   {
+    "quote": "At Redwood, our process involves sourcing end-of-life batteries and production scrap as well as raw materials and then recycling, refining, and remanufacturing these feedstocks into",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood is now working with Ultium Cells LLC—the joint battery cell manufacturing venture between General Motors and LG Energy Solution— to recycle production scrap from both their Warren, Ohio and Spring Hill, Tennessee facilities. Materials to be recycled include",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Despite tremendously efficient production rates, cell manufacturing still experiences a 5-10% scrap rate on average. This equates to daily truckloads full of material, and ~10,000 tons of material annually, for Redwood to recycle and remanufacture into critical battery components for cell manufacturing.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "redefining sustainability in battery material production at our Northern Nevada campus.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Compared to traditional methods of processing mined ore into battery-grade materials, our approach is significantly more sustainable. Redwood uses 80% less energy, generates 70% less CO2 emissions, and requires 80% less water, setting new standards in resource efficiency.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "According to Stanford, our process achieves at least 40% fewer emissions than other recyclers. What’s more—it’s scalable. We can process over 40,000 metric tons (about 15-20 GWh) annually and are expanding by the day.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the Advanced Technology Vehicles Manufacturing Loan Program,",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "’s (DOE) Loan Programs Office (LPO) to jumpstart critical battery materials and cell production domestically.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "and supporting a swift, sustainable transition to electric vehicles and a clean energy economy. As automakers and cell manufacturers continue to ramp up domestic battery production, Redwood stands ready to support this growth with our highly sustainable and scalable battery materials process.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "BMW has been a pioneer in electrification for over a decade since the launch of their BMW i3 in 2013 and has continued to promote attractive design, performance, and cutting-edge technology in their electric-vehicle line-up.",
+    "url": "https://www.redwoodmaterials.com/news/bmw-and-redwood-partner-to-recycle-lithium-ion-batteries/",
+    "pass": 1
+   },
+   {
+    "quote": "The transition to electrified transportation isn’t just about electric vehicles—it also includes the rapid growth of micromobility solutions like e-bikes and scooters. These medium-format batteries play a critical role in urban mobility, providing accessible and sustainable transportation options. As their use expands, so does the need for responsible end-of-life battery management.",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": ", further demonstrating our ability to safely process medium-format batteries at scale. Lime is the world’s largest micromobility company, on a mission to build a future where transportation is shared, affordable and carbon-free.",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "Their energy density and chemistry require careful handling, following strict regulations for transport, storage, and recycling. Improper disposal can pose fire hazards, contribute to environmental contamination, and waste valuable materials like lithium, cobalt, and nickel. At Redwood,",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "our recycling process",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood is dedicated to increasing battery recovery rates by expanding our brand partnerships and enhancing our consumer battery collection programs. Beyond our growing network of collection opportunities, we actively collaborate with policymakers nationwide to develop",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "comprehensive battery collection programs",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": ". These initiatives aim to provide accessible drop-off points, community collection events, and educational outreach to make recycling e-bike and scooter batteries as simple and convenient as possible.",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "As e-bike adoption accelerates and micromobility becomes a cornerstone of urban mobility, responsible battery recycling must remain a priority.",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "To support this shift, Redwood is building efficient and sustainable recycling pathways for small, medium, and large-format batteries by partnering directly with OEM manufacturers. By working alongside leading micromobility brands, we are setting the industry standard for responsible battery recycling while advocating for policies that prioritize safe and sustainable end-of-life solutions for",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "launched a Redwood Energy project",
+    "url": "https://www.redwoodmaterials.com/news/redwood-and-crusoe-expand-compute-to-7x-scale/",
+    "pass": 1
+   },
+   {
+    "quote": "We're proud of our deepening partnership with Crusoe, and we see this expansion as a proof point for what's ahead. Redwood Energy has a growing pipeline of projects across multiple partners – ranging from hundreds of megawatt hours to multiple gigawatt hours – all built on the same modular, rapidly deployable foundation.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-and-crusoe-expand-compute-to-7x-scale/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood's existing partnerships span a broad range; from working with battery manufacturers to recycle production scrap to teaming up with automakers to process end of life EVs, and soon, to supplying anode and cathode materials back to the US supply chain. Our relationship with Ford will look at how we can uniquely span the entire battery lifecycle.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "It’s been incredible to see the tide change as so many automakers commit to a fully electric future. However, we need to plan far ahead for the increased demand of materials that this transition will create. We also must manage supply chain risks carefully around lithium-ion batteries or we risk a repeat of the semiconductor production shortages causing chaos in the world today.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "Creating a robust closed-loop battery industry solves both the environmental challenges at end of life and unlocks a huge new source of raw materials to help reduce supply chain materials shortages and pressure for increased mining.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "to produce anode foils and cathode materials domestically and our intentions to ramp to 100 GWh of cathode material, enough for one million electric vehicles by 2025. As part of this relationship, we’re discussing how Redwood could supply Ford’s American battery facilities to ensure a steady, domestic source of",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "to fuel the production of Ford electric vehicles.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "To further advance these business opportunities between the companies, Ford has invested $50 million in Redwood to help us expand our manufacturing footprint.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood’s plan to produce sustainable battery materials",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood’s plan to produce sustainable battery materials: anode copper foil and cathode active materials",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood will produce strategic battery materials in the US, first supplying battery cell manufacturing partners with anode copper foil and cathode active materials.",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood’s mission is to create a circular supply chain for electric vehicles and clean energy products, that make them more sustainable and drive down the single most expensive component: batteries. We’ve shared a lot about our recycling work which is certainly a core component of the battery sustainability equation but is only the tip of the iceberg for Redwood.",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "To make electric vehicles and energy storage products fully sustainable and affordable we need to actually close the loop at their end of life. This means not just collecting and recycling the batteries but also continuing further, fully refining the materials we recover and then manufacturing them back into precision battery materials to use those raw materials again.",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "The existing battery supply chain is a convoluted system that requires materials to travel tens of thousands of miles before they make their way into a final product. In looking at the supply chain for a single component such as cathode, the logistics required alone contribute enormously to the overall cost and carbon footprint.",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainable and affordable battery materials are the missing piece of the puzzle to create the fully closed-loop supply chain needed to build the world’s electric vehicles and clean energy products. We’re excited to share more in the coming weeks about these products and the partners that will join us as we build the future that we all want and need.",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood and Audi launch consumer battery recycling program",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood and Audi launch consumer battery recycling program in dealerships across the US",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood’s Consumer Recycling Program was created to make consumer device and rechargeable battery recycling frictionless allowing everyone to responsibly recycle and increase the sustainability of all our products. Only a few weeks ago we announced our",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": ". Today, we take Redwood's Consumer Recycling Program a step further.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Currently, we have a partnership with Volkswagen Group of America to recycle all end-of-life batteries from Volkswagen and Audi electric vehicles. Today, Audi and Redwood are launching a unique consumer-facing program that gives people convenient access to recycle their old devices and rechargeable batteries at their local Audi dealership.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "efforts. With global demand for lithium-ion batteries expected to grow by more than 500% in the next decade, every effort to increase materials available for battery production is paramount. It’s a win-win to drive these collection efforts to increase supply and sustainability of EVs.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood’s battery components from recycled content performed just as well as, if not better, than any raw materials on the market",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood is grateful to launch this unique partnership with Audi which brings us closer to closing the loop on lithium-ion batteries for electric vehicles and consumer devices. Together, we can decrease our reliance on mining, increase domestic manufacturing, lower the costs of EVs and increase the sustainability of all products.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "We're providing domestic energy storage at scale, securing U.S. critical materials, and powering the next era of American energy.",
+    "url": "https://www.redwoodmaterials.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood deploys energy storage systems that power data centers and the nation’s grid, while producing critical minerals—lithium, nickel, cobalt, and copper—to build one of the largest domestic sources of these materials.",
+    "url": "https://www.redwoodmaterials.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 14, 2026",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Fortune: Tesla cofounder leads U.S. ‘urban mines’ to compete with China in battery recycling and critical minerals",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 3, 2025",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 18, 2024",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 4, 2023",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "ABC News: Electric vehicle batteries require precious minerals. That old cellphone may be the solution",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you are a business or organization interested in recycling with Redwood, please contact us using the form.",
+    "url": "https://www.redwoodmaterials.com/partner-with-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/",
+    "pass": 1
+   },
+   {
+    "quote": "With the battery cell manufacturing landscape in North America expanding each day to meet the increasing demand, vast quantities of cathode material are necessary to supply the EV industry. However, there is no cathode production at scale in North America today.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/",
+    "pass": 1
+   },
+   {
+    "quote": "Panasonic will source Redwood’s cathode material for battery cell production in Panasonic’s new Kansas plant, targeted to come online in 2025. This will be the first time cathode has been produced in North America at Gigafactory scale and used in U.S. battery cell manufacturing, a critical milestone for the domestic supply chain and one of the key objectives of the recent Inflation Reduction Act.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/",
+    "pass": 1
+   },
+   {
+    "quote": "At Redwood, our process involves sourcing end-of-life batteries and production scrap as well as raw materials and then recycling, refining, and remanufacturing these feedstocks into",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "critical battery materials for North American cell manufacturers at gigafactory-scale.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood is now working with Ultium Cells LLC—the joint battery cell manufacturing venture between General Motors and LG Energy Solution— to recycle production scrap from both their Warren, Ohio and Spring Hill, Tennessee facilities. Materials to be recycled include",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Despite tremendously efficient production rates, cell manufacturing still experiences a 5-10% scrap rate on average. This equates to daily truckloads full of material, and ~10,000 tons of material annually, for Redwood to recycle and remanufacture into critical battery components for cell manufacturing.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the Advanced Technology Vehicles Manufacturing Loan Program,",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "and supporting a swift, sustainable transition to electric vehicles and a clean energy economy. As automakers and cell manufacturers continue to ramp up domestic battery production, Redwood stands ready to support this growth with our highly sustainable and scalable battery materials process.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "To support this shift, Redwood is building efficient and sustainable recycling pathways for small, medium, and large-format batteries by partnering directly with OEM manufacturers. By working alongside leading micromobility brands, we are setting the industry standard for responsible battery recycling while advocating for policies that prioritize safe and sustainable end-of-life solutions for",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood's existing partnerships span a broad range; from working with battery manufacturers to recycle production scrap to teaming up with automakers to process end of life EVs, and soon, to supplying anode and cathode materials back to the US supply chain. Our relationship with Ford will look at how we can uniquely span the entire battery lifecycle.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "To further advance these business opportunities between the companies, Ford has invested $50 million in Redwood to help us expand our manufacturing footprint.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood will produce strategic battery materials in the US, first supplying battery cell manufacturing partners with anode copper foil and cathode active materials.",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "To make electric vehicles and energy storage products fully sustainable and affordable we need to actually close the loop at their end of life. This means not just collecting and recycling the batteries but also continuing further, fully refining the materials we recover and then manufacturing them back into precision battery materials to use those raw materials again.",
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "pass": 1
+   },
+   {
+    "quote": "The new policies outlined in the Inflation Reduction Act (IRA), create requirements on domestic sourcing and recycling of critical minerals used in EV batteries. End-of-life consumer batteries can help build robust, domestic supply chains and cleaner EVs, supporting the IRA and Administration’s goals of ramping circular, domestic battery manufacturing.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood is grateful to launch this unique partnership with Audi which brings us closer to closing the loop on lithium-ion batteries for electric vehicles and consumer devices. Together, we can decrease our reliance on mining, increase domestic manufacturing, lower the costs of EVs and increase the sustainability of all products.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "How computer vision is recycling batteries at industrial scale",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Rivian and Redwood Materials announce energy storage partnership for manufacturing",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Wall Street Journal: Rivian’s Illinois Factory Will Run on Recycled EV Batteries",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Bloomberg: JB Straubel Says Batteries Can Make Gas Plants More Efficient",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Nature: Life cycle comparison of industrial-scale lithium-ion battery recycling and mining supply chains",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "The Wall Street Journal: Redwood Materials to Build Second Battery-Parts Factory in South Carolina",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Bloomberg: US ‘Battery Belt’ Widens With $3.5 Billion Redwood Materials Plant",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "The Wall Street Journal: Redwood Materials Plans $3.5 Billion Battery-Materials Plant in Nevada",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials and Toyota collaborate on electric vehicle battery collection, remanufacturing, recycling, and battery materials supply",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials and Toyota collaborate on electric vehicle battery collection, remanufacturing, recycling, and battery materials supply",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-toyota-collaboration/",
+    "pass": 3
+   },
+   {
+    "quote": "Toyota and Redwood will work to seamlessly incorporate battery recycling through domestic lithium-ion battery materials manufacturing.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-toyota-collaboration/",
+    "pass": 3
+   },
+   {
+    "quote": "Together, Toyota and Redwood will create a truly closed-loop solution for batteries. Initially, we will focus on testing and recycling Toyota batteries, creating end-of-life pathways for the original hybrid electric vehicles. We will then expand into other areas including battery health screening and data management, remanufacturing, and battery material supply throughout North America.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-toyota-collaboration/",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials partners with Rivian at Rivian manufacturing facilities",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials partners with Rivian for manufacturing",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Repurposed EV packs for plant energy storage, battery recycling, and recovered battery materials",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Recycling cathode material, anode material, and cell scrap from battery plants",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Battery manufacturing",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Vehicle design and manufacturing",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "を一体で回す循環型モデル（クローズドループ）を本格稼働させている（2026年11月26日02:29 JST公表「Automotive Manufacturing Solutions」報道）",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "自動車製造専門メディア「Automotive Manufacturing Solutions」（Marcus Williams記者執筆、2026年11月25日17:29 UTC・JST 11月26日02:29公表）によると、リビアンとレッドウッド・マテリアルズによるイリノイ州ノーマル工場での電池循環モデルの骨子は以下の通りである",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Redwood is now working with Ultium Cells LLC—the joint battery cell manufacturing venture between General Motors and LG Energy Solution— to recycle production scrap from both their Warren, Ohio and Spring Hill, Tennessee facilities. Materials to be recycled include",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the Advanced Technology Vehicles Manufacturing Loan Program,",
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "to produce anode foils and cathode materials domestically and our intentions to ramp to 100 GWh of cathode material, enough for one million electric vehicles by 2025. As part of this relationship, we’re discussing how Redwood could supply Ford’s American battery facilities to ensure a steady, domestic source of",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "pass": 1
+   },
+   {
+    "quote": "Redwood Materials: revenue, CEO, employees, and company profile (2026) | Exa",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Redwood Materials have?",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "To support this shift, Redwood is building efficient and sustainable recycling pathways for small, medium, and large-format batteries by partnering directly with OEM manufacturers. By working alongside leading micromobility brands, we are setting the industry standard for responsible battery recycling while advocating for policies that prioritize safe and sustainable end-of-life solutions for",
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本の家庭が1年間に使う電力量に換算すると、およそ25万世帯分の規模になる",
+    "url": "https://frontjour.com/column/global/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "資源の確保と脱炭素の両立という課題は、日本にも共通します",
+    "url": "https://frontjour.com/column/global/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "豊田通商Redwood Materialsは、日本の大手商社である豊田通商株式会社とアメリカのリチウムイオン電池廃棄物再資源化企業Redwood Materialsが設立した合弁事業体です",
+    "url": "https://kuma-ontai.jp/toyodatsuushou-redwood-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "豊田通商Redwood Materialsとあわせて、Na-ion、日本特殊陶業、Battery Energy Storage System、SCREENホールディングス、バナジウムレドックスフロー などを押さえると、ビジネス・企業・会計の全体像がつかみやすくなります",
+    "url": "https://kuma-ontai.jp/toyodatsuushou-redwood-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "【北米】EVの使用済み電池が工場を動かす──リビアン×Redwood Materials「10MWhセカンドライフ蓄電＆重要鉱物95%超回収」のクローズドループモデル｜CARNORAMA JAPAN 公式",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "レッドウッド・マテリアルズ - Wikipedia — レッドウッド・マテリアルズ （Redwood Materials, Inc.）は、 ネバダ州 カーソンシティ に本社を置く アメリカ の企業である。 リチウムイオン電池 をリサイクルし、 電動輸送機器 や蓄電機構の電池の材料を製造することを目的としている [1]。",
+    "url": "https://ja.wikipedia.org/wiki/レッドウッド・マテリアルズ",
+    "pass": 3
+   },
+   {
+    "quote": "使用済み電池から資源を回収「電池リサイクル」｜Redwood Materials｜... — Aug 11, 2026 · 使用済みの電池から資源を取り戻し、電池の材料まで一貫生産する米国のRedwood Materials。 リチウムを約80%以上回収する工程と、再利用した電池がAIデータセンターへ給電する仕組みを解説します。",
+    "url": "https://frontjour.com/column/global/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials | Critical Materials & Energy Storage — Redwood deploys energy storage systems that power data centers and the nation’s grid, while producing critical minerals—lithium, nickel, cobalt, and copper—to build one of the largest domestic sources of these materials.",
+    "url": "https://www.redwoodmaterials.com/",
+    "pass": 3
+   },
+   {
+    "quote": "豊田通商Redwood Materials | 金融辞典 — 特に、豊田通商Redwood Materialsは、効率的な電池廃棄物の処理と再資源化を通じて、貴重な材料の供給源を安定させることに貢献し、サーキュラーエコノミーの実現に向けた先駆けとなっています。",
+    "url": "https://kuma-ontai.jp/toyodatsuushou-redwood-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "【Redwood Materials】テスラから独立、注目のバッテリーリサイクル企... — Jun 19, 2024 · Redwood Materials（以下、レッドウッド・マテリアルズ）は、古い電子機器やバッテリーからバッテリー材料を精製し、リサイクルを進めるスタートアップです。",
+    "url": "https://www.nvv.genai.co.jp/2024/06/redwood-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "News - Redwood Materials — May 11, 2026 · Check out the latest news and updates from Redwood Materials.",
+    "url": "https://www.redwoodmaterials.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials and Toyota Collaboration — Jun 21, 2022 · Redwood is driving down the environmental footprint and cost of lithium-ion batteries by offering large-scale sources of domestic anode and cathode materials produced from recycled batteries.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-toyota-collaboration/",
+    "pass": 3
+   },
+   {
+    "quote": "REDWOOD MATERIALS LIMITED LIABILITY COMPANY — Find company research, competitor information, contact details & financial data for REDWOOD MATERIALS LIMITED LIABILITY COMPANY of MINATO-KU, TOKYO. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.redwood_materials_limited_liability_company.08286ab5defcb31ee3e5502fa8e591ea.html",
+    "pass": 3
+   },
+   {
+    "quote": "How Redwood Materials Built its Way Up the Energy Value Chain — Sep 23, 2026 · Working at the Tesla Gigafactory in the mid-2010s, Redwood Founder and CEO JB Straubel saw a stark reality: Every single battery manufactured in North America came from materials mined overseas, and spent batteries were shipped right back as waste.",
+    "url": "https://eclipse.capital/blog/how-redwood-materials-built-its-way-up-the-energy-value-chain",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials - Wikipedia — Redwood set out to create a circular supply chain for electric vehicles and clean energy products, making them more sustainable long term and driving down the cost for batteries by developing a fully closed loop for lithium-ion batteries.",
+    "url": "https://en.wikipedia.org/wiki/Redwood_Materials",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials: revenue, CEO, employees, and company ... — Redwood Materials makes battery materials and energy storage systems for battery makers, automakers, data centers, and the power grid.",
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials - 2026 Company Profile, Funding ... - TracxnRedwood Materials – Competitor List & Expansion Signals – 2026Redwood Materials 2026 Company Profile: Valuation, Funding ...Redwood Materials company profile: valuation, funding & revenueRedwood Materials - WikipediaRedwood Materials Revenue, Growth & Competitor Profile — Nov 17, 2026 · Redwood Materials is a series E company based in C",
+    "url": "https://tracxn.com/d/companies/redwood-materials/__o1PdBwSo2nSSxGCl523YtWr8iwRVDKkVeIJ-ZwUSPO0",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials – Competitor List & Expansion Signals – 2026 — Discover Redwood Materials's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/redwood-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials 2026 Company Profile: Valuation, Funding ...Redwood Materials company profile: valuation, funding & revenueRedwood Materials - WikipediaRedwood Materials Revenue, Growth & Competitor Profile — Information on valuation, funding, cap tables, investors, and executives for Redwood Materials. Use the PitchBook Platform to explore the full profile. Oct 23, 2026 · This Redwood Materials",
+    "url": "https://pitchbook.com/profiles/company/180447-85",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Redwood Materialsの次なる一手：EVバッテリーでAIデータセンターを支... Jun 27, 2025 · 元Tesla CTOであるJ.B.ストラウベルが率いるRedwood Materialsは、EVバッテリーのリサイクル企業として知られてきたが、2025年、まったく新たな挑戦を打ち出した。 その名も「Redwood Energy」。",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "【北米】EVの使用済み電池が工場を動かす──リビアン×Redwood Material... 5 days ago · 米新興EVメーカーのリビアン（Rivian）が、米電池リサイクル最大手レッドウッド・マテリアルズ（Redwood Materials）と連携し、イリノイ州ノーマル（Normal）の完成車工場において 使用済みEVバッテリーパックを転用（リパーパス）した容量10MWhの定置型蓄電 ...",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "バッテリーリサイクル;Redwoodが10億USDの調達完了 Sep 1, 2023 · Teslaの共同創業者でCTOを務めたJBStraubel氏が設立したRedwood MaterialsがSeriesDを完了し、10億USDを調達しました。 同社はLiB/EVバッテリーの回収&負極/正極活性剤の再製造に特化しており、今回ラウンドではMicrosoftが出資者に名を連ね、これまでの投資家にはAmazon/Ford ...",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Redwood Materialsの次なる一手：EVバッテリーでAIデータセンターを支える“エネルギー再活用革命”｜SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materialsの次なる一手：EVバッテリーでAIデータセンターを支える“エネルギー再活用革命”",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "電気自動車（EV）とAIという2つの巨大なトレンドの交差点に、あるスタートアップが躍り出た。元Tesla CTOであるJ.B.ストラウベルが率いるRedwood Materialsは、EVバッテリーのリサイクル企業として知られてきたが、2025年、まったく新たな挑戦を打ち出した。",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "その名も「Redwood Energy」。廃棄されたEVバッテリーをエネルギー貯蔵装置として再活用し、AIインフラ企業のデータセンターに電力を供給するというのだ。本記事では、この革新的な取り組みの背景、仕組み、そして今後のインパクトについて、専門的な視点からわかりやすく解説する。",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "1. EVバッテリー再利用の新たな応用：AIデータセンター",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "1-1. 北米最大のマイクログリッドが誕生",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "ネバダ州スパークスにあるRedwoodの敷地内に、805台の退役EVバッテリーが整然と並べられている。これらは見た目こそ地味だが、北米最大規模のマイクログリッドであり、AIインフラ企業Crusoeの2,000 GPU搭載モジュール型データセンターに電力を供給している。",
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "pass": 3
+   },
+   {
+    "quote": "【北米】EVの使用済み電池が工場を動かす──リビアン×Redwood Materials「10MWhセカンドライフ蓄電＆重要鉱物95%超回収」のクローズドループモデル｜CARNORAMA JAPAN 公式",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "【北米】EVの使用済み電池が工場を動かす──リビアン×Redwood Materials「10MWhセカンドライフ蓄電＆重要鉱物95%超回収」のクローズドループモデル",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "EVの使用済み電池が工場を動かす──リビアン×Redwood Materials「10MWhセカンドライフ蓄電＆重要鉱物95%超回収」のクローズドループモデル",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "米新興EVメーカーのリビアン（Rivian）が、米電池リサイクル最大手レッドウッド・マテリアルズ（Redwood Materials）と連携し、イリノイ州ノーマル（Normal）の完成車工場において",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "使用済みEVバッテリーパックを転用（リパーパス）した容量10MWhの定置型蓄電システム（BESS）を導入し、工場の電力供給とデマンド料金（ピーク電力課金）削減、さらには製造工程で発生する電池スクラップや寿命を迎えた電池からの重要鉱物（リチウム、ニッケル、コバルト、銅）95%超回収",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "を一体で回す循環型モデル（クローズドループ）を本格稼働させている（2026年11月26日02:29 JST公表「Automotive Manufacturing Solutions」報道）。ノーマル工場では2026年3月にミッドサイズSUV「R2」量産に向けた工場拡張を完了し、1〜9月期で1万9,751台（R1S・R1T・R2）を生産してR2の生産立ち上げを加速させているが、生産拡大に伴う電力負荷の上昇を「使用済み車載電池のセカンドライフ活用」によって相殺し、年間600トン超のCO₂排出削減と電力コスト圧縮を同時に実現している。連邦EV購入補助金の終了やデータセンター向け電力需要の急増で電力コストとEV採算性の両立が問われる北米において、リビアンの取り組みは「車載電池を1回売って終わりの消耗品ではなく、工場インフラ・資源循環まで含めた多段階の収益・コスト回収資産として設計する」次世代EV製",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "自動車製造専門メディア「Automotive Manufacturing Solutions」（Marcus Williams記者執筆、2026年11月25日17:29 UTC・JST 11月26日02:29公表）によると、リビアンとレッドウッド・マテリアルズによるイリノイ州ノーマル工場での電池循環モデルの骨子は以下の通りである。",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "使用済みEV電池による「10MWh定置型蓄電システム」の工場導入（ピーク電力削減・年間CO₂ 600トン超削減）",
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "pass": 3
+   },
+   {
+    "quote": "バッテリーリサイクル;Redwoodが10億USDの調達完了｜Suzuken0331",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   },
+   {
+    "quote": "バッテリーリサイクル;Redwoodが10億USDの調達完了",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   },
+   {
+    "quote": "Teslaの共同創業者でCTOを務めたJBStraubel氏が設立したRedwood MaterialsがSeriesDを完了し、10億USDを調達しました。",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   },
+   {
+    "quote": "同社はLiB/EVバッテリーの回収&負極/正極活性剤の再製造に特化しており、今回ラウンドではMicrosoftが出資者に名を連ね、これまでの投資家にはAmazon/Ford/Teslaなども。",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   },
+   {
+    "quote": "今回ラウンドはGoldmanSachs-AM/Tech-Impact Fund/T Row Priceがリードし、Microsoftなどの新規投資家も参加して10億USDの調達に成功。同社は[回収能力/範囲の拡大、持続可能な製品製造に資源を集中特化して生産能力/企業価値の向上につなげていく]とコメント",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   },
+   {
+    "quote": "今回の調達資金&融資契約(DoEからのコミットメントライン;20億USD)での調達資金で[生産拠点構築]に用いる予定。米国内に2カ所の工場を建設中、電解銅箔生産向けでNV州(175エーカー)/SC州(600エーカー)を着工済みで、LiBのリサイクル/材料精製に加えて電極の再生産を可能とする施設。",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   },
+   {
+    "quote": "GSAM;[電動化が加速する中、国内での電池供給網を構築することが重要に。Redwoodは電池材料業界のリーダー足り得るし、今後数年間で自社NWを活かして成長をサポートする]",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   },
+   {
+    "quote": "Tech-Fund;[これまで先端技術に投資してきた経験から見ても同社は最も重要な企業であり、創業者であるTBとともに今後も歩んでいく]",
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Redwood Materials (@RedwoodMat) / X Redwood Materials is building totally off grid energy systems for data centers. They're based on old electric car batteries and solar panels and, well, they just look kinda cool.",
+    "url": "https://x.com/RedwoodMat",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials on X: \"The gap between when power is needed ... At Redwood, we're building our way through that gap. We pair our own battery systems with solar and other generation sources to stand up power projects end to end, on a timeline that is faster than the grid can deliver.",
+    "url": "https://x.com/RedwoodMat/status/2110424808571748472",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials on X: \"We engineer some pretty cool stuff ... We engineer some pretty cool stuff at Redwood. Some of our toughest and most interesting work lives right here inside the Pack Manager, a proprietary power electronics platform that acts as a universal translator between EV battery packs of any chemistry, voltage, or vintage, to become one fleet…",
+    "url": "https://x.com/redwoodmat/status/2118051874859635164",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials Redwood Materials (@RedwoodMat). 218 likes 6 replies. Last year, we deployed a 12 MW/63 MWh microgrid - the world’s largest second-life battery system - to power @CrusoeAI.",
+    "url": "https://x.com/RedwoodMat/status/2036435697817755854",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials (@RedwoodMat) / X Demand for battery materials and energy storage keeps climbing, and so does the opportunity in what’s already out there. Read more on how Redwood is building the EV battery reserve to power the grid storage push ahead.",
+    "url": "https://x.com/RedwoodMat",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials on X: \"One of the biggest U.S. suppliers of ... One of the biggest U.S. suppliers of cobalt isn't a mine. It's Redwood, turning end-of-life batteries into a domestic supply of a critical mineral.",
+    "url": "https://x.com/RedwoodMat/status/2115573647825895651",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Redwood Materials - LinkedIn Securing U.S. critical minerals. Powering America’s energy future. | Redwood Materials is building the U.S. stockpile of critical materials and deploying large-scale energy storage.",
+    "url": "https://www.linkedin.com/company/redwood-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials: Jobs | LinkedIn Securing U.S. critical minerals. Powering America’s energy future. | Redwood Materials is building the U.S. stockpile of critical materials and deploying large-scale energy storage.",
+    "url": "https://www.linkedin.com/company/redwood-materials/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Prashant Chand-Bajpai - Redwood Materials | LinkedInYerin (Michelle) Kim - - | LinkedInRedwood Materials Founder and CEO JB Straubel on ... - LinkedInRedwood Materials: Culture | LinkedInJB Straubel - Carson City, Nevada, United States ... - LinkedIn Business Development at Redwood Materials I am a sustainable materials focused… · Experience: Redwood Materials · Education: University of Cambridge ",
+    "url": "https://uk.linkedin.com/in/prashant-chand-bajpai-a1284137",
+    "pass": 3
+   },
+   {
+    "quote": "Yerin (Michelle) Kim - - | LinkedIn - · Experience: Redwood Materials · Education: 서강대학교 · Location: Seoul · 167 connections on LinkedIn. View Yerin (Michelle) Kim’s profile on LinkedIn, a professional community of 1 billion...",
+    "url": "https://kr.linkedin.com/in/yerin-kim-317647306/en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Redwood Materials | Carson City NV - FacebookRedwood Materials - FacebookFriends of Redwood Materials | Carson City NV - FacebookWhat Is Redwood Materials - FacebookRedwood Materials - FacebookRedwood Materials San Francisco Address - FacebookBerco Redwood Inc. / Berry Lumber Inc. - Facebook Redwood Materials, Carson City. 132 followers. Redwood is developing a fully closed-loop, domestic supply c",
+    "url": "https://www.facebook.com/Redwoodmaterial/",
+    "pass": 3
+   },
+   {
+    "quote": "Redwood Materials - Facebook Mar 25, 2025 · Here at Redwood Materials in Nevada, the biggest lithium-ion battery recycling center in the United States , we are leading the way in managing the transition to elec …",
+    "url": "https://www.facebook.com/pages/Redwood+Materials/100392848077085/",
+    "pass": 3
+   },
+   {
+    "quote": "Friends of Redwood Materials | Carson City NV - FacebookWhat Is Redwood Materials - FacebookRedwood Materials - FacebookRedwood Materials San Francisco Address - FacebookBerco Redwood Inc. / Berry Lumber Inc. - Facebook May 18, 2023 · At Camp Hall in Berkeley County, Redwood will recycle, refine and manufacture anode and cathode components on more than 600 acres, creating more than 1,500 jobs and ",
+    "url": "https://www.facebook.com/RedwoodMaterials/",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Redwood Materials - Facebook Redwood is a natural, rot-resistant softwood from California’s coastal redwood and giant sequoia trees, prized for outdoor building, furniture, and...",
+    "url": "https://www.facebook.com/fb-answers/what-is-redwood-materials/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.redwoodmaterials.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/partner-with-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/redwood-and-volkswagen-partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/redwood-high-nickel-cathode-panasonic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/redwood-ultium-cells-partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/bmw-and-redwood-partner-to-recycle-lithium-ion-batteries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/recycling-medium-format-batteries-to-power-the-future-of-micromobility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/redwood-and-crusoe-expand-compute-to-7x-scale/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-ford-motor-company-announce-strategic-relationship/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/manufacturing-anode-copper-foil-and-cathode-active-materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/redwood-audi-consumer-battery-recycling-partnership/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://a.storyblok.com/f/170040/524x128/8778f133eb/partners_volkswagen_group_of_america_logo.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://a.storyblok.com/f/170040/1914x1080/2936cd4ab1/vgao_redwood_partnership_news.png/m/2048x0/filters:quality(75)",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://a.storyblok.com/f/170040/1920x1080/dc3c079618/partners_panasonic_image_2.jpg/m/2048x0/filters:quality(75)",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://a.storyblok.com/f/170040/2159x250/7d18854d46/partners_logos_bmw.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%82%A6%E3%83%83%E3%83%89%E3%83%BB%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://frontjour.com/column/global/redwood-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuma-ontai.jp/toyodatsuushou-redwood-materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torinm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%82%A6%E3%83%83%E3%83%89%E3%83%BB%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-and-toyota-collaboration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.redwood_materials_limited_liability_company.08286ab5defcb31ee3e5502fa8e591ea.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodlogistics.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://redwood.growthoperationsfirm.com/industrial/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwood.com/resources/type/customer-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwoodlogistics.com/case-study-redwood-steps-up-delivering-significant-savings-for-a-global-manufacturer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Redwood_Materials",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/exapedia/redwood-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/redwood-materials/__o1PdBwSo2nSSxGCl523YtWr8iwRVDKkVeIJ-ZwUSPO0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/redwood-materials",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/startup_now0708/n/n587d794fb318",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RedwoodMat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RedwoodMat/status/2110424808571748472",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/redwoodmat/status/2118051874859635164",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RedwoodMat/status/2036435697817755854",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/redwood-materials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/redwood-materials/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/prashant-chand-bajpai-a1284137",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/yerin-kim-317647306/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Redwoodmaterial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Redwood+Materials/100392848077085/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RedwoodMaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/what-is-redwood-materials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RedwoodMat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RedwoodMat/status/2115573647825895651",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Redwood Materials 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/レッドウッド・マテリアルズ",
+    "https://frontjour.com/column/global/redwood-materials",
+    "https://www.redwoodmaterials.com/",
+    "https://kuma-ontai.jp/toyodatsuushou-redwood-materials/",
+    "https://www.nvv.genai.co.jp/2024/06/redwood-materials/",
+    "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "https://www.aucnet.co.jp/aucnet-reseach/report/20251218_01/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Redwood Materials 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.redwoodmaterials.com/news/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.torinm.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aunworks.jp/",
+    "https://www.liebe.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Redwood Materials Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/レッドウッド・マテリアルズ",
+    "https://www.redwoodmaterials.com/",
+    "https://www.redwoodmaterials.com/news/redwood-materials-and-toyota-collaboration/",
+    "https://www.dnb.com/business-directory/company-profiles.redwood_materials_limited_liability_company.08286ab5defcb31ee3e5502fa8e591ea.html",
+    "https://www.en.redwoodgroup.co/",
+    "https://forbesjapan.com/articles/detail/65665",
+    "https://global.toyota/pages/news/images/2023/11/17/0000/20231117_01_01_jp.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Redwood Materials manufacturing customer case study",
+   "results": [
+    "https://www.redwoodlogistics.com/case-studies",
+    "https://redwood.growthoperationsfirm.com/industrial/case-study",
+    "https://www.redwood.com/resources/type/customer-story/",
+    "https://www.redwoodlogistics.com/case-study-redwood-steps-up-delivering-significant-savings-for-a-global-manufacturer",
+    "https://eclipse.capital/blog/how-redwood-materials-built-its-way-up-the-energy-value-chain",
+    "https://www.redwood-uk.com/projects/specialist-office-furniture-manufacturer/",
+    "https://www.redwoodmaterials.com/news/sustainable-battery-materials-process/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Redwood Materials white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Redwood Materials founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Redwood_Materials",
+    "https://exa.ai/exapedia/redwood-materials",
+    "https://tracxn.com/d/companies/redwood-materials/__o1PdBwSo2nSSxGCl523YtWr8iwRVDKkVeIJ-ZwUSPO0",
+    "https://compworth.com/company/redwood-materials",
+    "https://pitchbook.com/profiles/company/180447-85",
+    "https://capfinch.com/company-redwood-materials.html",
+    "https://incfact.com/company/redwoodmaterials-carsoncity-nv/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Redwood Materials",
+   "results": [
+    "https://note.com/startup_now0708/n/n587d794fb318",
+    "https://note.com/carnorama_japan/n/nf84da98a243b",
+    "https://note.com/suzuken0331/n/n967c77686d6f",
+    "https://note.com/suzuken0331/n/n3e7ff063aa49",
+    "https://note.com/suzuken0331/n/n29da76186b11",
+    "https://note.com/jazzy_fox4685/n/n165608eb6204",
+    "https://note.com/startup_now0708/n/n1e6a0685e4d0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Redwood Materials",
+   "results": [
+    "https://x.com/RedwoodMat",
+    "https://x.com/RedwoodMat/status/2110424808571748472",
+    "https://x.com/redwoodmat/status/2118051874859635164",
+    "https://x.com/RedwoodMat/status/2036435697817755854",
+    "https://x.com/RedwoodMat/status/2031768161964752967",
+    "https://x.com/RedwoodMat/status/2127462269659361699",
+    "https://x.com/RedwoodMat/status/2125273097079337396"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Redwood Materials",
+   "results": [
+    "https://www.linkedin.com/company/redwood-materials/",
+    "https://www.linkedin.com/company/redwood-materials/jobs",
+    "https://uk.linkedin.com/in/prashant-chand-bajpai-a1284137",
+    "https://kr.linkedin.com/in/yerin-kim-317647306/en",
+    "https://ca.linkedin.com/posts/sccommerce_redwood-materials-founder-and-ceo-jb-straubel-activity-7008838210332106752-1NIN",
+    "https://www.linkedin.com/company/redwood-materials/life",
+    "https://www.linkedin.com/in/jb-straubel-b694981"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Redwood Materials",
+   "results": [
+    "https://www.facebook.com/Redwoodmaterial/",
+    "https://www.facebook.com/pages/Redwood+Materials/100392848077085/",
+    "https://www.facebook.com/RedwoodMaterials/",
+    "https://www.facebook.com/fb-answers/what-is-redwood-materials/",
+    "https://www.facebook.com/Redwoodmaterial/ad_center/",
+    "https://www.facebook.com/fb-answers/redwood-materials-san-francisco-address/",
+    "https://www.facebook.com/bercoredwoodinc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Redwood Materials note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Redwood_Materials",
+    "https://www.redwoodmaterials.com/",
+    "https://www.redwoodmaterials.com/about/",
+    "https://exa.ai/exapedia/redwood-materials",
+    "https://www.theofficialboard.com/org-chart/redwood-materials",
+    "https://www.forbes.com/profile/jb-straubel/",
+    "https://www.linkedin.com/in/anthonykmetz"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Redwood Materials X 投稿",
+   "results": [
+    "https://x.com/RedwoodMat",
+    "https://x.com/RedwoodMat/status/2115573647825895651",
+    "https://www.redwoodmaterials.com/",
+    "https://portal.redwoodmaterials.com/sign-in/",
+    "https://portal.redwoodmaterials.com/bmw/",
+    "https://www.redwoodmaterials.com/news/",
+    "https://www.instagram.com/redwoodmaterials/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部41頁・検索12回）"
+ }
+}

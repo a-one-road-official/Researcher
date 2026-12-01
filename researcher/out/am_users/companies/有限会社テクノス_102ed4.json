@@ -1,0 +1,1017 @@
+{
+ "name": "有限会社テクノス",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T08:32:30.898213+00:00",
+ "official_url": "http://www.technos1.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒719-1102 岡山県総社市東阿曽1289-1 Google map",
+    "url": "https://www.technos1.com/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒719-1102 岡山県総社市東阿曽1289-1 Google map",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒719-1134　岡山県総社市真壁1195 Google map",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "9F,519 Kim Ma Str, Ba Dinh Dist, Hanoi,Vietnam",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　藤井 範之",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "120名（グループ全体） 90名（株式会社テクノス） ※2025.7⽉時点",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "鋳造品や各種産業機械部品の切削加工",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "工具や工場内備品の輸入販売",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "テクノスではものづくりを通じて、一から製品を作る喜びや想像力を養うことができます",
+    "url": "https://www.technos1.com/",
+    "pass": 1
+   },
+   {
+    "quote": "◎新製品開発のための試作品なので、微調整を加える可能性のある加工を頼みたい",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "加工製品を発注する際、発注する最低個数が定められていて数の少ない加工を受けてもらえないケースがあります",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "本来準備したい量よりも多くの製品ができてしまい、多くの在庫を抱えてしまう結果になる場合や、試作品などの場合は不要な製品が残り、破棄せざるを得ない場合もあるからです",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木では小ロットからのご注文をはじめ、一点物や新製品・新技術開発のための試作品製造もお受けしています",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "量産できるものは一つの製品プログラムからいくつもの製品を製造できるためリスクが少ないですが、一点物は替えがきかないので高い技術を持つ製造者が受け持つ必要があります",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木では製品の仕上がりにこだわりを持つ製造者が、長年の経験を持って製造にあたっており、また、積極的な製造者育成に取り組んでいるため、リスクの高い一点物や、試作品、小ロットの受注を受けることができるようになっております",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木の製品に対するこだわりは管理体制にもあらわれています",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "医療、航空、宇宙関連など幅広い分野の製品加工を行なっており試作〜小ロットまで対応しています",
+    "url": "https://tecnos-mfg.com/business/",
+    "pass": 3
+   },
+   {
+    "quote": "これらの製品は弊社とは一切関係がありませんので、お間違えのないようお願い申し上げます",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス製品に関するお問い合わせ及び受託開発のご依頼は、お電話いただくか、メールあるいは下記のフォームから送信ください",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の製品・商品の検査・評価に関してお困りの方",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の製品・商品のデモ機・試作機に関してお困りの方",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社名と同名ブランドの製品(扇風機等)に関するお問い合わせが多数ございます",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "創設者である初代が自ら英語を学び、いち早く海外製品を日本へ導入したことがその礎となった",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "ベアリングは、自転車や釣具、キャリーバッグなど私たちの身近な製品にも使われている重要な部品",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "常に新しい技術や製品の情報を取り入れながら、時代に合った提案をいち早く行うことを大切にし変化の激しい時代の中でも取り残されることのないよう、常に一歩先を見据え続けている",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、顧客の課題に寄り添う「課題解決型」として、仕入れた製品をそのまま届けるのではなく、提案という付加価値を加え顧客の悩みを解決してきた",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "入社当初は専門知識もなく、製品をどのように提案すればよいのか分からなかったが、現場での経験を一つひとつ積み重ねる中で知識が身につき、またお客様との信頼関係が少しずつ築かれていったと話す",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "１）基礎技術を基に、AI製品をつくる",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "城谷：全部じゃないですけど、基礎研究で色々培ったノウハウを、そのエンジニアリングで製品化していきますということを考えておりますということですね",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "で、どういうものを今、製品化されているのかというと",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "それを持ち帰られて目で検査、目検でされていたのを、今度わが社のＡＩ、ディープラーニングでやっていこうということで、１年ぐらいかけまして、東京電力さんの保守をやられているパワーグリッド社というのがあるんですけど、そこの方たちとわが社と一緒にＡＩでそういう製品を作れないだろうかということで、１年かけてできましたので、今年から使っていただいています",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「200種類各1個」のような試作から1000個を超える量産まで対応致します",
+    "url": "https://www.technos1.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・小ロットの積極的な受け入れ｜兵庫県｜株式会社テクノス三木 切削加工から板金・溶接",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "◎一点物の製造を受けてくれる会社を見つけたい",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "◎新製品開発のための試作品なので、微調整を加える可能性のある加工を頼みたい",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木では、発注いただく内容により柔軟な対応をしているため、一点物の製造からお受けしています",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "また、テクノス三木では新技術開発に関わる試作品の製造に力を入れていますので、打ち合わせを重ねながらの製造をお受けすることができます",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木だからできる小ロット・一点物・試作品製造の強み",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットとはこの1ロットの数が少ないことを指していて、1ロットが1個であれば1個からの製造が可能となります",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "本来準備したい量よりも多くの製品ができてしまい、多くの在庫を抱えてしまう結果になる場合や、試作品などの場合は不要な製品が残り、破棄せざるを得ない場合もあるからです",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木では小ロットからのご注文をはじめ、一点物や新製品・新技術開発のための試作品製造もお受けしています",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "ここからはテクノス三木が小ロットや一点もの、試作品製造を受けることができる理由とテクノス三木の強みについてご紹介します",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "一点物の製造受け入れを支える技術と仕上がりへのこだわり",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木では創業以来築いてきた技術はもちろんのこと、製造技術者の長い経験とこだわりが、少数ロットの受注や一点物の製造受注を支えています",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "一点物の製造は非常にコストが高いだけでなく、大きなリスクが伴う案件でもあります",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "量産できるものは一つの製品プログラムからいくつもの製品を製造できるためリスクが少ないですが、一点物は替えがきかないので高い技術を持つ製造者が受け持つ必要があります",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス三木では製品の仕上がりにこだわりを持つ製造者が、長年の経験を持って製造にあたっており、また、積極的な製造者育成に取り組んでいるため、リスクの高い一点物や、試作品、小ロットの受注を受けることができるようになっております",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "ロスが出てしまうとコストがかかってしまう少数の受注だからこそ、リスクを最小限にするための体制ができているため、小ロットの受注を可能にしています",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "試作品や小ロット・一点物の製造はテクノス三木へ",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "一点物・試作品をはじめとした少数の加工品を製造したい場合は、テクノス三木にご依頼ください",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、量産品の受注もしていますので、試作品から始めて量産にしていくことも可能です",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "技術の進歩が目まぐるしいこの時代の、新技術開発のための試作品製造にも力を入れています",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "医療、航空、宇宙関連など幅広い分野の製品加工を行なっており試作〜小ロットまで対応しています",
+    "url": "https://tecnos-mfg.com/business/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の製品・商品のデモ機・試作機に関してお困りの方",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "新幹線、食品、医療、半導体製造といった先進産業のニーズへ確かな実績と柔軟な対応力で挑戦し続けています",
+    "url": "https://www.technos1.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業以来、半導体製造装置、液晶製造装置、航空機、農機具、産業機械部品等あらゆる産業のお客様へ部品を供給してまいりました",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "医療、航空、宇宙関連など幅広い分野の製品加工を行なっており試作〜小ロットまで対応しています",
+    "url": "https://tecnos-mfg.com/business/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットや電気機器が当たり前となった現代では、テクノスモトキもまた時代の流れとともに機械から電機分野へと自然にシフトした",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "9F,519 Kim Ma Str, Ba Dinh Dist, Hanoi,Vietnam",
+    "url": "https://www.technos1.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Tecnos America, Inc.【米国 カリフォルニア州】",
+    "url": "https://www.tecnos.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "retro_games4440",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社では、素材（アルミ・SUS・チタン）やインコネルなどの難作材全般の大型精密加工部品を得意としています",
+    "url": "https://tecnos-mfg.com/business/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作品・ 小ロット の積極的な受け入れ - 株式会社テクノス三木 — 試作品・ 小ロット の積極的な受け入れ - 株式会社テクノス三木 株式会社テクノス三木 https://www.tec-miki.com > lot",
+    "url": "https://www.tec-miki.com/lot",
+    "pass": 3
+   },
+   {
+    "quote": "事業紹介 - 株式会社テクノス — 事業紹介 - 株式会社テクノス tecnos-mfg.com https://tecnos-mfg.com > business",
+    "url": "https://tecnos-mfg.com/business/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - TEKNOS ( テクノス ) 生活必需品ブランド — 会社概要 - TEKNOS ( テクノス ) 生活必需品ブランド 株式会社千住 https://teknos.co.jp > TEKNOSの強み",
+    "url": "https://teknos.co.jp/abouts/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - Tecnos Japan Inc. - テクノス ジャパン — 会社概要 - Tecnos Japan Inc. - テクノス ジャパン Tecnos Japan Inc. https://www.tecnos.co.jp > 会社情報",
+    "url": "https://www.tecnos.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ： 会社情報 - テクノス 株式会社 — 会社概要 ： 会社情報 - テクノス 株式会社 テクノス株式会社 https://www.technos.info > profile > outline",
+    "url": "https://www.technos.info/profile/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜サンワ テクノス 株式会社 — 会社概要 ｜サンワ テクノス 株式会社 サンワテクノス株式会社 https://www.sunwa.co.jp > 会社案内",
+    "url": "https://www.sunwa.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ・沿革 - 株式会社テクノス（公式ホームページ） — 会社概要 ・沿革 - 株式会社テクノス（公式ホームページ） technos-global.jp https://technos-global.jp > smarts > index",
+    "url": "https://technos-global.jp/smarts/index/3/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ テクノス 株式会社 — お問い合わせ ｜ テクノス 株式会社 tecnos-net.co.jp https://www.tecnos-net.co.jp > inq",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 株式会社 テクノス — お問い合わせ ｜ 株式会社 テクノス technos11.com http://www.technos11.com > mailform",
+    "url": "http://www.technos11.com/mailform.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 テクノス - TECHNOS — お問い合わせ | 株式会社 テクノス - TECHNOS technos1.com https://www.technos1.com > contact",
+    "url": "https://www.technos1.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ （製品に関する仕様等） - TEKNOS(テクノス) — お問い合わせ （製品に関する仕様等） - TEKNOS(テクノス) 株式会社千住 https://teknos.co.jp > サポート",
+    "url": "https://teknos.co.jp/support/contacts/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜工場の自動化を構築する株式会社 テクノス — お問い合わせ ｜工場の自動化を構築する株式会社 テクノス technos-eng.co.jp https://technos-eng.co.jp > contact",
+    "url": "https://technos-eng.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "誠に恐縮でございますが対象コントローラ（温度調節部）のご確認いただき、対象商品をお使いの場合は下記のお問い合わせ先へご連絡いただきますようお願い申し上げます",
+    "url": "https://teknos.co.jp/abouts/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "商品の性能・安全性に問題ございませんが、お客様が対象商品をお使いの場合は、取扱説明書、表示ラベルにつきましては、ご要望がございましたら郵送で弊社より発送致しますので下記のお問い合わせ先へご連絡いただきますようお願い申し上げます",
+    "url": "https://teknos.co.jp/abouts/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社と同名ブランド(テクノス)の扇風機等のお問い合わせが多数ございます",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス製品に関するお問い合わせ及び受託開発のご依頼は、お電話いただくか、メールあるいは下記のフォームから送信ください",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社名と同名ブランドの製品(扇風機等)に関するお問い合わせが多数ございます",
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、お問い合わせ頂いた方のプライバシーを尊重し、個人情報に対して十分に配慮致します",
+    "url": "http://www.technos11.com/mailform.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "(株)水機 テクノス (株)水機 テクノス note.com https://note.com > suiki_tec",
+    "url": "https://note.com/suiki_tec",
+    "pass": 3
+   },
+   {
+    "quote": "【徳島の100年企業】株式会社 テクノス モトキ - note 【徳島の100年企業】株式会社 テクノス モトキ - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "日本 テクノス の社員 ～personality - note 日本 テクノス の社員 ～personality - note note https://note.com > nihon_technos",
+    "url": "https://note.com/nihon_technos/m/m43c52e927405",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス ジャパンの人気・新着記事まとめ - note テクノス ジャパンの人気・新着記事まとめ - note note https://note.com > tag > テクノスジャパン",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス データサイエンス・エンジニアリング 代表取締役 ... テクノス データサイエンス・エンジニアリング 代表取締役 ... note https://note.com > インタビュー・対談 > インタビュー・対談",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【前編】社長就任から1年。細山社長が語る、原点とキャリアの歩み",
+    "url": "https://note.suiki-tec.co.jp/?gs=946ec2f643a3d29f19d50c889286cead",
+    "pass": 3
+   },
+   {
+    "quote": "【親子で挑戦！】目指せ水道博士！水の不思議クイズ 全10問",
+    "url": "https://note.suiki-tec.co.jp/?gs=946ec2f643a3d29f19d50c889286cead",
+    "pass": 3
+   },
+   {
+    "quote": "「2026長崎水道展」に出展しました！展示会の裏側から長崎での取り組みまでご紹介",
+    "url": "https://note.suiki-tec.co.jp/?gs=946ec2f643a3d29f19d50c889286cead",
+    "pass": 3
+   },
+   {
+    "quote": "目指すのは「親が子に勧めたくなる会社」盛岡から仙台へ、仙台支店長の歩み",
+    "url": "https://note.suiki-tec.co.jp/?gs=946ec2f643a3d29f19d50c889286cead",
+    "pass": 3
+   },
+   {
+    "quote": "【徳島の100年企業】株式会社 テクノスモトキ｜【“わたし”らしく働く企業情報ガイド】徳島で仕事みっけ",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "【徳島の100年企業】株式会社 テクノスモトキ",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "【“わたし”らしく働く企業情報ガイド】徳島で仕事みっけ",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "1923年の創業以来、地域産業とともに歩み続けてきた『株式会社テクノスモトキ』。創業当初はモーターの取り扱いから始まり、スウェーデン発祥の世界的ベアリングメーカー『SKF』のベアリングや工具の販売を開始した。創設者である初代が自ら英語を学び、いち早く海外製品を日本へ導入したことがその礎となった。",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "ベアリングは、自転車や釣具、キャリーバッグなど私たちの身近な製品にも使われている重要な部品。決して表に出る存在ではないが、社会を支える欠かせない役割を担ってきた。",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットや電気機器が当たり前となった現代では、テクノスモトキもまた時代の流れとともに機械から電機分野へと自然にシフトした。常に新しい技術や製品の情報を取り入れながら、時代に合った提案をいち早く行うことを大切にし変化の激しい時代の中でも取り残されることのないよう、常に一歩先を見据え続けている。",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、顧客の課題に寄り添う「課題解決型」として、仕入れた製品をそのまま届けるのではなく、提案という付加価値を加え顧客の悩みを解決してきた。",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "地域に密着し、すぐに駆けつける存在でありたい",
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "pass": 3
+   },
+   {
+    "quote": "日本テクノスの社員 ～personality～｜株式会社日本テクノス 採用ブログ｜note",
+    "url": "https://note.com/nihon_technos/m/m43c52e927405",
+    "pass": 3
+   },
+   {
+    "quote": "日本テクノスの社員 ～personality～",
+    "url": "https://note.com/nihon_technos/m/m43c52e927405",
+    "pass": 3
+   },
+   {
+    "quote": "【1人目】2年目社員が語る、日本テクノスの魅力とは？",
+    "url": "https://note.com/nihon_technos/m/m43c52e927405",
+    "pass": 3
+   },
+   {
+    "quote": "現場の”プロ”が教える、実践的なアプローチ",
+    "url": "https://note.com/nihon_technos/m/m43c52e927405",
+    "pass": 3
+   },
+   {
+    "quote": "【常務執行役員インタビュー！】システム運用の将来性とは？",
+    "url": "https://note.com/nihon_technos/m/m43c52e927405",
+    "pass": 3
+   },
+   {
+    "quote": "テクノスジャパンの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "「熱血硬派くにおくん」の思い出を語りたい！",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "元暴走族が作った“不良ゲーム”は、なぜ40年も愛される国民的シリーズになったのか？『くにおくん』誕生と熱狂の舞台裏",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "一足早いハロウィン気分。「BOGEY MANOR」探訪。",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "アント・キャピタル・パートナーズ 面接過去問60問｜テクノスジャパンの約223億円の非公開化、ソフトブレーンの親子上場の解消から読む「国内独立系の老舗」の問われ方",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "イーグレットツー ミニ「アーケードコレクションPART2」これは買うしかない！待望の周辺機器も発売！",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "【ファミコン】『ダブルドラゴン』徹底解説｜暴力度高めの世界観が生んだテクノスジャパンの代表作",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "【1周クリア番長】#10「熱血硬派くにおくん」【テクノスジャパン】【高田馬場ゲーセンミカド】",
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "テクノスデータサイエンス・エンジニアリング 代表取締役社長 城谷 直彦さん｜Kumi Fujisawa",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "テクノスデータサイエンス・エンジニアリング 代表取締役社長 城谷 直彦さん",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "世界で猛スピードで進化しているAI。日本でも、企業経営へのAIの導入は不可欠であり、人材育成も不可欠。自社内で実現したノウハウと、企業における成功の方策を聞いた。",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "藤沢：藤沢久美の社長Ｔａｌｋ、今日のゲストをご紹介します。今日は東証マザーズ上場企業です。銘柄コードは７０４６、テクノスデータサイエンス・エンジニアリング株式会社代表取締役社長城谷 直彦さんです。城谷さん、よろしくお願いします。",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "藤沢：はい。テクノスデータサイエンス・エンジニアリング、長い社名ですね。",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "城谷：長い社名で申し訳なくて、略称してＴＤＳＥと呼んでいただければと思います。",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "城谷：データサイエンスと科学と、「理」ですね。大学で言えば理学部です。で、エンジニアリングというのは工学部です。だから、ＡＩをやっていく中でも理・工一体でやっていかないといけないだろうということで、そういう名前を付けさしていただきました。",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   },
+   {
+    "quote": "藤沢：なるほど。ちょっと、せっかくなので、理・工一体についても伺いたいんですけど、理・工一体って、どういうふうにイメージすれば。",
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "水機 テクノス (@suiki_technos) / X 水機 テクノス (@suiki_technos) / X X https://x.com > suiki_technos",
+    "url": "https://x.com/suiki_technos",
+    "pass": 3
+   },
+   {
+    "quote": "tech_tachibana - 製造業/タチバナ テクノス 株式会社【公式】 - X tech_tachibana - 製造業/タチバナ テクノス 株式会社【公式】 - X X https://x.com > tech_tachibana",
+    "url": "https://x.com/tech_tachibana",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by 水機 テクノス (@suiki_technos) / X Replies by 水機 テクノス (@suiki_technos) / X X https://x.com > suiki_technos > with_replies",
+    "url": "https://x.com/suiki_technos/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "業務用・乾燥剤製造（株） テクノス ナカタ (@technosnakata) / X 業務用・乾燥剤製造（株） テクノス ナカタ (@technosnakata) / X X https://x.com > technosnakata",
+    "url": "https://x.com/technosnakata",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 テクノス ジャパン（ Tecnos Japan） - LinkedIn 株式会社 テクノス ジャパン（ Tecnos Japan） - LinkedIn LinkedIn https://jp.linkedin.com > company > 株式会社テクノスジ...",
+    "url": "https://jp.linkedin.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%EF%BC%88tecnos-japan%EF%BC%89",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "美保 テクノス 株式会社 (@mihoweekly) - Facebook 美保 テクノス 株式会社 (@mihoweekly) - Facebook Facebook https://www.facebook.com > ... > Construction Company",
+    "url": "https://www.facebook.com/mihoweekly/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノス 株式会社 | Owariasahi-shi Aichi - Facebook テクノス 株式会社 | Owariasahi-shi Aichi - Facebook Facebook https://www.facebook.com > ... > Brand > Office Supplies",
+    "url": "https://www.facebook.com/p/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100067734811095/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡 テクノス 株式会社 (@technos335220) - Facebook 福岡 テクノス 株式会社 (@technos335220) - Facebook Facebook https://www.facebook.com > ... > 自宅の改装 > 建設会社",
+    "url": "https://www.facebook.com/technos335220/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ナガセ テクノス | Izumi Osaka - Facebook 株式会社ナガセ テクノス | Izumi Osaka - Facebook Facebook https://www.facebook.com > ... > Plastic Fabricator",
+    "url": "https://www.facebook.com/nagase.technos/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.technos1.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technos1.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technos1.com/equipment",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.technos1.com/wp-content/themes/concise/img/company/ttl-svg.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.technos1.com/wp-content/themes/concise/img/top/ttl-company.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tec-miki.com/lot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tecnos-mfg.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://teknos.co.jp/abouts/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tecnos.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technos.info/profile/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tecnos-net.co.jp/inq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.technos11.com/mailform.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.suiki-tec.co.jp/?gs=946ec2f643a3d29f19d50c889286cead",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tkrevo/n/na5ccba220839",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nihon_technos/m/m43c52e927405",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/suiki_technos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tech_tachibana",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suiki_technos/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/technosnakata",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%EF%BC%88tecnos-japan%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mihoweekly/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100067734811095/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/technos335220/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nagase.technos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "テクノス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tec-miki.com/lot",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://tecnos-mfg.com/business/",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.techno-labo.com/",
+    "https://www.mstechnos.co.jp/oem/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://tecnos-mfg.com/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "テクノス 会社概要 事業内容",
+   "results": [
+    "https://teknos.co.jp/abouts/profile/",
+    "https://www.tecnos.co.jp/about/company/",
+    "https://www.technos.info/profile/outline.html",
+    "https://www.sunwa.co.jp/about/company/",
+    "https://technos-global.jp/smarts/index/3/index.html",
+    "https://www.technos1.com/company",
+    "https://www.technos-group-site.jp/index.php/about-us/tc-company-profile/",
+    "https://job.mynavi.jp/27/pc/search/corp217994/outline.html",
+    "https://technos24.co.jp/company/",
+    "https://www.rikentechnos.co.jp/company/business/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "テクノス お問い合わせ メール",
+   "results": [
+    "https://www.tecnos-net.co.jp/inq/",
+    "http://www.technos11.com/mailform.html",
+    "https://www.technos1.com/contact",
+    "https://teknos.co.jp/support/contacts/",
+    "https://technos-eng.co.jp/contact",
+    "https://www.tecnos.co.jp/ir/ircontact/",
+    "https://www.n-tks.co.jp/recruit/info/",
+    "https://www.technosjapan.jp/contact/",
+    "https://www.technos-k.jp/pages/5/",
+    "https://www.technos.info/contact/index.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com テクノス",
+   "results": [
+    "https://note.com/suiki_tec",
+    "https://note.com/tkrevo/n/na5ccba220839",
+    "https://note.com/nihon_technos/m/m43c52e927405",
+    "https://note.com/tag/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "https://note.com/dhowa_technos",
+    "https://note.com/kakuka0904/n/nede5e69e8a07",
+    "https://note.com/suiki_tec/n/n898dbfca795e",
+    "https://note.com/100syousetuka/n/nd61613911b44",
+    "https://note.com/nihon_technos/n/n42011f520626",
+    "https://note.com/tag/%E3%82%B5%E3%83%B3%E3%83%AF%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com テクノス",
+   "results": [
+    "https://x.com/suiki_technos",
+    "https://x.com/tech_tachibana",
+    "https://x.com/suiki_technos/with_replies",
+    "https://x.com/technosnakata",
+    "https://x.com/VIGteQnos",
+    "https://x.com/ichientechnosMS",
+    "https://x.com/MTStokyoCEC",
+    "https://x.com/kessan_db/status/2116648217140171075",
+    "https://x.com/i/trending/1960666148690911537",
+    "https://x.com/kansotechnos"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com テクノス",
+   "results": [
+    "https://ee.linkedin.com/company/teknos",
+    "https://jp.linkedin.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%EF%BC%88tecnos-japan%EF%BC%89",
+    "https://fi.linkedin.com/company/teknos",
+    "https://jp.linkedin.com/company/tecnos-japan",
+    "https://www.linkedin.com/company/tecnos-japan",
+    "https://www.linkedin.com/pulse/watch-lost-its-country-won-anyway-fred-ku-pbrpc",
+    "https://www.linkedin.com/company/technosfans",
+    "https://www.linkedin.com/company/%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://www.linkedin.com/company/teknos-associates-llc",
+    "https://jp.linkedin.com/company/株式会社テクノスジャパン（tecnos-japan）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com テクノス",
+   "results": [
+    "https://www.facebook.com/mihoweekly/",
+    "https://www.facebook.com/p/%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100067734811095/",
+    "https://www.facebook.com/technos335220/?locale=ja_JP",
+    "https://www.facebook.com/nagase.technos/",
+    "https://www.facebook.com/p/El%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B8%A1%E6%B5%B7%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9-100077425153832/",
+    "https://www.facebook.com/santechnos/",
+    "https://www.facebook.com/memotechnos/?locale=ja_JP",
+    "https://www.facebook.com/mihohousing/?locale=ja_JP",
+    "https://www.facebook.com/belltechnos/?locale=ja_JP",
+    "https://www.facebook.com/nagano.technos/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "テクノス note 社長",
+   "results": [
+    "https://x.com/suiki_technos/status/2125726224483807241",
+    "https://note.com/kumifujisawa/n/n469a2ee61d2e",
+    "https://oyamakoto.naganoblog.jp/e2708329.html",
+    "https://www.technos.info/news/article.php?id=AWyFPH3VyYt",
+    "https://www.tecnos.co.jp/about/member/",
+    "https://note.com/nihon_technos/n/n40bf30427009",
+    "https://note.suiki-tec.co.jp/all",
+    "https://www.nikkei.com/article/DGXMZO57461780R30C20A3YZ0000/",
+    "https://note.suiki-tec.co.jp/n/nd621f6cda88a",
+    "https://x.com/suiki_technos/status/2097823464233357352"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "テクノス X 投稿",
+   "results": [
+    "https://x.com/techcronoss",
+    "https://games.dmm.com/detail/techcronoss_47593268",
+    "https://techcronoss.com/",
+    "https://www.instagram.com/kanso_technos_official/",
+    "https://www.youtube.com/watch?v=7SgOIgf-Lhc",
+    "https://www.carp.co.jp/company/sponsor/title-sponsor/games/regular-season/result/20260825",
+    "https://www.njpw.co.jp/588809",
+    "https://celltechnos.co.jp/",
+    "https://www.technosjapan.jp/",
+    "https://x.com/technosjp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部22頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部22頁・検索9回）"
+ }
+}

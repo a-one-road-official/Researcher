@@ -1,0 +1,536 @@
+{
+ "name": "Assemblyhoa",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:58:13.338064+00:00",
+ "official_url": "https://assemblyhoa.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "At Assembly, we protect and enhance your property’s value by making your community truly turnkey. Through smart maintenance, financial insight, and proactive alignment, we help every neighborhood thrive.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your association's financial health depends on more than collecting dues. We make decisions with your community’s long-term stability in mind — and keep the process fully transparent.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive Maintenance & Reliable Upkeep",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fast response to emergencies, backed by clear protocols",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Board meeting prep and facilitation (agendas, documentation, follow-through)",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No more paperwork, delays, or follow-ups. Invoices are automatically processed and sent for one-click board approval, ensuring vendors are paid instantly and accurately.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Review and approve expenses in seconds.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vendors are paid automatically once approved.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Have questions or interested in a proposal? Just give us a few details and we’ll be in touch.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We switched from another management company to Assembly approximately two years ago and it’s been a sea change to say the least. I would and do heartily recommend them.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Assembly stepped in during a challenging period and worked closely with the Board to ensure continuity and stability throughout the process. One of the things we value most is the transparency Assembly provides through their platform, particularly around financials and communication with homeowners.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HOA President, 122 Condos in Van Nuys",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our community has had two horrible property managers since we were built 14 years ago with basically no guidance or maintenance. Once we found Assembly, literally EVERYTHING changed. Things that hadn't been fixed in 14 years were done immediately. They've helped us save so much by finding better vendors with better pricing.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HOA President, 18 Townhomes in North Hollywood",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We switched to Assembly a couple of years ago after some rough experiences with other management companies, and it’s been a major improvement! So far, Assembly has been organized, responsive, and genuinely seem to care about getting things right for our community.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HOA Vice President, 160 Condos in Pasadena",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "After being stuck with poor HOA management previously, due to an oppressive contract, Assembly has been patiently rehabilitating our HOA and ensuring everything is above board, on budget, and up to code.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HOA President, 36 Condos in Long Beach",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An HOA management company runs the day-to-day business of a homeowners association for its board. At Assembly, that includes budgeting and reserve planning, collecting assessments, paying vendors, tracking maintenance requests, preparing and running board meetings, and enforcing community rules consistently. The board keeps the final say on decisions.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Switching to Assembly is a 30-day process. We handle the transition end to end, including coordinating with your prior management company, so your board does not have to manage the handoff. Check your current contract's notice period before you start.",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Assembly HOA, our mission is to create turnkey communities and protect property values through transparent, efficient, and proactive management. By combining top industry expertise with advanced software, we provide real-time financial insights, strategic community planning, and automated operations.",
+    "url": "https://www.assemblyhoa.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "In response, Shreyas and Allen embarked on a fact-finding mission, engaging with board presidents, HOA managers, law firms, and homeowners. Their in-depth research underpinned the development of Assembly, their answer to broken HOAs. With an emphasis on unparalleled transparency, accountability, and exceptional service, Assembly aims to transform the industry, returning agency back to homeowners.",
+    "url": "https://www.assemblyhoa.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Vice President",
+    "url": "https://www.assemblyhoa.com/about-us",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For existing customer support, please call or email us:",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "hello@assemblyhoa.com",
+    "url": "https://www.assemblyhoa.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.assemblyhoa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.assemblyhoa.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.assemblyhoa.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bandwidth.com/products/voip-emergency-calling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://talkroute.com/e911-for-voip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fcc.gov/consumers/guides/voip-and-911-service",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fedlaws.org/voip-e911-fcc-rules-location-and-outage-reporting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lymph",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/25209-lymph",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biologyinsights.com/lym-on-a-blood-test-what-high-or-low-levels-mean/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/Sibelius/comments/2l4t55/why_does_sib_6_show_an_irremovable_vs_in_my/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/italy/comments/mh1sgk/pareri_sullacquisto_a_distanza_su_subitoit/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://philosophy.stackexchange.com/questions/29026/does-the-famous-descartes-quote-dubito-ergo-cogito-ergo-sum-suggests-secure",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://philosophy.stackexchange.com/questions/2484/was-socrates-a-fictional-character-invented-by-plato",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.austinjuniorforum.org/teddy-bear-program/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.austinjuniorforum.org/christmas/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.austinjuniorforum.org/events/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.austinjuniorforum.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.reddit.com/r/kroger/comments/ywcqcp/does_anyone_know_how_to_contact_corporate_hr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/Detroit/comments/1d991uv/kroger_vs_meijer/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/kroger/comments/8ae4jb/how_long_does_a_application_take_when_its_under/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/chicago/comments/16diiom/kroger_sells_marianos_brand_leaving_the_fate_of/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Assemblyhoa 日本 導入",
+   "results": [
+    "https://www.bandwidth.com/products/voip-emergency-calling/",
+    "https://talkroute.com/e911-for-voip/",
+    "https://www.fcc.gov/consumers/guides/voip-and-911-service",
+    "https://fedlaws.org/voip-e911-fcc-rules-location-and-outage-reporting/",
+    "https://www.ipcomms.net/blog/voip-911-e911-guide/",
+    "https://telnyx.com/resources/e911-requirements-voip",
+    "https://www.pure-ip.com/blog/e911-compliance-explained-what-every-enterprise-using-voip-should-know",
+    "https://www.goto.com/connect/business-continuity",
+    "https://www.nextiva.com/blog/e911-for-voip.html",
+    "https://www.accentvoice.com/voip-e911/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Assemblyhoa 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lymph",
+    "https://en.wikipedia.org/wiki/Lymphatic_system",
+    "https://my.clevelandclinic.org/health/body/25209-lymph",
+    "https://biologyinsights.com/lym-on-a-blood-test-what-high-or-low-levels-mean/",
+    "https://resources.healthgrades.com/right-care/blood-conditions/lymphocytes-what-normal-low-and-high-levels-mean",
+    "https://www.britannica.com/science/lymph",
+    "https://my.clevelandclinic.org/health/body/21199-lymphatic-system",
+    "https://www.mdanderson.org/cancerwise/what-level-of-lymphocytes-is-considered-dangerous.h00-159701490.html",
+    "https://www.webmd.com/a-to-z-guides/what-are-lymphocytes",
+    "https://www.medicalnewstoday.com/articles/303087"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Assemblyhoa Japan",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Assemblyhoa manufacturing customer case study",
+   "results": [
+    "https://www.reddit.com/r/Sibelius/comments/2l4t55/why_does_sib_6_show_an_irremovable_vs_in_my/",
+    "https://www.reddit.com/r/italy/comments/mh1sgk/pareri_sullacquisto_a_distanza_su_subitoit/",
+    "https://philosophy.stackexchange.com/questions/29026/does-the-famous-descartes-quote-dubito-ergo-cogito-ergo-sum-suggests-secure",
+    "https://philosophy.stackexchange.com/questions/2484/was-socrates-a-fictional-character-invented-by-plato",
+    "https://www.reddit.com/r/italianlearning/comments/147ptwy/help_me_register_for_subito/",
+    "https://www.reddit.com/r/skyscrapers/",
+    "https://www.reddit.com/r/Puffies/",
+    "https://www.reddit.com/r/musictheory/comments/elso44/when_writing_piano_subito_should_i_write_p_sub_or/",
+    "https://www.reddit.com/r/SissyCaptionStories/top/",
+    "https://www.reddit.com/r/ItaliaCareerAdvice/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Assemblyhoa white label OR reseller OR partner program",
+   "results": [
+    "https://www.austinjuniorforum.org/teddy-bear-program/",
+    "https://www.austinjuniorforum.org/christmas/",
+    "https://www.austinjuniorforum.org/events/",
+    "https://www.austinjuniorforum.org/",
+    "https://www.austinjuniorforum.org/2026-events/",
+    "https://www.austinjuniorforum.org/events/women-wine-at-christmas-at-caswell-2026/",
+    "https://www.austinjuniorforum.org/about/focus-area/",
+    "https://www.austinjuniorforum.org/events/christmas-at-the-caswell-house-mother-daughter-tea/",
+    "https://www.austinjuniorforum.org/faq/",
+    "https://www.austinjuniorforum.org/about/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Assemblyhoa founded funding employees revenue",
+   "results": [
+    "https://www.reddit.com/r/kroger/comments/ywcqcp/does_anyone_know_how_to_contact_corporate_hr/",
+    "https://www.reddit.com/r/Detroit/comments/1d991uv/kroger_vs_meijer/",
+    "https://www.reddit.com/r/kroger/comments/8ae4jb/how_long_does_a_application_take_when_its_under/",
+    "https://www.reddit.com/r/chicago/comments/16diiom/kroger_sells_marianos_brand_leaving_the_fate_of/",
+    "https://www.reddit.com/r/Louisville/comments/31b27w/kroger_nicknames_in_louisville/",
+    "https://www.reddit.com/r/kroger/comments/l30u33/error_rv9547/",
+    "https://www.reddit.com/r/kroger/comments/ss27xh/question_about_mytime/",
+    "https://www.reddit.com/r/kroger/comments/gj9uiv/kroger_hotlineethics_website_for_problems/",
+    "https://www.reddit.com/r/GNV/comments/1cvwbhh/kroger_grocery_delivery_current_pros_cons/",
+    "https://www.reddit.com/r/instacart/comments/16t9rp0/difference_between_ordering_through_insta_or/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "site:note.com Assemblyhoa",
+   "results": [
+    "https://www.linkedin.com/jobs/1-billion-members-connections-location-hackensack-meridian-health-carson-city-nevada-united-states-jobs",
+    "https://mdot.ms.gov/applications/mpl/Home/ViewPDF?filter=\"Hackensack+Meridian+Health\"+\"Bellevue,+Ohio,+United+States\"+connections+\"1+billion+members\"",
+    "https://ru.linkedin.com/jobs/connections-1-billion-members-hackensack-meridian-health-alabaster-alabama-united-states-jobs",
+    "https://letterboxd.com/search/episodes/connections+\"1+billion+members\"+\"in+home+caregiver\"+\"Hackensack+Meridian+Health\"/",
+    "https://www.podchaser.com/search/podcasts/q/connections+\"1+billion+members\"+\"Hackensack+Meridian+Health\"+\"Normal,+Illinois,+United+States\"",
+    "https://bo.linkedin.com/jobs/hackensack-meridian-health-mooresville-north-carolina-united-states-1-billion-members-connections-location-empleos",
+    "https://sg.linkedin.com/jobs/hackensack-meridian-health-macon-georgia-united-states-1-billion-members-connections-jobs",
+    "https://translate.yandex.com/kk/dictionary/Агылшын-Орыс/\"hackensack+meridian+health\"+\"bellevue,+ohio,+united+states\"+connections+\"1+billion+members\"",
+    "https://ph.linkedin.com/jobs/hackensack-meridian-health-alexandria-virginia-united-states-1-billion-members-connections-location-jobs",
+    "https://mz.linkedin.com/jobs/hackensack-meridian-health-revere-massachusetts-united-states-connections-1-billion-members-vagas"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 25
+  },
+  {
+   "query": "site:x.com Assemblyhoa",
+   "results": [
+    "https://www.amazon.com/living-room-lamps/s?k=living+room+lamps",
+    "https://www.amazon.com/lamps-living-room/s?k=lamps+for+living+room",
+    "https://www.amazon.com/EDISHINE-Minimalist-Dimmable-Temperature-2700-6000K/dp/B0CNVGN29S",
+    "https://www.amazon.com/Upgraded-Torchiere-Adjustable-Dimmable-Standing/dp/B09V37CR93",
+    "https://www.amazon.com/【Upgraded】-Dimmable-Included-Standing-Bedroom/dp/B0FZGW3MY5",
+    "https://www.amazon.com/Globe-Electric-67135-Torchiere-Adjustable/dp/B07R9FZHLQ",
+    "https://www.amazon.com/Floor-Lamp-Adjustable-Rotating-E15LD05/dp/B0FDFH61KW",
+    "https://www.amazon.com/Dimmable-Farmhouse-Industrial-Standing-Teardrop/dp/B08LVZH9H1",
+    "https://www.amazon.com/Simple-Designs-Home-LF2000-SLV-Reading/dp/B00HR5P8FS",
+    "https://www.amazon.com/SIBRILLE-Torchiere-Floor-Lamp-3000-6500K/dp/B0F5WN8N4Q"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Assemblyhoa",
+   "results": [
+    "https://news.google.com/",
+    "https://www.cnn.com/",
+    "https://apnews.com/",
+    "https://www.foxnews.com/",
+    "https://abcnews.com/",
+    "https://www.nbcnews.com/",
+    "https://www.cbsnews.com/",
+    "https://www.npr.org/sections/news/",
+    "https://www.aljazeera.com/",
+    "https://www.bbc.com/news"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Assemblyhoa",
+   "results": [
+    "https://www.thesaurus.com/",
+    "https://www.powerthesaurus.org/",
+    "https://www.powerthesaurus.org/synonyms",
+    "https://www.powerthesaurus.org/power",
+    "https://www.powerthesaurus.org/power_thesaurus",
+    "https://www.powerthesaurus.org/_about",
+    "https://www.powerthesaurus.org/power/synonyms",
+    "https://www.facebook.com/",
+    "https://stackoverflow.com/questions/35066102/facebook-debugger-why-complaining-about-app-id-missing",
+    "https://stackoverflow.com/questions/21928368/login-to-facebook-using-python-requests"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "Assemblyhoa note 社長",
+   "results": [
+    "https://www.mentalfloss.com/technology/phones/13-early-criticisms-doubts-and-disses-about-iphone",
+    "https://www.mentalfloss.com/literature/recommended-reading/classic-literary-monsters-contemporary-updates",
+    "https://www.mentalfloss.com/science/body/11-everyday-tasks-are-tricky-left-handers",
+    "https://www.mentalfloss.com/",
+    "https://www.mentalfloss.com/section/all",
+    "https://www.mentalfloss.com/history/misconceptions/common-myths-busted",
+    "https://www.mentalfloss.com/language/words/38-wonderful-foreign-words-we-could-use-english",
+    "https://www.mentalfloss.com/literature/authors/famous-novelists-symbolism-their-work-and-whether-it-was-intentional",
+    "https://www.mentalfloss.com/lists",
+    "https://www.mentalfloss.com/literature/authors/judy-blume-author-facts"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Assemblyhoa X 投稿",
+   "results": [
+    "https://www.wellsfargo.com/",
+    "https://www.wellsfargo.com/help/online-banking/",
+    "https://www.wellsfargo.com/mobile-online-banking/",
+    "https://www.wellsfargoadvisors.com/ONLINE-ACCESS/SIGNON.HTM",
+    "https://myaccounts.sec.wellsfargo.com/servicing_ui/",
+    "https://creditcards.wellsfargo.com/",
+    "https://www.wellsfargoadvisors.com/",
+    "https://www.wellsfargo.com/help/contact-us/",
+    "https://wellsoffice.ceo.wellsfargo.com/",
+    "https://www.wellsfargo.com/checking/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

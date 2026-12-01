@@ -1,0 +1,1447 @@
+{
+ "name": "Abatable",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:41:43.950230+00:00",
+ "official_url": "https://www.abatable.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "港区",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "東京都港区",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2022年03月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "label": "設立日",
+    "value": "設立日：2022年3月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Environmental asset procurement and intelligence | Abatable",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structured procurement,",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structured procurement, independent advisory and real-time intelligence for ambitious organisations",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Source the right assets across markets, at the best price",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Abatable Platform brings together environmental asset procurement, market intelligence, and portfolio management in a single system. Run competitive RFPs across the global supplier network, track delivery milestones and policy shifts, and manage your entire portfolio from first purchase to retirement – and beyond.",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A single contracting relationship across suppliers in the market. No fragmented negotiations, no parallel discussions inflating prices, just undiscovered supply you won't find through bilateral relationships alone.",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deep market knowledge, proprietary data, and a commercial model without competing interests. Our compensation is separated from what you pay, so we negotiate for you, not our margin.",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Environmental asset procurement is a multi-year endeavour with evolving risks. We provide support across strategy, sourcing, due diligence, contracting, and monitoring, including defined replacement mechanisms and always-on portfolio oversight from day one.",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We work alongside you to develop a partnership built on shared accountability, institutional portfolio knowledge, and the kind of candour that only comes with our unbiased, long-term approach.",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our clients consistently achieve better pricing, better supply quality, and more confidence in every decision they make.",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projects tracked and analysed",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "'Abatable has proven to be an invaluable resource, and it has continued to improve over time, not only for investment purposes but also for gaining a comprehensive understanding of the carbon market. Their staff have consistently exceeded expectations by always going the extra mile to deliver additional research that answers our questions.'",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chris Moon, Principal, Cartesian Capital Group",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "'Our partnership with Abatable is founded on a shared dedication to creating real-world impacts through high-quality carbon removals. With their support, we have been able to scale our forest restoration projects, allowing more smallholder families to access the carbon market to restore forests and improve their livelihoods.'",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing My supply: A faster route from your projects to buyer demand",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering fast, cost-effective carbon procurement for Astomos Energy",
+    "url": "https://abatable.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Procuring independently sourced, CCP-Approved carbon credits for ICVCM",
+    "url": "https://abatable.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Enabling Autotrader to support targeted carbon removal projects",
+    "url": "https://abatable.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Abatable partnered with Howden to create a robust carbon procurement programme, combining emissions compensation and contribution approaches to deliver a risk-mitigated and resilient carbon credit portfolio.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end carbon procurement: plan, source, evaluate, purchase, manage, and report",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Howden is a leading global insurance intermediary group that provides insurance, reinsurance, and underwriting services and solutions to clients ranging from private individuals to the largest multinational companies.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Abatable worked with Howden throughout the entire procurement process to design and deliver a resilient portfolio that combines emissions compensation and contribution approaches to achieve positive climate impact.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Emissions scopes addressed through a mix of compensation and contribution approaches",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Next-generation carbon removal projects supported",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Flagship nature-based projects supported, protecting and regenerating forests and mangroves",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Howden approached Abatable to help realise its 2025 emissions strategy and to design and build a carbon credit portfolio that reflected its long-term approach to risk, resilience, and climate leadership.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Howden is active in providing underwriting services for carbon markets, having launched the world's first voluntary carbon credit invalidation insurance in 2022.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Howden approached Abatable to help realise its 2025 emissions strategy and to design and build a carbon credit portfolio that reflected its long-term approach to risk, resilience, and climate leadership, while supporting the development of high-integrity climate solutions.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Abatable used its end-to-end procurement framework to help Howden plan, source, evaluate, purchase, manage, monitor, and report on a diversified carbon credit portfolio.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "credits through Abatable's RFP platform, which provides access to over 4,000 carbon project developers and 13,500 unique projects.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "projects through Abatable's independent, tiered due diligence framework, enabling Howden to source high-quality credits.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "credits through a streamlined contracting process, with Abatable acting as the sole counterparty for all supplier transactions, ensuring delivery security and minimising administrative complexity.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "The portfolio delivers verified emission reductions and removals across four continents. Nearly half of the projects are next-generation carbon removal projects, positioning Howden among early corporate adopters of frontier climate technologies. These sit alongside community-driven natural climate solutions, spreading risk and creating impact across the UN Sustainable Development Goals.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "– A high-quality carbon credit portfolio sourced transparently from global developers, with fixed portfolio pricing to mitigate market volatility.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "– Procurement and contracting handled via the Abatable platform and experts, reducing risk and administrative overhead.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "– Proactive risk monitoring and contractual buffers ensure credit supply.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "– Aligned with Howden's core ESG priorities: de-risking the energy transition, community empowerment, and responsible business practices.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "– A pragmatic carbon procurement programme that can serve as a model for corporates of all sizes.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Our clients consistently achieve better pricing, better supply quality, and more confidence in every decision they make.",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Net promoter score from our partners",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering fast, cost-effective carbon procurement for Astomos Energy",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Enabling Autotrader to support targeted carbon removal projects",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform recently won Product Innovation of the Year from Environmental Finance.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "markets channel billions of dollars toward forest protection, clean energy, and community development in places that need it most. The problem is that navigating them requires deep expertise, proprietary data, and the kind of relationships that take years to build.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "built Abatable so organisations don’t have to navigate this alone. Our platform, our intelligence, and our team sit at the centre of the market. We help buyers procure with confidence, investors to find opportunities and developers get their projects to the right buyers.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our transparent commercial model channels more investment directly to the project developers implementing environmental solutions on the ground.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We do not hold inventory. We do not represent any project. We act in our clients' interests, and we can prove it.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We work hard to educate and elevate the market. Our conviction shapes every product decision, every recommendation, every hire.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "'Abatable’s carbon market strategy and credit sourcing expertise helped us evolve our approach to carbon credit procurement as part of working towards our net-zero targets. The Abatable team worked with us to identify and procure projects that fit within our overall climate vision and their insight and expertise were incredibly valuable in helping to achieve that.'",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Christos Tsaprounis, People and Culture Director, Autotrader",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "'Abatable has proven to be an invaluable resource, and it has continued to improve over time, not only for investment purposes but also for gaining a comprehensive understanding of the carbon market. Their staff have consistently exceeded expectations by always going the extra mile to deliver additional research that answers our questions.'",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Chris Moon, Principal, Cartesian Capital Group",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "'It is always a pleasure working with the team at Abatable. They are knowledgeable, professional and warm in approach. In a fast evolving market, we are grateful to have such a reliable partner on our side.'",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "'Our partnership with Abatable is founded on a shared dedication to creating real-world impacts through high-quality carbon removals. With their support, we have been able to scale our forest restoration projects, allowing more smallholder families to access the carbon market to restore forests and improve their livelihoods.'",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "'Partnerships like ours with Abatable will help connect fan energy with credible pathways to decarbonisation through supporting high-impact climate projects, making environmental efficiencies both visible and scalable.'",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our executive team brings together expertise across climate science, policy, carbon markets, product, and operations, built across some of the most complex institutions and companies in the world.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Maria Eugenia is a former Vice President at Goldman Sachs where she advised large corporates and investors on nature-based and impact investment portfolios. She was part of the founding team managing the Apple Restore Fund, a $200mn commitment to invest in nature-related and carbon assets.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Pía has extensive experience in driving strategic planning and running complex projects at start-ups. Her previous roles include Chief of Staff at Vertical Future where she was instrumental for driving operation excellence and fundraising. She is also a qualified solicitor.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Juan Carlos has 20+ years as an international expert on climate policy and carbon markets. Prior to Abatable, he spent 15 years as the UNFCCC climate negotiator for Mexico and as lead negotiator for Article 6 of the Paris Agreement. He is a member of the Technical Advisory Body (TAB) for CORSIA as well as ICVCM’s Expert Panel.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Nick has extensive experience developing and implementing sustainability strategies and helping organisations take climate action with practical solutions, including driving the commercial success of Climate Partner where he was a member of the executive team.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by leading organisations",
+    "url": "https://abatable.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Partnering with Howden to advance climate resilience through carbon markets | Abatable",
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Enabling Autotrader to support targeted carbon removal projects | Abatable",
+    "url": "https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Enabling A.P. Moller Capital to meet its net-zero commitment with confidence | Abatable",
+    "url": "https://abatable.com/case-studies/enabling-ap-moller-capital-to-meet-net-zero",
+    "pass": 1
+   },
+   {
+    "quote": "Mobility and industrial technology",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial technology corporate venture capital",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトのCompaniesには、建物管理、建設保険、不動産金融、ロボティクスなどに関わる投資先12社が、AI-First Operators、Capital Re-Architecture、Data and Intelligence、Physical AI & Autonomyの4区分で掲載されている",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Mobility and automotive technology",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Defense and aerospace technology",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Plantage Middenlaan …",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Alphabet の X（Moonshot Factory）から生まれるスピンアウトへの独占的な投資権を持つ独立系ファンド",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "TechOperators は、2008年から続くサイバーセキュリティ特化のアーリーステージ・ベンチャーキャピタル",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "「Reinventing venture capital for the New Industrial Revolution」を掲げ、産業分野の技術革新企業に投資するVC",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Terrada Warehouse Co., Ltd.",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Growth Platform, Inc.",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "BURN Manufacturing、CarbonExpert、Invert Inc.などの新興企業は、既存の仲介事業者によるサービスが十分に行き届いていないプロジェクト地域に、市場インフラを拡大する一助となる可能性がある",
+    "url": "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable Case Study: Carbon Markets Website | Ethan Suero",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "Final design: homepage, platform and case study on mobile",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "'Abatable’s carbon market strategy and credit sourcing expertise helped us evolve our approach to carbon credit procurement as part of working towards our net-zero targets. The Abatable team worked with us to identify and procure projects that fit within our overall climate vision and their insight and expertise were incredibly valuable in helping to achieve that.'",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Maria Eugenia is a former Vice President at Goldman Sachs where she advised large corporates and investors on nature-based and impact investment portfolios. She was part of the founding team managing the Apple Restore Fund, a $200mn commitment to invest in nature-related and carbon assets.",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Juan Carlos Arredondo",
+    "url": "https://abatable.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "As part of its net-zero goals, the company wanted to reassess its approach to carbon neutrality, which it had maintained since 2020, and how it would purchase high-quality carbon credits within its overall climate strategy.",
+    "url": "https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal",
+    "pass": 1
+   },
+   {
+    "quote": "High-impact UK carbon removal projects shortlisted and supported",
+    "url": "https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal",
+    "pass": 1
+   },
+   {
+    "quote": "'Abatable's carbon market strategy and credit sourcing expertise helped us evolve our approach to carbon credit procurement as part of working towards our net-zero targets. The Abatable team worked with us to identify and procure projects that fit within our overall climate vision, and their insight and expertise were incredibly valuable in helping to achieve that.'",
+    "url": "https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal",
+    "pass": 1
+   },
+   {
+    "quote": "Abatable ran two RFP carbon credit procurement exercises: one focused on spot and forward credits, the other on future offtakes. Across these RFPs, Abatable invited 118 carbon project developers, receiving 128 projects for consideration. This represented 51 million tonnes of CO₂ offered, of which 31 million tonnes of eligible credits were shortlisted from 58 projects.",
+    "url": "https://abatable.com/case-studies/enabling-ap-moller-capital-to-meet-net-zero",
+    "pass": 1
+   },
+   {
+    "quote": "IPOを目指す中堅・ベンチャー企業のビジネスパートナーを標榜するVC（旧ドメインnf-partners.co.jpはagcapital.jpへ転送）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトは、創業者が100社超の初回ラウンドに投資し、うち6社がIPO、12社が1億ドル超でM&Aされたと説明している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Accion Impact Management は、非営利団体 Accion の子会社で、第三者資本を用いて金融包摂分野のインパクト投資を運用する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトは投資先23社（Exited 1・Acquired 1 を含む）を掲載している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "IP前のアイデアや既存企業からのスピンアウト資産を元にバイオテクノロジー企業を創出し、シードからIPO以降まで投資する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトによれば、データ・デジタル化・接続性が中心となるデジタル企業に投資し、2000年以降に80社超を支援、22件のエグジット（うちIPO 3件）を掲げる",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "ポートフォリオ企業の一部はアテネ証券取引所に上場している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式トップは、過去数十年に生まれた重要なテクノロジー企業の信頼できるアドバイザーを務めてきたと説明し、VMware、TripIt、Cyan、Convercentなどの買収・IPO実績を掲載している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "アーリーからグロースの中国企業・中国発グローバル企業に投資し、公式開示では累計投資200社超・IPO16社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトは「シード投資家として投資した企業」の一覧を公開しており、Figure・SoFi・Expensify・PagerDuty・Instagram・Twitter などが掲載され、IPO や買収の結果も併記している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトのPortfolioには、Editas、Denali、Twistなど上場・買収済みを含む投資先19社が掲載され、2015年にEditasのシリーズBを主導した事例を紹介している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトは累計270社超への投資（うちIPO 2社、M&A 22社）を掲げ、運用中の「페이스메이커펀드4」（公式英語表記: Pacemaker Fund4）は結成額1,200億ウォンと記載している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトによれば2003年以降エネルギー技術企業に投資しており、投資先40社（IPO・M&A の実績を含む）を掲載している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "CARTA HOLDINGSの100%子会社であるCVC",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "2003年設立、CTBC Holding(中國信託金控)の完全子会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "台北市に所在し、ICT・グリーンテック・バイオヘルスケア・文化創意産業の非上場企業に投資する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式にはベンチャーキャピタル、グロースキャピタル、上場株式ファンドを運用し、Capricorn Cleantech／Digital／Fusion／Health の各ファンドと Quest for Growth を設ける",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "初期投資の事例として直방（ZIGBANG）・당근마켓（DAANGN）・파두（FADU）を挙げ、沿革には2023年11月のKOSDAQ上場を記載している",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "スタートアップから拡大期への転換点にある B2B 企業に、ARR 500万米ドル以上を目安として拡張資本（プライマリー・セカンダリー）を提供する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "2003年設立、國泰金控(Cathay Financial Holdings)傘下の創業投資子会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "シード期からIPOまで、カテゴリーを定義するグローバル企業づくりを目指すアーリーステージの創業者を支援する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "ファンド出資による資金面の支援に加え、IPO/M&A実績に基づく事業グロース・組織構築の支援を行うVC",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "主にシード・アーリーステージとIPO前のグロースステージの企業に出資する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Data Point Capital は、B2B・B2C 両面で大きな市場を変革する、売上計上段階（revenue-stage）のテクノロジー企業に投資する運用会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "2002年設立、玉山金控(E.SUN Financial Holding)の完全子会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "“What sets Ethan apart is that he designs and builds at the same time, so nothing gets lost in translation between the two. And the support didn't stop at launch. It's genuinely the most white-glove experience we've had, to the point where it felt like he was part of our team, not a vendor who disappears once the site goes live.”",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "Three audiences, one site. Buyers, investors and developers each need different things, and they arrive at different levels of knowledge about the market.",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "Group sessions matter because they show how differently people inside a team see their own company, even when everyone thinks they already agree. Some moments were uncomfortable, when the team struggled to explain parts of the offering. Those moments were the most useful part of discovery, because they pointed exactly to where the messaging needed work.",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "“The part of our business where we help companies purchase carbon credits… has been superseded by all of our intelligence work. It's not as well known as it should be.” — Senior Content Manager",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "A narrative homepage with scroll-driven video or an image sequence. Engaging, but long, and it pulled attention away from the message.",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "The marketing team uses the site as much as visitors do. Every section is a reusable component that can be rearranged, so the team can build a new page, or a page for a single prospect, in minutes. Before, that wasn't possible at all.",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Voluntary carbon offsetting is a critical part of a net zero plan, but getting offsetting wrong is a reputational liability. We help companies navigate the complexity of the voluntary carbon markets and build a credible and rigorous path to net zero. Together, we can scale carbon removal solutions to align corporate action to the 1.5°C Paris goal.",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/abatable/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/abatable/financials",
+    "pass": 3
+   },
+   {
+    "quote": "1 Acquisition",
+    "url": "https://www.cbinsights.com/company/abatable/financials",
+    "pass": 3
+   },
+   {
+    "quote": ". Their latest acquisition was",
+    "url": "https://www.cbinsights.com/company/abatable/financials",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "エクスロード、国際カーボンクレジット・データプロバイダーAbatableと提携 日本企業向け価格データ提供を開始 - SDGs MEET produced by KOTORA",
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "pass": 3
+   },
+   {
+    "quote": "エクスロード、国際カーボンクレジット・データプロバイダーAbatableと提携 日本企業向け価格データ提供を開始",
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エクスロードは、国際的なカーボンクレジット・データプロバイダーであるAbatableとの業務提携を発表しました",
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "pass": 3
+   },
+   {
+    "quote": "今回の提携により、Abatableが保有するグローバルな価格データや調達ネットワークを日本企業に提供し、カーボンクレジット市場の情報提供力を高めることを目指します",
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "pass": 3
+   },
+   {
+    "quote": "今回の提携により、エクスロードはAbatableのデータを用いて、世界10,000件以上のプロジェクト情報や価格インデックスを日本企業向けに提供",
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "pass": 3
+   },
+   {
+    "quote": "エクスロードとAbatableの提携により、日本企業は正確で信頼性の高いカーボンクレジット情報を活用でき、脱炭素化に向けた取り組みを加速させることが期待されます",
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エクスロード、国際的カーボンクレジット・データプロバイダーAbatableと業務提携 | 株式会社ExRoadのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エクスロード、国際的カーボンクレジット・データプロバイダーAbatableと業務提携",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "カーボンクレジット・排出量取引制度オールインワンデータベースを提供する株式会社exroad（エクスロード、本社：東京都港区、代表取締役：木村圭佑）は、欧州を中心に国際的に高い評価を得るカーボンクレジット・データプロバイダー兼調達プラットフォームであるAbatable（アベータブル、本社：英国ロンドン、CEO：Valerio Magliulo）と業務提携を締結しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "「今回のエクスロードとの提携により、Abatableは日本における存在感を高め、現地の調達ニーズをより深く理解することが可能になります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "今回の提携により、世界10,000件を超えるプロジェクトの網羅的な価格データと、Abatable社が保有する高品質なクレジットのグローバル調達ネットワークへのアクセスを日本市場へ提供できるようになります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は今後も、国内外の優れたパートナーとの協働を通じて、企業のカーボンクレジット活用を支援するオールインワンプラットフォームとして、日本の脱炭素化に貢献してまいります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "今年5月発表の東京証券取引所共同調査レポート",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社名：株式会社exroad | エクスロード",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本経済新聞社2月14日掲載『排出枠取引の情報、AIがわかりやすく回答 エクスロード』",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "2025年5月「カーボンクレジット市場調査2025」を東京証券取引所カーボン・クレジット市場整備室と実施、結果レポートを公開",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本語名（50音・かな順）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "+81株式会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "次世代モビリティ、顧客基盤活用ビジネス、ネットゼロ、航空サービス・オペレーション、探索領域を重点投資領域とし、シード〜ミドル（アーリーに注力）のスタートアップへ全世界（概ね日本6割・海外4割）投資する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "ユニークな技術と高い志を持つディープテック・スタートアップを主に日本と米国で発掘し、世界規模の課題解決に挑むスタートアップの創出・成長を支援する独立系ディープテックVC",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "アフラック生命保険のコーポレートベンチャーキャピタル、Aflac Ventures Japan K.K.",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "シリコンバレーを拠点に、韓国・日本・シンガポールなどアジア発のアーリーステージのディープテック／AIスタートアップの米国・グローバル展開を支援するクロスボーダーVC（旧称 K2G Fund）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "海外系のグロースステージ中心の国際的投資会社（東京拠点も有するとされる）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "BGV はシリコンバレーのベンチャーキャピタルで、公式サイトでは米国・フランス・イスラエル・インド・日本を拠点に、エンタープライズ向けの AI ネイティブ・スタートアップへ早期に投資するとしている",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond Next Ventures株式会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "日本と米国（US+）の創業者に早期から投資するブティック型VC",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトのヘッダーに東京とサンフランシスコの時刻表示がある",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "日本政策投資銀行（DBJ）による100%出資のVC",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "DIC株式会社のコーポレートベンチャーキャピタル（DIC CVC）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式沿革によれば2019年に1号、2022年に2号、2026年に3号ファンドを組成し、2021年に株式会社ドリームインキュベータからMBOで独立した",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ダイキアクシス（環境・水処理エンジニアリング）のコーポレートベンチャーキャピタル",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo 106-0032",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Eight Roads Ventures Japan",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "東京にサテライトオフィスを置く（公式表示）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "日本および世界でインパクト投資とインパクトスタートアップの推進に取り組む独立系インパクト投資会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "GMO VenturePartners株式会社",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Geodesic Capital は、シリコンバレーと日本を結ぶことを掲げるマルチステージ投資家",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "元駐日米国大使の John Roos 氏が2015年に創業し、投資先の日本・アジア市場進出を支援する",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "公式表示でファンド規模 $250M+、年間 30 件以上の投資、米国と日本の接点を掲げる",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "（運営会社=マネーフォワード との関係は公式サイト上では未確認） 運営会社：マネーフォワードベンチャーパートナーズ株式会社（マネーフォワードのCVC）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "IMM Investment Japan（IMMインベストメント）",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年9月1日 — インドと日本は、パリ協定第6条2項に基づく二国間クレジット制度に関する協力覚書に署名した",
+    "url": "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "pass": 3
+   },
+   {
+    "quote": "EKI Energy Services Limited. “EKI Welcomes India-Japan MoC on Joint Crediting Mechanism Under Article 6.2.” enkingint.org",
+    "url": "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "pass": 3
+   },
+   {
+    "quote": "その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます",
+    "url": "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "国際カーボンクレジット・データプロバイダー Abatable と提携 ... — 国際カーボンクレジット・データプロバイダー Abatable と提携 ... コトラ（KOTORA） https://sdgs.kotora.jp > ニュース",
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable and Exroad announce carbon market partnership — Abatable and Exroad announce carbon market partnership Abatable https://www.abatable.com > blog > ex...",
+    "url": "https://www.abatable.com/blog/exroad-and-abatable-announce-partnership",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable : Environmental asset procurement and intelligence — Abatable : Environmental asset procurement and intelligence Abatable https://www.abatable.com",
+    "url": "https://www.abatable.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable - LinkedIn — Abatable - LinkedIn LinkedIn https://uk.linkedin.com > abatable",
+    "url": "https://uk.linkedin.com/company/abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable : Carbon markets platform and solutions - Y Combinator — Abatable : Carbon markets platform and solutions - Y Combinator Y Combinator https://www.ycombinator.com > abata...",
+    "url": "https://www.ycombinator.com/companies/abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies | Abatable — Case studies | Abatable Abatable https://www.abatable.com > case-studies",
+    "url": "https://www.abatable.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable Case Study : Carbon Markets Website | Ethan Suero — Abatable Case Study : Carbon Markets Website | Ethan Suero Ethan Suero https://www.ethansuero.com > abatable",
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "Announcing our $3M Seed Round - Abatable — Announcing our $3M Seed Round - Abatable Abatable https://www.abatable.com > blog",
+    "url": "https://www.abatable.com/blog/announcing-our-3m-seed-round",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable 2026 Company Profile: Valuation, Funding & Investors — Abatable 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/472254-67",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable : Revenue , Competitors, Alternatives - Growjo — Abatable : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Abatable",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable Stock Price, Funding , Valuation ... - CB Insights — Abatable Stock Price, Funding , Valuation ... - CB Insights CB Insights https://www.cbinsights.com > financials",
+    "url": "https://www.cbinsights.com/company/abatable/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Procurement Startup Abatable Raises $13.5 Million ... — Carbon Procurement Startup Abatable Raises $13.5 Million ... ESG Today https://www.esgtoday.com > carbon-p...",
+    "url": "https://www.esgtoday.com/carbon-procurement-startup-abatable-raises-13-5-million-acquires-carbon-credit-provider-ecosphere/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "公式に問い合わせフォームと組織用連絡先メール（zvc-info@zvc.vc）を掲出",
+    "url": "https://otemachiprep.com/vc-funds/",
+    "pass": 3
+   },
+   {
+    "quote": "Is your requirement urgent? Please give us your business email",
+    "url": "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Abatable",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Abatable - LinkedIn Abatable - LinkedIn LinkedIn https://uk.linkedin.com > abatable",
+    "url": "https://uk.linkedin.com/company/abatable",
+    "pass": 3
+   },
+   {
+    "quote": "Abatable | LinkedIn Abatable | LinkedIn LinkedIn https://www.linkedin.com > abatable",
+    "url": "https://www.linkedin.com/products/abatable/",
+    "pass": 3
+   },
+   {
+    "quote": "Bryan McCann - Abatable - LinkedIn Singapore Bryan McCann - Abatable - LinkedIn Singapore LinkedIn Singapore https://sg.linkedin.com > bryanmccan...",
+    "url": "https://sg.linkedin.com/in/bryanmccann1",
+    "pass": 3
+   },
+   {
+    "quote": "Valerio Magliulo - Co-Founder and CEO at Abatable (we're ... Valerio Magliulo - Co-Founder and CEO at Abatable (we're ... LinkedIn https://uk.linkedin.com > valerio-mag...",
+    "url": "https://uk.linkedin.com/in/valerio-magliulo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SUPARI FUL KO MALA ABATABLE HERE WITH ... SUPARI FUL KO MALA ABATABLE HERE WITH ... Facebook https://www.facebook.com > himalayan.ryougaecho > posts",
+    "url": "https://www.facebook.com/himalayan.ryougaecho/posts/supari-ful-ko-mala-abatable-here-with-wholesale-price-08051574224-note-stuck-lim/3294511957285744/",
+    "pass": 3
+   },
+   {
+    "quote": "ABA table tennis | Imus - Facebook ABA table tennis | Imus - Facebook Facebook https://www.facebook.com > Pages > Interest > Sports",
+    "url": "https://www.facebook.com/ABAtabletennis/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://abatable.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abatable.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abatable.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abatable.com/case-studies/enabling-autotrader-to-support-carbon-removal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abatable.com/case-studies/enabling-ap-moller-capital-to-meet-net-zero",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sdgs.kotora.jp/news/news-4220/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/keigo-kitahara-41021a281_%E5%9B%BD%E9%9A%9B%E7%9A%84%E3%81%AB%E6%A8%A9%E5%A8%81%E3%81%AE%E3%81%82%E3%82%8B%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%83%87%E3%83%BC%E3%82%BF%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80abatable%E7%A4%BE%E3%81%A8%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97-activity-7373856899705925632-chWx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nna.jp/news/2789306",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otemachiprep.com/vc-funds/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.namu.wiki/w/2024%20%ED%8C%8C%EB%A6%AC%20%EC%98%AC%EB%A6%BC%ED%94%BD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://m4.xhamster.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/abatable",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/abatable",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ethansuero.com/work/abatable/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960ZWe89bFcsGoz40KjPaNt0PO8vv6wB0zvCIJAtamp7AwBMxvy8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Dx1u4hsp2EVQ&q=EgQDKdJEGK2RutgGIjCrA1_dovOIStxnlSujTzowU4Z3S06HDDKAUvUNGVyGtc8am7w-aUyYooSTVnDwJyYyAnJSWgFDYKihld_DyYKBqgE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/472254-67",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Abatable",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/abatable/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/abatable",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/abatable/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/bryanmccann1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/valerio-magliulo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/himalayan.ryougaecho/posts/supari-ful-ko-mala-abatable-here-with-wholesale-price-08051574224-note-stuck-lim/3294511957285744/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ABAtabletennis/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/bryanmccann1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/abatable",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Abatable 日本 導入",
+   "results": [
+    "https://sdgs.kotora.jp/news/news-4220/",
+    "https://prtimes.jp/main/html/rd/p/000000049.000119520.html",
+    "https://jp.linkedin.com/posts/keigo-kitahara-41021a281_%E5%9B%BD%E9%9A%9B%E7%9A%84%E3%81%AB%E6%A8%A9%E5%A8%81%E3%81%AE%E3%81%82%E3%82%8B%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%83%87%E3%83%BC%E3%82%BF%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80abatable%E7%A4%BE%E3%81%A8%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97-activity-7373856899705925632-chWx",
+    "https://www.nna.jp/news/2789306",
+    "https://adv.tokyo-np.co.jp/prtimes/article134283/",
+    "https://carboncredits.jp/global/puro-earth-bluelayer-dmrv-partnership-2025/",
+    "https://esgjournaljapan.com/world-news/27580",
+    "https://note.com/novel_hyssop1760/n/ncc261220c7cc",
+    "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "https://en.wikipedia.org/wiki/Gaba"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Abatable 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://otemachiprep.com/vc-funds/",
+    "https://www.gminsights.com/ja/industry-analysis/renewable-energy-carbon-credit-market",
+    "https://ja.namu.wiki/w/2024%20%ED%8C%8C%EB%A6%AC%20%EC%98%AC%EB%A6%BC%ED%94%BD",
+    "https://m4.xhamster.com/",
+    "https://xhamster.com/most-viewed/weekly",
+    "https://xhamster.com/best",
+    "https://xhamster19.com/tags/sex",
+    "https://xhamster3.com/best/weekly",
+    "https://xhamster.tv/categories/",
+    "https://xhamster19.com/newest/19"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Abatable Japan",
+   "results": [
+    "https://www.abatable.com/blog/exroad-and-abatable-announce-partnership",
+    "https://www.abatable.com/",
+    "https://uk.linkedin.com/company/abatable",
+    "https://www.ycombinator.com/companies/abatable",
+    "https://www.azora.com/en/blog/azora-acquires-strategic-stake-in-tech-enabled-carbon-procurement-company-abatable-with-$13.5-million-investment/",
+    "https://carbonex.co.jp/service/exroad/news/506",
+    "https://www.ethansuero.com/work/abatable/",
+    "https://www.youtube.com/@abatable",
+    "https://ejje.weblio.jp/content/abatable",
+    "http://wwws.airfrance.us/search/advanced?connections=DTT:C>ABJ:A-ABJ:A>DTT:C"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Abatable manufacturing customer case study",
+   "results": [
+    "https://www.abatable.com/resources/case-studies",
+    "https://www.ethansuero.com/work/abatable/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960ZWe89bFcsGoz40KjPaNt0PO8vv6wB0zvCIJAtamp7AwBMxvy8",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "https://www.abatable.com/case-studies/partnering-with-howden-to-advance-climate-resilience",
+    "https://www.l2l.com/case-studies",
+    "https://www.factbird.com/resources/case-studies",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "Abatable white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "https://www.abatable.com/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://www.goodbarber.com/blog/7-best-app-builders-for-resellers-and-agencies-a1590/",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â®ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£/b45f8dde-aa4a-4598-ab6e-21a67f8b6ec2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Abatable founded funding employees revenue",
+   "results": [
+    "https://www.abatable.com/blog/announcing-our-3m-seed-round",
+    "https://pitchbook.com/profiles/company/472254-67",
+    "https://growjo.com/company/Abatable",
+    "https://www.cbinsights.com/company/abatable/financials",
+    "https://www.esgtoday.com/carbon-procurement-startup-abatable-raises-13-5-million-acquires-carbon-credit-provider-ecosphere/",
+    "https://www.crunchbase.com/organization/abatable",
+    "https://www.preqin.com/data/profile/asset/abatable/453535",
+    "https://getlatka.com/companies/abatable.com",
+    "https://www.azora.com/downloads/Press%20Releases/Press%20Releases%202023/2023-04-13-azora-acquires-strategic-stake-in-tech-enabled-carbon-procurement-company-abatable.pdf",
+    "https://healthy.kaiserpermanente.org/sign-on"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com Abatable",
+   "results": [
+    "https://note.com/novel_hyssop1760/n/ncc261220c7cc",
+    "https://note.com/bildrgestchiden/n/na5097ce8a69d",
+    "https://note.com/nobuto545/n/n07344e2d91b6",
+    "https://note.com/bildrgestchiden/n/n1aab8182791d",
+    "https://note.com/nobuto545/n/n5ed039c911e1",
+    "https://webmail.apps.mil/tasks/",
+    "https://webmail.apps.mil/opx",
+    "https://webmail.apps.mil/mail/?realm=army.mil",
+    "https://webmail.apps.mil/mail/",
+    "https://webmail.apps.mil/bookings/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 22
+  },
+  {
+   "query": "site:x.com Abatable",
+   "results": [
+    "https://x.com/ethansuero_",
+    "https://x.com/ChuckPfarrer/status/1757937205572403344",
+    "https://x.com/ethansuero_/status/2123346039599939970",
+    "https://x.com/ethansuero_/status/2123352867901776231",
+    "https://x.com/ethansuero_/status/2124165368923197657",
+    "https://x.com/ethansuero_/status/2125160386261651500",
+    "https://x.com/CarbonHerald",
+    "https://x.com/BurnMfg",
+    "https://x.com/goldstandard",
+    "https://x.com/ethansuero_/status/2125160244074680483"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:linkedin.com Abatable",
+   "results": [
+    "https://uk.linkedin.com/company/abatable",
+    "https://www.linkedin.com/products/abatable/",
+    "https://sg.linkedin.com/in/bryanmccann1",
+    "https://uk.linkedin.com/in/valerio-magliulo",
+    "https://uk.linkedin.com/in/mariafilmanovic",
+    "https://uk.linkedin.com/in/nick1daniel",
+    "https://uk.linkedin.com/in/aliciajlhudson",
+    "https://uk.linkedin.com/in/eleanor-bett",
+    "https://uk.linkedin.com/in/tomkingtk",
+    "https://uk.linkedin.com/company/ecosphere.plus"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Abatable",
+   "results": [
+    "https://www.facebook.com/himalayan.ryougaecho/posts/supari-ful-ko-mala-abatable-here-with-wholesale-price-08051574224-note-stuck-lim/3294511957285744/",
+    "https://www.facebook.com/ABAtabletennis/",
+    "https://www.facebook.com/birders/posts/bay-area-birders-heading-to-the-berkeley-bird-festival-this-sunday-be-sure-to-st/1559609729539997/",
+    "https://www.facebook.com/groups/656057418186682/posts/2445527149239691/",
+    "https://www.facebook.com/csisid/posts/bringing-carbon-pricing-research-into-regional-dialogue-on-monday-5-october-2026/1750259247105822/",
+    "https://www.facebook.com/groups/201219613684835/posts/2652048411935264/",
+    "https://www.facebook.com/kusum.khadka.14/posts/transparent-pvc-table-cloth-waterproof-scratch-proof-ani-sajilai-safaa-aba-table/24934645386165394/",
+    "https://www.facebook.com/ADBPhilippines/posts/how-can-carbon-markets-help-propel-climate-actionadb-hosted-the-asean-carbon-mar/1699700425531389/",
+    "https://www.facebook.com/SalttelevisionUganda/videos/aba-table-tennis-basabuukuludde-empaka-za-mutaz-jinja-open/1267975487066434/",
+    "https://www.facebook.com/groups/1831161987010309/posts/9503486916444406/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Abatable note 社長",
+   "results": [
+    "https://sg.linkedin.com/in/bryanmccann1",
+    "https://www.cmtevents.com/speakerone.aspx?ev=261210&spid=1422100&",
+    "https://prtimes.jp/main/html/rd/p/000000002.000119520.html",
+    "https://cnrj.cnic.navy.mil/Portals/80/CFA_Yokosuka/COMFLEACTINST%205800_2J.pdf?ver=5S8BjnIigH3_9VHUMPitwg%3D%3D",
+    "https://uckardeslerotomotiv.com.tr/?shop/pg/abatable/GOOD-ITEMCODE=o1k9i1n8a1w4a248861",
+    "https://en.wikipedia.org/wiki/Ramones_discography",
+    "https://en.wikipedia.org/wiki/Ramones",
+    "https://www.pastemagazine.com/music/ramones/the-25-best-ramones-songs-of-all-time",
+    "https://www.classicrockhistory.com/complete-list-of-ramones-songs-from-a-to-z/",
+    "https://www.youtube.com/playlist?list=PLBnJv6rImVe8U1Bw1GbWUcICcpQYoxgdx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 25
+  },
+  {
+   "query": "Abatable X 投稿",
+   "results": [
+    "https://www.abatable.com/",
+    "https://uk.linkedin.com/company/abatable",
+    "https://www.ycombinator.com/companies/abatable",
+    "https://www.abatable.com/platform",
+    "https://www.youtube.com/@abatable",
+    "https://www.esgtoday.com/carbon-procurement-startup-abatable-raises-13-5-million-acquires-carbon-credit-provider-ecosphere/",
+    "https://www.azora.com/en/blog/azora-acquires-strategic-stake-in-tech-enabled-carbon-procurement-company-abatable-with-$13.5-million-investment/",
+    "https://carbonherald.com/abatable-launches-new-redesigned-platform-for-carbon-markets-data/",
+    "https://www.reddit.com/r/legaladvice/comments/24mnae/questionable_materials_on_xvideos/",
+    "https://www.reddit.com/r/techsupport/comments/1o0jtq/xvideos_xhamster_tube8_etc_can_you_get_an/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 24
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

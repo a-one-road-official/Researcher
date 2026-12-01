@@ -1,0 +1,2045 @@
+{
+ "name": "11X",
+ "aliases": [],
+ "context": "旧営業リスト｜Standalone AI SDR — Outbound｜NG",
+ "researched_at": "2026-12-01T08:35:24.699024+00:00",
+ "official_url": "https://www.11x.ai/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$26M",
+    "url": "https://getlatka.com/companies/11x.ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "11x provides AI sales agents for inbound, outbound and expansion. Every inbound lead answered in under a minute. Reps own every deal.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"The big benefit for me is the scale we can do with outbound now, and the efficiency. There has been a big reduction in manual work and the handling of information. We now have an all-in-one system that works in the background to continuously source and capture leads, and that is very valuable to us.\"",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"The time saved with 11x has been exponential. All of the monotonous work of multi-step cadences, research, prospecting, and message generation takes quite a bit of time. 11x cut it down dramatically.\"",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Development Representative",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Marketing Director",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We chose 11x for their commitment to partnership. They were willing to build with us, experiment, and learn what works. We didn't know what was possible at first, but the quality of the output now is incredibly impressive.\"",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“The conversations were natural and drove prospects to take the next step. Within just three months, Julian matched rep conversion rates with two-minute response times, without losing the human touch that matters.”",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“Alice turned outbound into inbound for our team, and Julian helped us focus on qualified demos with full context. We’re now converting over 50% of demos to subscriptions and scaling pipeline without hiring more headcount.”",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“With 11x, we’ve doubled the number of qualified outbound meetings booked, while drastically reducing the manual effort required to source and engage the right prospects.”",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Chat agents built to answer instantly and qualify prospects without a form.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Social agents built to engage prospects and generate leads.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Re-engage inactive leads or closed lost leads. De-anonymize your website visitors and nurture them. Real-time contact data built in.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Run deep research on every prospect.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "to a clear reason to upgrade or add a product.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Give every account proactive attention to find hidden demand and identify dissatisfied customers before they churn.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your CRM, knowledge base, website activity and every 11x conversation, connected through supported integrations, and enriched with real-time third-party signals about your priority accounts such as funding, hiring, job moves, and tech stack.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive outcomes on every channel your prospects are on",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Two-way conversations across voice, chat, email, SMS and WhatsApp, and a human dialer. Engage with prospects on whichever channel they prefer.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cover every account. Respond to every inbound lead. Drive proactive account expansion. Give reps more time with qualified buyers.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your team spends too much time managing tools and integrations. 11x consolidates prospecting, outreach, qualification, live conversations, and reporting into one platform.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready for enterprise.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Static databases decay the moment you buy them. 11x sources company and contact data in real time so every prospect your digital workers reach is current and verified.",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Live data your digital workers pull from every time they prospect.",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Unified company and contact profiles",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Firmographics, technographics, org charts, funding rounds, and hiring signals are stitched into a single record. One change updates everything downstream.",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline from leads you'd written off.",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "\"We chose 11x for their commitment to partnership. They were willing to build with us, experiment, and learn what works. We didn't know what was possible at first, but the quality of the output now is incredibly impressive.\"",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing & Demand Generation | 11x",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing & Demand Gen",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "You generate the demand. But leads go cold, handoffs break, and attribution stays murky.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Website visits, G2 research, event attendance, product usage. Each signal triggers the right outreach automatically.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Respond to inbound leads instantly across chat, phone, and SMS. Warm leads never wait for business hours.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by marketing and growth teams driving pipeline:",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Drive registrations, follow up with attendees, and re-engage no-shows automatically. Run the full event motion from promotion to post-event pipeline without manual handoffs.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing spend stops leaking at the handoff",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Voice agents qualify inbound leads on the phone within seconds and routes them to the right rep with full context. No more warm leads going cold between teams.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize brand messaging across reps and channels. No more enablement cycles that lag behind product updates. No more inconsistency across teams and regions. One source of truth for every conversation.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline from leads you'd written off.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "\"We chose 11x for their commitment to partnership. They were willing to build with us, experiment, and learn what works. We didn't know what was possible at first, but the quality of the output now is incredibly impressive.\"",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Features marketing and growth teams rely on:",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "From manual prospecting to pipeline on autopilot",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Your sales team should be closing, not prospecting. 11x handles research, outreach, qualification, and meeting booking across every channel.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Your reps show up to conversations with warm, qualified leads.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "11x identifies prospects, researches their company, writes personalized outreach, and executes multi-channel sequences in the background.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Reactivate closed-lost deals. Wake up dead leads. Competitive takeout. Or design your own play. Always on, always building pipeline.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Prospecting that runs while your reps sell",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Outbound agents identify prospects from live signals, researches their company and context, writes personalized multi-channel outreach, and follows up automatically. Your reps never touch a cold list. They start with warm conversations.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Create demand on autopilot. 11x agents can prospect leads, do intelligent account research, and write hyper personalized and targeted messaging across channels. Pull context from your CRM, and even use product data to find customers prime for upsells. 11x runs your GTM playbook and drive revenue end to end.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Run cold outbound, re-engagement, nurture, and reactivation campaigns simultaneously. 11x handles the volume so your reps can focus entirely on conversations that close. Smart replies close the gap so your leads are never left cold.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline from leads you'd written off.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "\"We chose 11x for their commitment to partnership. They were willing to build with us, experiment, and learn what works. We didn't know what was possible at first, but the quality of the output now is incredibly impressive.\"",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Outbound Lead Generation",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "You've found product-market fit. Now you need pipeline faster than you can hire for it. 11x runs your outbound and inbound like your best reps, 24/7, on autopilot.",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "No hiring cycles. No ramp time. Your team focuses entirely on closing.",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "Test new segments, ICPs, and channels simultaneously. Figure out what scales without waiting to hire.",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "Voice agents call leads instantly and qualify during the conversation. Form fills get a callback before the prospect closes the tab.",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "Outbound agents run personalized outbound at scale so your pipeline is predictable, measurable, and something your team owns end-to-end. Inbound agents capture demand by converting intent to pipeline.",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "New vertical, new ICP, new channel. Configure the play and launch it. 11x runs multiple experiments in parallel so you learn what scales without a six-week hiring cycle for every test.",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "Leads qualified before they reach a rep",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "11x’s voice agents chat with prospects and calls leads instantly, qualifying against your ICP criteria in real time. Qualified prospects get routed with full context. Unqualified ones are tagged and deprioritized automatically.",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "For frontier revenue teams",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "agents that drive revenue",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Automation Lead",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "that turn conversations into revenue",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Voice agents built to qualify and convert inbound demand, and drive expansion revenue.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue agents that do the work in one unified platform. Across all channels.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn interest into revenue.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Job changes, tech stack shifts, and funding events are part of the record, not a separate dashboard to cross-reference.",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by data-driven revenue teams:",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "See which signals, plays, and channels drive real pipeline. Attribution connected to revenue, not vanity metrics.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Create demand on autopilot. 11x agents can prospect leads, do intelligent account research, and write hyper personalized and targeted messaging across channels. Pull context from your CRM, and even use product data to find customers prime for upsells. 11x runs your GTM playbook and drive revenue end to end.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "Every activity, outcome, and conversion reports from the same system. No reconciling numbers across tools. Attribution connects campaigns to pipeline to revenue.",
+    "url": "https://www.11x.ai/solutions/revops",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer",
+    "url": "https://www.11x.ai/solutions/revops",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by enterprise revenue teams:",
+    "url": "https://www.11x.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer",
+    "url": "https://www.11x.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Automation Lead, Cofenster",
+    "url": "https://www.11x.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer, Canibuild",
+    "url": "https://www.11x.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Office, Canibuild",
+    "url": "https://www.11x.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "11x turns growth ideas into revenue with agents. Unleash human ambition.",
+    "url": "https://www.11x.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "History shows that transformative tools have always empowered people to achieve more. Yet today, countless hours are still wasted on repetitive tasks, especially in revenue functions that drive growth and innovation.",
+    "url": "https://www.11x.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "But most revenue teams have more ideas than capacity to act on them. A promising segment goes untouched. An inbound lead waits until Monday. An existing customer is ready for more, but nobody has the time to ask. Each is an opportunity worth pursuing, held back by the time and resources it takes to get started.",
+    "url": "https://www.11x.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our ambition is to give every revenue team the freedom to explore what’s possible, and the capacity to act on what they discover. Agents open the conversation. People build the relationships and close.",
+    "url": "https://www.11x.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "United States, 677 Harrison Street,",
+    "url": "https://www.11x.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "“This outbound system worked ok, and we did generate results and leads, but we couldn’t scale it well because our campaigns took much effort,” said Kenny. A big part of the problem was their fragmented tech stack.",
+    "url": "https://www.11x.ai/case-study/ansarada",
+    "pass": 1
+   },
+   {
+    "quote": "The second and third regions were across Asia and India, where the deal sizes were smaller and they needed to unlock volume at a lower cost of acquisition. They came into this region relatively cold, with little information on who to target, or where.",
+    "url": "https://www.11x.ai/case-study/ansarada",
+    "pass": 1
+   },
+   {
+    "quote": "Leica Biosystems is part of Danaher, a $24B global science and technology company. As a global leader in anatomic pathology solutions, Leica Biosystems offers the most comprehensive portfolio that spans the entire workflow from biopsy to diagnosis.",
+    "url": "https://www.11x.ai/case-study/leica-biosystems",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Operations Automation Lead, Cofenster",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "cofenster doesn't have a designated BDR team. Kirsten Brown runs revenue operations across sales, marketing, and CS, and outbound is just one part of her role. She needed a way to orchestrate campaigns at scale, send emails and LinkedIn messages on behalf of the account executive team, and deliver consistent results without consuming her entire workload.",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "11x was called out in cofenster's company all-hands as a successful partnership. Without the platform, outbound at cofenster's current scale simply wouldn't be possible, and what is now a manageable part of one person's role would become an entirely separate function.",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Systems Analyst, GenAI, Checkr",
+    "url": "https://www.11x.ai/case-study/checkr",
+    "pass": 1
+   },
+   {
+    "quote": "Checkr used 11x to close a critical gap in their go-to-market motion: unmanaged leads with intent, but no consistent follow-up. These were missed opportunities for revenue that no one was capturing.",
+    "url": "https://www.11x.ai/case-study/checkr",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Operations Officer, Canibuild",
+    "url": "https://www.11x.ai/case-study/canibuild",
+    "pass": 1
+   },
+   {
+    "quote": "Limited personalization left qualified prospects in a narrow market untapped",
+    "url": "https://www.11x.ai/case-study/mmb-networks",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor sourcing health in real-time to know when campaigns were finding contacts in their narrow market",
+    "url": "https://www.11x.ai/case-study/mmb-networks",
+    "pass": 1
+   },
+   {
+    "quote": "\"In a narrow market like ours, you can't waste time on campaigns that aren't finding people. 11x's sourcing health visibility lets us see immediately if contacts exist before we invest days into a campaign. That's incredibly valuable.\"",
+    "url": "https://www.11x.ai/case-study/mmb-networks",
+    "pass": 1
+   },
+   {
+    "quote": "Products more than 4 days after arrival.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If you decide to return a product and meet all the terms listed above, please send us an email at",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Do watches come with a manufacturer warranty?",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Seiko: 3 Years International Warranty",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Grand Seiko: 5 Years International Warranty",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The Citizen(Citizen): 3 Years International Warranty",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Casio, Seiko Alba, Seiko Wired, Citizen Wicca, Orient, Garrack, Angel Clover, Issey Miyake, Baroque, Voltage, Undone: 1 Year Japan Warranty",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "This warranty does not cover defects and trouble caused by misuse and the damage to the external parts, and the repair fee will be charged.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "At this store, we omit the seal on the warranty card.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The invoice serves as a replacement for the retailer's seal and proof of purchase, so please store the invoice together with the warranty card.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The customer shall NOT have any claim under this warranty for repair or adjustment expenses if:",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "4. The product warranty is not presented when requesting service; or",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "5. The warranty period has expired.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If you would like to send back the watch for repair, you have to pay shipping fee by yourself, even when it is within the warranty period.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "vigorously contests any PayPal or credit card disputes or chargebacks filed by customers. Customers who have filed such disputes or chargebacks may be blacklisted from using our service, meaning we will accept no further orders from them.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "SEIKO will gradually discontinue instruction manuals made of paper attached to its products as part of a paperless operation starting February 2024.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "For a product positioning itself as a \"digital worker\" rather than just software, this lack of transparency became a critical barrier. Customers couldn't see what information was being used from their knowledge base, and with a standard RAG setup it was also very hard to explain what kind of data the LLM was seeing, and why, leading to hesitation about using the AI features.",
+    "url": "https://www.letta.com/case-studies/11x/",
+    "pass": 3
+   },
+   {
+    "quote": "11x is the AI company building autonomous digital workers that transform how businesses approach revenue generation. Their flagship product, Alice, is an AI-powered sales development representative that works 24/7, handling everything from prospect research to personalized outreach across 28 languages. The company serves customers including Xerox, Sage, Rho, Checkr, and Gushup.",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   },
+   {
+    "quote": "However, nearly two dozen sources — including investors and current and former employees — told TechCrunch that the company has experienced financial struggles, largely of its own making.",
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please enter a valid email address.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We’ve achieved a 9.7% reply rate for outbound emails across thousands of emails, nearly double the industry average. We would never have that using templated responses. 11x's personalization increases the chance of reply, and it has led to real results for us.\"",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Email & social agents built to research every account, craft a relevant message, and earn the reply.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Chat agents engage on-site or phone agents call back form-fills while intent is high. Follow up across SMS, WhatsApp, and email.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Coordinate email, social, and dials in one unified sequence. Deliverability managed in house across channels.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Two-way conversations across voice, chat, email, SMS and WhatsApp, and a human dialer. Engage with prospects on whichever channel they prefer.",
+    "url": "https://www.11x.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every record is checked before our agents use it. Emails are validated, titles confirmed, and company details refreshed so nothing goes out against stale information.",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Run automated campaigns across website, chatbot, voice, SMS, WhatsApp, and email. Drive event attendance and follow up with no-shows automatically. Every channel runs from one platform without fragmented workflows.",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Voice agents pick up instantly, qualify on the conversation, and book meetings or transfer to the right rep. No voicemail, no hold queues. Reps get qualified conversations with full context.",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Prospecting, enrichment, sequencing, multi-channel (phone, email, SMS, chat, social), routing, and reporting. One data model, one place to manage it.",
+    "url": "https://www.11x.ai/solutions/revops",
+    "pass": 1
+   },
+   {
+    "quote": "“We sourced new records through one tool, then fed those records into our CRM, and then used a third tool to send the emails,” said Kenny. “From there, sales reps handled LinkedIn separately through Sales Navigator.”",
+    "url": "https://www.11x.ai/case-study/ansarada",
+    "pass": 1
+   },
+   {
+    "quote": "“It often took us multiple weeks to go from a campaign idea to sending the first email. And when we did get messages out, they had no personalization or context, they were just generic templates.”",
+    "url": "https://www.11x.ai/case-study/ansarada",
+    "pass": 1
+   },
+   {
+    "quote": "Enriching those leads with email addresses, profiles, and phone numbers",
+    "url": "https://www.11x.ai/case-study/ansarada",
+    "pass": 1
+   },
+   {
+    "quote": "Strong managed email deliverability, no blacklisting",
+    "url": "https://www.11x.ai/case-study/ansarada",
+    "pass": 1
+   },
+   {
+    "quote": "Deep-research messaging across email and social.",
+    "url": "https://www.11x.ai/case-study/mapped",
+    "pass": 1
+   },
+   {
+    "quote": "\"In a world without 11x, there would be a lot of lag. A lot of the same unproductive work including scripting bland emails that don't get responses. The backlog would mean the work that actually matters gets pushed. 11x freed up my time to focus on the higher-value tasks, without the manual overhead.\"",
+    "url": "https://www.11x.ai/case-study/lab-group",
+    "pass": 1
+   },
+   {
+    "quote": "\"11x is incredible, and having campaigns based off our Knowledge Base makes the platform so much more efficient. I don't have to worry about what comes up. I trust our email's messaging.\"",
+    "url": "https://www.11x.ai/case-study/lab-group",
+    "pass": 1
+   },
+   {
+    "quote": "~7,500 emails",
+    "url": "https://www.11x.ai/case-study/lab-group",
+    "pass": 1
+   },
+   {
+    "quote": "\"I love 11x. We had them at a previous company and chose to bring it here because it gives us a hyper-personalized approach that stands out from the normal emails flooding people's inboxes.\"",
+    "url": "https://www.11x.ai/case-study/brainsuite",
+    "pass": 1
+   },
+   {
+    "quote": "Because 11x runs continuously, outreach no longer stops when Christian logs off. It keeps sourcing and sending overnight, so responses are waiting the next morning. An enhanced email deliverability system ensures emails actually land in primary mailboxes, in front of the right buyers.",
+    "url": "https://www.11x.ai/case-study/brainsuite",
+    "pass": 1
+   },
+   {
+    "quote": ", the single largest source. Professional network requests were widely accepted, widening Christian's network and giving his content more of an audience. And with deliverability scaled, emails reach inboxes rather than spam folders, so volume actually converts to conversations.",
+    "url": "https://www.11x.ai/case-study/brainsuite",
+    "pass": 1
+   },
+   {
+    "quote": "\"We’ve achieved a 9.7% reply rate for outbound emails across thousands of emails, nearly double the industry average. We would never have that using templated responses. 11x's personalization increases the chance of reply, and it has led to real results for us.\"",
+    "url": "https://www.11x.ai/case-study/leica-biosystems",
+    "pass": 1
+   },
+   {
+    "quote": "Leica Biosystems started by testing a voice agent for inbound qualification. Their workflow was email-heavy, and after evaluating both channels, the team aligned on email automation as the stronger fit. They wanted to meet prospects on the channels most effective for their industry.",
+    "url": "https://www.11x.ai/case-study/leica-biosystems",
+    "pass": 1
+   },
+   {
+    "quote": "Rather than replacing their reps, they split the workflow. 11x owns email outreach; reps own outbound calls. A two-person internal team supported by the platform took over at a fraction of the cost, expanding coverage at significantly higher efficacy.",
+    "url": "https://www.11x.ai/case-study/leica-biosystems",
+    "pass": 1
+   },
+   {
+    "quote": "Leica Biosystems ran 1,100+ leads through 11x. The platform sent 2,935 personalized emails and generated 285 replies. At 5–10 minutes per email for a human to write, that's hundreds of hours of work automated.",
+    "url": "https://www.11x.ai/case-study/leica-biosystems",
+    "pass": 1
+   },
+   {
+    "quote": "For example, one deal was initially written off completely with failed call attempts. Once 11x took over, her automated, personalized, email follow-ups closed the deal for $23K. This deal was won back through multi-channel outreach and meeting the prospect where they were most likely to convert.",
+    "url": "https://www.11x.ai/case-study/leica-biosystems",
+    "pass": 1
+   },
+   {
+    "quote": "Running outbound manually meant constant problems with domain management, email deliverability, tracking who had been contacted, and keeping messages personalized. Every campaign required sourcing leads, verifying contacts, enriching data, crafting messaging, and monitoring performance across disconnected tools. As outbound requirements grew, the process couldn't keep up.",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "cofenster doesn't have a designated BDR team. Kirsten Brown runs revenue operations across sales, marketing, and CS, and outbound is just one part of her role. She needed a way to orchestrate campaigns at scale, send emails and LinkedIn messages on behalf of the account executive team, and deliver consistent results without consuming her entire workload.",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "\"Once it gets up and running, you're able to analyze what the emails or the prospects who responded look like, which messages they were responding to, which campaigns they were in. And then you start to see a success formula.\"",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "11x enabled Kirsten to send personalized emails on behalf of account executives without them having to do anything. Built-in controls prevent connection request thresholds and account blocks that previously happened when reps managed their own outreach.",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "\"I save time because I don't have to use multiple tools. But my team also saves time because they don't have to act on tasks I give them. Like, 'hey, can you please email these 40 people?' That doesn't happen anymore.\"",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "\"The main advantage with 11x is that it's an all-in-one platform that can do multichannel. It takes so much of the burden away from monitoring deliverability and maintaining emails, and the whole prompting and messaging side of things.\"",
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "pass": 1
+   },
+   {
+    "quote": "Checkr has historically benefited from strong inbound demand, with SDRs qualifying leads through calls and email. As the business expanded and self-serve pathways grew, they identified an opportunity to better serve a scaled segment of high-intent prospects who could benefit from more personalized consultation and strategic guidance to fully realize the value of their platform.",
+    "url": "https://www.11x.ai/case-study/checkr",
+    "pass": 1
+   },
+   {
+    "quote": "in email reply rate (across top 5 campaigns)",
+    "url": "https://www.11x.ai/case-study/checkr",
+    "pass": 1
+   },
+   {
+    "quote": "Before adopting 11x, Canibuild lacked a consistent outbound engine. Their go-to-market motion was primarily inbound-driven, and outbound was run on an ad hoc basis. When account executives (AEs) ran low on inbound leads, they would occasionally make outbound calls from static lists or send one-off emails, without a repeatable workflow in place.",
+    "url": "https://www.11x.ai/case-study/canibuild",
+    "pass": 1
+   },
+   {
+    "quote": "Canibuild experimented with outbound outreach in the past, including high-volume dialing and manual email attempts. This approach was inconsistent and difficult to sustain alongside inbound follow-up. Without a structured outbound motion, pipeline generation depended heavily on inbound volume and available rep bandwidth.",
+    "url": "https://www.11x.ai/case-study/canibuild",
+    "pass": 1
+   },
+   {
+    "quote": "\"We were brute forcing it through Zopto,\" Russell explained. \"The messaging was very generic, just 'Hi [First Name], we've got a great smart energy solution. Would you like to hear more?' We didn't have any email piece, and we didn't have any way to customize messaging beyond basic templates.\"",
+    "url": "https://www.11x.ai/case-study/mmb-networks",
+    "pass": 1
+   },
+   {
+    "quote": "Run multiple campaigns in parallel across email and social networks simultaneously",
+    "url": "https://www.11x.ai/case-study/mmb-networks",
+    "pass": 1
+   },
+   {
+    "quote": "Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If you’ve done all of this and you still have not received your refund yet, please contact us at info@japan-select.com.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If you decide to return a product and meet all the terms listed above, please send us an email at",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "info@japan-select.com",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "We have gathered questions which we have frequently been asked by our customers. If there is anything you want to know more, please feel free to contact us!",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "You may request to change or cancel your order at any time before it has been shipped. Please contact us as soon as possible.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If anything happens to the item, please notify this store by email(info@japan-select.com).",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "*By completing this form you're signing up to receive our emails and can unsubscribe at any time.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Three current and former 11x workers told TechCrunch that most of its early customers took advantage of “break clauses” in their sales contracts to discontinue using the product. Customers faced issues such as the emailing product not working as expected or hallucinations, according to sources.",
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "pass": 3
+   },
+   {
+    "quote": "ZoomInfo’s lawyer is now threatening legal action, according to an email seen by TechCrunch from ZoomInfo’s lawyer to Sukkar. The lawyer wrote that he sees “several legal causes of action including but not limited to deceptive trade practices, trademark infringement, misappropriation of goodwill, and false advertising.”",
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "pass": 3
+   },
+   {
+    "quote": "“The actual results of the amount of automated emails versus meetings booked was disappointing,” said one company that tried the product.",
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "pass": 3
+   },
+   {
+    "quote": "You can contact or verify outreach from Dominic by emailing",
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "pass": 3
+   },
+   {
+    "quote": "You can contact or verify outreach from Marina by emailing",
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by data-driven revenue teams:",
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by marketing and growth teams driving pipeline:",
+    "url": "https://www.11x.ai/solutions/marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading sales teams:",
+    "url": "https://www.11x.ai/solutions/sales",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by growth-stage companies scaling pipeline:",
+    "url": "https://www.11x.ai/solutions/growth",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading RevOps teams:",
+    "url": "https://www.11x.ai/solutions/revops",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by enterprise revenue teams:",
+    "url": "https://www.11x.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "SOC 2 Type II certified, CASA Tier III compliant, and regularly penetration tested. Trusted by Fortune 1000 companies with a dedicated customer success team on every account.",
+    "url": "https://www.11x.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Owners, operators, and software vendors across commercial real estate, retail, healthcare, and higher education build on Mapped as their single source of truth.",
+    "url": "https://www.11x.ai/case-study/mapped",
+    "pass": 1
+   },
+   {
+    "quote": "Checkr is the modern, AI-first data platform built to power safe and fair decisions. Checkr is trusted by companies of all sizes to help millions of people get verified during every major life decision, including getting a new job, buying a new house, going on a date, or hiring care for loved ones.",
+    "url": "https://www.11x.ai/case-study/checkr",
+    "pass": 1
+   },
+   {
+    "quote": "MMB Networks designs and manufactures IoT connectivity solutions for smart energy applications. They serve utilities and energy manufacturers, providing end-to-end development from concept to deployment at scale.",
+    "url": "https://www.11x.ai/case-study/mmb-networks",
+    "pass": 1
+   },
+   {
+    "quote": "If a returned product, claimed as defective by the customer, is found to have no defects upon inspection by the manufacturer, we will refund the amount after deducting the round-trip shipping cost and a return processing fee (50%) from the product price.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The problem is caused by improper repair or adjustment made by anyone other than a Manufacturer Service Center.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The problem is caused by improper, rough or careless treatment.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The problem is caused by a fire or other natural calamity.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. All our watches are obtained from the manufacturer. All come in their original packaging.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "We are sorry but we don't choose watches on this criteria. It is not considered as a manufacturer defect.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Do watches come with a manufacturer warranty?",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "This warranty does not cover defects and trouble caused by misuse and the damage to the external parts, and the repair fee will be charged.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "1. The problem is caused by improper, rough or careless treatment.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "2. The problem is caused by a fire or other natural calamity.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "3. The problem is caused by improper repair or adjustment made by anyone other than a Manufacturer Service Center.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "G-SHOCK's country of manufacture may differ depending on the manufacturing period and model.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The battery inside the watch is a free sample and not included in the price. Contact the manufacturer directly when it runs out.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Depending on the manufacturer, English manuals or other language versions may be available for download from the manufacturer’s official website.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "\" that could not only query their knowledge base (stored in Pinecone), but also synthesize information across documents and show customers exactly what information was being used by the agent. Letta agents show their reasoning steps, so this reasoning was shown to the customer to help them understand the agent’s behavior.",
+    "url": "https://www.letta.com/case-studies/11x/",
+    "pass": 3
+   },
+   {
+    "quote": "11x Case Study: 3x Conversion and Thousands of Leads | Flint",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by fast-moving companies",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "[BN0157-11X] CITIZEN PROMASTER ECO-DRIVE 200M DIVER JAPAN MOV'T JDM",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "All items sold by Japan-Select.com are 100% genuine, authentic and brand new with their original serial numbers intact (where applicable).",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Regarding the country of manufacture for watches, watches made in Japan are labeled as “Made in Japan” in the product title. If the product title does not include “Made in Japan,” the watch is not made in Japan.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN Movt Cased in CHINA",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Please ensure you clearly mark the outside of the box with the wording “Returned Goods – Failed Sale”. Please also mark this clearly on the customs declaration (CN22 and /or CN23) on the outside of the packaging. Failure to follow these instructions could result in the parcel being refused access into the JAPAN and being returned to sender.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN-SELECT.COM reserves the right to refuse returns that are unauthorized. If an unauthorized return is accepted, JAPAN-SELECT.COM will deduct a 50% administrative/re-stocking fee from the refund.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN-SELECT.COM will not accept returned merchandise that does not follow the terms and conditions of the returns policy. Such items will be returned to the sender at the original shipment address.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If you’ve done all of this and you still have not received your refund yet, please contact us at info@japan-select.com.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "info@japan-select.com",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Casio, Seiko Alba, Seiko Wired, Citizen Wicca, Orient, Garrack, Angel Clover, Issey Miyake, Baroque, Voltage, Undone: 1 Year Japan Warranty",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If anything happens to the item, please notify this store by email(info@japan-select.com).",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Watches made in Japan are labeled as \"Made in Japan\" in the product title.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "If the product title does not include \"Made in Japan,\" the watch is not made in Japan.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "The Toyama District Court shall be the exclusive venue for relating to your access to japann-select.com or to products or services you purchase through japan-select.com.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "Please note that instruction manuals are generally provided in Japanese.",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "決算調査で判明、日本の大規模ITプロジェクトの真実",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAI、後追いの日本は「有利」 ウーブン・シティで家事データ収集",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "「商業施設」はJR東日本建築設計が首位独走、3桁増収の3社が順位浮上",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "1位は「トンネル部材を無断で切削し完工、鹿島が東京都発注の下水道工事で」",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "Strike Group: TSE Prime, September fiscal year-end, Japanese GAAP",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Integroup: TSE Growth, May fiscal year-end, Japanese GAAP",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Corporate Investment Platform: Minority Investment",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2銘柄比較有料100記事まとめ_第4弾（日本・外国株）",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2銘柄比較有料100記事まとめ_第5弾（日本・外国株）",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2銘柄比較有料100記事まとめ_第6弾（日本・外国株）",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2銘柄比較有料100記事まとめ_第7弾（日本・外国株）",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2銘柄比較有料100記事まとめ_第8弾（日本・外国株）",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本株から外国株も含めて、最新の決算データや株価指標の比較は…",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Search clicks are up about 11x. But that alone doesn't mean 'success'｜Netsujo株式会社｜Web3・AIの実装型BizDev",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Netsujo株式会社｜Web3・AIの実装型BizDev",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "11x : AI Sales Agents for Inbound, Outbound & Expansion — 11x : AI Sales Agents for Inbound, Outbound & Expansion 11x https://www.11x.ai",
+    "url": "https://www.11x.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "CITIZEN PROMASTER ECO-DRIVE 200M DIVER BN0157- 11X — CITIZEN PROMASTER ECO-DRIVE 200M DIVER BN0157- 11X japan-select https://japan-select.com > products",
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントの注目株 11x で発覚した数々の問題、企業文化 ... — AIエージェントの注目株 11x で発覚した数々の問題、企業文化 ... 日経クロステック https://xtech.nikkei.com > atcl > nxt > column",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "pass": 3
+   },
+   {
+    "quote": "11x - LinkedIn — 11x - LinkedIn LinkedIn https://www.linkedin.com > 11x-ai",
+    "url": "https://www.linkedin.com/company/11x-ai",
+    "pass": 3
+   },
+   {
+    "quote": "11x San Francisco Office: Careers, Perks + Culture — 11x San Francisco Office: Careers, Perks + Culture Built In San Francisco https://www.builtinsf.com > 11x",
+    "url": "https://www.builtinsf.com/company/11x",
+    "pass": 3
+   },
+   {
+    "quote": "How 11x Built Deep Research Agents with Letta — How 11x Built Deep Research Agents with Letta Letta https://www.letta.com > 11x",
+    "url": "https://www.letta.com/case-studies/11x/",
+    "pass": 3
+   },
+   {
+    "quote": "11x Customers : AI Voice Agent and Outbound Results — 11x Customers : AI Voice Agent and Outbound Results 11x https://www.11x.ai > customers",
+    "url": "https://www.11x.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "11x Case Study : 3x Conversion and Thousands of Leads - Flint — 11x Case Study : 3x Conversion and Thousands of Leads - Flint flint.com https://www.flint.com > 11x",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   },
+   {
+    "quote": "Become a Partner - 11x — Become a Partner - 11x 11x https://www.11x.ai > become-a-partner",
+    "url": "https://www.11x.ai/become-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "11x Manifesto — 11x Manifesto 11x https://www.11x.ai > 11x-manifesto",
+    "url": "https://www.11x.ai/11x-manifesto",
+    "pass": 3
+   },
+   {
+    "quote": "11x , an AI startup once hailed as the next big thing ... - LinkedIn — 11x , an AI startup once hailed as the next big thing ... - LinkedIn LinkedIn https://www.linkedin.com > posts > d...",
+    "url": "https://www.linkedin.com/posts/davidsonoturu_11x-an-ai-startup-once-hailed-as-the-next-activity-7326481830172418048-IIlJ",
+    "pass": 3
+   },
+   {
+    "quote": "a16z- and Benchmark-backed 11x has been claiming ... — a16z- and Benchmark-backed 11x has been claiming ... TechCrunch https://techcrunch.com > 2025/03/24",
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "pass": 3
+   },
+   {
+    "quote": "11x .ai Revenue 2024: $2M, $26M Raised - GetLatka — 11x .ai Revenue 2024: $2M, $26M Raised - GetLatka GetLatka https://getlatka.com > companies > 11x",
+    "url": "https://getlatka.com/companies/11x.ai",
+    "pass": 3
+   },
+   {
+    "quote": "The Rise and Fall of 11x : A Cautionary Tale for the AI Startup ... — The Rise and Fall of 11x : A Cautionary Tale for the AI Startup ... Substack https://mlnotes.substack.com > the-ris...",
+    "url": "https://mlnotes.substack.com/p/the-rise-and-fall-of-11x-a-cautionary",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Flint let us go from waiting weeks on agencies to just... doing it ourselves in an afternoon. We can go from a spreadsheet to 20 industry pages in just one session. This is game-changing for our go-to-market velocity. We're migrating off Webflow.",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   },
+   {
+    "quote": "Website management was sending requests 'into the ether' to agencies. We needed dozens of pages for different industries, campaigns, and competitors, but every request meant weeks of back-and-forth.",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   },
+   {
+    "quote": "Rather than continue waiting on agencies,",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   },
+   {
+    "quote": "Before Flint, page creation flowed through external agencies. One person managed all requests, coordinating timelines and revisions.",
+    "url": "https://www.flint.com/customers/11x",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "11x : How Alice (AI SDR) and Julian (AI Phone Rep) are ... - note 11x : How Alice (AI SDR) and Julian (AI Phone Rep) are ... - note note https://note.com > ビジネス > スタートアップ・VC",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "急成長AIスタートアップ「 11x 」に潜む虚構と疑惑 - note 急成長AIスタートアップ「 11x 」に潜む虚構と疑惑 - note note https://note.com > ビジネス > スタートアップ・VC",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "Strike Group (6196) vs. Integroup (192A) — 11x Revenue, 28x ... Strike Group (6196) vs. Integroup (192A) — 11x Revenue, 28x ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Search clicks are up about 11x . But that alone doesn't mean ... Search clicks are up about 11x . But that alone doesn't mean ... note https://note.com > ビジネス > データ・分析",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "11x: How Alice (AI SDR) and Julian (AI Phone Rep) are transforming GTM and the true nature of 'SaaS that sells work'.｜SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "11x: How Alice (AI SDR) and Julian (AI Phone Rep) are transforming GTM and the true nature of 'SaaS that sells work'.",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "is a startup that aims to \"",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "autonomously execute GTM operations using digital workers (AI agents)",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\". Its flagship \"workers\" are",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Julian (AI Phone Rep)",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", which automate everything from lead generation and personalized outreach to initial response and routing via phone calls.",
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "急成長AIスタートアップ「11x」に潜む虚構と疑惑｜SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "急成長AIスタートアップ「11x」に潜む虚構と疑惑",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "AI技術の進歩に伴い、営業や販売の領域でもAIを活用した自動化ソリューションが注目を集めています。その中の一つが、2022年創業のAIスタートアップ「",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "」です。同社は、著名なベンチャーキャピタルであるAndreessen Horowitz（a16z）やBenchmarkといった大手投資家の支援を受け、「AIによるアウトバウンドセールス支援」を強みに急速な成長をアピールしてきました。",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、TechCrunchの報道や複数の関係者への取材により、顧客の偽装や実際の売上指標（ARR）の過大報告、さらに従業員の過酷な労働環境といった問題が明らかになりつつあります。",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "を取り巻く一連の状況を整理し、同社の掲げるビジネスモデルや顧客トラブル、企業文化に関する疑念を具体的に解説します。",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "11xは2022年に創業され、創業者でCEOを務めるハサン・スッカー（Hasan Sukkar）氏を中心に立ち上げられました。同社は、アウトバウンド営業（特にコールドコールやメール送信など）におけるAI活用を主軸とし、Prospecting（見込み客選定）からメールの自動作成、アポイントメント（セールスコール）のスケジューリングまでを一括で行うAIボットを提供しているとされています。",
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "pass": 3
+   },
+   {
+    "quote": "Strike Group (6196) vs. Integroup (192A) — 11x Revenue, 28x Market Cap. What Creates the Valuation Gap?｜kabutabi",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Strike Group (6196) vs. Integroup (192A) — 11x Revenue, 28x Market Cap. What Creates the Valuation Gap?",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Comparing an M&A comprehensive support group scaling up versus a pure success-fee boutique specializing in small-scale deals. A comparison of deal unit prices and productivity.]",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Record Date: October 7, 2026",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Stock Price Reference Date: Closing price on October 6, 2026",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Strike Group: TSE Prime, September fiscal year-end, Japanese GAAP",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Integroup: TSE Growth, May fiscal year-end, Japanese GAAP",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since the fiscal years differ by four months, direct comparisons of full-year forecasts and progress rates are for reference only.",
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Search clicks are up about 11x. But that alone doesn't mean 'success'｜Netsujo株式会社｜Web3・AIの実装型BizDev",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Search clicks are up about 11x. But that alone doesn't mean 'success'",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Netsujo株式会社｜Web3・AIの実装型BizDev",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Writing that 'search clicks have increased about 11 times' makes it look like a significant success.",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In fact, on the Miyako de IT site, Google Search Console search clicks went from 17 in January 2026 to 183 in June.",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, I try not to call it a 'successful site improvement' based on these numbers alone.",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From 17 clicks to 183 clicks",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since December 2025, when tracking began, search-driven activity has changed as follows:",
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "11x (@11x_official) / X 11x (@11x_official) / X X https://x.com > 11x_official",
+    "url": "https://x.com/11x_official",
+    "pass": 3
+   },
+   {
+    "quote": "Stanford AI Lab on X: \"Token-Gated LLMs achieve 11x faster ... Stanford AI Lab on X: \"Token-Gated LLMs achieve 11x faster ... X https://x.com > @StanfordAILab",
+    "url": "https://x.com/StanfordAILab/status/2112991313352364259",
+    "pass": 3
+   },
+   {
+    "quote": "Exa on X: \" 11x builds high-performing AI SDRs on top of Exa ... Exa on X: \" 11x builds high-performing AI SDRs on top of Exa ... X https://x.com > @ExaAILabs",
+    "url": "https://x.com/ExaAILabs/status/2067298065317560709",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "11x - LinkedIn 11x - LinkedIn LinkedIn https://www.linkedin.com > 11x-ai",
+    "url": "https://www.linkedin.com/company/11x-ai",
+    "pass": 3
+   },
+   {
+    "quote": "11x : Jobs - LinkedIn 11x : Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/11x-ai/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "11x : Culture - LinkedIn 11x : Culture - LinkedIn LinkedIn https://www.linkedin.com > life",
+    "url": "https://www.linkedin.com/company/11x-ai/life",
+    "pass": 3
+   },
+   {
+    "quote": "Alex Vacca - 11x : A cautionary tale for GTM tech - LinkedIn Alex Vacca - 11x : A cautionary tale for GTM tech - LinkedIn LinkedIn https://www.linkedin.com > posts > al...",
+    "url": "https://www.linkedin.com/posts/alex-vacca_11x-is-a-cautionary-taleand-heres-what-activity-7310262373150289921-LEbZ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "11X (@11X11X11X) - Facebook 11X (@11X11X11X) - Facebook Facebook https://www.facebook.com > ... > Computer Company",
+    "url": "https://www.facebook.com/11X11X11X/",
+    "pass": 3
+   },
+   {
+    "quote": "What are the details for 11x infantry? - Facebook What are the details for 11x infantry? - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1615289732460196/posts/1893145691341264/",
+    "pass": 3
+   },
+   {
+    "quote": "️ 11X INFANTRYMAN ⚔️ ATTENTION. TO DETAIL ... ️ 11X INFANTRYMAN ⚔️ ATTENTION. TO DETAIL ... Facebook https://www.facebook.com > goarmyfortsmith > posts > 1...",
+    "url": "https://www.facebook.com/goarmyfortsmith/posts/11x-infantryman-attention-to-detail-discipline-aggression-the-infantry-is-the-ti/1283198143983570/",
+    "pass": 3
+   },
+   {
+    "quote": "Headed to Benning today, 11X !! - Facebook Headed to Benning today, 11X !! - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/840409471475001/posts/1042745307908082/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.11x.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/platform/data-lead-generation/real-time-company-and-lead-database",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/solutions/marketing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/solutions/sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/solutions/growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/solutions/revops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/solutions/enterprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/ansarada",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/mapped",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/lab-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/brainsuite",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/workera",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/leica-biosystems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/cofenster",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/checkr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/canibuild",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11x.ai/case-study/mmb-networks",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/66fe5a1a88c73ef8f270d312/697cfac63b930f55760b609e_7R7A1084-2.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://androplus.jp/entry/xiaomi-smart-band-11-giteki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/XiaomiJapan/status/2092810057717252166",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2611/03/news016.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitanyan98.hatenablog.com/entry/2021/06/14/141300",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-dx.com/column/agency_system_column/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/tokuyakuten-vs-agency",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/11x-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.letta.com/case-studies/11x/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flint.com/customers/11x",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/davidsonoturu_11x-an-ai-startup-once-hailed-as-the-next-activity-7326481830172418048-IIlJ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/11x.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/startup_now0708/n/n905d23773c22",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/11x_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/StanfordAILab/status/2112991313352364259",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ExaAILabs/status/2067298065317560709",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/11x-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/11x-ai/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/11x-ai/life",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/alex-vacca_11x-is-a-cautionary-taleand-heres-what-activity-7310262373150289921-LEbZ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/11X11X11X/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1615289732460196/posts/1893145691341264/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/goarmyfortsmith/posts/11x-infantryman-attention-to-detail-discipline-aggression-the-infantry-is-the-ti/1283198143983570/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/840409471475001/posts/1042745307908082/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/11x_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/11x-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/11X11X11X/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "11X 日本 導入",
+   "results": [
+    "https://androplus.jp/entry/xiaomi-smart-band-11-giteki/",
+    "https://x.com/XiaomiJapan/status/2092810057717252166",
+    "https://www.itmedia.co.jp/mobile/articles/2611/03/news016.html",
+    "https://mitanyan98.hatenablog.com/entry/2021/06/14/141300",
+    "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88XI_%E9%81%8E%E3%81%8E%E5%8E%BB%E3%82%8A%E3%81%97%E6%99%82%E3%82%92%E6%B1%82%E3%82%81%E3%81%A6",
+    "https://quasa.io/ja/video/11xrebiyu-ren-jian-sanagaranocheng-guo-woshi-ji-nisheng-michu-suzi-lu-xing-ying-ye-zi-dong-hua",
+    "https://gihyo.jp/article/2026/11/android-weekly-topics-261126",
+    "https://k-tai.watch.impress.co.jp/docs/news/1359992.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "11X 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://growth-dx.com/column/agency_system_column/",
+    "https://b-seeds.com/column/tokuyakuten-vs-agency",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://ecnomikata.com/blog/51120/",
+    "https://www.bgent.net/",
+    "https://biznavi.smrj.go.jp/6515/",
+    "https://www.youtube.com/watch?v=Gcr01pLRick",
+    "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "11X Japan",
+   "results": [
+    "https://www.11x.ai/",
+    "https://japan-select.com/products/citizen-promaster-eco-drive-200m-diver-bn0157-11x-japan-movt-jdm?srsltid=AY6E963rzSnKaye1EXMeTxxGpPnGNfYYARKGFhgBOy11SIvsEH2iT8u_",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/02994/042100008/",
+    "https://www.linkedin.com/company/11x-ai",
+    "https://www.builtinsf.com/company/11x",
+    "https://jobs.a16z.com/jobs/11x.ai",
+    "https://www.trustpilot.com/review/11x.ai",
+    "https://sifted.eu/articles/11x-series-a",
+    "https://forgeglobal.com/11x_ipo/",
+    "https://ja.wikipedia.org/wiki/123JAPAN!"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "11X manufacturing customer case study",
+   "results": [
+    "https://www.letta.com/case-studies/11x/",
+    "https://www.11x.ai/customers",
+    "https://www.flint.com/customers/11x",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://markforged.com/resources/case-studies",
+    "https://www.wing.vc/content/ai-growth-flywheel-11x-scaling-automated-sales-rep",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960SOo69yz8NaWphTWuTqh1mMn36iw59mySFTi77H5aaRaFYvVf5",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factbird.com/resources/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "11X white label OR reseller OR partner program",
+   "results": [
+    "https://www.11x.ai/become-a-partner",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.agentz.ai/partners",
+    "https://www.reddit.com/r/GrowthHacking/comments/1rxruln/using_a_whitelabel_or_reseller_program_to/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "11X founded funding employees revenue",
+   "results": [
+    "https://www.11x.ai/11x-manifesto",
+    "https://www.linkedin.com/posts/davidsonoturu_11x-an-ai-startup-once-hailed-as-the-next-activity-7326481830172418048-IIlJ",
+    "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have/",
+    "https://getlatka.com/companies/11x.ai",
+    "https://mlnotes.substack.com/p/the-rise-and-fall-of-11x-a-cautionary",
+    "https://getleadwave.io/dossier/11x",
+    "https://tracxn.com/d/companies/11x/__P4mFd4dOZmyEt3qkI243p5AtNH1AhqMZw4A4Zd1scY4",
+    "https://www.linkedin.com/posts/a16z_11xs-revenue-agents-are-generating-hundreds-activity-7483587999453085696-LBOk",
+    "https://growjo.com/company/11x"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 11X",
+   "results": [
+    "https://note.com/startup_now0708/n/n03e13752c10e?hl=en",
+    "https://note.com/startup_now0708/n/n905d23773c22",
+    "https://note.com/kabutabi2000/n/n5f4184bf1e89?hl=en",
+    "https://note.com/netsujo/n/nc361eaccfd90?hl=en",
+    "https://note.com/light_fox3746/n/n242787cc4407?hl=en",
+    "https://note.com/joho_no_todai/n/nc7f31ab8c270?hl=en",
+    "https://note.com/edger_signal/n/n006bfe201df8?hl=en",
+    "https://note.com/nguu/n/n88da2cad900f?hl=en",
+    "https://note.com/leal_poppy3530/n/n8342e9771214?hl=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 11X",
+   "results": [
+    "https://x.com/11x_official",
+    "https://x.com/SemiAnalysis_/status/2097007346421531008",
+    "https://x.com/StanfordAILab/status/2112991313352364259",
+    "https://x.com/ExaAILabs/status/2067298065317560709",
+    "https://x.com/chartdata/status/2126091439033417884",
+    "https://x.com/LVAces/status/2102582551571571110",
+    "https://x.com/DanielTNiles/status/2122198208499573182",
+    "https://x.com/silennai/status/2127528846400672232",
+    "https://x.com/charliebilello/status/2079214195254464837"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 11X",
+   "results": [
+    "https://www.linkedin.com/company/11x-ai",
+    "https://www.linkedin.com/company/11x-ai/jobs",
+    "https://www.linkedin.com/company/11x-ai/life",
+    "https://www.linkedin.com/posts/alex-vacca_11x-is-a-cautionary-taleand-heres-what-activity-7310262373150289921-LEbZ",
+    "https://www.linkedin.com/in/jainprabhav",
+    "https://www.linkedin.com/in/juswisher",
+    "https://www.linkedin.com/posts/greg-walder_one-thing-im-paying-close-attention-to-at-activity-7462521216080379904-5c9s",
+    "https://www.linkedin.com/company/11x",
+    "https://www.linkedin.com/posts/michlimlim_flint-ai-helped-11x-ship-20-industry-pages-activity-7416536000451149824-hUSs"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 11X",
+   "results": [
+    "https://www.facebook.com/11X11X11X/",
+    "https://www.facebook.com/groups/1615289732460196/posts/1893145691341264/",
+    "https://www.facebook.com/goarmyfortsmith/posts/11x-infantryman-attention-to-detail-discipline-aggression-the-infantry-is-the-ti/1283198143983570/",
+    "https://www.facebook.com/groups/840409471475001/posts/1042745307908082/",
+    "https://www.facebook.com/JTFoxxOfficial/posts/this-is-the-11x-rule-onetheres-a-lot-of-room-at-the-top-its-the-bottom-thats-cro/1701470547997775/",
+    "https://www.facebook.com/Stu11X/",
+    "https://www.facebook.com/11xcompany/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "11X note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "11X X 投稿",
+   "results": [
+    "https://x.com/11x_official",
+    "https://www.11x.ai/",
+    "https://www.linkedin.com/company/11x-ai",
+    "https://www.facebook.com/11X11X11X/",
+    "https://11x.digital/",
+    "https://11x.marketing/products/",
+    "https://11x.io/",
+    "https://www.gsventures.com/news/11xai-scandal-fooled-everyone-except-ai"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部38頁・検索12回）"
+ }
+}

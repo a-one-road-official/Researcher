@@ -1,0 +1,972 @@
+{
+ "name": "BOTECO",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T09:03:51.473983+00:00",
+ "official_url": "https://boteco.it",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "More than 400 different product categories for a total of over 15,000 different products.",
+    "url": "https://www.boteco.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Each product is made using highly reliable materials and according to constantly improved methods, thanks to high investments in design and production technologies.",
+    "url": "https://www.boteco.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Given the vast range of Boteco products, we have decided to create more lines in order to enable easy and quick identification of specific features.",
+    "url": "https://www.boteco.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.",
+    "url": "https://www.boteco.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In aluminium, 12 mm thick, varnished Golden Brown colour. Adjustable metal feet with protective ABS glides. * Santos Palisander comes from properly managed forests.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "The veining and chromatic shades of Grigio Orobico marble can show significant differences which should be attributed only to the fact that it’s a natural material and should not be considered flaws, rather strong points of the material itself, inimitable and unique features. Due to the different material porosity, the top polishing could present some matter sections by the veins.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "All designs and models of the 2020 collection are owned by Minotti S.p.A. and are protected in the European Union and China.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Any modification, even in part, is expressly prohibited.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Intellectual and industrial property rights",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "The material available on the Website may not be extracted or reused, reproduced in full or in part, distributed, published or transmitted, without the prior express written consent of MINOTTI. Any other activities that may be prejudicial to the legitimate interests of the authors and holders of rights concerning the original works and decorative models accessible thereon are forbidden.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to section 2 above, Website contents include, without limitation, any texts, photographs, filmed sequences and presentations, databanks, charts and tables, slogans, audio and video reproductions as well as any graphic and/or text representations in general.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Finally, MINOTTI hereby informs that it is absolutely forbidden to use any and all hallmarks owned by MINOTTI as metatags – that is, any HTML element which does not involve displaying or formatting a certain control, while providing electronic agents or search engines with instructions, to increase the availability of any website other than the websites connected with MINOTTI.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "The Internet site www.minotti.com is an on-line information portal which brings the user up-to-date about Minotti and the products and services of Minotti, with a view to providing an overview of the main lines of business, products and services of MINOTTI.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "MINOTTI and the managers, directors, partners and/or employees of MINOTTI do not provide any guarantee as to the functionality of the Website, and the accuracy and completeness of the contents published on the Website; in addition, MINOTTI hereby reserves the right to modify and update the said information without notice at any time, at the sole discretion of MINOTTI.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "In no event may MINOTTI or the managers, administrators, partners and/or employees of MINOTTI be held responsible, in any capacity and for any reason, for the functionality of the Website or for any damage arising from the use of, or failure to use, the Website and contents thereof, or from omissions, inaccuracies or mistakes in the contents of the Website.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "The software programmes related to the Website and the Website might malfunction and contain some viruses or any other harmful elements. Hence the user of the Website and contents thereof hereby takes full and unconditional responsibility for any loss, damage and cost that might result for the user from the use of the Website.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Furthermore, the information and material available on the Website may not be used for commercial purposes with a view to creating databanks varying in type, nor may the said information and material be stored (whether in full or in part) in pre-existing databanks, whether accessible only to the creator or made available to third parties.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "No links to the home page of the Website currently available at the web address http://www.minotti.com/ or to any other internal page of the Website may be created without the prior written consent of MINOTTI.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Any specific links that do not refer the user to an internal page via the home page of the Website currently available at the web address http://www.minotti.com/ (“deep linking”) are hereby expressly forbidden; automatic input links (“inline linking”), which allow the user to automatically display images from the Website in a specific space are not allowed either.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "“Framing links”, which allow a page of the Website to be displayed on a certain page of another website, while making sure that the contents of the said page are displayed in a dedicated frame, instead of being shown in an independent window of the surfing browser, are also forbidden.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "In this respect, it should be pointed out that failure to comply with the provisions of this section may be prosecuted in relation, for example, to unfair competition, as governed by current relevant provisions.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "These terms of use may be modified by MINOTTI without notice at any time, provided that the users periodically examine the said terms of use before accessing the contents of the Website.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Since these terms of use shall be construed in accordance with the laws of Italy, in the event of any disagreement in the interpretation of these terms of use between the Italian version and the English version, the Italian version shall prevail.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "More than 400 different product categories",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "over 15,000 different products",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Each product is made using highly reliable materials and according to constantly improved methods, thanks to high investments in design and production technologies.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "→ innovative products,",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "→ practical use,",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Production Department Area and Warehouse:",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": ", the company began producing a small range of knobs and handwheels, and moulding a series of special design details, only with thermosetting material (Bakelite, tessilite, etc.), the only available at the time.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "for the production of special parts used for the construction of",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturers, thus putting the production of handles in the background.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "This decision was also aided by the introduction on the market of new plastic materials such as reinforced technopolymers (1983), which enabled the company to study new designs and create new product lines.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "The first item produced with these materials was the",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "and competitive prices determined the",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "production conversion",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "process, purchasing new machinery and producing new moulds.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "saw the introduction of the first CNC machines for moulds and moulding. In 1992 we began designing products using CAD systems and in 1997 with 3D systems. In the workshop the 2D/3D CAM system helped realise the new ergonomic lines designed by the engineering department.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "appreciation of Botecoplast and its products.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Botecoplast produced a wide range of handgrips becoming",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "BRASILEIRA PROCESSA VIZINHA NO JAPÃO APÓS CONFLITOS #iwata",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "Meus pais japoneses experimentando doces brasileiros pela primera vez",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "More than 400 different product categories for a total of over 15,000 different products.",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "Each product is made using highly reliable materials and according to constantly improved methods, thanks to high investments in design and production technologies.",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "Given the vast range of Boteco products, we have decided to create more lines in order to enable easy and quick identification of specific features.",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "O mundo girou e hoje esse estilo deste personagem está estampado em nossos restaurantes no capricho na cozinha e em nosso atendimento.",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco do Manolo has approximately",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Boteco becomes part of Essentra",
+    "url": "https://www.boteco.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.",
+    "url": "https://www.boteco.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Item being discontinued and new arrival",
+    "url": "https://www.boteco.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "All designs and models of the 2020 collection are owned by Minotti S.p.A. and are protected in the European Union and China.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Finally, MINOTTI hereby informs that it is absolutely forbidden to use any and all hallmarks owned by MINOTTI as metatags – that is, any HTML element which does not involve displaying or formatting a certain control, while providing electronic agents or search engines with instructions, to increase the availability of any website other than the websites connected with MINOTTI.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "MINOTTI and the managers, directors, partners and/or employees of MINOTTI do not provide any guarantee as to the functionality of the Website, and the accuracy and completeness of the contents published on the Website; in addition, MINOTTI hereby reserves the right to modify and update the said information without notice at any time, at the sole discretion of MINOTTI.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "In no event may MINOTTI or the managers, administrators, partners and/or employees of MINOTTI be held responsible, in any capacity and for any reason, for the functionality of the Website or for any damage arising from the use of, or failure to use, the Website and contents thereof, or from omissions, inaccuracies or mistakes in the contents of the Website.",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco becomes part of Essentra",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "Item being discontinued and new arrival",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco do Manolo Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco do Manolo Revenue",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Boteco do Manolo",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Inaugurado em abril de 2003, o Boteco do Manolo carrega a história em seu nome, Manuel Barcia Riveiro, imigrante espanhol que chegou ao Brasil nos anos 50, é o personagem inspirador dessa história. Homem alegre e obstinado, “Manolo” deu início a trajetória de sucesso de sua família no ramo de restaurantes, onde ele mesmo começou como garçom.",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cynerio (Acquired By Axonius)",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Boteco do Manolo?",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco do Manolo generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Boteco do Manolo have?",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Intellectual and industrial property rights",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Production Department Area and Warehouse:",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturers, thus putting the production of handles in the background.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BOTECO | コーヒーテーブル - JA - MINOTTI — Botecoコーヒーテーブルは、マルシオ・コーガン（Studio MK27）の建築的アプローチを表現し、高さの低い厚さ8cmの天板にはトレイが内蔵されています。",
+    "url": "https://www.minotti.com/jp/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "BOTECO da japonesa tímida | 日本人が作るコシーニャの中身 #coxinha... — Jul 31, 2026 · Será que a coxinha feita por uma japonesa em Kanazawa supera a do Brasil? 🇯🇵🍗🇧🇷Fui conferir uma história incrível: Noriko nunca morou no Brasil, aprendeu a fazer coxinha tradicional brasileira assistindo a tutoriais no YouTube e agora serve essa delícia no próprio boteco aqui no Japão!",
+    "url": "https://www.instagram.com/reel/DbfAQD4POIj/",
+    "pass": 3
+   },
+   {
+    "quote": "BOTECO da japonesa tímida | 日本人ががんばってコシーニャ作ってま... — 7 likes, 2 comments - boteco_da_japonesa_timida on September 21, 2026: \"日本人ががんばってコシーニャ作ってます！ #brasilianfood #coxinha #boteco #kanazawa #japonesa\".",
+    "url": "https://www.instagram.com/reel/DdisiBXPq2u/",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco - Your mechanical component — Boteco is the expert company in the design and manufacture of handgrips and mechanical components. More than 400 different product categories for a total of over 15,000 different products.",
+    "url": "https://www.boteco.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco - Your mechanical component — Boteco is the expert company in the design and manufacture of handgrips and mechanical components. More than 400 different product categories for a total of over 15,000 different products.",
+    "url": "https://www.boteco.com/en/about/",
+    "pass": 3
+   },
+   {
+    "quote": "What exactly is a “boteco”? - Boteco Restaurant — Sep 10, 2026 · “Tavern” sounds like a costume. A boteco is where you stop without a plan, order something to share, and stay longer than you meant to. Nobody dresses up. Nobody is in a hurry. The food is honest and comes out fast. Because it describes the room we wanted before it described the food.",
+    "url": "https://botecorestaurant.com/what-is-a-boteco/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Woman Learned to Make Coxinha on YouTube and Opened ...Boteco - jaccraindustries.com — She's an amazing, deeply dedicated Japanese woman who taught herself to make coxinha (Brazilian fried chicken croquettes), pastel (crispy fried pastries) and plenty of other Brazilian classics by... Boteco 4-Lobe Handwheel With Elongated Hub And Threaded Stud (G735) by Boteco From $7.00 In stock Boteco ",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco - jaccraindustries.com — Boteco 4-Lobe Handwheel With Elongated Hub And Threaded Stud (G735) by Boteco From $7.00 In stock Boteco Revolving And Folding Handle by Boteco From $22.00 In stock Boteco Boteco M137 Handle With Lever Arm",
+    "url": "https://jaccraindustries.com/collections/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco - Your mechanical component — We are pleased to announce that Essentra plc, an international leader in the production and distribution of essential components, has successfully completed the acquisition of Boteco Srl, effective 23 June 2026.",
+    "url": "https://www.boteco.com/en/?l=EN",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco Consulting on LinkedIn: Case Study: Beyond Web Solutions — Little did they know, their journey towards success was about to take an extraordinary turn when they crossed paths with Boteco Consulting. 446 followers",
+    "url": "https://www.linkedin.com/posts/boteco-consulting_case-study-beyond-web-solutions-activity-7070739561001185281-68X-",
+    "pass": 3
+   },
+   {
+    "quote": "BOTECO 2026 Company Profile: Valuation, Investors ... - PitchBook — Information on acquisition, funding, investors, and executives for BOTECO. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/1396092-25",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco - Crunchbase Company Profile & Funding — Boteco is a manufacturing and distribution company that produces and supplies red plastic keys, shoulder screws, and clamping products.",
+    "url": "https://www.crunchbase.com/organization/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco - Overview, News & Similar companies | ZoomInfo.com — View Boteco (www.boteco.com) location in Veneto, Italy , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/boteco-srl/372714908",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco do Manolo Revenue, Funding & Valuation - prospeo.io — Inaugurado em abril de 2003, o Boteco do Manolo carrega a história em seu nome, Manuel Barcia Riveiro, imigrante espanhol que chegou ao Brasil nos anos 50, é o personagem inspirador dessa história.",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco - Products, Competitors, Financials, Employees ... — Boteco is a Brazilian-themed restaurant that serves Brazilian cuisine, including caipirinhas and petiscos, in a setting with Bossa Nova music. The restaurant offers cocktail workshops.",
+    "url": "https://www.cbinsights.com/company/boteco",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた - YouTube",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "YouTubeでコシーニャ（ブラジル風チキンコロッケ）作りを覚えた日本人女性が、金沢でブラジル風ボテコを開いた",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "Served in Just 2 Seconds! Inside Tokyo’s Insanely Fast Ramen Shop",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Food Noodles",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "ブラジルのかけらを、日本のど真ん中で見つけました！🇧🇷🇯🇵",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "ノリコさんは、とても熱心な日本人女性",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "📍「Boteco da Japonesa Tímida（はにかみ屋の日本人女性のボテコ）」の場所：",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   },
+   {
+    "quote": "動画を気に入っていただけたら、高評価とチャンネル登録（Ruivo & Rango）をお願いします！この素敵なお話の感想もコメントで教えてください 💛 日本で最初に頼むなら、コシーニャとパステル、どっち？",
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Boteco ATX (@BotecoAtx) / Posts / X Botecos are local hangouts where people gather for delicious food, drinks & conversation. Boteco Food Truck serves up freshly made Brazilian in Austin, TX!",
+    "url": "https://x.com/BotecoAtx",
+    "pass": 3
+   },
+   {
+    "quote": "BOTECO Vodka (@botecovodka) / Posts / X BOTECO Vodka (@botecovodka) - Posts - Ultra-Premium Cane Vodka craft distilled in Brazil. #MadeInBrazil #ArtMeetsCraft #BOTECO #vod... | X (formerly Twitter)",
+    "url": "https://x.com/botecovodka",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco do Brasil (@botecodobrasil) / Posts / X Boteco do Brasil (@botecodobrasil) - Posts - Scotland's only Brazilian bar, restaurant, live music and late night venue in the heart of Merchant ... | X (formerly Twitter)",
+    "url": "https://x.com/botecodobrasil",
+    "pass": 3
+   },
+   {
+    "quote": "Bistro Boteco (@botecoankara) / Posts / X Boteco | Bistro Boteco Get out. Explore. Download Swarm and live your life more checked in. www.swarmapp.com 💬0 🔄0 🤍0 0 📎 Bistro Botecobotecoankara Nov 30 I'm at Bistro Boteco in Ankara",
+    "url": "https://x.com/botecoankara",
+    "pass": 3
+   },
+   {
+    "quote": "boteco (@botecpoteboteco) / X Oct 24, 2026 · ウズ用アカウントです。 フォロー返しはフレンドかつ、一度でも同卓させていただいた方のみとさせてください。 Joined October 2026 5Following 1Followers Mention Follow boteco @botecpoteboteco 7h 集まる気がしないので宣伝 立卓しますように🙏 13 boteco @botecpoteboteco 7h",
+    "url": "https://x.com/botecpoteboteco",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco (@Botecotrade) / X 37 followers · 275 following. Joined Jun 2016. See the latest conversations with @Botecotrade",
+    "url": "https://x.com/Botecotrade",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Boteco - LinkedIn Boteco, c’est venir vivre une expérience Brésil hors cliché. Des caipirinhas à tomber et des tapas revisitées, des saveurs exotiques dans un cadre brut végétal, on vous laisse découvrir…",
+    "url": "https://www.linkedin.com/company/boteco",
+    "pass": 3
+   },
+   {
+    "quote": "BOTECO - An Essentra Company | LinkedIn Il tuo componente meccanico. | Control handles: design and quality from over 20 years! Boteco is a modern, dynamic company situated at the foothills of the Alps in the province of Vicenza.",
+    "url": "https://www.linkedin.com/company/boteco-impugnature-di-manovra",
+    "pass": 3
+   },
+   {
+    "quote": "Boteco Restaurants Private Limited | LinkedIn Boteco Restaurants Private Limited Restaurants Pune, Maharashtra 239 followers Drawing inspiration from Brazil's 'Botecos', the friendly neighborhood bars while staying true to the food, music...",
+    "url": "https://in.linkedin.com/company/boteco-restaurants-private-limited",
+    "pass": 3
+   },
+   {
+    "quote": "ISE BOTECO - ISE BOTECO (India Unit) is the expert company in ...Boteco do Benê | LinkedInLuigi Aseni - Managing Director Boteco Group | LinkedInNildete Miranda - Gerente na Boteco pimenta | LinkedIn ISE BOTECO (India Unit) is the expert company in the manufacturing and distribution of maneuvering industrial accessories and mechanical components. · We specializes in Machine Accessories &... Sobre ",
+    "url": "https://in.linkedin.com/in/ise-boteco-49b631201",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.boteco.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.minotti.com/jp/boteco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DbfAQD4POIj/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/reel/DdisiBXPq2u/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.boteko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boteco.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boteco.com/en/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botecorestaurant.com/what-is-a-boteco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.boteco.com/en/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boteco.com/en/?l=EN",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bmtcorp.com/wp-content/uploads/2026/03/CaseStudies_Manufacturing_2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1396092-25",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/boteco",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/boteco-srl/372714908",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BotecoAtx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/botecovodka",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/botecodobrasil",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/botecoankara",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/boteco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/boteco-impugnature-di-manovra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/boteco-restaurants-private-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/ise-boteco-49b631201",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/botecpoteboteco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Botecotrade",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BOTECO 日本 導入",
+   "results": [
+    "https://www.minotti.com/jp/boteco",
+    "https://www.instagram.com/reel/DbfAQD4POIj/",
+    "https://www.instagram.com/reel/DdisiBXPq2u/",
+    "https://www.boteko.co.jp/",
+    "https://1-president.com/services-japan-absence/",
+    "https://www.boteko.co.jp/menu/index.html",
+    "https://www.yomiuri.co.jp/national/20260115-GYT1T00234/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOTECO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOTECO Japan",
+   "results": [
+    "https://www.boteco.com/en/",
+    "https://www.boteco.com/en/about/",
+    "https://botecorestaurant.com/what-is-a-boteco/",
+    "https://www.youtube.com/watch?v=08TYFEr0elA",
+    "https://jaccraindustries.com/collections/boteco",
+    "https://www.boteko.co.jp/",
+    "https://www.boteko.co.jp/menu/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOTECO manufacturing customer case study",
+   "results": [
+    "https://www.boteco.com/en/about/",
+    "https://www.boteco.com/en/?l=EN",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://bmtcorp.com/wp-content/uploads/2026/03/CaseStudies_Manufacturing_2026.pdf",
+    "https://www.linkedin.com/posts/boteco-consulting_case-study-beyond-web-solutions-activity-7070739561001185281-68X-",
+    "https://www.scribd.com/document/662096350/Hyundai-Boteco-Company-Profile",
+    "https://www.mckinsey.com/about-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOTECO white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.teachable.com/partners",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOTECO founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/1396092-25",
+    "https://www.crunchbase.com/organization/boteco",
+    "https://www.zoominfo.com/c/boteco-srl/372714908",
+    "https://prospeo.io/c/boteco-do-manolo-revenue",
+    "https://www.cbinsights.com/company/boteco",
+    "https://app.dealroom.co/companies/boteco",
+    "https://prospeo.io/c/boteco-do-mercado-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BOTECO",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/powerpoint_jp/n/nef4eb14dc50f",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BOTECO",
+   "results": [
+    "https://x.com/BotecoAtx",
+    "https://x.com/botecovodka",
+    "https://x.com/botecodobrasil",
+    "https://x.com/botecoankara",
+    "https://x.com/BotecoSoho",
+    "https://x.com/botecocarioquin",
+    "https://x.com/cafeboteco"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BOTECO",
+   "results": [
+    "https://www.linkedin.com/company/boteco",
+    "https://www.linkedin.com/company/boteco-impugnature-di-manovra",
+    "https://in.linkedin.com/company/boteco-restaurants-private-limited",
+    "https://in.linkedin.com/in/ise-boteco-49b631201",
+    "https://br.linkedin.com/company/boteco-do-benê",
+    "https://uk.linkedin.com/in/luigi-aseni-9a260396",
+    "https://br.linkedin.com/in/nildete-miranda-b22623196"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BOTECO",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOTECO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://newsdig.tbs.co.jp/articles/-/3109900",
+    "https://note.com/bocchi_shacho"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOTECO X 投稿",
+   "results": [
+    "https://x.com/botecpoteboteco",
+    "https://x.com/Botecotrade",
+    "https://www.boteco.com/",
+    "https://www.youtube.com/watch?v=ZEsfhMvF7lI",
+    "https://takachin-oji.net/x-post-limit-50-2026/",
+    "https://note.com/gas_lab/n/nb374fa79d741",
+    "https://d-cubed-lab.com/how-to-auto-post-tweets"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

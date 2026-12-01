@@ -1,0 +1,900 @@
+{
+ "name": "Abalonebio",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:38:23.532713+00:00",
+ "official_url": "https://www.abalonebio.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "FAST selects antibodies for their ability to switch GPCRs on, not just bind them. Our lead program, an amylin-pathway agonist, is designed to be a long-acting obesity treatment with fewer side effects.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "G protein-coupled receptors (GPCRs) regulate nearly every process in the body. Activating GPCRs can unlock important treatments, including for obesity.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our proprietary antibody function datasets enable us to identify agonists and train ML models to design new ones, better and faster with each new target.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Antibodies from our fibrosis and pain programs are available for partnering.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "programs active in animal models, dosed peripherally, for obesity, liver fibrosis, neuropathic pain, and inflammatory pain",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FAST, our patented Functional Antibody Selection Technology, directly measures antibody activity at library scale. FAST uses these data to identify and design rare, potent agonists for GPCRs, the target class behind roughly a third of approved drugs, including today's leading obesity medicines, and among the hardest for antibodies to activate.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Conventional screens test only hundreds or thousands of antibodies for function, late in the discovery process. FAST directly measures the activity of 100 million antibodies in every experiment, at the start of the process.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most methods are limited by a lack of activity data. Immense progress has been made in predicting binders from static structure data, but predicting whether an antibody activates a GPCR remains a challenge. Our models learn sequence–activity relationships from directly measured activity data.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fibrosis reversed / pressure and temperature sensitivity reduced",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Analgesia without tolerance, withdrawal, or respiratory depression",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UCSF · GPCR biology",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, University of Pennsylvania · Obesity neurobiology",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UC San Diego · GPCR structure",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An amylin-pathway lead, plus in vivo-validated programs for partnering.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners use FAST on their hardest targets and license our in vivo-validated programs.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, University of Oxford",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UCSF; Founder, multiple companies",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UC San Diego",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UCSF; Founder, Catalyst Biosciences",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, University of Pennsylvania",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Atomwise, as Director of Drug Discovery Data Science, he led the development of uncertainty quantification methods for deep learning models of small molecule binding as well as tools for evaluating and improving similarity-based searches for hit-to-lead generation.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Zymergen, he managed the productionization of statistical and machine learning models that supported the company’s portfolio of high-throughput screening projects. Before that, at Grand Rounds (now Included Health) he engineered a platform enabling the scaling of machine learning for clinical outcomes models across indications for which he received a patent.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Zymergen, she was a project and portfolio lead for multiple teams developing and scaling cellular engineering technologies.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Preclinical Development",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Xoma and Distributed Bio, she was behind the development of two of the most well-regarded antibody libraries used for antibody drug discovery, and she managed multiple antibody drug discovery and preclinical drug development teams.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Using our platform and proprietary antibody libraries, we’ve discovered activating antibodies for 5 G protein-coupled receptors (GPCRs).",
+    "url": "https://www.abalonebio.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "We run FAST on your hardest GPCR targets to find functional antibodies, starting with agonists. The same approach can be adapted to search for positive and negative modulators, inhibitors, and functional peptides.",
+    "url": "https://www.abalonebio.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Our CB2 and MOR agonists are active in vivo with peripheral dosing. CB2 relieves chemotherapy-induced neuropathy and reverses liver fibrosis in rodent models. MOR relieves inflammatory pain without tolerance, withdrawal, or respiratory depression.",
+    "url": "https://www.abalonebio.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Advance a program together, from our in vivo-validated agonists to new targets where selectivity and long half-life change what a drug can do.",
+    "url": "https://www.abalonebio.com/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": ": medicines that precisely tune the body's own signals so people living with chronic diseases can be treated with fewer compromises.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Preclinical Development",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, University of Pennsylvania",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, University of Oxford",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UCSF; Founder, Catalyst Biosciences",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UC San Diego",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, UCSF; Founder, multiple companies",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Abalone Bio was seeded by a shared desire between Gustavo and Rich to apply their complementary skillsets, experiences, and personalities to solving problems that would have near-term impacts on human healthspan. The company is the namesake of the delicacy that Gustavo, an avid open ocean swimmer and diver, used to hunt in Northern Californian waters.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Atomwise, as Director of Drug Discovery Data Science, he led the development of uncertainty quantification methods for deep learning models of small molecule binding as well as tools for evaluating and improving similarity-based searches for hit-to-lead generation.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Zymergen, he managed the productionization of statistical and machine learning models that supported the company’s portfolio of high-throughput screening projects. Before that, at Grand Rounds (now Included Health) he engineered a platform enabling the scaling of machine learning for clinical outcomes models across indications for which he received a patent.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Zymergen, she was a project and portfolio lead for multiple teams developing and scaling cellular engineering technologies.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Xoma and Distributed Bio, she was behind the development of two of the most well-regarded antibody libraries used for antibody drug discovery, and she managed multiple antibody drug discovery and preclinical drug development teams.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At QLSF, she directed three pre-clinical stage bispecific antibody drug development programs for immuno-oncology.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Toshi brings over 20 years of industrial experience and expertise in antibody expression and engineering, therapeutic discovery and development, and project and departmental leadership to Abalone Bio.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Richard has been in and around startups since 2008, on both sides of the lease and term sheet, as founder, incubator manager, and venture capital principal.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "His path to co-founding Abalone Bio started at UC Berkeley in Biophysics and Computer Science, and wound its way through protein engineering, structural biology, and then systems biology and synthetic biology at the Molecular Sciences Institute, where he met co-founder Gustavo Pesce.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Abalone Bio grew out of an “a-ha!” moment shared with Gustavo defining a technology that uniquely combines their skillsets and experiences to meet a long-standing therapeutic need: safe and effective drugs for promising yet difficult-to-drug targets.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We’re building a class of drug long thought too hard to consistently make: antibodies that activate GPCRs. Adding functional activity to selective, long-acting antibodies means treatments for millions of patients previously limited by side effects of other drugs.",
+    "url": "https://www.abalonebio.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our team spans biology, chemistry, ML/AI, protein science, and pharmacology, with experience in pharma, antibody and small molecule drug discovery, and industrial synthetic biology.",
+    "url": "https://www.abalonebio.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in continuous improvement in all aspects of life. Small, intentional changes compounded over time lead to lasting, profound growth.",
+    "url": "https://www.abalonebio.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "An obesity lead program, plus in vivo-validated programs for partnering",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Our antibody agonists combine selectivity superior to small molecules and peptides with functional activity that antibodies usually lack, enabling drugs with fewer side effects and infrequent dosing, ideal for chronic diseases. All three programs tested in animal models have shown efficacy with peripheral dosing.",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Lead program: a receptor-selective amylin-pathway agonist designed for more weight loss at tolerable doses.",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Peripherally dosed, peripherally restricted MOR agonists relieved inflammatory pain in mice without tolerance, withdrawal, or respiratory depression.",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Programs built on FAST",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Development candidate",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Amylin-pathway agonist (lead program)",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Leads selected · Active in vivo",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Peripherally restricted agonist delivers analgesia without respiratory depression, tolerance, or withdrawal",
+    "url": "https://www.abalonebio.com/pipeline",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Toshi brings over 20 years of industrial experience and expertise in antibody expression and engineering, therapeutic discovery and development, and project and departmental leadership to Abalone Bio.",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Toshi brings over 20 years of industrial experience and expertise in antibody expression and engineering, therapeutic discovery and development, and project and departmental leadership to Abalone Bio.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our team spans biology, chemistry, ML/AI, protein science, and pharmacology, with experience in pharma, antibody and small molecule drug discovery, and industrial synthetic biology.",
+    "url": "https://www.abalonebio.com/careers",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "M. Scott Harris, MD",
+    "url": "https://www.abalonebio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Abalone Bio carries on the legacy of co-founder Gustavo Pesce. His scientific vision, rigor, and curiosity—and one-of-a-kind personality—are deeply encoded in Abalone Bio's DNA.",
+    "url": "https://www.abalonebio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "+ Pharma traction: We’ve secured 3 partnerships with $3M in revenue and $125M in downstream value.",
+    "url": "https://www.ycombinator.com/companies/abalone-bio",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Connect with us at the email below for media inquiries.",
+    "url": "https://www.abalonebio.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Connect with us at the email below for general inquiries.",
+    "url": "https://www.abalonebio.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Abalone Bio | Antibody agonists for GPCRs — Abalone Bio | Antibody agonists for GPCRs Abalone Bio https://www.abalonebio.com",
+    "url": "https://www.abalonebio.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Partnerships - Abalone Bio — Partnerships - Abalone Bio Abalone Bio https://www.abalonebio.com > partne...",
+    "url": "https://www.abalonebio.com/partnerships",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio: We create activating antibodies to treat diseases ... — Abalone Bio: We create activating antibodies to treat diseases ... Y Combinator https://www.ycombinator.com > abal...",
+    "url": "https://www.ycombinator.com/companies/abalone-bio",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio | MTEC — Abalone Bio | MTEC Medical Technology Enterprise Consortium | MTEC https://mtec-sc.org > abalone-bio",
+    "url": "https://mtec-sc.org/life-sciences/abalone-bio",
+    "pass": 3
+   },
+   {
+    "quote": "News - Abalone Bio — News - Abalone Bio Abalone Bio https://www.abalonebio.com > media",
+    "url": "https://www.abalonebio.com/media",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio - LinkedIn — Abalone Bio - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/abalone-bio-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio and Mount Sinai Publish Preclinical Data on ... — Abalone Bio and Mount Sinai Publish Preclinical Data on ... FirstWord Pharma https://firstwordpharma.com > story",
+    "url": "https://firstwordpharma.com/story/5988551",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio : We create activating antibodies to treat diseases ... — Abalone Bio : We create activating antibodies to treat diseases ... Y Combinator https://www.ycombinator.com > abal...",
+    "url": "https://www.ycombinator.com/companies/abalone-bio",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio - Crunchbase Company Profile & Funding — Abalone Bio - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > abalon...",
+    "url": "https://www.crunchbase.com/organization/abalone-bio-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio 2026 Company Profile - PitchBook — Abalone Bio 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/266320-45",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio - 2026 Company Profile & Team - Tracxn — Abalone Bio - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/abalone-bio/__hBHogtI_6guPUh605YtYjb0ktNfA5oxPScZ_HK-RPFg",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Platform validation with internal and partner programs",
+    "url": "https://mtec-sc.org/life-sciences/abalone-bio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Abalone Bio (@AbaloneBio) / X Activating therapeutic biology. Let's talk about discovering and generating modulating #antibodies for challenging GPCR targets info@abalonebio.com.",
+    "url": "https://x.com/AbaloneBio",
+    "pass": 3
+   },
+   {
+    "quote": "Trilobio (@trilobio) / Posts / X The future of biology is *bright* and to unlock this future, lab automation will change dramatically over the coming years. That's the Trilobio mission. @joinsequel featured Trilobio in their first sequel originals documentary. It covers our founding story, the implications for the field of biology, and how our customer Abalone Bio uses us today in their drug disco",
+    "url": "https://x.com/trilobio",
+    "pass": 3
+   },
+   {
+    "quote": "José Carlos Ponce (@CarlosPonce_Mx) / X José Carlos Ponce 112 posts José Carlos Ponce @CarlosPonce_Mx Scientist 🧪🧫🧬 currently working at AbaloneBio/Biotech San Francisco, CA Joined October 2011 141",
+    "url": "https://x.com/CarlosPonce_Mx",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Abalone Bio - LinkedIn Abalone Bio - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/abalone-bio-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Richard Yu - Co-founder, CEO, and Head Barista, Abalone Bio Richard Yu - Co-founder, CEO, and Head Barista, Abalone Bio LinkedIn https://www.linkedin.com > richard-c...",
+    "url": "https://www.linkedin.com/in/richard-c-yu",
+    "pass": 3
+   },
+   {
+    "quote": "Abalone Bio and Mount Sinai Publish Preclinical Data on ... Abalone Bio and Mount Sinai Publish Preclinical Data on ... LinkedIn https://www.linkedin.com > pulse > a...",
+    "url": "https://www.linkedin.com/pulse/abalone-bio-mount-sinai-publish-preclinical-data-worlds-qqzpc",
+    "pass": 3
+   },
+   {
+    "quote": "Why Abalone Bio's FAST Platform is at the Cutting-Edge of ML ... Why Abalone Bio's FAST Platform is at the Cutting-Edge of ML ... LinkedIn https://www.linkedin.com > pulse",
+    "url": "https://www.linkedin.com/pulse/why-abalone-bios-fast-platform-cutting-edge-ml-gpcr-antibody-k9w7c",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.abalonebio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abalonebio.com/partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abalonebio.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abalonebio.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abalonebio.com/pipeline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abalonebio.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/673e4ec5b5b3505435f8999c/6adaa381bfd890e2df0f340a_partnerships-hero-sketch.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.10xgenomics.com/jp/library/ec2288",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ahnlab.com/jp/site/about/pressRoomView.do?pressSeq=11855",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nippon-shinyaku.co.jp/research/license/partner.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/abalone-bio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twistbioscience.com/ja/productchild/channel-partners-and-distributors-page",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mtec-sc.org/life-sciences/abalone-bio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/abalone-bio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agcbio.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtec-sc.org/life-sciences/abalone-bio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firstwordpharma.com/story/5988551",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://firstwordpharma.com/story/5988551",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/abalone-bio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtec-sc.org/life-sciences/abalone-bio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/abalone-bio-inc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/266320-45",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/abalone-bio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AbaloneBio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/trilobio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CarlosPonce_Mx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/abalone-bio-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/richard-c-yu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/abalone-bio-mount-sinai-publish-preclinical-data-worlds-qqzpc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/why-abalone-bios-fast-platform-cutting-edge-ml-gpcr-antibody-k9w7c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/abalone-bio-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Abalonebio 日本 導入",
+   "results": [
+    "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "https://www.10xgenomics.com/jp/library/ec2288",
+    "https://www.ahnlab.com/jp/site/about/pressRoomView.do?pressSeq=11855",
+    "https://www.nippon-shinyaku.co.jp/research/license/partner.php",
+    "https://www.youtube.com/watch?v=uSFhjDw5UA8",
+    "https://nihonservier.co.jp/our-news/",
+    "https://www.kegg.jp/kegg-bin/show_organism?tax=1923193",
+    "https://www.fujirebio.co.jp/information/",
+    "https://www.biogen.co.jp/news.html",
+    "https://www.abalonebio.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Abalonebio 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.abalonebio.com/",
+    "https://www.abalonebio.com/partnerships",
+    "https://www.ycombinator.com/companies/abalone-bio",
+    "https://www.twistbioscience.com/ja/productchild/channel-partners-and-distributors-page",
+    "https://www.cardiovascular.abbott/jp/ja/customer-service.html",
+    "https://media.addgene.org/cms/filer_public/9a/02/9a024be4-ee13-4943-ad23-6838a04e0de8/list_of_subdistributors_spi.pdf",
+    "https://www.bioproscientific.io/ja/distributors",
+    "https://horizondiscovery.com/ja/ordering-and-customer-information/reference-standards-dealers",
+    "https://www.abnova.com/ja-jp/reserved/distributors/index/jp",
+    "https://arco-int.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Abalonebio Japan",
+   "results": [
+    "https://www.abalonebio.com/",
+    "https://mtec-sc.org/life-sciences/abalone-bio",
+    "https://www.abalonebio.com/media",
+    "https://www.ycombinator.com/companies/abalone-bio",
+    "https://www.linkedin.com/company/abalone-bio-inc",
+    "https://ir.biocryst.com/news-releases/news-release-details/biocryst-announces-approval-orladeyotm-berotralstat-japan",
+    "https://firstwordpharma.com/story/5988551",
+    "https://pitchbook.com/profiles/company/266320-45",
+    "https://www.abalonebio.com/pipeline",
+    "https://en.wikipedia.org/wiki/Abalone"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Abalonebio manufacturing customer case study",
+   "results": [
+    "https://www.agcbio.com/case-studies",
+    "https://www.abalonebio.com/",
+    "https://mtec-sc.org/life-sciences/abalone-bio",
+    "https://firstwordpharma.com/story/5988551",
+    "https://chemometec.com/case-studies/",
+    "https://www.wolterskluwer.com/en/solutions/enablon/case-studies",
+    "https://www.cloudtheapp.com/resources/case-studies",
+    "https://pubmed.ncbi.nlm.nih.gov/37396623/",
+    "https://www.linkedin.com/pulse/why-abalone-bios-fast-platform-cutting-edge-ml-gpcr-antibody-k9w7c",
+    "https://www.casestudies.com/company/coiled/case-study/abalone-bio-finds-30-antibody-candidates-with-coiled"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Abalonebio white label OR reseller OR partner program",
+   "results": [
+    "https://www.abalonebio.com/",
+    "https://firstwordpharma.com/story/5988551",
+    "https://www.ycombinator.com/companies/abalone-bio",
+    "https://mtec-sc.org/life-sciences/abalone-bio",
+    "https://www.linkedin.com/company/abalone-bio-inc",
+    "https://www.califesciences.org/insights/interview-richard-yu-phd-founder-abalone-bio/",
+    "https://webinone.com/reseller-program",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://www.thepharmaletter.com/abalone-bio",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Abalonebio founded funding employees revenue",
+   "results": [
+    "https://www.abalonebio.com/",
+    "https://www.crunchbase.com/organization/abalone-bio-inc",
+    "https://pitchbook.com/profiles/company/266320-45",
+    "https://www.ycombinator.com/companies/abalone-bio",
+    "https://tracxn.com/d/companies/abalone-bio/__hBHogtI_6guPUh605YtYjb0ktNfA5oxPScZ_HK-RPFg",
+    "https://www.linkedin.com/company/abalone-bio-inc",
+    "https://www.thepharmaletter.com/abalone-bio",
+    "https://mtec-sc.org/life-sciences/abalone-bio",
+    "https://www.abalonebio.com/news/interview-with-richard-yu-phd-co-founder-ceo-abalone-bio",
+    "https://compworth.com/company/abalone-bio"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Abalonebio",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/ksagi/n/nbf331cabdfae?hl=en",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/merumeru1975/n/n1627f5a0fe45",
+    "https://note.com/closedalpha/n/n88be599390ae"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Abalonebio",
+   "results": [
+    "https://x.com/Claudiomics",
+    "https://x.com/AbaloneBio",
+    "https://x.com/trilobio",
+    "https://x.com/CarlosPonce_Mx",
+    "https://x.com/aravinda",
+    "https://x.com/CarelBrendel/status/2116194262874312870",
+    "https://x.com/Oni_Dino",
+    "https://x.com/JuisteAntwoord/status/2125568724023320962"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Abalonebio",
+   "results": [
+    "https://www.linkedin.com/company/abalone-bio-inc",
+    "https://www.linkedin.com/in/richard-c-yu",
+    "https://www.linkedin.com/pulse/abalone-bio-mount-sinai-publish-preclinical-data-worlds-qqzpc",
+    "https://www.linkedin.com/pulse/why-abalone-bios-fast-platform-cutting-edge-ml-gpcr-antibody-k9w7c",
+    "https://www.linkedin.com/posts/abalone-bio-inc_abalone-bio-has-entered-a-co-discovery-collaboration-activity-7389707225944002561-VOLs",
+    "https://www.linkedin.com/in/monica-schwartz-67761b44",
+    "https://www.linkedin.com/in/fen-zhang-33bb1015",
+    "https://www.linkedin.com/in/jingjing-liu-62a22446",
+    "https://www.linkedin.com/in/sameersoi",
+    "https://www.linkedin.com/posts/abalone-bio-inc_as-we-approach-2025-abalone-bio-is-moving-activity-7266916059423600640-uS8y"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com Abalonebio",
+   "results": [
+    "https://www.facebook.com/ucberkeleyifc/",
+    "https://www.facebook.com/BioSculpture/posts/the-way-the-light-hits-evo-abalone-cantinhodogel-biosculpture-evo-evoabalone-pea/925736702924768/",
+    "https://www.facebook.com/biosculptureaus/photos/get-ready-to-shimmer-and-shine-with-abalone-dive-into-luxury-with-biosculptures-/843086401197376/",
+    "https://www.facebook.com/BioSculptureGelCanada/photos/abalone-appreciation-post-rebeccaelisenails-biosculpture-biosculpturegel-bioscul/941547461321346/",
+    "https://www.facebook.com/pages/Abalone+Bio/605808653113113/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/heartofabalone/",
+    "https://www.facebook.com/montereyabalonecompany/",
+    "https://www.facebook.com/culturedabalone/",
+    "https://www.facebook.com/levinemediagroup/photos/richard-yu-co-founder-and-ceo-of-abalone-bio-discusses-activating-antibodies-how/955284453255973/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Abalonebio note 社長",
+   "results": [
+    "https://www.abalonebio.com/media",
+    "https://www.abalonebio.com/news/interview-with-richard-yu-phd-co-founder-ceo-abalone-bio",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861207/",
+    "https://gpcrs-drugdiscovery.com/speakers/",
+    "https://www.clearnotehealth.com/our-team/",
+    "https://note.com/pugdami/n/n938b7934960c",
+    "https://jp.invivoscribe.com/company/leadership-team/",
+    "https://www.mdpi.com/1660-3397/17/4/244",
+    "https://www.youtube.com/watch?v=E5XCW0cIvW0",
+    "https://yespress.io/richard-yu"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Abalonebio X 投稿",
+   "results": [
+    "https://www.abalonebio.com/media",
+    "https://www.abalonebio.com/partnerships",
+    "https://www.linkedin.com/company/abalone-bio-inc",
+    "https://x.com/AquariumPacific/status/2077197017965539652",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11807725/",
+    "https://pitchbook.com/profiles/company/266320-45",
+    "https://www.biorxiv.org/content/10.64898/2026.01.03.697505v1.full-text",
+    "https://www.abalonebio.com/pipeline",
+    "https://en.wikipedia.org/wiki/Abalone",
+    "https://x.com/AbaloneBio"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

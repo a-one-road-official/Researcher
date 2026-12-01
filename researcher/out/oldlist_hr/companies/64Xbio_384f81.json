@@ -1,0 +1,948 @@
+{
+ "name": "64Xbio",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:32:28.802076+00:00",
+ "official_url": "http://www.64xbio.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A comprehensive platform and product suite for",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "platform is designed to unlock the scale these therapies need to survive. We combine massively parallelized screens with computational insights to engineer high yield cell lines and production technologies — accelerating the manufacturing of advanced therapies from the inside out.",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High yield AAV production system built for performance across multiple serotypes, payloads, and manufacturing scales.",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". High yield lentiviral vector production system built to support ex vivo and in vivo CAR-T programs.",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High yield biologics production system for antibodies and next generation protein therapeutics.",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "64x Bio Launches LV Apex Suite, Expanding Its CellMap-Driven VectorSelect Platform Into Lentiviral Vector Production",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VectorSelect enables bespoke cell line development — tailoring genetic and process alterations for peak production of your proprietary therapeutic. We can start from your existing cell line or develop one from ours.",
+    "url": "https://64xbio.com/licensing-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "VectorSelect can optimize cell lines for other biologics, tailoring both genetic and process parameters to the unique biology and production demands of your asset.",
+    "url": "https://64xbio.com/licensing-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "64x is an interdisciplinary team of scientists, engineers, and entrepreneurs on a mission to help next generation medicines reach the world. We’re combining our expertise in genetic engineering, cell line development, and computational biology, to create the foundation for scalable medicines.",
+    "url": "https://64xbio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "をもとに、Proglenth編集部が独自に見出し・要約・解説を加えて整理したものです",
+    "url": "https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus",
+    "pass": 3
+   },
+   {
+    "quote": "Proglenth（proglenth.com）",
+    "url": "https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus",
+    "url": "https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus",
+    "pass": 3
+   },
+   {
+    "quote": ", a biotechnology company focused on scalable solutions for advanced therapy production, has officially launched",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": ", a high-performance product line aimed at solving one of gene therapy’s most pressing issues: manufacturing constraints. The launch follows the formation of strategic collaborations with five leading global biopharma and CDMO partners, underscoring industry demand for improved viral vector production.",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": ". These results have been independently validated across various serotypes and therapeutic payloads, consistently achieving high yield and quality.",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": ", an advanced system that maps the cellular pathways driving productivity. VectorSelect combines genetic and metabolic profiling to guide both cell line engineering and media formulation. As the platform’s dataset continues to grow, 64x Bio is applying computational tools to refine and accelerate new product development.",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "“Our goal is to enable gene therapies and next generation medicines to succeed by fixing the cost and scale problems that hold them back,” said",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "The launch of AAV Apex Suite comes at a critical time for gene therapy manufacturing. Five prominent biopharma and CDMO partners have already committed to collaborations, highlighting the urgency to resolve production limitations. While AAV Apex Suite currently supports",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "through its VectorSelect platform. These custom projects extend beyond AAV, as 64x Bio continues to explore applications in broader",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "Anocca Moves Lead Pancreatic Cancer T-Cell Therapy to a Higher Dose and Lines Up Two More Candidates for VIDAR-1",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "Neion Bio Hires BioMarin Veteran John Maga to Take Its Egg-Based Platform Beyond Biosimilars",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "High performance product line built on 64x Bio’s VectorSelect platform, delivering titers exceeding E15 vg/L.",
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": ", a biotech company developing scalable solutions for the production of advanced therapies, today announced the launch of AAV Apex Suite, a high yield product line designed to meet one of the most urgent bottlenecks in gene therapy — manufacturing.",
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "At BIO, Companies Launch New Products for AAV Manufacturing, AI Drug Discovery",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "19 in Boston, MA, two companies, 64x Bio and Fauna Bio, introduced new products aimed at improving therapy delivery and identifying novel drug targets for a range of human diseases, respectively.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "in an interview at the BIO meeting. “There were just gigantic bottlenecks in manufacturing and scalability,” she said.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "The underlying technology for the AAV Apex Suite is the company’s VectorSelect platform, which houses a large data map of cellular programs that are responsible for boosting yield. Specifically, it contains insights into the genetic and metabolic mechanisms that inform cell line engineering and nutrient formulations for media components that maximize cell line productivity.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "To date, 64x Bio has signed strategic collaborations with five global biopharma and contract development and manufacturing organizations who are interested in the AAV Apex suite. The list includes Charles River Laboratories, which tapped the company as a partner for their incubator program, meaning it can offer 64x Bio cell lines to other participants in the program.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio is also able to partner on custom projects. The company has shared publicly on its website that its technology does well at creating “cell lines that work for a number of different serotypes and therapeutic payloads,” Rovner said. However, “for partners with unique needs or niche applications, we can apply our platform to develop tailored cell lines.”",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "Before earning her doctorate in cancer biology from Stanford University, Ashley Zehnder, PhD, worked as a veterinarian for exotic animals. “I got all my clinical training in nontraditional species,” she told",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "in an interview. Over time, she became interested in how “different diseases present across different species” as well as in the",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "Incorporating AI agents allows Zehnder and her team to work on a much broader set of discovery projects and take on more partnerships. “Typically, we’re working with big pharma to address an area of unmet need where we have really unique data resources,” she explained. The company is currently working on projects in cardiovascular disease and obesity with pharma partners, including Eli Lilly.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "“We work with pharma to figure out what are the right species [and] what tissue time points we are going to look at. Then we do the discovery using our own platform and we present target concepts to pharma.” The company also has in-house wet lab capabilities that let them perform validation experiments.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "pretty open in terms of [delivery] modality,”",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "AI drug discovery: News, analysis and interviews",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "Biopharma people moves: CEO changes, executive hires, board positions",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "CRISPR and gene editing: The push for in vivo therapies",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "Drug pricing and the IRA: Tracking the government's negotiation power",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "FDA policy and drug approvals: What’s changing for biopharma",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "BECOME A PREMIUM SUBSCRIBER",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "Can­del plunges as FDA flags 'in­com­plete' da­ta for prostate can­cer drug",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "In Lung Can­cer, “KRAS-Pos­i­tive” Is No Longer Pre­cise Enough",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "Alexis Rovner had been looking into new ways of sequencing genes as part of her postdoctoral research under prolific biotech founder Dr. George Church. But she stumbled upon a problem while doing market research: people developing new types of medicines called cell and gene therapies generally need to use special viruses to deliver them deep into the body, called viral vectors. Yet it is",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "This discovery led to Alexis Rovner becoming CEO of a new biotech: 64x Bio. The company is using computational tools and synthetic biology to make it easier to produce these viral vectors.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "prevent heart attacks",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "\"The market is growing, and all of these companies are facing the same problem,\" Rovner told Insider.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio provided Insider with the presentation it used to raise $55 million in Series A funding. The presentation was edited by the company to remove sensitive and proprietary information.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Here is the 10-slide presentation 64x Bio used to raise $55 million in Series A funding from Lifeforce Capital and other investors.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio's primary focus is gene therapy vectors, but it could expand into other markets.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "One wrench in most companies' plans is that they use human cell samples to grow these viral vectors. But human cells are designed to resist viruses, making the production of vectors difficult.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing is a large issue in biotech, because medicines are getting more and more complicated. Treatments that use viral vectors are some of the most complicated ones, because you generally need to tweak the cells so they will produce viruses.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Cells require one, if not several genetic changes in order to produce the right viral vectors. Right now, finding the cell with the best changes involves a lot of trial-and-error.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio is developing an algorithm called cell map that will help predict which combination of cell changes will lead to the best viral vector.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to joining Insider, Allison covered life sciences at the Boston Business Journal.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "The man who brought a new approach to healthcare deals to KKR is striking out on his own with a record-breaking first fund",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Scientists are coming around to a surprising new understanding of Alzheimer's disease, and it could supercharge drug development for the $1.1 trillion problem",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Leaked emails reveal a top MIT professor and biotech founder has been placed on leave following a sexual harassment investigation",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Sage's first depression drug flopped. The biotech's CEO shares how he's trying to avoid a repeat with its next treatment.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The future of medicine is taking shape, but scaling it remains a challenge. Some of the biggest breakthroughs in next generation therapies are being held back by manufacturing constraints. The science is moving fast, but the infrastructure is still catching up.",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "platform is designed to unlock the scale these therapies need to survive. We combine massively parallelized screens with computational insights to engineer high yield cell lines and production technologies — accelerating the manufacturing of advanced therapies from the inside out.",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High yield AAV production system built for performance across multiple serotypes, payloads, and manufacturing scales.",
+    "url": "https://64xbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "64x is rebuilding the foundation of manufacturing for next generation medicines. By enabling scale where it didn’t exist before, we’re on a mission to make transformative therapies accessible to the patients they were designed for.",
+    "url": "https://64xbio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "64x Bio Unveils AAV Apex Suite to Address Gene Therapy Manufacturing Bottlenecks",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio launches AAV Apex Suite, a high-yield manufacturing platform powered by VectorSelect, to tackle the cost and scalability challenges limiting gene therapy’s potential.",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": ", a high-performance product line aimed at solving one of gene therapy’s most pressing issues: manufacturing constraints. The launch follows the formation of strategic collaborations with five leading global biopharma and CDMO partners, underscoring industry demand for improved viral vector production.",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "Gene therapies hold transformative potential, but their reach has been limited by high manufacturing costs and low scalability. AAV Apex Suite tackles this challenge head-on, offering",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "\"The grand challenges for gene therapies have shifted from target organ specificity and how to fit large genes into small capsids to the challenge of low-cost, high-quality manufacturing of AAV therapies. So it is with great pleasure that we see this milestone from 64x,\" said",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "The launch of AAV Apex Suite comes at a critical time for gene therapy manufacturing. Five prominent biopharma and CDMO partners have already committed to collaborations, highlighting the urgency to resolve production limitations. While AAV Apex Suite currently supports",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "Biomanufacturing & Scale-Up",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio Launches AAV Apex Suite to Power the Next Generation of Gene Therapy Manufacturing",
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": ", a biotech company developing scalable solutions for the production of advanced therapies, today announced the launch of AAV Apex Suite, a high yield product line designed to meet one of the most urgent bottlenecks in gene therapy — manufacturing.",
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "\"The grand challenges for gene therapies have shifted from target organ specificity and how to fit large genes into small capsids to the challenge of low-cost, high-quality manufacturing of AAV therapies. So it is with great pleasure that we see this milestone from 64x,\" said George Church, PhD, Co-founder of 64x Bio.",
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "At BIO, Companies Launch New Products for AAV Manufacturing, AI Drug Discovery",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "Targeting AAV manufacturing’s pain points",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "The seeds for what would become 64x Bio’s technology were first planted during CEO and co-founder Alexis Rovner’s postdoctoral research in the Harvard University laboratory of George Church, PhD. Church is listed as a co-founder of 64x Bio as well as a member of its scientific advisory board. The company was founded in 2017 and has raised over $59 million in seed funding.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "At the time, conversations with drug developers made clear just how much of a challenge manufacturing advanced therapies really was, Rovner, PhD, told",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "in an interview at the BIO meeting. “There were just gigantic bottlenecks in manufacturing and scalability,” she said.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "To date, 64x Bio has signed strategic collaborations with five global biopharma and contract development and manufacturing organizations who are interested in the AAV Apex suite. The list includes Charles River Laboratories, which tapped the company as a partner for their incubator program, meaning it can offer 64x Bio cell lines to other participants in the program.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "Cell and gene therapy manufacturing: Scaling the next frontier",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "or Alzheimer's disease. But a manufacturing bottleneck could severely limit the science's potential. That's where 64x Bio comes in.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio's research involves special viral vectors that deliver gene therapies to a specific part of the body. Right now, technicians have to brew large vats of cells to get a small amount of useable viruses.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing is a large issue in biotech, because medicines are getting more and more complicated. Treatments that use viral vectors are some of the most complicated ones, because you generally need to tweak the cells so they will produce viruses.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "64x Bio、レンチウイルス製造向け「LV Apex Suite」を発表 ... — 64x Bio、レンチウイルス製造向け「LV Apex Suite」を発表 ... proglenth.com https://www.proglenth.com > 製品ニュース",
+    "url": "https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus",
+    "pass": 3
+   },
+   {
+    "quote": "64x | Enabling next generation medicines — 64x | Enabling next generation medicines 64x Bio https://64xbio.com",
+    "url": "https://64xbio.com/",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio - LinkedIn — 64x Bio - LinkedIn LinkedIn https://www.linkedin.com > 64xbio",
+    "url": "https://www.linkedin.com/company/64xbio",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio Unveils AAV Apex Suite to Address Gene Therapy ... — 64x Bio Unveils AAV Apex Suite to Address Gene Therapy ... SynBioBeta https://www.synbiobeta.com > read",
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "pass": 3
+   },
+   {
+    "quote": "Licensing & Partnerships - 64x Bio — Licensing & Partnerships - 64x Bio 64x Bio https://64xbio.com > licensing-partne...",
+    "url": "https://64xbio.com/licensing-partnerships",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio Launches AAV Apex Suite to Power the Next ... — 64x Bio Launches AAV Apex Suite to Power the Next ... 64x Bio https://64xbio.com > articles > 64x-bi...",
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio — 64x Bio 64x Bio https://64xbio.com",
+    "url": "https://64xbio.com/",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio - Overview, News & Similar companies | ZoomInfo.com — 64x Bio - Overview, News & Similar companies | ZoomInfo.com ZoomInfo https://www.zoominfo.com > ...",
+    "url": "https://www.zoominfo.com/c/64x-bio/538294786",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio - Crunchbase Company Profile & Funding — 64x Bio - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > 64-x-...",
+    "url": "https://www.crunchbase.com/organization/64-x-mountain-view-california",
+    "pass": 3
+   },
+   {
+    "quote": "Pitch Deck: 64x Bio Raises $55 Million for Cell, Gene Therapy ... — Pitch Deck: 64x Bio Raises $55 Million for Cell, Gene Therapy ... Business Insider https://www.businessinsider.com > ...",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@64xbio.com",
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Leaked emails reveal a top MIT professor and biotech founder has been placed on leave following a sexual harassment investigation",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The seeds for what would become 64x Bio’s technology were first planted during CEO and co-founder Alexis Rovner’s postdoctoral research in the Harvard University laboratory of George Church, PhD. Church is listed as a co-founder of 64x Bio as well as a member of its scientific advisory board. The company was founded in 2017 and has raised over $59 million in seed funding.",
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "pass": 3
+   },
+   {
+    "quote": "Biotech IPOs: Tracking the market for new public offerings",
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "pass": 3
+   },
+   {
+    "quote": "Market research isn't the most exciting part of a young scientist's work — but for one researcher, it turned into a business opportunity.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "Alexis Rovner had been looking into new ways of sequencing genes as part of her postdoctoral research under prolific biotech founder Dr. George Church. But she stumbled upon a problem while doing market research: people developing new types of medicines called cell and gene therapies generally need to use special viruses to deliver them deep into the body, called viral vectors. Yet it is",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   },
+   {
+    "quote": "64x Bio's research involves special viral vectors that deliver gene therapies to a specific part of the body. Right now, technicians have to brew large vats of cells to get a small amount of useable viruses.",
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "64x Bio - LinkedIn 64x Bio - LinkedIn LinkedIn https://www.linkedin.com > 64xbio",
+    "url": "https://www.linkedin.com/company/64xbio",
+    "pass": 3
+   },
+   {
+    "quote": "Lexi Rovner's 64xBio Breakthroughs in AI Biology - LinkedIn Lexi Rovner's 64xBio Breakthroughs in AI Biology - LinkedIn LinkedIn https://www.linkedin.com > posts > k...",
+    "url": "https://www.linkedin.com/posts/kareda_if-you-are-at-bio-catch-lexi-rovner-later-activity-7475244355461591041-tPoM",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing AAV Apex Suite by 64x Bio - LinkedIn Introducing AAV Apex Suite by 64x Bio - LinkedIn LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/lexirovner_64x-enabling-next-generation-medicines-activity-7340375372150001664-VKdz",
+    "pass": 3
+   },
+   {
+    "quote": "Lexi Rovner - Co-founder & CEO at 64x Bio - LinkedIn Lexi Rovner - Co-founder & CEO at 64x Bio - LinkedIn LinkedIn https://www.linkedin.com > lexirovner",
+    "url": "https://www.linkedin.com/in/lexirovner",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://64xbio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://64xbio.com/licensing-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://64xbio.com/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/bioethanol_02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jnj.com/innovativemedicine/japan/press-release/20260824",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://growth-dx.com/column/agency_system_column/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecnomikata.com/blog/51120/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://64xbio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/64xbio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://globalxetfs.co.jp/en/funds/2639/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agcbio.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963uj5aMlgOo8d6r_D1J4LY_7d58lNx-0-ygHC6fp5A4JW6saF7a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.insights.bio/cell-and-gene-therapy-insights/journal/article/2265/cGMP-manufacturing-made-easy-a-case-study-by-ElevateBio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://64xbio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/64x-bio/538294786",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/64-x-mountain-view-california",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/64xbio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/kareda_if-you-are-at-bio-catch-lexi-rovner-later-activity-7475244355461591041-tPoM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/lexirovner_64x-enabling-next-generation-medicines-activity-7340375372150001664-VKdz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/lexirovner",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "64Xbio 日本 導入",
+   "results": [
+    "https://www.enecho.meti.go.jp/about/special/johoteikyo/bioethanol_02.html",
+    "https://www.proglenth.com/news/64xbio-lv-apex-suite-lentivirus",
+    "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "https://www.jnj.com/innovativemedicine/japan/press-release/20260824",
+    "https://www.mt.com/shop/jp/ja/product/30254728/uv5bio.html",
+    "https://www.nikkei.com/article/DGXNASFL260FU_W2A021C1000000/",
+    "https://www.yomiuri.co.jp/economy/20251201-GYT1T00256/",
+    "https://www.youtube.com/watch?v=jg95-hXtx5k",
+    "https://note.com/gay_bobcat4966/n/n55c9065e36ae",
+    "https://64xbio.com/productoverview"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "64Xbio 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://growth-dx.com/column/agency_system_column/",
+    "https://www.bgent.net/",
+    "https://b-seeds.com/",
+    "https://ecnomikata.com/blog/51120/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=3776378368_1793318400113",
+    "https://bizresearch.net/",
+    "https://www.qubo.jp/agency",
+    "https://soitax.com/partnership/",
+    "https://digital-business.exa-corp.co.jp/solutions/portal.html",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "64Xbio Japan",
+   "results": [
+    "https://64xbio.com/",
+    "https://www.linkedin.com/company/64xbio",
+    "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "https://globalxetfs.co.jp/en/funds/2639/index.html",
+    "https://64xbio.com/licensing-partnerships",
+    "https://biobankjp.org/en/",
+    "https://www.ycombinator.com/companies/64x-bio",
+    "https://www.youtube.com/watch?v=Bg64VKNP8ck",
+    "https://www.alix.vc/64x",
+    "https://www.instagram.com/64xbio/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "64Xbio manufacturing customer case study",
+   "results": [
+    "https://www.agcbio.com/case-studies",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963uj5aMlgOo8d6r_D1J4LY_7d58lNx-0-ygHC6fp5A4JW6saF7a",
+    "https://64xbio.com/articles/64x-bio-launches-aav-apex-suite-to-power-the-next-generation-of-gene-therapy-manufacturing",
+    "https://www.insights.bio/cell-and-gene-therapy-insights/journal/article/2265/cGMP-manufacturing-made-easy-a-case-study-by-ElevateBio",
+    "https://www.kymanox.com/resources/case-studies-life-science-consultants/",
+    "https://www.slingshotbio.com/resources/case-studies",
+    "https://www.thermofisher.com/us/en/home/industrial/manufacturing-processing/improving-pharmaceutical-biotech-manufacturing-processes-production-methods/pharmaceutical-biotech-manufacturing-case-studies.html",
+    "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "https://64xbio.com/productoverview"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "64Xbio white label OR reseller OR partner program",
+   "results": [
+    "https://64xbio.com/",
+    "https://www.genengnews.com/topics/bioprocessing/at-bio-companies-launch-new-products-for-aav-manufacturing-ai-drug-discovery/",
+    "https://www.synbiobeta.com/read/64x-bio-unveils-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.agentz.ai/partners",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.ycombinator.com/companies/64x-bio",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "64Xbio founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/64x-bio/538294786",
+    "https://www.crunchbase.com/organization/64-x-mountain-view-california",
+    "https://endpoints.news/a-george-church-spinout-fighting-the-viral-vector-bottleneck-in-cell-and-gene-therapy-lands-55m/",
+    "https://www.businessinsider.com/pitch-deck-64x-bio-raises-55-million-for-cell-gene-therapy-tools-2022-1",
+    "https://globalgenes.org/raredaily/329249/",
+    "https://www.ycombinator.com/companies/64x-bio",
+    "https://www.privateequityinternational.com/64x-bio-nets-55m-series-a/",
+    "https://pitchbook.com/profiles/company/465576-22",
+    "https://www.linkedin.com/in/stevejurvetson",
+    "https://prospeo.io/c/64x-bio-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 64Xbio",
+   "results": [
+    "https://note.com/wariyasu_scr/n/n60665528249d?hl=en",
+    "https://note.com/diparururun",
+    "https://note.com/urumaicizhi",
+    "https://note.com/kentabright",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/fair_pride/n/n1e34431fa02c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 64Xbio",
+   "results": [
+    "https://x.com/jonahkallenbach",
+    "https://x.com/ekelsic",
+    "https://x.com/indbio",
+    "https://x.com/wgpatrick",
+    "https://x.com/sethbannon/status/1605654828994002944",
+    "https://x.com/GametoGen",
+    "https://x.com/menlotimes/status/2071920223280943183",
+    "https://x.com/64xbio/status/2071576996430426505",
+    "https://x.com/carimfraiche",
+    "https://x.com/emjo_at_work"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com 64Xbio",
+   "results": [
+    "https://www.linkedin.com/company/64xbio",
+    "https://www.linkedin.com/posts/kareda_if-you-are-at-bio-catch-lexi-rovner-later-activity-7475244355461591041-tPoM",
+    "https://www.linkedin.com/posts/lexirovner_64x-enabling-next-generation-medicines-activity-7340375372150001664-VKdz",
+    "https://www.linkedin.com/in/lexirovner",
+    "https://www.linkedin.com/in/kareda",
+    "https://www.linkedin.com/posts/lexirovner_lv-apex-suite-activity-7477348599245443072-FxbU",
+    "https://www.linkedin.com/posts/lexirovner_bio2026-activity-7474562751869386753-68Tm",
+    "https://www.linkedin.com/in/george-church-2b86301",
+    "https://www.linkedin.com/in/clint-cario",
+    "https://www.linkedin.com/in/stephen-martin-"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com 64Xbio",
+   "results": [
+    "https://www.facebook.com/STATIONF/posts/26m-series-b-for-whitelab-genomics-future-40heres-what-the-moneys-going-into-the/1607723991397645/",
+    "https://www.facebook.com/Hoodline/posts/emeryvilles-ansa-biotechnologies-closed-a-715-million-oversubscribed-series-c-pu/1766271028842141/",
+    "https://www.facebook.com/fb-answers/gene-therapy-manufacturing-companies/",
+    "https://www.facebook.com/jhume1976/posts/genomic-expression-gitte-pedersen-scientist-ceo-company-builder-and-investor-wit/943018231214180/",
+    "https://www.facebook.com/64xBio/posts/at-64x-bio-were-using-high-throughput-functional-genomics-driven-by-ngs-to-revol/1172178296538017/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/64xBio/posts/64x-bio-is-excited-to-be-heading-to-la-for-asgct-2023-next-week-if-youll-be-atte/1658332737922568/",
+    "https://www.facebook.com/64xBio/about/",
+    "https://www.facebook.com/SynBioBeta/photos/64x-bio-release-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks/1302798885181713/",
+    "https://www.facebook.com/SynBioBeta/posts/64x-bio-release-aav-apex-suite-to-address-gene-therapy-manufacturing-bottlenecks/1302798931848375/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "64Xbio note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://64xbio.com/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "64Xbio X 投稿",
+   "results": [
+    "https://x.com/Wario64/media",
+    "https://xbio.jmir.org/",
+    "https://www.youtube.com/watch?v=JbbA5oAVNa8",
+    "https://x.com/BIO_OFFICIAL/status/624470881167781889",
+    "https://github.com/topics/x86-64-v4?l=shell",
+    "https://downloads.immortalwrt.org/snapshots/targets/x86/64/",
+    "https://x.com/LatchBio",
+    "https://bio.site/35_25",
+    "https://x.com/64xbio",
+    "https://x.com/menlotimes/status/2071920223280943183"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

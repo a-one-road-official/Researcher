@@ -1,0 +1,1029 @@
+{
+ "name": "三上鉄工株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T08:39:52.369555+00:00",
+ "official_url": "https://miw.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "拠点": [
+   {
+    "label": "都内某清掃工場　様",
+    "value": "誘引ファン（遠心式送風機） 140kW ターボファン（送風機）軸受交換",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "label": "某清掃工場　様",
+    "value": "誘引ファン（遠心式送風機） 75kW ターボファン（送風機）羽根車及びシャフト再作成とその交換。羽根車をケーシング内に納めたままシャフト交換。",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "label": "某清掃工場　様",
+    "value": "炉室冷却ファン（遠心式送風機） 45kW ターボファン（送風機）及びモーター軸受交換",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "label": "都内某清掃工場　様",
+    "value": "溶融炉排ガスターボファン（遠心式送風機） 55kW ターボファン（送風機）軸受交換／バランス調整",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "label": "神奈川県内廃棄物処理工場　様",
+    "value": "SUS316L製誘引ファン、燃焼ファン 15kW ↑  及びインペラー、シャフト作成",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "label": "拠点",
+    "value": "■本社・工場 〒343-0806 埼玉県越谷市宮本町3-133 [周辺地図～Google Map] ◆電車の場合： ◇東武スカイツリーライン（地下鉄日比谷線・半蔵門線直通）：越谷または新越谷 ◇JR武蔵野線：南越谷 ◆自動車の場合： ◇国道4号線、谷中交差点より約2分（800m左側） ◆飛行機の場合： ◇高速バス：羽田空港⇔南越谷 約90分 ◇成田空港⇔南越谷 約120分",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "某燃料事業団　様",
+    "value": "給排気ファン（遠心式送風機） 45kW 定期点検整備／カップリング心だし／軸受交換／ベルト交換",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "■直接取引ベース実績： 上場、非上場合計500社以上。北海道から沖縄まで日本全国の多種多様の業種のお客様。 ■間接納入ベース実績： 国内有名大手各社様ほか多数。 ■間接輸出ベース実績： 中国をはじめとするアジア諸国、東南アジア諸国、アフリカ大陸諸国、欧州諸国、南北米大陸諸国など世界各国。",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "口径φ400程度～φ1700mm程度の中型から大型の受注生産向け製品",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品に異常を感じた場青、すぐに運転を停止し点検をしましょう",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（シロッコファン・クロスフローファン・ターボファン・軸流ファン）の送風機をラインナップしています",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "皆様のさまざまなニーズに特注品・標準品の充実のラインナップでお応えします！三上鉄工の送風機・熱交換器は、効率アップと優れたコストパフォーマンスをお約束します",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工では創業50余年にわたり蓄積されたノウハウをもって熟練者が設計および製造にあたり、その結果として送風機メーカー、熱交換器メーカーとして皆様に多大なるご信頼を頂き、製品を設計・製造してまいりました",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特に産業用途・装置向け製品で弊社のノウハウを獲得し蓄積されたノウハウで新しいものを製造し皆様にご提供することが私どもの使命であると考えております",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "送風機においては大型の特注品から小型の量産品まで工程や管理体制の合理化によってコストパフォーマンスに優れた製品をご提供させていただいております",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今後もさらに品質の高い製品を製造するとともに的確に営業活動をすることで、日本全国のお客様にさらに三上鉄工の良さ、品質の良さをお伝えしたいと考えております",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工は、省エネ・環境・耐久性能を念頭に置いた機種の選定から材料の選定から始め、綿密な強度設計を行い熟練工により製品化しています",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工の送風機は、大型の一般空調、製品開発用試験装置、クリーンルーム、焼成炉、乾燥炉、エアハンドリン…",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 | シロッコファン（送風機）・熱交換器のことなら三上鉄工株式会社",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "装置の用途や使用温度などに相応しい特注製品をご提案いたします",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "口径φ400程度～φ1700mm程度の中型から大型の受注生産向け製品",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "主な使用例：一般空調、特殊空調、各種の産業向け装置、家電製品など",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "信頼ある日本のメーカーの製品を標準採用しております",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "信頼ある日本や米国等先進国のメーカーの製品を標準採用しております",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "特に三相モーターでは信頼ある国内大手（東芝、三菱、日立、富士）メーカーの製品を標準とし選定・調達しお客様に安心とともに提供しています",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工の送風機では大手プーリーメーカーの信頼ある製品を選定しています",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工の送風機では信頼あるバンドー化学、三ツ星等の国内大手メーカーの製品を選定しています",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の最新機での修正を御社製品の新規製作・メインテナンス・調整にお役立て下さい",
+    "url": "https://miw.co.jp/product/balance/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品のメンテナンスが中心ですが他社製品の補修工事が可能な場合もあります",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "運転者および保守要員の方はこの機械を操作または保守整備する前に製品の取扱説明書をよく読んで正しくお取り扱い下さい",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "・自社製品対象の業務ですが、他社製のご相談も可能です",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "主な対象は自社製品ですが、他社製品も補修可能な場合があります",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1965年創業の送風機・熱交換器を主力製品とするメーカーです",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品使用分野は実に幅広く、お取引先数も全国47都道府県600社様を超えました",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "より良い製品・サービスで社会に貢献して参ります",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工の製品は、効率アップと優れたコストパフォーマンスをお約束致します",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "以上の緒元に対応する為に、弊社では材料、強度、機器類などの念入りな検討、装置内での機能設置場所に対する形式の決定等を行い、迅速かつ的確にユーザー各位のニーズを製品に反映させることを第一の目的としています",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "事務処理のOA化の推進により取引先数・製品の増加・多様化に対応",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工では一般空調、特殊空調、各種の産業向け装置、家電製品に幅広く対応",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "主な使用例：一般空調、特殊空調、各種の産業向け装置、家電製品など",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "在庫切れの製品も数量条件等によってはお見積り可能となることがあります",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "特注大型クロスフローファンのお問い合わせは、ご要望に合わせた製品をお見積りするため、",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "設備のご要望に、弊社の軸流ファンラインナップからご相談ください",
+    "url": "https://miw.co.jp/product/axial/",
+    "pass": 1
+   },
+   {
+    "quote": "主な使用例：一般空調、特殊空調、各種の産業向け装置、家電製品など",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   },
+   {
+    "quote": "粉じんの多いアスファルトプラントで好まれ活躍する定番的製品",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   },
+   {
+    "quote": "フィルターなどにより圧力損失が大きな用途への定番製品です",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   },
+   {
+    "quote": "エバーフィンチューブは某有名メーカー製転造銅製品",
+    "url": "https://miw.co.jp/product/heat/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工の送風機は、大型の一般空調、製品開発用試験装置、クリーンルーム、焼成炉、乾燥炉、エアハンドリングユニット、発電所、製鉄所、焼却炉、食品業界、様々",
+    "url": "https://miw.co.jp/column/post-1404/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工では、これまでのVベルトの取り扱いの他に、Vベルト特有の黒い粉が出ない、 連結式なので長さを変えられる、 高温にも強い（これまでのVベルトは周囲温度60℃ですが100℃まで）耐久性は４倍以上、省エネ V ベルトと同等の省エネ効果があるとされる製品もご案内可能です",
+    "url": "https://miw.co.jp/column/post-1404/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はこれからも、現場の「働く環境」と「生産性」を支える製品開発に努めてまいります",
+    "url": "https://miw.co.jp/news/post-1678/",
+    "pass": 1
+   },
+   {
+    "quote": "下記、製品情報をダウンロードしご確認いただけます",
+    "url": "https://miw.co.jp/download/",
+    "pass": 1
+   },
+   {
+    "quote": "18.自動給油装置「Perma」の製品カタログ",
+    "url": "https://miw.co.jp/download/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/29074/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "創業50余年の経験をもとに、形状・材質・表面処理などを適切化して多数ご採用いただいています",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質面では普通鋼、高張力鋼、鋳鉄、A5052などのアルミ、SUS304、SUS316などのステンレス等の鋼種使い分け、形状、表面処理、トップランナーモーター他の省エネ高効率部品の選定によりカスタマイズ可",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "送風機・熱交換器とも、材質・ベアリング機種・グリス指定などのカスタマイズご相談も可能",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工の送風機の羽根車はSSなどの鉄・SUS304や316などのステンレス・アルミニウムやPAGやPPGなどの樹脂で製作されています",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質の選定は用途・金額・数量により検討いたします",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "形状・材質・塗装などの特別仕様はもとより、",
+    "url": "https://miw.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "軸受レイアウト、高低の使用温度、材質指定などのカスタマイズもご相談ください",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "低温向け・高温向け、材質指定などのカスタマイズもご相談ください",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "低温や高温などの際はベアリング、グリス、その他周辺部品の材質・強度などご相談ください",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 SPCC、アルミニウム、SUS304, SUS316Lなど",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "・回転数の限界は材質や長さ、仕様温度によって設定いたします",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "防爆環境向け、高温用・低温用、材質指定、表面処理などのカスタマイズも",
+    "url": "https://miw.co.jp/product/axial/",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂（PPG, PAGなど）",
+    "url": "https://miw.co.jp/product/axial/",
+    "pass": 1
+   },
+   {
+    "quote": "中大型機では片吸込/両吸込、軸受レイアウト、高温用、低温用、材質指定などのカスタマイズも",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "羽根車径φ30mm～φ350mm大量生産向け小型機から受注生産向け大型機まで",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "口径φ400程度～φ1700mm程度の中型から大型の受注生産向け製品",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エロフィンチューブによるヒーターや良好な電熱特性を持つ銅製の転造エバーフィンチューブを用いた特注対応生産品",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・某プラントメーカー様⇒・海外向けの異電圧仕様・防爆環境・医薬食品関連設備向け特注仕様でご対応",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工では、小型量産から大型特注タイプまで実に様々なサイズおよび形式",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "皆様のさまざまなニーズに特注品・標準品の充実のラインナップでお応えします！三上鉄工の送風機・熱交換器は、効率アップと優れたコストパフォーマンスをお約束します",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "送風機においては大型の特注品から小型の量産品まで工程や管理体制の合理化によってコストパフォーマンスに優れた製品をご提供させていただいております",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熱交換器においても同様に長年のノウハウを生かし特注品を中心に設計製造を続けております",
+    "url": "https://miw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "装置の用途や使用温度などに相応しい特注製品をご提案いたします",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "羽根車径φ30mm～φ350mm大量生産向け小型機から受注生産向け大型機まで",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "口径φ400程度～φ1700mm程度の中型から大型の受注生産向け製品",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "エロフィンチューブによるヒーターや良好な電熱特性を持つ銅製の転造エバーフィンチューブを用いた特注対応生産品",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工の送風機・熱交換器主要用途と特注例",
+    "url": "https://miw.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304製のシャフトレス型高効率大型クロスフローファン特注品を出荷開始",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小形量産向けφ53～大型特注のφ1500mm程度までご相談下さい",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工のクロスフローファンは小型大量生産向けシリーズと1台でご相談可能な特注大型シリーズ",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "・特注大型シリーズは1台からご相談可能です",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "・各種の産業向け装置用の特注大型クロスフローファンシリーズφ102～は、1台から可能な受注生産品シリーズです",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "特注大型クロスフローファンのお問い合わせは、ご要望に合わせた製品をお見積りするため、",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工ではお客様のご要望に合わせさまざまな特注要素に対応しシリーズ化を進めています",
+    "url": "https://miw.co.jp/product/axial/",
+    "pass": 1
+   },
+   {
+    "quote": "モーター直結式フィルタ内蔵型の軸流ファン特注製作例",
+    "url": "https://miw.co.jp/product/axial/",
+    "pass": 1
+   },
+   {
+    "quote": "羽根車は外径φ1.5m程度の大型機まで1mm刻みで寸法合わせ特注可能です",
+    "url": "https://miw.co.jp/product/axial/",
+    "pass": 1
+   },
+   {
+    "quote": "三上鉄工ではお客様のご要望に合わせさまざまな特注要素に対応しています",
+    "url": "https://miw.co.jp/product/axial/",
+    "pass": 1
+   },
+   {
+    "quote": "渦巻きケーシングを装置内に作りこんでしまう際など羽根車単品でご調達頂けます",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304製羽根車単品（写真はφ230と280mm）",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304材羽根車単品（写真はφ180mmのモデル）",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   },
+   {
+    "quote": "出荷を待つφ180mm材羽根車単品在庫モデル",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   },
+   {
+    "quote": "高温、高回転、特注向けのランナー（＝羽根車）主要寸法一覧表",
+    "url": "https://miw.co.jp/download/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車・鉄道用トンネルや大型ビルの建築現場などの大空間の換気装置",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車などの輸送機器の車速再現（開発テスト向け）装置",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連業界向け（リフロー、環境試験、焼付け、バーンイン）",
+    "url": "https://miw.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "比較的大きなものでは自動車の話などしているとオーバーホールという言葉がよく聞かれます",
+    "url": "https://miw.co.jp/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連業界向けステンレス製シロッコファン受注増加",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "一般空調、恒温槽、恒温室、冷凍倉庫空調、半導体製造工程、環境試験装置、電子部品製造工程、 クリーンルーム、塗装ブース排気、自動車関連の機器の性能試験、各種プラントの排気など",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "羽根の幅や高さは金型によってきまっています",
+    "url": "https://miw.co.jp/product/sirocco/",
+    "pass": 1
+   },
+   {
+    "quote": "一般空調、特殊空調、医薬食品関連、半導体など弱電向け部品製造装置などに幅広く対応",
+    "url": "https://miw.co.jp/product/turbofan/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "EメールやFaxなど（できるだけ書面）で機械の情報・状態をなるべく詳しくお知らせください",
+    "url": "https://miw.co.jp/product/balance/",
+    "pass": 1
+   },
+   {
+    "quote": "特注大型クロスフローファンのお問い合わせは、ご要望に合わせた製品をお見積りするため、",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "見積仕様書に必要事項をご記入の上、Eメール(またはFAX)でお送りください",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   },
+   {
+    "quote": "事前の詳細な現地調査やファン1機種について個別専用設計となり、別途設計費用がかかるため導入までのお問い合わせは別途御見積にてご対応となります",
+    "url": "https://miw.co.jp/case/post-1688/",
+    "pass": 1
+   },
+   {
+    "quote": "別途設計費用がかかるため導入までのお問い合わせは別途御見積にてご対応となります",
+    "url": "https://miw.co.jp/news/post-1685/",
+    "pass": 1
+   },
+   {
+    "quote": "本件に関するお問い合わせはinfo@miw.co.jpまでお気軽にご連絡ください",
+    "url": "https://miw.co.jp/news/post-1678/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 三上鉄工 株式会社 埼玉県 越谷市",
+    "url": "https://ja.nc-net.or.jp/company/29074/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/29074/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/29074/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/29074/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Mikami Iron Works Co., Ltd.",
+    "url": "https://miw.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "それぞれ・φ102x693L・φ127x 693L・φ152x693Lを実測(AMCA210-85)したものをファンの法則によって換算したものです",
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "シロッコファン（送風機）・熱交換器のことなら三上鉄工株式会社 — 品質にこだわり 続けるわけ 三上鉄工では創業50余年にわたり蓄積されたノウハウをもって熟練者が設計および製造にあたり、その結果として送風機メーカー、熱交換器メーカーとして皆様に多大なるご信頼を頂き、製品を設計・製造してまいりました。",
+    "url": "https://miw.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "三上鉄工 - Wikipedia — 三上鉄工株式会社 （みかみてっこう）は 埼玉県 越谷市 に本社を置く 送風機 ・ 熱交換器 および関連製品の設計・製造・販売を業とする日本の 企業。送風機においてはシロッコファン、ターボファン、クロスフローファン、軸流ファンを網羅する。 製品（送風機 ・ 熱交換器）の直接の顧客は ...",
+    "url": "https://ja.wikipedia.org/wiki/三上鉄工",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | シロッコファン（送風機）・熱交換器のことなら三上鉄工株... — 会社概要 当社は1965年創業の送風機・熱交換器を主力製品とするメーカーです。 製品使用分野は実に幅広く、お取引先数も全国47都道府県600社様を超えました。 今後も皆様と共に歩み成長させて頂きながら、積み重ねてきたノウハウにさらなる磨きをかけ",
+    "url": "https://miw.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "三上鉄工株式会社の会社概要・製品情報 | Metoree三上鉄工株式会社の会社情報・業種・口コミ | 会社インサイト三上鉄工株式会社 - 会社概要会社概要｜三上鉄工株式会社シロッコファン（送風機）・熱交換器のことなら三上鉄工株式会社 — 三上鉄工株式会社は1965年に設立された埼玉県越谷市宮本町3-133に本社が所在する会社です。熱交換器、ターボファン、冷却コイル、電動送風機、軸流ファン、シロッコファン等を取り扱っています。三上鉄工株式会社の基本情報や取り扱い製品などの情報を掲載中です Wikipediaによる概要 三上鉄工株式会社（みかみてっこう）は埼玉県越谷市に本社を置く送風機・熱交換器および関連製品の設計・製造・販売を業とする日本の企業。送風機においてはシロッコファン、ターボファン、クロスフローファン、軸流ファンを網羅する。 三上鉄工株式会社の事業概要 創業は1965年。下記品目を製",
+    "url": "https://metoree.com/companies/4831/",
+    "pass": 3
+   },
+   {
+    "quote": "三上鉄工株式会社の会社情報・業種・口コミ | 会社インサイト — Wikipediaによる概要 三上鉄工株式会社（みかみてっこう）は埼玉県越谷市に本社を置く送風機・熱交換器および関連製品の設計・製造・販売を業とする日本の企業。送風機においてはシロッコファン、ターボファン、クロスフローファン、軸流ファンを網羅する。",
+    "url": "https://kaisha-insight.com/companies/4030001064839/",
+    "pass": 3
+   },
+   {
+    "quote": "三上鉄工株式会社 - 会社概要 — 三上鉄工株式会社の事業概要 創業は1965年。下記品目を製造販売しています。下記品目で小型の量産汎用品から大型の特注品まできめ細かく対応しています。現在稼動中の送風機のメインテナンス（オーバーホールやバランス修正）もお任せ下さい。 1965年以来の業歴により弊社製品は国内は ...",
+    "url": "https://www.atengineer.com/pr/m-i-w/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 三上鉄工 株式会社 埼玉県 越谷市 — サービスについて 会員サービスについて ホームページ制作 動画制作 メディア・リサーチ事業 メールマガジンの配信停止 NCネットワークについて 企業サイト 会社案内 NCネットワークが目指すもの 採用情報 会社案内 特定商取引に基づく表記 広告掲載 個人 ...",
+    "url": "https://ja.nc-net.or.jp/company/29074/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "三上鉄工 株式会社 - 三上鉄工株式会社 - 代表取締役 | LinkedIn 三上鉄工株式会社 - 代表取締役 · 職歴: 三上鉄工株式会社 · 場所: 3540021。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで三上鉄工 株式会社さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/株式会社-三上鉄工-951193380",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "三上鉄工株式会社 - Facebook 三上鉄工株式会社, Koshigaya, Saitama. 322 likes. 送風機（シロッコファン、クロスフローファン、ターボファン、軸流ファ",
+    "url": "https://www.facebook.com/miw.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "三上鉄工株式会社 | Facebook 三上鉄工株式会社's post 三上鉄工株式会社 Dec 5, 2015 Kiichiro Mikami and Katuya Yabe 2 2 三上鉄工株式会社 来る1月27日28日、幅広い産業分野の優れ た技術・製品・サービスが、さいたまスー パーアリーナの地に集結します。 新たなビジネスの発見が、必ず見つかる絶 好の機会です ...",
+    "url": "https://www.facebook.com/miw.co.jp/posts/949425745146922/",
+    "pass": 3
+   },
+   {
+    "quote": "三上鉄工株式会社 - Facebook アメリカから輸入された無重力体験装置。送風機が送りこむ空気の圧力で数人の人が乗ったカプセルを上昇させます。空気を抜きながらシャッターの開閉があり圧力の変動によりファンには大きな負担がかかります。ここに使用されているファンは三上鉄工製です。弊社製品の信頼性を雄弁に ...",
+    "url": "https://www.facebook.com/miw.co.jp/posts/308904892465088/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://miw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/product/balance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/maintenance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/product/sirocco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/product/crossflowfan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/product/axial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/product/turbofan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/product/heat/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/case/post-1688/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/column/post-1404/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/news/post-1685/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/news/post-1678/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miw.co.jp/download/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/sp/ttl_mv.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_fan01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_fig01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_graph01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_fig02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_graph02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_fig03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_graph03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_fig04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_graph04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_fig05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://miw.co.jp/wp-content/themes/miw/assets/img/products/img_graph05.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%B8%8A%E9%89%84%E5%B7%A5",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/4831/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/29074/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikami-k.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/株式会社-三上鉄工-951193380",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/miw.co.jp/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/miw.co.jp/posts/949425745146922/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/株式会社-三上鉄工-951193380",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/miw.co.jp/posts/308904892465088/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三上鉄工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://miw.co.jp/",
+    "https://watanabeseisakusyo.jp/column/metal-processing-small-lot/",
+    "http://mikami-mkj.co.jp/order.html",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "http://www.mikami-mkj.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三上鉄工 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三上鉄工",
+    "https://miw.co.jp/company/",
+    "https://metoree.com/companies/4831/",
+    "https://kaisha-insight.com/companies/4030001064839/",
+    "https://www.atengineer.com/pr/m-i-w/company",
+    "https://www.kensetumap.com/company/44797/profile.php",
+    "https://miw.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三上鉄工 お問い合わせ メール",
+   "results": [
+    "https://miw.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/29074/inquiry/",
+    "https://mikami-k.co.jp/contact/",
+    "https://sanwa-m.com/contact/",
+    "https://www.sanei-tekkou1115.co.jp/contact",
+    "https://www.matsuoka-tekkou.com/contact/",
+    "https://miw.co.jp/maintenance/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三上鉄工",
+   "results": [
+    "https://note.com/fbgroup/n/n74372d2a1896",
+    "https://note.com/mikamishun",
+    "https://note.com/nammymuseum",
+    "https://note.com/mikami_01",
+    "https://note.com/good_orchid369",
+    "https://note.com/ymikami88",
+    "https://note.com/twinturbo/n/ndb57f997a9b6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三上鉄工",
+   "results": [
+    "https://x.com/mikami_juko",
+    "https://x.com/Shirono_hiou",
+    "https://x.com/yua_mikami",
+    "https://x.com/Mikami_Gugenka",
+    "https://x.com/yuamikami_mane",
+    "https://x.com/48MshinyaWinRF",
+    "https://x.com/yua_mikami/highlights"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三上鉄工",
+   "results": [
+    "https://jp.linkedin.com/in/株式会社-三上鉄工-951193380",
+    "https://www.linkedin.com/login/",
+    "https://jp.linkedin.com/in/harukamikami",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://uk.linkedin.com/in/ed-hanson-364bb811",
+    "https://www.linkedin.com/",
+    "https://li.linkedin.com/in/carolin-wohlwend-3030a7122"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三上鉄工",
+   "results": [
+    "https://www.facebook.com/miw.co.jp/about/",
+    "https://www.facebook.com/miw.co.jp/posts/949425745146922/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/miw.co.jp/posts/1511883788901112/",
+    "https://www.facebook.com/miw.co.jp/posts/263594763730027/",
+    "https://www.facebook.com/miw.co.jp/posts/604516089576184/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三上鉄工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ノート:三上鉄工",
+    "https://ja.wikipedia.org/wiki/三上鉄工",
+    "https://miw.co.jp/company/",
+    "https://jp.linkedin.com/in/株式会社-三上鉄工-951193380",
+    "https://note.com/fbgroup/n/n74372d2a1896",
+    "https://www.asahi-tekko.co.jp/information/3503/",
+    "https://profilbaru.com/ja/三上鉄工"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三上鉄工 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三上鉄工",
+    "https://miw.co.jp/",
+    "https://miw.co.jp/company/",
+    "https://www.facebook.com/miw.co.jp/posts/308904892465088/",
+    "https://www.youtube.com/@miwjapan/videos",
+    "https://x.com/mikami_juko",
+    "https://x.com/Shirono_hiou/status/2125992517510545797"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像12件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式16頁／PDF・画像12件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像12件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像12件／外部11頁・検索9回）"
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "name": "株式会社日商",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T08:38:23.959725+00:00",
+ "official_url": "http://www.nissyou.biz",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "画像提供 宇宙航空研究開発機構(JAXA)",
+    "url": "https://nissyou.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置、ポンプ用の断熱保温カバー",
+    "url": "https://nissyou.biz/business/",
+    "pass": 1
+   },
+   {
+    "quote": "人工衛星用打ち上げロケットのブースター部の遮熱カバー",
+    "url": "https://nissyou.biz/business/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙産業、自動車や鉄道関係、製鉄工場、半導体産業、食品工場、ガラス製造工場、鋳物工場等",
+    "url": "https://nissyou.biz/business/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品の一つに、噴射熱からロケットブースターを守るカーテンが挙げられます",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ロケットブースター用カバー（サーマルカーテン）",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "写真提供 宇宙航空研究開発機構(JAXA)",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "「Ｈ-ⅡＡ」は商業ロケットの国際市場参入を目的として開発され、初めておもな技術を国内で開発したものです",
+    "url": "https://nissyou.biz/product/saeginetsu/",
+    "pass": 1
+   },
+   {
+    "quote": "このロケットのブースター部に使用されている「サーマルカーテン」が弊社で製作したものになります",
+    "url": "https://nissyou.biz/product/saeginetsu/",
+    "pass": 1
+   },
+   {
+    "quote": "ロケットの打ち上げで最も重視される打ち上げの成功確率は、打ち上げ実績３００回を超える米ボーイングの「デルタＩＶ」などと並び約９割に達しており、技術の信頼性は高く、弊社の技術力も同時に宇宙に向かうことになりました",
+    "url": "https://nissyou.biz/product/saeginetsu/",
+    "pass": 1
+   },
+   {
+    "quote": "画像提供 宇宙航空研究開発機構(JAXA)",
+    "url": "https://nissyou.biz/product/saeginetsu/",
+    "pass": 1
+   },
+   {
+    "quote": "一般貨物自動車運送事業、",
+    "url": "https://nissyo-net.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車をはじめ、",
+    "url": "https://nissyo-net.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "■一般貨物自動車運送業（中部運輸局 中運自貨二第1200号）",
+    "url": "https://tenshoku.mynavi.jp/company/331344/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車特定整備事業（中部運輸局認定番号 三第3365号）",
+    "url": "https://tenshoku.mynavi.jp/company/331344/",
+    "pass": 3
+   },
+   {
+    "quote": "■指定自動車整備事業（中部運輸局指定番号 中指第8525号）",
+    "url": "https://tenshoku.mynavi.jp/company/331344/",
+    "pass": 3
+   },
+   {
+    "quote": "【28歳未経験】医療事務から上場経理へ",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品の形状も丸型、角型、異形型、（ピアノ線補強）",
+    "url": "https://nissyou.biz/business/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、空調・遮熱・断熱・保温を主とした縫製及びウェルダー製品の加工業を営んでいます",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "現在ではなくてはならない排煙用や、免振用キャンバス・ジャバラでの製品も製作します",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品の一つに、配管やターボエンジン等に施すカバー類が挙げられます",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の考える遮熱とは、”外から内への熱の進入を防ぐ”という考えをポリシーとし、製品を製作しています",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品の一つに、噴射熱からロケットブースターを守るカーテンが挙げられます",
+    "url": "https://nissyou.biz/product/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "対象機器に合わせてオーダーメイドで製作する断熱保温カバーです",
+    "url": "https://nissyou.biz/business/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "使用するキャンバスの材質及び製作方法については使用用途により異なりますので、お気軽にご相談下さい",
+    "url": "https://nissyou.biz/product/air/air-doukei/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "FIA F3 Championshipに挑戦する",
+    "url": "https://nissyo-net.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/331344/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/331344/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 運送倉庫、物流を三重県から全国でサポート | 株式会社日商（三重県） | 常識にとらわれない提案型の物流サービス",
+    "url": "https://nissyo-net.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お電話、FAXでのお問い合わせ",
+    "url": "https://nisshoprinting.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "いただいたメールにはできるだけ迅速に返信させていただきますが、業務の兼ね合いで返信が遅れることもございます",
+    "url": "https://nisshoprinting.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お急ぎの場合には、催促のメールをお送りいただければ幸いです",
+    "url": "https://nisshoprinting.com/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 案内 | 運送倉庫、物流を三重県から全国でサポート | 株式 ... — 会社 案内 | 運送倉庫、物流を三重県から全国でサポート | 株式 ... 株式会社日商 https://nissyo-net.co.jp > company",
+    "url": "https://nissyo-net.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 日商 の 会社概要 - マイナビ転職 — 株式会社 日商 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/331344/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社日商 東松山営業所 - ドラピタ — 株式 会社日商 東松山営業所 - ドラピタ ドラピタ https://dorapita.com > recruits > company",
+    "url": "https://dorapita.com/recruits/company/34985",
+    "pass": 3
+   },
+   {
+    "quote": "事業 案内 | 運送倉庫、物流を三重県から全国でサポート - 日商 — 事業 案内 | 運送倉庫、物流を三重県から全国でサポート - 日商 株式会社日商 https://nissyo-net.co.jp > business",
+    "url": "https://nissyo-net.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 運送倉庫、物流を三重県から全国でサポート — お問い合わせ | 運送倉庫、物流を三重県から全国でサポート 株式会社日商 https://nissyo-net.co.jp > contact",
+    "url": "https://nissyo-net.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - NISSHO 日商印刷株式会社 — お問い合わせ - NISSHO 日商印刷株式会社 nisshoprinting.com https://nisshoprinting.com > contact",
+    "url": "https://nisshoprinting.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 日商物産 — お問い合わせ - 日商物産 日商物産 https://nisshobussan.co.jp > contact",
+    "url": "https://nisshobussan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ 窓口 - 日商エステム — お問い合わせ 窓口 - 日商エステム 日商エステム https://pages.n-estem.co.jp > nestem_inquiry",
+    "url": "https://pages.n-estem.co.jp/nestem_inquiry.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 日商 保の記事一覧 - note 株式会社 日商 保の記事一覧 - note note https://note.com > jpcpg > all",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "日商 簿記1級本試験データラボ byジュンゲルスコグ - note 日商 簿記1級本試験データラボ byジュンゲルスコグ - note note https://note.com > bookkeeping_1",
+    "url": "https://note.com/bookkeeping_1",
+    "pass": 3
+   },
+   {
+    "quote": "日商 簿記の人気・新着記事まとめ - note 日商 簿記の人気・新着記事まとめ - note note https://note.com > tag > 日商簿記",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "日商 の人気・新着記事まとめ - note 日商 の人気・新着記事まとめ - note note https://note.com > tag > 日商",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "人から知る、 日商 保 - note 人から知る、 日商 保 - note note https://note.com > jpcpg",
+    "url": "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "pass": 3
+   },
+   {
+    "quote": "逆境の先に描く未来と、一緒に働きたい人の話｜株式会社 日商 保 逆境の先に描く未来と、一緒に働きたい人の話｜株式会社 日商 保 note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "誰もが知る外食チェーンの“眠っていた数百億円”が、事業の原点だった。",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "元救急救命士。異なる世界に飛び込み。経験を力に変える",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "転職も、再入社も。初のアルムナイ社員が語るキャリア",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "「変更記録、1,400件。」開発を支えたAIエージェントが、半年間を振り返る",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "「AIと働く。」日商保で挑む、これからの仕事と未来",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "「コード、24万行。」基幹システム2本を、半年で同時に作った話",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "変化し続ける会社。復帰して感じた温かさ／産育休から復帰したおふたりに聞きました【前編】",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "「素直さ」が、成長を加速させる──課長として大切にしている考え方",
+    "url": "https://note.com/jpcpg/all",
+    "pass": 3
+   },
+   {
+    "quote": "日商簿記1級本試験データラボ byジュンゲルスコグ｜note",
+    "url": "https://note.com/bookkeeping_1",
+    "pass": 3
+   },
+   {
+    "quote": "174回日商簿記1級出題内容の確認、コメント、解いてみての感想",
+    "url": "https://note.com/bookkeeping_1",
+    "pass": 3
+   },
+   {
+    "quote": "日商簿記1級本試験データラボ byジュンゲルスコグ",
+    "url": "https://note.com/bookkeeping_1",
+    "pass": 3
+   },
+   {
+    "quote": "【分析⑩】161回日商簿記1級〜資料が多い工業簿記〜",
+    "url": "https://note.com/bookkeeping_1",
+    "pass": 3
+   },
+   {
+    "quote": "【分析⑨】162回日商簿記1級〜返品権付き販売が難しかった〜",
+    "url": "https://note.com/bookkeeping_1",
+    "pass": 3
+   },
+   {
+    "quote": "【分析⑧】164回日商簿記1級〜難易度のバランスが絶妙な試験回〜",
+    "url": "https://note.com/bookkeeping_1",
+    "pass": 3
+   },
+   {
+    "quote": "会計知識の習得やキャリア形成を目指して、日商簿記の各級に挑む人々が集まっています。",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "効率的な勉強法や教材選び、試験合格に向けた学習記録などの記事が豊富に寄せられています。",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "会計知識の習得やキャリア形成を目指して、日商簿記の各級に挑む人々が集まってい…",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "就活の資格欄に書く簿記3級は、ネット試験なら60分で受験料3,300円。",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "打率1割1分から7割8分へ。コメントをきっかけに復習表をアップデートした話",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "【日商簿記3級】第15回｜返品の処理｜仕入・売上の\"反対仕訳\"をマスターする",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "簿記2級の勉強計画をChatGPTに作ってもらった！社会人が1月合格を目指すAI活用法",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "🏠宅建・賃貸不動産経営管理士の次に狙うべきおすすめ資格5選｜キャリア・目的別に徹底比較！",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "pass": 3
+   },
+   {
+    "quote": "​【2026年度改訂版対応】全420問で合格力を鍛える！『解いた数だけ強くなる 日商PC検定3級（文書作成）問題集』",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "【4回目・黄信号？】社労士・行政書士・1級FP技能士の日商簿記学習記録#4",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "わいえす（行政書士・特定社労士・1級FP技能士）",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "【日商原価計算】初級の出るとこだけ○×150問！2026年度版",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "簿記の合否や点数も流出の恐れ、自分は対象？｜日商ネット試験98万人分",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "月25万円を手元に残したい。月18日働くなら、1日いくら売ればいい？",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "【第6話】日商から追加資料を求められたときの対応手順",
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "pass": 3
+   },
+   {
+    "quote": "日商保には、それぞれの「ジグザグな道のり」があります。",
+    "url": "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "pass": 3
+   },
+   {
+    "quote": "社長インタビューから社員の現場の声まで、“人”を通して日商保を知るマガジンです。",
+    "url": "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "pass": 3
+   },
+   {
+    "quote": "誰もが知る外食チェーンの“眠っていた数百億円”が、事業の原点だった。",
+    "url": "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "pass": 3
+   },
+   {
+    "quote": "元救急救命士。異なる世界に飛び込み。経験を力に変える",
+    "url": "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "pass": 3
+   },
+   {
+    "quote": "転職も、再入社も。初のアルムナイ社員が語るキャリア",
+    "url": "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "pass": 3
+   },
+   {
+    "quote": "逆境の先に描く未来と、一緒に働きたい人の話｜株式会社日商保",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   },
+   {
+    "quote": "逆境の先に描く未来と、一緒に働きたい人の話",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   },
+   {
+    "quote": "創業からこれまで、決して順風満帆とは言えなかった日商保。",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   },
+   {
+    "quote": "最終回となる今回は、これからの日商保が目指す姿、",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   },
+   {
+    "quote": "そして社長が「どんな人と一緒に働きたいのか」について伺いました。",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   },
+   {
+    "quote": "ーー社長が経営において一貫して大切にしている判断軸を教えてください。",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   },
+   {
+    "quote": "振り返ると、会社が窮地に陥った場面はすべて、原理原則に反した行動の結果だったと感じています。",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   },
+   {
+    "quote": "一見おいしい話に見えても、そこには必ずリスクがある。",
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "日商 AssistBiz (@Jcci_AssistBiz) / X 日商 AssistBiz (@Jcci_AssistBiz) / X X https://x.com > Jcci_AssistBiz",
+    "url": "https://x.com/Jcci_AssistBiz",
+    "pass": 3
+   },
+   {
+    "quote": "日商 エステム［公式］ (@nissho_estem) / X 日商 エステム［公式］ (@nissho_estem) / X X https://x.com > nissho_estem",
+    "url": "https://x.com/nissho_estem",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 日商 保｜敷金減額サービス (@jpcpg_jpcpg) / X 株式会社 日商 保｜敷金減額サービス (@jpcpg_jpcpg) / X X https://x.com > jpcpg_jpcpg",
+    "url": "https://x.com/jpcpg_jpcpg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "榎本 瑞樹 - 双日テックイノベーション株式会社（旧 日商 エレ ... 榎本 瑞樹 - 双日テックイノベーション株式会社（旧 日商 エレ ... LinkedIn https://jp.linkedin.com > mizuki-eno-enomoto-4735664",
+    "url": "https://jp.linkedin.com/in/mizuki-eno-enomoto-4735664/ja",
+    "pass": 3
+   },
+   {
+    "quote": "（株） 日商 エステム - LinkedIn （株） 日商 エステム - LinkedIn LinkedIn https://jp.linkedin.com > company > （株）日商エステム",
+    "url": "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E6%97%A5%E5%95%86%E3%82%A8%E3%82%B9%E3%83%86%E3%83%A0",
+    "pass": 3
+   },
+   {
+    "quote": "Yukinobu Kikkawa - nobu - 日商 簿記1級 - LinkedIn Yukinobu Kikkawa - nobu - 日商 簿記1級 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/yukinobu-kikkawa-90b223114",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 日商 | Kameyama-shi Mie - Facebook 株式会社 日商 | Kameyama-shi Mie - Facebook Facebook https://www.facebook.com > ... > Transportation Service",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%97%A5%E5%95%86-100047632214453/",
+    "pass": 3
+   },
+   {
+    "quote": "日商 保 | Minato-ku Tokyo - Facebook 日商 保 | Minato-ku Tokyo - Facebook Facebook https://www.facebook.com > hangakukun",
+    "url": "https://www.facebook.com/hangakukun/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "日商 保険コンサルティング株式会社 - Facebook 日商 保険コンサルティング株式会社 - Facebook Facebook https://www.facebook.com > ... > Insurance Broker",
+    "url": "https://www.facebook.com/p/%E6%97%A5%E5%95%86%E4%BF%9D%E9%99%BA%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100031130845444/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nissyou.biz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/air/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/air/air-other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/dannetsu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/saeginetsu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/air/air-doukei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/air/air-henkei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyou.biz/product/air/air-add/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nissyo-net.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/331344/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissho-unyu.co.jp/gaiyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archive.jcci.or.jp/about/toiawase.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissyo-net.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nisshoprinting.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jpcpg/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bookkeeping_1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Jcci_AssistBiz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nissho_estem",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/jpcpg_jpcpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/mizuki-eno-enomoto-4735664/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E6%97%A5%E5%95%86%E3%82%A8%E3%82%B9%E3%83%86%E3%83%A0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yukinobu-kikkawa-90b223114",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%97%A5%E5%95%86-100047632214453/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hangakukun/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%97%A5%E5%95%86%E4%BF%9D%E9%99%BA%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100031130845444/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jpcpg/n/n44048bd1eebb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Jcci_AssistBiz",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日商 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.techno-labo.com/",
+    "https://www.zen.co.jp/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://newji.ai/procurement-purchasing/manufacturing-methods-and-considerations-for-small-batch-prototyping/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "日商 会社概要 事業内容",
+   "results": [
+    "https://nissyo-net.co.jp/company/",
+    "https://tenshoku.mynavi.jp/company/331344/",
+    "https://www.nissho-unyu.co.jp/gaiyo",
+    "https://dorapita.com/recruits/company/34985",
+    "https://nissyo-net.co.jp/business/",
+    "https://kyujinbu.com/nissyou-haken/",
+    "https://www.r-agent.com/company/89974/",
+    "https://www.nissin-tw.com/company/business.html",
+    "https://www.buffett-code.com/company/d52b53ray2/",
+    "https://www.sojitz.com/jp/corporate/profile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "日商 お問い合わせ メール",
+   "results": [
+    "https://archive.jcci.or.jp/about/toiawase.html",
+    "https://nissyo-net.co.jp/contact/",
+    "https://nisshoprinting.com/contact/",
+    "https://nisshobussan.co.jp/contact/",
+    "https://pages.n-estem.co.jp/nestem_inquiry.html",
+    "https://nisshosangyo.co.jp/contact",
+    "https://nissyo.org/contact/",
+    "https://www.nissho-egr.com/contact.html",
+    "https://www.nissin-tw.com/help/contact/",
+    "https://jcci-gw.jcci.or.jp/about/toiawase.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 日商",
+   "results": [
+    "https://note.com/jpcpg/all",
+    "https://note.com/bookkeeping_1",
+    "https://note.com/tag/%E6%97%A5%E5%95%86%E7%B0%BF%E8%A8%98",
+    "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "https://note.com/pegasus1961/n/nb7d7bc037509",
+    "https://note.com/shota04_pr/n/nb4bb7e4f5b4b",
+    "https://note.com/bookkeeping_1/n/n7f946ac7443d",
+    "https://note.com/bookkeeping_1/n/n3ea428f351fb",
+    "https://note.com/stephiyori2/n/n7a1ffd4df59e",
+    "https://note.com/keitashindanshi/n/nbec9270e20c0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 日商",
+   "results": [
+    "https://x.com/Jcci_AssistBiz",
+    "https://x.com/jcci_kentei",
+    "https://x.com/nissho_estem",
+    "https://x.com/jpcpg_jpcpg",
+    "https://x.com/n_denpan",
+    "https://x.com/ArtNissho",
+    "https://x.com/Nisshobasu",
+    "https://x.com/i/trending/2120105349277765911",
+    "https://x.com/i/broadcasts/2MErlmPBlmLXjK",
+    "https://x.com/jcci_kentei/status/2104397632072499422"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:linkedin.com 日商",
+   "results": [
+    "https://jp.linkedin.com/in/mizuki-eno-enomoto-4735664/ja",
+    "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E6%97%A5%E5%95%86%E3%82%A8%E3%82%B9%E3%83%86%E3%83%A0",
+    "https://jp.linkedin.com/in/hitoshi-watanabe-a1537b137",
+    "https://jp.linkedin.com/in/yukinobu-kikkawa-90b223114",
+    "https://jp.linkedin.com/in/shoon-thet-lal-ab5141367",
+    "https://www.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E6%9D%B1%E4%BA%AC%E6%97%A5%E5%95%86%E3%82%A8%E3%82%B9%E3%83%86%E3%83%A0?trk=public_jobs_jserp-result_job-search-card-subtitle",
+    "https://jp.linkedin.com/in/%E9%80%9F%E7%94%9F-%E5%B0%8F%E5%B1%B1%E7%94%B0-928421141",
+    "https://jp.linkedin.com/in/adeilyasa",
+    "https://jp.linkedin.com/in/%E6%98%82%E4%BB%8B-%E6%B9%AF%E5%B7%9D-630749400"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 日商",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%97%A5%E5%95%86-100047632214453/",
+    "https://www.facebook.com/hangakukun/?locale=ja_JP",
+    "https://www.facebook.com/p/%E6%97%A5%E5%95%86%E4%BF%9D%E9%99%BA%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100031130845444/",
+    "https://www.facebook.com/groups/1427997318192416/posts/1885656839093126/",
+    "https://www.facebook.com/groups/862382241006767/",
+    "https://www.facebook.com/TokyoNisshoEstem/",
+    "https://www.facebook.com/photo.php?fbid=122182300988679036&set=gm.2197867654432748&type=3",
+    "https://www.facebook.com/p/%E6%97%A5%E5%95%86Pro%E6%98%A0%E5%83%8F%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100062870263782/",
+    "https://www.facebook.com/p/%E3%82%B8%E3%83%96%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9instore%E6%97%A5%E5%95%86%E5%BB%BA%E8%A8%AD-100093729961982/",
+    "https://www.facebook.com/OneAITaiwan/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "日商 note 社長",
+   "results": [
+    "https://note.com/jpcpg/m/ma2cb2fc2a02b",
+    "https://prtimes.jp/main/html/rd/p/000000092.000016254.html",
+    "https://note.com/jpcpg/n/n44048bd1eebb",
+    "https://adv.tokyo-np.co.jp/prtimes/article131960/",
+    "https://note.com/tag/%E6%97%A5%E5%95%86",
+    "https://www.i-note.jp/humanage/recruit/voyage/1/index.html",
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/jpcpg/n/n2f6bf7c613eb",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "日商 X 投稿",
+   "results": [
+    "https://x.com/Jcci_AssistBiz",
+    "https://x.com/jcci_kentei",
+    "https://myevent.tokyo-cci.or.jp/detail.php?event_kanri_id=206283",
+    "https://ha-lu.jp/column/x-operation-getting-started",
+    "https://www.sbbit.jp/article/cont1/188263",
+    "https://www.nikkei.com/article/DGXZQOUA108KP0Q6A111C2000000/",
+    "https://www.youtube.com/shorts/2aO81LgtANQ",
+    "https://sinis-x.tetemarche.co.jp/blog/2023-january",
+    "https://japan.cnet.com/article/35247987/",
+    "https://x.com/hashtag/日商"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部25頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部25頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部25頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部25頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部25頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部25頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部25頁・検索9回）"
+ }
+}

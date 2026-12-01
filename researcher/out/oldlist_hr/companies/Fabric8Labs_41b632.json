@@ -1,0 +1,1692 @@
+{
+ "name": "Fabric8Labs",
+ "aliases": [],
+ "context": "旧営業リスト｜Additive / Advanced Manufacturing｜未接触",
+ "researched_at": "2026-12-01T09:12:48.236680+00:00",
+ "official_url": "https://www.fabric8labs.com/",
+ "identified_by": "search:ddgs:bing:Fabric8Labs",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters:",
+    "value": "San Diego, California, United States",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-fabric8labs/",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "San Diego, California, United States",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$34,000",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$50,000,000",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "label": "3. Seed Round",
+    "value": "30-May-2018 $4.1M $4.1M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "4,914,728 $0.000100 5% $0.94 $0.94 1x $0.94 8.98%",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2015",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Mass Production of Next",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-Resolution Metal 3D Printing at Scale",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrochemical Additive Manufacturing (ECAM) is a room-temperature 3D metal printing technology that produces complex, dense metal parts without post-processing. This electrochemical approach allows for micron-scale feature resolution, complex internal features, high-purity materials, and rapid scalability to support mass manufacturing",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ultra-high resolution, high purity components, with the capability to directly print onto temperature-sensitive substrates such as PCBs, silicon, or existing metal components",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our patented microelectrode array printhead allows for the reliable production of high-quality parts, uniquely combining established technologies to manufacture at a mass scale.",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify need and potential solutions to problem",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create first prototypes of proposed solution",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "De-risk and prove scalability to deliver product launch",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs to Scale Production with New Funding",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how ECAM enables industries to streamline development, minimize production overhead, and rapidly scale high-performance solutions.",
+    "url": "https://www.fabric8labs.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY",
+    "url": "https://www.fabric8labs.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs’ Electrochemical Additive Manufacturing (ECAM) is redefining what’s possible in electronics manufacturing. By printing pure metals—such as copper—at micron resolution directly onto PCBs, ceramics, and silicon, ECAM merges electrical, thermal, and mechanical performance into a single manufacturing step.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "from prototypes to millions of units without tooling delays or cost penalties.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Conventional PCB etching and metal plating are fundamentally two-dimensional processes. They can’t deliver true 3D geometries or micron-scale features, forcing engineers to compromise on performance, integration, and form factor.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Many conventional processes cannot deposit high-purity copper directly onto temperature-sensitive substrates such as PCBs, ceramics, or silicon. As a result, designers are forced to use lower-conductivity materials or add intermediary bonding layers, both of which degrade electrical and thermal performance.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Micron-Scale Precision",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Direct-to-Substrate Printing",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "ECAM prints directly onto PCBs, ceramics, silicon wafers, and metal foils at room temperature, avoiding the warping, delamination, or thermal damage that limits laser-based and high-heat processes.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Parts come off the printer in final form, with the surface finish, density, and tolerances required for direct use. No plating, sintering, or secondary machining is needed, eliminating waste and streamlining production.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Performance drives the design, not manufacturing limitations. ECAM’s voxel-level control allows engineers to integrate electrical, thermal, and mechanical functions in a single structure without compromise.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The same process used for a first prototype can produce millions of identical units with consistent quality. ECAM integrates seamlessly into high-volume electronics manufacturing, making scaling cost-efficient and low-risk.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The next generation of electronics demands more than yesterday’s manufacturing can deliver. With ECAM, you can integrate high-performance copper features directly onto your substrates, unlock designs that were once impossible, and bring products to market faster — all while lowering cost and risk.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you need to optimize performance, shrink power electronics, or combine thermal and electrical functions in a single structure, our engineering team is ready to help you move from concept to production.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "– Experience the precision, conductivity, and finish firsthand.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "I agree to Fabric8 Labs Privacy Policy",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs operates fleets of ECAM printers to serve a diverse product portfolio and customer base. Each print is continuously monitored at the pixel scale, with real-time print algorithms that drive part quality and in-situ part inspection. Every part delivered from our facility has a unique digital fingerprint that provides traceability and verifies compliance to product requirements.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our service model approach drastically reduces friction to bring next generation products to market. Applications engineers engage directly with your technical teams, and lead product development through qualification and ramp up to high-volume manufacturing.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With production facilities currently located in our San Diego, CA headquarters, our manufacturing footprint will expand globally to support the rapidly growing demand.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal additive manufacturing (AM) is revolutionizing production, but traditional methods can leave a large environmental footprint. Electrochemical Additive Manufacturing (ECAM) offers a breakthrough solution, printing complex metal parts at room temperature, using water-based feedstocks, with significantly less impact on the planet.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality specifications are integrated into each printed layer, ensuring no hidden defects",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY",
+    "url": "https://www.fabric8labs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE PRIVACY POLICY AND TERMS OF SERVICE APPLY",
+    "url": "https://www.fabric8labs.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs, headquartered in San Diego, CA, is revolutionizing advanced manufacturing with next-generation 3D printing technology. Our patented Electrochemical Additive Manufacturing (ECAM) process uses precise, room-temperature metal deposition to unlock geometries and applications that conventional metal additive manufacturing cannot reach.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "As a Manufacturing Engineering Intern, you will work alongside our Manufacturing, Mechanical, Electrical, Systems, and Production teams to help improve how our ECAM printers and subsystems are built, tested, and scaled.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "This is a hands-on engineering internship. You will spend time both on the manufacturing floor and working directly with engineers to solve real production challenges. You will have the opportunity to contribute to projects involving manufacturing process development, tooling, production workflows, documentation, quality, and continuous improvement.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Over the course of the 10-week program, you will own a defined engineering project and present your results and recommendations to the engineering team at the conclusion of your internship.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Support the build, test, and scale-up of ECAM printers, equipment, and electromechanical subsystems.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Work directly with Manufacturing Engineering and Production to identify and solve manufacturing challenges.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Develop and improve manufacturing processes, workflows, tooling, fixtures, and work instructions.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Use data to identify opportunities to improve",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Participate in engineering and design reviews and provide a manufacturing perspective on new designs.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Help develop and maintain manufacturing documentation, including SOPs, assembly instructions, production routers, and test procedures.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate with engineers, technicians, production personnel, and other cross-functional teams.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Own a meaningful manufacturing engineering project from problem definition through implementation and final presentation.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Strong interest in manufacturing, automation, hardware, additive manufacturing, or production engineering.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Strong analytical and problem-solving skills.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Strong communication skills and willingness to collaborate across engineering and production teams.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Self-motivated and comfortable taking ownership of an engineering project.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Preferred Qualifications",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Previous internship, project, lab, Formula SAE, robotics, makerspace, or other hands-on engineering experience.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Exposure to Lean Manufacturing, Six Sigma, 5S, time studies, process mapping, or other continuous improvement methods.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience with manufacturing processes, tooling/fixture design, assembly, machining, automation, or electromechanical systems.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "During your 10 weeks at Fabric8Labs, you will gain exposure to the challenges of taking advanced hardware from R&D into scaled manufacturing. You’ll work directly with engineers and production teams, gain hands-on experience with complex manufacturing equipment, and see how engineering decisions translate to the factory floor.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Most importantly, you won’t be working on a hypothetical intern project—you’ll have the opportunity to solve a",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "real manufacturing problem",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a collaborative, cross-functional, and driven team working on cutting-edge technology and advanced manufacturing. Interns will have the opportunity to work directly with experienced engineers, contribute to meaningful projects, and gain exposure to multiple engineering disciplines in a rapidly growing technology company.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to any characteristic protected by federal, state, or local laws.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Aerospace RF Antennas",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrochemical Additive Manufacturing (ECAM) is a room-temperature 3D metal printing technology that produces complex, dense metal parts without post-processing. This electrochemical approach allows for micron-scale feature resolution, complex internal features, high-purity materials, and rapid scalability to support mass manufacturing",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ECAM enables a 90% reduction in greenhouse gas emissions relative to alternative additive technologies and traditional manufacturing.",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs to be Acquired by TDK Corporation, Accelerating Electrochemical Additive Manufacturing for Data Center and High-Growth Electronics Markets",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Breaking the rules to win the additive manufacturing game",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs Secures $50M to Expand U.S. Advanced Manufacturing Capacity",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace RF Antennas",
+    "url": "https://www.fabric8labs.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace RF Antennas",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Electronics Manufacturing",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs’ Electrochemical Additive Manufacturing (ECAM) is redefining what’s possible in electronics manufacturing. By printing pure metals—such as copper—at micron resolution directly onto PCBs, ceramics, and silicon, ECAM merges electrical, thermal, and mechanical performance into a single manufacturing step.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Legacy manufacturing chains depend on soldering, bonding, and connectorization to join discrete components. These steps add cost, weight, and failure points — and every additional interface increases signal loss, especially at high frequencies.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital manufacturing enables engineers to iterate designs in days instead of months — no tooling, no masks, and no dependency on slow, high-minimum-order suppliers.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Performance drives the design, not manufacturing limitations. ECAM’s voxel-level control allows engineers to integrate electrical, thermal, and mechanical functions in a single structure without compromise.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The same process used for a first prototype can produce millions of identical units with consistent quality. ECAM integrates seamlessly into high-volume electronics manufacturing, making scaling cost-efficient and low-risk.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The next generation of electronics demands more than yesterday’s manufacturing can deliver. With ECAM, you can integrate high-performance copper features directly onto your substrates, unlock designs that were once impossible, and bring products to market faster — all while lowering cost and risk.",
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing - Fabric8Labs",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace RF Antennas",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing at Scale",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our service model approach drastically reduces friction to bring next generation products to market. Applications engineers engage directly with your technical teams, and lead product development through qualification and ramp up to high-volume manufacturing.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With production facilities currently located in our San Diego, CA headquarters, our manufacturing footprint will expand globally to support the rapidly growing demand.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal additive manufacturing (AM) is revolutionizing production, but traditional methods can leave a large environmental footprint. Electrochemical Additive Manufacturing (ECAM) offers a breakthrough solution, printing complex metal parts at room temperature, using water-based feedstocks, with significantly less impact on the planet.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Part quality measured pixel-by-pixel in real time during manufacturing",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING AT SCALE",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace RF Antennas",
+    "url": "https://www.fabric8labs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace RF Antennas",
+    "url": "https://www.fabric8labs.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing/Industrial Engineering Intern",
+    "url": "https://www.fabric8labs.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing/Industrial Engineering Intern – Summer 2027 - Fabric8Labs",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace RF Antennas",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing/Industrial Engineering Intern – Summer 2027",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs, headquartered in San Diego, CA, is revolutionizing advanced manufacturing with next-generation 3D printing technology. Our patented Electrochemical Additive Manufacturing (ECAM) process uses precise, room-temperature metal deposition to unlock geometries and applications that conventional metal additive manufacturing cannot reach.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "As we continue to scale our technology and manufacturing capabilities, we are looking for a",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Engineering Intern",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "As a Manufacturing Engineering Intern, you will work alongside our Manufacturing, Mechanical, Electrical, Systems, and Production teams to help improve how our ECAM printers and subsystems are built, tested, and scaled.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "This is a hands-on engineering internship. You will spend time both on the manufacturing floor and working directly with engineers to solve real production challenges. You will have the opportunity to contribute to projects involving manufacturing process development, tooling, production workflows, documentation, quality, and continuous improvement.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Work directly with Manufacturing Engineering and Production to identify and solve manufacturing challenges.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Develop and improve manufacturing processes, workflows, tooling, fixtures, and work instructions.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "quality, yield, throughput, cycle time, and manufacturing efficiency",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Assist with structured root-cause analysis and corrective actions for manufacturing issues.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Participate in engineering and design reviews and provide a manufacturing perspective on new designs.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Help develop and maintain manufacturing documentation, including SOPs, assembly instructions, production routers, and test procedures.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate with engineers, technicians, production personnel, and other cross-functional teams.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Own a meaningful manufacturing engineering project from problem definition through implementation and final presentation.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Currently pursuing a Bachelor’s degree in Manufacturing Engineering, Industrial Engineering, Mechanical Engineering, or a related engineering field.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Strong interest in manufacturing, automation, hardware, additive manufacturing, or production engineering.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Ability to learn quickly and work effectively in a fast-paced engineering and manufacturing environment.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Exposure to Lean Manufacturing, Six Sigma, 5S, time studies, process mapping, or other continuous improvement methods.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience with manufacturing processes, tooling/fixture design, assembly, machining, automation, or electromechanical systems.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "During your 10 weeks at Fabric8Labs, you will gain exposure to the challenges of taking advanced hardware from R&D into scaled manufacturing. You’ll work directly with engineers and production teams, gain hands-on experience with complex manufacturing equipment, and see how engineering decisions translate to the factory floor.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "real manufacturing problem",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "and leave Fabric8Labs having made a measurable impact on our manufacturing operation.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a collaborative, cross-functional, and driven team working on cutting-edge technology and advanced manufacturing. Interns will have the opportunity to work directly with experienced engineers, contribute to meaningful projects, and gain exposure to multiple engineering disciplines in a rapidly growing technology company.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING: Startup Gains Global Markets Access",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs produces items like wireless and satellite antennas and liquid-cooled computer processing chips via 3D printing, also called additive manufacturing. The company has in the past contracted with chipmakers to build on-chip cooling systems that pull heat away from the chip’s hottest part.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "The company’s process of electrochemical additive manufacturing, or ECAM, eliminates the need for post-processing while still providing ultra-high-resolution parts. Winfield argued that ECAM has a broad number of uses, making the company attractive to a buyer like TDK.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to being able to draw on TDK’s manufacturing capacity and growing the company’s staff, the acquisition is expected to unlock new markets for Fabric8Labs around the world both for ECAM operations and the potential applications for the company’s products.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "“As data center infrastructure continues to scale and the performance demands on advanced electronics intensify, we envision that by bringing this technology into our global manufacturing network and providing products that determine the performance of next-generation data centers, it will be a significant advantage for our customers,” Saito stated.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs is revolutionizing manufacturing with its proprietary ECAM technology and produces high-performance electronic components at scale.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-fabric8labs/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Fabric8Labs ECAM Liquid Cooling | Double U",
+    "url": "https://www.doubleu-tech.com/case-fabric8labs",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 03 · Fabric8Labs",
+    "url": "https://www.doubleu-tech.com/case-fabric8labs",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs uses electrochemical additive manufacturing (ECAM) to print high-performance metal cold plates for liquid-cooled AI data centers.",
+    "url": "https://www.doubleu-tech.com/case-fabric8labs",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our patented microelectrode array printhead allows for the reliable production of high-quality parts, uniquely combining established technologies to manufacture at a mass scale.",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs to be Acquired by TDK Corporation, Accelerating Electrochemical Additive Manufacturing for Data Center and High-Growth Electronics Markets",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabric8Labs provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to any characteristic protected by federal, state, or local laws.",
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing Co. Fabric8Labs Acquired by TDK - San Diego Business Journal",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Co. Fabric8Labs Acquired by TDK",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "With plans to dramatically scale its production capacity, three-dimensional electronic printing company Fabric8Labs agreed to be acquired by Japanese multinational technology company TDK Corporation.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition, terms undisclosed, came together organically, according to co-founder and CEO Jeff Herman. TDK has been an investor in Fabric8Labs for several years and the two companies have collaborated on product development prior to determining that an acquisition to be mutually beneficial.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "Once the acquisition is fully approved by regulators later this year, Fabric8Labs will continue to operate as a subsidiary of TDK for the foreseeable future, according to Winfield and Herman.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to being able to draw on TDK’s manufacturing capacity and growing the company’s staff, the acquisition is expected to unlock new markets for Fabric8Labs around the world both for ECAM operations and the potential applications for the company’s products.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "With expert support from TrueInsight and Siemens, Fabric8Labs quickly adopted the Altair One intuitive interface, enabling users to leverage HPC with minimal effort. The Altair One gateway’s built-in workload manager – part of the HPCWorks™ software HPC and cloud platform – simplifies queuing and eliminates the need for manual job tracking.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-fabric8labs/",
+    "pass": 3
+   },
+   {
+    "quote": "Altair One, Simcenter and HPCWorks are part of the Siemens Xcelerator business platform of software, hardware and services.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-fabric8labs/",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs Revenue",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Fabric8Labs",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Fabric8Labs?",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Fabric8Labs have?",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "11. Merger/Acquisition",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "quote": "Corrosion isolating electrode array assembly",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs has 150 total employees.",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "quote": "What is Fabric8Labs’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Fabric8Labs is",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs Revenue 2023: $26.9M Est.",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "revenue & acquisition",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs was acquired.",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs revenue",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs has not published its revenue. Growjo puts it at about $26.9M a year (December 2023).",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs CEO, founders & employees",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Jeff Herman founded Fabric8Labs in 2015 and led it as CEO. Fabric8Labs had 77 employees (December 2023, Growjo estimate).",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "What was Fabric8Labs' revenue?",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Growjo estimates Fabric8Labs' revenue at about",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Fabric8Labs have?",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "ソディックはイタリアのPrima Additiveを子会社化した",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "クロージング後、Fabric8LabsはTDKの完全子会社となる予定で、買収完了は規制当局の承認を含む通常の前提条件の充足が条件である",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nikonは2023年、金属3Dプリンター大手SLM Solutionsを買収し、同社を連結子会社化した",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nikonは2021年にMorf3Dの過半数を取得し、2023年に完全子会社化した",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業の業績を見ると、必ずしも右肩上がりではない",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Velo3D | 米国 | 金属LPBF | 財務再編を経てArrayed Additiveが大株主化",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "7-2. 非上場・部門非開示の重要企業",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Bambu Lab | 非上場、推定値のみ | 低価格デスクトップ市場で急成長 |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Creality | 香港上場手続き中 | 目論見書ベースで2025年売上約31.3億元、純損失約1.82億元と報道 |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Formlabs | 非上場 | プロ向けSLA/SLSで強い |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| EOS | 非上場 | 産業用AMの代表企業 |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Carbon | 非上場 | 量産樹脂部品で重要 |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bambu Labは非上場のため、公式な監査済み売上は確認しにくい",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crealityも中国発の低価格3Dプリンターブランドとして世界展開しており、香港証券取引所の上場ヒアリングを通過したと報じられている",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、金属LPBFで注目されたVelo3Dも、経営危機を経て2024年末から2025年にかけて大規模な財務再編を実施し、Arrayed Additive側が債務の株式化により大株主化した",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "金属3DプリンティングのスタートアップFabric8Labsに出資いたしました | 丸の内イノベーションパートナーズ株式会社",
+    "url": "https://marunouchi-innovation.com/news/detail/20251114.html",
+    "pass": 3
+   },
+   {
+    "quote": "With plans to dramatically scale its production capacity, three-dimensional electronic printing company Fabric8Labs agreed to be acquired by Japanese multinational technology company TDK Corporation.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "日本は、家庭用3Dプリンターの量販競争では出遅れた",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、Nikonがドイツの金属3DプリンターメーカーSLM Solutionsを買収した",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "そして日本が狙うべき場所は、後者である",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、世界のプラスチック・金属3Dプリンター業界の全体像、主要企業、売上規模、業界再編、日本企業の買収、Nikonの減損、そして「日本はまだ金型時代なのか」という問いまで含めて整理する",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業の3Dプリンター関連M&A",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "これは、日本企業が得意としてきた「高品質だが高価格」の製造モデルとはかなり違う",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Mimaki | 日本 | フルカラー3Dプリンター | 色再現を活かした模型・医療・教育向け |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Keyence | 日本 | 高精細3Dプリンター | 試作・評価向け",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Roland DG | 日本 | セラミック粉末バインダージェッティング | 2025年発売のPB-600 / PB-400で美術・工芸・建築装飾向けのセラミック造形に展開 |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "※Roland DGのPBシリーズはセラミック粉末を固める方式であり、厳密には樹脂系ではないが、日本のデジタル機器メーカーによる参入例としてここに掲載した",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Nikon SLM Solutions | 日本 / ドイツ | LPBF / SLM | Nikon傘下",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| DMG MORI | 日本 / ドイツ | DED、ハイブリッド加工、SLM | 工作機械とAMの融合 |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Sodick / AltForm（旧Prima Additive） | 日本 / イタリア | 金属PBF、DED、レーザー加工 | ソディック傘下（持分94.35％）",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| Matsuura Machinery | 日本 | 金属積層＋切削 | LUMEXで金型向けに強み |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| JEOL | 日本 | 電子ビーム金属AM | 電子ビーム技術を活かした金属AM |",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Fabric8Labs — Fabric8Labs to be Acquired by TDK Corporation, Accelerating Electrochemical Additive Manufacturing for Data Center and High-Growth Electronics Markets Read more",
+    "url": "https://www.fabric8labs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "TDK、Fabric8Labs, Inc.を買収しデータセンター関連事業を拡大 — Jun 10, 2026 · 今回の買収は、当社の価値創造チェーンによって実現したTDKのトランスフォーメーションの事例です。 TDK VenturesはFabric8Labsのシード期から同社に出資しており、TDKはバリューチェーン全体にわたるシナジー創出に向けた協業を通じて支援してまいりました。",
+    "url": "https://www.tdk.com/ja/news_center/press/20260610_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "金属3DプリンティングのスタートアップFabric8Labsに出資いたしました... — Nov 14, 2025 · 丸の内イノベーションパートナーズは当社が運営するMarunouchi Climate Tech Growth Fund L.P.（以下総称して「MIP」）を通じて 、 次世代金属3Dプリンティング技術を有する米国サンディエゴ発のFabric8Labs, Inc. （以下Fabric8Labs）へ出資いたしました。",
+    "url": "https://marunouchi-innovation.com/news/detail/20251114.html",
+    "pass": 3
+   },
+   {
+    "quote": "27亿元！英特尔曾领投的铜3D打印企业Fabric8Labs被日本TDK收购 — Jun 11, 2026 · 2026年6月11日，据资源库了解，日本电子元件制造商TDK株式会社近日宣布，已与美国电化学增材制造企业Fabric8Labs达成收购协议，交易金额最高达4亿美元。 交易完成后，Fabric8Labs将成为TDK全资子公司。 Fabric8Labs成立于2015年，总部位于美国圣地亚哥，拥有约150名员工。",
+    "url": "https://www.sohu.com/a/1035495017_120723807",
+    "pass": 3
+   },
+   {
+    "quote": "电化学沉积金属3D打印AI散热器，Fabric8Labs被日本TDK斥资4亿美元收购 — 2026年6月12日，南极熊获悉，日本电子巨头TDK宣布将以最高4亿美元（约合28亿人民币）的全现金方式收购美国散热组件初创公司Fabric8Labs。 后者总部位于美国圣地亚哥，拥有专利的电化学增材制造（ECAM）技术，专门为数据中心和半导体行业生产散热管理硬件。",
+    "url": "https://www.163.com/dy/article/KV79O71E051186GP.html",
+    "pass": 3
+   },
+   {
+    "quote": "TDK、Fabric8Labs, Inc.を買収しデータセンター関連事業を拡大 — Jun 10, 2026 · TDK株式会社（社長：齋藤 昇）は、独自の三次元金属構造形成技術である「電気化学的アディティブ・マニュファクチャリング（以下、ECAM）」を有する業界のパイオニア、Fabric8Labs, Inc.（以下、Fabric8Labs）を最大約400百万 米ドルで買収することに関して、最終契約を締結したことを発表します。 この金額には、前払い金と複数年にわたるアーンアウトが含まれています。 Fabric8Labsは、規制当局の承認を含む一般的なクロージング条件を経て、TDKの完全子会社となる予定です。 今回の買収は現中期経営計画における重要な戦略投資となります。",
+    "url": "https://www.tdk.com/ja/news_center/press/20260610_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs to be Acquired by TDK Corporation, Accelerating ... — Jun 15, 2026 · Fabric8Labs enters agreement to join TDK’s global manufacturing network, expanding ECAM production scale for data center and advanced electronics customers.",
+    "url": "https://www.fabric8labs.com/fabric8labs-aqcuired-tdk-scaling-ecam/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Co. Fabric8Labs Acquired by TDK - San Diego ... — Jun 24, 2026 · SAN DIEGO – With plans to dramatically scale its production capacity, three-dimensional electronic printing company Fabric8Labs agreed to be acquired by Japanese multinational technology company TDK Corporation.",
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "pass": 3
+   },
+   {
+    "quote": "TDK、Fabric8Labsを最大4億ドル(約624億円)で買収 - AM Insight Asia — Jun 20, 2026 · TDKがFabric8Labsを最大4億ドルで買収。AIデータセンターの放熱問題に対し、ECAM金属3Dプリンティングがもたらす解決策と、買収の背景にある業界構造の変化を解説する。",
+    "url": "https://aminsightasia.com/ja/news-ja/tdk-acquires-fabric8labs-ecam-data-center-cooling-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs uses Altair One, HPCWorks and Simcenter to ... — Fabric8Labs is revolutionizing manufacturing with its proprietary electrochemical additive manufacturing (ECAM) technology. ECAM is a key enabler across multiple value chains, including electronics, communications systems and semiconductor manufacturing.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-fabric8labs/",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs B200 Case Study | PDF | Metals | 3 D Printing — Fabric8Labs B200 Case Study Fabric8Labs utilizes Electrochemical Additive Manufacturing (ECAM) for high-resolution, pure-copper 3D printing, enabling optimized thermal-hydraulic designs for advanced liquid cooling solutions.",
+    "url": "https://www.scribd.com/document/1070759580/Fabric8Labs-B200-Case-Study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Fabric8Labs ECAM Liquid Cooling | DoubleU-Tech — How Double U connected Fabric8Labs, a US electrochemical additive manufacturing company, with Taiwan's AI server ODM ecosystem — leading to ECAM cold plates in mass production.",
+    "url": "https://www.doubleu-tech.com/case-fabric8labs",
+    "pass": 3
+   },
+   {
+    "quote": "Markets - Fabric8Labs — Our technical experts collaborate with customers to produce AI-optimized 3D ECAM antennas, low loss RF filters and waveguides for high frequency (Ka through Y band) applications that provide higher Gain, HPBW, and VSWR performance.",
+    "url": "https://www.fabric8labs.com/markets/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing - Fabric8Labs — Fabric8Labs operates fleets of ECAM printers to serve a diverse product portfolio and customer base. Each print is continuously monitored at the pixel scale, with real-time print algorithms that drive part quality and in-situ part inspection.",
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs Revenue, Funding & Valuation - prospeo.io — Founded in 2015, the San Diego-based company is at the forefront of advanced manufacturing and is commercializing breakthroughs in material science and processing - reducing manufacturing costs and supporting significant advancements in material quality and manufacturing capabilities.",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs 2026 Company Profile: Valuation, Funding ...Fabric8Labs - 2026 Company Profile, Team, Funding ... - TracxnFabric8Labs Revenue 2023: $26.9M Est. - LATKAFabric8Labs — Company Profile | The Company CheckAnnual Revenue, Growth & Competitor Analysis Report for ...Fabric8Labs Information - RocketReach — Information on valuation, funding, cap tables, investors, and executives for Fabric8Labs.",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs - 2026 Company Profile, Team, Funding ... - TracxnFabric8Labs Revenue 2023: $26.9M Est. - LATKAFabric8Labs — Company Profile | The Company CheckAnnual Revenue, Growth & Competitor Analysis Report for ...Fabric8Labs Information - RocketReach — Sep 13, 2026 · Fabric8Labs is an acquired company based in Chesterbrook (United States), founded in 2015 by Jeff Herman and David Wirth. It opera",
+    "url": "https://tracxn.com/d/companies/fabric8labs/__h9qBIxw6j13Y3PzrXo74AIZFXdVDyP1pPJ7_hPhTTH0",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs Revenue 2023: $26.9M Est. - LATKA — Oct 5, 2026 · Growjo estimates Fabric8Labs' revenue at about $26.9M a year (December 2023). The company hasn't published its own figure. How many employees does Fabric8Labs have? Growjo estimates Fabric8Labs' headcount at about 77 (December 2023). Who founded Fabric8Labs? Jeff Herman founded Fabric8Labs in 2015. 3 estimates.",
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs — Company Profile | The Company Check — Fabric8Labs has raised $126.11 million across 6 funding rounds from investors including Tdk Electronic Components, imec.xpand and NEA. The company has 35 employees as of December 31, 2021.",
+    "url": "https://www.thecompanycheck.com/company/b/fabric8labs/1rnzj5u17yekgnzyu",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The 3D Printing Industry: From 'Prototyping' to 'Mass ... Jun 12, 2026 · Fabric8Labs is a company that possesses ECAM, or Electrochemical Additive Manufacturing, an electrochemical metal 3D printing technology. Founded in 2015, it is a startup based in San Diego, USA.",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "3Dプリンター産業は「試作機」から「量産インフラ」へ｜香川友志",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター産業は「試作機」から「量産インフラ」へ",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nikon、TDKの買収から読む、世界のプラスチック・金属3Dプリンター業界の現在地",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター産業は、かつてのようなガジェット市場ではない。",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "家庭用の低価格プラスチック3Dプリンターは、中国勢が主導権を握り始めている。",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "一方、金属AMは、航空宇宙、防衛、医療、半導体、AIデータセンター、ロボット、金型へ広がっている。",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本は、家庭用3Dプリンターの量販競争では出遅れた。",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、金型、工作機械、電子部品、材料、精密加工、品質保証では、まだ強い。",
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Fabric8Labs (@Fabric8LabsInc) / X Fabric8Labs is heading to #SC25! Join us in St. Louis to see how Electrochemical Additive Manufacturing (ECAM) is transforming thermal management for next-gen data centers — from single-phase DTC liquid cooling to direct-to-silicon two-phase immersion.",
+    "url": "https://x.com/Fabric8LabsInc",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8 (@Fabric8labs) / Posts / X Fabric8labs Location: San Diego, CA Joined: Jun 27, 2024 0 1 29 3D Printed Disruption",
+    "url": "https://x.com/Fabric8labs",
+    "pass": 3
+   },
+   {
+    "quote": "TDK 宣布收購 Fabric8Labs, Inc. 以加速資料中心相關業務 （2026 年 6... Fabric8Labs 是一家擁有專利先進金屬 3D 列印技術——Electrochemical Additive Manufacturing（ECAM，電化學添加製造） 的先驅製造公司。 交易完成後，Fabric8Labs 將成為 TDK 全資子公司。 本交易尚需符合包括監管審批在內的慣例成交條件。",
+    "url": "https://x.com/QQ_Timmy/status/2064745931669741667",
+    "pass": 3
+   },
+   {
+    "quote": "片山幹健（Tomotake Katayama) on X: \"TDKがアメリカのFabric8Labs (2... TDKがアメリカのFabric8Labs (2015年創業)を買収。 買収額はアーンアウト込で最大640億円 (概算4億ドル)。 Fabric8Labsは、独自技術ECAM (電気化学積層造形)を持つディープテックスタートアップ。",
+    "url": "https://x.com/tomotake94/status/2064835154858967532",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8Labs (@Fabric8LabsInc) / X Sep 13, 2021 · Fabric8Labs is heading to #SC25! Join us in St. Louis to see how Electrochemical Additive Manufacturing (ECAM) is transforming thermal management for next-gen data centers — from single-phase DTC liquid cooling to direct-to-silicon two-phase immersion.",
+    "url": "https://x.com/Fabric8LabsInc",
+    "pass": 3
+   },
+   {
+    "quote": "Fabric8 (@Fabric8labs) / Posts / X Jun 27, 2024 · Fabric8labs Location: San Diego, CA Joined: Jun 27, 2024 0 1 29 3D Printed Disruption",
+    "url": "https://x.com/Fabric8labs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Fabric8Labs - LinkedIn Fabric8Labs | 6,407 followers on LinkedIn. Next Generation Additive Manufacturing | Fabric8Labs, Inc. is revolutionizing metal additive manufacturing with its advanced 3D printing technologies.",
+    "url": "https://www.linkedin.com/company/fabric8labs",
+    "pass": 3
+   },
+   {
+    "quote": "Jeff Herman - Commercializing New Additive Manufacturing ...Eric Brown - Engineer at Fabric8Labs | LinkedInJustin P. - Senior Engineer at Fabric8Labs | LinkedInIan Winfield - Fabric8Labs | LinkedInMichael Matthews - Fabric8Labs | LinkedInDavid Pain - Co-Founder & CTO @ Fabric8Labs - We're Hiring ... Fabric8Labs, Inc. is revolutionizing metal additive manufacturing with its advanced 3D printing tec",
+    "url": "https://www.linkedin.com/in/jwherman",
+    "pass": 3
+   },
+   {
+    "quote": "Eric Brown - Engineer at Fabric8Labs | LinkedInJustin P. - Senior Engineer at Fabric8Labs | LinkedInIan Winfield - Fabric8Labs | LinkedInMichael Matthews - Fabric8Labs | LinkedInDavid Pain - Co-Founder & CTO @ Fabric8Labs - We're Hiring ... Fabric8Labs specializes in the use of electrochemical additive manufacturing (ECAM) to sustainably print high-resolution metal parts at scale. Senior Engineer ",
+    "url": "https://www.linkedin.com/in/ericraymerbrown",
+    "pass": 3
+   },
+   {
+    "quote": "Justin P. - Senior Engineer at Fabric8Labs | LinkedInIan Winfield - Fabric8Labs | LinkedInMichael Matthews - Fabric8Labs | LinkedInDavid Pain - Co-Founder & CTO @ Fabric8Labs - We're Hiring ... Senior Engineer at Fabric8Labs · Experience: Fabric8Labs · Education: Penn State University · Location: San Diego · 241 connections on LinkedIn. Strategic operator, transforming vision into results. Cross-f",
+    "url": "https://www.linkedin.com/in/justintpierce",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Fabric8Labs - Facebook Fabric8Labs - Facebook ... Fabric8Labs",
+    "url": "https://www.facebook.com/Fabric8Labs-108727335109069/",
+    "pass": 3
+   },
+   {
+    "quote": "Fbrc8 LLC | Bartlett TN - FacebookLog Into FacebookFacebook - log in or sign up3Dnatives - Fabric8Labs: Metal 3D Printing without Heat ...ON JUNE 10, TDK agreed to buy Fabric8Labs for up to $400 ...3DPrint.com - San Diego-based company Fabric8Labs, which ... Fbrc8 LLC, Bartlett. 655 followers · 155 talking about this. Specialists in 3D printing & scanning, supplies & services, including filament, ",
+    "url": "https://www.facebook.com/fbrc8/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fabric8labs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabric8labs.com/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabric8labs.com/electronics-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabric8labs.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabric8labs.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabric8labs.com/careers/manufacturing-industrial-engineering-intern-summer-2027/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fabric8labs.com/wp-content/uploads/2025/07/Electronics-Manufacturing-Icon-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fabric8labs.com/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tdk.com/ja/news_center/press/20260610_01.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://marunouchi-innovation.com/news/detail/20251114.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sohu.com/a/1035495017_120723807",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrinet.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://factelier.base.shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tdk.com/ja/news_center/press/20260610_01.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/en-US/case-study-fabric8labs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/1070759580/Fabric8Labs-B200-Case-Study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doubleu-tech.com/case-fabric8labs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/fabric8labs-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/171411-85",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/fabric8labs/__h9qBIxw6j13Y3PzrXo74AIZFXdVDyP1pPJ7_hPhTTH0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/fabric8labs.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Fabric8LabsInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Fabric8labs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/QQ_Timmy/status/2064745931669741667",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tomotake94/status/2064835154858967532",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/fabric8labs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jwherman",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ericraymerbrown",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/justintpierce",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Fabric8Labs-108727335109069/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fbrc8/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Fabric8LabsInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Fabric8labs",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Fabric8Labs",
+   "results": [
+    "https://www.fabric8labs.com/",
+    "https://www.fabric8labs.com/about/",
+    "https://www.tdk.com/en/news_center/press/20260610_01.html",
+    "https://www.linkedin.com/company/fabric8labs",
+    "https://tdk-ventures.com/portfolio/industrial-robotics/fabric8labs/",
+    "https://x.com/Fabric8LabsInc",
+    "https://www.3dnatives.com/en/fabric8labs-interview-050220184/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs 日本 導入",
+   "results": [
+    "https://www.fabric8labs.com/",
+    "https://www.tdk.com/ja/news_center/press/20260610_01.html",
+    "https://marunouchi-innovation.com/news/detail/20251114.html",
+    "https://www.sohu.com/a/1035495017_120723807",
+    "https://www.163.com/dy/article/KV79O71E051186GP.html",
+    "https://deeptech.nextblue.com/press/1831",
+    "https://deeptech.nextblue.com/startups/fabric8labs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.fabrinet.jp/",
+    "https://factelier.base.shop/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs Japan",
+   "results": [
+    "https://www.fabric8labs.com/",
+    "https://www.tdk.com/ja/news_center/press/20260610_01.html",
+    "https://www.fabric8labs.com/fabric8labs-aqcuired-tdk-scaling-ecam/",
+    "https://sdbj.com/technology/3d-printing-co-fabric8labs-acquired-by-tdk/",
+    "https://aminsightasia.com/ja/news-ja/tdk-acquires-fabric8labs-ecam-data-center-cooling-ja/",
+    "https://www.japantimes.co.jp/business/2026/06/11/companies/tdk-buys-3d-printing-startup/",
+    "https://eetimes.itmedia.co.jp/ee/articles/2606/11/news080.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs manufacturing customer case study",
+   "results": [
+    "https://resources.sw.siemens.com/en-US/case-study-fabric8labs/",
+    "https://www.scribd.com/document/1070759580/Fabric8Labs-B200-Case-Study",
+    "https://www.doubleu-tech.com/case-fabric8labs",
+    "https://www.fabric8labs.com/markets/",
+    "https://www.fabric8labs.com/manufacturing/",
+    "https://hc2025.hotchips.org/assets/program/conference/day2/62_Fabric8Labs_Matthews_final-v3.pdf",
+    "https://arpa-e.energy.gov/sites/default/files/2025-06/DAY2_5_MATTHEWS.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/fabric8labs-revenue",
+    "https://pitchbook.com/profiles/company/171411-85",
+    "https://tracxn.com/d/companies/fabric8labs/__h9qBIxw6j13Y3PzrXo74AIZFXdVDyP1pPJ7_hPhTTH0",
+    "https://getlatka.com/companies/fabric8labs.com",
+    "https://www.thecompanycheck.com/company/b/fabric8labs/1rnzj5u17yekgnzyu",
+    "https://incfact.com/company/fabric8labs-sandiego-ca/",
+    "https://rocketreach.co/fabric8labs-profile_b4b9281bfb211a9c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Fabric8Labs",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/hirokimiyano",
+    "https://note.com/dashboard",
+    "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/closedalpha/n/n88be599390ae"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Fabric8Labs",
+   "results": [
+    "https://x.com/Fabric8LabsInc",
+    "https://x.com/Fabric8labs",
+    "https://x.com/QQ_Timmy/status/2064745931669741667",
+    "https://x.com/tomotake94/status/2064835154858967532",
+    "https://x.com/semivision_tw/status/2064927848960561239",
+    "https://x.com/semivision_tw/status/2065249984572694530",
+    "https://x.com/tokyonewsmedia/status/2065304434108756311"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Fabric8Labs",
+   "results": [
+    "https://www.linkedin.com/company/fabric8labs",
+    "https://www.linkedin.com/in/jwherman",
+    "https://www.linkedin.com/in/ericraymerbrown",
+    "https://www.linkedin.com/in/justintpierce",
+    "https://www.linkedin.com/in/ian-winfield",
+    "https://www.linkedin.com/in/mcmatthews",
+    "https://www.linkedin.com/in/davidfpain"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Fabric8Labs",
+   "results": [
+    "https://www.facebook.com/Fabric8Labs-108727335109069/",
+    "https://www.facebook.com/fbrc8/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/3Dnatives/posts/fabric8labs-metal-3d-printing-without-heat-powder-or-a-laser/1524767127641247/",
+    "https://www.facebook.com/bradford.manning/videos/on-june-10-tdk-agreed-to-buy-fabric8labs-for-up-to-400-million-and-data-center-c/1784563729283416/",
+    "https://www.facebook.com/3dprintcom/posts/san-diego-based-company-fabric8labs-which-uses-its-proprietary-electrochemical-a/1688074620025991/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs note 社長",
+   "results": [
+    "https://www.fabric8labs.com/",
+    "https://www.cbinsights.com/company/fabric8labs/people",
+    "https://www.theofficialboard.com/org-chart/fabric8labs",
+    "https://rocketreach.co/fabric8labs-management_b4b9281bfb211a9c",
+    "https://www.linkedin.com/in/jwherman",
+    "https://www.crunchbase.com/person/jeff-herman-4",
+    "https://people.equilar.com/bio/person/jeffrey-herman-fabriclabs-inc/28707676"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabric8Labs X 投稿",
+   "results": [
+    "https://x.com/Fabric8LabsInc",
+    "https://x.com/Fabric8labs",
+    "https://www.fabric8labs.com/",
+    "https://www.fabric8labs.com/electronics-manufacturing/",
+    "https://www.instagram.com/f8labs/",
+    "https://www.fabric8labs.com/aerospace/",
+    "https://www.fabric8labs.com/press/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部33頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部33頁・検索13回）"
+ }
+}

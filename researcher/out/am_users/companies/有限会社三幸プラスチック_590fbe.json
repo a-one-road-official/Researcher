@@ -1,0 +1,251 @@
+{
+ "name": "有限会社三幸プラスチック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:57:38.450362+00:00",
+ "official_url": "http://www.sankopla.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "会社案内 | 株式会社 三幸会社情報｜会社概要｜三幸株式会社会社概要｜包装資材・製造・販売・グラビア印刷なら三幸化工株式会社...会社概要 - 関東で高周波ウエルダー、縫製、熱プレス、裁断加工などビ...会社案内 | 株式会社三幸商会株式会社 三幸 プラスチック射出成形、自社開発商品の生産販売 — この50年間絶えず「お客様のニーズにあったものづくり」に邁進してきた結果、汎用樹脂からスーパーエンプラ、日用品から工業製品といったあらゆる分野の金型を手掛け、現在の人財（社員）・設備、そしてお客様との信頼関係を築いてまいりました。 本店所在地 東京都千代田区神田駿河台三丁目3番地4 本社所在地 〒101-0062 東京都千代田区神田駿河台三丁目3番地4 (三幸駿河台ビル) Googleマップを参照する 電話番号 03-5217-1621 (代表) 設立 1955年4月22日 資本金 100百万円",
+    "url": "https://www.miyuki-mold.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜包装資材・製造・販売・グラビア印刷なら三幸化工株式会社...会社概要 - 関東で高周波ウエルダー、縫製、熱プレス、裁断加工などビ...会社案内 | 株式会社三幸商会株式会社 三幸 プラスチック射出成形、自社開発商品の生産販売 — プラスチックラミネートを中心に幅広い素材の包装資材を企画・デザインから製造販売までトータルに手がけています。 取引先は、大手食品メーカー、量販店、商社など多岐にわたっており、それだけに当社へのニーズは多種多様です。 株式会社三幸ポライトの会社概要です。 代表挨拶Greetingホームページをご覧いただき、誠にありがとうございます。 弊社は創業から一貫してビニール製品の加工を主軸として営業しております。 Sep 30, 2025 · 1957年の創業以来、合成樹脂材料を取り扱う専門商社として事業基盤を築き、その後は成形機・周辺機器や溶射材へも事業領域を広げ",
+    "url": "https://www.sanko21.co.jp/pages/47/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 関東で高周波ウエルダー、縫製、熱プレス、裁断加工などビ...会社案内 | 株式会社三幸商会株式会社 三幸 プラスチック射出成形、自社開発商品の生産販売 — 株式会社三幸ポライトの会社概要です。 代表挨拶Greetingホームページをご覧いただき、誠にありがとうございます。 弊社は創業から一貫してビニール製品の加工を主軸として営業しております。 Sep 30, 2025 · 1957年の創業以来、合成樹脂材料を取り扱う専門商社として事業基盤を築き、その後は成形機・周辺機器や溶射材へも事業領域を広げながら、日本のものづくり産業の発展とともに歩みを重ねてまいりました。 プラスチック射出成形、自社開発商品の生産販売 当社は、外観製品や透明品を得意分野として、お客様に満足していただける様に 努力、研究し、技術の高揚を目指しています。 自社開発商品なども手掛け、モノ造のノウハウと技術、生",
+    "url": "https://sanko-po.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社三幸プラスチック - 会社概要 — プラスチック切削加工メ−カ−です。 精密切削加工を中心に試作から量産まで対応しております。 又エンジニアリングプラスチックの素材販売（必要サイズのカット販売PEEK・PPS・POMなども）行っております。",
+    "url": "https://www.atengineer.com/pr/sankopla/company",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sankopla.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/24924/product/detail/83418/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://san-ss.co.jp/service/plastickanagata/plasticseikeihin-ryousan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lefixea.jp/mfg/articles/plastic-prototype-order4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyuki-mold.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko21.co.jp/pages/47/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanko-po.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-inc.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankoukk.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankosha-mfg.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三幸プラスチック 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/24924/product/detail/83418/",
+    "https://san-ss.co.jp/service/plastickanagata/plasticseikeihin-ryousan",
+    "https://lefixea.jp/mfg/articles/plastic-prototype-order4",
+    "http://www.sanko2000.com/manufacturer/m02",
+    "https://injection-plastic.jp/",
+    "https://www.miyuki-mold.co.jp/",
+    "http://www.kksanko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三幸プラスチック 会社概要 事業内容",
+   "results": [
+    "https://www.miyuki-mold.co.jp/company/",
+    "https://www.sanko21.co.jp/pages/47/",
+    "https://sanko-po.com/company/",
+    "https://www.atengineer.com/pr/sankopla/company",
+    "https://www.sanko-inc.co.jp/about/company/",
+    "https://www.sks.co.jp/about/",
+    "http://www.kksanko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三幸プラスチック お問い合わせ メール",
+   "results": [
+    "https://www.sanko-inc.co.jp/contact/",
+    "https://sankoukk.com/contact/",
+    "https://sankosha-mfg.com/contact/",
+    "https://www.sanko-inds.co.jp/pages/4/",
+    "https://sankomeat.com/contact/",
+    "https://www.miyuki-mold.co.jp/contact/",
+    "https://www.sks.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三幸プラスチック",
+   "results": [
+    "https://note.com/sanko_denki",
+    "https://note.com/sankodenshi",
+    "https://note.com/sanko_denki/n/nceae19771fb6",
+    "https://note.com/tojo_tokiaki/n/n591b885ab1c4",
+    "https://note.com/sanko_denki/n/ndd59bdb04009",
+    "https://note.com/crescent_bd/n/nb4750bd9cba4",
+    "https://note.com/sugoiinc/n/n582d0413cd53"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三幸プラスチック",
+   "results": [
+    "https://x.com/TokiwaL/status/1825429201664844197",
+    "https://x.com/SANKO_TRADING",
+    "https://x.com/TokiwaL/status/1774659679496655025",
+    "https://x.com/sanko_mamakari",
+    "https://x.com/TokiwaL/status/1796398294467551264",
+    "https://x.com/TokiwaL/status/1794972990062674128",
+    "https://x.com/sankoh72929273"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三幸プラスチック",
+   "results": [
+    "https://jp.linkedin.com/company/sankosemiconductor",
+    "https://jp.linkedin.com/in/takahiro-maeda-a60624139",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/games/wend/?skipRedirect=true",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三幸プラスチック",
+   "results": [
+    "https://www.facebook.com/SankouCorp/",
+    "https://www.facebook.com/sankoglobal/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/sanko1235/",
+    "https://www.facebook.com/miyukiacryl/",
+    "https://www.facebook.com/kouhei.sasano2/",
+    "https://www.facebook.com/uenoharashishokokai/posts/373900983411881/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三幸プラスチック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.sks.co.jp/about/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://www.sanko-inc.co.jp/about/message/",
+    "https://www.sks.co.jp/",
+    "https://www.miyuki-mold.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三幸プラスチック X 投稿",
+   "results": [
+    "https://x.com/sankoseika/status/1995327009904525399",
+    "https://x.com/sankoseika/status/2039183494509957601",
+    "https://search.yahoo.co.jp/realtime/search/三幸製菓/",
+    "https://www.miyuki-mold.co.jp/",
+    "http://www.kksanko.co.jp/",
+    "https://sankohdenki.com/content.aspx?pg=m3",
+    "https://www.sks.co.jp/category/resin-material/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

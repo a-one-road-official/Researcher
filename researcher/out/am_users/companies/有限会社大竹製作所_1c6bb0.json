@@ -1,0 +1,908 @@
+{
+ "name": "有限会社大竹製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:34:10.004469+00:00",
+ "official_url": "http://www.ohtake-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　中川　周三",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "会社所在地",
+    "value": "〒350-0214　埼玉県坂戸市千代田5-3-16 TEL：049-281-3577 FAX：049-289-0297",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "1,000m²",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "10名",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "募集人員",
+    "value": "1～2名",
+    "url": "https://www.ohtake-ss.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "試作品製作、金型・治具製作、レーザー加工、機械加工、プレス加工、鍍金、塗装",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "理研化機工業株式会社 株式会社Highlanders 株式会社椿本スプロケット インター精工株式会社 タカハ機工株式会社 日本コンラックス株式会社 株式会社椿本チエイン 埼玉工業株式会社 株式会社YDM 本田技研工業株式会社 株式会社ツール・ディポ",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新たな価値を意識した「ものづくり」により、社員一人ひとりが「働きがい」と「達成感」を得られるとともに、製品、サービスを通じて地域社会に貢献できるように努めます",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品開発により、BtoC事業に取り組む",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品が坂戸市まちづくり応援寄付謝礼品（ふるさと納税）に登録される",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品が坂戸市の「さかど自慢の逸品」に登録される",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本テレビ「ぶらり途中下車の旅」で自社製品「カマキリトング」が紹介される",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "NHKテレビ「あさイチ」で自社製品「カマキリトング」が紹介される",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "大竹製作所では、自社製品（オリジナル製品）を通じて",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "自分が製作した部品が売れて、お客様の製品に使用されていることに責任と喜びを感じています",
+    "url": "https://www.ohtake-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "その後、農業機械の分野で独創的でユニークな製品開発を続けてまいりました",
+    "url": "https://otake-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "現在では水田中耕除草機、水田溝切機、インペラ式籾摺機、籾摺精米機など他社にはない製品の開発、製造、販売をしています",
+    "url": "https://otake-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "・当社が取り扱う製品・サービスに関するご案内をする為",
+    "url": "https://otake-ss.co.jp/form01/",
+    "pass": 3
+   },
+   {
+    "quote": "・新製品の開発、及び、そのマーケティング分析をする為",
+    "url": "https://otake-ss.co.jp/form01/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ベテランから若手社員まで、少数精鋭体制によるフットワークの軽さにより何事にもフレキシブルに対応し、品質管理はもちろんのこと、多品種・小ロット生産、短納期など多様化するお客様のお困りごとを解決できるように努めます",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、試作品製作・金型製作・レーザー加工・機械加工・プレス加工などを行なっています",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や精密板金の試作品製作から金型・治具類の製作まで、充実した設備によりお客様のあらゆるニーズにお応えいたします",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では試作品製作・金型製作・レーザー加工・機械加工・プレス加工などを行なっています",
+    "url": "https://www.ohtake-ss.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作、金型・治具製作、レーザー加工、機械加工、プレス加工、鍍金、塗装",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年度ものづくり中小企業・小規模事業者試作開発等支援事業実施",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・金型製作、金属加工、レーザー加工なら有限会社大竹製作所",
+    "url": "https://www.ohtake-ss.co.jp/facility/%E3%83%AF%E3%82%A4%E3%83%A4%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5%E6%A9%9F-2/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・金型製作、金属加工、レーザー加工なら有限会社大竹製作所",
+    "url": "https://www.ohtake-ss.co.jp/facility/%E7%82%AD%E9%85%B8%E3%82%AC%E3%82%B9%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%8A%A0%E5%B7%A5%E6%A9%9F/",
+    "pass": 1
+   },
+   {
+    "quote": "所 在 地 7350-0214 埼玉県坂戸市千代田5-3-16 小規模事業者試作開発等支援事業実施",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作品・金型・治具類製作 / レーザー・機械加工",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "、試作品・金型・治具類製作、レーザー",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "[M 多品種・小ロットの生産にも対応致します",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "医療部品、食品システム部品、弱電関連部品、建築部品等の多品種少量～中量生産",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "食品装置部品、トラック部品、建設機械部品、自動車部品等の試作～量産",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "医療部品、弱電関連部品、トラック部品等の試作～量産",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、試作品製作・金型製作・レーザー加工・機械加工・プレス加工などを行なっています",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や精密板金の試作品製作から金型・治具類の製作まで、充実した設備によりお客様のあらゆるニーズにお応えいたします",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "関越自動車道鶴ヶ島IC下車10分",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では試作品製作・金型製作・レーザー加工・機械加工・プレス加工などを行なっています",
+    "url": "https://www.ohtake-ss.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作、金型・治具製作、レーザー加工、機械加工、プレス加工、鍍金、塗装",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "■関越自動車道鶴ヶ島IC下車10分",
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/facility/%E3%83%AF%E3%82%A4%E3%83%A4%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5%E6%A9%9F-2/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・金型製作、金属加工、レーザー加工なら有限会社大竹製作所",
+    "url": "https://www.ohtake-ss.co.jp/facility/%E3%83%AF%E3%82%A4%E3%83%A4%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5%E6%A9%9F-2/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社大竹製作所｜金属加工・レーザー加工・金型製作",
+    "url": "https://www.ohtake-ss.co.jp/facility/%E7%82%AD%E9%85%B8%E3%82%AC%E3%82%B9%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%8A%A0%E5%B7%A5%E6%A9%9F/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・金型製作、金属加工、レーザー加工なら有限会社大竹製作所",
+    "url": "https://www.ohtake-ss.co.jp/facility/%E7%82%AD%E9%85%B8%E3%82%AC%E3%82%B9%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%8A%A0%E5%B7%A5%E6%A9%9F/",
+    "pass": 1
+   },
+   {
+    "quote": "| ホンダエンジニアリング株式会社 / 株式会社椿本チエイン / 株式会社構本スプロケット",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "株式会社ツール・ディポ / 日本自動車連盟(JAF) 他",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "画関越自動車道稔ヶ伺IC下車10分",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作品・金型・治具類製作 / レーザー・機械加工",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "、試作品・金型・治具類製作、レーザー",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "単型 自動車塗装ライン用治具 コーヒーミル用機関車模型",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "医療部品、トラック部品、自動車部品、新幹線部品等の量産",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "医療部品、食品システム部品、弱電関連部品、建築部品等の多品種少量～中量生産",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "食品装置部品、トラック部品、建設機械部品、自動車部品等の試作～量産",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "医療部品、弱電関連部品、トラック部品等の試作～量産",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：ステンレス 板厚：1.0mm サイズ：約22cm",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス 板厚：1.0mm サイズ：約19cm",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス 板厚：1.0mm サイズ：約16cm",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス 板厚：0.8mm サイズ：約11cm",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス 板厚：0.5mm サイズ：約12cm",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス 板厚：0.5mm サイズ：約5cm",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス 板厚：1.2mm サイズ：約23cm",
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CADCAM",
+    "url": "https://www.ohtake-ss.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "2次元CADCAM",
+    "url": "https://www.ohtake-ss.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CADCAM NTTデータ 1 Space-E",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3次元CADCAM NTTデータ 1 (CATIA_OEM)",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2次元CADCAM 三菱電機 1 Cam-Magic LA",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1 2次元CADCAM アンドール 1 CAMCORE handy",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1 2次元CADCAM アマダ 1 HIP21",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お電話またはメールフォームより、採用担当：中川までご連絡お願いいたします",
+    "url": "https://www.ohtake-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の方は、下記よりお電話・またはお問い合わせフォームよりご応募お願いいたします",
+    "url": "https://www.ohtake-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail / info@ohtake-ss.co.jp",
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームでのお問い合わせ - 大竹製作所",
+    "url": "https://otake-ss.co.jp/mailform1/",
+    "pass": 3
+   },
+   {
+    "quote": "お見積り・お問い合わせ｜株式会社 大竹製作所",
+    "url": "https://www.otake-mfg.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは、こちらで受付しております",
+    "url": "https://www.otake-mfg.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "図面はPDFのメール添付またはFAXにてお送りください",
+    "url": "https://www.otake-mfg.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社へのお問い合わせ時、サービスお申込み時",
+    "url": "https://www.otake-mfg.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせいただいた内容によっては回答までに時間を要する場合があります",
+    "url": "https://otake-ss.co.jp/form01/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせについては、平日営業時間内に順次対応させていただきます",
+    "url": "https://otake-ss.co.jp/form01/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容により、ご返信までお時間をいただく場合やご返信しかねる場合、お電話差し上げる場合などもございます",
+    "url": "https://otake-ss.co.jp/form01/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品 一覧 - 大竹製作所 — 製品 一覧 - 大竹製作所 大竹製作所 https://otake-ss.co.jp > catalog-list",
+    "url": "https://otake-ss.co.jp/catalog-list/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 大竹製作所 ｜金属加工・レーザー加工・金型製作 — 有限会社 大竹製作所 ｜金属加工・レーザー加工・金型製作 有限会社大竹製作所 https://www.ohtake-ss.co.jp",
+    "url": "https://www.ohtake-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 大竹製作所 — 会社概要 - 大竹製作所 大竹製作所 https://otake-ss.co.jp > company",
+    "url": "https://otake-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社大竹製作所 - メトリー — 株式 会社大竹製作所 - メトリー Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/80335/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 大竹製作所 の 会社概要 - マイナビ転職 — 有限会社 大竹製作所 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社大竹製作所 - J-Stage — 株式 会社大竹製作所 - J-Stage J-Stage https://www.jstage.jst.go.jp > article > bimi > _pdf > -char",
+    "url": "https://www.jstage.jst.go.jp/article/bimi/20/1/20_30/_pdf/-char/ja",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜株式会社 大竹製作所 — 会社概要 ｜株式会社 大竹製作所 otake-mfg.com https://www.otake-mfg.com > company",
+    "url": "https://www.otake-mfg.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "メール フォームでの お問い合わせ - 大竹製作所 — メール フォームでの お問い合わせ - 大竹製作所 大竹製作所 https://otake-ss.co.jp > mailform1",
+    "url": "https://otake-ss.co.jp/mailform1/",
+    "pass": 3
+   },
+   {
+    "quote": "お見積り・ お問い合わせ ｜株式会社 大竹製作所 — お見積り・ お問い合わせ ｜株式会社 大竹製作所 otake-mfg.com https://www.otake-mfg.com > contact",
+    "url": "https://www.otake-mfg.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "農業機械 お問い合わせ - 大竹製作所 — 農業機械 お問い合わせ - 大竹製作所 大竹製作所 https://otake-ss.co.jp > form01",
+    "url": "https://otake-ss.co.jp/form01/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ contact - 有限会社大竹製作所 — お問い合わせ contact - 有限会社大竹製作所 有限会社大竹製作所 https://www.ohtake-ss.co.jp > contact",
+    "url": "https://www.ohtake-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 大竹製作所 | 企業詳細 - FOOD TOWN — 株式会社 大竹製作所 | 企業詳細 - FOOD TOWN food-town.jp https://food-town.jp > customer > corporation > detail",
+    "url": "https://food-town.jp/customer/corporation/detail/m1368/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "大竹製作所 | Sakado-shi Saitama - Facebook 大竹製作所 | Sakado-shi Saitama - Facebook Facebook https://www.facebook.com > ohtakeworks",
+    "url": "https://www.facebook.com/ohtakeworks/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "当店で使っているカマキリピンセットのメーカー、 大竹製作所 ... 当店で使っているカマキリピンセットのメーカー、 大竹製作所 ... Facebook https://www.facebook.com > species.bar > posts > 当店で...",
+    "url": "https://www.facebook.com/species.bar/posts/%E5%BD%93%E5%BA%97%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%AB%E3%83%9E%E3%82%AD%E3%83%AA%E3%83%94%E3%83%B3%E3%82%BB%E3%83%83%E3%83%88%E3%81%AE%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%95%E3%82%93%E3%81%AE%E6%96%B0%E4%BD%9C%E6%98%86%E8%99%AB%E3%81%AE%E3%83%9E%E3%83%89%E3%83%A9%E3%83%BC%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E3%83%88%E3%83%B3%E3%83%9C%E3%82%AF%E3%83%AF%E3%82%AC%E3%82%BF%E3%82%AA%E3%82%AA%E3%83%9F%E3%82%BA%E3%82%A2%E3%82%AA%E3%81%9D%E3%81%97%E3%81%A6%E3%83%A4%E3%83%A2%E3%83%AA%E6%98%86%E8%99%AB%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E6%9E%A0%E3%81%A9%E3%82%8C%E3%82%82%E3%81%99%E3%81%94%E3%81%8F%E7%B4%A0/1259819553028277/",
+    "pass": 3
+   },
+   {
+    "quote": "【 大竹製作所 の米籾摺り機】   インペラ籾摺り機 ... - Facebook 【 大竹製作所 の米籾摺り機】   インペラ籾摺り機 ... - Facebook Facebook https://www.facebook.com > noukinavi > posts > 大竹製...",
+    "url": "https://www.facebook.com/noukinavi/posts/%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AE%E7%B1%B3%E7%B1%BE%E6%91%BA%E3%82%8A%E6%A9%9F%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%A9%E7%B1%BE%E6%91%BA%E3%82%8A%E6%A9%9F-%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80-%EF%BD%86%EF%BD%9320%EF%BD%92%EF%BD%93%EF%BD%8D%E3%81%8A%E7%B1%B3%E3%82%92%E8%87%AA%E5%AE%85%E3%81%A7%E6%89%8B%E8%BB%BD%E3%81%AB%E7%B1%BE%E6%91%BA%E3%82%8A%E5%87%BA%E6%9D%A5%E3%82%8B%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%81%A7%E3%81%AE%E5%8F%97%E5%85%A5%E6%A4%9C%E6%9F%BB%E3%81%AB%E3%82%82%E6%9C%80%E9%81%A9%E5%AE%B6%E5%BA%AD%E7%94%A810/990505779742706/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ohtake-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/original/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/facility/%E3%83%AF%E3%82%A4%E3%83%A4%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5%E6%A9%9F-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/facility/%E7%82%AD%E9%85%B8%E3%82%AC%E3%82%B9%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%8A%A0%E5%B7%A5%E6%A9%9F/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ohtake-ss.co.jp/common/pdf/ohtake.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/common/img/nav_03_n.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/common/img/nav_04_n.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_01-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_02-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_03-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_04-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_05-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_06-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_07-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product01_08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product02_01-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ohtake-ss.co.jp/wp-content/uploads/2015/11/product02_02-306x220.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otake-ss.co.jp/catalog-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otake-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/80335/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/435183/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otake-ss.co.jp/mailform1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otake-mfg.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otake-ss.co.jp/form01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ohtakeworks/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/species.bar/posts/%E5%BD%93%E5%BA%97%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%AB%E3%83%9E%E3%82%AD%E3%83%AA%E3%83%94%E3%83%B3%E3%82%BB%E3%83%83%E3%83%88%E3%81%AE%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%95%E3%82%93%E3%81%AE%E6%96%B0%E4%BD%9C%E6%98%86%E8%99%AB%E3%81%AE%E3%83%9E%E3%83%89%E3%83%A9%E3%83%BC%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E3%83%88%E3%83%B3%E3%83%9C%E3%82%AF%E3%83%AF%E3%82%AC%E3%82%BF%E3%82%AA%E3%82%AA%E3%83%9F%E3%82%BA%E3%82%A2%E3%82%AA%E3%81%9D%E3%81%97%E3%81%A6%E3%83%A4%E3%83%A2%E3%83%AA%E6%98%86%E8%99%AB%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E6%9E%A0%E3%81%A9%E3%82%8C%E3%82%82%E3%81%99%E3%81%94%E3%81%8F%E7%B4%A0/1259819553028277/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/noukinavi/posts/%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AE%E7%B1%B3%E7%B1%BE%E6%91%BA%E3%82%8A%E6%A9%9F%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%A9%E7%B1%BE%E6%91%BA%E3%82%8A%E6%A9%9F-%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80-%EF%BD%86%EF%BD%9320%EF%BD%92%EF%BD%93%EF%BD%8D%E3%81%8A%E7%B1%B3%E3%82%92%E8%87%AA%E5%AE%85%E3%81%A7%E6%89%8B%E8%BB%BD%E3%81%AB%E7%B1%BE%E6%91%BA%E3%82%8A%E5%87%BA%E6%9D%A5%E3%82%8B%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%81%A7%E3%81%AE%E5%8F%97%E5%85%A5%E6%A4%9C%E6%9F%BB%E3%81%AB%E3%82%82%E6%9C%80%E9%81%A9%E5%AE%B6%E5%BA%AD%E7%94%A810/990505779742706/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大竹製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://otake-ss.co.jp/catalog-list/",
+    "https://www.ohtake-ss.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://ootake-ss.co.jp/technology/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://metoree.com/companies/80335/",
+    "https://www.otake-mfg.com/production.html",
+    "https://www.otake-mfg.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "大竹製作所 会社概要 事業内容",
+   "results": [
+    "https://otake-ss.co.jp/company/",
+    "https://metoree.com/companies/80335/",
+    "https://tenshoku.mynavi.jp/company/435183/",
+    "https://www.jstage.jst.go.jp/article/bimi/20/1/20_30/_pdf/-char/ja",
+    "https://www.otake-mfg.com/company.html",
+    "https://food-town.jp/customer/corporation/detail/m1368/",
+    "https://toranet.jp/viewjob/039f31c053ad4862/",
+    "https://ootake-ss.co.jp/wp/wp-content/uploads/2019/05/%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80-%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85.pdf",
+    "https://kaijiwire.jp/companies/9180001098082",
+    "http://www.otake-mfg.com/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "大竹製作所 お問い合わせ メール",
+   "results": [
+    "https://otake-ss.co.jp/mailform1/",
+    "https://www.otake-mfg.com/contact.html",
+    "https://otake-ss.co.jp/form01/",
+    "https://www.ohtake-ss.co.jp/contact/",
+    "https://food-town.jp/customer/corporation/detail/m1368/",
+    "https://ootake-ss.co.jp/contact/",
+    "https://metoree.com/companies/80335/",
+    "https://www.otake-k.co.jp/contact/",
+    "https://ootake-unso.com/contact/",
+    "http://www.otake-mfg.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 大竹製作所",
+   "results": [
+    "https://note.com/monojirei/n/n6109154d588b",
+    "https://note.com/ryutaro0306/n/nc188744675c4",
+    "https://note.com/tsukinoco_hibi/n/n0828d69a7603",
+    "https://note.com/34craft/n/n909f44fa673b",
+    "https://note.com/piro_2024/n/nb4786a81e383",
+    "https://note.com/quontier/n/n426973f8fdc4",
+    "https://note.com/thekingofmouse/n/nf148e8306bca",
+    "https://note.com/thekingofmouse/n/n02e156174330",
+    "https://note.com/medielite/n/n26a7aba857a4",
+    "https://note.com/chopstickdiary/n/n31852d0a134e"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 大竹製作所",
+   "results": [
+    "https://x.com/saitamazoo_tw/status/1781215862516785520",
+    "https://x.com/Yotake_19",
+    "https://x.com/masumin147/status/2059660045990998397",
+    "https://x.com/tokichaen",
+    "https://x.com/akanelucky7/status/2057987687232237590",
+    "https://x.com/anteico",
+    "https://x.com/pikarukun_22",
+    "https://x.com/kaze_kobo",
+    "https://x.com/strap_app",
+    "https://x.com/hashtag/大竹製作所"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 大竹製作所",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/%E6%95%AC%E4%B8%80",
+    "https://bg.linkedin.com/in/ivan-chomakov-1762981b4",
+    "https://nl.linkedin.com/in/floor-van-benthum-864b6815b/nl",
+    "https://at.linkedin.com/in/tessa-sonnema-7b3451b8/en",
+    "https://jp.linkedin.com/in/%E9%81%94%E4%B9%9F-%E5%A4%A7%E7%AB%B9-b3a8a2162",
+    "https://nl.linkedin.com/in/angelo-helmes",
+    "https://www.linkedin.com/pub/dir/%E6%98%8C%E5%BC%98/+",
+    "https://ae.linkedin.com/in/natasha-emily-vikram-081b5a137",
+    "https://www.linkedin.com/pub/dir/%E7%AB%A0%E5%A4%AA%E9%83%8E/+"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 大竹製作所",
+   "results": [
+    "https://www.facebook.com/ohtakeworks/?locale=ja_JP",
+    "https://www.facebook.com/species.bar/posts/%E5%BD%93%E5%BA%97%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%AB%E3%83%9E%E3%82%AD%E3%83%AA%E3%83%94%E3%83%B3%E3%82%BB%E3%83%83%E3%83%88%E3%81%AE%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%95%E3%82%93%E3%81%AE%E6%96%B0%E4%BD%9C%E6%98%86%E8%99%AB%E3%81%AE%E3%83%9E%E3%83%89%E3%83%A9%E3%83%BC%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E3%83%88%E3%83%B3%E3%83%9C%E3%82%AF%E3%83%AF%E3%82%AC%E3%82%BF%E3%82%AA%E3%82%AA%E3%83%9F%E3%82%BA%E3%82%A2%E3%82%AA%E3%81%9D%E3%81%97%E3%81%A6%E3%83%A4%E3%83%A2%E3%83%AA%E6%98%86%E8%99%AB%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E6%9E%A0%E3%81%A9%E3%82%8C%E3%82%82%E3%81%99%E3%81%94%E3%81%8F%E7%B4%A0/1259819553028277/",
+    "https://www.facebook.com/noukinavi/posts/%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AE%E7%B1%B3%E7%B1%BE%E6%91%BA%E3%82%8A%E6%A9%9F%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%A9%E7%B1%BE%E6%91%BA%E3%82%8A%E6%A9%9F-%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80-%EF%BD%86%EF%BD%9320%EF%BD%92%EF%BD%93%EF%BD%8D%E3%81%8A%E7%B1%B3%E3%82%92%E8%87%AA%E5%AE%85%E3%81%A7%E6%89%8B%E8%BB%BD%E3%81%AB%E7%B1%BE%E6%91%BA%E3%82%8A%E5%87%BA%E6%9D%A5%E3%82%8B%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%81%A7%E3%81%AE%E5%8F%97%E5%85%A5%E6%A4%9C%E6%9F%BB%E3%81%AB%E3%82%82%E6%9C%80%E9%81%A9%E5%AE%B6%E5%BA%AD%E7%94%A810/990505779742706/",
+    "https://www.facebook.com/shuzo.nakagawa.3/",
+    "https://www.facebook.com/paddyfield.kome/posts/%E6%9C%AC%E6%97%A5%E3%81%AF%E7%9F%A5%E4%BA%BA%E3%81%AE%E6%89%80%E3%81%AB%E4%B9%97%E7%94%A8%E3%81%AE%E6%B0%B4%E7%94%B0%E9%99%A4%E8%8D%89%E6%A9%9F%E3%81%AE%E3%83%87%E3%83%A2%E6%A9%9F%E3%81%8C%E6%9D%A5%E3%82%8B%E3%81%A8%E3%81%84%E3%81%86%E3%81%93%E3%81%A8%E3%81%A7%E4%B8%80%E7%B7%92%E3%81%AB%E3%82%82%E3%81%AE%E3%82%92%E8%A6%8B%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E8%A6%8B%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%84%E3%81%9F%E3%81%AE%E3%81%AF%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%95%E3%82%93%E3%81%AE%E6%B0%B4%E7%94%B0%E4%B9%97%E7%94%A8%E9%99%A4%E8%8D%89%E6%A9%9Fjj-1%E4%BB%96%E3%81%AE%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC/726007094721011/?locale=ja_JP",
+    "https://www.facebook.com/blaze.inc.jp/videos/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F%E7%AC%AC%E4%BA%8C%E5%BC%BE%EF%B8%8F%E5%85%8D%E8%A8%B1%E4%B8%8D%E8%A6%81%E3%81%AE%E5%9B%9B%E8%BC%AA%E7%89%B9%E5%AE%9A%E5%B0%8F%E5%9E%8B%E5%8E%9F%E4%BB%98%E3%83%96%E3%83%AC%E3%82%A4%E3%82%BA%E3%82%A4%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%82%88%E3%81%8F%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8F%E8%B3%AA%E5%95%8F%E3%82%92%E3%81%BE%E3%81%A8%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E9%80%B1%E6%9C%AB%E3%81%AF%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E3%81%A8%E4%BA%AC%E9%83%BD%E5%BA%9C%E3%81%A7%E8%A9%A6%E4%B9%97%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%EF%B8%8F1%EF%B8%8F%E2%83%A3202611/998438752604199/",
+    "https://www.facebook.com/100076161724167/posts/%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/153960330393969/",
+    "https://www.facebook.com/ohtakeworks/posts/%E3%83%9E%E3%83%89%E3%83%A9%E3%83%BC%E3%81%AB%E6%96%B0%E8%89%B2%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%81%8C%E4%BB%B2%E9%96%93%E5%85%A5%E3%82%8A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%81%AB%E3%81%84%E3%81%8B%E3%81%8C%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8Bec%E3%82%B5%E3%82%A4%E3%83%88/1371001611329928/",
+    "https://www.facebook.com/inabafoods/posts/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AB%E3%81%94%E6%8A%95%E7%A8%BF%E9%A0%82%E3%81%84%E3%81%9F%E6%96%99%E7%90%86%E5%86%99%E7%9C%9F%E3%83%AC%E3%82%B7%E3%83%94ponpei78-%E6%A7%98-%E3%82%BF%E3%82%B3%E3%82%B9%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3-%E3%83%86%E3%83%AC%E3%83%92%E3%82%99%E3%81%A6%E3%82%99%E3%82%82%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%A6%E8%A9%B1%E9%A1%8C%E3%81%AE-%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80%E6%A7%98%E3%81%AE%E5%8F%AF%E6%84%9B%E3%81%99%E3%81%8E%E3%82%8B%E3%82%A4%E3%83%8C%E3%83%88%E3%83%B3%E3%82%B0%E3%81%A8-%E3%81%84%E3%81%AA%E3%81%AF%E3%82%99%E4%BA%BA%E6%B0%97%E5%95%86%E5%93%81%E3%81%AE/1298575582007973/",
+    "https://www.facebook.com/100076161724167/posts/%E6%9C%AC%E6%97%A510%E6%9C%888%E6%97%A5%E5%8D%88%E5%89%8D11%E6%99%82%E3%82%88%E3%82%8A360%E5%BA%A6%E3%81%AE%E6%B2%A1%E5%85%A5%E6%84%9F%E3%81%A7%E4%B8%96%E7%95%8C%E5%88%9D%E3%81%AE%E6%8A%80%E8%A1%93ororu%E3%81%AE%E3%81%82%E3%82%8B%E6%9C%AA%E6%9D%A5%E3%82%92%E4%BD%93%E9%A8%93%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%90%E3%83%BC%E3%83%81%E3%83%A3%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9Fororu-virtual-/108713094918693/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "大竹製作所 note 社長",
+   "results": [
+    "https://note.com/monojirei/n/n6109154d588b",
+    "https://otake-ss.co.jp/company/",
+    "https://note.com/zenkonkan_ohtake",
+    "https://n-simpo.co.jp/maker/28068/",
+    "https://note.com/otake_masato",
+    "https://lib.aibsc.jp/pickup/2013/",
+    "https://www.youtube.com/channel/UCcemv6iv6mD7LnuBpfEe-vg",
+    "https://www.otake-mfg.com/company.html",
+    "https://www.shin-norin.co.jp/?p=52255",
+    "http://www.otake-mfg.com/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "大竹製作所 X 投稿",
+   "results": [
+    "https://otake-ss.co.jp/",
+    "https://www.youtube.com/channel/UCcemv6iv6mD7LnuBpfEe-vg",
+    "https://www.otake-mfg.com/",
+    "https://search.rakuten.co.jp/search/mall/%E5%A4%A7%E7%AB%B9%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "https://order.stg.apps.otake.flares.jp/",
+    "https://food-town.jp/customer/corporation/detail/m1368/",
+    "https://otake-ss.co.jp/topics/agriculture/5498/",
+    "https://x.com/hashtag/大竹製作所",
+    "https://x.com/machikado_bb/status/884417756719755264",
+    "https://otake-ss.co.jp/news/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像13件／外部11頁・検索9回）"
+ }
+}

@@ -1,0 +1,537 @@
+{
+ "name": "株式会社山製作所 本社工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:35:59.351282+00:00",
+ "official_url": "http://www.yamaseisakusyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役 CEO",
+    "value": "山﨑 洋一郎",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "50人（社員35名、パート15名）",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密機械部品切削加工",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "産業機械メーカー、医療機器メーカー、空圧機器メーカー、 光学機器メーカー、釣り具メーカー、通信機器メーカー、ロボット機器メーカー。",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "企業活動や製品が及ぼす環境負荷を継続的に改善するための取り組みを、2007年より進めております",
+    "url": "https://yamaseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸多面加工によりワンチャッキングで加工を行う為、クランプ替えや段取り替え時に起こりやすい取り付け誤差がなくなるので、より高精度な試作品や製品が出来ます",
+    "url": "https://yamaseisakusyo.co.jp/technology/merit/",
+    "pass": 1
+   },
+   {
+    "quote": "外観製品等の仕上げ面の向上、レ二ショー等の併用により高精度加工が容易です",
+    "url": "https://yamaseisakusyo.co.jp/technology/merit/",
+    "pass": 1
+   },
+   {
+    "quote": "企業活動や製品が及ぼす環境負荷を継続的に改善するための取り組みを、2007年より進めております",
+    "url": "https://yamaseisakusyo.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は以下の「環境方針」にのっとり、資材調達・製造・製品提供の各過程で環境負荷の低減を推し進め、持続可能な循環型社会の形成に貢献して参ります",
+    "url": "https://yamaseisakusyo.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "自社の誇りがつまった製品が完成し、",
+    "url": "https://yamaseisakusyo.co.jp/company/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自分の技術で自社の製品に息を吹き込むといった、とても感慨深く達成感のある仕事です",
+    "url": "https://yamaseisakusyo.co.jp/company/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が求める高品質の製品をご提供できるよう厳しく製品をチェックする、責任感のあるお仕事です",
+    "url": "https://yamaseisakusyo.co.jp/company/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は航空、宇宙関連からスポーツ用品関連、その他のハイテク精密機器関連部品を主要製品とし、市場の新たなニーズに対応し、高い技術力で貢献します",
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社山製作所 | 航空機部品・半導体製造装置・医療機器等の金属加工",
+    "url": "https://yamaseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、治具の製作も削減出来ます",
+    "url": "https://yamaseisakusyo.co.jp/technology/merit/",
+    "pass": 1
+   },
+   {
+    "quote": "加工治具費段取り変えの時間短縮によってコストダウンが図れます",
+    "url": "https://yamaseisakusyo.co.jp/technology/merit/",
+    "pass": 1
+   },
+   {
+    "quote": "84面PC 最大ワークΦ250×200H、自動測定、全軸スケール、搬送ロボット",
+    "url": "https://yamaseisakusyo.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "28面PC 最大ワークΦ250×250H、自動測定、搬送ロボット、付加2軸",
+    "url": "https://yamaseisakusyo.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "8吋ダブル、バーフィーダー、搬送ロボット、スケール ATC48本",
+    "url": "https://yamaseisakusyo.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "8吋、バーフィーダー、搬送ロボット、スケール ATC37本",
+    "url": "https://yamaseisakusyo.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "1970年代より設備の近代化を図り、NC旋盤はもとより、マシニングセンターの設備を強化し、高精度、高品質を要求される航空機部品、半導体製造装置部品、医療機器部品など、あらゆる分野の金属切削加工に挑戦している技術集団です",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空、宇宙関連、医療機器、半導体製造装置、通信機器、ロボット関連、光学機器、",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械メーカー、医療機器メーカー、空圧機器メーカー、",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "光学機器メーカー、釣り具メーカー、通信機器メーカー、ロボット機器メーカー",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体や医療器械等の製造なら当社にお任せください！",
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は航空、宇宙関連からスポーツ用品関連、その他のハイテク精密機器関連部品を主要製品とし、市場の新たなニーズに対応し、高い技術力で貢献します",
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "5軸多面加工によりワンチャッキングで加工を行う為、クランプ替えや段取り替え時に起こりやすい取り付け誤差がなくなるので、より高精度な試作品や製品が出来ます",
+    "url": "https://yamaseisakusyo.co.jp/technology/merit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで即対応いたしますので、お気軽にご相談ください",
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "MAM72-35V",
+    "url": "https://yamaseisakusyo.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "CADCAM 10台、他",
+    "url": "https://yamaseisakusyo.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 山製作所 [ YAMASEISAKUSYO.CO,LTD. ]",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "info@yamaseisakusyo.co.jp",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "http://yamaseisakusyo.co.jp",
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング、複合加工機、CADCAMオペレーター",
+    "url": "https://yamaseisakusyo.co.jp/company/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yamaseisakusyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/technology/merit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/company/environment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/company/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/06/img_product10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/wp-content/uploads/2018/05/product.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/478596/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059654/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaseisakusyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ymmt-1951.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "山製作所 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mono.ipros.com/company/detail/2059654/",
+    "https://shinko56.com/plastic.html",
+    "https://www.zen.co.jp/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://yamaseisakusyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "山製作所 本社工場 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2059654/",
+    "https://tenshoku.mynavi.jp/company/478596/",
+    "https://yamaseisakusyo.co.jp/company/",
+    "https://f-monodukuri.jp/search_detail.html?no=3629",
+    "https://eigyo-mfg.com/service/navi/company/hociE4ZzyUqR",
+    "https://metoree.com/companies/1012018/",
+    "https://www.buffett-code.com/company/6w3b8y9mem/",
+    "https://www.ccnet21.ne.jp/company/425",
+    "https://shop.chosui.jp/about",
+    "https://yamaseisakusyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "山製作所 本社工場 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2059654/",
+    "https://yamaseisakusyo.co.jp/contact/",
+    "https://www.ymmt-1951.co.jp/inquiry/",
+    "https://yamamoto-mfg.jp/login/inquiryedit?mode=pc",
+    "https://yamamata.co.jp/contact/",
+    "https://www.ccnet21.ne.jp/company/425",
+    "https://makiyama-ss.co.jp/",
+    "https://yamashinseikyo.com/inquiry/",
+    "https://www.yamamoto-ss.co.jp/contact/",
+    "https://yamalath.co.jp/お問い合わせ/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 山製作所 本社工場",
+   "results": [
+    "https://note.com/rich_rose6175/all",
+    "https://note.com/rich_rose6175/m/m34222940dab2/archive/2026-08",
+    "https://note.com/sankituushin/n/n48d6ad1e8830",
+    "https://note.com/yamaguchi_numazu/n/nbb6c4d955824",
+    "https://note.com/rich_rose6175/n/nfc8a6d0eba3b",
+    "https://note.com/rich_rose6175/n/nb6a22c3e53b9",
+    "https://note.com/yamaguchi_numazu/n/n6702360f4359",
+    "https://note.com/yamaguchi_numazu/n/n2a6917fe1e0a",
+    "https://note.com/shizuoka_pr/n/n2f8908f1eb65",
+    "https://note.com/kentauss/n/n0b0d27121c82"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 山製作所 本社工場",
+   "results": [
+    "https://x.com/curiositydrivin/status/2090007679586677179",
+    "https://x.com/suzuki46genki/status/1715621052901183514",
+    "https://x.com/NerimaBaseTokyo/reposts",
+    "https://x.com/hattori_ao",
+    "https://x.com/mameyama_kun/status/2100162856058789897",
+    "https://x.com/sanyo_ssc",
+    "https://x.com/Hitachi_Japan/status/2093236398807822382",
+    "https://x.com/yamadaseisa/status/2123262615929696618",
+    "https://x.com/TANOI_official"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 山製作所 本社工場",
+   "results": [
+    "https://www.linkedin.com/pulse/ils-2025-day-1-definitive-intelligence-report-richard-mort-xjpne",
+    "https://www.linkedin.com/posts/hitachi-solutions-ltd._hitachi-aws-amazonwebservices-activity-7495280514115756032-eGKe",
+    "https://www.linkedin.com/posts/fujitsuresearch_fujitsu-amalgamation-ai-for-vision-activity-7431744716079226880-NCmh",
+    "https://www.linkedin.com/posts/joe-molnar-74b66741_matsuura-machinist-machinery-activity-6938471019380686848-H3dA",
+    "https://th.linkedin.com/in/shigeto-kaneko-816841192",
+    "https://www.linkedin.com/pub/dir/%E3%81%8B%E3%82%93/%E3%82%84%E3%81%BE",
+    "https://www.linkedin.com/pub/dir/+/%E5%96%9C%E5%A4%9A",
+    "https://www.linkedin.com/posts/shota-ohkubo-633b6315b_nissan-activity-7266706266738057217-TtL1",
+    "https://www.linkedin.com/pub/dir/%E4%BC%B8%E5%A4%AB/+",
+    "https://www.linkedin.com/pub/dir/%E6%98%A5%E5%A4%AB/+"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 山製作所 本社工場",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%B1%B1%E8%A3%BD%E4%BD%9C%E6%89%80-100054567694886/",
+    "https://www.facebook.com/miyamoto.shuji.1971/posts/%E4%BB%8A%E5%9B%9E%E3%81%AEg20%E8%B2%BF%E6%98%93%E5%A4%A7%E8%87%A3%E4%BC%9A%E5%90%88%E3%81%AE%E8%88%9E%E5%8F%B0%E3%81%AB%E9%81%B8%E3%81%B0%E3%82%8C%E3%81%9F%E3%83%9F%E3%83%AB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%BC%E3%81%AF%E9%95%B7%E3%81%8D%E3%81%AB%E3%82%8F%E3%81%9F%E3%81%A3%E3%81%A6%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%A1%97%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E8%A1%97%E3%81%A8%E3%81%97%E3%81%A6%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E5%A4%89%E9%9D%A9%E3%82%92%E6%8B%85%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%9F%E6%AD%B4%E5%8F%B2%E7%9A%84%E3%81%AA%E9%83%BD%E5%B8%82%E3%81%A7%E3%81%99%E3%81%9D%E3%81%97%E3%81%A6%E3%81%9D%E3%81%AE%E3%83%9F%E3%83%AB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD/1514850083784136/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E7%AB%B9%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80-61590563426563/",
+    "https://m.facebook.com/100057774772902/photos/1141045541164594/",
+    "https://www.facebook.com/amaneccoo/videos/47%E4%B8%87%E5%86%86%E3%81%A7%E8%B2%B7%E3%81%88%E3%82%8B%E6%84%8F%E5%A4%96%E3%81%AA%E5%85%B1%E9%80%9A%E7%82%B9%E9%96%89%E5%BA%97%E9%96%93%E9%9A%9B%E3%81%AB%E3%82%B9%E3%82%BA%E3%82%AD%E6%9C%AC%E7%A4%BE%E6%96%BD%E8%A8%AD%E3%81%B8%E7%AA%81%E6%92%83%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%E3%82%89/1114259661491089/",
+    "https://www.facebook.com/osakitown/videos/%E6%97%A5%E6%9C%AC%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%95%E3%82%93%E3%81%AB%E3%81%8A%E3%81%98%E3%82%83%E3%81%BE%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%AE%89%E5%BF%83%E5%AE%89%E5%85%A8%E5%AE%89%E5%AE%9A%E3%81%AA%E9%95%B7%E5%AF%BF%E5%91%BD%E8%A3%BD%E5%93%81%E3%81%A7%E7%A4%BE%E4%BC%9A%E3%81%AB%E8%B2%A2%E7%8C%AE%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E8%BB%8A%E7%AD%89%E3%81%AE%E9%83%A8%E5%93%81%E9%87%91%E5%9E%8B%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E5%B7%A5%E5%A0%B4%E3%81%A7%E4%B8%8B%E7%94%BA%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88%E3%82%92%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AA%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%990/465161496651230/",
+    "https://www.facebook.com/nitcho.co.jp/posts/%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%A8%E3%81%97%E3%81%9F%E7%A4%BE%E4%BC%9A%E7%A7%91%E8%A6%8B%E5%AD%A6%E3%81%AE%E6%A7%98%E5%AD%90%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E6%9D%B1%E4%BA%AC%E6%9C%AC%E7%A4%BE%E3%81%AE%E8%BF%91%E9%9A%A3%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%8C%E6%97%A5%E6%9C%AC%E8%AA%BF%E7%90%86%E6%A9%9F%E6%9C%AC%E7%A4%BE%E3%81%B8%E4%BC%9A%E7%A4%BE%E8%A6%8B%E5%AD%A6%E3%81%AB%E3%81%84%E3%82%89%E3%81%A3%E3%81%97%E3%82%83%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%83%9B%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A6%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81%E3%82%84%E5%BD%93%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E8%AA%AC%E6%98%8E%E3%81%97%E7%B5%A6/1324629566025712/",
+    "https://www.facebook.com/TatenoWoodheartStudio/posts/%E5%AE%B6%E5%85%B7%E4%BD%9C%E3%82%8A%E3%81%A7%E5%87%BA%E3%82%8B%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%AE%E7%AB%AF%E6%9D%90%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%AE%E5%B1%B1%EF%A8%91%E3%81%95%E3%82%93%E3%81%B8%E7%AB%AF%E6%9D%90%E6%B4%BB%E7%94%A8%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%E3%82%92%E3%81%8D%E3%81%A3%E3%81%8B%E3%81%91%E3%81%AB%E5%88%9D%E3%82%81%E3%81%A6%E7%AB%8B%E9%87%8E%E6%9C%A8%E6%9D%90%E5%B7%A5%E8%8A%B8%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%81%B8%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8Dbarabara-plate%E3%81%8C%E8%AA%95%E7%94%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/1850831859939212/",
+    "https://www.facebook.com/ayumi.tokutake/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E5%BE%B3%E6%AD%A6%E7%94%A3%E6%A5%AD-%E6%B8%A1%E9%82%89%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF%E3%81%82%E3%82%86%E3%81%BF%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA%E3%83%91%E3%83%BC%E3%83%84%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E6%97%A2%E8%A3%BD%E5%93%81%E3%81%A7%E3%81%AF%E8%B6%B3%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%84%E4%B8%8D%E4%BE%BF%E3%82%92%E8%A7%A3%E6%B1%BA%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E6%96%B9%E3%80%85%E3%81%B8%E3%82%88%E3%82%8A%E5%B0%82%E9%96%80%E7%9A%84%E3%81%AB%E3%82%88%E3%82%8A%E5%85%B7%E4%BD%93%E7%9A%84%E3%81%AA%E7%97%87%E7%8A%B6/3884431178268414/",
+    "https://www.facebook.com/p/株式会社-山製作所-100054567694886/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "山製作所 本社工場 note 社長",
+   "results": [
+    "https://note.com/yamaguchi_numazu/n/n18f766678bc0",
+    "https://note.com/suzukou_/n/n14dd4c102ce2",
+    "https://note.com/yamaguchi_numazu/m/m077ba12f179a",
+    "https://note.com/yamaguchi_numazu/n/n33818bbd734d",
+    "https://yamaseisakusyo.co.jp/company/",
+    "https://f-monodukuri.jp/search_detail.html?no=3629",
+    "https://note.com/yamaguchi_numazu/n/nbb6c4d955824",
+    "https://en-hyouban.com/company/10105632089/",
+    "https://www.youtube.com/@%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%B1%B1%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "https://yamaseisakusyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "山製作所 本社工場 X 投稿",
+   "results": [
+    "https://x.com/yamasaki_ss/with_replies",
+    "https://www.instagram.com/p/DbS362yvpK-/",
+    "https://ijyouforge.jp/aboutus/",
+    "https://www.nikkei.com/article/DGXZQOCD05B430V01C26A1000000/",
+    "https://www.instagram.com/p/DdstgwckVYO/",
+    "https://www.ehime-np.co.jp/article/prtimes113516",
+    "https://www.dmgmori.co.jp/corporate/ir/ir_library/pdf/2023_ir_j.pdf",
+    "https://joetsu.yukiguni.town/l-news/320275/",
+    "https://yamaseisakusyo.co.jp/",
+    "https://www.instagram.com/yama.precision.company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部9頁・検索9回）"
+ }
+}

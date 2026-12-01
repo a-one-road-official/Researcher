@@ -1,0 +1,1276 @@
+{
+ "name": "AMDT",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T08:56:30.983875+00:00",
+ "official_url": "https://amdt.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AMDT - Production Resilience and OT Security",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT helps enterprise manufacturers protect operations, prevent downtime, and maintain compliance - from a single plant to a global production network.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Our OT Asset Intelligence platform works as two layers: Octovision sees the risk, with enterprise-wide visibility and vulnerability intelligence. Octoplant contains it, with the backup, versioning, and recovery the OT team depends on.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT gives the enterprise a single, integrated view of its operational technology: the visibility and vulnerability intelligence the CISO needs, and the backup, versioning, and recovery the OT team depends on.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Two layers. One source of truth. The layers share one data foundation. Octoplant captures the configuration of every device on the shop floor. Octovision turns that data into asset inventory, CVE matching, and risk reporting across all your sites. No network scanning. No agents on legacy systems. No disruption to production. Intelligence built from the data your plants already trust.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise, OT, security, risk, compliance, and analytics.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant gives your OT, automation and security teams the tools to back up, version, and recover any industrial device - across every vendor, every protocol, and every plant.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "From CERN’s Large Hadron Collider to global automotive and pharmaceutical production plants, enterprises rely on AMDT to protect their crown jewels: the equipment that keeps them running.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Every industry runs on different lines, different devices, and different rules. AMDT has spent four decades with them – automotive plants where minutes of downtime cost millions, pharma environments where every change must be validated, utilities where recovery time is a matter of public service. We understand how your industry actually produces.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Documented change control for every production step",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Critical Infrastructure Protection",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "CISO & Enterprise Security & Risk Roles",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "– Multi-site Operations & Program Owners",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "See how Octovision brings enterprise OT visibility",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "OT, Automation & Production Management Roles",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Keeping automated production running.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Built for the people who run production:",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "– Plant & Production Managers",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "See how Octoplant builds production resilience",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Schedule a 30-minute briefing with us – not a sales pitch. We’ll show you how enterprises like yours use Octovision and Octoplant to close OT visibility gaps, protect critical equipment through automated backup and change management, meet regulatory requirements, and deliver the risk reporting your board expects.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "A focused session with our team, built around your equipment, protocols, and infrastructure. We’ll go beyond the technical details to show the real value Octoplant can deliver – from automated backup and change visibility to faster recovery and stronger operational resilience. No generic demo – just your environment, priorities, and outcomes.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing - Production Resilience and OT Security",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT protects manufacturing operations of every kind: from consumer goods, metals, chemicals, and electronics to complex discrete and process production. Octoplant backs up, versions, compares, and protects the configurations behind critical automation, while Octovision turns that trusted operational data into enterprise visibility across assets, lifecycle, vulnerabilities, and risk.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One operational foundation across devices, lines, plants, and production networks.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern production combines PLCs, robots, HMIs, SCADA, DCS, CNCs, drives, engineering systems, and industrial PCs from different vendors and generations.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "When automation stops, production follows.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A failed device, incorrect configuration, human error, or cyber incident can turn an automation problem into lost production.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Production never stays still.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Maintenance, optimization, product changes, modernization, OEM service, and engineering projects constantly modify the automation environment.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Production continuity",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Hardware failure, human error, unwanted changes, and cyber incidents can interrupt production while teams search for the right configuration or reconstruct what happened.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated backups, historical versions, configuration comparison, and trusted recovery states help teams understand what changed and get production back faster.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Thousands of configurations change through maintenance, optimization, product changes, OEM service, and modernization - often across multiple engineering teams and external providers.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Legacy technology, increasing connectivity, unsupported systems, vulnerabilities, and heterogeneous automation create an OT risk surface that is difficult to understand at enterprise scale.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers increasingly need to demonstrate asset control, cybersecurity practices, change traceability, business continuity, and recovery readiness across their OT estate.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The cost of downtime varies enormously between industries, plants, and processes. The underlying economics don’t: once production stops, every minute spent searching for files, identifying what changed, determining the correct configuration, or waiting for specialist knowledge extends the disruption.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Your production is multi-vendor.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing environments evolve over decades. A single plant can contain automation from multiple vendors, generations, protocols, and engineering ecosystems, each with its own tools, file structures, and backup procedures.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant creates a vendor-agnostic operational layer across that complexity. Configurations and programs are backed up centrally, historical versions are maintained, and changes can be compared across supported industrial technologies.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "That means manufacturers can establish consistent backup, versioning, change, and recovery practices without replacing the automation already running production.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One plant is an engineering problem.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Fifty plants are an enterprise problem.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Local engineering teams know their production environments deeply. But at enterprise scale, simple questions become difficult: Which assets are running? Which plants have backup gaps? Where is technology approaching end of life? Which known vulnerabilities affect production? Are sites following the same operational standards?",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant establishes the trusted operational foundation at plant level. Octovision consolidates that data into enterprise visibility across assets, components, backup jobs, lifecycle information, vulnerabilities, and risk.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-wide operational intelligence.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Enterprise OT Visibility & Risk Management",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "About AMDT - Production Resilience and OT Security",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT is a global software company specializing in production resilience and OT security for industrial manufacturers. Built on nearly four decades of industrial automation expertise, we develop technology that helps manufacturers understand, control, protect, and recover the systems that keep production running.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, more than 3200 customers worldwide rely on AMDT, Octoplant, and Octovision to protect their industrial operations. Together with our global Partner Network, we combine deep OT expertise with an international presence - helping manufacturers build more resilient production across devices, plants, and regions",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "For nearly 40 years, our technology has focused on one fundamental challenge: keeping automated production controlled, recoverable, and resilient. That mission has grown from industrial backup and version control into a broader approach to managing the operational and security reality of modern OT.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, AMDT is building the foundation for OT Service and Security Management - connecting asset knowledge, change control, backup, recovery, vulnerability context, and enterprise visibility across devices, lines, plants, and regions.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Because resilient production starts with knowing what you have, understanding what changed, controlling what happens next, and being ready to recover.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Octovision is the intelligence layer: asset visibility, vulnerability intelligence, and risk reporting built on the data Octoplant already captures - no scanning, no disruption to production.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial production is becoming more connected, more software-defined, and more exposed. At the same time, the systems running it are more heterogeneous than almost any other technology environment — spanning generations of devices, vendors, protocols, and engineering tools.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ambition goes beyond protecting individual devices. We are building the trusted data and control foundation for how industrial organizations will manage production resilience, OT security, and increasingly AI-driven operations in the years ahead.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Product Officer",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Global Channels",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "At AMDT, our values shape how we work, make decisions, and move forward together. P.L.A.N.T. stands for Partnership, Leadership, Adaptability, Never Stop Improving, and Trust.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "We work as one team, take ownership, and stay ready to adapt. We challenge ourselves to keep improving - our products, our processes, and the way we support our customers and each other.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Code of Conduct puts these principles into practice and sets the standards that guide how we act and do business.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial environments are the largest unmanaged risk.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT helps enterprise manufacturers protect operations, prevent downtime, and maintain compliance - from a single plant to a global production network.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Our OT Asset Intelligence platform works as two layers: Octovision sees the risk, with enterprise-wide visibility and vulnerability intelligence. Octoplant contains it, with the backup, versioning, and recovery the OT team depends on.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing is among the industries most frequently targeted by cyberattacks",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "of manufacturers report OT data breaches*",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "of manufacturers struggle with downtime and recovery",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Two layers. One source of truth. The layers share one data foundation. Octoplant captures the configuration of every device on the shop floor. Octovision turns that data into asset inventory, CVE matching, and risk reporting across all your sites. No network scanning. No agents on legacy systems. No disruption to production. Intelligence built from the data your plants already trust.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Read more about Octoplant",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant gives your OT, automation and security teams the tools to back up, version, and recover any industrial device - across every vendor, every protocol, and every plant.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "From CERN’s Large Hadron Collider to global automotive and pharmaceutical production plants, enterprises rely on AMDT to protect their crown jewels: the equipment that keeps them running.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "industrial automation",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "customers, including many of the world's most recognized manufacturers",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "industrial device types natively supported, with the flexibility to support any vendor and device",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "We’re trusted by the world’s best brands.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Every industry runs on different lines, different devices, and different rules. AMDT has spent four decades with them – automotive plants where minutes of downtime cost millions, pharma environments where every change must be validated, utilities where recovery time is a matter of public service. We understand how your industry actually produces.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "In automotive, that means recovering a stopped line in minutes, not shifts. In pharma, it means every change versioned, documented, and ready for the auditor. In food and beverage, full traceability on every device. In energy and utilities, recovery times measured against public service – not convenience.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Security controls aligned with the industrial standard",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "PLCs, HMIs, SCADA systems, industrial devices – every day, every plant. You need reliable backup, instant recovery, and a clear change history for all of it.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "– Plant & Production Managers",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "– Industrial IT & Infrastructure Teams",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "See how Octoplant builds production resilience",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Schedule a 30-minute briefing with us – not a sales pitch. We’ll show you how enterprises like yours use Octovision and Octoplant to close OT visibility gaps, protect critical equipment through automated backup and change management, meet regulatory requirements, and deliver the risk reporting your board expects.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "See Octoplant in your environment.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "A focused session with our team, built around your equipment, protocols, and infrastructure. We’ll go beyond the technical details to show the real value Octoplant can deliver – from automated backup and change visibility to faster recovery and stronger operational resilience. No generic demo – just your environment, priorities, and outcomes.",
+    "url": "https://amdt.com//",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing - Production Resilience and OT Security",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT protects manufacturing operations of every kind: from consumer goods, metals, chemicals, and electronics to complex discrete and process production. Octoplant backs up, versions, compares, and protects the configurations behind critical automation, while Octovision turns that trusted operational data into enterprise visibility across assets, lifecycle, vulnerabilities, and risk.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One operational foundation across devices, lines, plants, and production networks.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern production combines PLCs, robots, HMIs, SCADA, DCS, CNCs, drives, engineering systems, and industrial PCs from different vendors and generations.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Old and new technology share the same plant floor.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Connected systems increasingly operate alongside equipment designed years or decades earlier. Manufacturers need visibility into assets, software, firmware, vulnerabilities, lifecycle, configuration state, and recovery readiness across both.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "What’s at stake in manufacturing.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers increasingly need to demonstrate asset control, cybersecurity practices, change traceability, business continuity, and recovery readiness across their OT estate.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The cost of downtime varies enormously between industries, plants, and processes. The underlying economics don’t: once production stops, every minute spent searching for files, identifying what changed, determining the correct configuration, or waiting for specialist knowledge extends the disruption.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing environments evolve over decades. A single plant can contain automation from multiple vendors, generations, protocols, and engineering ecosystems, each with its own tools, file structures, and backup procedures.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant creates a vendor-agnostic operational layer across that complexity. Configurations and programs are backed up centrally, historical versions are maintained, and changes can be compared across supported industrial technologies.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "That means manufacturers can establish consistent backup, versioning, change, and recovery practices without replacing the automation already running production.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One plant is an engineering problem.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Fifty plants are an enterprise problem.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Local engineering teams know their production environments deeply. But at enterprise scale, simple questions become difficult: Which assets are running? Which plants have backup gaps? Where is technology approaching end of life? Which known vulnerabilities affect production? Are sites following the same operational standards?",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant establishes the trusted operational foundation at plant level. Octovision consolidates that data into enterprise visibility across assets, components, backup jobs, lifecycle information, vulnerabilities, and risk.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The factory of the future",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI, analytics, digital twins, predictive maintenance, and increasingly software-defined production all depend on trusted industrial data. But an asset name and IP address provide only part of the picture.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant creates that trusted plant-floor record. Octovision turns it into structured enterprise intelligence — establishing a data foundation for the next generation of industrial operations.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Data Foundation for Industrial AI",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing isn't one industry.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Validated production, strict change control, auditability, data integrity, and regulated manufacturing environments.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine & Plant Engineering",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Machine & Plant Engineering →",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing doesn't need another disconnected OT tool.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT is a global software company specializing in production resilience and OT security for industrial manufacturers. Built on nearly four decades of industrial automation expertise, we develop technology that helps manufacturers understand, control, protect, and recover the systems that keep production running.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, more than 3200 customers worldwide rely on AMDT, Octoplant, and Octovision to protect their industrial operations. Together with our global Partner Network, we combine deep OT expertise with an international presence - helping manufacturers build more resilient production across devices, plants, and regions",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "For nearly 40 years, our technology has focused on one fundamental challenge: keeping automated production controlled, recoverable, and resilient. That mission has grown from industrial backup and version control into a broader approach to managing the operational and security reality of modern OT.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, AMDT is building the foundation for OT Service and Security Management - connecting asset knowledge, change control, backup, recovery, vulnerability context, and enterprise visibility across devices, lines, plants, and regions.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant is the operational control layer: backup, versioning, change management, and recovery for OT devices across every major vendor.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Octovision is the intelligence layer: asset visibility, vulnerability intelligence, and risk reporting built on the data Octoplant already captures - no scanning, no disruption to production.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Advancing Industrial resilience since 1987",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "3 200+ industrial organizations worldwide",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial production is becoming more connected, more software-defined, and more exposed. At the same time, the systems running it are more heterogeneous than almost any other technology environment — spanning generations of devices, vendors, protocols, and engineering tools.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "AMDT exists for that reality. We bring operational control and security context together so manufacturers can understand what is running, know what changed, recover when something goes wrong, and make better decisions across their OT estate.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ambition goes beyond protecting individual devices. We are building the trusted data and control foundation for how industrial organizations will manage production resilience, OT security, and increasingly AI-driven operations in the years ahead.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Maintenance, optimization, product changes, modernization, OEM service, and engineering projects constantly modify the automation environment.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Thousands of configurations change through maintenance, optimization, product changes, OEM service, and modernization - often across multiple engineering teams and external providers.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "PLCs, HMIs, SCADA systems, robots, CNCs, drives, and other automation devices keep production running, but their programs and configurations are often scattered across engineering laptops, network shares, OEM tools, and local storage.",
+    "url": "https://amdt.com/solutions/backup-recovery-for-plc-scada-hmi-and-any-ot-device/",
+    "pass": 1
+   },
+   {
+    "quote": "When a device fails during production, the recovery process shouldn’t begin with searching engineering laptops, USB sticks, network drives, or individual OEM applications.",
+    "url": "https://amdt.com/solutions/backup-recovery-for-plc-scada-hmi-and-any-ot-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Recovery may depend on one engineer, OEM, or integrator",
+    "url": "https://amdt.com/solutions/production-resilience-recovery/",
+    "pass": 1
+   },
+   {
+    "quote": "In-house engineers, OEMs, external service providers: every modification is logged with author, timestamp, and documentation. Granular access management controls who may change what. When something looks wrong, the history shows exactly where to look.",
+    "url": "https://amdt.com/solutions/ot-change-management-version-control/",
+    "pass": 1
+   },
+   {
+    "quote": "Every checked-in version is linked to a user, creating clear accountability for internal engineers, contractors, OEMs, and other authorized users working on production systems.",
+    "url": "https://amdt.com/solutions/ot-change-management-version-control/",
+    "pass": 1
+   },
+   {
+    "quote": "Global OEMs and Tier suppliers operate heterogeneous automation estates built over decades. Different vendors, generations, engineering tools, local processes, and external integrators make enterprise standardization difficult. The challenge is no longer protecting one PLC. It's establishing one operational standard across the production network.",
+    "url": "https://amdt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM requirements increasingly extend security, traceability, quality, and resilience expectations into the supply chain",
+    "url": "https://amdt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs and suppliers face different pressures, but production depends on the same fundamentals: controlled change, recoverable systems, trusted OT data, and consistent operational standards.",
+    "url": "https://amdt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Automotive OEM use cases",
+    "url": "https://amdt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Product switches, seasonal production, recipe adjustments, maintenance, OEM service, and continuous improvement mean food and beverage lines change frequently.",
+    "url": "https://amdt.com/industries/food-beverage/",
+    "pass": 1
+   },
+   {
+    "quote": "Food and beverage production changes constantly. New SKUs enter production. Recipes and formats change. Packaging is redesigned. Seasonal products come and go. OEMs service machines. Engineering teams optimize throughput. Each intervention can introduce changes into the automation environment.",
+    "url": "https://amdt.com/industries/food-beverage/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant automatically maintains backups and historical versions across supported industrial systems. Engineers can identify the required recovery point and access the configuration needed to restore production – without beginning the incident by searching through laptops, USB drives, OEM applications, and network shares.",
+    "url": "https://amdt.com/industries/food-beverage/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine & Plant Engineering (OEM) - Production Resilience and OT Security",
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs increasingly need to think beyond delivery toward secure, maintainable lifecycle support for the installed base.",
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant gives OEM service organizations that operational history. Instead of beginning every support case by reconstructing the machine’s past, teams can work from controlled versions, configuration comparisons, backups, and documented changes.",
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "A customer reports that the machine stopped working correctly. Was there a hardware problem? A parameter change? A PLC modification? Did maintenance alter something? Did an integrator update the program? Is the machine still running the configuration the OEM delivered?",
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect the configuration as customers, maintenance teams, integrators, and OEM service modify the machine.",
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to us about OEM partnership",
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "Maintenance, engineering changes, upgrades, troubleshooting, OEM service, and cybersecurity work continuously modify automation systems.",
+    "url": "https://amdt.com/industries/pharma/",
+    "pass": 1
+   },
+   {
+    "quote": "A pharmaceutical process may be validated, but the automation underneath it doesn’t stand still. PLC programs change. HMI projects are updated. Drives and controllers are replaced. OEMs service equipment. Software and firmware evolve. Cybersecurity teams respond to vulnerabilities.",
+    "url": "https://amdt.com/industries/pharma/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AI, analytics, digital twins, predictive maintenance, and increasingly software-defined production all depend on trusted industrial data. But an asset name and IP address provide only part of the picture.",
+    "url": "https://amdt.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 1
+   },
+   {
+    "quote": "Octoplant brings control to everyday engineering work. Teams check out the latest approved version, make changes in their familiar engineering tools, then create and check in a new version. Every approved change becomes part of a complete, traceable history: what changed, when it changed, and who changed it, with a known-good version ready for rollback when needed.",
+    "url": "https://amdt.com/about-octoplant/",
+    "pass": 1
+   },
+   {
+    "quote": "Every version, approval, user action, and configuration change creates a traceable history as part of normal operations. That gives engineering teams the documentation they need for internal controls and gives compliance teams defensible evidence when audits and inspections arrive.",
+    "url": "https://amdt.com/solutions/ot-change-management-version-control/",
+    "pass": 1
+   },
+   {
+    "quote": "Configurable approval workflows provide a controlled path from modification to approved version, with the approval becoming part of the traceable change history.",
+    "url": "https://amdt.com/solutions/ot-change-management-version-control/",
+    "pass": 1
+   },
+   {
+    "quote": "For industrial organizations, that means resilience has to be demonstrable, not assumed. Teams need reliable evidence that critical systems are known, protected, recoverable, and governed through controlled processes. Backup status, recovery readiness, change history, asset visibility, and supplier dependencies increasingly become part of the same management and compliance conversation.",
+    "url": "https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/",
+    "pass": 1
+   },
+   {
+    "quote": "Every plant knows part of the story. One engineering team knows its controllers. Another knows its robots. Security has vulnerability tools. Corporate IT has a CMDB. Management has reports assembled from all of them.",
+    "url": "https://amdt.com/solutions/enterprise-ot-visibility-risk-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Security sees vulnerabilities. Engineering sees configurations. Maintenance sees incidents. IT sees tickets. Management sees risk reports. External service providers make changes. Yet there is rarely one operational system connecting the asset, its current state, what changed, who changed it, what risk it carries, whether it can be recovered, and what happened when something went wrong.",
+    "url": "https://amdt.com/solutions/otssm-ot-service-and-security-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Recovery readiness becomes part of security posture",
+    "url": "https://amdt.com/solutions/otssm-ot-service-and-security-management/",
+    "pass": 1
+   },
+   {
+    "quote": "For critical infrastructure, configuration and recovery processes aren’t only engineering concerns. They’re increasingly part of the evidence organizations need to demonstrate cybersecurity governance and operational control.",
+    "url": "https://amdt.com/industries/energy-utilities/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn resilience into part of your offering.",
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "A validated production system isn't simply a collection of devices. Its configurations, programs, parameters, and software form part of the operational state used to run a controlled process.",
+    "url": "https://amdt.com/industries/pharma/",
+    "pass": 1
+   },
+   {
+    "quote": "When the auditor arrives, you're already done.",
+    "url": "https://amdt.com/industries/pharma/",
+    "pass": 1
+   },
+   {
+    "quote": "Audit readiness shouldn’t begin when an inspection is scheduled. The records needed to understand system configurations, versions, backups, and changes should be created continuously as part of normal operations.",
+    "url": "https://amdt.com/industries/pharma/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "- Japan factory security guidance",
+    "url": "https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/",
+    "pass": 1
+   },
+   {
+    "quote": "Australia's SOCI framework requires applicable critical-infrastructure organizations to manage risks, report cyber incidents and maintain evidence, with enhanced requirements introduced in 2026. Singapore's Cybersecurity Act establishes obligations around Critical Information Infrastructure, while Japan's METI publishes dedicated cyber/physical and factory-security guidance for manufacturing.",
+    "url": "https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AMDT - Production Resilience and OT Security — Trusted by manufacturers where failure is not an option. From CERN’s Large Hadron Collider to global automotive and pharmaceutical production plants, enterprises rely on AMDT to protect their crown jewels: the equipment that keeps them running.",
+    "url": "https://amdt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About AMDT - Production Resilience and OT Security — Learn about AMDT, the leader in production resilience and OT security for industrial manufacturers worldwide.",
+    "url": "https://amdt.com/about-amdt/",
+    "pass": 3
+   },
+   {
+    "quote": "WELCOME TO MY AMDT: — Nov 19, 2026 · Thanks to AMDT's solution, we are able to quickly localize errors and get the plant up and running again. The wonderful thing about the software is that you know exactly when a particular change was made, who made it and why it was made.",
+    "url": "https://my.amdt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AMDT - LinkedIn — AMDT is the global leader in versioning, backup, and OT security solutions for industrial automation — delivering nearly 40 years of innovation and reliability.",
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "pass": 3
+   },
+   {
+    "quote": "AMDT Definition & Meaning - Merriam-Webster — 2 days ago · What does the abbreviation AMDT stand for? Meaning: amendment.",
+    "url": "https://www.merriam-webster.com/dictionary/amdt",
+    "pass": 3
+   },
+   {
+    "quote": "Login - my.amdt.com — Looking for the Download-Center? As an existing customer, your old access credentials for the download center are no longer valid. Please re-register here with one of your licenses.",
+    "url": "https://my.amdt.com/login",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AMDT - LinkedIn AMDT is the global leader in versioning, backup, and OT security solutions for industrial automation — delivering nearly 40 years of innovation and reliability.",
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://amdt.com//",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/industries/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com//",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/about-amdt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/about-octoplant/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/about-octovision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/solutions/backup-recovery-for-plc-scada-hmi-and-any-ot-device/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/solutions/production-resilience-recovery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/solutions/ot-change-management-version-control/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/solutions/ot-compliance-and-regulatory-readiness/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/solutions/enterprise-ot-visibility-risk-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/solutions/otssm-ot-service-and-security-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/solutions/data-foundation-for-industrial-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/industries/energy-utilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/industries/food-beverage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/industries/machine-plant-engineering-oem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amdt.com/industries/pharma/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://my.amdt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.amdt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.amdt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.amdt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://my.amdt.com/login",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://my.amdt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.amdt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/amdt-auvesy",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AMDT 日本 導入",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AMDT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AMDT Japan",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AMDT manufacturing customer case study",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://my.amdt.com/login",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AMDT white label OR reseller OR partner program",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AMDT founded funding employees revenue",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com AMDT",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com AMDT",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com AMDT",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com AMDT",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AMDT note 社長",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AMDT X 投稿",
+   "results": [
+    "https://amdt.com/",
+    "https://amdt.com/about-amdt/",
+    "https://my.amdt.com/",
+    "https://www.linkedin.com/company/amdt-auvesy",
+    "https://www.merriam-webster.com/dictionary/amdt",
+    "https://amdt.com/about-octoplant/",
+    "https://amdt.com/de/",
+    "https://my.amdt.com/login",
+    "https://e-academy.amdt.com/",
+    "https://amdt.com/service-and-support/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

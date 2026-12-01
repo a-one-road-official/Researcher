@@ -1,0 +1,671 @@
+{
+ "name": "株式会社川上製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T08:54:59.083186+00:00",
+ "official_url": "http://www.kawakami-net.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "川上　省吾",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒332-0031 埼玉県川口市青木3-3-19 TEL : 048-251-4746 FAX : 048-251-4785 E-mail : info@kawakami-net.jp",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "8名",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密機械部品加工 自動車製造設備部品加工・組付 医療分野機械部品加工 真空装置部品加工 半導体製造機械部品加工 食品機械部品加工",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "鉄、アルミ、ステンレスのほか銅・真鍮・チタン等の難削材にも加工対応できます",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、アルミニウム、ステンレスの他にも、鋳鉄、樹脂、銅、チタン等の加工もおこないます",
+    "url": "https://www.kawakami-net.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "チタンなどの難削材なども幅広く取り組んでおります",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療設備・医薬品製造設備で使用される、高精度かつ高品質な部品制作が可能です",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・インフラ関連設備・食品製造等の各種FA機械の機械加工、組付けも行います",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "成型金型・クランプ金型、それに付帯する治具・検具等の加工を行います",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療分野機器部品の製作・加工は高精度の技術とノウハウで対応いたします！",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主要な部品加工として、「医療分野機器部品」「産業用機械部品」",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「食品製造機械部品」「半導体製造装置関連部品」",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療設備・医薬品製造設備で使用される、高精度かつ高品質な製品加工をおこないます",
+    "url": "https://www.kawakami-net.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "成型金型・クランプ金型、それに付帯する治具・検具等の加工を行います",
+    "url": "https://www.kawakami-net.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工分野も、一般機械部品加工はもとより、自動車部品製造ライン、真空機部品、半導体・液晶製造装置部品など、",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "大形特殊自動車（トレーラー）部品加工を始める",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "川上製作所は、鋳造製品（アルミ／鋳物）から治具等の試作・単品加工、",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "受付時間: 平日 AM 8:00 ～ PM 5:00",
+    "url": "https://www.kawakami-net.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "受付時間: 平日 AM 8:00 ～ PM 5:00",
+    "url": "https://www.kawakami-net.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail : info@kawakami-net.jp",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "受付時間: 平日 AM 8:00 ～ PM 5:00",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "3次元 CAD/CAM SolidWorks SolidCAM タクテックス",
+    "url": "https://www.kawakami-net.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "2.5次元 CAD/CAM WinMAX タクテックス",
+    "url": "https://www.kawakami-net.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "受付時間: 平日 AM 8:00 ～ PM 5:00",
+    "url": "https://www.kawakami-net.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "http://kawakami-ss.co.jp",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   },
+   {
+    "quote": "Kawakamiリモート・アクセス・サポートのお知らせ",
+    "url": "https://www.kawakami-cs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "リモート対応「kawakami リモート・アクセス・サポート」",
+    "url": "https://www.kawakami-cs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "info@kawakami-seisakusho.co.jp",
+    "url": "https://www.kawakami-seisakusho.co.jp/about.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "医療設備・医薬品製造設備で使用される、高精度かつ高品質な製品加工をおこないます",
+    "url": "https://www.kawakami-net.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に高品質の製品を提供するこ都に全力を注いでまいりました",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "今後もさらに多品種対応、小ロット対応、高精度加工の製品加工ニーズに対応すべく、技術向上と設備の高度化",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介-川上製作所 ワイヤー製品の企画・製造・販売",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤー製品の企画・製造・販売の川上製作所",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "線材加工、ポリエチレンのコーティング加工まで様々なライフシーンに、ワイヤー製品をお届けします",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所 ワイヤー製品の企画・製造・販売",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所では、多様なワイヤー製品をより効率的に生産するため、設備の充実を図っています",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "人と機械が一体となって、より便利な製品が生み出されています",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所では、ワイヤー製品の小ロット生産も承っています",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所は、鋳造製品（アルミ／鋳物）から治具等の試作・単品加工、",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   },
+   {
+    "quote": "特にアルミ鋳造製品においては当社を窓口とし、各鋳造メーカーとの提携により、ダイカストに近い鋳肌がきれいで駄肉の少ない製品の提供を行っており、量産時の振動・異音等の問題および分割発注による品質管理、工程管理にかかるコストダウンにも協力させていただいております",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   },
+   {
+    "quote": "鉄を扱う我々は、先人たちが作り上げてこられた世界トップレベルの技術をより進化させ「ものづくり」を通じ、お客様に確かな価値を提供し、価格を超えたサービス・製品を提供できる企業でありたいと考えております",
+    "url": "https://www.kawakami-seisakusho.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ-川上製作所 ワイヤー製品の企画・製造・販売",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤー製品の企画・製造・販売の川上製作所",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "線材加工、ポリエチレンのコーティング加工まで様々なライフシーンに、ワイヤー製品をお届けします",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所 ワイヤー製品の企画・製造・販売",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "今後もさらに多品種対応、小ロット対応、高精度加工の製品加工ニーズに対応すべく、技術向上と設備の高度化",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "川上製作所では、ワイヤー製品の小ロット生産も承っています",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "（株）川上製作所（群馬県邑楽郡千代田町）｜モデル加工・その他試作・MC加工｜製造業応援サイトCCNET",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   },
+   {
+    "quote": "アルミダイキャスト、砂型アルミ鋳造品等の試作加工､小ロットから中ロットまでの加工は弊社へ！",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所は、鋳造製品（アルミ／鋳物）から治具等の試作・単品加工、",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト等の小ロット加工を中心に、お客様の立場に立った小回りの",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail : info@kawakami-net.jp",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせには、営業時間内に対応させていただきます",
+    "url": "https://www.kawakami-seisakusho.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報やお寄せいただいたお問い合わせ内容は厳重に取扱い、プライバシー保護に努めます",
+    "url": "https://www.kawakami-seisakusho.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ-川上製作所 ワイヤー製品の企画・製造・販売",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "b) お問い合わせいただいたご質問への回答のご連絡",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームをご利用の際は、必ず「個人情報保護方針」をご一読ください",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お問い合わせの内容によっては、ご返答が遅れる場合がございます",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 木製サッシの川上製作所｜JOYWOOD",
+    "url": "https://joy-wood.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "送信後、こちらから自動返信メールが届きます",
+    "url": "https://joy-wood.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "設備紹介-川上製作所 ワイヤー製品の企画・製造・販売 — 設備紹介 ニーズに応える様々な機械設備を導入しています。 川上製作所では、多様なワイヤー製品をより効率的に生産するため、設備の充実を図っています。 人と機械が一体となって、より便利な製品が生み出されています。 小ロットにも対応 川上製作所では、ワイヤー製品の小ロット生産 ...",
+    "url": "https://kawakami-ss.com/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "（株）川上製作所（群馬県邑楽郡千代田町）｜モデル加工・その他試作... — Jul 3, 2007 · （株）川上製作所は群馬県邑楽郡千代田町のモデル加工・その他試作・MC加工・フライス加工に対応する製造業の企業です。アルミダイキャスト、砂型アルミ鋳造品等の試作加工､小ロットから中ロットまでの加工は弊社へ！",
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 川上製作所 | アパレル関連機器、延反機、自動裁断機、CAD、... — 株式会社川上製作所は、アパレル関連機器等の開発・製造・販売（延反機、自動裁断機）・メンテナンス・アフターサービスそしてマーケット情報の提供および提案…などの事業を通じ、グローバルな視点で見つめています。",
+    "url": "https://www.kawakami-cs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所川上製作所株式会社 川上製作所 | 川口市の精密機械部品加工会社案内-川上製作所 ワイヤー製品の企画・製造・販売株式会社川上製作所 - 会社概要 — About Us 会社案内 基本理念 創業以来、「鉄」の分野における専門知識や技術の向上を掲げ、社員一丸となり「お客様に感動を与える仕事」を目指しております。 また、鉄骨は構造上最も重要な建物の基礎であり、免許資格等により厳しく管理されております。 HOME 会社案内 教育・研修 製造工程・製作実績 採用情報 お問い合わせ 事業案内 取扱品目と 当社の強み 教育・研修 資格取得支援や講習会 開催など人材育成に 取り組んでいます 製造工程・製作実績 学校や商業施設など 多様な建築物を 手掛けています 会社概要 高度な技術でお客様に貢献する企業を目指します ご挨拶 当社は昭和30年の創業以来、最新機械設備の導入と高精度の加工技術の実現に",
+    "url": "https://www.kawakami-seisakusho.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 川上製作所 | 川口市の精密機械部品加工 — 会社概要 高度な技術でお客様に貢献する企業を目指します ご挨拶 当社は昭和30年の創業以来、最新機械設備の導入と高精度の加工技術の実現に努めて、 お客様に高品質の製品を提供するこ都に全力を注いでまいりました。",
+    "url": "https://www.kawakami-net.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社川上製作所 - 会社概要 — 株式会社川上製作所の事業概要 1．縫製機械等の製造、販売 自動延反機 検反機 CAD・CAMシステム 延反テーブル 放反機 目打機 原反昇降機 スポンジングマシン その他アパレル関連商品 2．LED表示等 ルミナス 製造・販売",
+    "url": "https://www.atengineer.com/pr/kawakami-jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 川上製作所 | アパレル関連機器、延反機、自動裁... — 1. アパレル関連機器等の設計・製造・販売・延反機・自動裁断機・レーザー裁断機・CAD・検反機・縮絨機・インクジェットマーカープロッター・特注機器設計製造 2. 一般産業機械等の設計・製造・販売",
+    "url": "https://www.kawakami-cs.co.jp/index.php?mode=company_outline",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所 — Contact Us お問い合わせ お問い合わせフォーム お問い合わせには、営業時間内に対応させていただきます。 内容により、お返事までにお時間がかかる場合がございます｡あらかじめご了承ください。",
+    "url": "https://www.kawakami-seisakusho.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ-川上製作所 ワイヤー製品の企画・製造・販売 — ワイヤー製品の企画・製造・販売の川上製作所。 線材加工、ポリエチレンのコーティング加工まで様々なライフシーンに、ワイヤー製品をお届けします。 » お問い合わせ 川上製作所 ワイヤー製品の企画・製造・販売 > お問い合わせ",
+    "url": "https://kawakami-ss.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 木製サッシの川上製作所｜JOYWOOD — お電話・FAXでのお問い合わせ 【本社】 TEL.0254-53-3030 FAX.0254-52-1660 【東京支社】 TEL.03-4455-2698 カタログ は、HP内からダウンロードが出来ます。 カタログの送付は致しておりませんので、ご了承下さい。",
+    "url": "https://joy-wood.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所 — 川上製作所のホームページです お問い合わせフォーム お問い合わせには、営業時間内に対応させていただきます。 内容により、お返事までにお時間がかかる場合がございます｡あらかじめご了承ください。 ※以下の情報を送信します。",
+    "url": "https://www.kawakami-seisakusho.co.jp/form_sure.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 川上製作所 | 川口市の精密機械部品加工 — お問い合わせ まずはお気軽にご相談ください アクセス 株式会社 川上製作所 〒332-0031 埼玉県川口市青木3-3-19 TEL : 048-251-4746 FAX : 048-251-4785",
+    "url": "https://www.kawakami-net.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "FISMA TOKYO（東京ファッション産業機器展） (@FismaTokyo) / X 60th FISMA TOKYO出展者紹介 株式会社 川上製作所 kawakami-jp.com 出展予定製品 新型自動延反機発表 マイクロファクトリー対応自動裁断機GPs30＋専用延反機NK30 各種素材対応レーザー裁断機 会期：11月12日 (木)～13日 (金) 会場：東京ビッグサイト西3ホール #縫製 #展示会",
+    "url": "https://x.com/FismaTokyo",
+    "pass": 3
+   },
+   {
+    "quote": "FISMA TOKYO（東京ファッション産業機器展） on X: \"60th FISMA TOKYO... 60th FISMA TOKYO出展者紹介 株式会社 川上製作所 kawakami-jp.com 出展予定製品 新型自動延反機発表 マイクロファクトリー対応自動裁断機GPs30＋専用延反機NK30 各種素材対応レーザー裁断機 会期：11月12日 (木)～13日 (金) 会場：東京ビッグサイト西3ホール #縫製 #展示会",
+    "url": "https://x.com/FismaTokyo/status/2103383924231876638",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "川上製作所 川上製作所 Apr 24, 2023 · 川上製作所 Apr 24, 2023 さっきの動画が これになるの🌊 一回動画投稿したら 編集できない？ できなかったから こちらに投稿 まだまだ 色々やってみて 勉強ー🌊 #マシニング #金属加工 #machining#japan See ...",
+    "url": "https://www.facebook.com/kawakamifac/",
+    "pass": 3
+   },
+   {
+    "quote": "川上製作所 川上製作所 ... 川上製作所",
+    "url": "https://www.facebook.com/川上製作所-343879182295142/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 川上製作所 株式会社 川上製作所",
+    "url": "https://www.facebook.com/株式会社-川上製作所-255870351954908/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社川上製作所 株式会社川上製作所. 2 likes. アパレル機器製造販売",
+    "url": "https://www.facebook.com/people/株式会社川上製作所/100093222417264/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kawakami-net.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakami-net.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakami-net.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakami-net.jp/facility.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kawakami-net.jp/oimage/gaiyoutop1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kawakami-ss.com/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ccnet21.ne.jp/company/2184",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakami-cs.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakami-cs.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakami-seisakusho.co.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawakami-seisakusho.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawakami-ss.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://joy-wood.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/FismaTokyo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FismaTokyo/status/2103383924231876638",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kawakamifac/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/川上製作所-343879182295142/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-川上製作所-255870351954908/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社川上製作所/100093222417264/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "川上製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kawakami-ss.com/equipment",
+    "https://www.ccnet21.ne.jp/company/2184",
+    "https://www.kawakami-cs.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kouno-ss.com/small-lot/",
+    "https://kawakami-ss.com/",
+    "https://www.kawakami-cs.co.jp/index.php?mode=product"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川上製作所 会社概要 事業内容",
+   "results": [
+    "https://www.kawakami-cs.co.jp/",
+    "https://www.kawakami-seisakusho.co.jp/about.html",
+    "https://www.kawakami-net.jp/company.html",
+    "https://www.atengineer.com/pr/kawakami-jp/company",
+    "https://www.kawakami-cs.co.jp/index.php?mode=company_outline",
+    "https://www.kawakami-seisakusho.co.jp/",
+    "https://kawakami-ss.com/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川上製作所 お問い合わせ メール",
+   "results": [
+    "https://www.kawakami-seisakusho.co.jp/contact.html",
+    "https://kawakami-ss.com/contact",
+    "https://joy-wood.co.jp/contact/",
+    "https://www.kawakami-seisakusho.co.jp/form_sure.php",
+    "https://www.kawakami-net.jp/contact.html",
+    "https://kawakenmazai.ocnk.me/contact",
+    "https://www.kawashima-pack.co.jp/p_contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 川上製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 川上製作所",
+   "results": [
+    "https://x.com/FismaTokyo",
+    "https://x.com/FismaTokyo/status/2103383924231876638",
+    "https://x.com/kawasumi_ltd",
+    "https://x.com/Pierre2427/status/2109589857509249129",
+    "https://x.com/Kawakami60",
+    "https://x.com/onoess",
+    "https://x.com/ry_kawakami"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 川上製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 川上製作所",
+   "results": [
+    "https://www.facebook.com/kawakamifac/",
+    "https://www.facebook.com/川上製作所-343879182295142/",
+    "https://www.facebook.com/株式会社-川上製作所-255870351954908/",
+    "https://www.facebook.com/people/株式会社川上製作所/100093222417264/",
+    "https://www.facebook.com/kawakamifac/videos/353937326340735/",
+    "https://www.facebook.com/kawakamifac/videos/373749657678119/",
+    "https://www.facebook.com/people/株式会社川上製作所/100065619004402/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川上製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/川上米男",
+    "https://ja.wikipedia.org/wiki/川上康男",
+    "https://kss-sayama.jp/publics/index/15/",
+    "https://www.kawakami-seisakusho.co.jp/about.html",
+    "https://note.com/joe_kawakami/n/n9e5619f92194",
+    "https://note.com/asrapport_/n/n33d13550e8a9",
+    "https://keibatsugaku.com/kawakami-7/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川上製作所 X 投稿",
+   "results": [
+    "https://www.kawakami-cs.co.jp/",
+    "https://www.instagram.com/kawakami_seisakusyo/",
+    "https://www.instagram.com/reel/Daw0csCpCYa/",
+    "https://www.kawakami-seisakusho.co.jp/",
+    "https://x.com/kawakamiminoru/status/2105200476035940681",
+    "https://x.com/owarida_owari_",
+    "https://search.yahoo.co.jp/realtime/search/川上ゆう/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部14頁・検索9回）"
+ }
+}

@@ -1,0 +1,1176 @@
+{
+ "name": "Afresh",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:32:36.226511+00:00",
+ "official_url": "https://www.afresh.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Help teams cut shrink, improve margins, and act with confidence.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Order the right product, at the right time, across every department.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce with precision to maximize freshness and minimize waste.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Buy the right product for your DCs, driven by real store demand.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ITEM=CROISSANT_BUTTER BATCH=06:00 PROOF=42_MIN ITEM=SALMON_ATLANTIC TEMP=FROZEN CONF=0.89 ITEM=BANANA_PETITE REC_ORDER=64 STORE=214 ITEM=CHEDDAR_SHARP_8OZ TURN=+7PCT ITEM=ROTISSERIE_CHX",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SKU_483920_ETA_2025-03-18_STATUS_LATE_TRUCK_DC_FRESNO_04_DEL CONF=0.93 ITEM=AVOCADO_HASS_48CT REC_ORDER=18 YIELD=0.81 ITEM=RIBEYE_PRIMAL CUT_PLAN=BONELESS SELLABLE_LB=128 SHRINK=LOW",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ITEM=SOURDOUGH_ROUND BATCH_TIME=04:30 PROOF_HOURS=18 ITEM=COD_WILD_CAUGHT CONF=0.91 TEMP=ICE_PACKED ITEM=BLUEBERRY_ORGANIC_PINT REC_ORDER=28 STORE=107 ITEM=MOZZARELLA_FRESH_8OZ MARGIN=+12",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In grocery, data is messy by default. In fresh, it's a moving target: shifting assortments, multiple vendors, random-weight packs, and fluctuating prices create new gaps every day. That's why we built a different fresh-first foundation before scaling to the rest of the store.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh's data models understand how products, inventory, and operations relate so every decision starts from an accurate read of your business.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of relying on static assumptions, Afresh models a range of conditions, so decisions balance availability, freshness, labor, and profitability.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of relying on static numbers, Afresh models a range of conditions, so decisions balance availability, freshness, labor, and profitability.",
+    "url": "https://www.afresh.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Heinen's used to count period ending inventory by price, not by product, which left them without the item-level data they needed for accurate gross margins. With Afresh, store teams can quickly see and scan the items left to count, and corporate teams can finally see the details they need to make better decisions.",
+    "url": "https://www.afresh.com/resources/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Fresh Thyme Market drove sales and adherence in prepared foods with Afresh Production Planning",
+    "url": "https://www.afresh.com/resources/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Facing high shrink and inconsistent store operations, a U.S. value grocer partnered with Afresh and Alvarez & Marsal's Consumer and Retail Group to pilot AI-powered ordering, projecting $2.7 million in annual savings.",
+    "url": "https://www.afresh.com/resources/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Improving product freshness with faster inventory turns at CUB",
+    "url": "https://www.afresh.com/resources/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "By building technology to reduce food waste, we also cut back on water use and carbon emissions throughout the fresh supply chain. We’re proud to contribute to making our world more sustainable, all while delivering business impact for our customers.",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "lbs of food waste prevented",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Product Officer, Co-Founder",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "SHIPMENT=SH_882190 SHIPPED_CASES=80 STATUS=IN_TRANSIT ORDER_ID=PO_882190 ITEM_ID READY_TO_SUBMIT 14 SOLD_WEIGHT_LB=2.75 UNIT_PRICE_PER_LB=2.49 SHIPMENT=SH_882190 SHIPPED_CASES=80 STATUS=IN_TRANSIT ORDER_ID=PO SHIPPED_CASES=8_882190 ITEM_ID",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "SHIPPED_CASES=8_ID=PO_773201 STORE=318 SOLD_WEIGHT_LB=0.95 UNIT_PRICE_PER_LB=12.99 SHIPPED_CASES=20",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "SHIPPED_CASES=8_ID=PO_773201 STORE=318 SOLD_WEIGHT_LB=0.95 UNIT_PRICE_PER_LB=12.99 SHIPPED_CASES=20 STATUS=",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "READY_TO_SUBMIT 14 SOLD_WEIGHT_LB=2.75 UNIT_PRICE_PER_LB=2.49 SHIPMENT=SH_882190 SHIPPED_CASES=80 STATUS=IN_TRANSIT ORDER_ID=POSHIPPED_CASES=8_882190 ITEM_ID",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "14 SOLD_WEIGHT_LB=2.75 UNIT_PRICE_PER_LB=2.49",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh joins Databricks Built-On Partner Program",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Fresh Thyme rolls out Afresh Production Planning with significant sales lift in deli",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Marketing",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Account Manager",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Product Management",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We think it's one of the biggest problems worth solving.",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In grocery, the right thing for the environment is also the right thing for the business: preventing one pound of waste directly adds dollars to gross margin.",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "of food waste prevented",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive health plans",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "There is one thing you can do today to create 10x the value. You can feel what it is in your gut. The problem is, it’s really hard to do. Clear your schedule and do it first.",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Relentlessly pursue self-improvement and learn to love the challenge of startups.",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Be kind. Be respectful. Be inclusive. Be humble. Crack a few yolks, laugh at yourself, and laugh with others. Keep front of mind that we’re all on a journey to solve the same problem.",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Account Executive",
+    "url": "https://www.afresh.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "ITEM=CROISSANT_BUTTER BATCH=06:00 PROOF=42_MIN ITEM=SALMON_ATLANTIC TEMP=FROZEN CONF=0.89 ITEM=BANANA_PETITE REC_ORDER=64 STORE=214 ITEM=CHEDDAR_SHARP_8OZ TURN=+7PCT ITEM=ROTISSERIE_CHX",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "What to make and when to make it, for bakery, deli, food service, and prepared foods. Recommended quantities split across multiple production runs so the case stays full through lunch without shrinking out at close.",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "From fresh to center store, Afresh brings demand, inventory, vendor constraints, and purchasing into one buying workspace. Routine POs are automated, while disruptions, aging inventory, and opportunity or forward buys are prioritized with recommendations that help buyers balance service, freshness, cost, and margin.",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Production & kitchen leads",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh connects item records across vendors, DCs, stores, and registers, translates cases, pounds, and eaches, and traces prepared-food sales back to the ingredients you order. Reprocessed daily, that foundation stays current as assortments, vendors, and recipes change.",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Probabilistic decisions",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh models demand, inventory, and shelf life as ranges of likely outcomes, not fixed numbers. It simulates thousands of possible decisions and weighs availability, waste, freshness, labor, and margin together to recommend what to order, produce, or buy.",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh agents prepare routine store orders and DC purchase orders, identify the inventory that needs a count, and surface the decisions that need human judgment. Teams can review, adjust, or override recommendations, with automatic store-order submission when enabled.",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Production plan generated",
+    "url": "https://www.afresh.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Choose an outcome to narrow the customer stories below and see how grocery teams are putting better decisions into practice.",
+    "url": "https://www.afresh.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "“Our customers know that they can find the freshest, highest-quality foods and a great assortment at Heinen’s. The partnership with Afresh enables us to continue to deliver on that promise of excellent food and the best in-stock rate.”",
+    "url": "https://www.afresh.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh can help your teams reduce shrink, protect in-stock performance, and run smarter operations.",
+    "url": "https://www.afresh.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "ITEM=CROISSANT_BUTTER BATCH=06:00 PROOF=42_MIN ITEM=SALMON_ATLANTIC TEMP=FROZEN CONF=0.89 ITEM=BANANA_PETITE REC_ORDER=64 STORE=214 ITEM=CHEDDAR_SHARP_8OZ TURN=+7PCT ITEM=ROTISSERIE_CHX",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "Ordering well means knowing what ingredients go into prepared items and what primals become once they’re cut.",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh maps recipes and yield charts to what customers buy, so orders match your production plans.",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh estimates on-hand inventory for every item and gives you a short, targeted list to verify. Every count sharpens the next prediction, so you count less and trust more.",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "Workflows new hires can run",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "Guided workflows walk associates through inventory counts and order reviews, so a first-day hire can work like a veteran. Keep stores running through turnover, staffing gaps, and uneven skill levels.",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "SHIPPED_CASES=8_ID=PO_773201 STORE=318 SOLD_WEIGHT_LB=0.95 UNIT_PRICE_PER_LB=12.99 SHIPPED_CASES=20 STATUS=",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "READY_TO_SUBMIT 14 SOLD_WEIGHT_LB=2.75 UNIT_PRICE_PER_LB=2.49 SHIPMENT=SH_882190 SHIPPED_CASES=80 STATUS=IN_TRANSIT ORDER_ID=POSHIPPED_CASES=8_882190 ITEM_ID",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "14 SOLD_WEIGHT_LB=2.75 UNIT_PRICE_PER_LB=2.49",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our results have been terrific. We've seen excellent adoption across the entire company and noticeable improvements in stock inventory levels.\"",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "Improve inventory accuracy",
+    "url": "https://www.afresh.com/solutions/period-ending-inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh uses Store Ordering’s daily inputs to maintain an item-level picture of your inventory, so period-end counts are pre-populated. Store associates quickly confirm the number on the screen instead of manually counting every SKU from scratch.",
+    "url": "https://www.afresh.com/solutions/period-ending-inventory",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Afresh joins Databricks Built-On Partner Program",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh joins Databricks Built-On Partner Program | Afresh Press Release",
+    "url": "https://www.afresh.com/resources/press-release/afresh-joins-databricks-built-on-partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "SAN FRANCISCO, Oct. 27, 2026 — Afresh, the AI platform for grocery, today announced it has joined the Built-On Partner Program from",
+    "url": "https://www.afresh.com/resources/press-release/afresh-joins-databricks-built-on-partner-program",
+    "pass": 1
+   },
+   {
+    "quote": ". Learn more about the Databricks Built-on Partner Program",
+    "url": "https://www.afresh.com/resources/press-release/afresh-joins-databricks-built-on-partner-program",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.afresh.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Choose an outcome to narrow the customer stories below and see how grocery teams are putting better decisions into practice.",
+    "url": "https://www.afresh.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Part of a seamless set of solutions",
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "pass": 1
+   },
+   {
+    "quote": "Part of a seamless set of solutions",
+    "url": "https://www.afresh.com/solutions/period-ending-inventory",
+    "pass": 1
+   },
+   {
+    "quote": "When suppliers offer promotional pricing, excess inventory, or forward-buy opportunities, Afresh can show you whether the deal is worth taking, considering the downstream impact across demand, inventory, carrying cost, shelf life, and margin.",
+    "url": "https://www.afresh.com/solutions/dc-buying",
+    "pass": 1
+   },
+   {
+    "quote": "When suppliers offer promotional pricing, excess inventory, or forward-buy opportunities, Afresh can show you whether the deal is worth taking. Considering the downstream impact across demand, inventory, carrying cost, shelf life, and margin.",
+    "url": "https://www.afresh.com/solutions/dc-buying",
+    "pass": 1
+   },
+   {
+    "quote": "Darren Caudill, Chief Sales Officer, Wakefern",
+    "url": "https://www.afresh.com/solutions/dc-buying",
+    "pass": 1
+   },
+   {
+    "quote": "Inefficient operations pose barriers to freshness, availability, and profitability",
+    "url": "https://www.afresh.com/resources/case-study/afresh-and-alvarez-marsal",
+    "pass": 1
+   },
+   {
+    "quote": "These challenges compounded to result in either chronically over- or understocked stores, directly impacting the quality and availability of produce. Furthermore, inefficient labor practices, over-full backrooms, and high shrink rates were costing the chain millions in lost revenue annually, undermining their ability to provide affordable, fresh food to their customers.",
+    "url": "https://www.afresh.com/resources/case-study/afresh-and-alvarez-marsal",
+    "pass": 1
+   },
+   {
+    "quote": "Without Afresh, we would have these books which had every single thing that we could carry. And every week you'd have to go through and highlight all of your sale items.",
+    "url": "https://www.afresh.com/resources/case-study/how-heinens-achieved-item-level-inventory-accuracy",
+    "pass": 1
+   },
+   {
+    "quote": "In a grocery store, you could have 45,000 SKUs. The margin on those products are so small. You need an accurate inventory to be able to calculate accurate gross margins. You'll be able to say, why am I carrying so much of that specific product? Or why was I out on that product?",
+    "url": "https://www.afresh.com/resources/case-study/how-heinens-achieved-item-level-inventory-accuracy",
+    "pass": 1
+   },
+   {
+    "quote": "However, perishability, variability in in-store meat processing, and frequent promotions pose significant barriers to efficient meat inventory management and ordering.",
+    "url": "https://www.afresh.com/resources/case-study/turn-complexity-into-your-competitive-edge",
+    "pass": 1
+   },
+   {
+    "quote": "By solving fresh first—the most complex part of the store—Afresh built data models and decision engines designed for the realities of grocery: messy data, uncertain inventory, changing units of measure, and constantly shifting demand.",
+    "url": "https://www.afresh.com/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh runs on Databricks. Together, we give retailers a faster path from fragmented operational data to AI-powered decisions—whether Databricks is already part of their technology stack or not.",
+    "url": "https://www.afresh.com/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the round, James McCann, the former chief executive of Ahold USA, a supermarket holding company, has joined the company’s board of directors.",
+    "url": "https://techcrunch.com/2020/11/19/afresh-has-a-100-million-valuation-and-a-software-service-that-keeps-food-fresh-in-grocery-stores/",
+    "pass": 3
+   },
+   {
+    "quote": "2022 Acquired by Discord",
+    "url": "https://www.loka.com/work/afresh",
+    "pass": 3
+   },
+   {
+    "quote": "Marriott International",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": ", a United States based Retail organisation with 280000 employees and revenues of $80.39 billion,",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": ", a United States based Retail organisation with 4000 employees and revenues of $1.50 billion,",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": ", a United States based Retail organisation with 3500 employees and revenues of $800.0 million,",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": ", a United States based Retail organisation with 2000 employees and revenues of $260.0 million and many others.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us if you need a completed and verified list of companies using Afresh Fresh Operating System, including the breakdown by industry (21 Verticals), Geography (Region, Country, State, City), Company Size (Revenue, Employees, Asset) and related IT Decision Makers, Key Stakeholders, business and technology executives responsible for the software purchases.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": "Companies using Afresh Fresh Operating System range from small businesses with 0-100 employees - 0%, to mid-sized firms with 101-1,000 employees - 0%, large organizations with 1,001-10,000 employees - 75%, and global enterprises with 10,000+ employees - 25%.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": "Q7. What is the breakdown by revenue of companies using Afresh Fresh Operating System?",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": "Customers of Afresh Fresh Operating System include firms across all revenue levels — from $0-100M, to $101M-$1B, $1B-$10B, and $10B+ global corporations.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": "Contact APPS RUN THE WORLD to access the full verified Afresh Fresh Operating System customer database with detailed Firmographics such as industry, geography, revenue, and employee breakdowns as well as key decision makers in charge of Allocation and Replenishment.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Afresh and Alvarez & Marsal CRG partner to save U.S. value grocer an estimated $2.7 million annually | Afresh Case Study",
+    "url": "https://www.afresh.com/resources/case-study/afresh-and-alvarez-marsal",
+    "pass": 1
+   },
+   {
+    "quote": "How Albertsons delivers the fresh experiences customers crave | Afresh Case Study",
+    "url": "https://www.afresh.com/resources/case-study/how-albertsons-delivers-the-fresh-experiences-customers-crave",
+    "pass": 1
+   },
+   {
+    "quote": "How Heinen's achieved item-level inventory accuracy | Afresh Case Study",
+    "url": "https://www.afresh.com/resources/case-study/how-heinens-achieved-item-level-inventory-accuracy",
+    "pass": 1
+   },
+   {
+    "quote": "Turn complexity into your competitive edge: Afresh’s AI ordering cuts meat shrink by 21% | Afresh Case Study",
+    "url": "https://www.afresh.com/resources/case-study/turn-complexity-into-your-competitive-edge",
+    "pass": 1
+   },
+   {
+    "quote": "Afresh Case Study - AI-powered Grocery Optimization with Loka",
+    "url": "https://www.loka.com/work/afresh",
+    "pass": 3
+   },
+   {
+    "quote": "Operational scope covered Cub’s produce teams and store operations across Midwestern stores, with the pilot framing changes to replenishment workflows and store ordering practices. The case study documents a plus 2.5% sales lift, faster inventory turns, and reductions in backroom holdings during the three month pilot, outcomes recorded while the Afresh Fresh Operating System was live.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語WordNet(英和)での「afresh」の意味",
+    "url": "https://ejje.weblio.jp/content/afresh",
+    "pass": 3
+   },
+   {
+    "quote": "YouTuberやTikTokerを活用したインフルエンサー中心の広告代理店事業を展開しています",
+    "url": "https://afreshco.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AFRESH株式会社｜加盟事業者について｜一般社団法人 日本除菌脱臭サービス協会",
+    "url": "https://ndsa.or.jp/participation/1948.html/",
+    "pass": 3
+   },
+   {
+    "quote": "またリースキンの代理店として、マットのレンタルや衛生商品のレンタル及び販売に力を入れております",
+    "url": "https://ndsa.or.jp/participation/1948.html/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Press Releases - Afresh Technologies — Press Releases - Afresh Technologies Afresh Technologies https://www.afresh.com > press-release",
+    "url": "https://www.afresh.com/resources/press-release",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh Expands AI Platform Beyond Fresh to Cover Every Item ... — Afresh Expands AI Platform Beyond Fresh to Cover Every Item ... PR Newswire https://www.prnewswire.com > afresh...",
+    "url": "https://www.prnewswire.com/news-releases/afresh-expands-ai-platform-beyond-fresh-to-cover-every-item-in-the-store-302716161.html",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh Raises $34M to Scale AI Across Grocery - The Packer — Afresh Raises $34M to Scale AI Across Grocery - The Packer The Packer https://www.thepacker.com > news",
+    "url": "https://www.thepacker.com/news/afresh-raises-34m-scale-ai-across-grocery",
+    "pass": 3
+   },
+   {
+    "quote": "英語「 afresh 」の意味・使い方・読み方 | Weblio英和辞書 — 英語「 afresh 」の意味・使い方・読み方 | Weblio英和辞書 Weblio辞書 https://ejje.weblio.jp > 英和辞典・和英辞典 > 英和辞典",
+    "url": "https://ejje.weblio.jp/content/afresh",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh expands AI-powered tools for fresh | Grocery Dive — Afresh expands AI-powered tools for fresh | Grocery Dive Grocery Dive https://www.grocerydive.com > news",
+    "url": "https://www.grocerydive.com/news/afresh-ai-solution-fresh-inventory-management-grocery/760795/",
+    "pass": 3
+   },
+   {
+    "quote": "業務内容 - AFRESH株式会社 — 業務内容 - AFRESH株式会社 AFRESH株式会社 https://www.afresh.co.jp > service",
+    "url": "https://www.afresh.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "AFRESH — AFRESH afreshco.co.jp https://afreshco.co.jp",
+    "url": "https://afreshco.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AFRESH 株式会社｜加盟事業者について — AFRESH 株式会社｜加盟事業者について 日本除菌脱臭サービス協会 https://ndsa.or.jp > participation",
+    "url": "https://ndsa.or.jp/participation/1948.html/",
+    "pass": 3
+   },
+   {
+    "quote": "「本州最北端のお掃除屋さん！」青森県大間町 AFRESH 株式 ... — 「本州最北端のお掃除屋さん！」青森県大間町 AFRESH 株式 ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=M3ZPqLExae8",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh | AI Platform for Grocery Retail — Afresh | AI Platform for Grocery Retail Afresh | AI https://www.afresh.com",
+    "url": "https://www.afresh.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh - LinkedIn — Afresh - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/afreshtechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh has a $100 million valuation and a software service ... — Afresh has a $100 million valuation and a software service ... TechCrunch https://techcrunch.com > 2020/11/19",
+    "url": "https://techcrunch.com/2020/11/19/afresh-has-a-100-million-valuation-and-a-software-service-that-keeps-food-fresh-in-grocery-stores/",
+    "pass": 3
+   },
+   {
+    "quote": "「 afresh 」の意味・使い方・表現・読み方 - 英辞郎 on the WEB — 「 afresh 」の意味・使い方・表現・読み方 - 英辞郎 on the WEB 英辞郎 https://eow.alc.co.jp > search > q=afresh",
+    "url": "https://eow.alc.co.jp/search?q=afresh",
+    "pass": 3
+   },
+   {
+    "quote": "How Heinen's transformed fresh with AI-powered replenishment — How Heinen's transformed fresh with AI-powered replenishment Afresh Technologies https://www.afresh.com > case-study",
+    "url": "https://www.afresh.com/resources/case-study/how-heinens-transformed-fresh-with-ai-powered-replenishment",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh Case Study - AI-powered Grocery Optimization with Loka — Afresh Case Study - AI-powered Grocery Optimization with Loka Loka https://www.loka.com > work > afresh",
+    "url": "https://www.loka.com/work/afresh",
+    "pass": 3
+   },
+   {
+    "quote": "List of Afresh Fresh Operating System Customers — List of Afresh Fresh Operating System Customers apps run the world https://www.appsruntheworld.com > a...",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories | Grocery Retailers - Afresh Technologies — Customer Stories | Grocery Retailers - Afresh Technologies Afresh https://www.afresh.com > customers",
+    "url": "https://www.afresh.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh raises $34M to scale AI across the grocery industry — Afresh raises $34M to scale AI across the grocery industry Afresh Technologies https://www.afresh.com > press-release",
+    "url": "https://www.afresh.com/resources/press-release/afresh-raises-34m",
+    "pass": 3
+   },
+   {
+    "quote": "I'm thrilled to share Afresh has raised $34M in new funding ... — I'm thrilled to share Afresh has raised $34M in new funding ... LinkedIn https://www.linkedin.com > posts > matt-schwartz-0b76a3...",
+    "url": "https://www.linkedin.com/posts/matt-schwartz-0b76a326_im-thrilled-to-share-afresh-has-raised-34m-activity-7452385758499315712-S9yO",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh - 2026 Company Profile, Team, Funding & Competitors — Afresh - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/afresh/__yHzmLi27DyoQb3iMVAdZZ7duBsbbHjiyWCNolDp6YuI",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh Secures $115 Million in Series B Funding and Rolls ... — Afresh Secures $115 Million in Series B Funding and Rolls ... PR Newswire https://www.prnewswire.com > afresh...",
+    "url": "https://www.prnewswire.com/news-releases/afresh-secures-115-million-in-series-b-funding-and-rolls-out-its-fresh-food-technology-to-thousands-of-stores-across-the-us-301598519.html",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh Valuation, Funding & Investors - Multiples.vc — Afresh Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/afresh",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us if you need a completed and verified list of companies using Afresh Fresh Operating System, including the breakdown by industry (21 Verticals), Geography (Region, Country, State, City), Company Size (Revenue, Employees, Asset) and related IT Decision Makers, Key Stakeholders, business and technology executives responsible for the software purchases.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Afresh - LinkedIn Afresh - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/afreshtechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "I'm thrilled to share Afresh has raised $34M in new funding ... I'm thrilled to share Afresh has raised $34M in new funding ... LinkedIn https://www.linkedin.com > posts > matt-schwartz-0b76a3...",
+    "url": "https://www.linkedin.com/posts/matt-schwartz-0b76a326_im-thrilled-to-share-afresh-has-raised-34m-activity-7452385758499315712-S9yO",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh : Culture - LinkedIn Afresh : Culture - LinkedIn LinkedIn https://www.linkedin.com > life",
+    "url": "https://www.linkedin.com/company/afreshtechnologies/life",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh : Jobs - LinkedIn Afresh : Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/afreshtechnologies/jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Afresh Culture (@afreshculture) - Facebook Afresh Culture (@afreshculture) - Facebook Facebook https://www.facebook.com > ... > Brand > Clothing (Brand)",
+    "url": "https://www.facebook.com/afreshculture/",
+    "pass": 3
+   },
+   {
+    "quote": "Herbalife Afresh Energy Drink ❤️       Tag your Afresh Lover's ... Herbalife Afresh Energy Drink ❤️       Tag your Afresh Lover's ... Facebook https://www.facebook.com > ... > M Shakya > Videos",
+    "url": "https://www.facebook.com/100069546776321/videos/herbalife-afresh-energy-drink-tag-your-afresh-lovers-herbalife-afreshenergedrink/989714120169344/",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh Cleaning Services LLC | Stanley VA - Facebook Afresh Cleaning Services LLC | Stanley VA - Facebook Facebook https://www.facebook.com > Afresh-Cleaning-Services-L...",
+    "url": "https://www.facebook.com/p/Afresh-Cleaning-Services-LLC-100077587145458/?locale=cy_GB",
+    "pass": 3
+   },
+   {
+    "quote": "Afresh Technologies | San Francisco CA - Facebook Afresh Technologies | San Francisco CA - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/afreshtechnologies/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.afresh.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/resources/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/company/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/solutions/store-ordering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/solutions/period-ending-inventory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/solutions/production-planning",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/solutions/recipe-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/solutions/dc-buying",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/company/sustainability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/resources/case-study/afresh-and-alvarez-marsal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/resources/case-study/how-albertsons-delivers-the-fresh-experiences-customers-crave",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/resources/press-release/afresh-joins-databricks-built-on-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/resources/case-study/how-heinens-achieved-item-level-inventory-accuracy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/resources/case-study/turn-complexity-into-your-competitive-edge",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.com/partners/databricks",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.prnewswire.com/news-releases/afresh-expands-ai-platform-beyond-fresh-to-cover-every-item-in-the-store-302716161.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thepacker.com/news/afresh-raises-34m-scale-ai-across-grocery",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/afresh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afresh.co.jp/service/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://afreshco.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ndsa.or.jp/participation/1948.html/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=M3ZPqLExae8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/afresh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/afreshtechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://techcrunch.com/2020/11/19/afresh-has-a-100-million-valuation-and-a-software-service-that-keeps-food-fresh-in-grocery-stores/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.loka.com/work/afresh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963iyPgJWVdfQ3JZ1qzqxAHxJp3qHyPJEpV7moXgFjIXOWeuBeBw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/matt-schwartz-0b76a326_im-thrilled-to-share-afresh-has-raised-34m-activity-7452385758499315712-S9yO",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/afresh/__yHzmLi27DyoQb3iMVAdZZ7duBsbbHjiyWCNolDp6YuI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/afresh-secures-115-million-in-series-b-funding-and-rolls-out-its-fresh-food-technology-to-thousands-of-stores-across-the-us-301598519.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/afreshtechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/matt-schwartz-0b76a326_im-thrilled-to-share-afresh-has-raised-34m-activity-7452385758499315712-S9yO",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/afreshtechnologies/life",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/afreshtechnologies/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/afreshculture/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100069546776321/videos/herbalife-afresh-energy-drink-tag-your-afresh-lovers-herbalife-afreshenergedrink/989714120169344/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Afresh-Cleaning-Services-LLC-100077587145458/?locale=cy_GB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/afreshtechnologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/afreshtechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Afresh 日本 導入",
+   "results": [
+    "https://www.afresh.com/resources/press-release",
+    "https://www.prnewswire.com/news-releases/afresh-expands-ai-platform-beyond-fresh-to-cover-every-item-in-the-store-302716161.html",
+    "https://www.thepacker.com/news/afresh-raises-34m-scale-ai-across-grocery",
+    "https://ejje.weblio.jp/content/afresh",
+    "https://www.grocerydive.com/news/afresh-ai-solution-fresh-inventory-management-grocery/760795/",
+    "https://www.linkedin.com/company/afreshtechnologies",
+    "https://dictionary.cambridge.org/ja/dictionary/english/afresh",
+    "https://www.atpartners.co.jp/news/2025-10-29-retailtech-s-afresh-introduces-ai-replenishment-and-inventory-management-in-all-albertsons-fresh-produce-departments-departmental-optimization-at-safeway-and-other-u-s-chains",
+    "https://www.bluebookservices.com/afresh-launches-ai-suite-for-fresh-food-planning-and-inventory/",
+    "https://ejje.weblio.jp/content/afresh)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Afresh 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.afresh.co.jp/service/",
+    "https://afreshco.co.jp/",
+    "https://ndsa.or.jp/participation/1948.html/",
+    "https://www.youtube.com/watch?v=M3ZPqLExae8",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://compalyze.co.jp/company/6420001016798",
+    "https://www.buffett-code.com/company/a7ouselegm/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2010803004772",
+    "https://b-seeds.com/column/franchise-vs-agency-difference",
+    "https://www.gaishikei.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Afresh Japan",
+   "results": [
+    "https://www.afresh.com/",
+    "https://ejje.weblio.jp/content/afresh",
+    "https://www.linkedin.com/company/afreshtechnologies",
+    "https://techcrunch.com/2020/11/19/afresh-has-a-100-million-valuation-and-a-software-service-that-keeps-food-fresh-in-grocery-stores/",
+    "https://eow.alc.co.jp/search?q=afresh",
+    "https://www.prnewswire.com/news-releases/afresh-launches-its-biggest-ever-product-release-including-the-launch-of-its-fresh-store-suite-and-expansion-to-a-comprehensive-fresh-platform-302564244.html",
+    "https://x.com/afreshai",
+    "https://dictionary.cambridge.org/us/dictionary/english/afresh",
+    "https://afreshlearn.com/destinations/japan",
+    "https://www.facebook.com/AfreshCE/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Afresh manufacturing customer case study",
+   "results": [
+    "https://www.afresh.com/resources/case-study/how-heinens-transformed-fresh-with-ai-powered-replenishment",
+    "https://www.loka.com/work/afresh",
+    "https://www.appsruntheworld.com/customers-database/products/view/afresh-fresh-operating-system",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963iyPgJWVdfQ3JZ1qzqxAHxJp3qHyPJEpV7moXgFjIXOWeuBeBw",
+    "https://www.afresh.com/customers",
+    "https://www.relexsolutions.com/relex-vs-afresh/",
+    "https://www.gsb.stanford.edu/faculty-research/case-studies/afresh-technologies-building-blue-ocean-opportunity-fresh-food-supply",
+    "https://www.prnewswire.com/news-releases/afresh-announces-12-million-in-new-funding-301095837.html",
+    "https://www.insightpartners.com/portfolio/afresh-technologies/",
+    "https://www.afresh.com/resources/case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Afresh white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.agentz.ai/partners",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Afresh founded funding employees revenue",
+   "results": [
+    "https://www.afresh.com/resources/press-release/afresh-raises-34m",
+    "https://www.linkedin.com/posts/matt-schwartz-0b76a326_im-thrilled-to-share-afresh-has-raised-34m-activity-7452385758499315712-S9yO",
+    "https://tracxn.com/d/companies/afresh/__yHzmLi27DyoQb3iMVAdZZ7duBsbbHjiyWCNolDp6YuI",
+    "https://www.prnewswire.com/news-releases/afresh-secures-115-million-in-series-b-funding-and-rolls-out-its-fresh-food-technology-to-thousands-of-stores-across-the-us-301598519.html",
+    "https://multiples.vc/private-comps/afresh",
+    "https://www.youtube.com/watch?v=ss63bJxgdFw",
+    "https://siliconangle.com/2022/08/05/afresh-raises-115m-funding-reduce-food-waste-ai/",
+    "https://forgeglobal.com/afresh_ipo/",
+    "https://www.owler.com/company/afreshtechnologies",
+    "https://www.thecompanycheck.com/company/b/afresh/gwspvmhww7eqri277"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Afresh",
+   "results": [
+    "https://note.com/seiya_takahashi/n/n5496766ab5c1",
+    "https://note.com/metakit/m/md58765fd3203",
+    "https://note.com/startup_now0708/n/nb80148e0600b",
+    "https://note.com/lifecoachshinsan/n/n0ebd1ddd06c0?hl=en",
+    "https://note.com/itaruoota/n/ne2638dc8c055?hl=en",
+    "https://note.com/metakit/n/nd0018c6f1d8c",
+    "https://note.com/eigadays/n/n1556d9fa1cfb",
+    "https://note.com/modern_ferret371/n/nb51579f9e93e?hl=en",
+    "https://note.com/tesorodicanti/n/n17d7ab9919b8?hl=en",
+    "https://note.com/fresh_allium6421/n/na8aeb19aeded?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Afresh",
+   "results": [
+    "https://x.com/katiekirsch/status/2046647196955853123",
+    "https://x.com/matt__schwartz",
+    "https://x.com/betterfoodvc/status/1440322771154661376",
+    "https://x.com/muftimenk/status/2020841047517970488",
+    "https://x.com/Herbalifeindia/status/1086166816622342144",
+    "https://x.com/UTDTrey/status/2112954532112060745",
+    "https://x.com/MangaMoguraRE/status/1702662592274235556",
+    "https://x.com/Herbalifeindia/status/1451737646301159430",
+    "https://x.com/tushar_s_sarode/status/1001705601502760967",
+    "https://x.com/afresh_center"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Afresh",
+   "results": [
+    "https://www.linkedin.com/company/afreshtechnologies",
+    "https://www.linkedin.com/posts/matt-schwartz-0b76a326_im-thrilled-to-share-afresh-has-raised-34m-activity-7452385758499315712-S9yO",
+    "https://www.linkedin.com/company/afreshtechnologies/life",
+    "https://www.linkedin.com/company/afreshtechnologies/jobs",
+    "https://www.linkedin.com/in/matt-schwartz-0b76a326",
+    "https://www.linkedin.com/in/nicksaggese",
+    "https://www.linkedin.com/in/jolene-ho-34a9284b",
+    "https://www.linkedin.com/in/allanah-j-5418b474",
+    "https://www.linkedin.com/posts/nathan-fenner_fast-company-just-covered-the-27b-grocery-activity-7452414564136013825-UTPz",
+    "https://in.linkedin.com/company/afresh-technologies"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Afresh",
+   "results": [
+    "https://www.facebook.com/afreshculture/",
+    "https://www.facebook.com/100069546776321/videos/herbalife-afresh-energy-drink-tag-your-afresh-lovers-herbalife-afreshenergedrink/989714120169344/",
+    "https://www.facebook.com/p/Afresh-Cleaning-Services-LLC-100077587145458/?locale=cy_GB",
+    "https://www.facebook.com/afreshtechnologies/",
+    "https://www.facebook.com/100088198654394/videos/herbalife-afresh-benefits-start-your-day-with-a-refreshing-herbal-tea-make-afres/1760571548553113/",
+    "https://www.facebook.com/groups/veggoals/posts/2055546324806908/",
+    "https://www.facebook.com/Start.Afresh.Now/",
+    "https://www.facebook.com/afreshcares/",
+    "https://www.facebook.com/p/Afresh-Church-WV-61574891682870/",
+    "https://www.facebook.com/ashok.chaurasiya.73/posts/my-morning-afresh-energy-drink-herbalife-afresh-energy-drink-herbalife-afresh-re/28284927177830041/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Afresh note 社長",
+   "results": [
+    "https://note.com/firebrand",
+    "https://x.com/sadaaki",
+    "https://www.afresh.com/resources/press-release/afresh-raises-34m",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.alpha-food.co.jp/news/detail.php?pkId=71",
+    "https://note.com/shacho_homon/m/m1bd972cc202e",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Afresh X 投稿",
+   "results": [
+    "https://www.afresh.com/resources",
+    "https://www.prepost3d.com/afresh",
+    "https://x.com/Fresh",
+    "https://www.linkedin.com/company/afreshtechnologies",
+    "https://www.vocabulary.com/dictionary/afresh",
+    "https://www.thepacker.com/news/afresh-raises-34m-scale-ai-across-grocery",
+    "https://www.afresh.com/privacy-policy",
+    "https://progressivegrocer.com/afresh-rolls-out-fresh-store-suite-expands-platform",
+    "https://x.com/Gumiball_japan/status/2091784828345778685",
+    "https://www.afresh.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

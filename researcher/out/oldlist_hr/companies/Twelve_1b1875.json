@@ -1,0 +1,1643 @@
+{
+ "name": "Twelve",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-01T08:38:26.753452+00:00",
+ "official_url": "https://twelve.co",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "米カリフォルニア州バークレー",
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立年",
+    "value": "設立年：2015年",
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "169名",
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Today, more than 95% of manufactured goods are derived from petroleum. From the fuels that power the global economy to the chemical building blocks behind thousands of everyday products, our world is made from oil.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "A New Era of Brand Innovation Starts Upstream: Everyday Products Made From Air",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "The brands that lead this era won’t simply make more sustainable products. They will set a new standard for innovation, sustainability, and modern manufacturing.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ Distributed Refining: A New Model for Industrial Progress",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve’s Power-to-Liquid synthetic aviation fuel, E-Jet®, delivers up to 90% lower lifecycle emissions, works with existing aviation infrastructure, and creates a new pathway for more distributed and resilient fuel production.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "As SAF procurement matures, buyers are looking beyond near-term volumes to the emissions performance, economics and scalability of different production pathways. Power-to-Liquid eSAF is becoming an increasingly important part of that mix.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrol™ eDiesel is Drop-In Synthetic Fuel Produced from CO2 and Electricity",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrol™ eDiesel is a drop-in synthetic diesel fuel produced through Twelve’s AirPlant™ Power-to-X platform from CO2, water and electricity.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Following two days of SAF discussions in Seattle, one message came through clearly: expanding domestic production and fuel diversity will be critical to strengthening aviation resilience, security, and long-term growth.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "A New Era of Brand Innovation Starts Upstream: Everyday Products Made From Air",
+    "url": "https://www.twelve.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ Distributed Refining: A New Model for Industrial Progress",
+    "url": "https://www.twelve.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Electrol™ eDiesel is Drop-In Synthetic Fuel Produced from CO2 and Electricity",
+    "url": "https://www.twelve.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A New Era of Brand Innovation Starts Upstream: Everyday Products Made From Air",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "The brands that lead this era won’t simply make more sustainable products. They will set a new standard for innovation, sustainability, and modern manufacturing.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ Distributed Refining: A New Model for Industrial Progress",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve’s Power-to-Liquid synthetic aviation fuel, E-Jet®, delivers up to 90% lower lifecycle emissions, works with existing aviation infrastructure, and creates a new pathway for more distributed and resilient fuel production.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "As SAF procurement matures, buyers are looking beyond near-term volumes to the emissions performance, economics and scalability of different production pathways. Power-to-Liquid eSAF is becoming an increasingly important part of that mix.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Electrol™ eDiesel is Drop-In Synthetic Fuel Produced from CO2 and Electricity",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Electrol™ eDiesel is a drop-in synthetic diesel fuel produced through Twelve’s AirPlant™ Power-to-X platform from CO2, water and electricity.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Following two days of SAF discussions in Seattle, one message came through clearly: expanding domestic production and fuel diversity will be critical to strengthening aviation resilience, security, and long-term growth.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve is a next-generation industrial company innovating how essential products are made from the molecule up.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Today, approximately 95% of the world's manufactured goods trace their origins to a single feedstock: petroleum. This should strike us as one of the defining technological asymmetries of our time. Twelve proposes",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": ": one where advanced industrial technologies produce hydrocarbons from air and electricity.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ is our Power-to-X Platform that synthesizes CO2, water, and electricity into essential fuels and chemicals that underpin the global economy. Built for distributed hydrocarbon production that harnesses onshore feedstocks, AirPlant™ creates a more resilient and flexible model for industrial manufacturing.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ One, located in Moses Lake, Washington, is more than a single plant. It is the first node in a distributed eManufacturing platform for producing hydrocarbons.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "We are on a mission to advance industry for the next century, and lead a new era of innovation where everyday products are made from air.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "A.PRESSE / 2027 Style1 1st Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 11th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 10th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 8th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 7th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 6th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 5th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 2nd Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "HEUGN / 26AW Pre Collection",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style2 1st Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "MAATEE&SONS / 折って折ってJacket H Wool Check, Semi Wide Spread Shirts Dead ALUMO",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 12th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "MAATEE&SONS / New Delivery April #1",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "AURALEE / New Delivery April #1",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 11th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "MAATEE&SONS / Open Collar Shirts Leaf Print",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 10th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 9th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / Vintage US Navy N-4 Deck Jacket",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 7th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 6th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 4th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2026 Style1 2nd Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2025 Style2 12th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "A.PRESSE / 2025 Style2 10th Delivery",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "Enter carbon transformation: the process of converting CO2 emissions into critical products traditionally derived from petroleum. Like digital transformation from two decades ago, this shift represents a complete reimagining of how businesses source, manufacture and compete.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "and is only projected to grow by 2030; the CO2-based plastics market alone is expected to grow at a compound annual rate of",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": ". Carbon transformation represents a pivotal shift in manufacturing and supply chain strategy. For C-suite leaders seeking to future-proof their businesses, adopting carbon transformation as a core strategy isn't just about meeting sustainability commitments; it’s a business imperative that builds resilience, competitiveness, and long-term profitability.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Traditional Carbon Capture, Utilization, and Storage (CCUS) typically captures CO2 and either stores it underground or uses it in processes like enhanced oil recovery (EOR), but these methods leave the CO2 molecule fundamentally unchanged.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Transformation, in contrast, chemically reduces CO2 molecules, altering their structure to create entirely new hydrocarbons. Carbon transformation uses advanced electrochemical processes powered by renewable energy to convert captured CO2 emissions—either from industrial processes, direct air capture, or biogenic sources—into new hydrocarbons and chemical building blocks.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "This difference is profound: it means CO2 can become the foundational ingredient for materials, fuels, and chemicals rather than simply being stored or reused without transformation. This breakthrough makes CO2 a versatile, abundant, and reliable feedstock rather than an emissions liability – creating commercial value from what was previously a waste stream.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Ethylene, methanol, propylene from petroleum refining",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Ethylene, methanol, propylene from CO2 electrolysis",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Companies like Unilever® are already piloting CO2-derived surfactants in cleaning products, while Mercedes-Benz® is testing CO2-made plastics in vehicle interiors, demonstrating real-world viability across industries.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AirPlant™ is how we get there. Our Power-to-X platform transforms CO2, water, and renewable electricity into the essential fuels and chemicals the world depends on.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "This is the Industrial New Wave.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "The AirPlant™ One eManufacturing facility is operating commercially in Moses Lake, Washington, and Twelve is applying what it has learned to build a distributed refining network. Abundant onshore feedstocks and renewable power set the stage for America’s new wave of industry.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "The brands that lead this era won’t simply make more sustainable products. They will set a new standard for innovation, sustainability, and modern manufacturing.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ Distributed Refining: A New Model for Industrial Progress",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve's AirPlant Power-to-X Platform advances the way we make the essential hydrocarbons that underpin the global economy.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "America’s next era of military strength will depend not only on intelligence and energy, but on the domestic capacity to turn abundant power into the fuels, feedstocks and materials that underpin industrial resilience and national defense.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrol™ eDiesel is a drop-in synthetic diesel fuel produced through Twelve’s AirPlant™ Power-to-X platform from CO2, water and electricity.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve Closes Credit Facility of up to $45 Million for AirPlant One with Nomura and Endurance Capital",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Financing refinances construction loan for now-operational facility and associated upsize option for Airplant™ One expansion.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "This new factory just commercialized jet fuel made from CO2",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ Distributed Refining: A New Model for Industrial Progress",
+    "url": "https://www.twelve.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve Closes Credit Facility of up to $45 Million for AirPlant One with Nomura and Endurance Capital",
+    "url": "https://www.twelve.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The AirPlant™ One eManufacturing facility is operating commercially in Moses Lake, Washington, and Twelve is applying what it has learned to build a distributed refining network. Abundant onshore feedstocks and renewable power set the stage for America’s new wave of industry.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "The brands that lead this era won’t simply make more sustainable products. They will set a new standard for innovation, sustainability, and modern manufacturing.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ Distributed Refining: A New Model for Industrial Progress",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve's AirPlant Power-to-X Platform advances the way we make the essential hydrocarbons that underpin the global economy.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "America’s next era of military strength will depend not only on intelligence and energy, but on the domestic capacity to turn abundant power into the fuels, feedstocks and materials that underpin industrial resilience and national defense.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Electrol™ eDiesel is a drop-in synthetic diesel fuel produced through Twelve’s AirPlant™ Power-to-X platform from CO2, water and electricity.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve Closes Credit Facility of up to $45 Million for AirPlant One with Nomura and Endurance Capital",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Financing refinances construction loan for now-operational facility and associated upsize option for Airplant™ One expansion.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Twelve is a next-generation industrial company innovating how essential products are made from the molecule up.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": ": one where advanced industrial technologies produce hydrocarbons from air and electricity.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ is our Power-to-X Platform that synthesizes CO2, water, and electricity into essential fuels and chemicals that underpin the global economy. Built for distributed hydrocarbon production that harnesses onshore feedstocks, AirPlant™ creates a more resilient and flexible model for industrial manufacturing.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "AirPlant™ One, located in Moses Lake, Washington, is more than a single plant. It is the first node in a distributed eManufacturing platform for producing hydrocarbons.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Hender Scheme × Dr.Martens / Manual Industrial Products 21",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": ". Carbon transformation represents a pivotal shift in manufacturing and supply chain strategy. For C-suite leaders seeking to future-proof their businesses, adopting carbon transformation as a core strategy isn't just about meeting sustainability commitments; it’s a business imperative that builds resilience, competitiveness, and long-term profitability.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Transformation, in contrast, chemically reduces CO2 molecules, altering their structure to create entirely new hydrocarbons. Carbon transformation uses advanced electrochemical processes powered by renewable energy to convert captured CO2 emissions—either from industrial processes, direct air capture, or biogenic sources—into new hydrocarbons and chemical building blocks.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Enables modular, distributed manufacturing closer to consumer markets, minimizing risks from global disruptions.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "This case study explores the innovative financing partnership between Twelve, a pioneering carbon transformation startup, and TPG Rise Climate, a leading climate-focused investment fund.",
+    "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/tpg-rise-climates-investment-twelve-first-kind-climate-finance",
+    "pass": 3
+   },
+   {
+    "quote": "The funding accelerates Twelve’s goals of de-fossilizing manufacturing processes, focusing first on emissions generated by aviation. This includes the completion of",
+    "url": "https://www.twelve.co/post/twelve-announces-645-million-in-funding-led-by-tpg-to-transform-co2-in-jet-fuel-and-e-chemicals-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve is a carbon transformation company that converts captured CO2 into chemicals, fuels, and materials through advanced electrocatalysis and electrochemical processes, replacing fossil fuel-derived products while eliminating emissions. Based in the San Francisco Bay Area, it collaborates with industrial partners on sustainable manufacturing.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve is a carbon transformation company founded in 2015 and headquartered in Berkeley, CA, that converts CO2 into fuels and chemicals using its AirPlant technology. The company operates in the CleanTech sector with over 180 employees as of later reports.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "The funding was intended to scale production capabilities and enter new markets. This followed a Series A round of $57 million in July 2021 led by Capricorn Investment Group to expand operations and develop AirPlant technology.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve continued fundraising with a $200 million Series C in September 2024 led by Capricorn Investment Group, Pulse Fund, and TPG, followed by a $400 million undisclosed round, bringing total funding to $928 million, primarily to advance AirPlant One and E-Jet fuel production.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Infinitum is a motor manufacturer producing compact, lightweight, quiet electric motors surpassing conventional efficiency standards. The designs reduce carbon footprints across lifecycles for applications in appliances, HVAC, and industrial equipment.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Hoymiles Power Electronics Inc is engaged in the research and development, manufacturing, and sales of photovoltaic inverters and other power conversion equipment and electrical complete sets of equipment and related products.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "The first half is laid-back, but that's obviously to plant foreshadowing and build up the climax, so I wasn't bored at all. The eerie state of the court and such are very compelling.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As SAF procurement matures, buyers are looking beyond near-term volumes to the emissions performance, economics and scalability of different production pathways. Power-to-Liquid eSAF is becoming an increasingly important part of that mix.",
+    "url": "https://www.twelve.co/",
+    "pass": 1
+   },
+   {
+    "quote": "As SAF procurement matures, buyers are looking beyond near-term volumes to the emissions performance, economics and scalability of different production pathways. Power-to-Liquid eSAF is becoming an increasingly important part of that mix.",
+    "url": "https://www.twelve.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "新宿区へ移転、上場企業との契約開始",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "REVENUE TREND — QUARTERLY",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "ERA. / Small Flat Bag, No Messenger Bag, Walk Carrier \"SANPO\"",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "ERA. / ERA.’S Walk Carrier \"SANPO\"",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "Phlannel / Winter Harrington Jacket, Wool Yak V-Neck Knit",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "un/unbient / 22AW Collection New Arrival",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "stein / Cotton Flannel Shirt, Harrington Zip Jacket",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "Phlannel / Arles Wool Tweed Harrington Jacket",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "RICCARDO METHA / Wool Poly One Tuck Carrot Pants",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "un/unbient × twelve / Harrington, BDU Jacket, Fruits Trousers",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "RICCARDO METHA / One Tuck Carrott Pants",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "WIRROW / Simple Belt, Narrow Belt",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "Honor gathering / Classic Stand Collar Shirt, Fake Wool Narrow Slacks",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "Honor gathering / Italian Shrink Leather Narrow Belt",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "【受注品】Sara Finchley / Khloris Narrow Wallet Chain",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "【受注品】Sara Finchley / Khloris Narrow Wallet Chain 両S字",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "【受注品】Sara Finchley / Khloris Narrow Bracelet",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "over $5 trillion in revenue",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Just as digital transformation initially appeared optional before becoming an essential part of doing business, carbon transformation is following the same trajectory. Companies that embraced digital transformation early, like Amazon®, Netflix® and Uber®, emerged as market leaders, leveraging greater speed, flexibility, and resilience to disrupt entire industries.",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Grupo Simec, S.A.B. de C.V. (NYSE: SIM) (\"Simec\") announced today its results of operations for the twelve-month period ended December 31,...",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "“We are drawn to companies and founders that have developed and proven unique solutions to complex problems. Twelve is a clear leader in CO2 conversion technology, which is a core part of the power-to-liquids technology stack and the process we believe represents the long-term, scalable solution for SAF production,” said Jonathan Garfinkel, Managing Partner at TPG Rise Climate.",
+    "url": "https://www.twelve.co/post/twelve-announces-645-million-in-funding-led-by-tpg-to-transform-co2-in-jet-fuel-and-e-chemicals-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve is a carbon transformation company founded in 2015 and headquartered in Berkeley, CA, that converts CO2 into fuels and chemicals using its AirPlant technology. The company operates in the CleanTech sector with over 180 employees as of later reports.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve competitors include listed companies like Shoals and SolarEdge, and private ones like Electric Hydrogen, Palmetto, Svante and Turntide Technologies.",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Is Twelve publicly listed?",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "[The Twelve Kingdoms Musical Impressions] The terrifying planet Earth (Terra) that rotates at about 1670 km/h while carrying the overly amazing culture called musicals... [Spoilers included]｜遅筆マン",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[The Twelve Kingdoms Musical Impressions] The terrifying planet Earth (Terra) that rotates at about 1670 km/h while carrying the overly amazing culture called musicals... [Spoilers included]",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Sorry, but I haven't made any such arrangements, so I'll be the only one looking like I've been flash-mobbed...",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Honestly, my narrow prejudice that Keiki singing would be incredibly unnatural was shattered by his vocal ability, and if anything, now I'm like, 'Ah, as expected, Keiki... no, Taifu was indeed a Kirin...'",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There's also a part of me that thinks, 'But, since this dignified Keiki is a Kirin, he must be happy to have met Yoko... as the person himself said in the original work, there is no Kirin who isn't happy to be with their King...'",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This has been talked about to death, but I think reinterpreting 'Shadow of the Moon, Sea of the Shadow' by splitting the protagonist into two, Yoko/Youko, is the biggest difference from the original work in this musical adaptation, and I think this is a huge part of why this musical became such a wonderful 'retelling'.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Perhaps the most shocking part of watching this musical was the realization that even without sound or subtitles, one could probably understand the general plot of this story just from the actors' movements.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I mean, Earth is rotating at about 1,670 km/h while carrying a divine culture called musicals.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It's scary if a giant sphere carrying a culture like this is rotating at about 1,670 km/h.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, what I felt was the same as what I felt at the conclusion of 'Shadow of the Moon...', where in this work as well, Yoko receives support from the En King to retake the palace from the false king, but there are absolutely no battle scenes with the false king. It is depicted as if the outcome is already decided by the time she arrives leading her army.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"fantasy\" is a genre that tends to narrow down its readership...",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "・海外から日本のコンテンツを見るなら「VPN UNIVERSITY」がおすすめ",
+    "url": "https://www.toonippo.co.jp/articles/-/2414598",
+    "pass": 3
+   },
+   {
+    "quote": "合成燃料の事業会社 米Twelve社への出資参画 | 2025年 | トピックス | 三井物産株式会社",
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "pass": 3
+   },
+   {
+    "quote": "三井物産株式会社（本社：東京都千代田区、社長：堀 健一、以下「三井物産」）は、合成燃料（e-fuel＝エレクトロフューエル",
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve社には、三井物産を始め、商船三井、日本政策投資銀行、TGVP（Toppan Global Venture Partners, Inc.）、Advantage Partners（アドバンテッジパートナーズ）といった日本企業も出資参画しています",
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "pass": 3
+   },
+   {
+    "quote": "三重県四日市市の広告代理店 株式会社Twelve.UL",
+    "url": "https://twelve-ul.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社トゥエルブ — EC・SNS実行支援チーム（東京新宿）",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "中小メーカー（テレビ業界・皮革メーカー）株式会社ドウシシャなどを経験",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "コンサルティング企業、大手広告代理店、大手通信（SEOプランナーなど）を経験",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "46歳、練馬区の自宅にて株式会社トゥエルブを創業",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "私たち株式会社トゥエルブは、お客様をそんな「言い訳のループ」に迷い込ませないことを、何より大切にしています",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トゥエルブが生まれるまでの、代表・やまねのキャリアと思想の全記録",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "テレビ業界、皮革メーカー、株式会社ドウシシャなど複数のメーカーを経験",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "練馬区の自宅にて、株式会社トゥエルブを創業",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "東京都豊島区へ移転、月商1億達成",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "実は大手広告代理店で週二日、外注としてまだプランナーとして働いていました",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "広告代理店 → コンサル → 大手通信 → 2021年創業",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トゥエルブ（twelve Co., Ltd.）",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "東京都新宿区西新宿2-1-1",
+    "url": "https://12corp.co.jp/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Twelve - 三共生興グループ SANKYO SEIKO GROUP",
+    "url": "https://www.sankyoseiko.co.jp/company/group/group003/",
+    "pass": 3
+   },
+   {
+    "quote": "〒152-0001 東京都目黒区中央町1-11-3",
+    "url": "https://www.sankyoseiko.co.jp/company/group/group003/",
+    "pass": 3
+   },
+   {
+    "quote": "Global Brain Corporation; 25/51 Capital; Development Bank of Japan; Greycroft; MOL Switch; DCVC; Advantage Partners; TPG; CSC Leasing; Climate Pledge Fund; Sumitomo Mitsui Trust Bank; Mitsui & Co",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Development Bank of Japan",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Furthermore, in 'The Skies of Dawn', the culmination of the first half, the protagonists are two women: Shokei, who lost her status as a princess and became a peasant, and Suzu Oki, who drifted from modern Japan into the world of the Twelve Kingdoms. These two characters are amazing. How should I put it, they are quite unpleasant.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "合成燃料の事業会社 米 Twelve 社への出資参画 | 2025年 — 合成燃料の事業会社 米 Twelve 社への出資参画 | 2025年 MITSUI & CO., LTD. https://www.mitsui.com > ホーム > トピックス",
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "pass": 3
+   },
+   {
+    "quote": "三井物産、合成燃料の事業会社 米 Twelve 社への出資参画 — 三井物産、合成燃料の事業会社 米 Twelve 社への出資参画 PR TIMES https://prtimes.jp > 商品サービス",
+    "url": "https://prtimes.jp/main/html/rd/p/000000092.000088544.html",
+    "pass": 3
+   },
+   {
+    "quote": "三重県四日市市の広告 代理店 株式会社 Twelve .UL — 三重県四日市市の広告 代理店 株式会社 Twelve .UL twelve-ul.com https://twelve-ul.com",
+    "url": "https://twelve-ul.com/",
+    "pass": 3
+   },
+   {
+    "quote": "twelve — twelve twelve0492233757.com https://twelve0492233757.com",
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "pass": 3
+   },
+   {
+    "quote": "- twelve - (@twelve_kawagoe) • Instagram photos and videos — - twelve - (@twelve_kawagoe) • Instagram photos and videos Instagram https://www.instagram.com > twelve_kawagoe",
+    "url": "https://www.instagram.com/twelve_kawagoe/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Twelve - 三共生興グループ SANKYO SEIKO GROUP — 株式会社 Twelve - 三共生興グループ SANKYO SEIKO GROUP sankyoseiko.co.jp https://www.sankyoseiko.co.jp > ... > 主要な子会社",
+    "url": "https://www.sankyoseiko.co.jp/company/group/group003/",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve Inc. — Twelve Inc. twelveinc.jp https://twelveinc.jp",
+    "url": "https://twelveinc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Twelve online store — Product Twelve online store producttwelve.shop https://producttwelve.shop",
+    "url": "https://producttwelve.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "CO2 is a Resilient Feedstock for Fuels, Chemicals and Materials — CO2 is a Resilient Feedstock for Fuels, Chemicals and Materials Twelve | A World Made from Air https://www.twelve.co > post > the-bu...",
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "TPG Rise Climate's Investment in Twelve : First-of-a-Kind ... — TPG Rise Climate's Investment in Twelve : First-of-a-Kind ... Stanford Graduate School of Business https://www.gsb.stanford.edu > tpg-ri...",
+    "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/tpg-rise-climates-investment-twelve-first-kind-climate-finance",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve : Revenue , Competitors, Alternatives - Growjo — Twelve : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Twelve",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve - 2026 Company Profile, Team, Funding & Competitors — Twelve - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/twelve/__Dya4vWC91taJI34xVntPjumJJU4IAP3Jnqxa2gqVl1M",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve Announces $645 Million in Funding Led by TPG to ... — Twelve Announces $645 Million in Funding Led by TPG to ... Twelve | A World Made from Air https://www.twelve.co > post > twelve...",
+    "url": "https://www.twelve.co/post/twelve-announces-645-million-in-funding-led-by-tpg-to-transform-co2-in-jet-fuel-and-e-chemicals-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve Valuation, Funding & Investors - Multiples.vc — Twelve Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/twelve",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve Raises $130M to Reduce Emissions - CZI News — Twelve Raises $130M to Reduce Emissions - CZI News Chan Zuckerberg Initiative https://chanzuckerberg.com > twelve-...",
+    "url": "https://chanzuckerberg.com/newsroom/twelve-to-deploy-worlds-first-industrial-scale-carbon-transformation-platform/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Twelve",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[The Twelve Kingdoms Musical Impressions] The terrifying ... [The Twelve Kingdoms Musical Impressions] The terrifying ... note https://note.com > ... > 劇場・公演",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the ' Twelve Kingdoms' Series: 'The White Grass of ... - note On the ' Twelve Kingdoms' Series: 'The White Grass of ... - note note https://note.com > ... > 人文・思想",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thoughts on Rereading The Twelve Kingdoms After Twenty ... Thoughts on Rereading The Twelve Kingdoms After Twenty ... note https://note.com > ... > 本レビュー",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[The Twelve Kingdoms Musical Impressions] The terrifying planet Earth (Terra) that rotates at about 1670 km/h while carrying the overly amazing culture called musicals... [Spoilers included]｜遅筆マン",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[The Twelve Kingdoms Musical Impressions] The terrifying planet Earth (Terra) that rotates at about 1670 km/h while carrying the overly amazing culture called musicals... [Spoilers included]",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Musicals are amazing.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Did you know musicals were amazing? I didn't.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I never imagined that the culture of the Lilin (humanity) had reached such a peak.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I went to see The Twelve Kingdoms musical.",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I was a non-cultured person who had barely even seen a play, let alone a musical, so if you ask what happens when such a person gets hit by The Twelve Kingdoms musical, in a word—well, I can't say it in a word, can I!!!!!!!!!!!!!!",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It's beyond words, literally!!!!!!",
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the 'Twelve Kingdoms' Series: 'The White Grass of the Ruins, the Moon of the Black Sky'｜キップル（佐藤 りん）",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the 'Twelve Kingdoms' Series: 'The White Grass of the Ruins, the Moon of the Black Sky'",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Although there is still one short story collection left, I have finished reading the long-form novels of the Twelve Kingdoms series.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thinking back, it all started two years ago when I watched the anime version on Netflix.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is a slightly older anime, but the quality is impeccable, and this series actually has points where it excels even beyond the original work.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That is, in the sense that it is an original script with original characters added that were not in the original work, it modifies the elements of the original very well and adds new ones. I honestly think it is a divinely adapted scenario.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Not only that, but the screenwriter who composed the anime series is actually a person named",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", who was acquainted with the original author, Fuyumi Ono, and the script was entrusted to him under the outstanding trust that if Aikawa-san were to write it, it would be fine.",
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thoughts on Rereading The Twelve Kingdoms After Twenty-Five Years｜宿木雪樹",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thoughts on Rereading The Twelve Kingdoms After Twenty-Five Years",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The moment I heard that Fuyumi Ono's \"The Twelve Kingdoms\" series had released a new work after seven years, titled \"",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Shore of the Netherworld",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ",\" a sense of nostalgia and an intense reading experience came rushing back to me.",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I first encountered \"The Twelve Kingdoms\" when I was in the lower grades of elementary school. I remember",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "reading it with such complete absorption",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". I even used to fantasize about the characters and draw pictures of them... However, as my piano practice time increased and I started club activities in junior high school, my reading time gradually decreased, and before I knew it, I had stopped following the latest releases. The last one I read was \"",
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Texas Twelve (@TwelveBaseball) / X Texas Twelve (@TwelveBaseball) / X X https://x.com > TwelveBaseball",
+    "url": "https://x.com/TwelveBaseball",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve (@twelve_co2) / X Twelve (@twelve_co2) / X X https://x.com > twelve_co2",
+    "url": "https://x.com/twelve_co2",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve Data (@TwelveData) / X Twelve Data (@TwelveData) / X X https://x.com > TwelveData",
+    "url": "https://x.com/TwelveData",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve Foot Ninja (@TwelveFootNinja) / X Twelve Foot Ninja (@TwelveFootNinja) / X X https://x.com > TwelveFootNinja",
+    "url": "https://x.com/TwelveFootNinja",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve on X: \"「沖縄県知事選に関連するX投稿を分析したところ、所在... Oct 2, 2026 · 「沖縄県知事選に関連するX投稿を分析したところ、所在地を判別・推定できた投稿の約9割が県外からだった。 また、選挙期間中にはデマや誹謗中傷も多数確認された」 までは裏付けがあります。",
+    "url": "https://x.com/Amanonunahara/status/2106117389410857068",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Twelve | LinkedIn Twelve | LinkedIn LinkedIn https://www.linkedin.com > twelveco2",
+    "url": "https://www.linkedin.com/company/twelveco2",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve : Jobs - LinkedIn Twelve : Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/twelvenyc/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve South - LinkedIn Twelve South - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/twelvesouth",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve | LinkedIn Twelve | LinkedIn LinkedIn https://www.linkedin.com > twelvenyc",
+    "url": "https://www.linkedin.com/company/twelvenyc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "2 Twelve Seasonal Kitchen + Bar | Mebane NC - Facebook 2 Twelve Seasonal Kitchen + Bar | Mebane NC - Facebook Facebook https://www.facebook.com > ... > Restaurant",
+    "url": "https://www.facebook.com/2twelvebar/",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve Restaurant & Bar | Wichita KS - Facebook Twelve Restaurant & Bar | Wichita KS - Facebook Facebook https://www.facebook.com > ... > Restaurant > Bar & Grill",
+    "url": "https://www.facebook.com/TwelveWichita/",
+    "pass": 3
+   },
+   {
+    "quote": "Four Twelve Project - A Wine and Dinery - Facebook Four Twelve Project - A Wine and Dinery - Facebook Facebook https://www.facebook.com > ... > American Restaurant",
+    "url": "https://www.facebook.com/fourtwelveproject/",
+    "pass": 3
+   },
+   {
+    "quote": "Twelve - Facebook Twelve - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/p/Twelve-100042886433004/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.twelve.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twelve.co/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twelve.co/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://static.wixstatic.com/media/ec0f98_89c2d5fa6efb4da086455a6f62183132~mv2.png/v1/fill/w_444,h_250,fp_0.50_0.50,q_35,blur_30,enc_avif,quality_auto/ec0f98_89c2d5fa6efb4da086455a6f62183132~mv2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/ec0f98_89c2d5fa6efb4da086455a6f62183132~mv2.png/v1/fill/w_300,h_169,fp_0.50_0.50,q_95,enc_avif,quality_auto/ec0f98_89c2d5fa6efb4da086455a6f62183132~mv2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/ec0f98_152059b242b14838a70a1f6be88af0ff~mv2.webp",
+    "status": "http_403",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.toonippo.co.jp/articles/-/2414598",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://topics.smt.docomo.ne.jp/article/av_watch/trend/av_watch-2160871",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.nicovideo.jp/watch/nw20054617?news_ref=20_20",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://twelve-ul.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://12corp.co.jp/about.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-success.co.jp/sub12.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/twelve_kawagoe/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sankyoseiko.co.jp/company/group/group003/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://twelveinc.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960K7AjDwMUoGADZugEMx-WOeHLPN6Aj5qHvvdDEI5mTGvTwkJw6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/tpg-rise-climates-investment-twelve-first-kind-climate-finance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://legiit.com/blog/top-12-white-label-seo-reseller-programs-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Twelve",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/twelve/__Dya4vWC91taJI34xVntPjumJJU4IAP3Jnqxa2gqVl1M",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.twelve.co/post/twelve-announces-645-million-in-funding-led-by-tpg-to-transform-co2-in-jet-fuel-and-e-chemicals-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/twelve",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TwelveBaseball",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/twelve_co2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TwelveData",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TwelveFootNinja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/twelveco2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/twelvenyc/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/twelvesouth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/twelvenyc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/2twelvebar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TwelveWichita/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fourtwelveproject/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Twelve-100042886433004/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Amanonunahara/status/2106117389410857068",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Twelve 日本 導入",
+   "results": [
+    "https://www.toonippo.co.jp/articles/-/2414598",
+    "https://www.mitsui.com/jp/ja/topics/2025/1250869_14877.html",
+    "https://topics.smt.docomo.ne.jp/article/av_watch/trend/av_watch-2160871",
+    "https://news.nicovideo.jp/watch/nw20054617?news_ref=20_20",
+    "https://prtimes.jp/main/html/rd/p/000000092.000088544.html",
+    "https://minkabu.jp/news/4146104",
+    "https://greenproduction.co.jp/archives/28184",
+    "https://globalbrains.com/posts/invested-in-twelve",
+    "https://bestcarweb.jp/news/1669760",
+    "https://awes-design.com/twelve_south_country/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Twelve 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://twelve-ul.com/",
+    "https://12corp.co.jp/about.php",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "http://www.t-success.co.jp/sub12.htm",
+    "https://kiban-hoken.jp/news/hokenmainichi-betsuko-toroku",
+    "https://baseconnect.in/companies/a956134b-9dea-48e6-bce4-d3a2a47508ed",
+    "https://metoree.com/companies/44897/distributors/",
+    "https://compalyze.co.jp/company/2190001027022",
+    "https://www.twelve-four.com/service/",
+    "https://twelve-books.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Twelve Japan",
+   "results": [
+    "https://twelve0492233757.com/?srsltid=AY6E9616x9e9UuZo5ptmAAjt5xuIY4PH4DJ25Q_r-bNDnXZ9ca9b3NL_",
+    "https://www.instagram.com/twelve_kawagoe/",
+    "https://www.sankyoseiko.co.jp/company/group/group003/",
+    "https://twelveinc.jp/",
+    "https://producttwelve.shop/",
+    "https://x.com/twelve_kawagoe",
+    "https://tokyogeimu.jp/",
+    "https://en.wikipedia.org/wiki/Twelve_Devas",
+    "https://twelve-online.com/cms/",
+    "https://twelve-books.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Twelve manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960K7AjDwMUoGADZugEMx-WOeHLPN6Aj5qHvvdDEI5mTGvTwkJw6",
+    "https://www.twelve.co/post/the-business-case-for-carbon-transformation",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.gsb.stanford.edu/faculty-research/case-studies/tpg-rise-climates-investment-twelve-first-kind-climate-finance",
+    "https://www.l2l.com/case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.lumen.com/en-us/resources/customer-success-stories.html",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://getboosted.io/case-studies/centralizing-16-companies-into-one-data-platform-in-12-weeks",
+    "https://www.casestudies.com/company/johnson-banks/case-study/twelve-town-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Twelve white label OR reseller OR partner program",
+   "results": [
+    "https://legiit.com/blog/top-12-white-label-seo-reseller-programs-agencies",
+    "https://www.intermedia.com/resellers",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.ordertiger.com/online-ordering-white-label-reseller-program",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.appypie.com/blog/best-website-reseller-programs",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Twelve founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Twelve",
+    "https://tracxn.com/d/companies/twelve/__Dya4vWC91taJI34xVntPjumJJU4IAP3Jnqxa2gqVl1M",
+    "https://www.twelve.co/post/twelve-announces-645-million-in-funding-led-by-tpg-to-transform-co2-in-jet-fuel-and-e-chemicals-a-s",
+    "https://multiples.vc/private-comps/twelve",
+    "https://chanzuckerberg.com/newsroom/twelve-to-deploy-worlds-first-industrial-scale-carbon-transformation-platform/",
+    "https://en.wikipedia.org/wiki/Twelve_(company)",
+    "https://www.crunchbase.com/organization/twelve-co",
+    "https://www.esgtoday.com/twelve-raises-83-million-to-transform-captured-co2-into-clean-fuels/",
+    "https://www.prnewswire.com/news-releases/twelve-announces-645-million-in-funding-led-by-tpg-to-transform-co2-into-jet-fuel-and-electrochemicals-at-scale-302253142.html",
+    "https://compworth.com/company/twelve"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Twelve",
+   "results": [
+    "https://note.com/tihitsuman/n/ncca4a2cd0043?hl=en",
+    "https://note.com/sypunk_continuum/n/n34f870b2585d?hl=en",
+    "https://note.com/novalisnova/n/n95d3a9e8a03b?hl=en",
+    "https://note.com/yadorigiya/n/nffdc310ccefa?hl=en",
+    "https://note.com/grand_avocet9206/n/nd76052a45d87?hl=en",
+    "https://note.com/ballet_for_life/n/n1719eba08e30?hl=en",
+    "https://note.com/my_fav_report/n/n63513f17c415?hl=en",
+    "https://note.com/lamnot/n/na303f1823316",
+    "https://note.com/kinuha/n/n3795c3f602e2?hl=en",
+    "https://note.com/calm_finch1102/n/nce89a1f68ffb"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Twelve",
+   "results": [
+    "https://x.com/TwelveBaseball",
+    "https://x.com/twelve_co2",
+    "https://x.com/TwelveData",
+    "https://x.com/TwelveFootNinja",
+    "https://x.com/TwelveHyacinth",
+    "https://x.com/GennaBain/status/2126699647385075739",
+    "https://x.com/CooperKupp/status/2114560848018514277",
+    "https://x.com/myfear/status/2125858146782482904",
+    "https://x.com/GaryRitchison/status/2122720581413974522"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Twelve",
+   "results": [
+    "https://www.linkedin.com/company/twelveco2",
+    "https://www.linkedin.com/company/twelvenyc/jobs",
+    "https://www.linkedin.com/company/twelvesouth",
+    "https://www.linkedin.com/company/twelvenyc",
+    "https://www.linkedin.com/company/twelvegrow",
+    "https://www.linkedin.com/company/twelvenyc/life",
+    "https://www.linkedin.com/company/two-twelve",
+    "https://www.linkedin.com/company/twelve-co",
+    "https://www.linkedin.com/company/twelveai",
+    "https://hk.linkedin.com/company/twelvenyc"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Twelve",
+   "results": [
+    "https://www.facebook.com/2twelvebar/",
+    "https://www.facebook.com/TwelveWichita/",
+    "https://www.facebook.com/fourtwelveproject/",
+    "https://www.facebook.com/p/Twelve-100042886433004/",
+    "https://www.facebook.com/thenumber12lookslikeyou/",
+    "https://www.facebook.com/TwelveTruck/",
+    "https://www.facebook.com/twelvesouth/",
+    "https://www.facebook.com/twelveaftertwelve/",
+    "https://www.facebook.com/sixtwelvecoffeehouseandbar/",
+    "https://www.facebook.com/TwelveMovie/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Twelve note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Twelve-tone_technique",
+    "https://www.youtube.com/watch?v=wa_vhGPRuhs",
+    "https://courses.lumenlearning.com/vccs-tcc-mus121-1/chapter/twelve-tone-technique/",
+    "https://www.ebsco.com/research-starters/history/schoenberg-develops-his-twelve-tone-system/",
+    "https://www.elbphilharmonie.de/en/mediatheque/elbphilharmonie-explains-twelve-tone-music/1072",
+    "https://www.beyondmusictheory.org/twelve-tone-music",
+    "https://www.reddit.com/r/composer/comments/bzvccn/is_the_twelvetone_system_dead/",
+    "https://cklixx.people.wm.edu/teaching/math400/Shears-paper2.pdf",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://twelvenote.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Twelve X 投稿",
+   "results": [
+    "https://x.com/Amanonunahara/status/2106117389410857068",
+    "https://h-full.co.jp/marketingplus1/sns-081/",
+    "https://x.com/",
+    "https://imabazu.com/",
+    "https://tweetan.net/x-viral-posting-schedule/",
+    "https://kelu.jp/?lang=zh-TW",
+    "https://search.yahoo.co.jp/realtime/search/投稿/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部40頁・検索12回）"
+ }
+}

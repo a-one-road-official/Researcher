@@ -1,0 +1,856 @@
+{
+ "name": "コアスタッフ株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T09:03:28.247760+00:00",
+ "official_url": "https://www.zaikostore.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社 所在地",
+    "value": "日本 〒 171-0022 東京都 豊島区 南池袋 一丁目16番15号 ダイヤゲート池袋8F",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "本社 地図を見る 〒171-0022　東京都豊島区南池袋一丁目16番15号 ダイヤゲート池袋8F TEL: 03-5954-1360　FAX: 03-5954-1363 印刷する Print 〒171-0022　東京都豊島区南池袋一丁目16番15号 ダイヤゲート池袋8F ・JR山手線 池袋駅より 徒歩5分 ・西武鉄道池袋・豊島線 池袋駅より 徒歩1分 関西支店 地図を見る 〒541-0041　大阪府大阪市中央区北浜三丁目5番29号日本生命淀屋橋ビル12F TEL: 06-4256-2760　FAX: 06-6208-5515 印刷する Print 〒541-0041　大阪府大阪市中央区北浜三丁目5番29号日本生命淀屋橋ビル12F ・地下鉄御堂筋線・京阪本線 淀屋橋駅 徒歩1分 長野営業所 富山事務所 地図を見る 〒385-0011　長野県佐久市猿久保525 TEL: 0267-88-8895　FAX: 0267-88-8896 印刷する Print 〒385-0011　長野県佐久市猿久保525 ・北陸新幹線佐久平駅より車で10分 ・上越自動車道佐久ICより車で10分 長野物流センター ",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "半導体・電子部品の正規代理店・WEB販売を中心に、試作調達、緊急／EOL対応、検査、在庫削減まで幅広く対応。",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "label": "業務内容",
+    "value": "半導体・電子部品の正規代理店業務 半導体・電子部品のWEB販売（コアスタッフ オンライン） 制御・副資材・MRO製品のWEB販売 部品表（BOM）での試作部品一括調達 半導体・電子部品の緊急調達及びEOL製品（生産中止品）の調達 半導体・電子部品の検査業務（解析センター） 余剰在庫（半導体・電子部品）の削減業務",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 社長 戸澤正紀",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　戸澤 正紀 （MASAKI TOZAWA）",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "248名（連結） *2026年1月現在",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "248名（連結） *2026年1月現在",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "支店舗 数",
+    "value": "国内7拠点　海外6拠点",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "短納期かつ小ロットで半導体・電子部品を利用したいという、",
+    "url": "https://corestaff.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作部品表全点の見積回答から部品調達、キッティングまで一括でお任せ頂くサービスです",
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "pass": 3
+   },
+   {
+    "quote": "試作部品表調達に特化した専門の（チームCA)が対応",
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "pass": 3
+   },
+   {
+    "quote": "いつも短納期で試作部品表の調達を行う必要がある",
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "pass": 3
+   },
+   {
+    "quote": "【試作おまかせ便】は試作部品をお届けするサービスではなく",
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "pass": 3
+   },
+   {
+    "quote": "試作部品表調達をアウトソースすることによって得られる",
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の正規代理店・WEB販売を中心に、試作調達、緊急／EOL対応、検査、在庫削減まで幅広く対応",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "コアスタッフ株式会社｜コアスタッフ オンライン＜半導体・電子部品のオンラインストア＞の運営会社",
+    "url": "https://corestaff.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "国内最大級の半導体・電子部品の通販サイト「CoreStaff ONLINE」を運営",
+    "url": "https://corestaff.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期かつ小ロットで半導体・電子部品を利用したいという、",
+    "url": "https://corestaff.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフ株式会社が運営する、日本の半導体・電子部品の代理店、",
+    "url": "https://corestaff.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の正規代理店・WEB販売を中心に、試作調達、緊急／EOL対応、検査、在庫削減まで幅広く対応",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品のWEB販売（コアスタッフ オンライン）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の緊急調達及びEOL製品（生産中止品）の調達",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の検査業務（解析センター）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品のWEB販売（コアスタッフ オンライン）",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の緊急調達及びEOL製品（生産中止品）の調達",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の検査業務（解析センター）",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "・上越自動車道佐久ICより車で10分",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "1次回答でうめられなかった製品の回答とリクエスト頂いた製品の回答をいたします",
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の緊急調達及びEOL製品（生産中止品）の調達",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の緊急調達及びEOL製品（生産中止品）の調達",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "・製品に関するお問い合わせは、CoreStaff ONLINEにご登録のうえ、ログイン後にお問い合わせいただきますようお願いいたします",
+    "url": "https://corestaff.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "コアスタッフ株式会社｜コアスタッフ オンライン＜半導体・電子部品の... — コアスタッフ株式会社が運営する、日本の半導体・電子部品の代理店、 海外正規代理店、日本中のセットメーカー、そしてコアスタッフの在庫を販売する オンラインサイトです。 Read More",
+    "url": "https://corestaff.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品の通販・販売 | コアスタッフ オンライン — CoreStaff ONLINEは日本最大級の電子部品・半導体の通販サイトです！｜半導体・電子部品の購入・通販はコアスタッフ オンライン。各主要メーカーの製品を取扱い！当社在庫は17時までのご注文で当日出荷、合計5,000円以上は送料無料、初めてご利用の方も【後払いが可能】です。お気軽にお見積り ...",
+    "url": "https://www.zaikostore.com/zaikostore/",
+    "pass": 3
+   },
+   {
+    "quote": "試作おまかせ便 - コアスタッフ株式会社コアスタッフの製品・サービス一覧｜イプロスものづくり試作・小ロット・量産の製作体制 – MIXER取扱メーカー | コアスタッフ オンライン コアスタッフ株式会社ハーネス加工でお困りなら「はーねすわん」｜小ロット・試作OK | Core... — お客様のニーズに合わせて3つのコースをご用意致しました。 お客様の置かれている状況に合わせてお選びください。 1. 3時間以内に見積を1次回答致します。※3時間のカウントダウンは当社が設定するコアタイム(10:15?11:45、13:00?16:00)の時間帯とします。 2. 試作部品表調達に特化した専門の（チームCA)が対応。 3. コアスタッフが保有する1.5万点を越す正規在庫【ひとつから】を使用 4. 必要数量での調達を優先。余剰在庫が削減。 5. 仕入先を明確にして調達。 6. MOUSER社を始め",
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフの製品・サービス一覧｜イプロスものづくり — Nov 12, 2026 · コアスタッフ の製品・サービス一覧です。 半導体・電子部品商社のあたらしいカタチ【New Value Chasers】 国内最大級の半導体・電子部品の通販サイト「CoreStaff ONLINE」を運営。 短納期かつ小ロットで半導体・電子部品を利用したいという、 エレクトロニクス業界をはじめとしたお客様の多様な ...",
+    "url": "https://mono.ipros.com/company/detail/396290/category/",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフ - Wikipedia — コアスタッフ株式会社 （英: CoreStaff Co.,Ltd.）は、 東京都 豊島区 池袋 に本社を置き 電子部品 ・ 半導体 の輸出入および通販サイトの運営するエレクトロニクス 商社 である。 長野県 佐久市 に自社所有の 物流センター を構える。",
+    "url": "https://ja.wikipedia.org/wiki/コアスタッフ",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - コアスタッフ株式会社 — 会社概要 会社名 コアスタッフ株式会社 CoreStaff Co.,Ltd. 設立 2000年（平成12年）12月21日 代表者 代表取締役社長 戸澤 正紀 （MASAKI TOZAWA）",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業紹介 - コアスタッフ株式会社 — コアスタッフの風景 戸澤の週報 製品リリース お知らせ プレスリリース・メディア掲載 事業内容 代理店販売 ひとつから 量産サポート CoreStaff ONLINE おきかえる おとりおき せれくと 部品表（BOM）一括検索 サービス サービス案内 ひとつから 緊急調達 24時間 ...",
+    "url": "https://corestaff.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社コア会社概要 | コアスタッフィング RECRUITING SITEコアスタッフ - Wikipedia会社概要 | コールセンターや携帯販売の求人は人材派遣のコアスタッフ... — 株式会社コアは、「ソーシャル・ソリューションメーカー」としてICTで社会課題を解決し、価値を共創する企業としてSX ... 会社名 株式会社コアスタッフィング 設立 2006年1月27日 住所 〒160-0023 東京都新宿区西新宿3丁目2番11号 新宿三井ビルディング二号館 7F 大阪オフィス 〒530-0001 大阪府大阪市北区梅田1丁目13番1号 大阪梅田ツインタワーズ・サウス 札幌オフィス 〒060-0004 北海道札幌市中央区北四条西4-1-7 MMS札幌駅前 ... コアスタッフ株式会社 （英: CoreStaff Co.,Ltd.）は、 東京都 豊島区 池袋 に本社を置き ",
+    "url": "https://www.core.co.jp/company/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | コアスタッフィング RECRUITING SITE — 会社名 株式会社コアスタッフィング 設立 2006年1月27日 住所 〒160-0023 東京都新宿区西新宿3丁目2番11号 新宿三井ビルディング二号館 7F 大阪オフィス 〒530-0001 大阪府大阪市北区梅田1丁目13番1号 大阪梅田ツインタワーズ・サウス 札幌オフィス 〒060-0004 北海道札幌市中央区北四条西4-1-7 MMS札幌駅前 ...",
+    "url": "https://staffing.co.jp/recruiting/company/会社概要/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - コアスタッフ株式会社 — メールフォームでのお問い合わせ ・頂きましたお問い合わせは、内容によって、担当部署より回答させて頂きますので、できるだけ具体的にご記入ください。 ・製品に関するお問い合わせは、CoreStaff ONLINEにご登録のうえ、ログイン後にお問い合わせいただきますようお願いいたします。 未 ...",
+    "url": "https://corestaff.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | コアスタッフ株式会社 — コアスタッフの風景 戸澤の週報 製品リリース お知らせ プレスリリース・メディア掲載 事業内容 代理店販売 ひとつから 量産サポート CoreStaff ONLINE おきかえる おとりおき せれくと 部品表（BOM）一括検索 サービス サービス案内 ひとつから 緊急調達 24時間 ...",
+    "url": "https://www.corestaff.co.jp/hk/jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフ オンラインのお問い合わせはこちら。 | コアスタッフ オ... — CoreStaff ONLINEは日本最大級の電子部品・半導体の通販サイトです！｜コアスタッフ オンラインのお問い合わせはこちら。お問い合わせ方法は電話、FAX、Eメールがございます。メールでのお問い合わせは24時間受付可能です。ご質問、ご要望等ございましたら、何なりとお問い合わせください。",
+    "url": "https://www.zaikostore.com/zaikostore/info/contactUs",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | コールセンターや携帯販売の求人は人材派遣のコアスタ... — コアスタッフィングへのお問い合わせページです。コールセンターや携帯販売のバイト・派遣の求人ならコアスタッフィングにお任せください。関東エリアの携帯販売店、コールセンターやエンジニア職の仕事など豊富に取り揃えています。毎日更新される豊富な仕事情報の中からアナタに ...",
+    "url": "https://staffing.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CoreStaff America Inc.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "2015年1月 - 米国に子会社 CoreStaff America Inc. 設立",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "CoreStaff America Inc. [アメリカ]",
+    "url": "https://corestaff.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "JIS Q 27001:2025（ISO/IEC 27001:2022+Amd 1:2024）",
+    "url": "https://corestaff.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "JIS Q 27001:2025（ISO/IEC 27001:2022+Amd 1:2024）",
+    "url": "https://corestaff.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "JIS Q 27001:2025（ISO/IEC 27001:2022+Amd 1:2024）",
+    "url": "https://www.corestaff.co.jp/hk/jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィングAmeba Owndサイトです",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "https://corestaffing-saiyou.amebaownd.com/",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "mail：info@corestaff.co.jp",
+    "url": "https://corestaff.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "※型名・仕様・在庫に関するお問い合わせは、",
+    "url": "https://corestaff.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・頂きましたお問い合わせは、内容によって、担当部署より回答させて頂きますので、できるだけ具体的にご記入ください",
+    "url": "https://corestaff.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・製品に関するお問い合わせは、CoreStaff ONLINEにご登録のうえ、ログイン後にお問い合わせいただきますようお願いいたします",
+    "url": "https://corestaff.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "mail：info@corestaff.co.jp",
+    "url": "https://corestaff.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "（メールアドレス確認の為再度入力をお願いします）",
+    "url": "https://www.corestaff.co.jp/hk/jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "mail：info@corestaff.co.jp",
+    "url": "https://www.corestaff.co.jp/hk/jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "\\ コアスタッフィングの選考情報 ／｜株式会社コアスタッフィング【公... Feb 27, 2025 · 会社紹介 ♪コアスタッフィングってどんな会社？ \\人材開発企業として、「人」と「企業」を幸せにする／ これを企業理念として首都圏メインで活動中の人材サービス企業です。 ♪人材開発企業とは？ 私達は、全ての人があらゆる可能性を秘めていると考えています。 その方の魅力や得意な ...",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィング【公式】｜note コアスタッフィングの口コミに対して、人事部門が返信を行っています。 株式会社コアスタッフィングのキャリアアップの口コミについてまとめています。 女性の働きやすさについて 1 本 株式会社コアスタッフィングの ...",
+    "url": "https://note.com/core_potential",
+    "pass": 3
+   },
+   {
+    "quote": "\\ 選考情報 ／｜株式会社コアスタッフィング【公式】 Aug 9, 2024 · 会社紹介 ♪コアスタッフィングってどんな会社？ \\人材開発企業として、「人」と「企業」を幸せにする／ これを企業理念として首都圏メインで活動中の人材サービス企業です。 ♪人材開発企業とは？ 私達は、全ての人があらゆる可能性を秘めていると考えています。 その方の魅力や得意な ...",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "イベントコアスタッフの心構え（自分の場合） Dec 2, 2025 · この記事は「技術イベント・カンファレンス運営のノウハウ（1枚目） Advent Calendar 2025」の2日目の投稿になります。 adventar.org 私は現在コアスタッフとして【きのこカンファレンス 2026】に携わっています。 なかなか仕事が見えてこないコアスタッフのマインドについて書きます。 きのこ ...",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "＼ コアスタッフィングの選考情報 ／｜株式会社コアスタッフィング【公式】",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "＼人材開発企業として、「人」と「企業」を幸せにする／",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "これを企業理念として首都圏メインで活動中の人材サービス企業です。",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "私達は、全ての人があらゆる可能性を秘めていると考えています。",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "その方の魅力や得意なことを、弊社は「人材開発」として引き出し、社会で活躍できる存在へサポートをしています。",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "そのことから「人材開発企業」と名付けています。",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "沢山の方の可能性を見つけ、輝かしい未来への道を一緒に切り拓いていく会社です！",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～",
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィング【公式】｜note",
+    "url": "https://note.com/core_potential",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフィングの口コミに対して、人事部門が返信を行っています。",
+    "url": "https://note.com/core_potential",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィングのキャリアアップの口コミについてまとめています。",
+    "url": "https://note.com/core_potential",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィングの女性の働きやすさの口コミについてまとめています。",
+    "url": "https://note.com/core_potential",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィングのワーク・ライフ・バランスの口コミについてまとめています。",
+    "url": "https://note.com/core_potential",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィングの社風・企業カルチャー・組織体制の口コミについてまとめています。",
+    "url": "https://note.com/core_potential",
+    "pass": 3
+   },
+   {
+    "quote": "＼ 選考情報 ／｜株式会社コアスタッフィング【公式】",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "＼人材開発企業として、「人」と「企業」を幸せにする／",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "これを企業理念として首都圏メインで活動中の人材サービス企業です。",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "私達は、全ての人があらゆる可能性を秘めていると考えています。",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "その方の魅力や得意なことを、弊社は「人材開発」として引き出し、社会で活躍できる存在へサポートをしています。",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "そのことから「人材開発企業」と名付けています。",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "沢山の方の可能性を見つけ、輝かしい未来への道を一緒に切り拓いていく会社です！",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～",
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "pass": 3
+   },
+   {
+    "quote": "イベントコアスタッフの心構え（自分の場合）｜こうの",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   },
+   {
+    "quote": "イベントコアスタッフの心構え（自分の場合）",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   },
+   {
+    "quote": "この記事は「技術イベント・カンファレンス運営のノウハウ（1枚目） Advent Calendar 2025」の2日目の投稿になります。",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   },
+   {
+    "quote": "私は現在コアスタッフとして【きのこカンファレンス 2026】に携わっています。",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   },
+   {
+    "quote": "なかなか仕事が見えてこないコアスタッフのマインドについて書きます。",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   },
+   {
+    "quote": "なお、イベントによってコアスタッフの役割やミーティング頻度、雰囲気は大きく異なります。必ずしもすべてのカンファレンスがこうではないので、感じ方、対応が正解ではないというのはご認識をお願いします。",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   },
+   {
+    "quote": "また、きのこカンファレンスとしての意見でないことも付け加えておきます。",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフとは実行委員長や主催者とともにカンファレンスを作っていくスタッフです。たいていのコミュニティでは無償での対応となります。",
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "コアスタッフオンライン (コアスタッフ株式会社) (@zaikostore) / X コアスタッフが運営する半導体・電子部品の通販サイト 【コアスタッフオンライン】 (旧ザイコストア)です！ 🔸お問い合わせはこちらから： x.gd/jsq48 ⭐️YouTubeチャンネル： x.gd/5AHtU ⭐️半導体とは？: x.gd/ZZugb",
+    "url": "https://x.com/zaikostore",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフオンライン (コアスタッフ株式会社) on X: \"╭━━━━━━━━━━ ... 開発時に苦労したポイントや、気になる次の挑戦についてもお聞きしました👀 コアスタッフでは、 今後もさまざまな技術やイベントの様子をお届けします🐱 #超エレキ万博 #トランジスタ技術 #AIロボット #人工知能 #七味唐辛子 #七味 #コアスタッフ ...",
+    "url": "https://x.com/zaikostore/status/2127619385250758703",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフオンライン (コアスタッフ株式会社) on X ... ╭━━━━━━━━━━━━━━━━━━━━━━╮ Welcome to CoreStaff Logistics Center！ ╰━v━━━━━━━━━━━━━━━━━━━━╯ Mouserの Jeff 社長がコアスタッフ物流センター 「Zero Hub」にいらっしゃいました！ 写真右： Jeff Newell, President, Mouser Electronics, Inc. 写真左： コアスタッフ ...",
+    "url": "https://x.com/zaikostore/status/2108463421771681942",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフオンライン (コアスタッフ株式会社) on X: \"時代が求めて... コアスタッフオンライン (コアスタッフ株式会社) on X: \"時代が求めている人材像が大きく変わってきました。 我々はこの変化に気が付き、 対応していかなければいけません。 🔻続きを読む https://t.co/0YJasrC1nJ 🪶「戸澤の週報」とは？",
+    "url": "https://x.com/zaikostore/status/2127299953336975514",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフィング【公式】 (@CoreStaffing_PR) / X 🟦チームでつなぐ、想いと未来。🟧 株式会社コアスタッフィング公式Xです🌷˚ ₊⁎ 社員の日常や社内の出来事を中心に発信📸 「この会社ちょっと気になる！」と思ってもらえるような投稿をお届けしています💭🧡是非お気軽に覗いてみてください٩(๑ ᴗ ๑)۶",
+    "url": "https://x.com/CoreStaffing_PR",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "コアスタッフ株式会社 / CoreStaff Co.,Ltd. - LinkedIn コアスタッフ株式会社は日本の半導体・電子部品商社です。 国内最大級の半導体・電子部品の通販サイト『CoreStaff ONLINE』を運営。約11万点の自社 ...",
+    "url": "https://www.linkedin.com/company/コアスタッフ株式会社",
+    "pass": 3
+   },
+   {
+    "quote": "Masaki Tozawa - コアスタッフ株式会社 代表取締役CEO｜半導体商社の...KOSUKE TAKAHASHI - CoreStaff Co.,Ltd. | LinkedInCORE Corporation - LinkedIn（株）コアソフト | LinkedInMitsuo Masuda - コアスタッフ株式会社 - 部長 | LinkedIn コアスタッフ株式会社 代表取締役CEO｜半導体商社のスケーラブル経営に挑戦 · 半導体・電子部品業界で30年の経験があります。 コアスタッフ株式会社の代表として、人・仕組み・オペレーションの強さを組み合わせた、スケーラブルな組織創りに取り組んでいます。 当社のパーパスは、当社の ... CoreStaff Co.,Ltd. · 職歴: コアスタッフ株式会社 · 場所: 1510071 · LinkedInのつながり18人。10億人の",
+    "url": "https://jp.linkedin.com/in/masaki-tozawa-06372b119",
+    "pass": 3
+   },
+   {
+    "quote": "KOSUKE TAKAHASHI - CoreStaff Co.,Ltd. | LinkedIn CoreStaff Co.,Ltd. · 職歴: コアスタッフ株式会社 · 場所: 1510071 · LinkedInのつながり18人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでKOSUKE TAKAHASHIさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/kosuke-takahashi-624192275",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "コアスタッフオンライン- コアスタッフ株式会社 | Toshima Tokyoコアスタッフ株式会社 - FacebookFacebook - log in or sign up株式会社コアスタッフィング | Shinjuku-ku Tokyoニュースリリース：台湾駐在事務所設立 】... - コアスタッフオンライ...コアスタッフオンライン- コアスタッフ株式会社 - 【 ニュースリリー...Masaki Tozawa - Facebook Oct 14, 2025 · コアスタッフオンライン- コアスタッフ株式会社, Toshima. 136 likes · 5 talking about this · 6 were here. コアスタッフ（株）が運営する半導体・電子部品・モジュール製品の通販 Oct 7, 2013 · Facebook is showing information ",
+    "url": "https://www.facebook.com/zaikostore/",
+    "pass": 3
+   },
+   {
+    "quote": "コアスタッフ株式会社 - Facebook Oct 7, 2013 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/コアスタッフ株式会社-466428363472550/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアスタッフィング | Shinjuku-ku Tokyoニュースリリース：台湾駐在事務所設立 】... - コアスタッフオンライ...コアスタッフオンライン- コアスタッフ株式会社 - 【 ニュースリリー...Masaki Tozawa - Facebook Sep 17, 2026 · 株式会社コアスタッフィング, Shinjuku-ku. 923 followers · 1 talking about this. 人材採用・リクルート業者 人材開発企業として「人」と「企業」を幸せにする . 創業20年目の新宿にある人材派遣会社 首都圏メインで活動中 . コアスタッフィングってどんな企業 『会社』『社員紹介』など少しでも弊社の ... Dec 22, 2022 · 【 ニュースリリース：台湾駐在事務所設立 】 コアスタッフ株式会社は新規仕入先開拓を目的とした駐在事務所、Core",
+    "url": "https://www.facebook.com/corepotential.co/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zaikostore.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://corestaff.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corestaff.co.jp/service/omakase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corestaff.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corestaff.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corestaff.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corestaff.co.jp/hk/jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/core_potential/n/nece5f04a4474",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/core_potential",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/zaikostore",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zaikostore/status/2127619385250758703",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zaikostore/status/2108463421771681942",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zaikostore/status/2127299953336975514",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/コアスタッフ株式会社",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/masaki-tozawa-06372b119",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kosuke-takahashi-624192275",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zaikostore/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/コアスタッフ株式会社-466428363472550/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corepotential.co/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CoreStaffing_PR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zaikostore",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "コアスタッフ 取扱製品 試作 小ロット",
+   "results": [
+    "https://corestaff.co.jp/",
+    "https://www.zaikostore.com/zaikostore/",
+    "https://www.corestaff.co.jp/service/omakase/",
+    "https://mono.ipros.com/company/detail/396290/category/",
+    "https://mixercoltd.com/production-system/",
+    "https://www.zaikostore.com/zaikostore/maker",
+    "https://www.youtube.com/watch?v=HHXAqqeseBU"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コアスタッフ 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/コアスタッフ",
+    "https://corestaff.co.jp/company/",
+    "https://corestaff.co.jp/service/",
+    "https://www.core.co.jp/company/company",
+    "https://staffing.co.jp/recruiting/company/会社概要/",
+    "https://staffing.co.jp/company/about/",
+    "https://www.core.co.jp/company/activity"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コアスタッフ お問い合わせ メール",
+   "results": [
+    "https://corestaff.co.jp/contact/",
+    "https://www.corestaff.co.jp/hk/jp/contact",
+    "https://www.zaikostore.com/zaikostore/info/contactUs",
+    "https://staffing.co.jp/contact/",
+    "https://www.coasystem.com/contact.html",
+    "https://www.zaikostore.com/zaikostore/densokunou/info",
+    "http://www.core-staff.co.jp/contact.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com コアスタッフ",
+   "results": [
+    "https://note.com/core_potential/n/nece5f04a4474",
+    "https://note.com/core_potential",
+    "https://note.com/core_potential/n/nf5a73e48e4a3",
+    "https://note.com/hk_it7/n/n1ac4c1cd6cf6",
+    "https://note.com/core_potential/n/n24c94a1bfdd8",
+    "https://note.com/core_potential/n/n73cc7fa9896b",
+    "https://biz.note.com/n/n4d8ef78e0dd1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com コアスタッフ",
+   "results": [
+    "https://x.com/zaikostore",
+    "https://x.com/zaikostore/status/2127619385250758703",
+    "https://x.com/zaikostore/status/2108463421771681942",
+    "https://x.com/zaikostore/status/2127299953336975514",
+    "https://x.com/CoreStaffing_PR",
+    "https://x.com/zaikostore/status/2105471104076918875",
+    "https://x.com/zaikostore/status/2092786630465892502"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com コアスタッフ",
+   "results": [
+    "https://www.linkedin.com/company/コアスタッフ株式会社",
+    "https://www.linkedin.com/company/corestaff-germany-gmbh",
+    "https://jp.linkedin.com/in/masaki-tozawa-06372b119",
+    "https://jp.linkedin.com/in/kosuke-takahashi-624192275",
+    "https://www.linkedin.com/company/株式会社コア",
+    "https://jp.linkedin.com/company/（株）コアソフト",
+    "https://jp.linkedin.com/in/mitsuo-masuda-9bb628157"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com コアスタッフ",
+   "results": [
+    "https://www.facebook.com/zaikostore/",
+    "https://www.facebook.com/コアスタッフ株式会社-466428363472550/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/corepotential.co/",
+    "https://www.facebook.com/zaikostore/posts/-ニュースリリース台湾駐在事務所設立-コアスタッフ株式会社は新規仕入先開拓を目的とした駐在事務所corestaff-hong-kong-limited-taiw/847692053254418/",
+    "https://www.facebook.com/zaikostore/photos/-ニュースリリース台湾駐在事務所設立-コアスタッフ株式会社は新規仕入先開拓を目的とした駐在事務所corestaff-hong-kong-limited-taiw/847691839921106/",
+    "https://www.facebook.com/masaki.tozawa.77/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コアスタッフ note 社長",
+   "results": [
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.corestaff.co.jp/recruit/message/president/",
+    "https://note.com/cor_note",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://x.com/zaikostore/status/2127299953336975514",
+    "https://x.com/zaikostore/status/2104469576587325888",
+    "https://note.com/koala_president"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コアスタッフ X 投稿",
+   "results": [
+    "https://x.com/CoreStaffing_PR",
+    "https://x.com/zaikostore",
+    "https://www.corestaff.co.jp/new/tozawa",
+    "https://corestaff.co.jp/",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://note.com/minato_x_log/n/nf2085471f053",
+    "https://corefans.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索9回）"
+ }
+}

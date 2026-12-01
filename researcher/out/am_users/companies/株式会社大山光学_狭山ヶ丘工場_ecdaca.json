@@ -1,0 +1,354 @@
+{
+ "name": "株式会社大山光学 狭山ヶ丘工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:38:20.401968+00:00",
+ "official_url": "http://ohyama-kogaku.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "大山　信仁（おおやま　のぶひと）",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場 〒170-0012 東京都豊島区上池袋1丁目12-5 狭山ヶ丘工場 〒359-1161 埼玉県所沢市狭山ケ丘2丁目90-13 TEL 04-2948-7155 FAX                          04-2949-0686 林工場 〒359-1167 埼玉県所沢市林2丁目119-7 TEL 04-2938-7708 FAX 04-2938-7709",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "ガラススケール 精密ガラススケール ガラス凹版 各種フィルムスケール 石英および各種ガラスエッチング",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "20名",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "（順不同）株式会社ミツトヨ、大日本印刷株式会社、パナソニック株式会社、ソニー株式会社、日本航空電子工業株式会社、信州航空電子株式会社、キヤノン株式会社、株式会社資生堂、株式会社進映社、マイクロ化学技研株式会社、シグマ光機株式会社　他",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "三井住友銀行 みずほ銀行 きらぼし銀行",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "今後も光学・機械・時計・有機EL・ロボットセンサー・加速度計・マイクロリアクターなど、工業・医療・研究をはじめとした、",
+    "url": "https://www.ohyama-kogaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "印刷物の寸法確認・医療用の精密機械に必須の精密測定用スケールを生産しております",
+    "url": "https://www.ohyama-kogaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（順不同）株式会社ミツトヨ、大日本印刷株式会社、パナソニック株式会社、ソニー株式会社、日本航空電子工業株式会社、信州航空電子株式会社、キヤノン株式会社、株式会社資生堂、株式会社進映社、マイクロ化学技研株式会社、シグマ光機株式会社 他",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品の品質をもってお客様のご要望に応え続けていくことが当社の使命と考え、新製品開発に注力し、技術を磨き続けております",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "当社にてパターンエッチングした製品の切断加工はもちろん、ご支給いただいたフィルムをカットすることも可能です",
+    "url": "https://www.ohyama-kogaku.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "ご発注いただいております製品は原則、全数外観検査を行います",
+    "url": "https://www.ohyama-kogaku.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "測定結果は成績表にて製品出荷時に添付いたします",
+    "url": "https://www.ohyama-kogaku.co.jp/business",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "かつてのオーダーメイド単品生産の目盛から、より精密でより高精度なフォトファブリケーション技術による品質の向上・納期の短縮・コストの低減など、時代の変化・ニーズに合わせた、ありとあらゆる目盛を開発してまいりました",
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂に蒸着した金属薄膜をエッチングし、微細なパターンを形成します",
+    "url": "https://www.ohyama-kogaku.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "青板・石英をはじめとする各種ガラスのエッチング、また、樹脂（ポリカーボネート）に蒸着した金属薄膜のエッチングを主に取り扱っております",
+    "url": "https://www.ohyama-kogaku.co.jp/business",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/achievements",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/19611/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/6cd6593f-249e-41bc-b84e-19daf6948fa6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/6cd6593f-249e-41bc-b84e-19daf6948fa6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohyama-kogaku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大山光学 狭山ヶ丘工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ohyama-kogaku.co.jp/company",
+    "https://metoree.com/companies/19611/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.yomiuri.co.jp/national/20250826-OYT1T50111/",
+    "https://www.sankei.com/article/20250826-6MVUB4TG2JPULATVW2XSACW5NA/",
+    "https://www.ohyama-kogaku.co.jp/",
+    "https://x.com/hst_tvasahi/status/1960342089126101462",
+    "https://pr.mono.ipros.com/cbcopt/product/detail/2000242060/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "大山光学 狭山ヶ丘工場 会社概要 事業内容",
+   "results": [
+    "https://www.ohyama-kogaku.co.jp/company",
+    "https://www.ohyama-kogaku.co.jp/",
+    "https://baseconnect.in/branch_offices/6cd6593f-249e-41bc-b84e-19daf6948fa6",
+    "https://metoree.com/companies/19611/",
+    "https://mapfan.com/spots/S55YY,J,5A8BY0",
+    "https://www.navitime.co.jp/poi?spot=00011-020432245",
+    "https://www.yomiuri.co.jp/national/20250826-OYT1T50111/",
+    "https://kjcbiz.net/company/20240827ohyamakogaku/",
+    "https://www.openwork.jp/a0C1000001H6zXc/compa/a0910000000G2EK/",
+    "https://el.e-shops.jp/local/nsh/0062394795.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "大山光学 狭山ヶ丘工場 お問い合わせ メール",
+   "results": [
+    "https://www.ohyama-kogaku.co.jp/company",
+    "https://baseconnect.in/branch_offices/6cd6593f-249e-41bc-b84e-19daf6948fa6",
+    "https://www.ohyama-kogaku.co.jp/",
+    "https://www.asahi.com/articles/AST8V24FTT8VUTNB00RM.html",
+    "https://yamamoto-kogaku.co.jp/contact/",
+    "https://www.sankei.com/article/20250826-6MVUB4TG2JPULATVW2XSACW5NA/",
+    "https://www.yomiuri.co.jp/national/20250826-OYT1T50111/",
+    "https://ssl2.attend.jp/e13643/contact/",
+    "https://www.otsuka-shokai.co.jp/contact/form/A0540/?pid=0053&cat=&p_question=&02=82_h_h_contact&sbj=",
+    "https://ssl.xaas3.jp/x3555320/login/inquiryedit"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 大山光学 狭山ヶ丘工場",
+   "results": [
+    "https://note.com/motoyuki2013/n/nf6c3a6a49085",
+    "https://note.com/clipcorporation/n/n9033279030f7",
+    "https://note.com/clipcorporation/n/n789dfc79b761",
+    "https://note.com/clipcorporation/n/n6df6680fe957",
+    "https://note.com/ohara_glass_pr",
+    "https://note.com/nihon_rikagaku",
+    "https://note.com/itaru_ohyama",
+    "https://note.com/soaler/n/n271a370c5639",
+    "https://note.com/hayarimonolab/n/n61786df8fea9",
+    "https://note.com/yogidempsey/n/n230892e9e2f1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com 大山光学 狭山ヶ丘工場",
+   "results": [
+    "https://x.com/Tokorozawa_news/status/1960332629653541119",
+    "https://x.com/hst_tvasahi/status/1960342089126101462",
+    "https://x.com/grok/status/1960206055692292417",
+    "https://x.com/US1460B/status/1960210700640702649",
+    "https://x.com/Yomiuri_Online/status/1960223855701828035"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:linkedin.com 大山光学 狭山ヶ丘工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大山光学 狭山ヶ丘工場",
+   "results": [
+    "https://www.facebook.com/groups/BeautifulSunset/",
+    "https://www.facebook.com/groups/1485097931565660/",
+    "https://www.facebook.com/groups/2001483423486046/",
+    "https://www.facebook.com/pages/大山光学/1393217437365351/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/pages/株式会社ジミー大山工場/480997771911988/",
+    "https://www.facebook.com/daisen.nyugyo/posts/657420437715723/",
+    "https://www.facebook.com/daisen.nyugyo/posts/工場見学パンフレットリニューアルのお知らせこのたび大山乳業の牛乳ヨーグルト工場ご案内パンフレットを全面リニューアルいたします新しいパンフレットは牛乳が出来上がり/938681512922946/",
+    "https://www.facebook.com/daisen.nyugyo/posts/工場見学ページに新コーナーを開設しました現在大山乳業農協の工場見学は新型コロナウイルス感染拡大にともない中止しております-このような中ですが少しでも大山乳業農協/2092509854206767/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "大山光学 狭山ヶ丘工場 note 社長",
+   "results": [
+    "https://note.com/nihon_rikagaku/n/n48acd9915740",
+    "https://note.com/nihon_rikagaku",
+    "https://note.com/nihon_rikagaku/n/n4b2b60f13646",
+    "https://www.openwork.jp/a0C1000001H6zXc/compa/a0910000000G2EK/",
+    "https://note.com/nihon_rikagaku/n/nf07ff7baf735",
+    "https://kanto-meti-gov.note.jp/n/ncc9ec35a5839",
+    "https://note.com/nihon_rikagaku/n/nfc78c6c94029",
+    "https://note.com/saito_optical/n/n1f711d9634a6",
+    "https://www.wantedly.com/companies/company_1284824/members",
+    "https://www.ohyama-kogaku.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "大山光学 狭山ヶ丘工場 X 投稿",
+   "results": [
+    "https://x.com/hst_tvasahi/status/1960342089126101462",
+    "https://www.yomiuri.co.jp/national/20250826-OYT1T50111/",
+    "https://news.tv-asahi.co.jp/news_society/articles/000448910.html",
+    "https://www.tiktok.com/@hst_tvasahi/video/7544281565115731207",
+    "https://www.facebook.com/FUJINONLENSGALLERY/photos/%E5%A4%A7%E5%B1%B1%E9%81%A0%E6%9C%9B-photo-by-%E5%9B%BD%E6%9C%AB%E5%85%8B%E9%A1%95-%E6%92%AE%E5%BD%B1%E3%82%AB%E3%83%A1%E3%83%A9fujifilm-x-e3-%E6%92%AE%E5%BD%B1%E3%83%AC%E3%83%B3%E3%82%BAfujinon-xf18-55mmf28-4-r-lm-ois-%E5%AF%8C%E5%A3%AB%E3%83%95%E3%82%A4%E3%83%AB/1217455950414364/",
+    "https://x.com/sohsai/status/2126541908248015161/photo/1",
+    "https://www.instagram.com/oyamachokoku1967/",
+    "https://x.com/hangyooodon/status/2109909975430750383",
+    "https://www.ohyama-kogaku.co.jp/company",
+    "https://www.ohyama-kogaku.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

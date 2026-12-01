@@ -1,0 +1,660 @@
+{
+ "name": "株式会社大成工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:58:40.105489+00:00",
+ "official_url": "http://www.taisei-industry.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "埼玉県さいたま市岩槻区釣上370番地",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　古屋 茂",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "56名（2017年8月現在）",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属製品の製造および加工 ステンレス・アルミ・スチールの加工製造 精密板金・ダクト･製缶・制御盤等 レーザー加工",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "埼玉りそな銀行　岩槻支店 埼玉縣信用金庫　東岩槻支店 足利銀行　岩槻支店 武蔵野銀行　岩槻支店",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "主要納入先（敬称略）",
+    "value": "株式会社前川製作所 株式会社松井製作所 オリヒロエンジニアリング株式会社 パーカー工業株式会社 大同工機株式会社 東都フォルダー工業株式会社 株式会社三裕プラントエンジニアリング 株式会社エフテック 有限会社サンシン",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "精密板金、とりわけステンレス製品の生産に着手し、専門加工メーカーとして長い伝統と実績を誇っています",
+    "url": "http://www.taisei-industry.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最新の技術と設備の融合で高精度な製品づくりを実現",
+    "url": "http://www.taisei-industry.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工、形状、製品など、目的別にてご覧いただけます",
+    "url": "http://www.taisei-industry.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工、形状、製品など、目的別にご紹介",
+    "url": "http://www.taisei-industry.co.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金、とりわけステンレス製品の生産に着手し、専門加工メーカーとして 長い伝統と実績を誇っています",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "この21世紀は、環境ホルモンと、製品リサイクルが 社会問題として大きくクローズアップされておりますが、私たちはISO14001をも取得しており、事業活動を通じて、 省エネルギー、並びに廃棄物質、環境管理物質の削減と管理強化を行うと共に、ステンレス製品造りに徹し、 人命尊重、地球環境の改善に貢献したいと念願しております",
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "大成工業は、製品精度が性能や安全性に直結するブレーキ加工部品において、設計意図を正確に反映することを重視しています",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "マスタシリンダは、ブレーキ制動力を生み出す重要保安部品であり、内径寸法や面粗度などのわずかな違いが製品性能や安全性を左右します",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット・仕様変更への柔軟な対応、加工条件の標準化、測定データに基づく品質保証を通じて、お客様の製品開発と安定生産を技術面から支えます",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "製品形状に応じて専用治具を設計・製作し、安定したクランプと高精度加工を実現しています",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "大成工業では、製品精度と品質を客観的に保証するため、以下の測定機器を用いた検査体制を整えています",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "確かな技術と真摯な姿勢をもって、精度・品質・信頼を第一に、社会の安全を支える製品を提供し続けます",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "大成工業では、こうした技術力を強みに、長年にわたり国内外メーカーへ信頼される製品を提供してきました",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "以下は、弊社が加工を手がける製品の一例です",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の主力製品は、鋳鉄製の切替シリンダーおよび産業車両向けマスターシリンダーです",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "内部構造には高い寸法精度や面粗度、気密性が求められ、製品の性能と信頼性は加工品質に大きく左右されます",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "開発依頼や製造移管、製品/技術/品質に",
+    "url": "https://taisei-av-co-jp.secure-web.jp/company/overview.php",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "最新設備と技術で高精度の金型を製造しています",
+    "url": "http://www.taisei-industry.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "MIG溶接ロボット（2台）",
+    "url": "http://www.taisei-industry.co.jp/equipment.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状に応じて専用治具を設計・製作し、安定したクランプと高精度加工を実現しています",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "後工程を見据えた加工条件管理と治具設計により、安定した内径精度を確保します",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "大成工業は、フォークリフト・建設車両・自動車など、多様な産業分野で使用されるブレーキ加工部品の精密加工を専門としています",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車および産業用車両向けマスタシリンダ部品",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "電動化の進展により自動車への採用は限定的になりつつありますが、当社ではアルミ製タンデムマスターシリンダーの加工にも対応しています",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "主な事業内容は金属製建具（ビル用サッシ等）の販売及び設計管理、施工及び施工管理、保守メンテナンスを行っており、これまでに公共施設、教育機関、医療施設、商業施設、マンション等で多くの実績があります",
+    "url": "https://taisei-kk.net/?page_id=25",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMASPACE-1551",
+    "url": "http://www.taisei-industry.co.jp/equipment.php",
+    "pass": 1
+   },
+   {
+    "quote": "AMASPACE-1548",
+    "url": "http://www.taisei-industry.co.jp/equipment.php",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD、CAM（2台）",
+    "url": "http://www.taisei-industry.co.jp/equipment.php",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、旋盤加工・ガンドリル加工・マシニング加工・ホーニング仕上げといった複数工程を一貫して対応できる体制により、試作から量産まで、用途や仕様に応じた最適な工程設計をご提案します",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット・仕様変更への柔軟な対応、加工条件の標準化、測定データに基づく品質保証を通じて、お客様の製品開発と安定生産を技術面から支えます",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "用途や仕様に応じた変更や小ロット試作にも対応し、開発段階から量産まで、お客様のものづくりを技術面から支えています",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "用途や仕様に応じた変更や小ロット試作にも対応しております",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "仕様変更や小ロット試作にも柔軟に対応し、開発段階から量産まで安定したものづくりをサポートしています",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "既存車種の補給部品や派生モデルなど、需要変動の大きい案件でも、小ロットから柔軟に生産・供給できる 体制を整えています",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "そのため、材質特性を踏まえた切削条件の最適化や工具管理、熱膨張を考慮した加工技術など、高度な専門ノウハウが求められます",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "技術品質 – 大成工業株式会社 — 対応体制 弊社で加工している 製品の一部をご紹介しています。 用途や仕様に応じた変更や小ロット試作にも対応し、開発段階から量産まで、お客様のものづくりを技術面から支えています。",
+    "url": "https://taisei-ltd.jp/quality/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報 – 大成工業株式会社 — 当社の主力製品は、鋳鉄製の切替シリンダーおよび産業車両向けマスターシリンダーです。 フォークリフトなどの産業車両に求められる高い信頼性に応えるため、精 密加工技術と厳格な品質管理により、安定した供給体制を構築しています。",
+    "url": "https://taisei-ltd.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品試作｜株式会社大成工業 — 多年に渡る豊富な経験と知識・技術を活かし、新時代・新技術に呼応した新たなる飛躍に挑戦しています。 3DCAD、CAMによる金型や機械部品の加工、治具の設計、組立、プレス、レーザー測定まで一貫管理が可能。 短納期、高品質な製品を作り上げていきます。",
+    "url": "http://www.taisei-industry.co.jp/car.php",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 - 大成工業株式会社会社概要 | 大成工業株式会社大成工業株式会社 : あらゆるものを”つなぐ”会社、大成工業大成工業株式会社 - 高品質な自動調整弁を開発、製造するエンジニアリ...大成工業株式会社会社概要 - 大成工業 — 大成工業株式会社は真空成形・圧空成形メーカーです。 図面による設計検討を行うことで、 ユーザービリティ・量産適正等も十分に考慮し、機能性・品質・コストに優れたプラスチック・非プラスチックパッケージをご提供いたします。 主な事業内容は金属製建具（ビル用サッシ等）の販売及び設計管理、施工及び施工管理、保守メンテナンスを行っており、これまでに公共施設、教育機関、医療施設、商業施設、マンション等で多くの実績があります。 コストパフォーマンスに 優れた熱交換器の開発を 続けています。 給湯器 構成部品 株式会社ノーリツの グループ企業として、 温水機器などの部",
+    "url": "https://taiseikogyou.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 大成工業株式会社 — 主な事業内容は金属製建具（ビル用サッシ等）の販売及び設計管理、施工及び施工管理、保守メンテナンスを行っており、これまでに公共施設、教育機関、医療施設、商業施設、マンション等で多くの実績があります。",
+    "url": "https://taisei-kk.net/?page_id=25",
+    "pass": 3
+   },
+   {
+    "quote": "大成工業株式会社 - 高品質な自動調整弁を開発、製造するエンジニアリ... — 大成工業株式会社 本社・東京工場 〒146-0092 東京都大田区下丸子2-17-17 TEL:03-3759-0401（代） FAX:03-3759-0404",
+    "url": "https://taisei-av-co-jp.secure-web.jp/company/overview.php",
+    "pass": 3
+   },
+   {
+    "quote": "大成工業株式会社 — 3. 徹底した衛生管理体制と 品質管理体制 4. 営業・設計・製造の三位一体による 付加価値の高い製品づくり 5. 地球環境を意識した エコロジーへの取り組み 大成工業株式会社 大成工業 Watch on",
+    "url": "https://taiseikogyou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 大成工業 — 大成工業は岡山で不動産事業、解体事業、型枠事業を営む会社です。 お部屋探しではお客様目線にたって住みやすいお部屋をご提案、解体工事も近隣の方々にも配慮しながらスムーズかつ丁寧に工事させていただきます。",
+    "url": "https://daiseikogyo.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社大成工業 — 電話でのお問い合わせ 048-791-1888 受付時間9時～17時 平日・土曜 メールでのお問い合わせ 携帯電話からのメール送信の場合は、PCメールの受信設定をご確認ください。 設定を拒否している場合、返信メールを受信することができませんのでご注意ください。",
+    "url": "http://www.taisei-industry.co.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 大成工業株式会社 — お問い合わせ メールフォーム 以下の項目にご記入の上、最下部の [確認]ボタンを押してください。 （半角カタカナは利用しないようお願い致します） ※ 印は入力必須項目です。",
+    "url": "https://www.taisei-industry.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 大成工業株式会社 — お問い合わせ 会社名 氏名 電話番号 メールアドレス 題名 お問い合わせ種別 弊社製品に関するお問い合わせ 採用に関するお問い合わせ その他お問い合わせ メッセージ本文 (任意)",
+    "url": "https://taisei-kogyo1976.co.jp/?page_id=74",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 大成工業株式会社 — 大成工業株式会社は真空成形・圧空成形メーカーです。 図面による設計検討を行うことで、 ユーザービリティ・量産適正等も十分に考慮し、機能性・品質・コストに優れたプラスチック・非プラスチックパッケージをご提供いたします。",
+    "url": "https://taiseikogyou.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 大成工業株式会社｜岐阜の精密金属加工 — 大成工業株式会社は1956年の創業以来、岐阜の地から精密金属加工を通じて社会に貢献しています。 当社へのご質問、お見積り依頼などはこちらのフォームよりお願いします。",
+    "url": "http://www.taisei-kogyo.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "大成工業株式会社 (@taiseiIndustry) / X 大成工業（株）の営業日のお知らせです。 本日（10月22日 即位礼正殿の儀の行われる日）は、通常営業しています。 営業時間は8時から17時までとなります。 何卒よろしくお願い申し上げます。",
+    "url": "https://x.com/taiseiIndustry",
+    "pass": 3
+   },
+   {
+    "quote": "官報決算データベース on X: \"大成工業株式会社 第65期決算公告 兵庫... 大成工業株式会社 第65期決算公告 兵庫県明石市 ノーリツ (証券コード: 5943) の関連会社 純利益：3億2,738万8,000円 (前期比+168.87%) 総資産：113億1,624万8,000円 (前期比+4.31%)",
+    "url": "https://x.com/kessan_db/status/2029099249619869913",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "大成工業（株） | LinkedIn 概要 ウェブサイト http://netukou-taisei.co.jp 大成工業（株）の外部リンク 業種 機械製造業 会社規模 社員 201-500名 本社 明石市二見町、兵庫県",
+    "url": "https://jp.linkedin.com/company/大成工業（株）",
+    "pass": 3
+   },
+   {
+    "quote": "1,000+ 大成工業株式会社 移転 Jobs in United States Today's top 1,000+ 大成工業株式会社 移転 jobs in United States. Leverage your professional network, and get hired. New 大成工業株式会社 移転 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/大成工業株式会社-移転-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "安田 正彦 - 大成工業（株） - 生産管理スペシャリスト | LinkedIn 大成工業（株） - 生産管理スペシャリスト · 職歴: 大成工業（株） · 場所: 岐阜県 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで安田 正彦さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/正彦-安田-9b41b31a9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "大成工業 - Facebook 大成工業 is on Facebook. Join Facebook to connect with 大成工業 and others you may know. Facebook gives people the power to share and makes the world more open...",
+    "url": "https://www.facebook.com/p/大成工業-61592551634224/",
+    "pass": 3
+   },
+   {
+    "quote": "Taisei Industries Inc. | Shari-gun Hokkaido - FacebookFacebook - log in or sign upLog Into Facebook大成工業 (株) - Facebook大成工業株式会社 - Facebook株式会社大成塗装工業 - Facebook Jan 5, 2021 · 大成工業（株）の営業日のお知らせです。 本日（9月23日 秋分の日 振替休日）は、通常営業しています。 営業時間は8時から17時までとなります。 何卒よろしくお願い申し上げます。 Connect with friends and the world around you on Facebook. Log into Facebook to start sharing and connecting with your friends, family, a",
+    "url": "https://www.facebook.com/taisei.in/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.taisei-industry.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/product.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/equipment.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.taisei-industry.co.jp/images/pdf/taisei-pamphlet2022.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kyoutai01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kyoutai02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kyoutai03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kyoutai04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kyoutai05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kyoutai06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kyoutai07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_keijo01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_keijo02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_keijo03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_keijo04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.taisei-industry.co.jp/images/product/img_kakou01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://taiseigomu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taisei-ltd.jp/quality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taisei-ltd.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiseikogyou.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taisei-kk.net/?page_id=25",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taisei-av-co-jp.secure-web.jp/company/overview.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taisei-industry.jp/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taisei-kogyo1976.co.jp/?page_id=74",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/taiseiIndustry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2029099249619869913",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/大成工業（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/大成工業株式会社-移転-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/正彦-安田-9b41b31a9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/大成工業-61592551634224/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/taisei.in/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大成工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://taiseigomu.co.jp/",
+    "https://taisei-ltd.jp/quality/",
+    "https://taisei-ltd.jp/product/",
+    "https://www.taikennet.com/",
+    "http://www.taisei-industry.co.jp/car.php",
+    "http://www.taisei-industry.co.jp/fabrication.php",
+    "https://www.taikennet.com/strength.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工業 会社概要 事業内容",
+   "results": [
+    "https://taiseikogyou.co.jp/company/",
+    "https://taisei-kk.net/?page_id=25",
+    "https://taisei-av-co-jp.secure-web.jp/company/overview.php",
+    "https://taiseikogyou.co.jp/",
+    "https://daiseikogyo.co.jp/company",
+    "https://www.netukou-taisei.co.jp/overview/",
+    "https://www.netukou-taisei.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工業 お問い合わせ メール",
+   "results": [
+    "http://www.taisei-industry.co.jp/contact.php",
+    "https://www.taisei-industry.jp/inquiry.html",
+    "https://taisei-kogyo1976.co.jp/?page_id=74",
+    "https://taiseikogyou.co.jp/contact/",
+    "http://www.taisei-kogyo.jp/contact.html",
+    "https://www.taisei-kg.co.jp/inquiry/index.htm",
+    "https://www.netukou-taisei.co.jp/otoiawaseform/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大成工業",
+   "results": [
+    "https://note.com/taiseisetsubi/all",
+    "https://note.com/taiseisetsubi",
+    "https://note.com/taiseisetsubi/m/mf81e565c7436",
+    "https://note.com/taiseisetsubi/n/nd014a4c19577",
+    "https://note.com/taiseisetsubi/n/n1254045fe5eb",
+    "https://note.com/taiseisetsubi/n/nfd719ed13e08",
+    "https://note.com/taiseisetsubi/n/nefeec94f7d66"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大成工業",
+   "results": [
+    "https://x.com/taiseiIndustry",
+    "https://x.com/kessan_db/status/2029099249619869913",
+    "https://x.com/taiseisetsubi",
+    "https://x.com/taisei_ind_1946",
+    "https://x.com/taisei_tosou",
+    "https://x.com/no1paint1",
+    "https://x.com/Taisei_Corp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大成工業",
+   "results": [
+    "https://jp.linkedin.com/company/大成工業（株）",
+    "https://www.linkedin.com/company/taisei",
+    "https://www.linkedin.com/jobs/大成工業株式会社-移転-jobs",
+    "https://jp.linkedin.com/in/正彦-安田-9b41b31a9",
+    "https://jp.linkedin.com/in/安弘-松本-3565771a7",
+    "https://jp.linkedin.com/in/安弘-松本-040a2a41",
+    "https://jp.linkedin.com/company/taisei-corporation-"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 大成工業",
+   "results": [
+    "https://www.facebook.com/p/大成工業-61592551634224/",
+    "https://www.facebook.com/taisei.in/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/pages/大成工業株/229955593767529/",
+    "https://www.facebook.com/pages/大成工業株式会社/608361699213342/",
+    "https://www.facebook.com/株式会社大成塗装工業-100228575751956/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.netukou-taisei.co.jp/overview/",
+    "https://www.netukou-taisei.co.jp/",
+    "https://www.business-plus.net/interview/1709/k3644.html",
+    "https://compalyze.co.jp/company/3140001035061",
+    "https://note.com/taiseisetsubi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工業 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像13件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像13件／外部15頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像13件／外部15頁・検索9回）"
+ }
+}

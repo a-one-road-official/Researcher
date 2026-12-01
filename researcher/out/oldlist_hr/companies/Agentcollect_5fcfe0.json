@@ -1,0 +1,1184 @@
+{
+ "name": "Agentcollect",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:32:44.954941+00:00",
+ "official_url": "https://www.agentcollect.com",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Pricing",
+    "value": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. 25–35% of recovered amount",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "No team to hire. No AI experience needed.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Insights on AR best practices and industry trends.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "problem. AI solves each one differently.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Global Treasury deployed AgentCollect across hundreds of enterprise accounts in 44 US states — with a 99.7% positive customer experience score.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Developers use the platform, while finance and procurement handle payment. Collections need to reach the right billing owner without disrupting the developer relationship.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "When customers pay per query or per GB, overages spark disputes. AI parses usage data to craft precise, data-backed outreach that resolves billing disagreements before they escalate.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Developer communities talk. One aggressive collection email gets screenshotted and shared on Twitter. AI calibrates tone per account size — a $50 hobby project gets a different approach than a $50K enterprise contract.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Medical practices deal with insurance reimbursement delays, regulatory audits, and thin margins. Standard collection tactics backfire. AI navigates HIPAA-adjacent sensitivities and payment cycle realities.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Background checks cost $30-$100 each. Traditional agencies won't touch invoices this small. AI handles thousands of micro-receivables profitably — where the unit economics never worked for humans.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "API-based financial infrastructure serves thousands of fintech startups — many pre-revenue. A $200 overdue invoice from today's 3-person team could be tomorrow's $1B company. AI assesses account trajectory to calibrate urgency and preserve long-term relationships.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Department stores and luxury brands work with hundreds of suppliers and concession partners. Late payments from prestigious accounts require diplomatic, brand-aware outreach — AI adapts tone to match the prestige of the relationship.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Join enterprise finance teams using AI-powered collections that protect customer relationships.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing | AgentCollect",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AgentCollect pricing.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables. A dedicated AI agent per account, under your brand, across voice, email and SMS.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Upload a spreadsheet or connect your billing/ERP",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How the pricing works",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Common questions about pricing",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How does the pricing work?",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Upload a spreadsheet or connect your billing/ERP",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "1–4 weeks onboarding",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "InDebted is consumer-first. AgentCollect handles the higher-value, relationship-sensitive B2B segment. Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Transworld is a traditional agency with weeks of onboarding. AgentCollect is software: a dedicated AI agent per account, under your brand, with a real-time dashboard.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "HighRadius is an enterprise AR platform with a long implementation. AgentCollect runs a dedicated AI agent per account under your brand. Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Prodigal analyzes collection calls but doesn't make them. AgentCollect IS the agent — it contacts, negotiates, and collects B2B debt across every channel.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "AgentCollect runs a dedicated AI agent per account under your brand, across voice, email and SMS. Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Asking clients for money feels awkward. So you don't — and receivables age. Your agent does the asking professionally, preserving the relationship.",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Relationship-first approach",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Project milestone disputes",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "High-volume processing",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "John Banner leads AgentCollect to replace the broken collection agency model with AI. A Y Combinator (S23) company based in San Francisco, AgentCollect deploys one AI agent per account — handling calls, emails, SMS, and attorney escalation. Agents work under your brand.",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "Before founding AgentCollect, John spent years in enterprise software where he saw the collection industry firsthand. The numbers were staggering:",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "Recoveries processed per day",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "AgentCollect was built on the belief that collection doesn't have to be adversarial. Every AI agent operates under the client's brand, communicates in a professional tone, and resolves disputes in real time. Customers can pay instantly, set up installment plans, or raise disputes — all without waiting for a human.",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "John is available for conversations about AI in collections, accounts receivable automation, and enterprise debt recovery.",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "Upload your AR file and get . No contract, no upfront fees, AgentCollect pricing.",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "Checkr chose AgentCollect | Daniel Yanisse on brand-protective collections",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "Checkr is one of the most consequential infrastructure companies in modern hiring. Background checks at scale, built for the era when Uber, Instacart, Netflix, and Home Depot each onboard tens of thousands of people a month.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": ", an ex-NASA Mars rover engineer who left aerospace for the slower-moving but higher-leverage problem of helping people get hired faster.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by Y Combinator, Bond Capital, Khosla, IVP, Coatue, Accel, T. Rowe Price, Durable Capital, Fidelity, and Franklin Templeton.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "2.2 million candidates",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "with criminal histories into the workforce, through fair-chance hiring programs and mission-aligned screening.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand-protective billing, at Checkr’s scale",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "On one side, strategic enterprises like Uber, Instacart, Netflix, Home Depot, Lyft, and DoorDash. Every interaction with these accounts is contract-defining. A single poorly handled touchpoint can change how a procurement committee thinks about Checkr at renewal.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "Strategic accounts judge a vendor by their weakest moment. Mid-market customers extend trust based on how they are treated when something goes wrong. Checkr could not compromise either side.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "They wanted billing operations that match the rest of their product:",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "precise, respectful, brand-protective.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "What that looks like in practice",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "is the leading AI-powered background check platform, processing millions of screenings annually for companies from startups to the . Founded in 2014 by Daniel Yanisse. $4.6B valuation (2024). 100,000+ customers including Uber, Instacart, Netflix, Lyft, DoorDash, and Home Depot.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded by operators who saw the problem firsthand — running AR at scale and watching agencies destroy customer relationships.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Former fintech operator. Saw the AR problem firsthand at scale.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Full-stack platform engineering. Enterprise integrations.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Collections compliance. FDCPA, Regulation F, TCPA, GDPR.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "You shipped the product.",
+    "url": "https://www.agentcollect.com/industries/manufacturing-collection",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "An AI billing agent that calls, emails and texts your late-paying customers, in your brand.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Voice, email and SMS. A dedicated AI agent per account, under your brand.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your voice",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how AgentCollect compares to outsourced agencies or BPOs.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We help companies get paid sooner, with an AI billing concierge on every customer account. A dedicated AI agent per account works under your brand across voice, email and SMS; your customers pay you directly.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HR Tech: high-volume, low-value invoices that agencies ignore",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Background checks cost $30-$100 each. Traditional agencies won't touch invoices this small. AI handles thousands of micro-receivables profitably — where the unit economics never worked for humans.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables. A dedicated AI agent per account, under your brand, across voice, email and SMS.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated AI agent per account, under your brand",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand on every touchpoint",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pick a scope, plug us in, we run it under your brand. No migration, no rip-and-replace.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We run it under your brand",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "and call from our numbers. Email, SMS and voice go out under your brand. That's it.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "See how AgentCollect stacks up against collection agencies, AR platforms, and digital collection tools. AgentCollect's agents work under your brand.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Transworld is a traditional agency with weeks of onboarding. AgentCollect is software: a dedicated AI agent per account, under your brand, with a real-time dashboard.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "HighRadius is an enterprise AR platform with a long implementation. AgentCollect runs a dedicated AI agent per account under your brand. Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Altur is voice-only for LatAm consumer debt. AgentCollect is multi-channel and US-focused, with a dedicated AI agent per account under your brand.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "AgentCollect runs a dedicated AI agent per account under your brand, across voice, email and SMS. Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Collection agencies use the same playbook for everyone. We build an agent trained on your industry's language, compliance, and payment patterns.",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "John Banner leads AgentCollect to replace the broken collection agency model with AI. A Y Combinator (S23) company based in San Francisco, AgentCollect deploys one AI agent per account — handling calls, emails, SMS, and attorney escalation. Agents work under your brand.",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "If your collections need to feel like an extension of your brand instead of a transaction, we should talk.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies take 25–50% commissions, damage brands, and treat customers unfairly. We're building AI agents that do it better — faster, cheaper, fairer. Every interaction happens under your brand, at a fraction of the cost, with full compliance built in.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Your customers see your brand, not ours. Every action is logged, every outreach is auditable. No black boxes.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founded by operators who saw the problem firsthand — running AR at scale and watching agencies destroy customer relationships.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Your branded agent reaches the right AP contact at each buyer. It references specific POs, resolves invoice discrepancies, and follows up on payment commitments — all at scale.",
+    "url": "https://www.agentcollect.com/industries/manufacturing-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Own the provider dashboard and customer payment portal. React, Next.js, TypeScript. Build real-time campaign monitoring, analytics, and white-label experiences.",
+    "url": "https://www.agentcollect.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sell to VP Finance and CFOs at mid-market and enterprise companies. Consultative sales, complex deal cycles, and replacing entrenched collection agencies with a better solution.",
+    "url": "https://www.agentcollect.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We recover aged B2B debt in weeks, not quarters: ~49% in 20 days vs ~20% in 4-6 months for traditional agencies.",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   },
+   {
+    "quote": "Our AI agents call, email, text, find the right contact (20% of B2B contact data is outdated), and negotiate payment plans 24/7 ; all under your brand.",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   },
+   {
+    "quote": "We replace your offshore BPO and third-party agencies.",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand reputation is even greater.",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   },
+   {
+    "quote": "Every B2B invoice is a loan. Every company extends credit. But when customers pay late, they still hand the problem to legacy collections agencies that recover ~20% in 4-6 months and damage the brand on the way out.",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "An AI billing agent that calls, emails and texts your late-paying customers, in your brand.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enter your work email to unlock the voice demo.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "channels: voice, email and SMS",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Voice, email and SMS. A dedicated AI agent per account, under your brand.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We help companies get paid sooner, with an AI billing concierge on every customer account. A dedicated AI agent per account works under your brand across voice, email and SMS; your customers pay you directly.",
+    "url": "https://www.agentcollect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Developer platforms: thousands of small accounts, one wrong email kills trust",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Developer communities talk. One aggressive collection email gets screenshotted and shared on Twitter. AI calibrates tone per account size — a $50 hobby project gets a different approach than a $50K enterprise contract.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables. A dedicated AI agent per account, under your brand, across voice, email and SMS.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Voice, email and SMS",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Voice + email + SMS outreach",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "and call from our numbers. Email, SMS and voice go out under your brand. That's it.",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Collectly serves healthcare AR. AgentCollect is purpose-built for B2B invoices across all industries — with AI voice, email, and SMS in one platform.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "IC System is a traditional agency with legacy tech. AgentCollect uses AI-driven outreach across phone, email, and SMS — higher contact rates at half the fee.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "Skit.ai is voice-only AI for consumer debt. AgentCollect is multi-channel (email, SMS, voice, letters, portal) and built for commercial collections.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "AgentCollect runs a dedicated AI agent per account under your brand, across voice, email and SMS. Pricing has three parts: a one-time setup fee, a subscription, and a small variable fee. We quote after reviewing your receivables.",
+    "url": "https://www.agentcollect.com/compare",
+    "pass": 1
+   },
+   {
+    "quote": "John Banner leads AgentCollect to replace the broken collection agency model with AI. A Y Combinator (S23) company based in San Francisco, AgentCollect deploys one AI agent per account — handling calls, emails, SMS, and attorney escalation. Agents work under your brand.",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "The platform combines voice calls, email sequences, SMS outreach, and attorney-backed legal notices into a single automated workflow.",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 1
+   },
+   {
+    "quote": "Build the core platform powering AI-driven recovery workflows. Laravel/PHP, Redis, MySQL, queue systems, and API integrations with voice AI, email, and payment processors.",
+    "url": "https://www.agentcollect.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI agents call, email, text, find the right contact (20% of B2B contact data is outdated), and negotiate payment plans 24/7 ; all under your brand.",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   },
+   {
+    "quote": "I built AgentCollect because no one should knock on doors anymore. AI agents call, email, and negotiate 24/7 under our customer's brand. We recover ~49% in 20 days. Live with Dell, Microsoft, FedEx, Plaid, and Checkr.",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by industry leaders",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Distribution",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": ", an ex-NASA Mars rover engineer who left aerospace for the slower-moving but higher-leverage problem of helping people get hired faster.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "trust Checkr to power their background checks. Customers include Uber, Instacart, Netflix, Home Depot, Lyft, DoorDash, Kimpton Hotels, and Zenefits.",
+    "url": "https://www.agentcollect.com/checkr/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded by operators who saw the problem firsthand — running AR at scale and watching agencies destroy customer relationships.",
+    "url": "https://www.agentcollect.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Collection, Automated — AgentCollect",
+    "url": "https://www.agentcollect.com/industries/manufacturing-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Distribution",
+    "url": "https://www.agentcollect.com/industries/manufacturing-collection",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "API-based financial infrastructure serves thousands of fintech startups — many pre-revenue. A $200 overdue invoice from today's 3-person team could be tomorrow's $1B company. AI assesses account trajectory to calibrate urgency and preserve long-term relationships.",
+    "url": "https://www.agentcollect.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Shippers dispute, carriers delay, and 3PLs go quiet. Multi-party freight invoices are notoriously hard to collect. Your agent handles the complexity.",
+    "url": "https://www.agentcollect.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Your top distributors represent most of your revenue. Aggressive collection threatens these relationships. But writing off aged receivables year after year isn't sustainable either. You're stuck between revenue and cash.",
+    "url": "https://www.agentcollect.com/industries/manufacturing-collection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AgentCollect pricing — AgentCollect pricing AgentCollect https://www.agentcollect.com > pricing",
+    "url": "https://www.agentcollect.com/pricing",
+    "pass": 3
+   },
+   {
+    "quote": "AgentCollect : AI billing concierge on every customer account — AgentCollect : AI billing concierge on every customer account AgentCollect https://www.agentcollect.com",
+    "url": "https://www.agentcollect.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AgentCollect (YC S23) - LinkedIn — AgentCollect (YC S23) - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/agentcollect",
+    "pass": 3
+   },
+   {
+    "quote": "AgentCollect AI Agent Builds Custom Collection Agent in 30 ... — AgentCollect AI Agent Builds Custom Collection Agent in 30 ... LinkedIn https://www.linkedin.com > posts > mariefrochen_agentic...",
+    "url": "https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY",
+    "pass": 3
+   },
+   {
+    "quote": "John Banner — Founder & CEO - AgentCollect — John Banner — Founder & CEO - AgentCollect AgentCollect https://www.agentcollect.com > about",
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "pass": 3
+   },
+   {
+    "quote": "How It Works — AgentCollect — How It Works — AgentCollect AgentCollect https://www.agentcollect.com > how-i...",
+    "url": "https://www.agentcollect.com/how-it-works",
+    "pass": 3
+   },
+   {
+    "quote": "Valuation, Funding & Investors - AgentCollect - PitchBook — Valuation, Funding & Investors - AgentCollect - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/454709-71",
+    "pass": 3
+   },
+   {
+    "quote": "John Banner - Founder of AgentCollect - LinkedIn — John Banner - Founder of AgentCollect - LinkedIn LinkedIn https://www.linkedin.com > johnbanr",
+    "url": "https://www.linkedin.com/in/johnbanr",
+    "pass": 3
+   },
+   {
+    "quote": "AgentCollect : B2B debt collection powered by AI agents — AgentCollect : B2B debt collection powered by AI agents Y Combinator https://www.ycombinator.com > agen...",
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AgentCollect (YC S23) - LinkedIn AgentCollect (YC S23) - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/agentcollect",
+    "pass": 3
+   },
+   {
+    "quote": "John Banner - Founder of AgentCollect - LinkedIn John Banner - Founder of AgentCollect - LinkedIn LinkedIn https://www.linkedin.com > johnbanr",
+    "url": "https://www.linkedin.com/in/johnbanr",
+    "pass": 3
+   },
+   {
+    "quote": "AgentCollect AI Agent Builds Custom Collection Agent in 30 ... AgentCollect AI Agent Builds Custom Collection Agent in 30 ... LinkedIn https://www.linkedin.com > posts > mariefrochen_agentic...",
+    "url": "https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY",
+    "pass": 3
+   },
+   {
+    "quote": "John Banner posted on the topic - AgentCollect - LinkedIn John Banner posted on the topic - AgentCollect - LinkedIn LinkedIn https://www.linkedin.com > posts > johnbanr_agentcollect...",
+    "url": "https://www.linkedin.com/posts/johnbanr_agentcollect-activity-7455025748060446720-kWlI",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "How much does agent collect tenancy fee? Whats the average ... How much does agent collect tenancy fee? Whats the average ... Facebook https://www.facebook.com > groups > klexpats > posts",
+    "url": "https://www.facebook.com/groups/klexpats/posts/3495351933966467/",
+    "pass": 3
+   },
+   {
+    "quote": "Plz I have a question,can ur agent collect money from your ... Plz I have a question,can ur agent collect money from your ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/909203406752379/posts/1363199948019387/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agentcollect.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/compare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/about/john-banner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/checkr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/industries/manufacturing-collection",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentcollect.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://respaid.com/customers/microsoft/poster.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://respaid.com/logos/microsoft.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.agentcollect.com/logos/github.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://respaid.com/logos/microsoft.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.salesforce.com/jp/agentforce/customer-stories/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-industry.jp/salesforce-agentforce-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unisrv.jp/knowledge/article/agentforce.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.provej.jp/column/distributor-vs-agent-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DDBK9vqrcDaY&q=EgQDKdJEGNOMutgGIjD3XLVMQpi-mJ2g0M1Z21lofqONS7n5lThq6Q4o0Pr3bJzyez0htUBhW_iWzimSaooyAnJSWgFDYJPh5Z3k-eP51AE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.partnerlink-dx.co.jp/whats/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/agentcollect",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/agentforce/customer-stories/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pluto7.com/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stammer.ai/post/best-white-label-ai-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/454709-71",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/johnbanr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/agentcollect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/agentcollect",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/johnbanr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/johnbanr_agentcollect-activity-7455025748060446720-kWlI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/klexpats/posts/3495351933966467/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/909203406752379/posts/1363199948019387/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/agentcollect",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Agentcollect 日本 導入",
+   "results": [
+    "https://www.agentcollect.com/pricing",
+    "https://www.salesforce.com/jp/agentforce/customer-stories/",
+    "https://ai-industry.jp/salesforce-agentforce-japan/",
+    "https://unisrv.jp/knowledge/article/agentforce.php",
+    "https://aismiley.co.jp/case_ex/japan-ai_case04/",
+    "https://www.salesforce.com/plus/experience/agentforce_world_tour_tokyo_2025/series/best_of_agentforce_world_tour_tokyo_2025/episode/episode-s1e9",
+    "https://docs.newrelic.com/jp/docs/release-notes/infrastructure-release-notes/infrastructure-agent-release-notes/",
+    "https://callcenter-japan.com/article/7931/1/",
+    "https://www.nikkei.com/article/DGXZRSP713032_Y6A920C2000000/",
+    "https://www.almy.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Agentcollect 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.provej.jp/column/distributor-vs-agent-2026/",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://www.partnerlink-dx.co.jp/whats/",
+    "https://b-seeds.com/column/agency-types",
+    "https://www.hits-company.co.jp/alliance/column/sales-agent-basic/",
+    "https://growth-dx.com/column/agency_dealer/",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://www.youtube.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 38
+  },
+  {
+   "query": "Agentcollect Japan",
+   "results": [
+    "https://www.agentcollect.com/",
+    "https://www.linkedin.com/company/agentcollect",
+    "https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY",
+    "https://www.agentcollect.com/about/john-banner",
+    "https://www.privacyshield.gov/ps/article?id=Japan-using-agent",
+    "https://travelwithamnet.com/",
+    "https://www.ebay.com/str/wanippongood",
+    "https://www.linkedin.com/in/johnbanr",
+    "https://www.instagram.com/reel/DbW0O06AHG-/",
+    "http://www.thesaurus.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Agentcollect manufacturing customer case study",
+   "results": [
+    "https://c3.ai/customers",
+    "https://www.salesforce.com/agentforce/customer-stories/",
+    "https://www.agentcollect.com/",
+    "https://pluto7.com/customer-case-studies/",
+    "https://www.glean.com/resources/customer-stories",
+    "https://www.work4flow.com/customer-success",
+    "https://www.automationanywhere.com/resources/customer-stories",
+    "https://tryleverage.ai/case-study-manufacturing",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://support.google.com/business/answer/7342169"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "Agentcollect white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://stammer.ai/post/best-white-label-ai-software",
+    "https://www.agentcollect.com/how-it-works",
+    "https://www.hyperfx.ai/blog/white-label-ai-marketing-agents-for-agencies-2026",
+    "https://revops.ai/learn/white-label-saas-platform-for-agencies",
+    "https://www.linkedin.com/company/agentcollect",
+    "https://vida.io/partners",
+    "https://sales-mind.ai/en/resources/glossary/white-label-reseller",
+    "https://yellow.place/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "Agentcollect founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/454709-71",
+    "https://www.agentcollect.com/",
+    "https://www.linkedin.com/in/johnbanr",
+    "https://www.ycombinator.com/companies/agentcollect",
+    "https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY",
+    "https://dealroom.co/resources/startup-stack-ai-spending/",
+    "https://www.youtube.com/watch?v=L8pR2YAV8Fw&vl=ja",
+    "https://www.cbinsights.com/research/ai-agent-startups-top-20-revenue/",
+    "https://ffnews.com/thought-leadership/ai-agents-drive-revenue-growth-in-financial-services-as-81-of-firms-scale-adoption",
+    "https://www.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com Agentcollect",
+   "results": [
+    "https://note.com/esyousystem/n/n154b4bdfa86a?hl=en",
+    "https://note.com/invester119/n/nc18aeaa8473e?hl=en",
+    "https://note.com/miccell/n/nda26affb4771?hl=en",
+    "https://note.com/hayato1090/n/nc60082f81d43?hl=en",
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 24
+  },
+  {
+   "query": "site:x.com Agentcollect",
+   "results": [
+    "https://x.com/JohnBanr",
+    "https://x.com/isbkch/status/2126339670930026794",
+    "https://x.com/YXxquf/status/2126757352477188099",
+    "https://x.com/shannholmberg/status/2101967092321026445",
+    "https://x.com/MariRegina55109/status/2126759081889448396",
+    "https://x.com/CircuitAI",
+    "https://x.com/owenslindsay1/status/2115076600299405345",
+    "https://x.com/EricElmoznino",
+    "https://x.com/doppelfun",
+    "https://x.com/isbkch"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 40
+  },
+  {
+   "query": "site:linkedin.com Agentcollect",
+   "results": [
+    "https://www.linkedin.com/company/agentcollect",
+    "https://www.linkedin.com/in/johnbanr",
+    "https://www.linkedin.com/posts/mariefrochen_agenticai-siliconvalley-ai-activity-7458241704584728576-kusY",
+    "https://www.linkedin.com/posts/johnbanr_agentcollect-activity-7455025748060446720-kWlI",
+    "https://mg.linkedin.com/jobs/view/accounts-receivable-specialist-at-widr-pay-3305923750",
+    "https://mg.linkedin.com/jobs/view/charg%C3%A9-de-recouvrement-at-respaid-yc-s23-3684020428",
+    "https://www.linkedin.com/in/steven-beranek-b651855",
+    "https://www.linkedin.com/company/abivo",
+    "https://ca.linkedin.com/in/adeel-ahmed-585670161",
+    "https://www.dallasplumbing.com/plumbing-services/water-heaters-installation/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:facebook.com Agentcollect",
+   "results": [
+    "https://www.facebook.com/groups/klexpats/posts/3495351933966467/",
+    "https://www.facebook.com/61577784361211/posts/every-agent-pattern-fails-differently-so-every-pattern-needs-a-different-control/122197998806926145/",
+    "https://www.facebook.com/SalesMateIO/posts/most-ai-agent-projects-dont-fail-because-of-the-model-they-fail-because-the-foun/1500125355459366/",
+    "https://www.facebook.com/groups/909203406752379/posts/1363199948019387/",
+    "https://www.facebook.com/swiftpropertygroup/posts/does-your-agent-collect-rent-or-manage-the-rental-swift-property-group-manages-p/1553140543488915/",
+    "https://www.facebook.com/groups/584965760374909/posts/1345257904345687/",
+    "https://www.facebook.com/groups/2791330417676211/posts/3234156670060248/",
+    "https://www.facebook.com/WeirdKaya/posts/if-you-are-not-willing-to-pay-agent-fees-then-please-find-other-agent-no-need-fo/1542096584593340/",
+    "https://www.facebook.com/clickupprojectmanagement/videos/once-we-saw-what-one-agent-could-do-we-couldnt-stop-building-morethats-mariah-wi/4587153344898615/",
+    "https://support.google.com/docs/answer/6239515?hl=en&co=GENIE.Platform=Desktop"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "Agentcollect note 社長",
+   "results": [
+    "https://www.xda-developers.com/get-samsung-notes-windows-10-app/",
+    "https://www.xda-developers.com/",
+    "https://www.xda-developers.com/tag/android-14/",
+    "https://xdb.xda-developers.com/",
+    "https://www.xda-developers.com/tag/android-apps/",
+    "https://www.xda-developers.com/premium/",
+    "https://www.xda-developers.com/productivity/",
+    "https://www.xda-developers.com/home-lab/",
+    "https://www.xda-developers.com/how-to-unlock-bootloader-root-magisk-samsung-galaxy-s23/",
+    "https://www.xda-developers.com/turn-old-laptop-into-home-server/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Agentcollect X 投稿",
+   "results": [
+    "https://www.agentcollect.com/about/john-banner",
+    "https://www.linkedin.com/company/agentcollect",
+    "https://www.ycombinator.com/companies/agentcollect",
+    "https://www.agentcollect.com/",
+    "https://agnt.gg/integrations/x",
+    "https://x.com/XAgent_official",
+    "https://www.youtube.com/watch?v=NjkdqgiuY1k",
+    "https://www.agentplanners.com/platforms/x-organic",
+    "https://upstash.com/blog/hacker-news-x-agent",
+    "https://x.com/AgentCollect"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部25頁・検索12回）"
+ }
+}

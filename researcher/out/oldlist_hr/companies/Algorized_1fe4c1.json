@@ -1,0 +1,233 @@
+{
+ "name": "Algorized",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T08:46:36.844126+00:00",
+ "official_url": "https://www.algorized.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Algorized presents the nervous system for",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Algorized is developing advanced sensing and perception technologies to protect life",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": "sensing people presence and vitals detection to reach zero fatalities",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry-leading mmWave radar solutions for precise sensing for automotive, industrial, and smart-infrastructure applications.",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ASUS IoT provides reliable edge-AI and embedded computing platforms for smart industrial and commercial applications.",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PIONEERING TECHNOLOGY PROTECTING LIFE",
+    "url": "https://www.algorized.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Algorized develops sensing and perception technologies to protect life. Our radical edge-AI models technology interfaces seamlessly with people, places and sensors to monitor wellbeing and reduce any risk of harm. Our solution is exceptionally sustainable and also entirely inobtrusive.",
+    "url": "https://www.algorized.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We utilize complex algorithms for wireless sensors, which are designed for human presence detection, tracking and",
+    "url": "https://www.algorized.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At the root of overcoming challenges is logic. At the root of the fundamental technology is an algorithm. At the crossroads is Algorized.",
+    "url": "https://www.algorized.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Algorized, we’re more than just a team—we’re a collective of dreamers, builders, and problem-solvers on a mission to shape the future of people sensing with AI.",
+    "url": "https://www.algorized.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in the power of innovation, collaboration, and relentless learning to turn bold ideas into transformative products.",
+    "url": "https://www.algorized.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Algorized, a technology company providing advanced sensing and perception solutions, today was named EMEA Finalist in Fast Company’s 2023 World Changing Ideas Award",
+    "url": "https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards",
+    "pass": 1
+   },
+   {
+    "quote": "Algorized, a technology company providing advanced sensing and perception solutions, today was named EMEA Finalist in",
+    "url": "https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards",
+    "pass": 1
+   },
+   {
+    "quote": ". Algorized people sensing technology is featured alongside a list of global companies focused on innovative products, sustainable designs, bold social initiatives and other creative projects that are changing the way we work, live, and interact with the world.",
+    "url": "https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards",
+    "pass": 1
+   },
+   {
+    "quote": "“We are deeply honored to receive this prestigious award from Fast Company, which reinforces our bold mission to accelerate people sensing technologies to protect lives”, said",
+    "url": "https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Designed for wide-range of applications from industrial people safety, robotics human machine interaction to automotive in-cabin sensing and infrastructure",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry-leading mmWave radar solutions for precise sensing for automotive, industrial, and smart-infrastructure applications.",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ASUS IoT provides reliable edge-AI and embedded computing platforms for smart industrial and commercial applications.",
+    "url": "https://www.algorized.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", industrial applications through to automotive, human machine interaction and infrastructure.",
+    "url": "https://www.algorized.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Algorized empowers technology companies with robust sensing algorithms, capable of detecting people, vital signs, even through obstacles, using Ultra-Wideband radar technologies. The Ultra-Wideband technology has been rapidly expanding across various sectors, such as automotive, mobile and consumer electronics.",
+    "url": "https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Joining us means embarking on a journey of constant discovery, growth, and transformation. Here, you'll be surrounded by a community of like-minded individuals who are passionate about changing the world through technology. Your career at Algorized is not just a job; it's an opportunity to be part of something bigger than yourself.",
+    "url": "https://www.algorized.com/careers",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.algorized.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algorized.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algorized.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algorized.com/news/algorized-named-finalist-of-fast-company%E2%80%99s-2023-world-changing-ideas-awards",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Algorized 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Algorized 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Algorized Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Algorized manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Algorized white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Algorized founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Algorized",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Algorized",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Algorized",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Algorized",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Algorized note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Algorized X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}

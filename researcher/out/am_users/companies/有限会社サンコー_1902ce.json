@@ -1,0 +1,1077 @@
+{
+ "name": "有限会社サンコー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:41:04.121206+00:00",
+ "official_url": "https://www.sanko-sssss.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "茂山　和利",
+    "url": "https://www.sanko-sssss.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "群馬県伊勢崎市間野谷町322-5",
+    "url": "https://www.sanko-sssss.com/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "群馬県伊勢崎市間野谷町322-5",
+    "url": "https://www.sanko-sssss.com/map.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "20名",
+    "url": "https://www.sanko-sssss.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プレス加工 金型の設計　製造 ロボット溶接 スポット溶接 試作",
+    "url": "https://www.sanko-sssss.com/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社は製品を仕上げまで行い、短納期で低コストを実現しております",
+    "url": "https://www.sanko-sssss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "順送型が当たり前の時代の中、当社は順送では難しい大きくて数が少なく、そして板厚の厚い製品を多く手がけています",
+    "url": "https://www.sanko-sssss.com/cont1/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに柔軟に対応し、高品質な製品を短納期かつ安定的に供給します",
+    "url": "https://www.sankojapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様に満足していただけるよう高品質な製品を短納期かつ安定的に供給いたします",
+    "url": "https://www.sankojapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "長年の実績と、幅広いラインナップでお客様の合金生産を手助けいたします",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ製品に対する品質向上が強く求められている今、多くのメリットが認められ、急速に普及が進んでおります",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車関連製品、事務機関連製品、デジタル家電関連製品に関するプレス製品、",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 3
+   },
+   {
+    "quote": "メカトロ製品及びプラスチック製品の製造販売",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 3
+   },
+   {
+    "quote": "弊社製品を使用して頂いている末端ユーザー様はホテル・料理屋・飲食チェーンなどの外食産業、施設や学校、企業の給食業態、お弁当やおせち料理といった中食など業態は様々です",
+    "url": "https://www.sanko-o.co.jp/company/business",
+    "pass": 3
+   },
+   {
+    "quote": "1. 家電製品の企画、開発、製造、販売、輸出入及びアフターサービス",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "販売実績3000台以上の電動階段台車や管内カメラなど、現場を支える製品を提供します",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様から製品アイデアや企画書等が寄せられた場合、それらの日本国内外における知的財産権（特許、実用新案、意匠、商標、著作権およびそれらを受ける権利、並びにそれらに該当する権利を含む）は、サンコー株式会社に譲渡されるものといたします",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "THANKO（サンコー）が提供する「ラクア」は、工事不要で手軽に設置可能なシンプルかつ高機能な製品です",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "THANKOの「ラクア」は、工事不要で設置が簡単なタンク式食洗機として、忙しい毎日をサポートする優れた製品です",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "本製品はQi2認証と強力なマグネットを採用しており、対応するiPhoneを縦・横どちらでも固定して充電できる設計です",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーの製品が気になる方は、価格よりもApple Watchの急速充電や、持ち運びやすさを優先したい場合に次の定番モデルも比較すると選びやすくなります",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーの製品は最大25W対応とナイトライトを備え、価格も抑えられているのが強みです",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーの製品は、設置したまま使うナイトライト付きのスタンドを低予算で探す方に適します",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "発売直後の製品は、購入者の口コミがまだ十分に集まっていないことがあります",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "「こっちの製品も比較してほしい」「こんな使い方どう？」などコメントでリクエストもお待ちしています",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "本製品が採用する半固体リチウムイオン電池は、セル内部の電解液をゲル状に半固体化することで液漏れのリスクを抑え、内部短絡時の可燃性ガス発生を抑制する技術です",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "本製品は税込3,980円と、後述する他社の半固体電池モデル（4,000円台後半〜7,000円前後）と比べると手が届きやすい価格帯に収まっていますが、容量だけを見れば通常のリチウムイオン電池モデルの方が安価な選択肢も多くあります",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー（THANKO）は秋葉原発のユニークな家電を次々と商品化するスピード感が強みのブランドですが、ネット上では過去製品について「保証期間が短い」「耐久面で不安がある」という声も見られます",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "本製品は公式発表で購入後12ヶ月の保証が明記されており、サンコー製品の中では標準的な保証期間が確保されています",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーの新製品が気になる方が併せて検討したい、半固体電池を採用した定番モデルを2点紹介します",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "「こっちの製品も比較してほしい」「こんな使い方どう？」などコメントでリクエストもお待ちしています",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "取扱説明書によると、本製品の消費電力は",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "この製品を使うには、いくつかの準備が必要です",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社は、試作から金型、量産と一通りこなすことができます",
+    "url": "https://www.sanko-sssss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットや短納期など柔軟な対応で販売しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットや短納期など、柔軟に対応しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "3種類のサイズで、小ロットや短納期などに柔軟に対応しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "在庫販売し小ロット短納期にも対応しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "オリジナルの献立(OEM)製造を小ロットにて承ります",
+    "url": "https://www.sanko-o.co.jp/company/business",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は金型設計、製造 プレス加工、溶接加工をメインに製造を行っております",
+    "url": "https://www.sanko-sssss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、試作から金型、量産と一通りこなすことができます",
+    "url": "https://www.sanko-sssss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計 製造、プレス加工、溶接加工、スポット溶接加工等様々な設備を駆使し、",
+    "url": "https://www.sanko-sssss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "中にはSUSの抜きや絞りなど金型の消耗が激しい品物も多く扱っており、",
+    "url": "https://www.sanko-sssss.com/cont1/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在では、金型からプレス、溶接、スポット溶接などお客様の管理が複雑にならぬよう、当社ですべて請け負い効率よく、短納期で低コストな仕事をしております",
+    "url": "https://www.sanko-sssss.com/cont1/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "パナソニック ロボット溶接機 4台",
+    "url": "https://www.sanko-sssss.com/cont2/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "［職種］ プレス加工 金型設計、製作 ロボット溶接の操作、運送ドライバー（1名）",
+    "url": "https://www.sanko-sssss.com/cont4/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工をメインに、金型の設計・製作、溶接、組立などの作業をお任せします",
+    "url": "https://www.sanko-sssss.com/cont4/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "「プレス加工」や「金型設計・製作」「溶接」のあらゆる設備のもと、自動車関連、建築関連など多種多様な製作を行なってきました",
+    "url": "https://www.sanko-sssss.com/cont4/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連製品、事務機関連製品、デジタル家電関連製品に関するプレス製品、",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "（採用につきましてもこちらからお問い合わせ可能です）",
+    "url": "https://www.sanko-sssss.com/form.html",
+    "pass": 1
+   },
+   {
+    "quote": "【重要】お客様のメールアドレス流出に関するお詫びとお知らせ",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様の個人情報およびいただいたお問い合わせ内容は厳重な取り扱いを行います",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・休日を挟んだ場合やお問い合わせの内容によっては、回答までに日数がかかる場合がございます",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・お問い合わせいただいた内容によっては、電子メールではなくお電話やお手紙で回答する場合もございます",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーお問い合わせ窓口 【公式】サンコー通販サイト",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "※ご予約商品入荷時、メールにて入荷のご案内差し上げております",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "会員登録なし（ゲスト購入）のお客様はメールでのご連絡をお願いいたします",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からお預かりした大切な個人情報（住所・氏名・メールアドレスなど）を、",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "■商品のご注文や出荷についてのお問い合わせ",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜個人のお客様 | 株式会社サンコー",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせいただいた内容に基づき、弊社担当よりお電話にて回答・確認をさせていただくことがございます",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "商品名（商品に関するお問い合わせの場合は、必ず商品名をご記入ください）",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では、「sanko-gp.co.jp」のドメインよりメールを送信させていただきますが、プロパイダーによって、サーバー側でセキュリティの強化等により、弊社からのご連絡が迷惑メールと判断されている可能性がございます",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "（プロパイダーによっては「迷惑メール」での受信もせず、はじかれてしまう可能性もございます）大変お手数ですが、「sanko-gp.co.jp」のドメインからのメールが受信できるように設定をお願いいたします",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "倉敷機械 3Ｄ CAD CAM 二台",
+    "url": "https://www.sanko-sssss.com/cont2/main.html",
+    "pass": 1
+   },
+   {
+    "quote": "楽天やAmazonにも出店し、各カテゴリでランキング1位も度々獲得",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "お支払い方法は、クレジットカード、代金引換、銀行振込（前払い）、コンビニ先払い、キャリア決済、PayPay、AmazonPay、楽天ペイ、ペイディよりお選びいただけます",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "Anker MagGo Wireless Charging Station (3-in-1 Stand)をAmazonで確認する",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonでサンコー 3台同時に力強く充電できるワイヤレス充電器を探す",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "※当記事はAmazonアソシエイト・楽天アフィリエイトプログラムを利用しています",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonでサンコー 半固体 モバイルバッテリー 5000mAhを探す",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "※当記事はAmazonアソシエイト・楽天アフィリエイト・バリューコマース（Yahoo!ショッピング）・A8.netのアフィリエイトプログラムを利用しています",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "【Amazonで見る】サンコー ひんやり水流快眠マット",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "マグネシウム地金（Mg 99.9%）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "安定した品質の純マグネシウムインゴットです",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "チタン（Titanium Aluminum）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "チタンボロン（Titanium Boron Aluminum）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "チタンタブレット（Titanium tablet）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックフォームフィルターはアルミ合金の精製過程で使用することにより低コストで効率的に介在物の除去をすることが出来ます",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社サンコージャパン — 現代社会において暮らしに欠かせないアルミニウム。 お客様のニーズに柔軟に対応し、高品質な製品を短納期かつ安定的に供給します。 小ロットオーダーにも対応可能です。 未来を切り開くマテリアルの可能性に挑戦し続けます。",
+    "url": "https://www.sankojapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱製品 株式会社サンコージャパン — Feb 2, 2002 · 日本国内のみならず、世界各国にお届けしております。 長年の実績と、幅広いラインナップでお客様の合金生産を手助けいたします。 小ロットや短納期など、柔軟に対応しております。",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで一社で頼むには？小ロットの試作・金型・プレス・樹... — プレス加工の試作・射出成形の試作で確かめるべきこと、試作から量産への移り方、一社で一貫加工するメリットを、プレスと樹脂成形を内製する株式会社サンコーが解説します。",
+    "url": "https://column.sko.co.jp/prototype-to-mass-production.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー（精密機械部品製造・機械設計製作） — 株式会社サンコーは千葉県野田市の精密機器部品製造会社です。工業用・産業用機械・部品・治工具等の製造、試作品など少ロットから生産致します。5軸複合機をはじめ、最新鋭の機械設備の導入を図り、より複雑で精密な加工の事業により地域へ社会へと貢献していきたいと考えております。",
+    "url": "https://sanko77-7.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社サンコー事業内容｜会社概要｜サンコー株式会社サンコー株式会社 ｜ 会社概要会社概要・代表挨拶 | 株式会社サンコー会社情報-会社概要 | 株式会社サンコー会社概要：株式会社サンコー企業情報 - 株式会社サンコー — 会社概要 称号 株式会社サンコー 設立 昭和38年（1963年）9月2日 代表者 代表取締役会長 田村 正則（ 事業内容 調理現場がたすかる 一品 ひとしな を作ります。 ハレもケも、外食も給食も中食も。 オリジナルの献立 (OEM)製造を小ロットにて承ります 創業以来、サンコーは「あったらいいな」をカタチにし続けてきました。 その独自の発想力と情熱、“サンコーイズム”をしっかりと受け継ぎながら、これからの時代にふさわしい「新たなサンコーイズム」を創造してまいります。 1962（昭和37）年の創業以来、企業理念「人の心に貯金する」を軸に、社名の由来のとおり",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜会社概要｜サンコー株式会社 — 事業内容 調理現場がたすかる 一品 ひとしな を作ります。 ハレもケも、外食も給食も中食も。 オリジナルの献立 (OEM)製造を小ロットにて承ります",
+    "url": "https://www.sanko-o.co.jp/company/business",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー株式会社 ｜ 会社概要 — 創業以来、サンコーは「あったらいいな」をカタチにし続けてきました。 その独自の発想力と情熱、“サンコーイズム”をしっかりと受け継ぎながら、これからの時代にふさわしい「新たなサンコーイズム」を創造してまいります。",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・代表挨拶 | 株式会社サンコー会社情報-会社概要 | 株式会社サンコー会社概要：株式会社サンコー企業情報 - 株式会社サンコー — 1962（昭和37）年の創業以来、企業理念「人の心に貯金する」を軸に、社名の由来のとおり「三つの幸せ」、すなわちお客さま、協力会社さま、弊社の三社が共に栄えることを念頭に事業を営んでまいりました。 サンコーは住環境づくりの専門商社です。 1975年に創業。自動販売機オペレーター、飲料製造販売、カフェ・レストラン事業、コンビニエンスストア事業などを展開。 DXへの取り組み サンコーはDXを経営層が重要な経営戦略の一つと考え主体的に推進し、経営戦略とDX 戦略を一体として進めることで、全社的な変革を継続的に実行していきます。 詳細をみる",
+    "url": "https://www.sanko-gp.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報-会社概要 | 株式会社サンコー会社概要：株式会社サンコー企業情報 - 株式会社サンコー — サンコーは住環境づくりの専門商社です。 1975年に創業。自動販売機オペレーター、飲料製造販売、カフェ・レストラン事業、コンビニエンスストア事業などを展開。 DXへの取り組み サンコーはDXを経営層が重要な経営戦略の一つと考え主体的に推進し、経営戦略とDX 戦略を一体として進めることで、全社的な変革を継続的に実行していきます。 詳細をみる",
+    "url": "https://www.kabu-sanko.jp/company_about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | サンコー株式会社 — メールフォームからのお問い合わせ ・お客様の個人情報およびいただいたお問い合わせ内容は厳重な取り扱いを行います。 ・休日を挟んだ場合やお問い合わせの内容によっては、回答までに日数がかかる場合がございます。",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーお問い合わせ窓口 【公式】サンコー通販サイト — TEL： 03-3526-4328 商品のご注文や出荷についてのお問い合わせ TEL： 03-3526-4326 MAIL： shop@thanko.jp 10：00～12：00 13：00～17：00（土・日・祝日及び、弊社休日を除く） ※休日中のお問い合せに関しては、営業日以降ご回答となりますのでご了承ください。",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜個人のお客様 | 株式会社サンコー — 【メール受信許可のお願い】 弊社では、「sanko-gp.co.jp」のドメインよりメールを送信させていただきますが、プロパイダーによって、サーバー側でセキュリティの強化等により、弊社からのご連絡が迷惑メールと判断されている可能性がございます。",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | サンコー株式会社 — CONTACT お問合せ サンコー株式会社 〒600-8474 京都府京都市下京区西洞院通綾小路下る綾西洞院町735 info@sanko.cosv.jp 075-351-5548 会社概要 楽天市場 物流センター お問い合わせ",
+    "url": "http://sanko-inner.com/お問い合わせ/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 三甲株式会社 — 三甲株式会社 (サンコー)の「お問い合わせ」ページです。 三甲株式会社 (サンコー)は、プラスチックパレット・コンテナなどの物流資材の開発、製造 (メーカー)、販売、物流コンサルなどトータルで物流をサポートする企業です。",
+    "url": "https://www.sanko-kk.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "THANKO (サンコー)はどこの国の家電ブランド？実店舗で買える？タンク... Jan 13, 2025 · THANKO（サンコー）が提供する「ラクア」は、工事不要で手軽に設置可能なシンプルかつ高機能な製品です。 本記事では、ラクアの特長や、どこの国の家電ブランドか、実店舗で買えるか、などを紹介します。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器 のレビュー・口... Aug 31, 2026 · サンコー 3台同時に力強く充電できるワイヤレス充電器は、iPhone・Apple Watch・AirPodsの置き場所をひとつにまとめ、ケーブルを減らしたい方に向くQi2認証の3in1モデルです。 MPP25W対応機種と15V対応のUSB PD充電器を用意できるなら、最大25Wの充電も狙えます。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAh のレビュー・口コ... Oct 29, 2026 · サンコーは2026年10月26日、半固体リチウムイオン電池を採用した薄型モバイルバッテリー「PD対応半固体モバイルバッテリー 5000mAh」（型番：TKMB26HBK-BT5000）を発売しました。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】サンコー「ひんやり水流快眠マット」は本当に涼しい？寝苦... Aug 26, 2025 · 快適な睡眠を求めて、多くの人が頭を悩ませています。 そんな\"睡眠難民\"の救世主として登場したのが、ユニークな家電でおなじみのサンコーが開発した「ひんやり水流快眠マット」です。 エアコンのように冷えすぎず、扇風機のように生ぬるくない。",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "THANKO(サンコー)はどこの国の家電ブランド？実店舗で買える？タンク式食器洗い乾燥機｜どこの国のメーカーなの？",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "THANKO(サンコー)はどこの国の家電ブランド？実店舗で買える？タンク式食器洗い乾燥機",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事はプロモーションが含まれています。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事は生成AIを活用して作成しています。内容は運営者が確認し、わかりやすく整えて公開しています。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "家事の効率化を目指す人々にとって、食器洗いの負担を軽減する「タンク式食洗機」は画期的なアイテムです。THANKO（サンコー）が提供する「ラクア」は、工事不要で手軽に設置可能なシンプルかつ高機能な製品です。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、ラクアの特長や、どこの国の家電ブランドか、実店舗で買えるか、などを紹介します。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "THANKO(サンコー)のタンク式食器洗い乾燥機",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "ラクアの最大の特長は、タンク式設計により水道工事が不要で、購入後すぐに使える点です。給水タンクに水を注ぐだけで使用可能なため、設置場所を選びません。さらに、蛇口からの給水にも対応しており、既存の食洗機からの買い替えにも最適です。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器 のレビュー・口コミ評判と特徴 Qi2対応25Wとナイトライトを1台に集約｜ガジェット沼｜デスクすっきり環境",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器 のレビュー・口コミ評判と特徴 Qi2対応25Wとナイトライトを1台に集約",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーの「3台同時に力強く充電できるワイヤレス充電器」は、iPhone・Apple Watch・AirPodsを1か所にまとめるQi2認証の3in1充電スタンドです。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "最大25Wのワイヤレス充電に対応し、マグネットで位置を合わせやすいので、枕元やデスクの充電ケーブルを減らしたいときに役立ちます。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "3段階調光の昇降式ナイトライトも備えており、充電器だけでなくベッドサイドの灯りも兼ねたい方に向く1台です。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器の公式サイトで確認する",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器はこんな人におすすめ",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "次のような使い方をしたい方に、サンコー 3台同時に力強く充電できるワイヤレス充電器は合います。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAh のレビュー・口コミ評判と特徴 厚さ11mmの薄型設計と安全性を検証｜ガジェット沼｜デスクすっきり環境",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAh のレビュー・口コミ評判と特徴 厚さ11mmの薄型設計と安全性を検証",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーは2026年10月26日、半固体リチウムイオン電池を採用した薄型モバイルバッテリー「PD対応半固体モバイルバッテリー 5000mAh」（型番：TKMB26HBK-BT5000）を発売しました。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "厚さ約11mmのスリムな本体に5,000mAhの容量と最大20WのUSB PD出力を詰め込み、電解液を半固体化することで液漏れや発火リスクを抑えた設計が特徴です。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "薄さと携帯性を重視してモバイルバッテリーを選びたい方、安全性にもこだわりたい方に向いている1台だと感じます。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAhはこんな人におすすめ",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "こんな方にはチェックしてほしいモデルです。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "シャツの胸ポケットにも入る薄型のモバイルバッテリーを探している方",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】サンコー「ひんやり水流快眠マット」は本当に涼しい？寝苦しい夜の救世主か、その実力と注意点を徹底レビュー｜でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】サンコー「ひんやり水流快眠マット」は本当に涼しい？寝苦しい夜の救世主か、その実力と注意点を徹底レビュー",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "「夏の夜、暑くて何度も目が覚める…エアコンは寒いし、体がだるくなる…🥵」",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "「電気代を気にせず、朝までぐっすり眠れる方法はないかな？」",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "熱帯夜が続く日本の夏。快適な睡眠を求めて、多くの人が頭を悩ませています。",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "そんな\"睡眠難民\"の救世主として登場したのが、ユニークな家電でおなじみのサンコーが開発した「",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "エアコンのように冷えすぎず、扇風機のように生ぬるくない。マット内に冷たい水を循環させることで、ひんやりと心地よい眠りを提供するという画期的なアイテムです。「寝苦しさから解放された！」という声がある一方で、「準備や手入れが面倒」「音が気になる」といった気になる口コミも…。",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "サンコー【公式】 (@thanko_web) / X 相変わらず届くの早すぎだろって毎回ビックリしてる！ 発売日に注文して次の日に来たぞ！ ？ まだ12月にすら入っていないのに鮭ハラスメントが始まる。 #サンコー #THANKO #サモーン",
+    "url": "https://x.com/thanko_web",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーレアモノショップ総本店 (@reamono1F) / X 一人でも多くの方に笑顔でお品物を手に取っていただきたく、勝手ながら一部商品に個数制限を設けさせていただいております。 最後の日まで皆様に喜んでいただけるお店でありたいと思っております。 何卒温かく見守っていただけますと幸いです。 #サンコー",
+    "url": "https://x.com/reamono1F",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社サンコー☘｜和歌山 (@sanko_wakayama) / X 創業64年の生活用品メーカー、サンコーです。 お客様1人の声から誕生した「#おしっこ吸うパット」は20年以上のロングセラー。 掃除・防災・ペット用品などの便利グッズや中の人のつぶやきを発信📝🐾ペットアカウント： @ sanko_pet",
+    "url": "https://x.com/sanko_wakayama",
+    "pass": 3
+   },
+   {
+    "quote": "センター北サンコー (@SankoCenterkita) / X 11月22日に向けて 男性スタッフがあちらこちらでそわそわ中🤣 ランニング🏃♂️を始めている男性社員🤣 急に美容院💈を予約した男性社員🤣 特にみやもん👓の気合は半端がない🔥 そんなセンター北サンコーで 92816.p-world.jp 皆様をお待ちしております🤗",
+    "url": "https://x.com/SankoCenterkita",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー【公式】 on X: \"\\ 雨の日もごきげんに♪ ／ ニッケ × サンコ... Jul 6, 2026 · \\ 雨の日もごきげんに♪ ／ ニッケ🐏 × サンコー🔌 プレゼントキャンペーン🥳🎉 お家でも外でもごきげんにすごせる セットを1名様にプレゼント☔️🎁 ☁️パッチワーククッションカバー ⛱️ファンブレラPOLE PLUS グレー 応募方法 ① @nikke_woolen と @thanko ...",
+    "url": "https://x.com/thanko_web/status/2071413341168554056",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー【公式】 on X: \"\\ 公式ハロウィン便乗祭 ／ ハロウィンに便... Nov 8, 2026 · プレゼントキャンペーン🥳 📝応募方法 ①⚠️下記5社のアカウントを全てフォロー @nikke_woolen ・ @chimney_Corp @ibma_official ・ @mirokujyoho @thanko_web ② 【#公式ハロウィン便乗祭】 をつけてこの投稿を引用リポスト🔁 この投稿にハロウィンに着たいコスプレを ...",
+    "url": "https://x.com/thanko_web/status/2110566345251471755",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "サンコーインダストリー（株） | LinkedIn サンコーインダストリー（株） 卸売業 大阪市西区、大阪府 10人のフォロワー 概要 ウェブサイト http://www.sunco.co.jp サンコーインダストリー（株）の外部リンク",
+    "url": "https://jp.linkedin.com/company/サンコーインダストリー（株）",
+    "pass": 3
+   },
+   {
+    "quote": "Sanko USA, Inc. | LinkedIn サンコーは、オートマチックトランスミッション、自動車シート、モール、ブレーキ、サスペンションなど、さまざまな自動車部品メーカー向けに、高度な技術を持ったエンジニアと最新鋭の機械で高品質な金型を生産しています。",
+    "url": "https://jp.linkedin.com/company/sanko-usa-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "サンコー | Chiyoda-ku Tokyo - Facebook株式会社サンコー | Koto-ku Tokyo - Facebook株式会社サンコー - Facebook株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Oct 16, 2026 · サンコー, Chiyoda. 11,283 followers · 19 talking about this · 35 were here. 面白くて役立つ家電、生活用品、PCグッズなどを企画・製造・販売する Apr 30, 2024 · 大きく書かれた文字には、これからサンコーが壊して いくもの、壊していくことを示しています。 そして、 やぶった後に繋がる文字",
+    "url": "https://www.facebook.com/thanko.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー | Koto-ku Tokyo - Facebook株式会社サンコー - Facebook株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Apr 30, 2024 · 大きく書かれた文字には、これからサンコーが壊して いくもの、壊していくことを示しています。 そして、 やぶった後に繋がる文字には、これからのサンコーが 目指していくもの、生み出していくものを示していま す。 文字の組み合わせは100種類以上。 Dec 27, 2018 · 株式会社サンコー. 553 likes. 当社は、BPOサービス、電子ファイリングサービス、GIS、システム開発、デ Mar 19, 2026 · 株式会社サン",
+    "url": "https://www.facebook.com/sanko1.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー - Facebook株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Dec 27, 2018 · 株式会社サンコー. 553 likes. 当社は、BPOサービス、電子ファイリングサービス、GIS、システム開発、デ Mar 19, 2026 · 株式会社サンコー is at 幕張メッセ (Makuhari Messe). 本日から三日間、スーパーマーケットトレードショウ に出展しております。 5ホール507にてお待ちしております！ 是非お立ち寄り ください！ またまた開催中のご案内で申し訳ありません。 Nov 10, 2026 · おはようございます⛅ 2026年10月29日 (木) 今日は『国",
+    "url": "https://www.facebook.com/sancoh.company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Mar 19, 2026 · 株式会社サンコー is at 幕張メッセ (Makuhari Messe). 本日から三日間、スーパーマーケットトレードショウ に出展しております。 5ホール507にてお待ちしております！ 是非お立ち寄り ください！ またまた開催中のご案内で申し訳ありません。 Nov 10, 2026 · おはようございます⛅ 2026年10月29日 (木) 今日は『国産とり肉の日』だよ😃 日付は干支の10番目が酉 (とり)っていうことで10月に 、肉の語呂合わせから29日になったんだって🐥 国産地鶏の炭火焼きをユズコショウで食べるのってメ チャメチャ",
+    "url": "https://www.facebook.com/sanko.kashi/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sanko-sssss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-sssss.com/cont5/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-sssss.com/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-sssss.com/form.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-sssss.com/cont1/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-sssss.com/cont2/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-sssss.com/cont4/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-sssss.com/map.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.sanko2000.com/manufacturer/m02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sankojapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sankojapan.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-o.co.jp/company/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thanko.co.jp/view/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-kk.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thanko.jp/view/page/support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/thanko_web",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/reamono1F",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sanko_wakayama",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SankoCenterkita",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/サンコーインダストリー（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/sanko-usa-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thanko.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanko1.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sancoh.company/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanko.kashi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/thanko_web/status/2071413341168554056",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/thanko_web/status/2110566345251471755",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンコー 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.sanko2000.com/manufacturer/m02",
+    "https://www.sankojapan.com/",
+    "http://www.sankojapan.com/products/",
+    "https://column.sko.co.jp/prototype-to-mass-production.html",
+    "https://sanko77-7.jp/",
+    "https://www.sanko-o.co.jp/product/product_1",
+    "https://www.sanko-kk.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー 会社概要 事業内容",
+   "results": [
+    "https://www.sko.co.jp/corporate/profile",
+    "https://www.sanko-o.co.jp/company/business",
+    "https://www.thanko.co.jp/view/company",
+    "https://www.sanko-gp.co.jp/about/",
+    "https://www.kabu-sanko.jp/company_about/",
+    "https://www.sko.co.jp/corporate",
+    "https://sanko-group-co-jp.prm-ssl.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー お問い合わせ メール",
+   "results": [
+    "https://www.sanko-kk.net/contact/",
+    "https://www.thanko.jp/view/page/support",
+    "https://www.sanko-gp.co.jp/contact-personal/",
+    "http://sanko-inner.com/お問い合わせ/",
+    "https://www.sanko-kk.co.jp/inquiry/",
+    "https://sanko-dan.co.jp/contact.php",
+    "https://www.kabu-sanko.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サンコー",
+   "results": [
+    "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "https://note.com/mocchan/n/n0e944793e34f",
+    "https://note.com/mocchan/n/nadc12d7d38c1",
+    "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "https://note.com/monomaru/n/n82ed62aee540",
+    "https://note.com/sanko_pr/n/n01debab51fe3",
+    "https://note.com/thanko_official/n/nb22d6d07d146"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サンコー",
+   "results": [
+    "https://x.com/thanko_web",
+    "https://x.com/reamono1F",
+    "https://x.com/sanko_wakayama",
+    "https://x.com/SankoCenterkita",
+    "https://x.com/Sanko_ia",
+    "https://x.com/sancohouseki",
+    "https://x.com/sanko_mf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サンコー",
+   "results": [
+    "https://www.linkedin.com/company/sanko-america-corporation",
+    "https://jp.linkedin.com/company/サンコーインダストリー（株）",
+    "https://jp.linkedin.com/company/sanko-usa-inc",
+    "https://mx.linkedin.com/company/sanko-electrónica-mexico-s.a.-de-c.v.",
+    "https://mg.linkedin.com/company/sanko-africa",
+    "https://www.linkedin.com/company/sankomanufacturing",
+    "https://in.linkedin.com/company/sanko-holding"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サンコー",
+   "results": [
+    "https://www.facebook.com/thanko.jp/",
+    "https://www.facebook.com/sanko1.co.jp/",
+    "https://www.facebook.com/sancoh.company/",
+    "https://www.facebook.com/sanko.kashi/",
+    "https://www.facebook.com/Sankobussan/",
+    "https://www.facebook.com/sankogiken/",
+    "https://www.facebook.com/sankoglobal/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー note 社長",
+   "results": [
+    "https://www.sko.co.jp/corporate/profile",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kigyo-scope.jp/company/6964/ceo/",
+    "https://www.kabu-sanko.jp/company_about/index.html",
+    "https://www.sanko-kk.net/company/message.html",
+    "https://www.sko.co.jp/employ/ceo-message"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー X 投稿",
+   "results": [
+    "https://x.com/thanko_web/status/2071413341168554056",
+    "https://search.yahoo.co.jp/realtime/search/サンコー/",
+    "https://www.thanko.jp/",
+    "https://x.com/thanko_web/status/2110566345251471755",
+    "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "https://news.yahoo.co.jp/articles/c24e81a0cadbb2a7a6952c94eedc33c08836453d",
+    "https://help.x.com/ja/using-x/edit-post"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部25頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部25頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部25頁・検索9回）"
+ }
+}

@@ -1,0 +1,788 @@
+{
+ "name": "Orbital Industries",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-01T08:32:28.084089+00:00",
+ "official_url": "https://www.orbitalindustries.com/",
+ "identified_by": "search:yahoo_jp:Orbital Industries",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "the physical world’s hardest problems.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Screen these 40 non-PFAS candidates for boiling point and dielectric strength. Shortlist the ones in our target window.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I ran property prediction and Orb simulations on all 40. Five sit inside the target window; the shortlist and structures are linked to this workspace.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "40 candidates · 5 in target window",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predicted boiling point, T",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Other candidates (n = 35)",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use Orb to screen candidate materials. Orb is our atomistic simulation code. Each CurieOS deployment includes Orb. Then record the results that the laboratory confirms.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Calculate the pressure drop and show each step so I can review the assumptions.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The calculated pressure drop is 8.1 kPa. I used the uploaded design inputs and the Darcy–Weisbach equation. Open the trace to review the values and method.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Calculated pressure drop",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply pressure-loss equation",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Describe an internal workflow in natural language. Then build the app and improve it. The app connects to scientific and engineering tools, file formats and data.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Preview updated from your last message",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A skills bank for drawing reviews, calculation checks and project-specific engineering work, reviewed and checked by MEP engineers before it enters the CurieOS library.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CurieOS is not a new database that you must fill and maintain. Connect the systems that your team uses now. CurieOS then uses your files, experiments, engineering knowledge and project history in each agent, app and workflow.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect the files, experiments, engineering knowledge and project history of your company. Agents, apps and workflows then use this data.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Atomistic simulation and property prediction to compare candidates, with structures, conditions, computed results and measurements kept connected.",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Orb · property prediction · experiment tracker apps",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VASP · Quantum ESPRESSO · LAMMPS · ASE · RDKit · Materials Project",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Orbital Industries is an AI Industrial company, with frontier AI embedded at every step in the production of critical physical products, from creating advanced materials to engineering and manufacturing.",
+    "url": "https://www.orbitalindustries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "AI is baked into what we do at Orbital. From the start of a project to the end, our agentic operating system lets me focus on the actual problems, enabling me to be creative, and find solutions I wouldn't have reached as easily or as quickly on my own.",
+    "url": "https://www.orbitalindustries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We are pushing LLM capabilities to solve a range of optimization problems. It's technically fascinating, but what excites me most is how we can apply these capabilities to real-world problems. Collaborating more closely with engineers, we can demonstrate that our AI/ML technology can deliver real-world value.",
+    "url": "https://www.orbitalindustries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We bring materials discovery, hardware design, and manufacturing into a single loop, with our frontier AI co-designing materials and hardware together rather than handing them between separate teams and timelines. That integration compresses years of development into months, and we apply the same method across critical industries, already underpinning",
+    "url": "https://www.orbitalindustries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Resilience Conference Warsaw — Apr 2026 (PAST)",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in London with a second base in San Francisco, Orbital Industries is currently working on products that may well serve Orbital Industries itself and companies like it first (fulfilling the famous",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": ": build something to solve your own problems). It is developing cooling technology intended for use in GPUs, the processors that power AI models; and a new “modular” data centre product, also driven by the demands of AI computing.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "It is one of many technology companies converging on the challenges of building and running critical industries in a way that is less dependent on scarce materials and components, precarious third parties, long supply chains and environmental strains.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Materials science is a complicated field full of research bottlenecks; and seemingly like the rest of the world right now, Orbital is focusing on the silver bullet of AI to fix that. Specifically, it is building AI models (and its “Orb” platform) for developing materials and systems using those materials that are less resource-intensive than the products that are on the market today.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital is well aware of the many assumed pitfalls of AI and is quick to counter them, claiming that it has tested its predictions and found they do not “drift” and hallucinate — that is, start to deteriorate in their thinking and make up data.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital’s first two efforts, if they work as intended, would represent efficiency and resource leaps on products that exist today.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "This is assuming that the products work and sell as it and its investors hope.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "The Nova Array is on the market now, the company tells me. It is “in active commercial conversations” but has no signed customers yet. The cooling technology meanwhile is “currently in development”; the aim is to start its first pilots later this year. This makes the startup pre-revenue at present.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "As AlphaFold was unfolding, Godwin writes that he was starting work on applying large-scale machine learning to materials science, which he describes as “the foundational physical science problem of the twenty-first century.”",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "That research led to Godwin leaving DeepMind to form his startup. The AlphaFold example was instructive in another way, too. “Incredibly, this 50 year old problem had been solved by a comparatively small team, some of whom had no biology background – a testament to the huge leverage AI brings to human creativity and intelligence,” Godwin recalled. Notably, neither",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Fusion energy startup Starforge has launched with an €6.6 million pre-seed funding round to develop modular fusion reactors designed for...",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Mission Defense: an early look at Mykhailo Fedorov’s defence tech enterprise",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Mission Statement & Code of Practice",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Orbital Industries is an AI Industrial company, with frontier AI embedded at every step in the production of critical physical products, from creating advanced materials to engineering and manufacturing.",
+    "url": "https://www.orbitalindustries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We bring materials discovery, hardware design, and manufacturing into a single loop, with our frontier AI co-designing materials and hardware together rather than handing them between separate teams and timelines. That integration compresses years of development into months, and we apply the same method across critical industries, already underpinning",
+    "url": "https://www.orbitalindustries.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Starforge raises €6.6M to bring fusion reactor manufacturing into the mainstream",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "three years ago. Headed by CEO Jonathan Godwin, a DeepMind alum, it originally started out with a wider remit under the name Orbital Materials. This funding announcement coincides with the startup doubling down on industrial tech hardware with the launch of a new brand,",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "(It’s a big challenge and others in this wide field include the likes of chip maker Fractile, factory disruptor Isembard, and alternative fuel companies.)",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "industrial technology",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本の製造業から見ると、フッ素化学や機能性材料で実績のある素材メーカーにとっては、将来の競合になりえます",
+    "url": "https://note.com/novusearch/n/n1b3f8dea0b36",
+    "pass": 3
+   },
+   {
+    "quote": "Japan cyberattacks expose long-known vulnerabilities and lack of capacity",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "For years, Japan was seen as relatively immune to cyberattacks: its unique adoption of non-standard software and the use of...",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan aims for a space renaissance",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan’s security environment is “as severe and complex as it has ever been since the end of World War II”,...",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Orbital Industries 、データセンター インフラストラクチャ ... — Orbital Industries 、データセンター インフラストラクチャ ... www3.to https://www3.to > orbital-industries、データセンター-イン...",
+    "url": "https://www3.to/orbital-industries%E3%80%81%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%83%81%E3%83%A3-%E3%82%B7%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries — Orbital Industries Orbital Industries https://www.orbitalindustries.com",
+    "url": "https://www.orbitalindustries.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries | LinkedIn — Orbital Industries | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/orbitalindustries",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries , an “AlphaFold” for materials science, raises ... — Orbital Industries , an “AlphaFold” for materials science, raises ... Resilience Media https://resiliencemedia.co > orbital-in...",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries - Valuation, Funding & Investors - PitchBook — Orbital Industries - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/515858-59",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries - Crunchbase Company Profile & Funding — Orbital Industries - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > orbital...",
+    "url": "https://www.crunchbase.com/organization/orbital-materials",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries , which uses AI to discover new materials ... — Orbital Industries , which uses AI to discover new materials ... LinkedIn https://www.linkedin.com > posts > je...",
+    "url": "https://www.linkedin.com/posts/jeremy-kahn-01100462_exclusive-orbital-industries-which-uses-activity-7465717354417684482-H3mW",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries Raises $50M to Reshape AI Data Center ... — Orbital Industries Raises $50M to Reshape AI Data Center ... trendingtopics.eu https://www.trendingtopics.eu > orbit...",
+    "url": "https://www.trendingtopics.eu/orbital-industries-raises-50m-to-reshape-ai-data-center-hardware/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The Nova Array is on the market now, the company tells me. It is “in active commercial conversations” but has no signed customers yet. The cooling technology meanwhile is “currently in development”; the aim is to start its first pilots later this year. This makes the startup pre-revenue at present.",
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Orbital Industries (@Orbital_Ind) / X Orbital Industries (@Orbital_Ind) / X X https://x.com > Orbital_Ind",
+    "url": "https://x.com/Orbital_Ind",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries on X Orbital Industries on X X https://x.com > @Orbital_Ind",
+    "url": "https://x.com/Orbital_Ind/status/2125677599716151513",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Orbital Industries | LinkedIn Orbital Industries | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/orbitalindustries",
+    "pass": 3
+   },
+   {
+    "quote": "Orbital Industries : Jobs | LinkedIn Orbital Industries : Jobs | LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/orbitalindustries/jobs",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.orbitalindustries.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbitalindustries.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.orbitalindustries.com/assets/logos/plural.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.orbitalindustries.com/_next/image?url=%2Fassets%2Flogos%2Fnventures.png&w=640&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.orbitalindustries.com/_next/image?url=%2Fassets%2Flogos%2Fradical-ventures.webp&w=640&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.orbitalindustries.com/_next/image?url=%2Fassets%2Flogos%2Fcompound-black.webp&w=640&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www3.to/orbital-industries%E3%80%81%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%83%81%E3%83%A3-%E3%82%B7%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/novusearch/n/n1b3f8dea0b36",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbitallasers.com/2025/03/13/orbital-lasers%E3%80%81%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E7%9C%81%E3%81%8C%E6%8E%A8%E9%80%B2%E3%81%99%E3%82%8B%E3%80%8Cj-startup%E3%80%8D%E3%81%AB%E9%81%B8%E5%AE%9A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.steampowered.com/app/1668130/orbitindustries/?l=japanese",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itochu.co.jp/ja/news/press/2017/171115.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbitallasers.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axiomspace.com/news/axiom-space-japan-subsidiary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anduril.com/careers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://company-announcements.afr.com/asx/oec/325c37f9-d343-11f1-a069-b6b1a9c70e34.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://dealroom.co/news/164900-zero-industries-raises-3m-in-record-japanese-pre-seed-for-orbital-power/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/orbitalindustries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9604jeqK8jXhTviVNWu7a3_wjmqdO5Za_rwE0_-WcEdJwqxcaeZX",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wolfbot.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airstride.ai/platform/whitelabelling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/515858-59",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/orbital-materials",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/jeremy-kahn-01100462_exclusive-orbital-industries-which-uses-activity-7465717354417684482-H3mW",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Orbital_Ind",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Orbital_Ind/status/2125677599716151513",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/orbitalindustries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/orbitalindustries/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Orbital_Ind",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Orbital_Ind",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Orbital Industries",
+   "results": [
+    "https://www.orbitalindustries.com/",
+    "https://www.linkedin.com/company/orbitalindustries",
+    "https://jobs.ashbyhq.com/orbitalindustries",
+    "https://www.crunchbase.com/organization/orbital-materials",
+    "https://radical.vc/portfolio/orbital-materials/",
+    "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
+    "https://www.orbitalindustries.com/about",
+    "https://www.orbitelectric.com/",
+    "https://it.orbitalindustries.com/",
+    "http://orbital-industries.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Orbital Industries 日本 導入",
+   "results": [
+    "https://www3.to/orbital-industries%E3%80%81%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%83%81%E3%83%A3-%E3%82%B7%E3%82%B9/",
+    "https://note.com/novusearch/n/n1b3f8dea0b36",
+    "https://www.orbitallasers.com/2025/03/13/orbital-lasers%E3%80%81%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E7%9C%81%E3%81%8C%E6%8E%A8%E9%80%B2%E3%81%99%E3%82%8B%E3%80%8Cj-startup%E3%80%8D%E3%81%AB%E9%81%B8%E5%AE%9A/",
+    "https://store.steampowered.com/app/1668130/orbitindustries/?l=japanese",
+    "https://www.skyperfectjsat.space/jp/news/_orbital_lasers",
+    "https://www.nikkei.com/article/DGXZQOUC186BP0Y6A310C2000000/",
+    "https://www.questel.com/ja/patent/ip-intelligence-software/orbit-intelligence/",
+    "https://space-connect.jp/orbitallasers-a/",
+    "https://spacemedia.jp/news/19221",
+    "https://www.orbitalindustries.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Orbital Industries 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.itochu.co.jp/ja/news/press/2017/171115.html",
+    "https://www.orbitallasers.com/",
+    "https://www.axiomspace.com/news/axiom-space-japan-subsidiary",
+    "https://www.anduril.com/careers",
+    "https://metoree.com/companies/17339/distributors/",
+    "https://www.slingshot.space/",
+    "https://www.zaikostore.com/zaikostore/maker?srsltid=AY6E962Bu4ChKq2JwYc4HAvcb919onnNRjFnjIEypBDXpJrE4hEcqFh1",
+    "https://shinanoinc.com/",
+    "https://insights.visiblealpha.com/company/9107_JP"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Orbital Industries Japan",
+   "results": [
+    "https://www.orbitalindustries.com/",
+    "https://company-announcements.afr.com/asx/oec/325c37f9-d343-11f1-a069-b6b1a9c70e34.pdf",
+    "https://dealroom.co/news/164900-zero-industries-raises-3m-in-record-japanese-pre-seed-for-orbital-power/",
+    "https://www.linkedin.com/company/orbitalindustries",
+    "https://aeromorning.com/en/ana-holdings-invests-in-japanese-orbital-construction-company/",
+    "https://www.orbitalindustries.com/about",
+    "https://www.orbitallasers.com/en/about/",
+    "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "https://www.spacebandits.io/startups/orbital-lasers",
+    "https://orbital.industries/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Orbital Industries manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9604jeqK8jXhTviVNWu7a3_wjmqdO5Za_rwE0_-WcEdJwqxcaeZX",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://c3.ai/customers",
+    "https://arc.aiaa.org/doi/10.2514/6.2023-4676",
+    "https://conexusindiana.com/case-study-type/",
+    "https://it.orbitalindustries.com/case-studies",
+    "https://www.voxelmatters.com/category/industry/case-study/",
+    "https://additivemanufacturinguk.org.uk/case-studies/",
+    "https://www.casestudies.com/company/orbital"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Orbital Industries white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://wolfbot.ai/partners",
+    "https://www.intermedia.com/resellers",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://www.orbitalindustries.com/",
+    "https://webinone.com/reseller-program",
+    "https://www.eldmandate.biz/partner-programs",
+    "https://sales-mind.ai/en/white-label/saas",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Orbital Industries founded funding employees revenue",
+   "results": [
+    "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "https://pitchbook.com/profiles/company/515858-59",
+    "https://www.crunchbase.com/organization/orbital-materials",
+    "https://www.linkedin.com/posts/jeremy-kahn-01100462_exclusive-orbital-industries-which-uses-activity-7465717354417684482-H3mW",
+    "https://www.trendingtopics.eu/orbital-industries-raises-50m-to-reshape-ai-data-center-hardware/",
+    "https://equityzen.com/company/orbitalmaterials/",
+    "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
+    "https://dealroom.co/companies/orbital-industries/",
+    "https://tracxn.com/d/companies/orbital-materials/__BnXe7XTnvbT8EtTO5E13os14IjecGZGmscLm-cFWR3Q",
+    "https://www.cbinsights.com/company/orbital-materials/financials"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Orbital Industries",
+   "results": [
+    "https://note.com/nec_iise/n/n2d60b2069df9?hl=en",
+    "https://note.com/celestial_worlds/n/n13f628b63081?hl=en",
+    "https://note.com/novusearch/n/n1b3f8dea0b36",
+    "https://note.com/nec_iise/n/nb79da0b737a3?hl=en",
+    "https://note.com/open_python9531/n/ndf3acc2723bd?hl=en",
+    "https://note.com/hikaru_96_1104/n/n82e3badf4593?hl=en",
+    "https://note.com/novusearch/n/naf3cf850cfe6",
+    "https://note.com/nec_iise/n/na6c11309d8d3?hl=en",
+    "https://note.com/tomohiro2866/n/nfcca348abf0e?hl=en",
+    "https://note.com/warpspace/n/n66653953ebc2"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Orbital Industries",
+   "results": [
+    "https://x.com/Orbital_Ind",
+    "https://x.com/Orbital_Ind/status/2125677599716151513",
+    "https://x.com/mhdempsey/status/2125690456432390229",
+    "https://x.com/VardaSpace",
+    "https://x.com/TimothyDuignan",
+    "https://x.com/anduriltech/status/2088040287793016995",
+    "https://x.com/VardaSpace/status/2112517261919694998",
+    "https://x.com/VardaSpace/status/2112656407803887977",
+    "https://x.com/VardaSpace/status/2054533846285099435",
+    "https://x.com/OrbitalIndustr1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Orbital Industries",
+   "results": [
+    "https://www.linkedin.com/company/orbitalindustries",
+    "https://www.linkedin.com/company/orbitalindustries/jobs",
+    "https://www.linkedin.com/showcase/orbital-it/",
+    "https://uk.linkedin.com/in/jonathan-godwin-12907638",
+    "https://www.linkedin.com/posts/jeremy-kahn-01100462_exclusive-orbital-industries-which-uses-activity-7465717354417684482-H3mW",
+    "https://www.linkedin.com/posts/seb-johnson_breaking-uk-ai-startup-orbital-industries-activity-7465680786638163968-LO35",
+    "https://uk.linkedin.com/in/jamesgin",
+    "https://www.linkedin.com/posts/orbitalindustries_weve-opened-a-new-facility-in-san-francisco-activity-7361063943341051904-K8VR",
+    "https://uk.linkedin.com/in/isabellaeckert",
+    "https://uk.linkedin.com/company/orbitalindustries"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Orbital Industries",
+   "results": [
+    "https://www.facebook.com/CleanHubCleaningandRestorationSupply/videos/meet-the-versatool-cordless-orbital-scrubber-by-rugged-industries-in-this-unboxi/1049136427895051/",
+    "https://www.facebook.com/ISSNATIONALLAB/posts/-breaking-barriers-in-space-manufacturingunited-semiconductors-and-varda-space-i/1236992605237261/",
+    "https://www.facebook.com/p/Orbital-Fabrications-100078736253878/",
+    "https://www.facebook.com/groups/586218710657437/",
+    "https://www.facebook.com/LongBeachMayor/posts/welcome-to-space-beach-maglut-heavy-industries-today-we-joined-maglut-heavy-indu/1413922203940534/",
+    "https://www.facebook.com/CityofMorristown/posts/industrial-appreciation-orbit-industries-inc-since-last-year-orbit-industries-ha/10155907538621617/",
+    "https://www.facebook.com/RocketLabCorp/videos/during-varda-space-industries-orbital-processing-phase-our-pioneer-spacecraft-de/1143249827063151/",
+    "https://www.facebook.com/CleanHubCleaningandRestorationSupply/posts/meet-the-versatool-cordless-orbital-scrubber-by-rugged-industries-in-this-unboxi/1620908589949739/",
+    "https://www.facebook.com/NVIDIA/posts/retail-ai-spans-the-shopping-journey-from-finding-the-right-product-to-keeping-s/1597732399060179/",
+    "https://www.facebook.com/Orbital-Industries-102855662707418/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Orbital Industries note 社長",
+   "results": [
+    "https://www.orbitalindustries.com/news",
+    "https://finance.yahoo.com/sectors/technology/articles/exclusive-orbital-industries-startup-using-070000583.html",
+    "https://x.com/Orbital_Ind",
+    "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "https://datacentremagazine.com/news/orbital-industries-taking-ai-beyond-data-centres",
+    "https://www.pluralplatform.com/features/why-we-invested-in-orbital-industries",
+    "https://radical.vc/portfolio/orbital-materials/",
+    "https://pitchbook.com/profiles/company/515858-59",
+    "https://thenextweb.com/news/orbital-industries-50m-series-b-data-center-cooling",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Orbital Industries X 投稿",
+   "results": [
+    "https://x.com/Orbital_Ind",
+    "https://www.orbitalindustries.com/news",
+    "https://finance.yahoo.com/sectors/technology/articles/exclusive-orbital-industries-startup-using-070000583.html",
+    "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+    "https://radical.vc/portfolio/orbital-materials/",
+    "https://www.pluralplatform.com/features/why-we-invested-in-orbital-industries",
+    "https://equityzen.com/company/orbitalmaterials/",
+    "https://thenextweb.com/news/orbital-industries-50m-series-b-data-center-cooling",
+    "https://x.com/Orb_Industries",
+    "https://www.orbitalindustries.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部29頁・検索13回）"
+ }
+}

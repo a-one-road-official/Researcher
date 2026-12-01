@@ -1,0 +1,365 @@
+{
+ "name": "関東通測機器株式会社 吉見工場",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T08:44:03.910136+00:00",
+ "official_url": "http://kanto-tsusoku.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本　社】 〒202-0022　東京都西東京市柳沢6-1-2　宮澤ビル2階 TEL 042-452-3638（代表）/ FAX 042-452-3639 【吉見工場】 〒355-0167　埼玉県比企郡吉見町田甲28-4 TEL 0493-53-1171（代表）/ FAX 0493-53-1155",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "label": "【本　社】",
+    "value": "〒202-0022　東京都西東京市柳沢6-1-2　宮澤ビル2階 TEL 042-452-3638（代表）/ FAX 042-452-3639",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "58名",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "・ 大成無線株式会社 ・大成無線香港有限公司 ・大成無線（深圳）貿易有限公司 ・TAISEIMUSEN（MALAYSIA）SDN BHD. ・SIAM KYOWA TRADING CO.,LTD. （Taisei musen representative office）",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "label": "【吉見工場】",
+    "value": "〒355-0167　埼玉県比企郡吉見町田甲28-4 TEL 0493-53-1171（代表）/ FAX 0493-53-1155",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要販売先",
+    "value": "株式会社アドバンテスト 株式会社エー・アンド・デイ 株式会社エーディーシー 株式会社小野測器 株式会社SCREENホールディングス タイコエレクトロニクスジャパン合同会社 電気興業株式会社 株式会社東陽テクニカ 日置電機株式会社 ファナック株式会社 富士フィルムテクノプロダクツ株式会社 株式会社安川電機",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "label": "主要仕入先",
+    "value": "岩崎通信機株式会社 沖電線株式会社 鐘通株式会社 株式会社キーエンス スズデン株式会社 制御機器株式会社 泉州電業株式会社 大成無線株式会社 株式会社高木商会 都築電気株式会社 東亜電気工業株式会社 利根電資株式会社 中央電材株式会社 日本電計株式会社 伯東株式会社 平河ヒューテック株式会社 ヒロセ電機株式会社 富士通エレクトロニクス株式会社 古河産業株式会社 誠通商株式会社 三国商事株式会社 緑屋テクノ株式会社",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "電子機器製品は小型化、高密度化、高性能化、軽量化が求められ、その要求に応えるケーブルになります",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ケーブルマルチテスターMTP-1000Wは、パソコンで作成した検査用データに従い、ハーネス製品等の導通検査・瞬断検査・耐圧検査・絶縁検査・低抵抗検査・片端検査などを自動的に検査することが出来ます",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "顧高品質な製品を提供し、顧客満足の向上を図ります",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "法規制を遵守し、顧客ニーズに応えた製品を提供します",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "単線から多芯や同軸との複合化など多機能での依頼、また現在では高圧・高温対応など多岐に渡るハーネス加工の依頼があり、弊社としても今後、更に産業界に貢献出来る対応として、少量多品種で高い品質を維持し、ハーネスのスペシャリストとして、日々技術革新が行われる中、計測分野・半導体分野・通信分野・医療分野・ロボット分野等のお客様に幅広く貢献していきます",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は特に少量多品種生産の傾向が強い半導体業界との長きにわたる取引実績から蓄えたノウハウが威力を発揮します",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "各種計量測定機器に関わる少量生産から量産に対応可能",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "単線から多芯や同軸との複合化など多機能での依頼、また現在では高圧・高温対応など多岐に渡るハーネス加工の依頼があり、弊社としても今後、更に産業界に貢献出来る対応として、少量多品種で高い品質を維持し、ハーネスのスペシャリストとして、日々技術革新が行われる中、計測分野・半導体分野・通信分野・医療分野・ロボット分野等のお客様に幅広く貢献していきます",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "部材や治具、アプリケータの効率的な管理と段取り替え時間の短縮、そして柔軟な発想力で対応することができます",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は特に少量多品種生産の傾向が強い半導体業界との長きにわたる取引実績から蓄えたノウハウが威力を発揮します",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "用途は幅広くFA機器、産業用ロボット、工作機械、計測機器、鉄道車両、医療機器など様々な分野を支えています",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "計測機器、医療機器等の各種設備間の信号伝送に使われます",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットや工作機械などの内部配線に使用されます",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "圧接治具、整線治具",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体製造試験装置、医療機器、通信機器、通信衛星、",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMP、HRS、JAE、JST、MOLEX他",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AMP、HRS、JAE、JST、MOLEX、DDK他",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "・SIAM KYOWA TRADING CO.,LTD.",
+    "url": "http://kanto-tsusoku.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kanto-tsusoku.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2066133/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8720/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/8720/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/b54cf11f-10cf-470f-90e5-5f06e8136cdb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/18eaef59-4854-4742-856a-5941903c7927",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/b54cf11f-10cf-470f-90e5-5f06e8136cdb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066133/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "関東通測機器 吉見工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2066133/category/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://metoree.com/companies/8720/",
+    "https://baseconnect.in/branch_offices/18eaef59-4854-4742-856a-5941903c7927",
+    "https://baseconnect.in/branch_offices/b54cf11f-10cf-470f-90e5-5f06e8136cdb",
+    "https://kanto-tsusoku.com/",
+    "https://mono.ipros.com/company/detail/2066133/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東通測機器 吉見工場 会社概要 事業内容",
+   "results": [
+    "http://kanto-tsusoku.com/",
+    "https://metoree.com/companies/8720/",
+    "https://baseconnect.in/branch_offices/b54cf11f-10cf-470f-90e5-5f06e8136cdb",
+    "https://www.mapion.co.jp/phonebook/M26040/11347/21130900105/",
+    "https://baseconnect.in/branch_offices/18eaef59-4854-4742-856a-5941903c7927",
+    "https://mono.ipros.com/company/detail/2066133/",
+    "https://jsite.mhlw.go.jp/saitama-hellowork/content/contents/002360550.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東通測機器 吉見工場 お問い合わせ メール",
+   "results": [
+    "https://baseconnect.in/branch_offices/18eaef59-4854-4742-856a-5941903c7927",
+    "https://baseconnect.in/branch_offices/b54cf11f-10cf-470f-90e5-5f06e8136cdb",
+    "https://mono.ipros.com/company/detail/2066133/",
+    "https://www.mapion.co.jp/phonebook/M26040/11347/21130900105/",
+    "https://map.yahoo.co.jp/v3/place/EeAeLi6080g",
+    "https://www.mapion.co.jp/phonebook/M51008/11347/95225905_ipcbl/",
+    "https://kanto-tsusoku.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 関東通測機器 吉見工場",
+   "results": [
+    "https://note.com/24mtokyo/n/nae2e0012f357",
+    "https://note.com/clipcorporation/n/n375b6ab05403",
+    "https://note.com/showaoccult/n/n8140d41e6466",
+    "https://note.com/apt_rat4773/n/ncb45362d70e5",
+    "https://note.com/aloe_e_ole/n/n1ea773c2990d",
+    "https://note.com/ch1cala/n/nddd6c0e155cb",
+    "https://note.com/clipcorporation/n/n720d48de60e5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 関東通測機器 吉見工場",
+   "results": [
+    "https://x.com/HIKI_FD/status/1800070839553192171",
+    "https://x.com/poyo_sekai/status/2121440483012685982",
+    "https://x.com/mlit_kangi",
+    "https://x.com/oonomotohiro/status/2093338508383621424",
+    "https://x.com/straightpress/status/2046865841623585015",
+    "https://x.com/yoshimin0903",
+    "https://x.com/yoshimunc/status/2115617249432400023"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 関東通測機器 吉見工場",
+   "results": [
+    "https://jp.linkedin.com/in/猛-吉見-61a431123",
+    "https://jp.linkedin.com/in/byung-wook-kim-072522117/ja",
+    "https://www.linkedin.com/in/disgruntled",
+    "https://www.linkedin.com/in/tim-g-berny-cpa-mba-8594b7277",
+    "https://tw.linkedin.com/in/liao-may-a66431143",
+    "https://ie.linkedin.com/company/linkedin",
+    "https://ca.linkedin.com/in/jason-fitzsimmons-14754540"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 関東通測機器 吉見工場",
+   "results": [
+    "https://www.facebook.com/pages/カルソニックカンセイ吉見工場/131580373654269/",
+    "https://www.facebook.com/public/吉見-板金-製作所-東御-工場/",
+    "https://www.facebook.com/YoshimiSheetmetal/",
+    "https://www.facebook.com/STEELTECH.Promo/posts/1031260971499538/",
+    "https://www.facebook.com/mzkn1979/posts/吉見鈑金さんの工場見学イベントに初潜入スマホスタンドを作る工場体験や子供向けワークショップなど日置電機さんの隣です/27354609357480045/",
+    "https://www.facebook.com/taiyoukoua/posts/関東にて建設中の太陽光発電所495kw/1436715359928722/",
+    "https://www.facebook.com/oonomotohiro/posts/ふれあい訪問で吉見町東秩父村小川町嵐山町東松山市を訪問しましたシチズン時計マニュファクチャリング株式会社-吉見工場吉見町同社は卓越した職人技と独自に開発した加工/1468696158401736/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東通測機器 吉見工場 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/7011201007058",
+    "https://www.atengineer.com/pr/kanto-tsusoku/company",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://mono.ipros.com/product/detail/2000355803/",
+    "https://kanto-tsusoku.com/",
+    "https://mono.ipros.com/company/detail/2066133/",
+    "https://taisei-musen.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東通測機器 吉見工場 X 投稿",
+   "results": [
+    "https://map.yahoo.co.jp/v3/place/EeAeLi6080g",
+    "https://baseconnect.in/branch_offices/b54cf11f-10cf-470f-90e5-5f06e8136cdb",
+    "https://helloworkplus.com/job/11041-03604561/",
+    "https://map.yahoo.co.jp/v3/place/LeU1re2DlO-",
+    "https://kanto-tsusoku.com/",
+    "https://mono.ipros.com/company/detail/2066133/",
+    "https://works.aqsh.co.jp/jobs/midcareer/11041-03604561"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

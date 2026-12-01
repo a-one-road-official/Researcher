@@ -1,0 +1,1338 @@
+{
+ "name": "株式会社石原産業",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T08:35:59.766442+00:00",
+ "official_url": "http://www.ishi-hara.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社丸子工場】 〒386-0407 長野県上田市長瀬1053-7 TEL：0268-42-5011　FAX：0268-42-5079 【白樺工場】 〒389-0406 長野県東御市八重原3533-154 TEL：0268-61-6300　FAX：0268-61-6301",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "80名",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密部品加工、金型設計製作、Lumiloy®関連製品、光関連製品、研究",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "自社オリジナルの研究開発や、お客様が開発中の試作品製作、実験データの取得作業を行っています",
+    "url": "https://www.ishi-hara.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "単品・小ロット部品加工向け生産管理ソフト「やりくり名人」発売",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工分野で、ものづくり中小企業・小規模事業者試作開発等支援事業補助金に採択",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "取引社数は500社を超え、開発、設計、試作、量産、資材などお客様のニーズに合わせて最良のQCDをご提案致します",
+    "url": "https://www.ishi-hara.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作品から数百個単位の量産品に対応",
+    "url": "https://www.ishi-hara.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/processing/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "高速かつ高精度な割り出しを実現し、主軸の熱変位補正で、試作はもちろん量産時の安定的な品質保証が可能です",
+    "url": "https://www.ishi-hara.co.jp/processing/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/processing/edm.html",
+    "pass": 1
+   },
+   {
+    "quote": "1本からの試作～小ロット、量産品まで対応できます",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "製版不要ですので、開発試作や展示サンプル等に適しています",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "1枚の試作～量産までご相談に応じます",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "量産型・試作など対応の簡易型・少数に対応するゴム型など様々な対応が可能です",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "より製品に近い状態での試作評価が可能になります",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動機や金型に使われる精密部品の他、自動車や医療分野等の１個〜数百個程度の少ロット品を得意としています",
+    "url": "https://www.ishi-hara.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長野県で精密加工、金型製作、精密部品加工をしています",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型設計製作、Lumiloy®関連製品、光関連製品、研究",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道 小諸I.C.から 約25分",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道 小諸I.C.から 約33分",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動プログラミング装置付ワイヤーカット放電加工機を設備し、金型加工部を新設",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "有機半導体センサーに関する特許4件取得",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・光ファイバ関連製品等の加工装置、金型の設計・開発及び製造",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "関東経済産業局より、金型分野の特定研究開発等計画の認定を受ける",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業許可 許可番号20BZ200036",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "長野県で精密加工、金型製作、精密部品加工をしています",
+    "url": "https://www.ishi-hara.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、半導体、通信、医療など、様々な分野のお客様に石原産業の技術を提供しています",
+    "url": "https://www.ishi-hara.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "長野県で精密加工、金型製作、精密部品加工をしています",
+    "url": "https://www.ishi-hara.co.jp/processing/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/processing/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "高速回転（40000回転）で、樹脂金型部品の鏡面切削や超硬合金への直彫加工にも対応可能です",
+    "url": "https://www.ishi-hara.co.jp/processing/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "X軸の最大は600mmで、金型のプレート仕上げから精密部品まで幅広く対応が可能です",
+    "url": "https://www.ishi-hara.co.jp/processing/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "長野県で精密加工、金型製作、精密部品加工をしています",
+    "url": "https://www.ishi-hara.co.jp/processing/edm.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型部品、精密電解加工、精密加工は試作から量産まで承ります",
+    "url": "https://www.ishi-hara.co.jp/processing/edm.html",
+    "pass": 1
+   },
+   {
+    "quote": "機構設計/板金設計、切断、曲げ、穴あけ、溶接などの一般的な板金加工やレーザーを用いた微細加工、金型を用いたプレス加工まで可能です",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "あなたが毎日どこかで見たり乗ったりしている自動車や飛行機、普段の生活に欠かせない洗濯機やエアコン、そして家の外壁や壁紙など、日々の生活を彩る白色の多くは、石原産業の酸化チタンから生まれています",
+    "url": "https://www.iskweb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "あらゆる食材を安全かつ安定供給させる私たちの農薬が、そして医療の進化を加速させる私たちの医薬品が、食と健康に深く関わっています",
+    "url": "https://www.iskweb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "農薬以外の医療・ヘルスケア関連も前年比過去最高を更新",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "電子・先端プロダクツでは、AI半導体向けの球状シリカ・球状アルミナや電力インフラ向け製品が伸長しました",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "重点施策は、AI半導体・電力インフラ向け電子材料、診断薬を中心とするHealthcare、タイのアセチレンブラック新工場、DPEの早期解決、汎用事業の選別です",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・AI銘柄2社比較記事【有料記事まとめ】",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "壁に塗る白いペンキ、日焼け止め化粧品、プラスチック製品、そして最新のスマートフォンやEV（電気自動車）に欠かせない積層セラミックコンデンサ（MLCC）などの電子部品まで",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "精密部品加工、金型設計製作、Lumiloy®関連製品、光関連製品、研究",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・光ファイバ関連製品等の加工装置、金型の設計・開発及び製造",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・精密加工部品、 光ファイバ関連製品の製造",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工分野で、ものづくり中小企業製品開発等支援補助金に採択される",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設立（光ファイバ関連製品の研究開発および製造販売）",
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕上げはもちろん、社内の治工具製作にも活躍しています",
+    "url": "https://www.ishi-hara.co.jp/processing/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "インクジェット印刷とはＰＣ内の画像ファイルをインクジェットプリンターでインクを微適化し、直接製品に印刷する方法です",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "様々な製品に使用されており、数量に合わせて、弊社では国内生産又は海外生産も可能となっております",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "その他シリコンゴムなどのゴム製品なども対応いたします",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "より製品に近い状態での試作評価が可能になります",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の強みである独自の技術開発力で幅広く事業を展開し、お客様のニーズに応える製品を提供しています",
+    "url": "https://www.iskweb.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "酸化チタンは、塗料、プラスチック、インキ、化粧品などに使われる白色顔料で、長く同社の代表的な製品でした",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "同社自身も、農薬の製品化には安全性や環境影響などの検証を含め、10年以上の歳月が必要と説明しています",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "欧米では殺虫剤「フロニカミド」や除草剤「トルピラレート」などが主要製品です",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "JCRは、石原産業が硫酸法から「付加価値の高い塩素法製品」へのシフトを進めていると評価しています",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "JCRは多様な製品群とグローバルな販売網を強みと評価",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "ファインケミカルでは汎用品の販売は低調が続いたものの、高付加製品の改善により補完されました",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "電子・先端プロダクツでは、AI半導体向けの球状シリカ・球状アルミナや電力インフラ向け製品が伸長しました",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "壁に塗る白いペンキ、日焼け止め化粧品、プラスチック製品、そして最新のスマートフォンやEV（電気自動車）に欠かせない積層セラミックコンデンサ（MLCC）などの電子部品まで",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "高速回転（40000回転）で、樹脂金型部品の鏡面切削や超硬合金への直彫加工にも対応可能です",
+    "url": "https://www.ishi-hara.co.jp/processing/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "巻線抵抗または金属皮膜抵抗などをセラミックケースに入れて、セメントで封止することで、耐熱性、耐圧性を向上させた抵抗器",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂、金属を問わずに一般切削加工が可能です",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂はおよそ15種類以上、金属はSUS、ALなどに対応",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "あなたが毎日どこかで見たり乗ったりしている自動車や飛行機、普段の生活に欠かせない洗濯機やエアコン、そして家の外壁や壁紙など、日々の生活を彩る白色の多くは、石原産業の酸化チタンから生まれています",
+    "url": "https://www.iskweb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、電子機器部品や有機汚染物質の分解、汚染土壌の浄化といったところにまで、酸化チタンに関わる革新的技術を活用しています",
+    "url": "https://www.iskweb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "酸化チタン、電子材料等の製造及び販売など",
+    "url": "https://www.iskweb.co.jp/saiyo/group/",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業は「酸化チタンの会社」と見られがちですが、企業価値を考えるうえでの主役は、むしろ",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業公式サイト「無機化学事業：酸化チタン・機能性材料他」",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "塩素法酸化チタンを起点とする高純度・機能性材料",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "同社は一般的には酸化チタンの印象が強い会社です",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "酸化チタンは、塗料、プラスチック、インキ、化粧品などに使われる白色顔料で、長く同社の代表的な製品でした",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、企業価値を見るうえでは、酸化チタンだけの会社と捉えると見誤ります",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業の価値の核心は、汎用酸化チタンに依存する会社から、登録型農薬と認定型電子材料を中心とする会社へ、どこまで収益源を移せるかにあります",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "一方、無機化学では、汎用酸化チタンの価格競争から、高純度酸化チタン、電子材料、導電性材料、機能性色材へ、どこまでミックスを改善できるかが焦点です",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "MLCC、つまり積層セラミックコンデンサ向け高純度酸化チタン",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "前期の電子材料の営業利益は16億円と現時点の規模は農薬より小さいものの、AIサーバー向けの積層セラミックコンデンサー（MLCC）用材料が好調で、会社は今期21億円への増益を見込んでいます（会社予想ベース）",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "2026年8月7日に、①子会社・富士チタン工業の酸化チタン事業（硫酸法）からの撤退と、②石原産業本体での早期退職優遇制度の実施、という2つの施策を発表",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "MLCC向けの高純度四塩化チタンなどの電子材料、導電材や化粧品向けの機能性色材を展開",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "用語：MLCC（積層セラミックコンデンサー）",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社・富士チタン工業の神戸工場（兵庫県神戸市）の固定資産について、減損損失25億円を",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "農薬が中心の会社とも、酸化チタンが中心の会社とも違い、",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "上期の純利益7億円は、富士チタン工業の減損損失25億円を織り込んだ上期予想で、通期の純利益は早期退職などの特別損失が未確定のため「未定」です",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "※子会社・富士チタン工業の酸化チタン事業撤退とは別の施策です",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "富士チタン工業 神戸工場の操業停止（見込み、従業員約160名）",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "四日市工場の硫酸法酸化チタンプラント停止（予定）",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "塩素法酸化チタンを国内で製造する数少ない企業のひとつ",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業は、世界で農薬を売る「食糧の会社」であり、酸化チタンや電子材料をつくる「素材の会社」でもあります",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "稼ぎ頭の農薬と、酸化チタン・成長期待の電子材料を持つ老舗化学メーカー",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業（4028）｜配当利回り4.89%・酸化チタン大手の化学メーカー——2026年の過去最高益後の減益予想を検証",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "配当利回り4.89%・PBR0.81倍——石原産業（証券コード：4028）は、酸化チタン（白色顔料）と農薬を主力とする大阪の化学メーカーです",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "酸化チタン・農薬・MLCC向け材料を製造・販売する化学メーカー",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "事業は有機化学（農薬）と無機化学（酸化チタン等）の2本柱で構成されています",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "はスマートフォン・EV・IoT機器に不可欠な電子部品で、その原料向け高純度チタン化合物の需要が拡大しています",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "無機化学セグメント（酸化チタン・電子材料）が大幅回復",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "電子材料（MLCC向け高純度チタン化合物等）は高付加価値品を中心に積極展開し、機能材料でも中間重化学素材の需要が前年から比較では改善",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "チタン工業・炭酸チタン工業の「構造改善費用」（特別損失）計上",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "無機化学部門傘下のチタン工業・炭酸チタン工業の生産体制見直し（構造改革計画）に伴い、設備廃棄損等の追加費用を特別損失として計上します",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "ただし減益の主因はチタン工業等の構造改善費用（特別損失）と繰延税金資産の取り崩しという一時的・非キャッシュ要因であり、同社は「本業の稼ぐ力は維持」と判断した上で増配を決定していると読み取れます",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "：公表IR（2026年11月6日）によると①チタン工業・炭酸チタン工業の構造改善費用（特別損失）②繰延税金資産の取り崩し（非キャッシュ）③農薬部門の苦戦の3点が主因",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "化学品市況の変動リスクや酸化チタン需要サイクルへの依存が低評価の背景",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "デンカは、電子材料、診断薬・ワクチン、クロロプレンゴム・インフラ、樹脂・食品包装材料を持つ総合化学メーカーです",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "電子・先端プロダクツ：球状シリカ、球状アルミナ、アセチレンブラック、放熱プレート「アルシンク」、低誘電樹脂「スネクトン」",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "ポリマーソリューション：スチレン系樹脂、機能樹脂、食品包装材料",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "専門用語で酸化チタンと呼ばれるこの物質は、私たちの生活のありとあらゆる場所に使われています",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "壁に塗る白いペンキ、日焼け止め化粧品、プラスチック製品、そして最新のスマートフォンやEV（電気自動車）に欠かせない積層セラミックコンデンサ（MLCC）などの電子部品まで",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "​純利益が大きく落ち込んだ最大の理由は、連結子会社である富士チタン工業において約25億円の減損損失（特別損失）を計上したためです",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "また、無機化学事業（酸化チタンなど）の構造改革に関わる追加施策の費用見積もりが現時点では難しいため、今年度（2027年3月期）通期の純利益予想をあえて非公表にするという異例の措置もとられました",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "​石原産業の顔が酸化チタンだとすれば、胃袋を満たしているのは「農薬（バイオサイエンス事業）」です",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "実は、酸化チタン事業が苦戦している間も、同社の利益の屋台骨をしっかりと支えているのはこの農薬部門です",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご相談はお問い合わせフォーム、",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "取り扱い商品 ・加工一覧 - 株式会社石原産業 — 取り扱い商品 ・加工一覧 - 株式会社石原産業 ishihara-ind.co.jp https://www.ishihara-ind.co.jp > service",
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業 株式会社 — 石原産業 株式会社 石原産業株式会社 https://www.iskweb.co.jp",
+    "url": "https://www.iskweb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品 情報 | 石原産業 株式会社 — 製品 情報 | 石原産業 株式会社 石原産業株式会社 https://www.iskweb.co.jp > products",
+    "url": "https://www.iskweb.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "研究開発 | 石原産業 株式会社 — 研究開発 | 石原産業 株式会社 石原産業株式会社 https://www.iskweb.co.jp > research",
+    "url": "https://www.iskweb.co.jp/research/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | 石原産業 株式会社 — 会社概要 | 企業情報 | 石原産業 株式会社 石原産業株式会社 https://www.iskweb.co.jp > company > profile",
+    "url": "https://www.iskweb.co.jp/company/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 | 石原産業 株式 会社 — 企業 情報 | 石原産業 株式 会社 石原産業株式会社 https://www.iskweb.co.jp > company",
+    "url": "https://www.iskweb.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業 株式 会社 — 石原産業 株式 会社 石原産業株式会社 https://www.iskweb.co.jp",
+    "url": "https://www.iskweb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業 (株)【東証プライム市場上場】の 会社概要 - マイナビ — 石原産業 (株)【東証プライム市場上場】の 会社概要 - マイナビ マイナビ https://job.mynavi.jp > search > corp1115 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp1115/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業 - Wikipedia — 石原産業 - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > 石原産業",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 石原産業 株式会社 — お問い合わせ | 石原産業 株式会社 石原産業株式会社 https://www.iskweb.co.jp > contact",
+    "url": "https://www.iskweb.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ISKグループ会社 石原産業 株式会社 RECRUITING site — ISKグループ会社 石原産業 株式会社 RECRUITING site 石原産業株式会社 https://www.iskweb.co.jp > saiyo > group",
+    "url": "https://www.iskweb.co.jp/saiyo/group/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 石原産業 — お問い合わせ | 株式会社 石原産業 ishi-hara.co.jp https://www.ishi-hara.co.jp > contact",
+    "url": "https://www.ishi-hara.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ （完了） - 石原産業 株式会社 — お問い合わせ （完了） - 石原産業 株式会社 1ban-grp.com https://1ban-grp.com > 非公開: お問い合わせ",
+    "url": "https://1ban-grp.com/contact/thanks",
+    "pass": 3
+   },
+   {
+    "quote": "IR情報 | 石原産業 株式会社 — IR情報 | 石原産業 株式会社 石原産業株式会社 https://www.iskweb.co.jp > ...",
+    "url": "https://www.iskweb.co.jp/ir/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "石原産業 をどう見るか：農薬特需後の利益率と無機化学改革が ... 石原産業 をどう見るか：農薬特需後の利益率と無機化学改革が ... note https://note.com > 政治・経済 > ビジネス・経済",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "【株初心者向け】 石原産業 とは？農薬を稼ぎ頭に電子材料で ... 【株初心者向け】 石原産業 とは？農薬を稼ぎ頭に電子材料で ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月高配当日本株投資検討④ 石原産業 （4028） - note 2026年11月高配当日本株投資検討④ 石原産業 （4028） - note note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "デンカ（4061）vs 石原産業 （4028）— 事業成長力を徹底比較 ... デンカ（4061）vs 石原産業 （4028）— 事業成長力を徹底比較 ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "【白い粉の逆襲】減益でも増配はやめない。 石原産業 （4028 ... 【白い粉の逆襲】減益でも増配はやめない。 石原産業 （4028 ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "石原産業をどう見るか：農薬特需後の利益率と無機化学改革が分ける評価｜Kiki",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業をどう見るか：農薬特需後の利益率と無機化学改革が分ける評価",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業は「酸化チタンの会社」と見られがちですが、企業価値を考えるうえでの主役は、むしろ",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期は営業利益が大きく伸びました。ただし、その中には欧州の天候要因や為替の追い風も含まれます。したがって、評価が割れるポイントは、今回の増益を一過性と見るか、それとも",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "登録型農薬と認定型電子材料へ収益源が移る過程",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、石原産業を単なる複合化学メーカーとしてではなく、農薬の登録、動物用医薬品の承認、高純度材料の顧客認定という「時間のかかる参入障壁」を収益化できる会社として整理します。株価推移、年次業績推移、四半期業績推移、FCF、理論株価の前提を確認しながら、どの前提が変わると見方が変わるのかを見ていきます。",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業公式サイト「無機化学事業：酸化チタン・機能性材料他」",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "塩素法酸化チタンを起点とする高純度・機能性材料",
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "pass": 3
+   },
+   {
+    "quote": "【株初心者向け】石原産業とは？農薬を稼ぎ頭に電子材料で成長する老舗化学株を1から解説｜ひらしか｜日本株分析",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "【株初心者向け】石原産業とは？農薬を稼ぎ頭に電子材料で成長する老舗化学株を1から解説",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "。前期の農薬（バイオサイエンス）事業の営業利益は169億円で、全社営業利益190億円の大部分を占めました（実績ベース・決算説明資料の事業別数値）。",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "。前期の電子材料の営業利益は16億円と現時点の規模は農薬より小さいものの、AIサーバー向けの積層セラミックコンデンサー（MLCC）用材料が好調で、会社は今期21億円への増益を見込んでいます（会社予想ベース）。",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "。PBR1倍割れ・高めの配当利回り（会社予想ベース）という指標面の特徴がある一方、特別損失の額が未確定で、純利益の見通しが立っていない点に注意が必要です。",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "出典：会社公式サイト「会社概要」（従業員数・売上高は2026年3月31日現在／2026年3月期の掲載値）、会社IR「よくあるご質問」、2026年3月期決算短信。連結従業員数1,813名は有価証券報告書（第103期）の連結従業員数とも一致しています。有価証券報告書の臨時従業員数は確認できなかったため、本記事では掲載していません。",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "…「単体」は石原産業1社だけ、「連結」は子会社（海外の農薬販売会社など）も含めたグループ全体の数字です。投資判断では通常、連結の数字を見ます。",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期は売上1,548億円・営業利益190億円で、いずれも直近5年（2022〜2026年3月期）で最高（実績ベース）。天候要因で農薬が好調だったことが大きく寄与しました。",
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月高配当日本株投資検討④ 石原産業（4028）｜teppekikabu",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月高配当日本株投資検討④ 石原産業（4028）",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業（4028）｜配当利回り4.89%・酸化チタン大手の化学メーカー——2026年の過去最高益後の減益予想を検証",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "配当利回り4.89%・PBR0.81倍——石原産業（証券コード：4028）は、酸化チタン（白色顔料）と農薬を主力とする大阪の化学メーカーです。2026年3月期は過去最高の純利益166億円を達成し120円配当を実施しましたが、2027年3月期は純利益71億円（-57%）と大幅な減益を予想しながらも、配当は130円（+10円）と過去最高水準を維持する見込みです。なぜ利益が激減するのか、高配当は持続できるのかを財務データで検証します。",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業会社概要（Yahoo!ファイナンス）",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "酸化チタン・農薬・MLCC向け材料を製造・販売する化学メーカー",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "です。事業は有機化学（農薬）と無機化学（酸化チタン等）の2本柱で構成されています。",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "は塗料・プラスチック・紙・化粧品に広く使用される白色顔料で、石原産業は国内大手メーカーです。",
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "pass": 3
+   },
+   {
+    "quote": "デンカ（4061）vs 石原産業（4028）— 事業成長力を徹底比較する｜kabutabi",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "デンカ（4061）vs 石原産業（4028）— 事業成長力を徹底比較する",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "AI素材とヘルスケアへ寄せるデンカか、農薬と無機材料を磨く石原産業か",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "株価は2026年7月24日の東証終値を使用",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "両社とも東証プライム上場、3月期決算、日本基準",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "両社に直近の株式分割は確認されず、現在の1株指標をそのまま比較",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "デンカは2026年にカイノスをTOBで子会社化したが、上場廃止となるのは対象会社のカイノス。デンカ自身は上場を継続",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "注目度：デンカ ★★★☆☆ / 石原産業 ★★★★☆（5段階）",
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "pass": 3
+   },
+   {
+    "quote": "【白い粉の逆襲】減益でも増配はやめない。石原産業（4028）の決算に見る「したたかな二刀流」の真実｜とよ富の秀吉 | 投資戦略室",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "【白い粉の逆襲】減益でも増配はやめない。石原産業（4028）の決算に見る「したたかな二刀流」の真実",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "序章：あなたの身の回りにも、必ずこの会社の「白い粉」がある",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "​化学メーカーの株というのは、一般の消費者からすると何を作っているのか分かりにくく、地味な印象を持たれがちです。",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、石原産業（証券コード：4028）は違います。",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "​彼らが作っている主力の白い粉。専門用語で酸化チタンと呼ばれるこの物質は、私たちの生活のありとあらゆる場所に使われています。",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "壁に塗る白いペンキ、日焼け止め化粧品、プラスチック製品、そして最新のスマートフォンやEV（電気自動車）に欠かせない積層セラミックコンデンサ（MLCC）などの電子部品まで。",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   },
+   {
+    "quote": "世の中の白いモノには、だいたい石原産業の技術が使われていると言っても過言ではないほど、圧倒的な国内シェアを誇っています。",
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "PR TIMESビジネス on X: \" 石原産業 、12月1日に東京で開催 ... PR TIMESビジネス on X: \" 石原産業 、12月1日に東京で開催 ... X https://x.com > @PRTIMES_BIZ",
+    "url": "https://x.com/PRTIMES_BIZ/status/2123631704430837789",
+    "pass": 3
+   },
+   {
+    "quote": "はた。 в X: „11/6発表｜ 石原産業 (4028)が今期経常利益予想を ... はた。 в X: „11/6発表｜ 石原産業 (4028)が今期経常利益予想を ... X https://x.com > @hatamaru8",
+    "url": "https://x.com/hatamaru8/status/2119559864653685111?lang=bg",
+    "pass": 3
+   },
+   {
+    "quote": "化学工業日報社 on X : \" 石原産業 は、塩素法酸化チタンの拡大に ... 化学工業日報社 on X : \" 石原産業 は、塩素法酸化チタンの拡大に ... X https://x.com > @chemicaldailyad",
+    "url": "https://x.com/chemicaldailyad/status/1905401619342377195",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "石原産業 （株） - LinkedIn 石原産業 （株） - LinkedIn LinkedIn https://www.linkedin.com > company > 石原産業（株）",
+    "url": "https://www.linkedin.com/company/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業 （株） - LinkedIn 石原産業 （株） - LinkedIn LinkedIn https://jp.linkedin.com > company > 石原産業（株）",
+    "url": "https://jp.linkedin.com/company/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "Kiyoshi Kobayashi DVM, PhD - 石原産業 （株）顧問 Advisor ... Kiyoshi Kobayashi DVM, PhD - 石原産業 （株）顧問 Advisor ... LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/kiyoshi-kobayashi-dvm-phd-49810b427",
+    "pass": 3
+   },
+   {
+    "quote": "春日部 真人 - 石原産業 （株） - 設備管理部マネージャー 春日部 真人 - 石原産業 （株） - 設備管理部マネージャー LinkedIn https://jp.linkedin.com > 真人-春日部-577b651a9",
+    "url": "https://jp.linkedin.com/in/%E7%9C%9F%E4%BA%BA-%E6%98%A5%E6%97%A5%E9%83%A8-577b651a9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "石原産業 株式会社 - Facebook 石原産業 株式会社 - Facebook Facebook https://www.facebook.com > 石原産業株式会社-1000903...",
+    "url": "https://www.facebook.com/p/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100090362884288/",
+    "pass": 3
+   },
+   {
+    "quote": "〇JUMP11月号Spin-off編 ＜元気企業訪問「 石原産業 株式会社 ... 〇JUMP11月号Spin-off編 ＜元気企業訪問「 石原産業 株式会社 ... Facebook https://www.facebook.com > hyogo.sangyo > posts > 〇ju...",
+    "url": "https://www.facebook.com/hyogo.sangyo/posts/%E3%80%87jump11%E6%9C%88%E5%8F%B7spin-off%E7%B7%A8%E5%85%83%E6%B0%97%E4%BC%81%E6%A5%AD%E8%A8%AA%E5%95%8F%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B2%E3%82%87%E3%81%86%E3%81%94%E5%B0%8F%E9%87%8E%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%B0%8F%E9%87%8E%E5%B8%82-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AF%E7%99%BD%E8%89%B2%E9%A1%94%E6%96%99%E3%81%AE%E5%8E%9F%E6%96%99%E3%81%A8%E3%81%AA%E3%82%8B%E9%85%B8%E5%8C%96%E3%83%81%E3%82%BF%E3%83%B3%E3%81%8B%E3%82%89%E8%BE%B2%E8%96%AC%E5%8B%95%E7%89%A9%E7%94%A8%E5%8C%BB/1770988741702743/",
+    "pass": 3
+   },
+   {
+    "quote": "石原産業 株式会社 ／ 第4回JaVECCS国際シンポジウムにご ... 石原産業 株式会社 ／ 第4回JaVECCS国際シンポジウムにご ... Facebook https://www.facebook.com > posts",
+    "url": "https://www.facebook.com/61563237197065/posts/-%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E7%AC%AC4%E5%9B%9Ejaveccs%E5%9B%BD%E9%9A%9B%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AB%E3%81%94%E5%8D%94%E8%B3%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E3%81%AF%E8%BE%B2%E8%96%AC%E4%BA%8B%E6%A5%AD%E3%81%A7%E5%9F%B9%E3%81%A3/122112418064441239/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ishi-hara.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/processing/machining.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/processing/grinding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/processing/edm.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ishi-hara.co.jp/assets/images/top/top_p01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/assets/images/top/top_p02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/assets/images/top/top_p03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ishi-hara.co.jp/assets/images/top/bnr_box03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ishihara-ind.co.jp/service/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/saiyo/group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/PRTIMES_BIZ/status/2123631704430837789",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hatamaru8/status/2119559864653685111?lang=bg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kiyoshi-kobayashi-dvm-phd-49810b427",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E7%9C%9F%E4%BA%BA-%E6%98%A5%E6%97%A5%E9%83%A8-577b651a9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100090362884288/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hyogo.sangyo/posts/%E3%80%87jump11%E6%9C%88%E5%8F%B7spin-off%E7%B7%A8%E5%85%83%E6%B0%97%E4%BC%81%E6%A5%AD%E8%A8%AA%E5%95%8F%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B2%E3%82%87%E3%81%86%E3%81%94%E5%B0%8F%E9%87%8E%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%B0%8F%E9%87%8E%E5%B8%82-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AF%E7%99%BD%E8%89%B2%E9%A1%94%E6%96%99%E3%81%AE%E5%8E%9F%E6%96%99%E3%81%A8%E3%81%AA%E3%82%8B%E9%85%B8%E5%8C%96%E3%83%81%E3%82%BF%E3%83%B3%E3%81%8B%E3%82%89%E8%BE%B2%E8%96%AC%E5%8B%95%E7%89%A9%E7%94%A8%E5%8C%BB/1770988741702743/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61563237197065/posts/-%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E7%AC%AC4%E5%9B%9Ejaveccs%E5%9B%BD%E9%9A%9B%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AB%E3%81%94%E5%8D%94%E8%B3%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E3%81%AF%E8%BE%B2%E8%96%AC%E4%BA%8B%E6%A5%AD%E3%81%A7%E5%9F%B9%E3%81%A3/122112418064441239/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/chemicaldailyad/status/1905401619342377195",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "石原産業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ishihara-ind.co.jp/service/index.html",
+    "https://www.iskweb.co.jp/",
+    "https://www.iskweb.co.jp/products/",
+    "https://www.iskweb.co.jp/research/",
+    "https://www.amafair.com/storage/booth/1731397469143.pdf",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.iskweb.co.jp/company/location.html",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.sugihara-s.co.jp/archives/1936"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "石原産業 会社概要 事業内容",
+   "results": [
+    "https://www.iskweb.co.jp/company/profile.html",
+    "https://www.iskweb.co.jp/company/",
+    "https://www.iskweb.co.jp/",
+    "https://job.mynavi.jp/27/pc/search/corp1115/outline.html",
+    "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD",
+    "https://www.iskweb.co.jp/company/location.html",
+    "https://metoree.com/companies/16786/",
+    "https://job.mynavi.jp/28/pc/search/corp1115/outline.html",
+    "https://www.iskweb.co.jp/company/message.html",
+    "https://ja.wikipedia.org/wiki/石原産業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "石原産業 お問い合わせ メール",
+   "results": [
+    "https://www.iskweb.co.jp/contact/",
+    "https://www.iskweb.co.jp/saiyo/group/",
+    "https://www.ishi-hara.co.jp/contact/",
+    "https://1ban-grp.com/contact/thanks",
+    "https://www.iskweb.co.jp/ir/",
+    "https://www.iskweb.co.jp/saiyo/new-graduate/voice",
+    "https://career-platform.com/contents_7576.html",
+    "https://www.g-ishihara.co.jp/ask/",
+    "http://www.iskweb.co.jp/itc/inquiry.html",
+    "https://www.iskweb.co.jp/contact/form/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 石原産業",
+   "results": [
+    "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "https://note.com/fine_kudu4048/n/neb463ebd876e",
+    "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "https://note.com/umaki11/n/ne1c711ae2463",
+    "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "https://note.com/value_keizai_lab/n/n19d35dfe96d5",
+    "https://note.com/tag/vm/investment_money/company-4028",
+    "https://note.com/dentaku_growth/n/n3966af1db4ff",
+    "https://note.com/roku_kabu_boki/n/n5d08340a8eb2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 石原産業",
+   "results": [
+    "https://x.com/PRTIMES_BIZ/status/2123631704430837789",
+    "https://x.com/kessan_db/status/2118675932009607192",
+    "https://x.com/quickdisclosure/status/2118554624437408119",
+    "https://x.com/hatamaru8/status/2119559864653685111?lang=bg",
+    "https://x.com/nikkeinagoya/status/2078063188755759553",
+    "https://x.com/shikihojp/status/2028368804687101972",
+    "https://x.com/chemicaldailyad/status/2086602040256704770",
+    "https://x.com/makemmd/status/2050389927813357737",
+    "https://x.com/Hireharea/status/2061297431615344764",
+    "https://x.com/hashtag/石原産業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 石原産業",
+   "results": [
+    "https://www.linkedin.com/company/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/company/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/in/kiyoshi-kobayashi-dvm-phd-49810b427",
+    "https://jp.linkedin.com/in/%E7%9C%9F%E4%BA%BA-%E6%98%A5%E6%97%A5%E9%83%A8-577b651a9",
+    "https://jp.linkedin.com/in/%E6%BD%A4-%E5%90%89%E5%B7%9D-3b588489",
+    "https://jp.linkedin.com/in/taka-isk%E9%AB%98%E6%A9%8B%E8%8B%B1%E9%9B%84%E7%B5%B1%E6%8B%AC%E9%83%A8%E9%95%B7-ba208460",
+    "https://jp.linkedin.com/in/yoshi-akiyama-5215a4a7",
+    "https://jp.linkedin.com/in/hirotoshi-kurisutani-a612b555",
+    "https://jp.linkedin.com/in/naoto-sakiyama-72476a361",
+    "https://www.linkedin.com/company/石原産業（株）/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 石原産業",
+   "results": [
+    "https://www.facebook.com/p/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100090362884288/",
+    "https://www.facebook.com/hyogo.sangyo/posts/%E3%80%87jump11%E6%9C%88%E5%8F%B7spin-off%E7%B7%A8%E5%85%83%E6%B0%97%E4%BC%81%E6%A5%AD%E8%A8%AA%E5%95%8F%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B2%E3%82%87%E3%81%86%E3%81%94%E5%B0%8F%E9%87%8E%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%B0%8F%E9%87%8E%E5%B8%82-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AF%E7%99%BD%E8%89%B2%E9%A1%94%E6%96%99%E3%81%AE%E5%8E%9F%E6%96%99%E3%81%A8%E3%81%AA%E3%82%8B%E9%85%B8%E5%8C%96%E3%83%81%E3%82%BF%E3%83%B3%E3%81%8B%E3%82%89%E8%BE%B2%E8%96%AC%E5%8B%95%E7%89%A9%E7%94%A8%E5%8C%BB/1770988741702743/",
+    "https://www.facebook.com/ungcnj/posts/%E6%96%B0%E8%A6%8F%E5%9B%BD%E9%80%A3%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%B3%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88%E7%BD%B2%E5%90%8Dgcnj%E5%85%A5%E4%BC%9A-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE2024%E5%B9%B46%E6%9C%8818%E6%97%A5-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AF%E8%BE%B2%E8%96%AC%E5%8C%BB%E8%96%AC%E3%82%84%E7%84%A1%E6%A9%9F%E6%9D%90%E6%96%99%E3%81%AA%E3%81%A9%E7%8B%AC%E8%87%AA%E3%81%AE%E5%8C%96%E5%AD%A6%E6%8A%80%E8%A1%93%E3%82%92%E6%B4%BB%E3%81%8B%E3%81%97%E3%81%A6%E5%81%A5%E5%BA%B7%E3%81%A7%E5%BF%83%E8%B1%8A%E3%81%8B/872550068252880/",
+    "https://www.facebook.com/61563237197065/posts/-%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E7%AC%AC4%E5%9B%9Ejaveccs%E5%9B%BD%E9%9A%9B%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AB%E3%81%94%E5%8D%94%E8%B3%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E3%81%AF%E8%BE%B2%E8%96%AC%E4%BA%8B%E6%A5%AD%E3%81%A7%E5%9F%B9%E3%81%A3/122112418064441239/",
+    "https://www.facebook.com/prtimes.business/posts/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD12%E6%9C%881%E6%97%A5%E3%81%AB%E6%9D%B1%E4%BA%AC%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%99%E3%82%8B%E7%AC%AC2%E5%9B%9E%E6%9C%89%E6%A9%9F%E8%96%84%E8%86%9C%E5%A4%AA%E9%99%BD%E9%9B%BB%E6%B1%A0opv%E5%85%B1%E5%89%B5%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AB%E5%8D%94%E8%B3%9B/1795461349254614/",
+    "https://www.facebook.com/ishiharagroup/",
+    "https://www.facebook.com/Hokkaido.univ.taiwa/posts/%E7%A0%94%E7%A9%B6%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA-%E4%BD%8E%E6%B8%A9%E7%84%BC%E7%B5%90%E9%8A%85%E3%83%8A%E3%83%8E%E7%B2%92%E5%AD%90%E3%81%AE%E9%87%8F%E7%94%A3%E5%8C%96%E3%81%AB%E7%9B%AE%E9%80%94-%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%A7%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C%E3%81%A7%E3%81%82%E3%82%8B%E9%8A%85%E3%83%8A%E3%83%8E%E7%B2%92%E5%AD%90%E3%81%AE%E5%AE%9F%E7%94%A8%E5%8C%96%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E5%89%8D%E9%80%B2-%E5%B7%A5%E5%AD%A6%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%99%E6%8E%88-%E7%B1%B3%E6%BE%A4-%E5%BE%B9pdf-%E6%AC%A1%E4%B8%96/1771820743009633/",
+    "https://www.facebook.com/awajibotanicalg/posts/%E9%9D%92%E8%89%B2%E3%82%B3%E3%83%81%E3%83%A7%E3%82%A6%E3%83%A9%E3%83%B3-blue-gene%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%B3-%E3%81%8C%E7%99%BB%E5%A0%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E3%81%A8%E5%8D%83%E8%91%89%E5%A4%A7%E5%AD%A6%E5%A4%A7%E5%AD%A6%E9%99%A2%E3%81%AE15%E5%B9%B4%E4%BB%A5%E4%B8%8A%E3%81%AB%E6%B8%A1%E3%82%8B%E7%A0%94%E7%A9%B6%E3%81%AB%E3%82%88%E3%82%8A%E9%9D%92%E8%89%B2%E9%81%BA%E4%BC%9D%E5%AD%90%E3%82%92%E6%8C%81%E3%81%9F%E3%81%AA%E3%81%84%E3%82%B3%E3%83%81%E3%83%A7%E3%82%A6%E3%83%A9%E3%83%B3%E3%81%AB%E3%83%84%E3%83%A6%E3%82%AF%E3%82%B5%E7%94%B1/1364127849063515/",
+    "https://www.facebook.com/richard.l.kitterman/photos/11212014-ishihara-industries-yokkaichi-chemical-plant-%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B7%A5%E5%A0%B4-ex-imperial/10217140591939448/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "石原産業 note 社長",
+   "results": [
+    "https://note.com/kiki_kabu/n/n2a2b5040226a",
+    "https://note.com/hideyoshi_fund/n/na37b44006a21",
+    "https://www.iskweb.co.jp/company/message.html",
+    "https://www.iskweb.co.jp/",
+    "https://note.com/holy_viper7334/n/n95375b4e7c6a",
+    "https://www.iskweb.co.jp/ir/pdf/2026.pdf",
+    "https://note.com/kabutabi2000/n/nbe73428cae95",
+    "https://www.nikkei.com/article/DGXNMSJA25401_R00C11A7000000/",
+    "https://ja.wikipedia.org/wiki/石原産業",
+    "https://www.iskweb.co.jp/company/officer.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "石原産業 X 投稿",
+   "results": [
+    "https://www.iskweb.co.jp/",
+    "http://www.iskweb.co.jp/products/sales_end.html",
+    "https://x.com/chemicaldailyad/status/1905401619342377195",
+    "https://www.iskweb.co.jp/topics/2025/5413/",
+    "https://www.linkedin.com/company/%E7%9F%B3%E5%8E%9F%E7%94%A3%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://prtimes.jp/main/html/rd/p/000000002.000180632.html",
+    "https://www.iskweb.co.jp/ad-lp/",
+    "https://kabutan.jp/news/marketnews/?b=n202607210474",
+    "https://x.com/hashtag/石原産業",
+    "https://finance.yahoo.co.jp/quote/4028.T/forum"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部24頁・検索9回）"
+ }
+}

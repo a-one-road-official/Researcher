@@ -1,0 +1,632 @@
+{
+ "name": "株式会社アイビーモデル",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T09:02:19.489415+00:00",
+ "official_url": "http://www.ivy-model.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒350-0214 埼玉県坂戸市千代田 5丁目3番17号 TEL：049-284-3457 FAX：049-284-6824 〒350-0214 埼玉県坂戸市千代田 5丁目3番17号 TEL：049-284-3457 FAX：049-284-6824",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒350-0214 埼玉県坂戸市千代田5丁目3番17号",
+    "url": "https://www.atengineer.com/pr/ivy-model/company",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "昆　直樹",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "代表取締役社長　昆　芳雄",
+    "url": "https://www.atengineer.com/pr/ivy-model/company",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチックの精密試作部品製造 自動車部品 医療機器部品 半導体関連部品 オートバイ部品 OA機器部品 エレクトロニクス部品 その他工業試作部品",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "近年ご依頼いただいている製品の分野は多岐におよび、機構部品（ワーキングモデル）はもちろん",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状・用途に関わらず、プラスチックの切削加工において迅速に高品質なサービスをご提供致します",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "よく見てみると、私たち、IVY-MODELの製品が隠れています",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "営業段階で図面及び3Dデータは細部にわたりチェックされ、製品に込められた意図を入念に解釈致します",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "これにより試作品の品質検査は厳重なチェック体制となり、製品の完成度に大きく貢献しています",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "世の中にある、あらゆる工業製品の部品にはプラスチック部品が多用されています",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "一つの製品を生み出すためには、設計図に基づき膨大な試作部品が造られています",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "埼玉県の樹脂切削加工｜株式会社アイビーモデル",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・サイズ・詳細形状などに応じて、細かな加工部位ごとに最適な条件設定を行うことでトータルでの工数削減を目指しています",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器などの部品試作",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年の創業から30年以上に渡りプラスチックの試作品を製作しており、",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【業務内容】",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "業務内容 --プラスチック試作加工の流れ--",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "これにより試作品の品質検査は厳重なチェック体制となり、製品の完成度に大きく貢献しています",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "〜これらの一貫生産により完成したプラスチック試作部品です",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【試作品1】",
+    "url": "http://www.ivy-model.co.jp/product1/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/product1/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品1 --プラスチック試作加工｜自動車部品・オートバイ部品--",
+    "url": "http://www.ivy-model.co.jp/product1/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【試作品2】",
+    "url": "http://www.ivy-model.co.jp/product2/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/product2/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品2 --プラスチック試作加工｜エレクトロニクス・通信機器・OA機器--",
+    "url": "http://www.ivy-model.co.jp/product2/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【会社概要】",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、自動車・エレクトロニクス・通信機器・OA機器などハイテク産業におけるプラスチックの精密試作部品、工業試作部品を制作しています",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "一つの製品を生み出すためには、設計図に基づき膨大な試作部品が造られています",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "早々から導入された3次元CAD/CAMシステム、マシニングセンター等により、さらに高品質・高精度な試作品を制作できるシステムを築きました",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらには耐久性などがあらゆる角度から検討され、ハイクオリティーな試作品を生み出しています",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【設備紹介】",
+    "url": "http://www.ivy-model.co.jp/equip/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/equip/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックの精密試作部品製造・自動車部品・オートバイ部品・OA機器部品・エレクトロニクス部品・その他工業試作部品",
+    "url": "https://www.atengineer.com/pr/ivy-model/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器などの部品試作",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当初から自動車、バイクの部品製作に携わり、難切削材の高精度加工において多くの実績を積み上げてきました",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【業務内容】",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【試作品1】",
+    "url": "http://www.ivy-model.co.jp/product1/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/product1/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品1 --プラスチック試作加工｜自動車部品・オートバイ部品--",
+    "url": "http://www.ivy-model.co.jp/product1/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【試作品2】",
+    "url": "http://www.ivy-model.co.jp/product2/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/product2/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【会社概要】",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、自動車・エレクトロニクス・通信機器・OA機器などハイテク産業におけるプラスチックの精密試作部品、工業試作部品を制作しています",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また研究用のレース用自動車エンジン部品、半導体検査用の切削部品などを加工できる他社にはない独自の技術とノウハウで、お客様に大きく貢献しています",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作【設備紹介】",
+    "url": "http://www.ivy-model.co.jp/equip/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作加工、自動車部品・OA機器の製作",
+    "url": "http://www.ivy-model.co.jp/equip/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックの精密試作部品製造・自動車部品・オートバイ部品・OA機器部品・エレクトロニクス部品・その他工業試作部品",
+    "url": "https://www.atengineer.com/pr/ivy-model/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お電話、メールでのお問い合わせをお待ちしております",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMとマシニングセンター(MC)を使用した加工",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "経験に基づく最適な加工条件はCAM/NCデータに反映され、極めて複雑で精密な設計でも高精密に切削・加工します",
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "早々から導入された3次元CAD/CAMシステム、マシニングセンター等により、さらに高品質・高精度な試作品を制作できるシステムを築きました",
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3DCAD/CAM",
+    "url": "http://www.ivy-model.co.jp/equip/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "NCGCAM Solutions Ltd.",
+    "url": "http://www.ivy-model.co.jp/equip/index.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要・沿革 | 会社情報 | 株式会社エービーモデル株式会社アイビーモデル - 会社概要会社案内 - I.B CO., LTD会社概要|アイビー株式会社 — 会社概要商号株式会社エービーモデル玉川工場所在地〒216-0034神奈川県川崎市宮前区梶ヶ谷1-3TEL: 044-854-4311 / FAX: 044-854-4251設立1968年（昭和43年）2月19日代表者代表取締役 田中 耕資本金4,500万円社員数13名（ABグループ 国内130名、海外400名）事業内容・各種試作 ... 企業プロフィール 企業名 株式会社アイビーモデル 企業名かな あいびーもでる 住所 〒350-0214 埼玉県坂戸市千代田5丁目3番17号 代表者名 代表取締役社長 昆 芳雄 ホームページ 株式会社アイビーモデルのホームページ 商号 株式会社アイビー 設立 平成29年4月11日 本社 東京都中央区",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイビーモデル - 会社概要 — 企業プロフィール 企業名 株式会社アイビーモデル 企業名かな あいびーもでる 住所 〒350-0214 埼玉県坂戸市千代田5丁目3番17号 代表者名 代表取締役社長 昆 芳雄 ホームページ 株式会社アイビーモデルのホームページ",
+    "url": "https://www.atengineer.com/pr/ivy-model/company",
+    "pass": 3
+   },
+   {
+    "quote": "埼玉県の樹脂切削加工｜株式会社アイビーモデル — 近年ご依頼いただいている製品の分野は多岐におよび、機構部品（ワーキングモデル）はもちろん 外観部品（デザインモデル）やレンズなど様々です。 製品形状・用途に関わらず、プラスチックの切削加工において迅速に高品質なサービスをご提供致します。",
+    "url": "http://www.ivy-model.co.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ivy-model.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/business/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product2/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/equip/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.ivy-model.co.jp/common_images/glb_menu/btn06.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/images/pro_ga01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/images/pro_ga02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/images/pro_ga03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/images/pro_ga04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/images/pro_ga05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/images/pro_ga06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product1/images/mail_ga.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product2/images/pro_ga01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product2/images/pro_ga02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product2/images/pro_ga03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ivy-model.co.jp/product2/images/pro_ga04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/346169013/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/346169011/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.i-model.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/info/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/ivy-model/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ibc-jp.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivy.co.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイビーモデル 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/346169013/",
+    "https://mono.ipros.com/product/detail/346169011/",
+    "http://www.i-model.jp/",
+    "https://www.i-model.jp/syourot.html",
+    "http://www.ivy-model.co.jp/business/index.html",
+    "http://www.ivy-model.co.jp/company/index.html",
+    "https://www.ab-model.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイビーモデル 会社概要 事業内容",
+   "results": [
+    "https://www.ab-model.com/business/",
+    "https://www.ab-model.com/info/profile/",
+    "https://www.atengineer.com/pr/ivy-model/company",
+    "http://www.ivy-model.co.jp/company/index.html",
+    "http://www.ivy-model.co.jp/",
+    "https://intelligent-b.co.jp/company/",
+    "https://ib-holdings.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイビーモデル お問い合わせ メール",
+   "results": [
+    "http://www.ivy-model.co.jp/contact/index.html",
+    "http://ibc-jp.net/contact/",
+    "https://www.ivy.co.jp/contact/",
+    "https://ibinet.jp/contacts.html",
+    "https://www.ivycompany.co.jp/contact/",
+    "https://ibcompany.co.jp/ja/お問い合わせ",
+    "https://www.ab-model.com/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイビーモデル",
+   "results": [
+    "https://note.com/helllo_app/n/nde6576506443",
+    "https://note.com/nice_toride752/n/n1ef306f6eb71",
+    "https://note.com/divamsa2022/n/nf9137ba2fdc1",
+    "https://note.com/pierre_jp/n/nf5af38f4b9b9",
+    "https://note.com/yoru_to_kiri/n/n6f9a748684c9",
+    "https://note.com/futureman/n/nc2cf097785e4",
+    "https://note.com/mysyouwasketch/n/ne55362275421"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイビーモデル",
+   "results": [
+    "https://x.com/IVY_Higirl",
+    "https://x.com/Ivymodel",
+    "https://x.com/aibymakeupppp",
+    "https://x.com/ivonnamb",
+    "https://x.com/Ivymodel/reposts",
+    "https://x.com/Ivymodel/with_replies",
+    "https://x.com/IVY_Higirl/status/2104154585422283178"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイビーモデル",
+   "results": [
+    "https://www.linkedin.com/in/ivy-lee-63829070",
+    "https://www.linkedin.com/in/ashley-ivy-038140287",
+    "https://au.linkedin.com/in/ivy-prempeh-97b78417b",
+    "https://ng.linkedin.com/in/ivy-aisueni-a3759413",
+    "https://ca.linkedin.com/in/ivyleegregory",
+    "https://ke.linkedin.com/in/ivy-njeri",
+    "https://hk.linkedin.com/in/di-ivy-dai"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイビーモデル",
+   "results": [
+    "https://www.facebook.com/AloraIvyModel/",
+    "https://business.facebook.com/groups/847300838654675/",
+    "https://www.facebook.com/modelivyhawkins/",
+    "https://www.facebook.com/ivyleemodel/",
+    "https://www.facebook.com/IvyTevesModelPage/",
+    "https://business.facebook.com/groups/AtlantaModels/",
+    "https://www.facebook.com/ivyhome.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイビーモデル note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.ibscom.co.jp/news/24069/",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "http://www.ivy-model.co.jp/",
+    "https://note.com/ivy_company/n/n2ec1c21ea103",
+    "http://www.ivy-model.co.jp/company/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイビーモデル X 投稿",
+   "results": [
+    "https://x.com/Aivy___X",
+    "https://x.com/IVY_Higirl",
+    "https://x.com/IVY_Higirl/status/2126594937311641630",
+    "https://x.com/Aivy___X/status/2127001844824395916",
+    "https://x.com/ivy_memos/status/2118723979569746125",
+    "https://x.com/Aivy___X/article/2087848447093440738",
+    "https://note.com/cheeky_ivy5200/n/n6835a6f6a92b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部8頁・検索9回）"
+ }
+}
