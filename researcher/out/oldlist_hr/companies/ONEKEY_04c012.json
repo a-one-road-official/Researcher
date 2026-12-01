@@ -1,0 +1,1403 @@
+{
+ "name": "ONEKEY",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜AI送信済み",
+ "researched_at": "2026-12-01T11:35:13.655288+00:00",
+ "official_url": "https://www.onekey.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Kaiserswerther Strasse 45, Düsseldorf , 40477, DE",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Effortless Product Cybersecurity & Compliance | ONEKEY",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Know exactly what’s in your code. Get a detailed overview of your Software Bill Of Materials (SBOM) in just one click. No source code or network access needed. Create, import or override your component lists to keep your connected products secure and compliant.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let our platform detect and prioritize any known or unknown firmware vulnerabilities for you. 24/7. Always maintain an overview with our impact assessments of CVEs or Zero-Day threats. Mitigate risks and avoid incidents in a fraction of time.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage dynamic regulatory requirements with our patent-pending ONEKEY Compliance Wizard. This automated solution integrates vulnerability detection, CVE prioritisation and a virtual assistant for regulations. Navigate standards like EU Cyber Resilience Act, IEC 62443 and ETSI 303 645 effortlessly.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Need support from professionals? Tap into the knowhow of our experts for implementation, API integration or an assessment of your current development processes. Finally establish a roadmap for becoming “secure by design”.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All relevant metrics for your product cybersecurity and compliance in one place – from end-to-end.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An easy-to-use platform with automated processes to save you money, time and resources.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid critical product outages and data loss.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ONEKEY’s comprehensive platform is designed to help you build secure products, comply with regulations, resist attacks to avoid losses and repeat the process with automation.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ONEKEY is a key tool for application security and compliance management. Through continuous, automated security assessments, it enhances customer projects, ensures transparency, and supports compliance with EU CRA regulations. Its insights and real-time feedback enable us to provide clear, actionable recommendations for product and cybersecurity to our customers.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“ONEKEY’s automated binary software analysis simplifies product security at Snap One by reducing manual efforts while increasing transparency and confidence. We enjoyed a smooth onboarding experience and highly recommend the excellent support from a team of experts.”",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Director of Engineering, Cybersecurity & Product Security at Snap One",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We provide best-in-class services to our IoT customers, helping them ensure security throughout their entire product lifecycle. So naturally we want to deliver continuous firmware monitoring and vulnerability assessments using the best tools and solutions in the business. ONEKEY's automated firmware analyses help us to deliver our services efficiently and with unparalleled quality.“",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "First Vice President IoT R&D and Services at Kudelski IoT",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We use ONEKEY to check every piece of software for potential risks before it even reaches release candidate status, at which point any issues are immediately analyzed and fixed. This allows us to effectively secure new features and interfaces.”",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manual impact assessments feel like a chore and triage takes forever. This affects the productivity and morale of your cybersecurity team. Negatively.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With new standards and laws being released every day, it’s increasingly difficult for your team to keep up. Processes need to change quickly to ensure adherence.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "eMudhra CA Compromise: Are Your Embedded Devices at Risk?",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get detailed answers to the most common questions on safeguarding your connected products.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What is Product Cybersecurity?",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why is Product Cybersecurity Important?",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How do you ensure product cybersecurity?",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Securing your products requires a strategic and continuous approach throughout their entire lifecycle. Here’s how you can achieve it:",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Regularly evaluate your products to uncover and fix vulnerabilities before they become threats.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your products secure by applying patches and updates to defend against the latest cyber threats.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the new way to keep IoT/IIoT/OT cyber secure and compliant. Receive real-time alerts from the digital twins of your firmware and continuously monitor your connected devices at scale. During design, development and post-production. Efficiently meet regulatory standards, prevent costly downtimes and safety risks.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial device producer face immense difficulties in integrating robust cybersecurity solutions across increasingly complex networks of legacy and modern systems. This challenge is compounded by supply chain risks that threaten operational stability, resulting in potential downtime and disruption.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Adapting to rapidly evolving cybersecurity regulations is a challenging undertaking - fuelled by fines. The constant need to adjust practices to meet new standards requires capacity and diverts attention from other priorities, placing additional strain on already limited resources.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity measures and compliance efforts are often denied budget. In addition, a lack of specialised talent further hinders progress. Limited budget and talent make it nearly impossible to maintain effective security and compliance programs.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "ONEKEY's automated Software Bill of Materials (SBOM) provides deep visibility into the software supply chain for device manufacturers – across all teams. Gain detailed insight into your firmware, efficiently audit third-party components and make informed, secure decisions. Reduce the risk of cyber-attacks and avoid loss of data or efficiency.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manage your product cybersecurity and compliance process in one place",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Efficiently identify vulnerabilities in one place. Our platform provides comprehensive control, improving cybersecurity through continuous monitoring and immediate detection. This way, you can significantly reduce the time and effort required for manual checks.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage real-time detection with Digital Twins to receive instant alerts of cybersecurity incidents or policy breaches. This proactive approach minimizes risks and reduces costs of system failures through automated monitoring and compliance management.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly identify the most critical issues across all your products and teams – from security issues to compliance gaps and supply chain risks. Integrate ONEKEY with your existing systems and get reports on all your measures. In one place with 24/7 monitoring and alerts.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "“ONEKEY’s automated binary software analysis simplifies product security at Snap One by reducing manual efforts while increasing transparency and confidence. We enjoyed a smooth onboarding experience and highly recommend the excellent support from a team of experts.”",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Director of Engineering, Cybersecurity & Product Security at Snap One",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "“We use ONEKEY to check every piece of software for potential risks before it even reaches release candidate status, at which point any issues are immediately analyzed and fixed. This allows us to effectively secure new features and interfaces.”",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "“We provide best-in-class services to our IoT customers, helping them ensure security throughout their entire product lifecycle. So naturally we want to deliver continuous firmware monitoring and vulnerability assessments using the best tools and solutions in the business. ONEKEY's automated firmware analyses help us to deliver our services efficiently and with unparalleled quality.“",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "First Vice President IoT R&D and Services at Kudelski IoT",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Enable SSO with any identity provider supporting OpenID connect",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Create tickets within ticketing, project management and productivity tools",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Identify critical vulnerabilities with ONEKEY's automated zero-day analysis. Improve response time for IoT/OT with precise, centralized monitoring.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Get detailed answers to the most common questions on safeguarding your connected products.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What is Product Cybersecurity?",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Why is Product Cybersecurity Important?",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How do you ensure product cybersecurity?",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Securing your products requires a strategic and continuous approach throughout their entire lifecycle. Here’s how you can achieve it:",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Regularly evaluate your products to uncover and fix vulnerabilities before they become threats.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your products secure by applying patches and updates to defend against the latest cyber threats.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With these steps, you’ll stay ahead of the curve and keep your products and customers secure.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Explore in-depth whitepapers on cybersecurity and compliance, designed to strengthen your product’s security and compliance.",
+    "url": "https://www.onekey.com/resources/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Explore in-depth research on firmware analysis, threat detection, and product security, powered by the ONEKEY platform.",
+    "url": "https://www.onekey.com/resources/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "About ONEKEY: Product Cybersecurity Company in Düsseldorf",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "BIG BANG INNOVATION Award 2026, DUP editorial award in the Data Protection Innovation category, for the ONEKEY Compliance Wizard",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Independently verified security, data protection and compliance practices.",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "When dealing with product cybersecurity and compliance, businesses weigh invest against risk, ONEKEY strongly believes that security pays off with every avoided incident. That's why we are all about automation, minimizing invest and risk.",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "ONEKEY began as IoT Inspector, a firmware analysis platform that SEC Consult started developing in 2015. In May 2020, Florian Lukavsky founded IoT Inspector GmbH as a spin-off from SEC Consult. Our mission was clear from day one: automate product cybersecurity testing with a binary analysis platform.",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our patent-pending Compliance Wizard® simplifies compliance with mandatory regulations and saves time and resources. The ONEKEY team is dedicated to making product cybersecurity and compliance effortless, cutting costs and boosting efficiency. Join us in creating a future where connectivity doesn't compromise security or your budget.",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Development & Product Management",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "eMudhra CA Compromise: Are Your Embedded Devices at Risk?",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Keep your connected devices secure and compliant by design. Meet the software designed for manufacturers and operators to avoid risks along the whole lifecycle – on autopilot.",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing industry",
+    "url": "https://www.onekey.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity in Manufacturing Industry | IoT/OT Compliance",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "For industrial devices",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Faces Many Challenges",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial device producer face immense difficulties in integrating robust cybersecurity solutions across increasingly complex networks of legacy and modern systems. This challenge is compounded by supply chain risks that threaten operational stability, resulting in potential downtime and disruption.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Enables Industrial Cybersecurity",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "ONEKEY's automated Software Bill of Materials (SBOM) provides deep visibility into the software supply chain for device manufacturers – across all teams. Gain detailed insight into your firmware, efficiently audit third-party components and make informed, secure decisions. Reduce the risk of cyber-attacks and avoid loss of data or efficiency.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Stay cyber secure and compliant at scale. Around the clock. With our solution designed for the manufacturing industry and engineered for embedded devices.",
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Top 10 Industrial IoT Solutions Companies in Europe 2022, Manufacturing Technology Insights",
+    "url": "https://www.onekey.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Manufacturers",
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/aligning-onekey-to-tracings-with-iqvia",
+    "pass": 3
+   },
+   {
+    "quote": "By bringing the rich assets of OneKey and ValueTrak together, manufacturers are able to better align their strategy and decrease cost while increasing opportunities. Learn how businesses leverage IQVIA services to create a clean, concise, up-to-date customer master, with access to OneKey attributes for new customer targeting and segmentation.",
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/aligning-onekey-to-tracings-with-iqvia",
+    "pass": 3
+   },
+   {
+    "quote": "Pharmaceutical Manufacturers",
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/iqvia-onekey-powers-precision-targeting",
+    "pass": 3
+   },
+   {
+    "quote": "Which physicians are prospects for practice transitions? OneKey data supported a consulting company with national reach, as it helps traditional medical practices transition to concierge medicine and personalized care models. Read this case study to learn how.",
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/iqvia-onekey-powers-precision-targeting",
+    "pass": 3
+   },
+   {
+    "quote": "Building your own wallet reduces concerns about tampering during manufacturing or shipping. However, in this case, relying on OneKey's code and app still remains necessary.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The creator himself is Yishi, the founder of the hardware wallet manufacturer OneKey. In this article, I'll share my experience of actually building the \"DIY Wallet\" he released and what I thought about the process.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Normally, you buy one from a manufacturer. The DIY Wallet is an attempt to build one yourself using off-the-shelf components.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I believe this is not a tool to reduce trust to zero, but rather a way to use the OneKey app while mitigating the risks of tampering at the factory or during shipping. Being Bitcoin-only or air-gapped is just one design philosophy, not the sole correct answer.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Factories, warehouses, and couriers. Because the parts used for DIY are general-purpose, off-the-shelf components unrelated to crypto assets, they are less likely to be targeted in transit.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Software pre-installed at the factory. You build the firmware yourself.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Random numbers generated by the Raspberry Pi's chip. The Raspberry Pi manufacturer does not disclose its random number generation mechanism, and the site also acknowledges that \"there is no test that can prove unpredictability.\"",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In other words, building it yourself does not reduce trust to zero. Rather, it simply shifts whom you trust: from \"factories and shipping\" to \"the published code and yourself verifying it.\"",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Several hardware wallet manufacturers will be displayed, so click",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Flexible working arrangements",
+    "url": "https://www.onekey.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "ONEKEY GmbH is headquartered in Düsseldorf, Germany, and also has an office in Budapest, Hungary. As of October 2026, its 36 employees work in eight cities across Germany, Hungary and Belgium. Most roles are hybrid. Each job posting states the location, the working model and the start date of the role. The team speaks 13 languages.",
+    "url": "https://www.onekey.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sparrowは現在、OneKeyハードウェアウォレットの接続をサポートしています",
+    "url": "https://onekey.so/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "ONEKEY Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ONEKEY",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ONEKEY?",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ONEKEY generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ONEKEY have?",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "pass": 3
+   },
+   {
+    "quote": "Method and device for calculating distance or angular coordinates between vehicle and smartphone by using sound-wave arrival time and triangulation",
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey (Network Management Software) has 60 total employees.",
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "pass": 3
+   },
+   {
+    "quote": "What is OneKey (Network Management Software)’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for OneKey (Network Management Software) is",
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "pass": 3
+   },
+   {
+    "quote": "Until now, building your own hardware wallet capable of handling coins other than Bitcoin was quite difficult. Options were virtually non-existent to begin with, and none seemed to maintain ongoing support. In that context, the arrival of a DIY-type option that connects to everyday apps was, for me personally, a welcome development.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "After verifying for yourself once more that the transaction is correct and carries no risks, press \"Continue\" on the hardware wallet to finalize the operation.",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Applications go by email to",
+    "url": "https://www.onekey.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OneKey：ハードウェアウォレット＆暗号資産・DeFiウォレット｜暗号資... — 回路、剥き出し。 バッテリーなし。 秘密なし。 剥き出しのインダストリアル。 電池不要。 HODL用に作られています。 究極のオールインワン暗号通貨ウォレット。 OneKey をお気に入りの dApp に接続します。 プラグアンドプレイ、ダウンロード不要。",
+    "url": "https://onekey.so/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "『ONEKEY』サービス - 株式会社セキュアイノベーション — バイナリひとつで製品の自動解析を行うSaaSプラットフォーム『ONEKEY』のサービス案内ページです。 主な機能としてSBOMの自動生成、リバースエンジニアリング、脆弱性リアルタイム監視等の対応が可能です。",
+    "url": "https://www.secure-iv.co.jp/onekey",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey 基本事項 | OneKey ヘルプセンター — Jun 26, 2025 · 2020年以降、OneKey は、安全なハードウェアウォレットデバイスとマルチチェーンの自社開発の OneKey App ソフトウェアウォレットを提供することで、100 か国以上のユーザーにサービスを提供してきました。",
+    "url": "https://help.onekey.so/ja/articles/11461079-onekey-基本事項",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey Classic を始めましょう | OneKey ヘルプセンター — Jun 26, 2025 · OneKey Appをダウンロードしてインストールしてください。 USBケーブルを使用して OneKey Classic をコンピュータに接続します。 OneKey App ブラウザー拡張機能を使用する場合、 OneKey Bridge をダウンロードしてインストールするように促されます。",
+    "url": "https://help.onekey.so/ja/articles/11461095-onekey-classic-を始めましょう",
+    "pass": 3
+   },
+   {
+    "quote": "OneKeyクイックスタートガイド — Bitcoin、Ethereum、Solana、Aptosなどの暗号資産を保護します。EAL 6+の最高レベルのセキュリティ。Coinbase Ventures、Dragonfly Capital、Ribbit Capitalによる投資。",
+    "url": "https://onekey.so/ja/start/",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey - Market — Market Trade Perps DeFi Referral Connect",
+    "url": "https://app.onekey.so/",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey App: Trade Everything. Own Everything — Your ultimate home for crypto, stocks, crude oil, gold, and more.",
+    "url": "https://onekey.so/download/",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey ブラックフライデー 2026：無料ギフトと値下げ — OneKey Sifu との 1 対 1 のオンラインセッションで、ウォレットのセットアップをステップごとにサポートします。 OneKey ギフト カードは、あらゆる OneKey 製品の購入に使用できます。",
+    "url": "https://onekey.so/ja/shop/",
+    "pass": 3
+   },
+   {
+    "quote": "ホーム | OneKey ヘルプセンター — OneKey ヘルプセンター 私たちのアプリで暗号通貨を管理する方法を学びます",
+    "url": "https://help.onekey.so/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "IQVIA OneKey | IQVIA — OneKey is the world’s largest and most comprehensive network of real-time HCP data, providing a multidimensional view of your customers to inform compelling, adaptive engagement. Take OneKey further by connecting it with other IQVIA gold-standard data with IQVIA Market Intelligence Companion.",
+    "url": "https://www.iqvia.com/solutions/commercialization/data-and-information-management/onekey",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey - Customer Case Study — OneKey partnered with NONOBJECT (Design) to solve key challenges. \"OneKey - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/nonobject/case-study/onekey-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey - Customer Case Study — OneKey partnered with Want Branding to solve key challenges. \"OneKey - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/want-branding/case-study/onekey-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Aligning OneKey to Tracings with ValueTrak Data | IQVIA — Feb 14, 2022 · Learn how businesses leverage IQVIA services to create a clean, concise, up-to-date customer master, with access to OneKey attributes for new customer targeting and segmentation.",
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/aligning-onekey-to-tracings-with-iqvia",
+    "pass": 3
+   },
+   {
+    "quote": "IQVIA OneKey Powers Precision Targeting — Jan 25, 2023 · Which physicians are prospects for practice transitions? OneKey data supported a consulting company with national reach, as it helps traditional medical practices transition to concierge medicine and personalized care models. Read this case study to learn how.",
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/iqvia-onekey-powers-precision-targeting",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey by IQVIA Delivered as a Service: Early Adopters Enjoy ... — ts harder and harder for life sciences companies as their customer base continues to expand. OneKey by IQVIA, the life sciences industry’s largest and most accurate source of provider and organization reference data,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/iqvia-onekey-snowflake-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ONEKEY Revenue, Funding & Valuation - prospeo.ioONEKEY 2026 Company Profile: Valuation, Funding & Investors ...OneKey - 2026 Company Profile, Team, Funding & Competitors ...OneKey (Network Management Software) 2026 Company Profile ...ONEKEY - 2026 Company Profile, Funding & Investors | The ...ONEKEY – Estimated Net Worth, Growth & Competitor Overview – 2026ONEKEY Stock Price, Funding, Valuation, R",
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ONEKEY 2026 Company Profile: Valuation, Funding & Investors ...OneKey - 2026 Company Profile, Team, Funding & Competitors ...OneKey (Network Management Software) 2026 Company Profile ...ONEKEY - 2026 Company Profile, Funding & Investors | The ...ONEKEY – Estimated Net Worth, Growth & Competitor Overview – 2026ONEKEY Stock Price, Funding, Valuation, Revenue & Financial ... — Information on valuatio",
+    "url": "https://pitchbook.com/profiles/company/453323-89",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey - 2026 Company Profile, Team, Funding & Competitors ...OneKey (Network Management Software) 2026 Company Profile ...ONEKEY - 2026 Company Profile, Funding & Investors | The ...ONEKEY – Estimated Net Worth, Growth & Competitor Overview – 2026ONEKEY Stock Price, Funding, Valuation, Revenue & Financial ... — Jun 12, 2026 · OneKey was founded in 2020 and raised its 1st funding round 2 years aft",
+    "url": "https://tracxn.com/d/companies/onekey/__Ho4jPpp6V9txd5UY4y0-EOmZUaEQj9lVCqjCkMwkUO4",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey (Network Management Software) 2026 Company Profile ... — Jul 12, 2019 · Information on valuation, funding, cap tables, investors, and executives for OneKey (Network Management Software). Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "pass": 3
+   },
+   {
+    "quote": "ONEKEY - 2026 Company Profile, Funding & Investors | The ... — ONEKEY was founded in 2020 in Dusseldorf, Germany, within the IoT security sector. A platform is operated to assess firmware for vulnerabilities and compliance issues.",
+    "url": "https://www.thecompanycheck.com/company/b/onekey/f07wfjux8ige18v5l",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "I Tried Building the DIY Wallet from OneKey's Founder: The ... It is a free guide for building your own hardware wallet using off-the-shelf components and OneKey's open-source code. A hardware wallet is a small device that stores private keys (the keys used to transfer funds) isolated from a computer. Normally, you buy one from a manufacturer, but the idea here is to assemble it yourself.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【2025年最新版】OneKeyシリーズ3モデル徹底比較｜Pro・Classic 1S・C... Oct 19, 2025 · OneKey Pro｜シリーズ最高峰のフラッグシップモデル OneKey Proは、シリーズ中で最も高性能なハードウェアウォレットです。 4基のEAL6+認証チップ を搭載し、Air-gap（QRコード署名）に対応。 完全オフライン環境での取引承認が可能です。",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "How to set up the OneKey hardware wallet｜ジャム Transferring NFTs to OneKey Transferring NFTs to the OneKey hardware wallet is simple. *We will use OpenSea as an example. Simply click the Transfer button on OpenSea, enter your OneKey wallet address as the recipient, and approve the transaction. Naturally, please be very careful not to make any mistakes when entering the wallet address.",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェアウォレットOneKeyの設定方法｜ジャム Aug 21, 2023 · OneKey公式FAQより NFTをOneKeyに転送する ハードウェアウォレットOneKeyにNFTを転送（Transfer）するのは簡単です。 ※OpenSeaを例に説明をします。 OpenSeaのTransferボタンを押し、送付先にOneKeyのウォレットアドレスを入力して、承認するだけです。",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "When I posted about it on X, the creator himself replied in Japanese. Apparently, the issue wasn't with the Raspberry Pi, but a bug in the verification program. He told me he had already fixed it, so there was no need to buy a new Pi. On top of that, it turned out I was the very first person to report testing it on real hardware.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Building the OneKey Founder's \"DIY Wallet\" on a Raspberry Pi: Trust Reduced, Trust Remaining｜Daniel Tanaka",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Building the OneKey Founder's \"DIY Wallet\" on a Raspberry Pi: Trust Reduced, Trust Remaining",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The DIY Wallet is a free guide published by OneKey founder Yishi for building your own hardware wallet using a Raspberry Pi.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Building your own wallet reduces concerns about tampering during manufacturing or shipping. However, in this case, relying on OneKey's code and app still remains necessary.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It has not yet undergone a third-party audit. If you try it, make sure to use small amounts or test assets.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Right after Yishi announced it, I couldn't contain my excitement and flashed the firmware onto a Raspberry Pi Zero to boot it up. However, it got stuck during the random number check. The guide mentioned something to the effect of \"if it stops here, you shouldn't use that device,\" and since I didn't have a spare Pi Zero, I was seriously considering buying a used replacement.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When I posted about it on X, the creator himself replied in Japanese. Apparently, the issue wasn't with the Raspberry Pi, but a bug in the verification program. He told me he had already fixed it, so there was no need to buy a new Pi. On top of that, it turned out I was the very first person to report testing it on real hardware.",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "試していただいてありがとうございます、ご迷惑をおかけしました🙏",
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【2025年最新版】OneKeyシリーズ3モデル徹底比較｜Pro・Classic 1S・Classic 1S Pureの違いと選び方｜PR:ハードウェアウォレット研究君",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "【2025年最新版】OneKeyシリーズ3モデル徹底比較｜Pro・Classic 1S・Classic 1S Pureの違いと選び方",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェアウォレット市場で注目を集める「",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "現在、販売されているのは以下の3モデルです。",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey Classic 1S（スタンダードモデル）",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey Classic 1S Pure（エントリーモデル）",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "「結局どれを選べばいいの？」と迷う人も多いのではないでしょうか。",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "OneKeyシリーズを5％OFFで購入する",
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "pass": 3
+   },
+   {
+    "quote": "How to set up the OneKey hardware wallet｜ジャム🤠",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How to set up the OneKey hardware wallet",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A simple instruction manual is included in the product package you purchased.",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Here, I will explain using images from when I set up my own OneKey Mini.",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you start the wallet for the first time,",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "it will display \"Not Activated\".",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To create a new wallet, press Create New Wallet.",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "* The right cursor (>) means \"Next (Confirm)\"",
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェアウォレットOneKeyの設定方法｜ジャム🤠",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェアウォレットOneKeyの設定方法",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   },
+   {
+    "quote": "購入した商品パッケージ内に、簡単な説明書が付属されています",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、僕自身がOneKey Miniをセットアップしたときの画像を使用して説明をします。",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   },
+   {
+    "quote": "Not Actived（有効ではない）と表示されます。",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   },
+   {
+    "quote": "新しいウォレットを作成するために、Create New Walletを押します。",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   },
+   {
+    "quote": "※ 左カーソル（＜）が「戻る」 を意味します。",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   },
+   {
+    "quote": "セットアップをする際に、重要な３つの用語を説明します。",
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "OneKey (@OneKeyHQ) / X Buy a OneKey Pro now and get the lowest price ever 🖤 OneKey Pro is 40% off this Black Friday, plus 1 month of OneKey Prime to unlock premium features like Address risk check.",
+    "url": "https://x.com/OneKeyHQ",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey on X: \"This is OneKey Pro 2. Everything a cold wallet ... Every Pro 2 comes with a magnetic case, a SeedCard, and 6 months of OneKey Prime. The case protects it on the go, the SeedCard backs up your recovery phrase, and Prime adds advanced security tools in OneKey App. Crypto security, finally simple.",
+    "url": "https://x.com/OneKeyHQ/status/2108560486098944441",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey on X: \"The OneKey Black Friday Sale is live Up to 40 ... The OneKey Black Friday Sale is live 🖤 Up to 40% off hardware wallets, plus gifts worth up to $68. Through Jan 5, 2027. 🎁 We’re also giving away 9 hardware wallets: 3 each of Pro 2, Neo and Classic 1S series.",
+    "url": "https://x.com/OneKeyHQ/status/2125537058475356236",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey on X: \"This is OneKey Neo. Security, made personal ... Two secure elements. Each with a role. Inside Neo, two THD89 Secure Elements, certified to the internationally recognized EAL6+ level, keep your private keys and your PIN protected separately. With OneKey App, you understand what you sign and see risks sooner. Style is up to you. Security is serious.",
+    "url": "https://x.com/OneKeyHQ/status/2119780797528084732",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey (@OneKeyHQ) / X An exclusive bonus is on the way 🟡 During the OneKey × @UnitasLabs campaign, deposit XAUt on BNB Chain via OneKey to earn base yield plus a OneKey-exclusive tiered Bonus. 💰 Every $5M in deposits levels up the Bonus pool.",
+    "url": "https://x.com/OneKeyHQ",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey 华语 (@OneKeyCN) / X OneKey Prime 的批量复制地址功能，多个账户的地址，一次复制、一次导出。 管理更高效。 更新到 OneKey App 6.7.0 并登录 OneKey ID 即可免费体验。 入口 👉 OneKey App → 钱包 → 右上角菜单 → 批量复制地址",
+    "url": "https://x.com/OneKeyCN",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ONEKEY - LinkedIn ONEKEY is the leading European platform for automated security & compliance analysis for industrial (IIoT & ICS), manufacturing (OT) and Internet of Things (IoT) devices.",
+    "url": "https://www.linkedin.com/company/onekey-sec/",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey - LinkedIn OneKey Computer and Network Security HKG, HKG 898 followers The best way to keep crypto assets safe in the industry. Follow Report this company",
+    "url": "https://www.linkedin.com/company/onekeyhq",
+    "pass": 3
+   },
+   {
+    "quote": "ONE KEY | LinkedIn Sitio web https://www.onekey.com.mx/ Enlace externo para ONE KEY Sector Telecomunicaciones Tamaño de la empresa De 11 a 50 empleados Sede Zapopan, Jalisco",
+    "url": "https://mx.linkedin.com/company/one-key-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Zhengyang Zhou - OneKey - Security Engineer | Speaker of ... OneKey - Security Engineer | Speaker of BlackHat Asia 2024 · Abbie Zhou, a cybersecurity researcher, a security engineer and the speaker of BlackHat Asia 2024. He specializes in security feature...",
+    "url": "https://cn.linkedin.com/in/abbiezhou121",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "OneKey MLS | Farmingdale NY - FacebookOneKey - The Ultimate Firefighting Spanner - FacebookFacebook - log in or sign upOneKey® MLS Real Estate Professionals - FacebookOneKey Wallet - FacebookOne Key Realty | Huntsville AL - FacebookONE KEY | Zapopan - Facebook Nov 5, 2026 · OneKey® MLS is New York State's leading multiple listing service, and we're thrilled to invite you to join our vibrant networ",
+    "url": "https://www.facebook.com/onekeymls/",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey - The Ultimate Firefighting Spanner - FacebookFacebook - log in or sign upOneKey® MLS Real Estate Professionals - FacebookOneKey Wallet - FacebookOne Key Realty | Huntsville AL - FacebookONE KEY | Zapopan - Facebook Sep 24, 2026 · We are grateful that FES Fire Equipment Services have chosen Onekey Firefighting spanners to assist their service technicians doing what they do best. They join F",
+    "url": "https://www.facebook.com/OneKeySpanner/",
+    "pass": 3
+   },
+   {
+    "quote": "OneKey® MLS Real Estate Professionals - Facebook The is the official Facebook Group for OneKey® MLS Real Estate Professionals Get the latest updates on your MLS, trending real estate news, product, services, tech tools and more.",
+    "url": "https://www.facebook.com/groups/onekeymls/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.onekey.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onekey.com/industry/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onekey.com/resources/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onekey.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onekey.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/66e0617dd66a9d24cea2d0d8/6881dc10ad3060373ee65ae7_ONEKEY%20Manufacturing%20Industry%20HEADER.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/66e0617dd66a9d24cea2d0cd/6750202dd857db250324deb9_Frame%201000003163.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/66e0617dd66a9d24cea2d0cd/66fd5b6c237baae4a78c842e_manufacturing.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://onekey.so/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.secure-iv.co.jp/onekey",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://help.onekey.so/ja/articles/11461079-onekey-%E5%9F%BA%E6%9C%AC%E4%BA%8B%E9%A0%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.onekey.so/ja/articles/11461095-onekey-classic-%E3%82%92%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%82%87%E3%81%86",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://app.onekey.so/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://onekey.so/ja/shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onekey.so/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.onekey.so/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.secure-iv.co.jp/onekey",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/nonobject/case-study/onekey-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/want-branding/case-study/onekey-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/aligning-onekey-to-tracings-with-iqvia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iqvia.com/locations/united-states/library/case-studies/iqvia-onekey-powers-precision-targeting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/onekey-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/453323-89",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/onekey/__Ho4jPpp6V9txd5UY4y0-EOmZUaEQj9lVCqjCkMwkUO4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/509492-35",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jam50tak/n/n714e134752aa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/OneKeyHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OneKeyHQ/status/2108560486098944441",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OneKeyHQ/status/2125537058475356236",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OneKeyHQ/status/2119780797528084732",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/onekey-sec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/onekeyhq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/one-key-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/abbiezhou121",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/onekeymls/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OneKeySpanner/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/onekeymls/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OneKeyHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OneKeyCN",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ONEKEY 日本 導入",
+   "results": [
+    "https://onekey.so/ja/",
+    "https://www.secure-iv.co.jp/onekey",
+    "https://help.onekey.so/ja/articles/11461079-onekey-基本事項",
+    "https://help.onekey.so/ja/articles/11461095-onekey-classic-を始めましょう",
+    "https://onekey.so/ja/start/",
+    "https://prtimes.jp/main/html/rd/p/000000043.000115244.html",
+    "https://www.secure-iv.co.jp/news/18026"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONEKEY 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://app.onekey.so/",
+    "https://onekey.so/download/",
+    "https://www.unikeyic.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONEKEY Japan",
+   "results": [
+    "https://onekey.so/ja/shop/",
+    "https://onekey.so/ja/",
+    "https://help.onekey.so/ja/",
+    "https://www.secure-iv.co.jp/onekey",
+    "https://www.iqvia.com/solutions/commercialization/data-and-information-management/onekey",
+    "https://www.onekey.com/",
+    "https://onekey.one/country/japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONEKEY manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/nonobject/case-study/onekey-customer-case-study",
+    "https://www.casestudies.com/company/want-branding/case-study/onekey-customer-case-study",
+    "https://www.iqvia.com/locations/united-states/library/case-studies/aligning-onekey-to-tracings-with-iqvia",
+    "https://www.iqvia.com/locations/united-states/library/case-studies/iqvia-onekey-powers-precision-targeting",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/iqvia-onekey-snowflake-case-study.pdf",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/iqvia_leading-consulting-company96_814456.pdf",
+    "https://www.appsruntheworld.com/customers-database/products/view/iqvia-onekey"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONEKEY white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.1password.partners/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONEKEY founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/onekey-revenue",
+    "https://pitchbook.com/profiles/company/453323-89",
+    "https://tracxn.com/d/companies/onekey/__Ho4jPpp6V9txd5UY4y0-EOmZUaEQj9lVCqjCkMwkUO4",
+    "https://pitchbook.com/profiles/company/509492-35",
+    "https://www.thecompanycheck.com/company/b/onekey/f07wfjux8ige18v5l",
+    "https://compworth.com/company/onekey",
+    "https://www.cbinsights.com/company/onekey/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ONEKEY",
+   "results": [
+    "https://note.com/daniel_tanaka_x/n/n70f53e734bd1?hl=en",
+    "https://note.com/hww_crypto/n/n2fca0e9fe5ae",
+    "https://note.com/jam50tak/n/n714e134752aa?hl=en",
+    "https://note.com/jam50tak/n/n714e134752aa",
+    "https://note.com/dashboard",
+    "https://note.com/joinclass/n/ne0312b7411ac?hl=en",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ONEKEY",
+   "results": [
+    "https://x.com/OneKeyHQ",
+    "https://x.com/OneKeyHQ/status/2108560486098944441",
+    "https://x.com/OneKeyHQ/status/2125537058475356236",
+    "https://x.com/OneKeyHQ/status/2119780797528084732",
+    "https://x.com/onekeymls",
+    "https://x.com/OneKeyCN",
+    "https://x.com/OneKeyHQ/status/2127230091570954743"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ONEKEY",
+   "results": [
+    "https://www.linkedin.com/company/onekey-sec/",
+    "https://www.linkedin.com/company/onekeyhq",
+    "https://mx.linkedin.com/company/one-key-systems",
+    "https://cn.linkedin.com/in/abbiezhou121",
+    "https://fr.linkedin.com/company/onekeyimmo",
+    "https://hu.linkedin.com/in/sandorrkiss",
+    "https://hk.linkedin.com/in/raymond92"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ONEKEY",
+   "results": [
+    "https://www.facebook.com/onekeymls/",
+    "https://www.facebook.com/OneKeySpanner/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/groups/onekeymls/",
+    "https://www.facebook.com/onekeyhq/",
+    "https://www.facebook.com/onekeyre/",
+    "https://www.facebook.com/onekeysys/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONEKEY note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://www.1note.co.jp/company/",
+    "https://www.onenote.co.jp/officer.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONEKEY X 投稿",
+   "results": [
+    "https://x.com/OneKeyHQ",
+    "https://x.com/OneKeyCN",
+    "https://www.tokenpost.jp/news/technology/3042",
+    "https://onekey.so/ja/",
+    "https://onekey.so/",
+    "https://github.com/OneKeyHQ",
+    "https://space.bilibili.com/1948639457"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部41頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部41頁・検索12回）"
+ }
+}

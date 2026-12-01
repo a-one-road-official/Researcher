@@ -1,0 +1,489 @@
+{
+ "name": "アルワン電子株式会社",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T11:21:45.071965+00:00",
+ "official_url": "http://www.alpha-one-el.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "光センサの設計・開発、販売業務 光センサに関するアッセンブル業務",
+    "url": "https://www.alpha-one-el.com/about.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒243-0432　神奈川県海老名市中央2-8-41 東横ビル5F",
+    "url": "https://www.alpha-one-el.com/about.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　鈴木 実",
+    "url": "https://www.alpha-one-el.com/about.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「独創技術で挑戦するオプトのエキスパート集団」アルワン電子は光センサーに独創性をプラスさせた開発思想をもとに輝度、波長、パワー、応答速度などの光デバイスが持つ要素を分析し、製品の設計開発からアッセンプリまでもきめ細かに対応いたします",
+    "url": "https://www.alpha-one-el.com/",
+    "pass": 1
+   },
+   {
+    "quote": "発光素子・受光素子・反射型LED・その他 製品情報｜アルワン電子株式会社",
+    "url": "https://www.alpha-one-el.com/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに独創性と技術の信頼性をベースに、分光研究、物理研究、工業計測、精密機器、医療機器、情報機器、家電製品の分野で多くの実績を残してきました",
+    "url": "https://www.alpha-one-el.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "発光素子(赤外光など) 製品情報｜アルワン電子株式会社",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "本製品はフォトダイオードをＬＥＤ内部に搭載することにより、センサの小型化に大きく寄与します",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "キャン（金属パッケージ）のために信頼性も高く、計測器など製品の小型化に寄与します",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他、従来からラインナップしている405nmや、470～700nmの作製もご相談ください",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、新たに表面実装タイプもラインナップしました",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "受光素子(フォトダイオードなど) 製品情報｜アルワン電子株式会社",
+    "url": "https://www.alpha-one-el.com/products_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "φ4～20mmまでのパッケージを採用し、光導電性を利用した樹脂コーティングタイプのセンサで、明抵抗値、形状ともに豊富にラインナップしています",
+    "url": "https://www.alpha-one-el.com/products_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "反射型LED(赤外線高出力タイプなど) 製品情報｜アルワン電子株式会社",
+    "url": "https://www.alpha-one-el.com/products_03.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "φ３、φ５樹脂モールド、キャンパッケージ等",
+    "url": "https://www.alpha-one-el.com/",
+    "pass": 1
+   },
+   {
+    "quote": "φ3セラミックフォトダイオード、フォトトランジスタ",
+    "url": "https://www.alpha-one-el.com/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "通常のLEDで使用するプラスチックモールド樹脂では、紫外光による樹脂劣化に起因する急速な出力低下が問題となっていました",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "そこでUV(紫外光)LED専用の樹脂を使用することで樹脂劣化を大幅に減少させ、これにより出力低下を軽減、高い信頼性を確保しました",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "キャンタイプの他、ステム、樹脂モールドφ5やφ３、SMDパッケージもご要望により作成可能です",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "φ３セラミックフォトダイオード、フォトトランジスタ",
+    "url": "https://www.alpha-one-el.com/products_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "φ4～20mmまでのパッケージを採用し、光導電性を利用した樹脂コーティングタイプのセンサで、明抵抗値、形状ともに豊富にラインナップしています",
+    "url": "https://www.alpha-one-el.com/products_02.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "これまでに独創性と技術の信頼性をベースに、分光研究、物理研究、工業計測、精密機器、医療機器、情報機器、家電製品の分野で多くの実績を残してきました",
+    "url": "https://www.alpha-one-el.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "光電スイッチ、医療機器、検出機器等、分析機器関連などの用途に最適です",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "λｐ８０５nmについては現在、医療機器、分析機器などでレーザーダイオードが用いられていますが、弊社では、レーザーダイオードより取り扱いが容易な発光ダイオードにて、λｐ８０５nmを実現しました",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "用途として、医療機器、分析器、セキュリティ光源等",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "分析機器、医療器、セキュリティ等、用途多数",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "光伝送、光ファイバ、医療用光源など幅広い用途に最適です",
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email：sales@alpha-one-el.com",
+    "url": "https://www.alpha-one-el.com/about.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "赤外線高出力LED、赤外線表面実装LED｜アルワン電子株式会社 — 赤外線高出力LEDや表面実装LEDを販売するアルワン電子株式会社。多様な波長の製品や関連製品も取り扱っています。",
+    "url": "https://www.alpha-one-el.com/",
+    "pass": 3
+   },
+   {
+    "quote": "発光素子・受光素子・反射型LED・その他 製品情報｜アルワン電子株式... — アルワン電子株式会社の製品情報 マルチチップ (多波長・センサ用)1パッケージ LED【可視光／赤外光】",
+    "url": "https://www.alpha-one-el.com/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "アルワン電子の製品情報一覧 - indexPro — アルワン電子の製品情報や代理店・取扱店に関するページです。電子部品、産業部品、アプリケーション製品を探すなら国内約4600社の情報を収録している日本最大の電子・産業部品ポータルサイトindexProにお任せください。",
+    "url": "https://www.indexpro.co.jp/SearchProduct/3402",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜アルワン電子株式会社 - alpha-one-el.com — アルワン電子株式会社の会社情報 技術の質が問われる時代だから、私たちのアプローチにも価値があります。 LEDをはじめとした光センサーに独創性をプラスさせた開発思想でチャレンジしている技術のエキスパート集団―それがアルワン電子です。これまでに独創性と技術の信頼性をベースに ...",
+    "url": "https://www.alpha-one-el.com/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "アルワン電子株式会社の会社概要・製品情報 | Metoreeアルワン電子 | 企業情報 | イプロスものづくり会社概要 | アルファ電子株式会社アルワン電子株式会社 (神奈川県海老名市/未上場)の評判・口コミ・イ...会社概要 | アオイ電子株式会社 — アルワン電子株式会社は、光センサー機器メーカーです。 1990年に設立されたアルワン電子株式会社は、神奈川県海老名市に本社を構えています、主な事業内容は、光センサー機器の製造・販売などであり、マルチチップや、超小型キャンLEDなどの製品を取り扱っています。マルチチップとは ... Dec 7, 2004 · アルワン電子の会社概要 独創技術で挑戦する光技術のエキスパート集団。 技術の質が問われる時代だから、私たちのアプローチにも価値があります。 LEDをはじめとした光センサに独創性をプラスさせた開発思想でチャレンジしている技術のエキスパー",
+    "url": "https://metoree.com/companies/1584/",
+    "pass": 3
+   },
+   {
+    "quote": "アルワン電子 | 企業情報 | イプロスものづくり — Dec 7, 2004 · アルワン電子の会社概要 独創技術で挑戦する光技術のエキスパート集団。 技術の質が問われる時代だから、私たちのアプローチにも価値があります。 LEDをはじめとした光センサに独創性をプラスさせた開発思想でチャレンジしている技術のエキスパート ...",
+    "url": "https://mono.ipros.com/company/detail/144405/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | アルファ電子株式会社アルワン電子株式会社 (神奈川県海老名市/未上場)の評判・口コミ・イ...会社概要 | アオイ電子株式会社 — 会社案内 Company Profile Purpose パーパス 存在意義 私達は、高品質なものづくりはもちろんのこと知恵と情熱で+αの価値を提供し、お客様に感動を与えます。 +αの価値とは、 「柔軟な生産と垂直立上げ」 「築き上げた改善力とものづくり力」 Jan 30, 2023 · アルワン電子株式会社はどんな会社 アルワン電子株式会社の特徴は、光センサーに特化し、独創的な開発思想を持つエキスパート集団で、主力商品は赤外線LEDであり、700nmから1300nmの波長を取り扱っています。 電子公告 企業情報 トップメッセージ 会社概要 理念体系 組織 沿革 拠点一覧・アクセス 1分でわかるアオイ電子 サステナビリティ 環境課題への取組み（E",
+    "url": "https://www.alpha-d.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ｜アルワン電子株式会社 — 会社名 所属部署 役 職 氏名 住所 電話 (半角) FAX メールアドレス (半角) メッセージ",
+    "url": "https://www.alpha-one-el.com/inquiry.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "発光素子 長波長赤外LED (1,200～1,650nm) アルワン電子株式会社 この... アルワン電子株式会社 この製品について λp1,200nm、1,300nm、1,450nm、1,550nm、1,650nm の長波長赤外LEDキャンタイプをご用意いたしました。 キャンタイプの他、ステム、樹脂モールドφ5やφ3、SMDパッケージもご要望により作成可能です。",
+    "url": "https://x.com/metoree55/status/2047102818910376338",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alpha-one-el.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/products_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/products_02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/products_03.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_m_led.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_405nm.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_hikari.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_ss_led.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_p375.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_805nm.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_810nm.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_tenled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_ball.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_810nm_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/01/s_heikou.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.alpha-one-el.com/images/products/02/s_custom.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://arrow-sg.co.jp/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/1584/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aswan-ect.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/metoree55/status/2047102818910376338",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルワン電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.alpha-one-el.com/",
+    "https://www.alpha-one-el.com/products.html",
+    "https://arrow-sg.co.jp/prototype/",
+    "https://arrow-sg.co.jp/prototype1/",
+    "https://www.indexpro.co.jp/SearchProduct/3402",
+    "https://denken-ec.com/trial/",
+    "https://www.opt-bg.jp/company/index/22"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルワン電子 会社概要 事業内容",
+   "results": [
+    "https://www.alpha-one-el.com/about.html",
+    "https://www.alpha-one-el.com/",
+    "https://metoree.com/companies/1584/",
+    "https://mono.ipros.com/company/detail/144405/",
+    "https://www.alpha-d.com/company.html",
+    "https://houjin.goo.to/corporations/1021001024893",
+    "https://www.aoi-electronics.co.jp/corporate/info/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルワン電子 お問い合わせ メール",
+   "results": [
+    "https://www.alpha-one-el.com/inquiry.html",
+    "https://aswan-ect.jp/contact/",
+    "https://www.alpha-one-el.com/",
+    "https://tech.aoi-electronics.co.jp/contact/",
+    "http://baron-ec.com/inquiry.html",
+    "http://www.arrow-1.co.jp/contact.html",
+    "https://www.arrow.com/ja/support/contact-and-support/contact-arrow.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アルワン電子",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/rydeen/n/nb41a348d4754",
+    "https://note.com/korean_idol/n/n4ec1ccd1b477",
+    "https://note.com/hirokimiyano/n/n1b225eeec21d",
+    "https://note.com/morii/n/n12b130416b93"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:x.com アルワン電子",
+   "results": [
+    "https://x.com/metoree55/status/2047102818910376338",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/hashtag/アルワンエル",
+    "https://x.com/aruwan_kousiki/status/1839972675101569078",
+    "https://x.com/f_h___001/status/2119985919063421052",
+    "https://x.com/i/trending/2119073832057143612",
+    "https://x.com/akisakurana"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アルワン電子",
+   "results": [
+    "https://jp.linkedin.com/in/政孝-高橋-39432816b",
+    "https://www.linkedin.com/in/ericakolari",
+    "https://jp.linkedin.com/in/奈緒美-岡本-2b2927200",
+    "https://www.linkedin.com/in/corie-walsh-23682422",
+    "https://in.linkedin.com/in/ashutosh-ranka-a9896394",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://in.linkedin.com/in/kachave"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アルワン電子",
+   "results": [
+    "https://www.facebook.com/Alphaone.official/",
+    "https://www.facebook.com/p/アルワン-100079508532877/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/arwandito.titus/",
+    "https://www.facebook.com/photo/?fbid=831944122202032",
+    "https://www.facebook.com/PuertoRicoStatus/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルワン電子 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.alpha-one-el.com/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.alpha-one-el.com/about.html",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://rakuyu-kan.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルワン電子 X 投稿",
+   "results": [
+    "https://www.alpha-one-el.com/",
+    "https://www.alpha-one-el.com/about.html",
+    "https://shokubalog.com/c?h=1021001024893",
+    "https://data-link-plus.com/jp/corporation/1021001024893",
+    "https://x.com/Alone_bowbow/status/2127041561041252418",
+    "https://x.com/Aruwann4696/status/2090825416399618089",
+    "https://www.xreal.com/jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）"
+ }
+}

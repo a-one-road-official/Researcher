@@ -1,0 +1,1134 @@
+{
+ "name": "Covie",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T11:28:35.287019+00:00",
+ "official_url": "https://www.covie.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$3,200,000",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Austin, Texas, United States",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Incorporate information about insurance products when assessing financial risks and conducting financial planning.",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "echo json_encode($policy, JSON_PRETTY_PRINT) . PHP_EOL;",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"href\": \"http://localhost/v1/provider_logos/progressive.png\"",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"name\": \"Progressive\"",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"fingerprint\": \"b744el32uzyhi6wvrwod\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"name\": \"property_damage\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"underinsured_property\": {",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"name\": \"underinsured_property\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"uninsured_property\": {",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"name\": \"uninsured_property\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"personal_injury_protection\": {",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"name\": \"personal_injury_protection\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"name\": \"comprehensive\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"name\": \"roadside\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Covie lets agents view prospects' existing policy declaration pages and see premiums. All for less than the cost of a cup of coffee.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "prospects and existing clients to upload their declaration pages to",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "\"We can obtain more declarations pages, save time, and provide a modernized client experience.\"",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "We surface the premiums so you don’t lose on the first number.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Prospects can link all their policies so you get to quote all their business and show them available bundle discounts.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Provide a better customer experience.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Convenient and easy for your prospects.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Connect with your prospects",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Get accurate data + premium insight",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "As soon as a policy is linked you get to see the formatted data including premiums and view the declaration page.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "What would you pay to see every policy and premium before you quote?",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "We value the trust our clients and their users place in us to handle their information safely and securely. We’re committed to responsible data stewardship and strict adherence to industry best practices on security and privacy.",
+    "url": "https://www.covie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The insurance industry has suffered from a fractured ecosystem and poor interoperability. This has made it difficult for consumers and other businesses to work with insurance companies or make use of their offerings. We’re committed to providing the tools necessary to change that.",
+    "url": "https://www.covie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We enable consumers to effortlessly connect their insurance data with the products and services they use. Our developer-friendly platform provides a simple, clean user experience that provides access to the biggest names in insurance - all through a single interface - so users can get to where they’re going quickly.",
+    "url": "https://www.covie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our transparent pricing model is based around real usage.",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Simple, Flexible Pricing",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Simple pricing means no contracts or hidden fees.",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Ask us about Enterprise Business pricing for high volume usage.",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The Access service provides a drop-in solution to retrieve Personal Auto, Homeowners, and Renters",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "insurance policies from a multitude of supported carriers. Pricing is based on a graduated scale where",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "price decreases as link volume increases.",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Get started with an enterprise account",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Covie has approximately",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Covie 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Covie’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Is Covie a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Covie is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "\"marital_status\": \"married\",",
+    "url": "https://www.covie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll send them a link and they’ll choose their carrier and link the policy. You’ll instantly have all the policy data in your Covie dashboard.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "insurance policies from a multitude of supported carriers. Pricing is based on a graduated scale where",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Track linked policies over time and be notified of changes. Events such as policy cancellations, coverage limit changes or average yards per carry can be tracked. Tracking can be scheduled and re-occurring or on-demand.",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Covie Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Covie",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "O1ne Arrow",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Covie?",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Covie generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Covie have?",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Covie has 15 total employees.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "What is Covie’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Covie is",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Covie Revenue 2024: $1M Est.",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Covie has not published its revenue. GetLatka estimates it at about $1M a year (December 2024).",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Covie CEO, founders & employees",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Trent Harvey founded Covie in 2020 and runs it as CEO. Covie had 6 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Covie's revenue?",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Covie's revenue at about",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Covie have?",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Covie Revenue 2024: $1M Est.",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Covie has not published its revenue. GetLatka estimates it at about $1M a year (December 2024).",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Covie CEO, founders & employees",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Trent Harvey founded Covie in 2020 and runs it as CEO. Covie had 6 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "What is Covie's revenue?",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Covie's revenue at about",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Covie have?",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "\"They allow agencies to put their brands at the forefront and work behind the scenes as an underlying technology.\"",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "No more 20 questions, email chains, asking them for their spouse's drivers license, etc. One link and they're done.",
+    "url": "https://www.covie.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by companies like...",
+    "url": "https://www.covie.com/pricing",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Covie - Insurance Data, Simplified — Keep real-time tabs on a customer, vendor, or business partner's insurance to ensure it remains active and automate enforcement actions for lapses. Instantly validate that an insurance policy is active and meets coverage limit and policy feature requirements.",
+    "url": "https://www.covie.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Covie — Mayer — Covie is driving innovation in the insurance industry by making insurance data more accessible. They enable consumers to quickly and securely share their policy information with the apps and services they choose.",
+    "url": "https://www.mmmayer.com/my-work/covie-casestudy",
+    "pass": 3
+   },
+   {
+    "quote": "Covie Revenue, Funding & Valuation - prospeo.io — Covie has revenue of $256,665, estimated valuation of $821,328, $3,200,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/covie-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Covie 2026 Company Profile: Valuation, Funding & Investors ...Covie Revenue 2024: $1M Est. ARR, $3M Valuation - getlatka.comHow Covie hit $1M revenue with a 6 person team in 2024.COVIE — Company Profile | The Company CheckCovie Funding History, Valuation and Investors - aVentureCovie Company Profile: Financials, Valuation, and Growth — Information on valuation, funding, cap tables, investors, and ",
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "pass": 3
+   },
+   {
+    "quote": "Covie Revenue 2024: $1M Est. ARR, $3M Valuation - getlatka.com — Apr 10, 2025 · Covie 2024 estimated revenue: $1M ARR. Valuation: $3M. 6 employees. Industry: Other Insurance Software. Founded 2020 Updated Apr 10, 2025.",
+    "url": "https://getlatka.com/companies/covie.com",
+    "pass": 3
+   },
+   {
+    "quote": "How Covie hit $1M revenue with a 6 person team in 2024. — Covie CEO Trent Harvey shares how Covie grew to $1M over the past 5 years. Covie has bootstrapped. See Covie growth here.",
+    "url": "https://getlatka.com/companies/covie.com/team",
+    "pass": 3
+   },
+   {
+    "quote": "COVIE — Company Profile | The Company Check — COVIE is a company based in Illinois City (United States) founded in 2003 by Ian Littman. COVIE has raised $4.67 million across 8 funding rounds from investors including Y Combinator.",
+    "url": "https://www.thecompanycheck.com/company/b/covie/rmcprwarim1vti1fn",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Covie (@covie_93) / X \"Do not judge me by my successes, judge me by how many times I fell down and got back up again\" - Nelson Mandela Threads: covie_93 #FBR",
+    "url": "https://x.com/covie_93",
+    "pass": 3
+   },
+   {
+    "quote": "Coach Covie Mitchell (@covie93) / X Show Coach Covie Mitchell @covie93 Mar 12, 2022 Congratulations to @BenBluitt For committing to Randolph Macon College 🔥🔥 @RMCfootball",
+    "url": "https://x.com/covie93",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Covie (@covie_93) / X \"Do not judge me by my successes, judge me by how many times I fell down and got back up again\" - Nelson Mandela Threads: covie_93 #FBR",
+    "url": "https://x.com/covie_93/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "Covie on X: \"A Democrat running for office must provide ... A Democrat running for office must provide detailed plans on how to fix every issue while a Republican running for office just need to come up with a nickname for their opponent.",
+    "url": "https://x.com/covie_93/status/2060181439321166275",
+    "pass": 3
+   },
+   {
+    "quote": "Covie on X: \"Lie so outrageous she had to remove the cross ... Aug 11, 2026 · Lie so outrageous she had to remove the cross from around her neck because it would burn her.",
+    "url": "https://x.com/covie_93/status/2087037605506343422",
+    "pass": 3
+   },
+   {
+    "quote": "Covie on X: \"He looks like a normal older version of himself ... Oct 8, 2026 · He looks like a normal older version of himself while she looks like a whole different person.",
+    "url": "https://x.com/covie_93/status/2107987650158244006",
+    "pass": 3
+   },
+   {
+    "quote": "Covie on X: \"If a Democratic first lady did this fox news ... 1 day ago · If a Democratic first lady did this fox news would have ran 20 segments already calling it a war on Christmas.",
+    "url": "https://x.com/covie_93/status/2127486948705001810",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Covie - LinkedIn Covie Software Development Austin, TX 339 followers We're connecting innovators to the insurance industry. Follow Report this company",
+    "url": "https://www.linkedin.com/company/covie-io",
+    "pass": 3
+   },
+   {
+    "quote": "The Covie | LinkedIn Covie is a coliving space designed to create collaborative and inspiring environments that bring out the best in people. At the heart, Covie celebrates community living that builds meaningful...",
+    "url": "https://in.linkedin.com/company/the-covie",
+    "pass": 3
+   },
+   {
+    "quote": "Covie Stanwick Smith - Constructor | LinkedInCovie Marketing - Co- Living Spaces | LinkedInCovie Nangkil - Phoenix Publishing House, Inc. | LinkedInCovie Paulo Ronquillo, MA - National University - Philippines ...Covie Mackried - -- | LinkedIn View Covie Stanwick Smith’s profile on LinkedIn, a professional community of 1 billion members. Co- Living Spaces · Experience: The Covie · Location: Pune D",
+    "url": "https://www.linkedin.com/in/covie-stanwick",
+    "pass": 3
+   },
+   {
+    "quote": "Covie Marketing - Co- Living Spaces | LinkedIn Co- Living Spaces · Experience: The Covie · Location: Pune District · 12 connections on LinkedIn. View Covie Marketing’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://in.linkedin.com/in/covie-marketing-36a177274",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "COVIE - FacebookThe Covie | Pune - FacebookCovie | Austin TX - FacebookCovie Mitchell - FacebookCovie Mochi - FacebookCovie Moore - FacebookJohncovie Mandriza - Facebook COVIE, Tyler. 2,559 followers. Covie is a collective of musicians, songwriters, artists and other creators \"banding\" together to tr At COVIE, life goes beyond four walls; it’s a space where comfort meets community, and convenience",
+    "url": "https://www.facebook.com/covietheband/",
+    "pass": 3
+   },
+   {
+    "quote": "The Covie | Pune - FacebookCovie | Austin TX - FacebookCovie Mitchell - FacebookCovie Mochi - FacebookCovie Moore - FacebookJohncovie Mandriza - Facebook At COVIE, life goes beyond four walls; it’s a space where comfort meets community, and convenience meets connection. Experience modern coliving with us, designed for young professionals and students who dream big and live smart. Aug 18, 2020 · Co",
+    "url": "https://www.facebook.com/thecovie/",
+    "pass": 3
+   },
+   {
+    "quote": "Covie | Austin TX - FacebookCovie Mitchell - FacebookCovie Mochi - FacebookCovie Moore - FacebookJohncovie Mandriza - Facebook Aug 18, 2020 · Covie, Austin. 174 likes. Covie Car Seat Cover Jun 10, 2026 · Covie Mitchell. 3,007 followers · 1 talking about this. Digital creator Covie Mochi is on Facebook. Join Facebook to connect with Covie Mochi and others you may know. Facebook gives people the pow",
+    "url": "https://www.facebook.com/covieme/",
+    "pass": 3
+   },
+   {
+    "quote": "Covie Mitchell - Facebook Jun 10, 2026 · Covie Mitchell. 3,007 followers · 1 talking about this. Digital creator",
+    "url": "https://www.facebook.com/covie93/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.covie.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.covie.com/solutions/agents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.covie.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.covie.com/pricing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://api.covie.io/v1/provider_logos/dh-iys.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://api.covie.io/v1/provider_logos/geico.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://api.covie.io/v1/provider_logos/statefarm.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://api.covie.io/v1/provider_logos/progressive.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9E%8B%E3%82%B3%E3%83%AD%E3%83%8A%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9%E6%84%9F%E6%9F%93%E7%97%87_(2019%E5%B9%B4)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9E%8B%E3%82%B3%E3%83%AD%E3%83%8A%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9%E6%84%9F%E6%9F%93%E7%97%87%E3%81%AE%E4%B8%96%E7%95%8C%E7%9A%84%E6%B5%81%E8%A1%8C_(2019%E5%B9%B4-)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://covue.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000164708_00079.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishibashi-legal.com/f_corp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cov.com/en/regions/asia/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/COVID-19_vaccination_in_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mainichi.jp/english/covid19",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://covue.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coveo.com/en/company/customers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/373896511_Impact_of_COVID-19_on_the_Manufacturing_Industry_A_Case_Study_of_3M_Company/fulltext/652b13e20e4a1710e5097b14/Impact-of-COVID-19-on-the-Manufacturing-Industry-A-Case-Study-of-3M-Company.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mmmayer.com/my-work/covie-casestudy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/covie-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/458160-04",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/covie.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/covie.com#team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/covie_93",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/covie93",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/covie_93/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/covie_93/status/2060181439321166275",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/covie-io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/the-covie",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/covie-stanwick",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/covie-marketing-36a177274",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/covietheband/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thecovie/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/covieme/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/covie93/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/covie_93",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/covie_93/status/2087037605506343422",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/covie_93/status/2107987650158244006",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/covie_93/status/2127486948705001810",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Covie 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/新型コロナウイルス感染症_(2019年)",
+    "https://ja.wikipedia.org/wiki/新型コロナウイルス感染症の世界的流行_(2019年-)",
+    "https://covue.com/",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000164708_00079.html",
+    "https://www.mhlw.go.jp/stf/covid-19/kokunainohasseijoukyou.html",
+    "https://japan-who.or.jp/factsheets/factsheets_type/coronavirus-disease-covid-19/",
+    "https://id-info.jihs.go.jp/niid/ja/typhi-m/iasr-reference/10182-492r06.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Covie 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.ishibashi-legal.com/f_corp/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.cov.com/en/regions/asia/japan",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.oliverwyman.com/jp.html",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Covie Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Japan",
+    "https://en.wikipedia.org/wiki/COVID-19_vaccination_in_Japan",
+    "https://mainichi.jp/english/covid19",
+    "https://covue.com/",
+    "https://www.covie.com/",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000164708_00079.html",
+    "https://www.mhlw.go.jp/stf/covid-19/kokunainohasseijoukyou.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Covie manufacturing customer case study",
+   "results": [
+    "https://www.coveo.com/en/company/customers",
+    "https://www.researchgate.net/publication/373896511_Impact_of_COVID-19_on_the_Manufacturing_Industry_A_Case_Study_of_3M_Company/fulltext/652b13e20e4a1710e5097b14/Impact-of-COVID-19-on-the-Manufacturing-Industry-A-Case-Study-of-3M-Company.pdf",
+    "https://www.covie.com/",
+    "https://www.mmmayer.com/my-work/covie-casestudy",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596861/",
+    "https://www.researchgate.net/publication/368735093_A_Lean_Six_Sigma_case_study_to_improve_the_manufacturing_process_affected_during_COVID-19",
+    "https://www.nsc.org/getmedia/3a3421c0-7b25-4826-bd68-381d9ae35ac5/safer-case-study-ppe.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Covie white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Covie founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/covie-revenue",
+    "https://pitchbook.com/profiles/company/458160-04",
+    "https://getlatka.com/companies/covie.com",
+    "https://getlatka.com/companies/covie.com/team",
+    "https://www.thecompanycheck.com/company/b/covie/rmcprwarim1vti1fn",
+    "https://aventure.vc/companies/covie-austin-tx-us/fundraising",
+    "https://www.privco.com/company/covie"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Covie",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Covie",
+   "results": [
+    "https://x.com/covie_93",
+    "https://x.com/covie93",
+    "https://x.com/covie_93/with_replies",
+    "https://x.com/covie_93/status/2060181439321166275",
+    "https://x.com/covie_93/status/2087037605506343422",
+    "https://x.com/covie_93/status/2110484347882995988",
+    "https://x.com/covie_93/status/2071965610716565954"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Covie",
+   "results": [
+    "https://www.linkedin.com/company/covie-io",
+    "https://in.linkedin.com/company/the-covie",
+    "https://www.linkedin.com/in/covie-stanwick",
+    "https://in.linkedin.com/in/covie-marketing-36a177274",
+    "https://ph.linkedin.com/in/covie-nangkil-1b2a49344",
+    "https://ph.linkedin.com/in/coviepaulo",
+    "https://au.linkedin.com/in/covie-mackried-150458336"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Covie",
+   "results": [
+    "https://www.facebook.com/covietheband/",
+    "https://www.facebook.com/thecovie/",
+    "https://www.facebook.com/covieme/",
+    "https://www.facebook.com/covie93/",
+    "https://www.facebook.com/profile.php/?id=61555650031426",
+    "https://www.facebook.com/covie.moore/directory_personal_details/",
+    "https://www.facebook.com/Covie1234/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Covie note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Covie X 投稿",
+   "results": [
+    "https://x.com/covie_93",
+    "https://x.com/covie_93/status/2087037605506343422",
+    "https://x.com/covie_93/status/2107987650158244006",
+    "https://x.com/covie_93/status/2127486948705001810",
+    "https://x.com/covie_93/status/2113136339889602591",
+    "https://x.com/covie_93/status/2102943515361812487",
+    "https://x.com/covie_93/status/2060910372014445002"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部39頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部39頁・検索12回）"
+ }
+}

@@ -1,0 +1,575 @@
+{
+ "name": "協和合金工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T11:07:32.628351+00:00",
+ "official_url": "http://www.kgoukin.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒270-1406 千葉県白井市中433番地5",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "岩崎 雄至",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "36名（男子29名・女子7名）",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "アルミ砂型鋳物および金型鋳物 ガソリンスタンド用ポンプ本体、油量通報器本体、\n                        レッドサン容器本体、電動工具モーターケース、\n                        送風機ファンケース、ランマー本体、\n                        ダイヤモンド工具ホイール、小型駆動機本体、その他 アルミおよび亜鉛ダイカスト製品 ガソリンスタンド用流量計本体、農機具エンジン部品、\n                        油量通報器本体および部品、自動車部品、\n                        各種電気機器部品、その他 機械加工製品 印刷機器関連部品、原子力発電所関連部品、\n                        省力自動機組立製作、サーボモーター部品",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社キクチ精密／株式会社アスカイ ほか",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年商",
+    "value": "2025年 403百万円　2026年 415百万円",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "建物　工場及び独身寮",
+    "value": "3,112m²",
+    "url": "https://www.kgoukin.co.jp/plant/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "長年培った鋳造技術により、用途に応じた高品質な製品をご提供します",
+    "url": "https://www.kgoukin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状にも対応し、寸法精度と生産性を両立した製品を製造します",
+    "url": "https://www.kgoukin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト製品を中心に、長年培ってきた技術力で",
+    "url": "https://www.kgoukin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "品質と精度を大切にした製品づくりに取り組んでいます",
+    "url": "https://www.kgoukin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品やお見積もりに関するご相談は、",
+    "url": "https://www.kgoukin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "確かな技術を、製品へ",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト製品、機械加工製品まで一貫して対応しています",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や高い寸法精度が求められる製品についても、",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな用途に対応するアルミニウム砂型鋳製品です",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳物製品 1",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳物製品 2",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳物製品 3",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト製品 1",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト製品 2",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト製品 3",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工製品 1",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工製品 2",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工製品 3",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関するご相談・ご依頼・お見積りなど、",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "pass": 3
+   },
+   {
+    "quote": "ものはダイカスト鋳造でと、お客様のご要請に応じ様々な製品に",
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "油量通報器本体および部品、自動車部品、",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "世田谷区上野毛に於いて玉川自動車部品製作所として創業",
+    "url": "https://www.kgoukin.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳物一筋に自動車、家電、医療機器、農機具等の幅広い分野に果敢に",
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※ご連絡・お問い合わせは17時までにお願いします",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話またはお問い合わせよりご連絡ください",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話またはお問い合わせよりご連絡ください",
+    "url": "https://www.kgoukin.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話またはお問い合わせよりご連絡ください",
+    "url": "https://www.kgoukin.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話またはお問い合わせよりご連絡ください",
+    "url": "https://www.kgoukin.co.jp/plant/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "形状が複雑で小ロットのものは砂型鋳物で、高精度でロットの大きい",
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 協和合金工業株式会社 — 会社概要 - 協和合金工業株式会社 協和合金工業株式会社 https://www.kgoukin.co.jp > about",
+    "url": "https://www.kgoukin.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "協和合金工業 | 企業 情報 - イプロス ものづくり — 協和合金工業 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "pass": 3
+   },
+   {
+    "quote": "協和合金工業 株式 会社 のキャリア・企業 情報 — 協和合金工業 株式 会社 のキャリア・企業 情報 Indeed https://jp.indeed.com > cmp > 協和合金工業株式会社-1",
+    "url": "https://jp.indeed.com/cmp/%E5%8D%94%E5%92%8C%E5%90%88%E9%87%91%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-1",
+    "pass": 3
+   },
+   {
+    "quote": "協和合金工業 株式会社｜アルミ鋳造・ダイカスト・機械加工 — 協和合金工業 株式会社｜アルミ鋳造・ダイカスト・機械加工 協和合金工業株式会社 https://www.kgoukin.co.jp",
+    "url": "https://www.kgoukin.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "協和合金工業 | 企業情報 - イプロス ものづくり — 協和合金工業 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "pass": 3
+   },
+   {
+    "quote": "協和合金工業 株式会社 - 製造業チャンネル — 協和合金工業 株式会社 - 製造業チャンネル 製造業チャンネルポータルサイト https://seizogyo-channel.com > seizogyo > kgoukin-co-jp",
+    "url": "https://seizogyo-channel.com/seizogyo/kgoukin-co-jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kgoukin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/plant/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-cast-01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-cast-02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-cast-03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-diecast-01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-diecast-02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-diecast-03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-machine-01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-machine-02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/product-machine-03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/history/history-1960-01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/history/history-1960-02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgoukin.co.jp/images/history/history-1960-03.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kyowa-gokin.com/mold",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2061223/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowagokin.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2115985/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyowagokin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "協和合金工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kyowa-gokin.com/mold",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/company/detail/2061223/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.kgoukin.co.jp/product/",
+    "https://www.kgoukin.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "協和合金工業 会社概要 事業内容",
+   "results": [
+    "https://www.kgoukin.co.jp/about/",
+    "https://kyowagokin.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2115985/",
+    "https://jp.indeed.com/cmp/%E5%8D%94%E5%92%8C%E5%90%88%E9%87%91%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-1",
+    "https://syukatsu-kaigi.jp/companies/80303",
+    "https://en-gage.net/kgoukin_saiyo/",
+    "https://salesnow.jp/db/companies/jcb1rp7k5c7aa7vtw",
+    "https://www.idec.or.jp/support/supportcase_info.html?id=21",
+    "https://clients.itszai.jp/4d5463354d513d3d/job/32?ref=true",
+    "https://kgoukin.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "協和合金工業 お問い合わせ メール",
+   "results": [
+    "https://www.kgoukin.co.jp/",
+    "https://mono.ipros.com/company/detail/2115985/",
+    "https://kyowagokin.co.jp/",
+    "https://www.kyowa-uj.com/contact/",
+    "https://seizogyo-channel.com/seizogyo/kgoukin-co-jp/",
+    "https://kgoukin-recruit.com/",
+    "https://matching.idec.or.jp/%E5%8D%94%E5%92%8C%E5%90%88%E9%87%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://kyowa2.co.jp/?page_id=379",
+    "https://www.kyowa-mfg.com/contact",
+    "https://kyowagokin.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 協和合金工業",
+   "results": [
+    "https://note.com/td_group_pr/n/n52b925e656c4",
+    "https://note.com/keitafukui/n/ne8ccdddda81b",
+    "https://note.com/dimo_workwear/n/ne8f1c1005252",
+    "https://note.com/hirokimiyano/n/n2066533e738a",
+    "https://note.com/clipcorporation/n/n789dfc79b761",
+    "https://note.com/happy_hebe580/n/ndfdf1e7f579a",
+    "https://note.com/kazuhiko0317/n/n0c564b126b8e",
+    "https://note.com/utsu_taro/n/nda426f310496",
+    "https://note.com/kosuketsubota/n/n949a69ec87ea",
+    "https://note.com/open_alpaca3797/n/nf4c499a30f5c"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 協和合金工業",
+   "results": [
+    "https://x.com/financial_lens/status/2118791352700088376",
+    "https://x.com/tech_activator",
+    "https://x.com/MMTCJP",
+    "https://x.com/_sophiaracing_",
+    "https://x.com/higurashikanamo",
+    "https://jf.x.com/images/media-preview/2122842468819542135",
+    "https://about.x.com/en",
+    "https://x.com/Nikkan_BizLine/status/2112023736396173329",
+    "https://x.com/kyowacon",
+    "https://x.com/TDX_2020/status/1818077215227351400"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:linkedin.com 協和合金工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Wang/Ou",
+    "https://www.linkedin.com/pub/dir/%E3%81%97%E3%82%87%E3%81%86/%E3%81%8A%E3%81%86?trk=public_profile_samename-see-all",
+    "https://www.linkedin.com/pub/dir/%E7%A7%80%E4%B9%8B/+",
+    "https://www.linkedin.com/pub/dir/Hideyuki/Komatsu",
+    "https://www.linkedin.com/pub/dir/+/Nurrachmat",
+    "https://jp.linkedin.com/in/%E8%B2%B4%E7%BE%A9-%E6%89%93%E7%94%B0-9b3884165",
+    "https://jp.linkedin.com/pub/dir/Hideyuki/Komatsu/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Daisuke/Haraguchi",
+    "https://jp.linkedin.com/pub/dir/%E7%A7%80%E4%B9%8B/+/jp-7672-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 協和合金工業",
+   "results": [
+    "https://www.facebook.com/admiexco/videos/%E5%8D%94%E5%92%8C%E5%90%88%E9%87%91%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E6%A8%A1%E5%9E%8B%E3%81%AE%E5%BE%A9%E6%B4%BB-%E5%9B%BA%E4%BD%93%E6%BD%A4%E6%BB%91a/193478171569488/",
+    "https://www.facebook.com/kyowa.manufacturer/",
+    "https://www.facebook.com/sakkou/videos/%E9%8A%85%E5%90%88%E9%87%91%E3%81%AE%E6%B1%8E%E7%94%A8%E6%97%8B%E7%9B%A4%E3%81%A7%E3%81%AE%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/442916497384792/",
+    "https://www.facebook.com/hokunez/posts/%E9%8A%85%E5%90%88%E9%87%91%E6%BA%B6%E8%A7%A3%E7%82%89%E3%81%AE%EF%BE%8A%EF%BE%9E%EF%BD%B0%EF%BE%85%EF%BD%B0%E6%9B%B4%E6%96%B0%E5%B7%A5%E4%BA%8B%E5%BE%8C%E3%81%AE%E8%A9%A6%E9%81%8B%E8%BB%A2%E8%AA%BF%E6%95%B4%E3%81%A7%E3%81%99%E5%87%84%E3%81%84%E5%8B%A2%E3%81%84%E3%81%A7%E7%87%83%E3%81%88%E3%81%A6%E3%81%BE%E3%81%99%E3%82%88%E3%81%AD%E3%83%BC%E3%81%A7%E3%82%82%E3%81%93%E3%81%AE%E7%82%8E%E3%81%8C%E3%81%A8%E3%81%A6%E3%82%82%EF%BD%BA%EF%BE%9D%EF%BE%8A%EF%BE%9F%EF%BD%B8%EF%BE%84%E3%81%AA%E6%AF%94%E4%BE%8B%E5%BC%8F%EF%BE%8A%EF%BE%9F%EF%BD%AF%EF%BD%B9%EF%BD%B0%EF%BD%BC%EF%BE%9E%EF%BE%8A%EF%BE%9E%EF%BD%B0%EF%BE%85%EF%BD%B0%E3%81%8B%E3%82%89%E7%B9%B0%E3%82%8A%E5%87%BA%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AA/841000921162010/",
+    "https://www.facebook.com/nikkankogyo.zasshi/",
+    "https://www.facebook.com/DaigenCorporation/posts/%E6%9C%AC%E6%97%A5%E3%81%AF%E9%9B%86%E5%A1%B5%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%A7%E3%81%99%E7%A7%BB%E5%8B%95%E5%BC%8F%E7%B0%A1%E6%98%93%E9%9B%86%E5%A1%B5%E6%A9%9F%E7%94%A8%E3%81%AE%E9%9B%86%E5%A1%B5%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B%E3%81%A7%E3%81%99%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%82%E3%82%8B%E9%88%B4%E6%9C%A8%E5%B7%A5%E6%A5%AD%E8%A3%BD%E3%83%80%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E3%83%A0%E3%83%A9%E3%82%B3%E3%82%B7%E8%A3%BD%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC%E5%8D%94%E5%92%8C%E8%A3%BD%E4%BB%96%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9%E3%81%AE%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%AE%E6%A9%9F%E6%A2%B0%E3%81%AB%E9%81%A9/2420910981328567/",
+    "https://www.facebook.com/AirwayMagazine/posts/2000%E5%B9%B4%E5%8D%94%E5%92%8C%E8%99%9F%E5%AE%A2%E6%A9%9F%E7%A9%BA%E9%9B%A3-%E8%B6%85%E9%9F%B3%E9%80%9F%E5%AE%A2%E6%A9%9F%E7%9A%84%E6%82%B2%E5%8A%87%E7%B5%82%E7%AB%A0-25%E5%B9%B4%E5%89%8D%E7%9A%842000%E5%B9%B47%E6%9C%8825%E6%97%A5%E5%8D%94%E5%92%8C%E8%99%9F%E8%B6%85%E9%9F%B3%E9%80%9F%E5%AE%A2%E6%A9%9F%E5%9C%A8%E6%B3%95%E5%9C%8B%E5%B7%B4%E9%BB%8E%E6%88%B4%E9%AB%98%E6%A8%82%E6%A9%9F%E5%A0%B4%E8%B5%B7%E9%A3%9B%E6%99%82%E7%99%BC%E7%94%9F%E8%87%B4%E5%91%BD%E7%A9%BA%E9%9B%A3%E6%88%90%E7%82%BA%E8%88%AA%E7%A9%BA%E5%8F%B2%E4%B8%8A%E6%9C%80%E6%82%B2%E6%85%98%E4%B8%94%E5%BD%B1%E9%9F%BF%E6%B7%B1%E9%81%A0/1170967551715549/",
+    "https://www.facebook.com/nikkankogyo.zasshi/photos/%E5%9E%8B%E6%8A%80%E8%A1%932025%E5%B9%B41%E6%9C%88%E5%8F%B7%E3%81%8C%E7%99%BA%E5%A3%B2%E4%B8%AD%E4%BB%8A%E6%9C%88%E3%81%AE%E7%89%B9%E9%9B%86%E3%81%AF%E6%A5%AD%E7%95%8C%E5%85%A8%E4%BD%93%E3%81%A7%E8%82%B2%E3%81%A6%E3%82%8B%E6%9C%AA%E6%9D%A5%E3%81%AE%E9%87%91%E5%9E%8B%E4%BA%BA%E6%9D%90%E3%81%A7%E3%81%99%E6%99%82%E4%BB%A3%E3%81%AE%E5%A4%89%E5%8C%96%E3%81%AB%E4%BC%B4%E3%81%A3%E3%81%A6%E3%82%88%E3%82%8A%E9%AB%98%E3%81%84%E8%80%90%E4%B9%85%E6%80%A7%E7%B2%BE%E5%BA%A6%E9%87%8F%E7%94%A3%E6%80%A7%E3%82%92%E5%90%88%E3%82%8F%E3%81%9B%E3%82%82%E3%81%A4%E9%87%91%E5%9E%8B%E3%81%8C%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8C%E3%81%9D%E3%82%8C%E3%82%92/1069778848494244/",
+    "https://www.facebook.com/groups/321573159269876/posts/1709795817114263/",
+    "https://www.facebook.com/協和合金-1349237791908682/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "協和合金工業 note 社長",
+   "results": [
+    "https://note.com/td_group_pr/n/n52b925e656c4",
+    "https://kyowagokin.co.jp/company/",
+    "https://www.kgoukin.co.jp/history/",
+    "https://kojomag.nikkan.co.jp/press/kishu/650",
+    "https://matching.idec.or.jp/%E5%8D%94%E5%92%8C%E5%90%88%E9%87%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://note.com/mobio_osaka/n/ndf27d8663533",
+    "https://www.chusho.meti.go.jp/keiei/sapoin/monozukuri300sha/2025/pdf_25/instance_07.pdf",
+    "https://www.fujiprint.com/voice/kyouwagoukin/",
+    "https://www.kgoukin.co.jp/",
+    "https://kgoukin.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "協和合金工業 X 投稿",
+   "results": [
+    "https://kyowagokin.co.jp/",
+    "https://www.kgoukin.co.jp/",
+    "https://clients.itszai.jp/4d5463354d513d3d/recruitments/12614",
+    "https://www.instagram.com/kyouwa_kk/",
+    "https://en-hyouban.com/company/10012186180/",
+    "https://jp.indeed.com/q-%E5%8D%94%E5%92%8C%E5%90%88%E9%87%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%B1%82%E4%BA%BA.html",
+    "https://kgoukin-recruit.com/recruit/",
+    "https://kojomag.nikkan.co.jp/press/kishu/650",
+    "https://x.com/kyowa_me",
+    "https://www.instagram.com/p/DUsVcDSku-i/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部7頁・検索9回）"
+ }
+}

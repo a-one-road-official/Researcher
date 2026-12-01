@@ -1,0 +1,470 @@
+{
+ "name": "株式会社郷製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:33:01.285858+00:00",
+ "official_url": "http://www.go-factory.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　　郷　純一",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社工場】 〒224-0025　神奈川県横浜市都筑区早渕3-30-30 >MAP TEL 045-590-2075　FAX 045-594-1345 【テクニカルセンター】 〒223-0057　神奈川県横浜市港北区新羽町686-2 >MAP TEL 045-718-5995",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・３D設計 ・製品開発 ・３Dプリンター ・試作 ・注型成形 ・射出成形 ・圧縮成形 ・金型製作 ・印刷 ・組立て",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品製作でのお悩みはお気軽にご用命、ご相談ください",
+    "url": "https://www.go-factory.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産性が低く大量生産に対応できないエポキシ樹脂に代表される熱硬化性樹脂の複合材料は製品価格が高額で使用実績も限られますが生産性の飛躍的な向上と大量生産への対応、コストダウンを目指すため 熱可塑性樹脂の複合材料を短時間で成形加工するプロセスを企業・大学と共同開発しました",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "材料(板材)を加熱して適温の金型でプレスするため成形サイクルが非常に速く、大きい製品や深さ がある製品に最適です",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロール材を使用するためカットが容易で製品形状にして金型に投入することで成形後のトリミングが不 要になります",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "カーボンコンポジット製品製作のお悩みを解決します",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "カーボンコンポジット製品(繊維強化複合材料)に特化したテクニカルセンターを2017 年にオープン",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "カーボン繊維の織物(クロス材)やガラス繊維織物、一方向性のUD材やスタンパブルシートとの組合せで用途に合わせた複合材量製品の設計製作に対応する当社の技術でお客様のニーズに合った製品製作のお悩みに役立ちたいと考えております",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "特にスーパーエンプラを使用した製品の設計加工を得意としておりますのでお気軽にご相談ください",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "家電から医療品、生活雑貨等の日常にあるプラスチック製品 汎用プラスチックからスーパーエンプラまで",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "絶縁性や難燃性、耐熱性を重視する製品に使用される熱硬化性プラスチック",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "様々な製品に合わせた設計、用途にあった素材を使用して加工いたします",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "主に重電やコネクター等の絶縁性や難燃性、耐熱性等を重視する製品",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品製作でのお悩みはお気軽にご用命、ご相談ください",
+    "url": "https://go-factory.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.go-factory.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://go-factory.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "時代の変化とともに、樹脂の種類や加工方法も多種多様になり、成形機や金型加工機等もOA化が進み、海外との技術差は縮まるばかりです",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産性が低く大量生産に対応できないエポキシ樹脂に代表される熱硬化性樹脂の複合材料は製品価格が高額で使用実績も限られますが生産性の飛躍的な向上と大量生産への対応、コストダウンを目指すため 熱可塑性樹脂の複合材料を短時間で成形加工するプロセスを企業・大学と共同開発しました",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "現行の熱硬化性樹脂成形用プレス機や金属鍛造プレス機を簡易的に改良して転用できるため専用金型と温調用コントローラーの導入のみで熱可塑性コンポジットの短時間成形が可能となります",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "専用金型を採用することにより樹脂を含浸させながらのホットプレス成形が可能",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "複合材料成形専用に開発されたソフトを使用し容易に条件設定",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "カーボンコンポジット製品(繊維強化複合材料)に特化したテクニカルセンターを2017 年にオープン",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "カーボン繊維の織物(クロス材)やガラス繊維織物、一方向性のUD材やスタンパブルシートとの組合せで用途に合わせた複合材量製品の設計製作に対応する当社の技術でお客様のニーズに合った製品製作のお悩みに役立ちたいと考えております",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "エポキシ樹脂、フェノール樹脂、ウレタン樹脂、不飽和プリエステル 等",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラを使用した設計加工に対応いたします",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "特にスーパーエンプラを使用した製品の設計加工を得意としておりますのでお気軽にご相談ください",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "家電から医療品、生活雑貨等の日常にあるプラスチック製品 汎用プラスチックからスーパーエンプラまで",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "フェーノール樹脂、エポキ樹脂、不飽和ポリエステル樹脂(SMC BMC)、ユリア樹脂、メラミン樹脂、 ジアリル樹脂 等",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "時代の変化とともに、樹脂の種類や加工方法も多種多様になり、成形機や金型加工機等もOA化が進み、海外との技術差は縮まるばかりです",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関電化製品メーカー、自動車関連メーカー、樹脂化学メーカー、照明機器メーカー、成形加工メーカー、金属加工メーカー、プレス機メーカー、大学・研究所等の公共機関",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "現行の熱硬化性樹脂成形用プレス機や金属鍛造プレス機を簡易的に改良して転用できるため専用金型と温調用コントローラーの導入のみで熱可塑性コンポジットの短時間成形が可能となります",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "専用金型を採用することにより樹脂を含浸させながらのホットプレス成形が可能",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "安定的に金型温度を制御するために独立し16チャンネルを装備",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "材料(板材)を加熱して適温の金型でプレスするため成形サイクルが非常に速く、大きい製品や深さ がある製品に最適です",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロール材を使用するためカットが容易で製品形状にして金型に投入することで成形後のトリミングが不 要になります",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産に適用した 3D 設計、金型制作から加工までワンストップで対応しております",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "歯科医院｜矯正用マウスピースの設計、加工作成",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "家電から医療品、生活雑貨等の日常にあるプラスチック製品 汎用プラスチックからスーパーエンプラまで",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットから対応いたします 設計段階のプロトタイプなどもお任せください",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットから対応いたしますので設計段階のプロトタイプなどもお任せください",
+    "url": "https://www.go-factory.jp/business.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社郷製作所 — 1960年の創業から半世紀以上にわたって プラスチックと共に歩んできた郷製作所は 日本人の勤勉さや誠実さ親切な気配りによって 作られるものを日本のものづくりと捉え おもてなしの心を持ってお互いに 心地よく楽しい仕事になるようにと考えています。",
+    "url": "https://go-factory.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社郷製作所 — ご挨拶 郷製作所は創業以来、半世紀以上にわたりプラスチックと共に歩んできました。 時代の変化とともに、樹脂の種類や加工方法も多種多様になり、成形機や金型加工機等もOA化が進み、海外との技術差は縮まるばかりです。",
+    "url": "https://www.go-factory.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社東郷製作所 — 会社概要 会社概要 社名 株式会社東郷製作所 創業 1881年 (明治14年) 設立 1947年 (昭和22年) 所在地 〈本社〉 〒470-0162 愛知県愛知郡東郷町大字春木字蛭池1番地 TEL 0561-38-1111 (代) 代表者 代表取締役社長 相羽 繁生 資本金 3億400万円 売上高 427億円 (2025年) 業務内容",
+    "url": "https://www.togoh.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社郷製作所（神奈川県）の会社概要・役員 | Compalyze — 事業概要 株式会社郷製作所は、同社が培ったプラスチック加工技術を基盤に、3D設計、製品開発、3Dプリンターによる試作、注型・射出・圧縮成形、金型製作、印刷、組立てを手掛ける。",
+    "url": "https://compalyze.co.jp/company/7020002088975",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.go-factory.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.go-factory.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.go-factory.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.go-factory.jp/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.go-factory.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://go-factory.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dokko.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://go-factory.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gohshoji.com/company/outline",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "郷製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://go-factory.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.dokko.com/product.html",
+    "https://www.go-factory.jp/company.html",
+    "https://takiguchi-seisakusyo.co.jp/prototype-small-lot/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "http://www.agata-ss.co.jp/small/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "郷製作所 会社概要 事業内容",
+   "results": [
+    "https://www.go-factory.jp/company.html",
+    "https://go-factory.jp/",
+    "https://www.gohshoji.com/company/outline",
+    "https://www.togoh.co.jp/company/",
+    "https://compalyze.co.jp/company/7020002088975",
+    "https://www.togoh.co.jp/",
+    "https://www.gohshoji.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "郷製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 郷製作所",
+   "results": [
+    "https://note.com/natsu7o/n/nf612fef3308a",
+    "https://note.com/murata_pr/n/ne086a53ca4e2",
+    "https://note.com/freedomcgr/n/n4d66dcd1eb61",
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://note.com/kenshi44/n/n4c3cb46a30bd",
+    "https://note.com/saito_optical/n/nae4ca966773c",
+    "https://note.com/clipcorporation/n/n4f1e0cdc925a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 郷製作所",
+   "results": [
+    "https://x.com/hama_seisaku/status/2122145415634317568",
+    "https://x.com/hama_seisaku",
+    "https://x.com/198ahiru/status/2073622566284198050",
+    "https://x.com/Haruwo_Factory",
+    "https://x.com/NagakuraMfg",
+    "https://x.com/hiromigostaff",
+    "https://x.com/pikarukun_22"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 郷製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 郷製作所",
+   "results": [
+    "https://www.facebook.com/people/郷古製作所合同会社/100032074311952/",
+    "https://www.facebook.com/sato.kazuya.9/",
+    "https://www.facebook.com/konoyatai/",
+    "https://www.facebook.com/tokyobar486/",
+    "https://www.facebook.com/HakusanInc/",
+    "https://www.facebook.com/people/郷坪製作所/100008447974361/",
+    "https://www.facebook.com/profile.php/?id=100072447344573"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "郷製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.go-factory.jp/company.html",
+    "https://compalyze.co.jp/company/7020002088975",
+    "https://go-factory.jp/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.togoh.co.jp/company/",
+    "https://www.gohshoji.com/company/outline"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "郷製作所 X 投稿",
+   "results": [
+    "https://go-factory.jp/",
+    "https://x.com/hama_seisaku/status/2122145415634317568",
+    "https://x.com/hiiragi_magne/status/2054477204323741966",
+    "https://x.com/XGJChWTHpourzGr/status/2121516548909412540",
+    "https://x.com/keisisu_2025/status/2109157179051892758",
+    "https://x.com/kurage_n_osato/status/2078134268094738821",
+    "https://x.com/netatank/status/2115071214674923871"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

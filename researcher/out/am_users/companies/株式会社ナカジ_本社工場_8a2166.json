@@ -1,0 +1,260 @@
+{
+ "name": "株式会社ナカジ 本社工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:05:48.378824+00:00",
+ "official_url": "http://www.k-nakaji.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2091746/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は改善提案を得意とし、今ある製品をさらに魅力のある製品へと磨きあげます",
+    "url": "https://mono.ipros.com/company/detail/2091746/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2091746/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品から量産まで幅広く対応してますので、ご要望の際は、",
+    "url": "https://mono.ipros.com/company/detail/2091746/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "改善提案の実績と他社に負けない金型を保持している精密板金加工のナカジです",
+    "url": "https://mono.ipros.com/company/detail/2091746/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.k-nakaji.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkimfc.com/point/point1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2091746/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5012801002409",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mailform.naka-kogyo.co.jp/support/script/mailform/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakao-k.co.jp/otoiawase/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナカジ 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.nikkimfc.com/point/point1.html",
+    "https://nagatsu.co.jp/business/",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C/%E6%A8%B9%E8%84%82/",
+    "https://ja.nc-net.or.jp/company/119526/product/detail/272555/",
+    "https://www.kotaku.co.jp/service/",
+    "https://nissili.co.jp/all/topics/20351/",
+    "https://www.tnksanwa.co.jp/media/detail.html?id=3348",
+    "https://www.taikennet.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ナカジ 本社工場 会社概要 事業内容",
+   "results": [
+    "http://www.k-nakaji.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2091746/",
+    "https://compalyze.co.jp/company/5012801002409",
+    "https://eigyo-mfg.com/service/navi/company/ceXOfqM5sE0n",
+    "https://www.city.akishima.lg.jp/bussiness/shokogyo/1004773/1004775.html",
+    "https://www.nakamatic.co.jp/profile/overview.html",
+    "https://www.k-nkj.co.jp/company/index.html",
+    "https://www.naka-kogyo.co.jp/company/office.html",
+    "https://nakajima-industrial.co.jp/company/",
+    "http://www.k-nakaji.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ナカジ 本社工場 お問い合わせ メール",
+   "results": [
+    "http://www.k-nakaji.co.jp/contact/",
+    "https://mailform.naka-kogyo.co.jp/support/script/mailform/inquiry/",
+    "https://www.nakao-k.co.jp/otoiawase/",
+    "https://nakano-music.co.jp/customer/contact/",
+    "https://www.nakachika.com/contact",
+    "https://www.nagawa.co.jp/contacts",
+    "https://nakasho-jp.com/pages/3/",
+    "https://www.nakaya-kagaku.co.jp/contact/form",
+    "https://nakami1111.jp/contact/index.html",
+    "http://www.k-nakaji.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ナカジ 本社工場",
+   "results": [
+    "https://note.com/miyanaka/n/na78e93b856c1",
+    "https://note.com/lovely_curlew827/n/n3a7d5cf510bd",
+    "https://note.com/fine_gnu588/n/na82d275ef101",
+    "https://note.com/ma_watch/n/n71620b3f165c",
+    "https://note.com/mslog/n/nb2e213e35c30",
+    "https://note.com/daiko_saiyo/n/n4f649d1cebf8",
+    "https://note.com/lingualina/n/n2dfbf02fb53a",
+    "https://note.com/the_founders_lab/n/n68ca1f21aa75",
+    "https://note.com/shijimiota/n/n321e947d3065",
+    "https://note.com/snafkin547/n/n1a645b01c149"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ナカジ 本社工場",
+   "results": [
+    "https://x.com/coffeecafekoko/status/2122202026616697212",
+    "https://x.com/achilles_corp",
+    "https://x.com/Takashi81121214",
+    "https://x.com/chopico_camp",
+    "https://x.com/Shota007",
+    "https://x.com/RIE888",
+    "https://x.com/taku_cbf125",
+    "https://x.com/nnaakaji",
+    "https://x.com/nakaji0719",
+    "https://x.com/binbin_nakazy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com ナカジ 本社工場",
+   "results": [
+    "https://jp.linkedin.com/in/keiko-ishii-b02a1048",
+    "https://jp.linkedin.com/in/hirokuni-kanki/ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:facebook.com ナカジ 本社工場",
+   "results": [
+    "https://www.facebook.com/groups/497952177070330/",
+    "https://www.facebook.com/61585461374457/videos/%E7%AC%AC30%E5%9B%9Esst%E5%85%A8%E5%9B%BD%E7%B5%8C%E9%A8%93%E4%BA%A4%E6%B5%81%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97in%E5%8C%97%E6%B5%B7%E9%81%93%E9%96%8B%E5%82%AC%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A86%E6%97%A5%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF%E8%87%AA%E4%B8%BB%E4%BC%81%E7%94%BB%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E2%91%AB%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E4%BA%8B%E5%89%8D%E7%94%B3%E8%BE%BC%E3%81%AF%E7%B5%82%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E5%BD%93%E6%97%A5%E5%8F%82%E5%8A%A0%E3%82%82%E5%8F%AF%E8%83%BD%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%A6/1070863788606775/",
+    "https://www.facebook.com/61585461374457/videos/%E7%AC%AC30%E5%9B%9Esst%E5%85%A8%E5%9B%BD%E7%B5%8C%E9%A8%93%E4%BA%A4%E6%B5%81%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97in%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E5%AE%A3%E4%BC%9D%E5%8B%95%E7%94%BB%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF%E8%87%AA%E4%B8%BB%E4%BC%81%E7%94%BB%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E2%91%A3%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E7%8F%BE%E5%9C%A8%E4%BA%8B%E5%89%8D%E5%8F%82%E5%8A%A0%E7%94%B3%E8%BE%BC%E3%81%BF%E3%82%92%E5%8F%97%E3%81%91%E4%BB%98%E3%81%91%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%AE%E3%81%A7%E3%81%9C%E3%81%B2%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF/1721615312302679/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "ナカジ 本社工場 note 社長",
+   "results": [
+    "https://note.com/nakajiroast",
+    "https://note.com/nakajiii226/n/n6a0f05e7d5f7",
+    "https://x.com/nobuhouse",
+    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B3%B6%E5%A4%A7%E4%BB%8B_(%E8%B5%B7%E6%A5%AD%E5%AE%B6%E3%83%BBYouTuber)",
+    "https://note.com/mslog/n/nb2e213e35c30",
+    "https://x.com/1024dai5",
+    "https://toradfes.com/",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ナカジ 本社工場 X 投稿",
+   "results": [
+    "https://x.com/Bankin_Nakaji",
+    "https://www.youtube.com/post/UgkxKJ4Xb48KGRKo_XKf6NoFRqNWzNoWSkyF",
+    "https://x.com/yougashi_eMitas/reposts",
+    "https://myownlife.blog/batman_begins/",
+    "https://lif-odekakebu.com/%E3%81%AA%E3%81%8B%E3%81%98%E3%81%AE%E6%97%A5%E5%B8%B8/26852/",
+    "https://x.com/nakajima3371",
+    "https://andfactory.co.jp/news/post-3603/",
+    "https://lee.hpplus.jp/100nintai/2996516/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

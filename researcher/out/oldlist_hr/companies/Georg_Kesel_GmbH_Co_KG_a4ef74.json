@@ -1,0 +1,1007 @@
+{
+ "name": "Georg Kesel GmbH & Co. KG",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T11:19:15.595655+00:00",
+ "official_url": "https://kesel.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "dominic.wagner@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "sales@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "robert.schumi@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "lisa.gumbert@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "service@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "paul.koehn@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "jinchun.feng@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "michael.zeller@kesel.com",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "KESEL – Präzisions-Sägemaschinen vom Weltmarktführer",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Produkte anschauen",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinen für die Sägebandproduktion – auf ganzer Linie überlegen",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fräsen, Schleifen, Richten. KESEL liefert die komplette Fertigungslinie aus einer Hand. Perfekt abgestimmt auf Material, Zahnprofil und Stückzahl.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinen für die Zahnstangenproduktion – Fräsen und Schleifen",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinen für die Zahnstangen-Produktion – Fräsen und Schleifen",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Das X2T-Doppeltischsystem erlaubt hauptzeitparalleles Rüsten – für bis zu 2,7-mal mehr Produktivität auf derselben Stellfläche.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mehr Teile pro Schicht:",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Schnell wechseln, weniger Nebenzeit. Das Ergebnis: Millionen von Lenkwellen und Flanschen pro Jahr in konstant hoher Qualität.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KESEL entwickelt Spezialmaschinen für Fertigungsaufgaben, für die es noch keine Standardlösung gibt. Individuelle Konstruktion, präzise Abstimmung auf Material, Profil und Stückzahl – unsere Maschinenbaukompetenz ist bewährt und wir lieben es, neue Lösungen für Ihren Einsatzzweck zu entwickeln. Wenn Sie eine Anforderung haben, entwickeln wir die Maschine dazu.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Weniger Stillstand. Kurze Rüstzeiten. Stabile Prozesse. Wer sicher sein will, dass die Produktion läuft, braucht eine KESEL.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wiederholgenauigkeit auf das Tausendstel. Extrem hohes Tempo. Maximaler Output. Mit KESEL zieht Qualität in die Produktionshalle ein.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blitzschnell. Produktiv. Minimaler Materialverlust. KESEL Maschinen verzahnen auf Breiten bis 300 Millimeter das gesamte Spektrum an Zahnprofilen.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KESEL liefert Leistung – versprochen. Zykluszeit, Output und Qualität: Wir dokumentieren und garantieren Ihren Output. Ganz sicher – mit der KESEL Performance Garantie.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit modularen Servicebausteinen sorgen wir dafür, dass Ihre Anlage produktiv bleibt.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Besuchen Sie KESEL auf der IMTS 2026 und erleben Sie Spezialmaschinenbau für höchste Produktivität und Prozesssicherheit.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecken Sie KESEL Lösungen für präzise Fertigung und spezialisierte Maschinenkonzepte spezielle für den chinesischen Markt.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "19.–24. April 2027",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KESEL präsentiert auf der EMO Milano 2027 Hochleistungsmaschinen für anspruchsvolle Fräs- und Schleifprozesse.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bereit für mehr Produktivität?",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KESEL entwickelt und fertigt Fräs- und Schleifmaschinen für die Produktion von Sägebändern, Zahnstangen sowie Komponenten für die Automobilindustrie. Als Spezialist für Linearverzahnung liefert KESEL sowohl Einzelmaschinen als auch komplette Fertigungslinien.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ja. Wenn keine Standardmaschine Ihren Anforderungen entspricht, entwickeln wir gemeinsam mit Ihnen eine individuelle Lösung.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Produkte anschauen",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Exzellente Prozesse mit KESEL",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Wenn eine KESEL läuft, verändert sich das Ergebnis in Erfolg. Hürden werden zu Vorteilen. Erfahrung zu radikaler Präzision. KESEL Ingenieure verwandeln Prozesse weltweit in Erfolgsgeschichten.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "„Die beste Entscheidung. Eine fantastische Maschine, die unsere Produktion auf ein neues Niveau hebt. Der Service von KESEL mit der Niederlassung in China ist unschlagbar: kompetent, ohne Zeitverschiebung, immer erreichbar.“",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "MK Morse ist der Beweis, dass KESEL Maschinen für Langlebigkeit und höchste Präzision gebaut sind.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "YYC zählt zu den weltweit führenden Herstellern von Zahnstangenantrieben – und setzt dabei auf die neuesten Fräs- und Schleifmaschinen der KESEL R-Serie. Der gesamte Prozess läuft dank der ebenfalls von KESEL stammenden Automation nahezu mannlos.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "„Die Produktivität der neuen KESEL R-Serie ist unglaublich. Dank der Automatisierung, die wir ebenfalls direkt von KESEL bezogen haben, läuft unsere Zahnstangenfertigung praktisch mannlos. Wir sind sehr froh, uns für die KESEL-Lösung entschieden zu haben und mit KESEL einen langfristigen Partner gefunden zu haben.“",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "„Anforderungen verstehen, Lösungen finden.“ Diese Haltung von WESPA deckt sich mit KESEL. Das Unternehmen für Sägetechnologie auf höchstem Niveau investiert nicht nur in den Standort Deutschland. Sondern auch in eine Kesel B240M – für maximale Produktivität.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "„Nicht nur die Maschine selbst überzeugt. Auch die über viele Jahre aufgebaute Partnerschaft. Der After-Sales-Service sorgt bei uns dafür, dass KESEL-Anlagen rund um die Uhr produzieren.“",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Jede KESEL ist ein Unikat. Entwickelt, konstruiert und gefertigt in Kempten. Für die Komponenten setzen wir auf Partner, die unseren Anspruch teilen. Das Ergebnis: Vereinte Spitzenqualität aus Deutschland.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit ALO bietet KESEL vollständige Sägeband-Fertigungslinien als Turnkey-Lösung. Ein Ansprechpartner, ein System, eine Verantwortung. 225 Jahre Sägeband-Kompetenz treffen auf KESEL-Hochleistungsmaschinen. Das Ergebnis: Fertigungslinien, die perfekt kommunizieren.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Werkzeugkompetenz für präzise Prozesse.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit SAACKE verbindet KESEL ein gemeinsamer Anspruch an Präzision, Prozesssicherheit und industrielle Qualität. Als Spezialist für Präzisionswerkzeuge und Werkzeugschleiftechnologie ergänzt SAACKE das KESEL Netzwerk dort, wo zuverlässige Bearbeitungslösungen und langlebige Ergebnisse entscheidend sind.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "KESEL-Maschinen laufen weltweit. Immer in der Nähe: Partner, die jede Schraube kennen. Und blitzschnell antworten. In Ihrer Sprache. Für absolute Präzision. Entdecken Sie die Standorte von KESEL Maschinen:",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": ": Profis aus der spanenden Fertigung, Verzahntechnik oder mit starkem automotivem Netzwerk.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": ": Profis mit Zugang zu Sägebandherstellern, Schneidtechnik und Metallbearbeitung.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Ganz präzise Ihr Netzwerk?",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Schicken Sie uns Ihr Profil!",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Hoher Anspruch. Echte Partner.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Überall dort, wo Präzision entscheidet.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Profil schicken, durchstarten. Sie kennen den Maschinenbau, haben das Netzwerk in der Verzahn- oder Sägebandtechnik und den Willen zum Erfolg? Mail an sales@kesel.com – wir antworten blitzschnell.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Ja. Wir bringen Sie direkt mit Anwendern aus Ihrer Branche zusammen. Transparent und auf Augenhöhe. Sprechen Sie uns an.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Schlüsselfertig ohne Kompromisse. Von der ersten Skizze bis zur laufenden Linie. Ein Ansprechpartner, null Aufwand für Sie. Zusammen mit ALO liefern wir Ihnen eine komplette Sägebandproduktionslinie.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Nur über Qualität. Wir arbeiten mit Partnern, die unseren Exzellenzanspruch teilen. Höchste Präzision, absolute Verlässlichkeit. Das passt zu Ihnen? Unterlagen an",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "We have existed since 1889 and in the last few decades have specialised in linear toothing, namely within the bandsaw, gear rack and automotive industries as well as providing world-class clamping systems and technology to the wider machining industry.",
+    "url": "https://kb.kesel.com/en/knowledge/who-are-kesel",
+    "pass": 3
+   },
+   {
+    "quote": "Product, quantity, material. That’s all we need. You’ll receive initial feedback within 24 hours.",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "I hereby accept the data protection regulations*",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "*By submitting the form, your provided data will be processed by",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Maybachstraße 6, 87437 Kempten, for the purpose of processing your inquiry(s). Your data will be processed strictly for the intended purpose. Further information on the processing of your data can be found in our",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Head of Global Sales & Marketing",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and Sales Assistant",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service expressly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a message via an electronic communications network.",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical storage or access is necessary for the legitimate purpose of storing preferences that have not been requested by the subscriber or user.",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical storage or access used exclusively for anonymous statistical purposes. Without a court order, the voluntary consent of your internet service provider or additional records from third parties, the information stored or accessed for this purpose cannot, as a rule, be used on its own to identify you.",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical storage or access is required to create user profiles, to send advertising, or to track the user on a website or across multiple websites for similar marketing purposes.",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive – schnelles Rüsten, mehr liefern",
+    "url": "https://www.kesel.com/",
+    "pass": 1
+   },
+   {
+    "quote": ": Profis aus der spanenden Fertigung, Verzahntechnik oder mit starkem automotivem Netzwerk.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co KG, known around the world as 'Kesel', is a machine tool and machine vise manufacturer based in Kempten, Bavaria.",
+    "url": "https://kb.kesel.com/en/knowledge/who-are-kesel",
+    "pass": 3
+   },
+   {
+    "quote": "We have existed since 1889 and in the last few decades have specialised in linear toothing, namely within the bandsaw, gear rack and automotive industries as well as providing world-class clamping systems and technology to the wider machining industry.",
+    "url": "https://kb.kesel.com/en/knowledge/who-are-kesel",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Fahrzeugteile",
+    "url": "https://www.proalpha.com/de/proalpha-referenzen/georg-kesel-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Development & manufacturing in Kempten",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "KESEL has grown from a family business. For decades, we have lived and breathed milling and grinding machines for saw bands, racks and the automotive sector. Control systems, drives and mechanics: every design embodies the highest level of engineering.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "KESEL stands for precision that drives performance. We make our customers the most efficient manufacturers in their industry.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "We make precision manufacturing simple, efficient and economical. With systems that think along and self-regulate. Our cutting and gearing machines are easy to operate, can be used worldwide and remain reliable for the long term.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "We create intelligent systems as the foundation for precise and reliable industrial manufacturing—serving people, conserving resources and securing the future for the next generation.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Kesel Germany | Apprenticeship as an Industrial Mechanic (m/f/d) for industrial engineering",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Kesel Germany | Apprenticeship as an Electronics Technician (m/f/d) for industrial engineering",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "One goal: to strengthen industrial technology leaders for the long term.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "What does KESEL do differently from large manufacturers?",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "KESEL is part of the GESCO Group, an alliance of leading industrial companies. For our customers, that means the stability of a strong corporate group—combined with the flexibility and closeness of a specialised mid-sized company.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Our machines are used wherever maximum precision in linear gearing is required—among others in mechanical engineering, the automotive industry, aerospace, and other high-tech applications.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Profil schicken, durchstarten. Sie kennen den Maschinenbau, haben das Netzwerk in der Verzahn- oder Sägebandtechnik und den Willen zum Erfolg? Mail an sales@kesel.com – wir antworten blitzschnell.",
+    "url": "https://www.kesel.com/kunden-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Email: dominic.wagner@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: sales@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: robert.schumi@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: lisa.gumbert@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: service@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: info@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: paul.koehn@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: jinchun.feng@kesel.com",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Receive an e-mail notification on relevant upcoming German trade fair presentations",
+    "url": "https://cimt.german-pavilion.com/en/sites/exhibitors/118225",
+    "pass": 3
+   },
+   {
+    "quote": "Email: michael.zeller@kesel.com",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Georg Kesel GmbH & Co. KG - LinkedIn 日本 — Georg Kesel GmbH & Co. KG combines the strength and versatility of a global engineering company with the integrity and dependabilty of a family-established organisation. This fusion of capabilities allows us to work alongside our clients providing linear-tooth profiling products and services far exceeding market alternatives. Our commitment to our customer",
+    "url": "https://jp.linkedin.com/company/keselgroup",
+    "pass": 3
+   },
+   {
+    "quote": "Since when does Kesel exist? — Georg Kesel GmbH & Co. KG was founded by Georg Kesel in Kempten in 1889. This was the beginning of today's internationally operating company, which was characterized by innovative strength from the very beginning. As early as 1939, we built the largest circular dividing machine in the world and exported machines as far as Japan.",
+    "url": "https://kb.kesel.com/en/knowledge/seit-wann-gibt-es-kesel",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG / CIMT 2025 — About us Georg Kesel GmbH & Co. KG is an internationally renowned manufacturer of machine tools for linear toothing. Our specialist milling and grinding machines are designed and manufactured by a team of experienced engineers in the group‘s headquarters in Bavaria. Supporting Kesel‘s global operations and international customers are regional subsidiaries in",
+    "url": "https://cimt.german-pavilion.com/en/sites/exhibitors/118225",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG | LinkedIn — Georg Kesel GmbH & Co. KG combines the strength and versatility of a global engineering company with the integrity and dependabilty of a family-established organisation. This fusion of ...",
+    "url": "https://www.linkedin.com/company/keselgroup",
+    "pass": 3
+   },
+   {
+    "quote": "Anwenderbericht: Georg Kesel GmbH & Co. KG | Proalpha — Proalpha optimiert die Fertigungsprozesse der Georg Kesel GmbH durch integrierte Systeme, automatisierte CAD-Anbindungen und verbesserte Effizienz in der Produktion.",
+    "url": "https://www.proalpha.com/de/proalpha-referenzen/georg-kesel-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Kesel Connect — © 2021 Georg Kesel GmbH & Co. KG, a company of the GESCO-Group",
+    "url": "https://www.kesel.com/en/kesel-connect/",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG Information - RocketReach — Georg Kesel GmbH & Co. KG is a Machinery Manufacturing, Industrial Machinery & Equipment, and Industrial Supplies and Parts company located in Kempten, Bavaria with $1 million in revenue and 20 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/georg-kesel-gmbh-co-kg-profile_b4560502fcae5dc8",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel 2026 Company Profile: Valuation, Investors ...Georg Kesel GmbH & Co. KG (Kempten (Allgäu)) im Ranking der ...About KESEL – Global market leader since 1889Georg Kesel GmbH & Co. KG, Kempten, Germany - North DataGeorg Kesel GmbH & Co. KG Overview, Competitors, News, and ...Kesel - Crunchbase Company Profile & Funding — Information on acquisition, funding, investors, and executives for Ge",
+    "url": "https://pitchbook.com/profiles/company/122176-63",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG (Kempten (Allgäu)) im Ranking der ... — Apr 28, 2026 · Georg Kesel GmbH & Co. KG, Kempten (Allgäu): Umsatz, Mitarbeiter, Kennzahlen und Rang in der Firmendatenbank von DDW.",
+    "url": "https://die-deutsche-wirtschaft.de/unternehmen/georg-kesel-gmbh-co-kg-kempten-allgaeu/",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG, Kempten, Germany - North Data — Georg Kesel GmbH & Co. KG, Kempten, Germany, District Court of Kempten HRA 3166: Earnings, Patents, Revenue, Employees, Network, Financial information",
+    "url": "https://www.northdata.com/Georg+Kesel+GmbH+&+Co·+KG,+Kempten/HRA+3166",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service expressly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a message via an electronic communications network.",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical storage or access carried out solely for statistical purposes.",
+    "url": "https://www.kesel.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Karriere bei Proalpha",
+    "url": "https://www.proalpha.com/de/proalpha-referenzen/georg-kesel-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "For me, Kesel isn’t just an employer—it’s an important part of my life. A life without Kesel is possible, but it doesn’t make sense!",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision needs a strong foundation. That is why KESEL is part of the GESCO Group. Together with our sister company MAE, we pool expertise at international trade fairs.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Listed on the stock exchange",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "1,662 employees",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "€495 million in revenue",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "KESEL is part of the GESCO Group, an alliance of leading industrial companies. For our customers, that means the stability of a strong corporate group—combined with the flexibility and closeness of a specialised mid-sized company.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service expressly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a message via an electronic communications network.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical storage or access carried out solely for statistical purposes.",
+    "url": "https://www.kesel.com/en/about-us/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Georg Kesel GmbH & Co. KG - LinkedIn Georg Kesel GmbH & Co. KG combines the strength and versatility of a global engineering company with the integrity and dependabilty of a family-established organisation. This fusion of ...",
+    "url": "https://www.linkedin.com/company/keselgroup",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG | LinkedIn Georg Kesel GmbH & Co. KG combines the strength and versatility of a global engineering company with the integrity and dependabilty of a family-established organisation. This fusion of capabilities allows us to work alongside our clients providing linear-tooth profiling products and services far exceeding market alternatives. Our commitment to our customers and",
+    "url": "https://de.linkedin.com/company/keselgroup",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG | 领英 Georg Kesel GmbH & Co. KG combines the strength and versatility of a global engineering company with the integrity and dependabilty of a family-established organisation. This fusion of capabilities allows us to work alongside our clients providing linear-tooth profiling products and services far exceeding market alternatives. Our commitment to our customers and to th",
+    "url": "https://cn.linkedin.com/company/keselgroup",
+    "pass": 3
+   },
+   {
+    "quote": "Georg Kesel GmbH & Co. KG - LinkedIn From all of us at Kesel, from Bavaria, Wisconsin and Jiaxing, we would like to thank you for the past year, for your trust, for your support and for your loyalty and wish you a Merry Christmas and ...",
+    "url": "https://www.linkedin.com/posts/keselgroup_from-all-of-us-at-kesel-from-bavaria-wisconsin-activity-7143526017381388288-0tag",
+    "pass": 3
+   },
+   {
+    "quote": "Alexander Konz – CEO | LinkedInWho are Kesel?Who owns Kesel?Markus Boesch – Director Operations / Prokurist bei der Georg ...Georg Kesel GmbH & Co. KG’s Post - LinkedIn CEO · Berufserfahrung: Georg Kesel GmbH & Co. KG · Ausbildung: Professional School of Business & Technology, Hochschule Kempten · Standort: Kempten (Allgäu) · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Alexander Konz",
+    "url": "https://de.linkedin.com/in/alexander-konz-b69a6a106",
+    "pass": 3
+   },
+   {
+    "quote": "Dominic Wagner – Leitung Gesamtvertrieb bei Georg Kesel GmbH ...Georg Kesel GmbH & Co. KG - LinkedInBjörn Natterer - -- | LinkedInChristoph Spatz – Produktionsplanung & -steuerung | Georg ... Leitung Gesamtvertrieb bei Georg Kesel GmbH & Co. KG · Georg Kesel GmbH & Co. KG combines the strength and versatility of a global engineering company with the integrity and dependabilty of a family-establish",
+    "url": "https://de.linkedin.com/in/dominic-wagner-2b861b160",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Georg Kesel GmbH & Co. KG - Facebook Georg Kesel GmbH & Co. KG",
+    "url": "https://www.facebook.com/Georg-Kesel-GmbH-Co-KG-337744339432048/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kesel.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/kunden-partner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kesel.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/keselgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kb.kesel.com/en/knowledge/who-are-kesel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/en/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cimt.german-pavilion.com/en/sites/exhibitors/118225",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/keselgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kesel.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proalpha.com/de/proalpha-referenzen/georg-kesel-gmbh-co-kg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gesco.de/en/portfolio/kesel-gruppe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/en/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/georg-kesel-gmbh-co-kg-profile_b4560502fcae5dc8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/122176-63",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://die-deutsche-wirtschaft.de/unternehmen/georg-kesel-gmbh-co-kg-kempten-allgaeu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesel.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/keselgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/keselgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/keselgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/keselgroup_from-all-of-us-at-kesel-from-bavaria-wisconsin-activity-7143526017381388288-0tag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Georg-Kesel-GmbH-Co-KG-337744339432048/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/alexander-konz-b69a6a106",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/dominic-wagner-2b861b160",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Georg Kesel GmbH & Co. KG 日本 導入",
+   "results": [
+    "https://www.kesel.com/en/",
+    "https://www.kesel.com/",
+    "https://jp.linkedin.com/company/keselgroup",
+    "https://kb.kesel.com/en/knowledge/who-are-kesel",
+    "https://kb.kesel.com/en/knowledge/seit-wann-gibt-es-kesel",
+    "https://cimt.german-pavilion.com/en/sites/exhibitors/118225",
+    "https://pdf.directindustry.com/ja/pdf/georg-kesel-27204.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Georg Kesel GmbH & Co. KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.kesel.com/en/",
+    "https://www.kesel.com/en/contact/",
+    "https://cimt.german-pavilion.com/en/sites/exhibitors/118225",
+    "https://www.linkedin.com/company/keselgroup",
+    "https://en.industryarena.com/kesel/locations",
+    "https://in.linkedin.com/company/keselgroup",
+    "https://kb.kesel.com/en/knowledge/where-is-kesel-located-1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Georg Kesel GmbH & Co. KG Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Georg Kesel GmbH & Co. KG manufacturing customer case study",
+   "results": [
+    "https://www.kesel.com/en/",
+    "https://www.proalpha.com/de/proalpha-referenzen/georg-kesel-gmbh-co-kg",
+    "https://www.kesel.com/en/about-us/",
+    "https://gesco.de/en/portfolio/kesel-gruppe",
+    "https://www.linkedin.com/company/keselgroup",
+    "https://cimt.german-pavilion.com/en/sites/exhibitors/118225",
+    "https://nemade.in/kesel/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Georg Kesel GmbH & Co. KG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.kesel.com/en/",
+    "https://www.kesel.com/en/kesel-connect/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Georg Kesel GmbH & Co. KG founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/georg-kesel-gmbh-co-kg-profile_b4560502fcae5dc8",
+    "https://pitchbook.com/profiles/company/122176-63",
+    "https://die-deutsche-wirtschaft.de/unternehmen/georg-kesel-gmbh-co-kg-kempten-allgaeu/",
+    "https://www.kesel.com/en/about-us/",
+    "https://www.northdata.com/Georg+Kesel+GmbH+&+Co·+KG,+Kempten/HRA+3166",
+    "https://www.clodura.ai/directory/company/georg-kesel-gmbh-co-kg",
+    "https://www.crunchbase.com/organization/kesel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Georg Kesel GmbH & Co. KG",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/kentabright",
+    "https://note.com/kikakunotane/n/nace3e5075e54",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Georg Kesel GmbH & Co. KG",
+   "results": [
+    "https://x.com/J_Kessel",
+    "https://x.com/sodaqueee/status/2121594011270205792",
+    "https://jf.x.com/images/media-preview/2124142541297897750",
+    "https://x.com/KarlKesel",
+    "https://x.com/NateAtkins_/status/2126715764908478966",
+    "https://x.com/afkostka/status/2122728453673758979",
+    "https://x.com/financialjuice/status/2123123753659867242"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Georg Kesel GmbH & Co. KG",
+   "results": [
+    "https://www.linkedin.com/company/keselgroup",
+    "https://de.linkedin.com/company/keselgroup",
+    "https://cn.linkedin.com/company/keselgroup",
+    "https://www.linkedin.com/posts/keselgroup_from-all-of-us-at-kesel-from-bavaria-wisconsin-activity-7143526017381388288-0tag",
+    "https://de.linkedin.com/in/dominic-wagner-2b861b160",
+    "https://www.linkedin.com/posts/keselgroup_at-kesel-we-play-an-important-role-by-providing-activity-7216350996027850752-edLB",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7095312853510807554/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Georg Kesel GmbH & Co. KG",
+   "results": [
+    "https://www.facebook.com/Georg-Kesel-GmbH-Co-KG-337744339432048/",
+    "https://www.facebook.com/georg.kessel.5/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/georg.vk/",
+    "https://www.facebook.com/p/Kessel-GmbH-Co-KG-100054231291610/",
+    "https://www.facebook.com/kesseldeutschland/",
+    "https://www.facebook.com/MediaWerkstattBodensee/videos/georg-kesel-gmbh-co-kg-87437-kempten/1128640189184227/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Georg Kesel GmbH & Co. KG note 社長",
+   "results": [
+    "https://www.kesel.com/en/legal-notice/",
+    "https://www.kesel.com/en/",
+    "https://de.linkedin.com/in/alexander-konz-b69a6a106",
+    "https://kb.kesel.com/en/knowledge/who-are-kesel",
+    "https://kb.kesel.com/en/knowledge/who-owns-kesel",
+    "https://de.linkedin.com/in/markus-boesch-28915078",
+    "https://www.linkedin.com/posts/keselgroup_we-say-goodbye-to-the-ceo-mr-ralph-rumberg-activity-7209531905325604865-8k-0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Georg Kesel GmbH & Co. KG X 投稿",
+   "results": [
+    "https://www.kesel.com/en/",
+    "https://www.kesel.com/",
+    "https://kesselgmbh.de/",
+    "https://de.linkedin.com/in/dominic-wagner-2b861b160",
+    "https://www.linkedin.com/company/keselgroup",
+    "https://de.linkedin.com/in/christoph-spatz-453260234",
+    "https://www.linkedin.com/pub/dir/Björn/Natterer",
+    "https://kb.kesel.com/en/knowledge/who-are-kesel",
+    "https://kb.kesel.com/en/knowledge/who-owns-kesel",
+    "https://gesco.de/en/portfolio/kesel-gruppe"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 11
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "name": "大倉インダストリー株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T11:27:58.823105+00:00",
+ "official_url": "http://www.ohkuraindustry.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "佐倉　武伸",
+    "url": "https://ohkuraindustry.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒222-0001 神奈川県横浜市港北区樽町2-6-18 TEL：045－542－6111 FAX：045－544－1533",
+    "url": "https://ohkuraindustry.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "18名",
+    "url": "https://ohkuraindustry.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちは、常に新しい技術や製品開発に取り組み、",
+    "url": "https://ohkuraindustry.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン等のウエハのエッジ（ベベル）プロファイルの検査装置や、画像処理を応用した欠陥自動計測など、さまざまな分野で応用製品を手がけています",
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "10機種以上のテンションピックアップをラインナップ",
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "私共は、自社製品以外にOEM供給も請け負っております",
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品の設計・製造で培った、精密機器の製造スキルを発揮して幅広く対応いたします",
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "大倉インダストリー株式会社は、40年以上にわたり自社製品である高精度応力測定器を中心に、大手主要電機メーカーの製造ラインに測定器の納入実績があり、その間、高度な技術応用ならびに蓄積したノウハウを活かし、お客様へのソリューションを提供しております",
+    "url": "https://ohkuraindustry.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "オプトエレクトロニクス関連製品の開発設計・製造・販売",
+    "url": "https://ohkuraindustry.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "共焦点光学系（コンフォーカル光学系）を応用した計測機器、高精度撮像カメラおよび特殊照明を応用した計測機器、ラインイメージセンサを利用した高速高解像度の計測機器、特殊収差のレンズ設計を利用した専用レンズ搭載顕微鏡など光学とエレクトロニクスを融合させた製品の設計・製造・販売を行っております",
+    "url": "https://ohkuraindustry.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "精密ステージを含むメカトロニクス製品の部品選定・調達、依頼された装置の設計から製作を請け負っております",
+    "url": "https://ohkuraindustry.co.jp/works/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "主に、半導体検査装置、応力計測機器などの組立・配線・調整を行っています",
+    "url": "https://ohkuraindustry.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に、半導体検査装置、応力計測機器などの設計・組立・販売を行っています",
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "クリエートシステム（有）より自動車ブレーキ試験機など事業譲渡を受ける",
+    "url": "https://ohkuraindustry.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査装置などの電気回路設計者（アナログ・デジタル不問）",
+    "url": "https://ohkuraindustry.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査装置などの機械設計者（3D CAD SolidWorks使用経験者）",
+    "url": "https://ohkuraindustry.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査装置などの装置総合調整・メンテナンス作業者",
+    "url": "https://ohkuraindustry.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査装置などの測定機器の営業または営業アシスタントの募集",
+    "url": "https://ohkuraindustry.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査装置などの測定機器の組立・配線作業",
+    "url": "https://ohkuraindustry.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "大倉インダストリー公式Instagram開設のお知らせ",
+    "url": "https://ohkuraindustry.co.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様の要望に応じた取付空間、性能、機能を備えた特注対応品も多く扱っております",
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "または、お電話、メールでの連絡をお待ちしております",
+    "url": "https://ohkuraindustry.co.jp/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ohkuraindustry.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohkuraindustry.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohkuraindustry.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohkuraindustry.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohkuraindustry.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohkuraindustry.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "大倉インダストリー 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "大倉インダストリー 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "大倉インダストリー お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 大倉インダストリー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 大倉インダストリー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 大倉インダストリー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大倉インダストリー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "大倉インダストリー note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "大倉インダストリー X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部0頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部0頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部0頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部0頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部0頁・検索9回）"
+ }
+}

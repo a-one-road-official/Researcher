@@ -1,0 +1,1660 @@
+{
+ "name": "フェイス株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T11:28:33.215042+00:00",
+ "official_url": "https://faith-ltd.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場　所在地",
+    "value": "〒252-0331　神奈川県相模原市南区大野台4丁目1番61号",
+    "url": "https://faith-ltd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社・工場　所在地",
+    "value": "〒252-0331　神奈川県相模原市南区大野台4丁目1番61号",
+    "url": "https://faith-ltd.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒252-0331 神奈川県相模原市南区大野台4-1-61",
+    "url": "https://faith-ltd.co.jp/company/accessmap.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "EMS（電子機器の受託生産サービス）",
+    "url": "https://faith-ltd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "EMS（電子機器の受託生産サービス）",
+    "url": "https://faith-ltd.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "フジプリグループ株式会社 富士プリント工業株式会社 ポルックステクノ株式会社 アポロ技研株式会社 富士電路科技（香港）有限公司 富士輝電路圳有限公司 【永久パートナー】 四会富仕電路科技有限公司",
+    "url": "https://faith-ltd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "グループ会社",
+    "value": "フジプリグループ株式会社 富士プリント工業株式会社 ポルックステクノ株式会社 アポロ技研株式会社 富士電路科技（香港）有限公司 富士輝電路圳有限公司 【永久パートナー】 四会富仕電路科技有限公司",
+    "url": "https://faith-ltd.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "自社製品 大阪営業所",
+    "value": "完成品事業 大阪営業所 東北営業所 特殊工程対応 生産技術力（図面化等を含め生産立上まで万全の技術サポート) 3Dプリンタ 電磁バレル研磨機 樹脂筐体 アルミ溶接 フィリピン営業所",
+    "url": "https://faith-ltd.co.jp/company/strength.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ICの製造中止等にて製品のライフが危機の場合ご相談下さい",
+    "url": "https://faith-ltd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大半の受注製品には基板が含まれており、その実装工程は当社のコアと言えます",
+    "url": "https://faith-ltd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品内蔵のユニット品形状から完成品まで、また線材加工から各種調整・検査工程まで対応可能です",
+    "url": "https://faith-ltd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイデンハイン（株）様のパルス変換器他の事業譲渡によりラインナップ増加",
+    "url": "https://faith-ltd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイデンハイン（株）様のパルス変換器他の事業譲渡によりラインナップ増加",
+    "url": "https://faith-ltd.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "環境への影響を調査及び評価し、当社の電子機器組立事業活動、製品及びサービスから発生する環境への影響を十分配慮し、技術的・経済的に可能な範囲で達成すべき環境目的及び環境目標を定めます",
+    "url": "https://faith-ltd.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "電動フォークリフトを買って、自立盤を製品化・製作する⇒梱包しトラックに載せる・製品の部材をフォークリフトで5Sするぐらいしてみたいですね",
+    "url": "https://faith-ltd.co.jp/company/takumi.html",
+    "pass": 1
+   },
+   {
+    "quote": "大半の受注製品には基板が含まれており、その実装工程は当社のコアと言えます",
+    "url": "https://faith-ltd.co.jp/ems/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品内蔵のユニット品形状から完成品まで、また線材加工から各種調整・検査工程まで対応可能です",
+    "url": "https://faith-ltd.co.jp/ems/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に小ロット製品を高価な設備・治工具の投資なしにて手作業に対応させていただくことが特徴です",
+    "url": "https://faith-ltd.co.jp/ems/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "本製品（Mシリーズ）はパルスアイソレータ、Ｆ/Ｖコンバータを始め、９０°位相差２信号にて、ロータリーエンコーダ等の正逆転判別や任意の比率設定値にて乗算した位相差パルス列信号を出力など、４機種を品揃えしています",
+    "url": "https://faith-ltd.co.jp/product/m_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関するすべての(価格・納期・数量・技術等）お問合せ",
+    "url": "https://faith-ltd.co.jp/product/m_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品を輸出される場合のご注意(安全保障貿易管理に関して)",
+    "url": "https://faith-ltd.co.jp/product/m_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "本製品（Ｐシリーズ）はパルスアイソレータ、ＦＶコンバータを始め、９０°位相差２信号にて、ロータリーエンコーダ等の正逆転判別を任意の分周値にて設定・選択できるパルス分周器など、９機種を品揃えしています",
+    "url": "https://faith-ltd.co.jp/product/p_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関するすべての(価格・納期・数量・技術等）お問合せ",
+    "url": "https://faith-ltd.co.jp/product/p_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品を輸出される場合のご注意(安全保障貿易管理に関して)",
+    "url": "https://faith-ltd.co.jp/product/p_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "取扱い・操作等を誤ると思わぬ事故を起こしたり、製品の寿命を縮めたり、性能を劣化させる",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11037_SHM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "９．５．この保証は、日本国内での取り引き及び、使用を前提とし、製品の修理又は、交換のみと",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11037_SHM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "尚、 本書の内容は製品の改良の為、 予告無しに変更する場合がありますので、 予めご了承下さい",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11037_SHM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "取扱い・操作等を誤ると思わぬ事故を起こしたり、製品の寿命を縮めたり、性能を劣化させる事",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11038_FIM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "9.5. この保証は、日本国内での取り引き及び使用を前提とし、製品の修理又は、交換のみと",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11038_FIM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "尚、本仕様は製品の改良の為、予告なしに変更する場合がありますので、予めご了承下さい",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11038_FIM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "取扱い・操作等を誤ると思わぬ事故を起こしたり、製品の寿命を縮めたり、性能を劣化させる事",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11039_PDM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "9.5. この保証は、日本国内での取り引き及び使用を前提とし、製品の修理又は、交換のみと",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11039_PDM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "尚、本仕様は製品の改良の為、予告なしに変更する場合がありますので、予めご了承下さい",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11039_PDM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の内容や種類によっても最小ロット数が異なります",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、考えている製品の最小ロット数を確認しましょう",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "自社が製造したい製品のジャンルに強みを持つメーカーを選ぶことが重要です",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発から納品までの過程で、柔軟な対応と密なコミュニケーションが求められます",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・専任の担当者が商品企画から製品化までサポート",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社セントラル・コーポレーションは、1980年の設立以来、小ロット（100個から）の化粧品OEM製造を手掛け、基礎化粧品やエイジングケア製品の開発を支援",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "製品戦略やマーケティングもサポートしています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​また独自の研究開発により、日本人由来の臍帯血幹細胞培養液やエクソソームを活用した製品も提供しています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・小ロットでも企画立案から製品化まで丁寧にサポート",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・包装資材も含め、製品の製造に必要なものはすべて手配可能",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "自社開発のオリジナル原料であるオリゴ乳酸「LAC」を主成分とした製品の開発・製造が可能",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "また、フリーズドライやスプレードライなどの受託加工技術を有し、多様な製品形態に対応しています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "100個以下の製造可（使用する原料や製品の剤形等による）",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "スキンケアを中心に幅広い製品に対応し、処方設計から容器・ラベルの手配まで一貫してサポートしています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "幹細胞培養液などの高機能原料を活用した製品開発も可能です",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・サンプル作成や見積もりは無料で、納得のいく製品開発が可能",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・製品の企画からパッケージデザイン、薬事対応までワンストップでサポート",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​1994年の設立以来、スキンケアやヘアケア、医薬部外品など多彩な製品を手がけています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​製品の企画からパッケージデザイン、薬事対応までワンストップでサポートし、最短1ヶ月での納品も可能です",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​株式会社OEMは、東京都豊島区に本社を構える化粧品OEMメーカーで、2007年の設立以来、スキンケア、ヘアケア、メディカルコスメ、サプリメントなど多岐にわたる製品の受託製造を行っています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・無添加やヴィーガン対応など、こだわりのある製品開発が可能",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​2017年の設立以来、スキンケア、ヘアケア、健康食品、日用品など多岐にわたる製品の受託製造を行っています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​最小ロット100本からの小ロット製造に対応し、無添加やヴィーガン対応など、こだわりのある製品開発を得意としています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・石けん、美容オイル、バーム、バスソルトなど多彩な製品ジャンル",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "無添加志向の製品開発を希望する方に最適なパートナーです",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスクは肌に直接触れる製品であるため、化粧品等の法律や規制を遵守する必要があります",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスクのOEM製品では、パッケージデザインやブランディングが消費者に大きな影響を与えます",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "製品の印象を大きく左右するため、消費者が手に取りたくなるようなデザインを考え、ブランドの特徴やメッセージが伝わるように工夫することが大切です",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "特に、販売時期に合わせて製品を提供するためには、納期を厳守してもらう必要があります",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "製品の品質が低いと顧客からの信頼を失うだけでなく、企業の評判にも影響を与えます",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "製造工程、原材料の選定、最終検品まで、各段階で厳密な品質管理を行い、製品が安定した品質で提供しているか、確認しましょう",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "かつてのスペシャルケア製品から、今では毎日のルーティンの一部として定着し、毛穴ケアや時短ケアなど、具体的な肌悩みに対応した製品が求められる時代へシフトしました",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "こうした市場変化の中で、フェイスマスク事業を立ち上げたい、あるいは既存製品を強化したいとお考えの方も多いのではないでしょうか",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "シート素材、美容液、パッケージという3つの要素がうまく調和してはじめて、消費者が満足できる製品が完成するのです",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "プロのOEM会社との適切なパートナーシップを構築することで、市場ニーズに応えた高品質な製品を実現でき、確度の高いブランド立ち上げが可能になります",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "設計から製造まで一貫して受託致します、多品種少量品対応",
+    "url": "https://faith-ltd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "代替品調査のみではなく、試作・生産まで一貫して対応できます",
+    "url": "https://faith-ltd.co.jp/service/collective_contract.html",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりでお客さまへ期待以上の感動をお届けする為に、これからも産業用電子機器の多品種少量専門の受託生産会社として、邁進してまいります",
+    "url": "https://faith-ltd.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に小ロット製品を高価な設備・治工具の投資なしにて手作業に対応させていただくことが特徴です",
+    "url": "https://faith-ltd.co.jp/ems/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "化粧品OEM小ロットメーカー15選！100個/50個/10個 | OEMウォーク",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "化粧品OEM小ロットメーカー15選！100個/50個/10個",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットに対応している化粧品OEMメーカー・製造受託会社を紹介します",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "1. 最小ロット数とコストを確認する",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "製品の内容や種類によっても最小ロット数が異なります",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、考えている製品の最小ロット数を確認しましょう",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでの製造は、1個あたりのコストが高くなる傾向があるため、予算とのバランスを考慮して決めましょう",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "化粧品OEM小ロット対応メーカー・製造受託会社15選",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社セントラル・コーポレーションは、1980年の設立以来、小ロット（100個から）の化粧品OEM製造を手掛け、基礎化粧品やエイジングケア製品の開発を支援",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・小ロットでも企画立案から製品化まで丁寧にサポート",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット製造に対応しており、サプリメントは100個以下からでも可能なものがあります",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・100個からの小ロット製造に対応（既存処方の場合）",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・約23年の製造経験を持つ工場長が試作から量産まで担当",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "既存処方なら100個から製造でき、試作は3回まで無料",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・100個からの小ロット対応が可能",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "企画から製造、薬事対応までを一貫してサポートし、100個からの小ロット生産にも対応しています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・最小ロット100個から製造可能で、個人や小規模事業者にも対応",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​最小ロット100個からの製造に対応し、個人や小規模事業者のニーズにも応えています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・販売用100個、業務用50個からの小ロット製造に対応",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "販売用は100個から、業務用は50個からの小ロット生産に対応し、サンプル作成や見積もりは無料で提供しています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・企画から処方開発、試作、製造、納品までを一貫してサポート",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​企画から処方開発、試作、製造、納品までを一貫してサポートし、様々なクライアントのニーズに応えています",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・最小ロット100個からの小ロット製造に対応し、短納期での納品が可能",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "​最小ロット100個からの小ロット製造に対応し、短納期での納品が可能です",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "・小ロット100個以下でも対応可能",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスクOEMメーカー20選！小ロット・オリジナル作成 | OEMウォーク",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスクOEMメーカー20選！小ロット・オリジナル作成",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット対応や費用が安い会社など様々なOEMメーカーを紹介しています",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "45年以上の開発ノウハウ、商品化実績9000品目、年間試作約1000件",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "基本的には初回1000個が最小ロット",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、高額な原料を使用する場合や大量の試作品が必要な場合は、別途費用請求の可能性あり",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "・最低ロット100個からの小ロット生産が可能",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1000枚から",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット（100個～）",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスパック：小ロット300枚から可",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "ハンドクリームOEMメーカー23選！小ロット・オリジナル制作",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "化粧品OEM小ロットメーカー15選！100個/50個/10個",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "メンズコスメOEMメーカー21選！小ロット・男性化粧品",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "歯磨き粉OEMメーカー一覧20選！ホワイトニング・小ロット",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "大阪の化粧品OEMメーカー一覧20選！大阪本社・大手・小ロット",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "スキンケアOEMメーカー25選！基礎化粧品OEM・小ロット",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "エナジードリンクOEMメーカー15選！費用・小ロット",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスクOEMの完全ガイド！素材選びから小ロット製造、失敗しないメーカー選定のポイントまで徹底解説 | 有限会社SPC",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット対応や初期投資の抑え方についても具体的に紹介しているため、新規参入者こそ参考にしていただきたい内容です",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットからの対応が可能なOEM会社なら、まずは試しやすい容量で市場に投入し、反応を見ながら製品ラインを展開していくという、リスクを抑えた参入戦略が実現可能です",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "処方設計の際には、複数のサンプルを試作してもらい、実際の使用感や効果を検証することをお勧めします",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "また、少量のトライアル用から大容量のデイリー使いまで展開しやすく、個包装の袋は試供品として配布する場合にも活用できます",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから生産が可能であり、まずはテスト販売で市場反応を見たいという企業には非常に有効な方法です",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量生産や、複数のバリエーション展開を考えている場合に特に有効です",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "ステップ2：サンプル試作",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "このプロセスの中で、最も時間をかけるべきは「サンプル試作」と「仕様決定」です",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "基準2：最小ロット（MOQ）の柔軟性",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "基準2は「最小ロット（MOQ）の柔軟性」です",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "新規ブランドの立ち上げなら、まずは少量でテスト販売したいという希望があるはずです",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせをいただいてから納入までの流れ・必要事項をご案内しております",
+    "url": "https://faith-ltd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/service/iot.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/accessmap.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/strength.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/service/collective_contract.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/service/coating.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/qualification.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/takumi.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/sdgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/company/security.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/ems/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/contact02.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/formmail6.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/formmail5.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せはお電話、メールにて承っております",
+    "url": "https://faith-ltd.co.jp/formmail3.html",
+    "pass": 1
+   },
+   {
+    "quote": "※下記ボタンは三田電業株式会社へメール致します",
+    "url": "https://faith-ltd.co.jp/product/m_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "※下記ボタンは三田電業株式会社へメール致します",
+    "url": "https://faith-ltd.co.jp/product/p_series.html",
+    "pass": 1
+   },
+   {
+    "quote": "次回のコメントで使用するためブラウザーに自分の名前、メールアドレス、サイトを保存する",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "次回のコメントで使用するためブラウザーに自分の名前、メールアドレス、サイトを保存する",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ状況やご質問内容によっては、ご回答に多少お時間を要する場合やご回答できない場合があります",
+    "url": "https://www.faith.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からいただいたメールアドレスに誤りがあった場合やウィルスが検出された場合には返信できない場合があります",
+    "url": "https://www.faith.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせに先立ち、",
+    "url": "https://www.faith.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "をお読みいただき、ご同意された上でお問い合わせフォームにお進み下さい",
+    "url": "https://www.faith.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせいただきました内容は、弊社の掲げる個人情報保護方針に沿って管理し、お客様の同意なく第三者に開示・提供することはございません",
+    "url": "https://f-ltd.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT-お問い合わせ | 株式会社 フェイス",
+    "url": "https://www.faith-jpn.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談・お問い合わせは、最寄りの店舗、またはメールにてご連絡ください",
+    "url": "https://www.faith-jpn.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "基板実装から樹脂ポッティングまで全工程社内対応",
+    "url": "https://faith-ltd.co.jp/service/iot.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "基板、半導体、",
+    "url": "https://faith-ltd.co.jp/company/strength.html",
+    "pass": 1
+   },
+   {
+    "quote": "高齢化社会につき医療、福祉業界に入り込める余地があると思われる",
+    "url": "https://faith-ltd.co.jp/company/takumi.html",
+    "pass": 1
+   },
+   {
+    "quote": "他にも、『飲食事業』『コンビニ事業』『太陽光発電事業』『一般貨物自動車運送事業』などを行っています",
+    "url": "https://www.facegroup.co.jp/company/outline.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://faith-ltd.co.jp/company/strength.html",
+    "pass": 1
+   },
+   {
+    "quote": "AM26C31",
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11037_SHM.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "クラウドファンディングやInstagram販売とも相性がよく、トライアルセットなど小ロットでテストマーケティングを行うのにも最適です",
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.yamamaru.jp/",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "©Fukuyama City no.0214",
+    "url": "https://f-ltd.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "フェイスマスクOEMメーカー20選！小ロット・オリジナル作成 — Feb 2, 2026 · フェイスマスク・フェイスパックのOEMメーカー・受託製造会社を一覧形式で紹介します。 オリジナルブランドのフェイスマスクを作成したい人は委託先探しに役立ててください。 小ロット対応や費用が安い会社など様々なOEMメーカーを紹介しています。",
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスクOEMの完全ガイド！素材選びから小ロット製造、失敗しな... — Aug 29, 2026 · 本記事では、フェイスマスクOEM製造の全体像を解説します。 市場トレンドの把握から、シート素材・美容液・パッケージの最適な選び方、失敗しないOEMメーカー選定の基準まで、事業成功に必要な知識をすべて網羅しました。",
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスク・フェイスパックに強いおすすめOEMメーカー一覧｜【小... — フェイスマスク・フェイスパックに強いおすすめ化粧品OEM（受託製造）メーカーを一覧にまとめました。 人気のおすすめフェイスマスク・フェイスパックOEMメーカー、小ロット対応可能なOEMメーカーをピックアップしています。",
+    "url": "https://www.syogyo.jp/matome/2024/01/post_037688",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスマスク（パック）OEM完全ガイド｜選び方から製造の流れまで -... — フェイスパックOEMをお考えの方、小ロットから始めたい方、製品企画からサポートしてほしい方は、ぜひお気軽にREIVELにご相談ください。 貴社のビジョンを実現するお手伝いをさせていただきます。",
+    "url": "https://reivel358.com/column/face-pack/551/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | フェイスグループ公式サイト — 社名 株式会社フェイスグループ 本社 福岡県福岡市博多区博多駅南三丁目6番16号 フェイスビル6F TEL／FAX TEL.092-483-0777 FAX.092-483-2555 事業内容 アミューズメント事業（次世代型パチンコ・スロット店『FACE』の経営） お客様のニーズに的確にお応えし、お客様に愛され、信頼される店舗づくりを全 ...",
+    "url": "https://www.facegroup.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社フェイス - Faith — 株式会社フェイス代表取締役社長（創業） （2001年9月4日JASDAQ上場 2002年9月10日東証一部上場）",
+    "url": "https://www.faith.co.jp/corporate/outline",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社フェイスグループ — フェイスグループでは、グループ会社である株式会社フェイス、株式会社ブライト、株式会社テネイシャスにて、SoftBankショップ、ワイモバイルショップ、auショップの運営を行っております。 初めてご利用されるお客様でもお気軽にご相談頂けるよう、経験豊富なスタッフが最高の笑顔でお ...",
+    "url": "https://www.faithgrp.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 企業情報 | フェイスグループ公式サイト — フェイスグループの事業内容です。福岡･九州を中心にパチンコ･スロットホール「FACEーフェイスー」を全国に展開中！お客様が求めるもの、お客様が喜ぶことは何かを常に考え、ジャンルに捉われない自由な発想で、地元福岡をはじめ全国のみなさまにサービスを提供しています。",
+    "url": "http://www.facegroup.co.jp/company/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜株式会社フェイス - Faith — Life & Entertainment Business Life & Entertainment 事業部 エンターテインメントレストランの運営、飲食ブランドの管理、フランチャイズ展開 都たこやき Instagram",
+    "url": "https://www.faith.co.jp/corporate/business",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社フェイス — お客様からいただいたメールアドレスに誤りがあった場合やウィルスが検出された場合には返信できない場合があります。 このページは個人情報保護のためSSL（Secure Socket Layer）により暗号化通信に対応しています。",
+    "url": "https://www.faith.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フェイス／お問い合わせ — 株式会社フェイスへのお問い合わせページ 弊社へのお問い合わせありがとうございます。 お問い合わせいただきました内容は、弊社の掲げる個人情報保護方針に沿って管理し、お客様の同意なく第三者に開示・提供することはございません。 詳細につきましては、当サイトの「プライバシー ...",
+    "url": "https://f-ltd.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT-お問い合わせ | 株式会社 フェイス — 株式会社フェイス ご相談・お問い合わせは、最寄りの店舗、またはメールにてご連絡ください。 SHOP LIST CONTACT",
+    "url": "https://www.faith-jpn.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社フェイスグループ — 株式会社フェイスグループ ご相談・お問い合わせは、最寄りの店舗、またはメールにてご連絡ください。 CONTACT Group Company 株式会社フェイス 株式会社ブライト 株式会社テネイシャス SITEMAP PRIVACY POLICY",
+    "url": "https://www.faithgrp.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "フェイスシートとは｜意味・目的・質問例・注意点をキクモンがわかり... Aug 4, 2026 · フェイスシートとは、アンケートの冒頭または末尾にまとめて配置される、性別・年齢・職業などの回答者属性を尋ねるための設問群を指す言葉です。この記事では、意味・目的・質問例・注意点をQiQUMOがわかりやすく解説していきますね。 この記事の要点 フェイスシートとは「回答者の性別 ...",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "【アンケート調査】(7)フェイスシートと回答の種類｜向後千春 Mar 30, 2024 · 「アンケート調査の基礎」を、メンバーシップ特典マガジンとして公開しています。これを機会にメンバーシップにお入りください。月300円で初月は無料です。このマガジン単体で購入する場合は600円です。 フェイスシート フェイスシートではまず、回答者の基本的な属性を聞きます。性別や ...",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "【連載】アンケート調査の基礎（第7回）フェイスシートと回答の種類 Dec 22, 2017 · 金曜日は「オトナの研究」のサブテーマとして「アンケート調査の基礎」の連載をしています。 フェイスシート ではまず、回答者の基本的な属性を聞きます。性別や年齢などです。そのほかに、調査目的からみて重要だと思われる要因についてもここで聞いておきます。たとえば学生生活の ...",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】結局どれがいい？人気フェイスパック6種を比較｜目的別に... Sep 11, 2026 · 【2026年版】結局どれがいい？ 人気フェイスパック6種を比較｜目的別に選び方も紹介 ※この記事にはアフィリエイト広告（PR）が含まれています。 「フェイスパックって種類が多すぎて、結局どれを選べばいいの？",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "フェイスシートとは｜意味・目的・質問例・注意点をキクモンがわかりやすく解説｜QiQUMO公式",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスシートとは｜意味・目的・質問例・注意点をキクモンがわかりやすく解説",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスシートとは、アンケートの冒頭または末尾にまとめて配置される、性別・年齢・職業などの回答者属性を尋ねるための設問群を指す言葉です。この記事では、意味・目的・質問例・注意点をQiQUMOがわかりやすく解説していきますね。",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスシートとは「回答者の性別・年齢・職業などの属性を集めるための設問群」のこと",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "属性ごとの集計や、対象者の絞り込みに使う重要な情報源",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "昔は冒頭配置が一般的だったが、回答率を守るために末尾配置も増えている",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報を扱うので、保管ルールとPマーク（プライバシーマーク）の意識が大切",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "結論から言うと、フェイスシートは「アンケート調査において、回答者の属性に関する質問項目をまとめたもの」を指します。属性に基づいて集計したり分析したりするための、重要な情報源になるんですね。",
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "pass": 3
+   },
+   {
+    "quote": "【アンケート調査】(7)フェイスシートと回答の種類｜向後千春",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "【アンケート調査】(7)フェイスシートと回答の種類",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "「アンケート調査の基礎」を、メンバーシップ特典マガジンとして公開しています。これを機会にメンバーシップにお入りください。月300円で初月は無料です。このマガジン単体で購入する場合は600円です。",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスシートではまず、回答者の基本的な属性を聞きます。性別や年齢などです。そのほかに、調査目的からみて重要だと思われる要因についてもここで聞いておきます。たとえば学生生活の満足度を明らかにしたい調査であれば、それに影響しそうな要因である、通学時間、自宅か下宿か、所属しているサークルとその種類などです。",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "メンバーシップになっていただくと、マガジン「ちはるのファーストコンタクト」に加えて、たくさんの特典マ…",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "学生および65歳以上の人の割引プランです。みんなのプランの半額となっています。学生には社会人学生、放送大学生なども含まれます。該当する人はご利用ください。",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "マガジン「ちはるのファーストコンタクト」ほかたくさんの特典マガジンが読めます。また、掲示板で交流や質問や依頼をすることができます。掲示板では日々の考えを書いています。また月1回以上開いている「ちはる庵」に参加することができます。",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "「みんなのプラン」と内容は同じですので、みんなのプランをご利用ください。",
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "pass": 3
+   },
+   {
+    "quote": "【連載】アンケート調査の基礎（第7回）フェイスシートと回答の種類｜向後千春",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "【連載】アンケート調査の基礎（第7回）フェイスシートと回答の種類",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "金曜日は「オトナの研究」のサブテーマとして「アンケート調査の基礎」の連載をしています。",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "ではまず、回答者の基本的な属性を聞きます。性別や年齢などです。そのほかに、調査目的からみて重要だと思われる要因についてもここで聞いておきます。たとえば学生生活の満足度を明らかにしたい調査であれば、それに影響しそうな要因である、通学時間、自宅か下宿か、所属しているサークルとその種類などです。",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "フェイスシートやメインの質問項目群においては、いくつかの種類の",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "があります。その種類をまとめておきましょう。",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "による回答方法です。選択肢による回答方法には、単一の項目を選択する場合と、複数を選択できる場合があります。また、複数を選択できる場合は、その個数に制限をかけることもできますし（「以下の項目から３つ選んでください」）、またそれに順位をつけることもできます（「以下の項目から３つ選び、それに順位をつけてください」）。複数選択の方法は直観的に回答しやすいものです。しかし、分析の段階では複雑なものとなり、解釈が難しくなる場合もあります。複数選択は慎重に使ってください。",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "による回答方法です。これは、特定の概念についての考え方を項目群として作成したあと、それぞれの項目についてどれくらい同意しているかを回答するものです。５段階評定であれば、「1=そう思わない 2=あまりそう思わない 3=どちらともいえない 4=ややそう思う 5=そう思う」のどれかを選択します。真ん中の「3=どちらともいえない」を削除して「1=そう思わない 2=あまりそう思わない 3=ややそう思う 4=そう思う」の４段階で回答する方法も使われます。",
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】結局どれがいい？人気フェイスパック6種を比較｜目的別に選び方も紹介｜暮らしの便利帖",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】結局どれがいい？人気フェイスパック6種を比較｜目的別に選び方も紹介",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事にはアフィリエイト広告（PR）が含まれています。",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   },
+   {
+    "quote": "「フェイスパックって種類が多すぎて、結局どれを選べばいいの？」",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   },
+   {
+    "quote": "そんな人向けに、今回は人気のフェイスパック・シートマスク6商品を比較してみました！",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   },
+   {
+    "quote": "・VT CICA デイリースージングマスク",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   },
+   {
+    "quote": "・SUISOSUM H& フェイスシートマスク",
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "『フェイス』（FACE／FAITH） 公式 (@facefaith2026) / X 【販売終了まで あと4日】 『フェイス』（FACE／FAITH） 全9作品 アーカイブ配信 販売終了：10月5日 (月) 23:59 ※ご購入日から30日間ご視聴可能です。 異なる組み合わせで魅せる本公演5作品と、対談「アフタートーク芸談」を収録したリーディング公演4作品。",
+    "url": "https://x.com/facefaith2026",
+    "pass": 3
+   },
+   {
+    "quote": "フェイス700宮田本城 (@face_700) / X 福岡県宮若市フェイス700宮田本城の公式アカウント🎵パチンコスロット設置台数813台地域最大級🌈日々の何げない事や営業案内・新台情報など盛り沢山でお届けいたします 。無言フォロー失礼します。DMの返信はできません。ドシドシと🌟フォローのほどお願いいたします💖",
+    "url": "https://x.com/face_700",
+    "pass": 3
+   },
+   {
+    "quote": "フェイス666神埼@since~ 2018.12.26 ~ (@face_666kanzaki) / X フェイス666神埼の公式アカウントです 🌈佐賀県神埼郡にあるパチンコ店🌈 日々の営業案内・新台情報・店休日など発信します 公式LINE⇒ lin.ee/DId7amy LINE台データ⇒ lin.ee/ijgVd1z 🙅♂️規定によりDMはお受け出来ません",
+    "url": "https://x.com/face_666kanzaki",
+    "pass": 3
+   },
+   {
+    "quote": "フェイス950高須 (@face_950) / X 『フェイス950高須』の公式アカウントです🐯 北九州市若松区サンリブ高須の向かいにあるパチンコ店です パチンコ・スロット・アニメ・ゲーム好きなスタッフが 日々、営業のご案内や新台の情報などを呟いていきます😊 地域最大スロット台数646台設置🌈 #フェイス950 #パチンコ ＃スロット ...",
+    "url": "https://x.com/face_950",
+    "pass": 3
+   },
+   {
+    "quote": "スポエンタニメ on X: \"／ 『GENERATIONS PARALLEL POST 2026』「フェ... Aug 7, 2026 · 🔽応募方法 ①『GENERATIONS PARALLEL POST 2026』ジェ猫カプセルトイコーナーでフェイスペイントシールを購入 ② @spoentanimeをフォロー ③ ホールツアー会場内で購入したフェイスペイントシールをつけたご自身の写真を撮影 ④ 本投稿に、撮影した写真と共に引用 ...",
+    "url": "https://x.com/spoentanime/status/2085516298214404381",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "株式会社フェイス | LinkedIn 株式会社フェイス | LinkedInのフォロワー数42人。1992年設立。着信メロディーを考案し、100ヶ国以上で使われるようになる。その後も様々なコンテンツを独自のプラットフォームで提供し続けている。",
+    "url": "https://jp.linkedin.com/company/faithinc",
+    "pass": 3
+   },
+   {
+    "quote": "フェイス・ソリューション・テクノロジーズ（株） | LinkedIn フェイス・ソリューション・テクノロジーズ（株） | LinkedInのフォロワー数3人。",
+    "url": "https://jp.linkedin.com/company/フェイス・ソリューション・テクノロジーズ（株）",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FacebookLog into FacebookLog Into Facebook長崎を楽しむ情報発信中 face（フェイス） | Isahaya-shi Nagasaki株式会社フェイス | Kyoto-shi Kyoto - FacebookFacebook 20 hours ago · Facebook. 154,822,649 followers · 519,274 talking about this. Community Values We believe people can do more together than alone and that each of us plays an important role in helping to create a... Email or mobile number Password Log into Facebook to ",
+    "url": "https://www.facebook.com/facebook/",
+    "pass": 3
+   },
+   {
+    "quote": "長崎を楽しむ情報発信中 face（フェイス） | Isahaya-shi Nagasaki株式会社フェイス | Kyoto-shi Kyoto - FacebookFacebook 長崎を楽しむ情報発信中 face（フェイス）, Isahaya-shi. 6,360 followers · 3 talking about this. 長崎を好きな方長崎に住んでいる方のため、faceは長崎（県央地区メイン）についての情報を発信し続けます。 株式会社フェイス, Kyoto-shi. 384 followers · 1 talking about this. フェイス公式Facebookページです。 企業サイトはこちらからご覧いただけま A Meta Account lets you access multiple Meta technologies, like Facebook, easily",
+    "url": "https://www.facebook.com/face.kikaku/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://faith-ltd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/service/iot.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/accessmap.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/strength.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/service/iot.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/service/collective_contract.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/service/coating.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/iso.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/qualification.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/takumi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/sdgs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/company/security.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/ems/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/contact02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/formmail6.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/formmail5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/formmail3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/m_series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/p_series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/ems/kibansetubi.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/results/results_company.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/catalog_p_all.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11037_SHM.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11038_FIM.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_m_D11039_PDM.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_p_PEE.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_p_PEL.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_p_PLE.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/pdf/Spec_p_PEA.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_m_001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_m_002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_m_003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/txt_telno_mita.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_p_001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_p_002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_p_003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_p_004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_p_005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://faith-ltd.co.jp/product/img/pea_p_006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://oem.uocc.co.jp/archives/803",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oem.uocc.co.jp/archives/776",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sakura-spc.com/face-mask-oem-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facegroup.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.faith.co.jp/corporate/outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.faithgrp.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.faith.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f-ltd.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.faith-jpn.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kogolab/n/n59710f22fcac",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kogolab/n/nc0b3df1b783d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/facefaith2026",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/face_700",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/face_666kanzaki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/face_950",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/faithinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/フェイス・ソリューション・テクノロジーズ（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/facebook/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/face.kikaku/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/face_950",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/spoentanime/status/2085516298214404381",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フェイス 取扱製品 試作 小ロット",
+   "results": [
+    "https://oem.uocc.co.jp/archives/803",
+    "https://oem.uocc.co.jp/archives/776",
+    "https://sakura-spc.com/face-mask-oem-guide/",
+    "https://www.syogyo.jp/matome/2024/01/post_037688",
+    "https://reivel358.com/column/face-pack/551/",
+    "https://www.cosme-week.jp/hub/ja-jp/blog/article11.html",
+    "https://reivel358.com/column/face-pack/714/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フェイス 会社概要 事業内容",
+   "results": [
+    "https://www.facegroup.co.jp/company/outline.html",
+    "https://www.faith.co.jp/corporate/outline",
+    "https://www.faithgrp.co.jp/business/",
+    "http://www.facegroup.co.jp/company/business.html",
+    "https://www.faith.co.jp/corporate/business",
+    "https://www.faith-up.com/site/?page_id=12",
+    "https://www.faith-up.com/site/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フェイス お問い合わせ メール",
+   "results": [
+    "https://www.faith.co.jp/contact",
+    "https://f-ltd.jp/contact/",
+    "https://www.faith-jpn.co.jp/contact/",
+    "https://www.faith-gr.co.jp/contact/",
+    "https://www.faithgrp.co.jp/contact/",
+    "http://faith01.com/お問い合わせ/",
+    "https://www.wikihow.jp/フェイスブックに問い合わせる"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フェイス",
+   "results": [
+    "https://note.com/qiqumo/n/n2d35c8d88bd9",
+    "https://note.com/kogolab/n/n59710f22fcac",
+    "https://note.com/kogolab/n/nc0b3df1b783d",
+    "https://note.com/kurashi_0722/n/n4438d7859c92",
+    "https://note.com/yuzu_droom/n/n61ec8f227a31",
+    "https://note.com/100cosme/n/naa5a3f04abd1",
+    "https://note.com/facesite"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フェイス",
+   "results": [
+    "https://x.com/facefaith2026",
+    "https://x.com/face_700",
+    "https://x.com/face_666kanzaki",
+    "https://x.com/face_950",
+    "https://x.com/face_701",
+    "https://x.com/face_707",
+    "https://x.com/FAITH_official"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フェイス",
+   "results": [
+    "https://jp.linkedin.com/company/faithinc",
+    "https://jp.linkedin.com/company/フェイス・ソリューション・テクノロジーズ（株）",
+    "https://www.linkedin.com/company/face-bvba",
+    "https://in.linkedin.com/company/faceprep",
+    "https://in.linkedin.com/company/faceofindiaorg",
+    "https://fr.linkedin.com/company/face31",
+    "https://www.linkedin.com/company/faceamusement"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フェイス",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/facebook/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/face.kikaku/",
+    "https://www.facebook.com/faith.jp/",
+    "https://www.facebook.com/campaign/landing.php/",
+    "https://www.facebook.com/login.php/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フェイス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kigyo-scope.jp/company/3489/ceo/",
+    "https://note.faithnetwork.co.jp/n/nb8a1ee6c8765",
+    "https://shachomeikan.jp/industry_article/6406",
+    "https://www.faith-up.com/site/?page_id=2561",
+    "https://gentosha-go.com/ud/authors/5680a0927765616236000000"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フェイス X 投稿",
+   "results": [
+    "https://x.com/face_950",
+    "https://x.com/spoentanime/status/2085516298214404381",
+    "https://www.comnico.jp/we-love-social/social-media-image-sizes-guide",
+    "https://www.choge-blog.com/hobby/facebookpost/",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://www.wikihow.jp/Facebookに投稿する"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式25頁／PDF・画像18件／外部23頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式25頁／PDF・画像18件／外部23頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式25頁／PDF・画像18件／外部23頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式25頁／PDF・画像18件／外部23頁・検索9回）"
+ }
+}

@@ -1,0 +1,1157 @@
+{
+ "name": "株式会社南武",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T11:15:29.702324+00:00",
+ "official_url": "http://www.nambu-cyl.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒236-0004　神奈川県横浜市金沢区福浦2-8-16 （ 本社案内図 / 印刷用 ） TEL： 営業部・代表　　045-791-6161 製造部　　045-791-6163 総務部　　045-791-6166 FAX： 営業部　045-791-6162 総務部　045-791-6167 設計部　045-791-6170 製造部　045-791-6164 2015年5月7日に本社・工場が移転しました。 本社・工場移転のご案内",
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒236-0004 神奈川県横浜市金沢区福浦2-8-I6",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "label": "所在地",
+    "value": "〒236-0004 横浜市金沢区福浦2-8-16",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "拠点",
+    "value": "国内：浜松工場・営業所（静岡県浜松市） 東京事務所（東京都大田区） ISO認証範囲外 海外現地法人：タイ、中国、インド 詳細は 拠点一覧 をご覧下さい",
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "野村 伯英",
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "野村　伯英",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "グループ全体 232名　（国内 108名、タイ 60名、中国 64名） 2025年10月現在",
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "114名",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金型用油圧シリンダー及び関連付属品 鋼鈑巻き取り機用ロータリージョイント、シリンダー及び関連付属品 電動油圧アクチュエーター 上記に関する修理及びオーバーホール",
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種・少量・受注生産にてお客様のご要望に合わせた油圧シリンダーやロータリージョイントを設計・製造・販売いたします",
+    "url": "https://www.nambu-cyl.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多ポート回路(最大実績21ポート)、水冷機構、自己潤滑回路など特殊ノウハウが必要なオーダーメイド設計に柔軟に対応します",
+    "url": "https://www.nambu-cyl.co.jp/product/rotarycyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "の受注生産で、自社製品の各モデルを",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "2.金型用油圧シリンダ",
+    "url": "https://www.nambu-cyl.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界向け金型用油圧シリンダーと製鉄業界向けロータリージョイントで高いシェアを誇るグローバルニッチトップ企業です",
+    "url": "https://www.nambu-cyl.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型向けシリンダー｜油圧シリンダ 株式会社南武",
+    "url": "https://www.nambu-cyl.co.jp/product/standardcyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム製品成形の際、金型内の素材に熱と圧力を加えることにより金型が開こうとする力を押さえるシリンダ",
+    "url": "https://www.nambu-cyl.co.jp/product/specialcyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ストローク調整はアンプでシリンダから離れた場所で行うため、金型に掘り込んで設置するシリンダでも簡単に作業が出来ます",
+    "url": "https://www.nambu-cyl.co.jp/product/px_sensor.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ストローク調整をアンプ側で行うため、金型内に潜り込むなど無理な体勢での調整作業がなくなります！",
+    "url": "https://www.nambu-cyl.co.jp/product/px_sensor.htm",
+    "pass": 1
+   },
+   {
+    "quote": "「カタログ掲載のHLS・MLS・MSでは金型と干渉してしまい困っている」",
+    "url": "https://www.nambu-cyl.co.jp/product/solve_your_problem.htm",
+    "pass": 1
+   },
+   {
+    "quote": "新製品e-Zero第一号としてトヨタ自動車様に開発評価用として納入させていただきました",
+    "url": "https://www.nambu-cyl.co.jp/e-zero/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "またシリンダ作動状況の詳細モニタリングも出来るので、このデータを活用して将来、金型Iot化を推進していきたい",
+    "url": "https://www.nambu-cyl.co.jp/e-zero/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "カーとして創業、金型向け油圧シリン",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "中でも、自動車",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "| ee) 金型用油圧シリンダ設計・製作・販売",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "郎によって航空機部品の加工工場として発足したのが当社",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「金型向け油圧シリンダー」 および製鉄・重工業向け 「ロー",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車業界向け金型用油圧シリンダと製鉄業界向けロータリージョイントで高シェアを誇るグローバルニッチ企業です",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "・国内自動車メーカー、二輪メーカー、製鉄業界",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "・トヨタ自動車㈱、本田技研工業㈱、㈱アイシン、日本製鉄㈱、三菱重工業㈱、",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "常用圧力16MPa対応製品",
+    "url": "https://www.nambu-cyl.co.jp/product/standardcyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "e-Zeroは小さなユニットで高出力、堅牢性が高いといった油圧の長所と電動の位置制御、荷重制御などの制御性を兼ね備えており、さらには電力消費量最大95％削減を可能にし、今後ますます高まる脱炭素要求に大きく貢献できる製品に仕上がっています",
+    "url": "https://www.nambu-cyl.co.jp/product/specialcyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム製品成形の際、金型内の素材に熱と圧力を加えることにより金型が開こうとする力を押さえるシリンダ",
+    "url": "https://www.nambu-cyl.co.jp/product/specialcyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "製品に派手さはありませんが、南武の全ての製品は、お客様の困りごとをお客様と共に解決することで実現したものばかりです",
+    "url": "https://www.nambu-cyl.co.jp/product/rotarycyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "最近では、真空炉の回転装置や高圧高速に対応する製品の実績もあります",
+    "url": "https://www.nambu-cyl.co.jp/product/rotarycyl.htm",
+    "pass": 1
+   },
+   {
+    "quote": "「製品を2ヶ所以上スクイズしたいが、芯間ピッチを狭く出来ずに困っている」",
+    "url": "https://www.nambu-cyl.co.jp/product/solve_your_problem.htm",
+    "pass": 1
+   },
+   {
+    "quote": "これにより設定値を超えた力でプレスを行うことによる製品の歪みなどの不良を防げます",
+    "url": "https://www.nambu-cyl.co.jp/product/ezero_trimingpress.htm",
+    "pass": 1
+   },
+   {
+    "quote": "2014年 第26回大田区中小企業新製品・新技術コンクール 優秀賞受賞製品",
+    "url": "https://www.nambu-cyl.co.jp/product/aoc.htm",
+    "pass": 1
+   },
+   {
+    "quote": "脱炭素型製品「e-Zero」の開発を本格開始",
+    "url": "https://www.nambu-cyl.co.jp/company/history.htm",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、よりご安心してお使いいただける製品のご提供を実現しています",
+    "url": "https://www.nambu-cyl.co.jp/e-zero/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動でツールチェンジを行い、製品の搬送～複数工程の加工～搬出を無人で行うことが可能です",
+    "url": "https://www.nambu-cyl.co.jp/e-zero/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "新製品e-Zero第一号としてトヨタ自動車様に開発評価用として納入させていただきました",
+    "url": "https://www.nambu-cyl.co.jp/e-zero/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "e-Zero製品のカスタマイズ｜電動油圧アクチュエーターの南武",
+    "url": "https://www.nambu-cyl.co.jp/e-zero/customize_product.html",
+    "pass": 1
+   },
+   {
+    "quote": "ントを主力製品とし、 お客様のニーズ",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "社の製品は広く使われており、各国の",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "弊社の製品は、 高温や強い衝撃と",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "フな製品であること、かつ短納期で製",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "の受注生産で、自社製品の各モデルを",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "うな製品開発にも注力し、 時代のニー",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自社製品を核に、豊富な蓄積ノウハウを元にしたアドバイス",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "開発した製品の品質は世界の顧客に高い評価を受け、",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "近年では環境問題対応製品である電動油圧アクチュエーター『",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "・開発室に設置した試験装置を用い、お客様のご使用条件に合わせ、納入前に期待通りの動作が可能かの実証実験を実施し、より安心してお使いいただける製品のご提供を実現しています",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "・本社敷地内にメッキ工場を保有し、製品に不可欠な硬質クロムめっき工程を内製化することで、製品納期短縮・品質の更なるサービス向上を図っています",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "』シリーズをはじめとする脱炭素型の製品開発を通じ、",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "NAMBU CO., LTD.",
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "タイ現地法人、NAMBU CYL(THAILAND)CO., LTD.設立",
+    "url": "https://www.nambu-cyl.co.jp/company/history.htm",
+    "pass": 1
+   },
+   {
+    "quote": "NAMBU CYL(THAILAND)CO., LTD.がオオタテクノパークに移転",
+    "url": "https://www.nambu-cyl.co.jp/company/history.htm",
+    "pass": 1
+   },
+   {
+    "quote": "NAMBU CYL(THAILAND)CO., LTD、自社工場を建設し拡張移転",
+    "url": "https://www.nambu-cyl.co.jp/company/history.htm",
+    "pass": 1
+   },
+   {
+    "quote": "インド現地法人、NAMBU CYL INDIA Pvt.Ltd設立",
+    "url": "https://www.nambu-cyl.co.jp/company/history.htm",
+    "pass": 1
+   },
+   {
+    "quote": "TEL:045-791-6166 URL: http://www.nambu-cyl.co.jp/",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "045-791-6161 — 勤務 時間 AM8:50-PM5:30",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "http://www.nambu-cyl.co.jp/ 年末は18/ら9から、年始1/4までお休み",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(25) m.morita@nambu-cyl.co.jp : ※ら018年度の年間休日日数126日",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "NAMBU CYL CO.,LTD.",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "・2024年インドにNAMBU CYL INDIA Pvd.Ltd設立",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.nambu-cyl.co.jp/",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "eigyo@nambu-cyl.co.jp",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ先 a 5 年5回(7月、12月)",
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「企業の概要」に記載の担当窓口、TEL、メールアドレスまで、ご連絡ください",
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "pass": 3
+   },
+   {
+    "quote": "応募フォーム・お問い合わせ | 株式会社南武建設",
+    "url": "https://www.nanbu1964.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "応募フォーム・お問い合わせ|株式会社南武建設",
+    "url": "https://www.nanbu1964.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社南武建設では、メールやお電話での求人ご応募・お問い合わせを承っております",
+    "url": "https://www.nanbu1964.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "※営業目的のお問い合わせ等は、お断りしております",
+    "url": "https://www.nanbu1964.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.nanbu1964.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.nanbu1964.com/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要｜油圧シリンダ 株式会社南武会社案内｜油圧シリンダ 株式会社南武南武株式会社 NANBU Corp.株式会社南武｜油圧シリンダ・ロータリージョイントの設計製造会社概要 | 株式会社南武建設株式会社南武 - 会社概要会社概要 | 南武 | 金型部品 周辺機器 - Fact-Link — 南武の会社概要。 株式会社南武 > 企業情報 > 会社案内 > 会社概要 会社概要、沿革など南武の会社案内をご覧いただけます。採用情報もこちらに掲載しております。 それに応じて当然、作業内容も変化します。 鉄筋工事はまるで、入り組んだ巨大な「知恵の輪」をつくるようなものです。 作業工程の前後を担当する型枠大工との連携・調整も、仕事を左右する重要なポイントです。 鉄筋工事（3） 当社は 1955 年日本初の油圧シリンダーメーカとして発足しました。自動車業界向け金型用油圧シリンダと製鉄業界向けロータリージ",
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "pass": 3
+   },
+   {
+    "quote": "南武株式会社 NANBU Corp.株式会社南武｜油圧シリンダ・ロータリージョイントの設計製造会社概要 | 株式会社南武建設株式会社南武 - 会社概要会社概要 | 南武 | 金型部品 周辺機器 - Fact-Link — それに応じて当然、作業内容も変化します。 鉄筋工事はまるで、入り組んだ巨大な「知恵の輪」をつくるようなものです。 作業工程の前後を担当する型枠大工との連携・調整も、仕事を左右する重要なポイントです。 鉄筋工事（3） 当社は 1955 年日本初の油圧シリンダーメーカとして発足しました。自動車業界向け金型用油圧シリンダと製鉄業界向けロータリージョイントで高シェアを誇るグローバルニッチ企業です。 開発した製品の品質は世界の顧客に高い評価を受け、 2014 年 3 月経済産業省より「グローバルニッチ ... 株式会社南武建設は千葉県市原市にある土木工事・舗装工事をメインに手掛ける",
+    "url": "https://nanbukabu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社南武｜油圧シリンダ・ロータリージョイントの設計製造会社概要 | 株式会社南武建設株式会社南武 - 会社概要会社概要 | 南武 | 金型部品 周辺機器 - Fact-Link — 当社は 1955 年日本初の油圧シリンダーメーカとして発足しました。自動車業界向け金型用油圧シリンダと製鉄業界向けロータリージョイントで高シェアを誇るグローバルニッチ企業です。 開発した製品の品質は世界の顧客に高い評価を受け、 2014 年 3 月経済産業省より「グローバルニッチ ... 株式会社南武建設は千葉県市原市にある土木工事・舗装工事をメインに手掛ける会社です。 他には水道や下水工事も行っております。 現在求人募集中ですので、ご興味のある方はぜひ求人にご応募ください。 株式会社南武の事業概要 特殊油圧シリンダ設計・製作。我が国初の油圧シリンダ専門メーカーとして、南武鉄工 (株)を設立発足し、「NAM",
+    "url": "https://matching.idec.or.jp/株式会社南武",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社南武建設株式会社南武 - 会社概要会社概要 | 南武 | 金型部品 周辺機器 - Fact-Link — 株式会社南武建設は千葉県市原市にある土木工事・舗装工事をメインに手掛ける会社です。 他には水道や下水工事も行っております。 現在求人募集中ですので、ご興味のある方はぜひ求人にご応募ください。 株式会社南武の事業概要 特殊油圧シリンダ設計・製作。我が国初の油圧シリンダ専門メーカーとして、南武鉄工 (株)を設立発足し、「NAMBU」シリンダは、金型用中子抜きシリンダ並びに製鉄巻き取り用ロータリーシリンダとして、業界においてはいずれもトップシェアを占めております。 Jan 11, 2016 · 代表者 代表取締役 : 足立 琢哉 事業内容 金型用油圧シリンダーの製作・修理・輸出 取扱品目 ① 金型用中子抜き油圧シリンダ及び部品製造 ② 上記関連周辺機器製造 ③ シリンダ",
+    "url": "https://www.nanbu1964.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 南武 | 金型部品 周辺機器 - Fact-Link — Jan 11, 2016 · 代表者 代表取締役 : 足立 琢哉 事業内容 金型用油圧シリンダーの製作・修理・輸出 取扱品目 ① 金型用中子抜き油圧シリンダ及び部品製造 ② 上記関連周辺機器製造 ③ シリンダ関連保守・オーバーホール",
+    "url": "https://fact-link.com/mem_profile.php?pl=jp&mem=00000369&page=00000868",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - nanbu-kogyo.com — お問い合わせ 当社の個人情報の取扱に関するお問い合わせは下記までご連絡ください。 有限会社南武興業 〒277-0872 千葉県 柏市 十余二 337-193 TEL:04-7134-2222",
+    "url": "https://nanbu-kogyo.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "南武株式会社 NANBU Corp.応募フォーム・お問い合わせ | 株式会社南武建設お問い合わせ - 株式会社 南武 神奈川県 横浜市金沢区 — 会社概要 ... お問い合わせはこちら 南武株式会社 NANBU Corp. 電話番号 ： 03-3696-7011 【受付時間】 9:00～17:00 【定休日】 日・祝日・年末年始 【住所】 〒124-0022 東京都葛飾区奥戸3-9-2 ご不明な点がございましたら、まずはお気軽にご相談下さい。 株式会社南武建設では、メールやお電話での求人ご応募・お問い合わせを承っております。 メールでのご応募・お問い合わせはご返信までお時間がかかる場合もございますので、お急ぎの方はお電話にて直接ご応募・お問い合わせ下さい。 お問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファ",
+    "url": "https://nanbukabu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "応募フォーム・お問い合わせ | 株式会社南武建設 — 株式会社南武建設では、メールやお電話での求人ご応募・お問い合わせを承っております。 メールでのご応募・お問い合わせはご返信までお時間がかかる場合もございますので、お急ぎの方はお電話にて直接ご応募・お問い合わせ下さい。",
+    "url": "https://www.nanbu1964.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 南武 神奈川県 横浜市金沢区 — お問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル ファイルは画像 (jpeg, jpg, gif, png, pdf)と圧縮ファイル (zip, lzh)の拡張子のみ有効です。 最大ファイルサイズ 10MB",
+    "url": "https://ja.nc-net.or.jp/company/83387/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜南武ヤマトハカリ株式会社 — 南武ヤマトハカリ株式会社は、大和製衡株式会社の子会社として発足以来、各種計量計測機器の製造、保守・修理・検査、販売またこれら機器の設置工事、アフターサービス、コンサルティング業務を専門としています。",
+    "url": "http://nanbu-yamato-scale.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "自己紹介｜nanbusaki - note（ノート） Jun 9, 2024 · 初めまして！南武さきです。 撮影会の被写体活動をしています。 簡単な自己紹介等を書いています。ぜひご覧になって頂けたら嬉しいです🍀 お仕事、質問などあればX (@nanbusaki)のDMまでお願いいたします",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "nanbusaki｜note Jun 9, 2024 · 初めまして！南武さきです。 撮影会の被写体活動をしています。 簡単な自己紹介等を書いています。ぜひご覧になって頂けたら嬉しいです🍀 お仕事、質問などあればX(@nanbusaki)のDMまでお願いいたします",
+    "url": "https://note.com/nanbusaki",
+    "pass": 3
+   },
+   {
+    "quote": "ねえ、尻手(しって)た? 南武線には「電車」が走る支線があるんですよ!... Nov 22, 2025 · そもそも「南武線」ってどんな路線? 南武線の本線 (折り返しできる駅・車庫のある駅・他のJR線と線路がつながっている駅のみ掲載) 先に触れた通り、南武線の本線は川崎駅を起点として立川駅までを結ぶ35.5kmの路線です。",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "寝る前のひとりごと｜nanbusaki Jul 30, 2024 · 初めまして！南武さきです。 撮影会の被写体活動をしています。 簡単な自己紹介等を書いています。ぜひご覧になって頂けたら嬉しいです🍀 お仕事、質問などあればX (@nanbusaki)のDMまでお願いいたします",
+    "url": "https://note.com/nanbusaki/n/n3fb640c4e8d8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "2024年1月末からフリーで被写体活動をしております。",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "貴方のお写真にお邪魔させて頂いて、素敵なお写真作りのお手伝いが出来たらとっても嬉しいです！",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "好き：動物・植物・自然・料理・ゲーム・食べる事！",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "苦手：コーヒー(克服失敗)_(:3 ｣∠)_",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "お仕事を頂いている意識を根底に、自分もとても楽しませて頂いています！撮ってくださるカメラマンさん、いつもありがとうございます☺️",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "これからもどうぞよろしくお願いいたします🍀",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "予告：あなたのnote記事のビューとフォロー増えます",
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "pass": 3
+   },
+   {
+    "quote": "ねえ、尻手(しって)た? 南武線には「電車」が走る支線があるんですよ!!｜せう",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "ねえ、尻手(しって)た? 南武線には「電車」が走る支線があるんですよ!!",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "の本線は、川崎市川崎区「川崎駅」を起点として、東京都立川市の「立川駅」までを結ぶ全長35.5kmの路線です。名前の通り「",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "旅客輸送において、南武線はいわゆる「電車ダイヤ」の路線で、「列車」は臨時列車に限られます。一方で、走るエリアがエリアだけに",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "。今回のnoteは、電車の走る南武線の支線を紹介します。",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "(※1)武蔵国は東京都の島しょ部を除くほぼ全域、埼玉県のほぼ全域、川崎市のほぼ全域と横浜市の一部の旧国名。横浜市は相模国だった部分もある。",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "南武線の本線(折り返しできる駅・車庫のある駅・他のJR線と線路がつながっている駅のみ掲載)",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "先に触れた通り、南武線の本線は川崎駅を起点として立川駅までを結ぶ35.5kmの路線です。起終点を含めると26駅ありますが、起点の川崎駅は東海道線、終点の立川駅は中央線の駅という扱いなので、南武線の本線の駅は24駅ということになります。",
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "pass": 3
+   },
+   {
+    "quote": "こんばんは〜！変わらず暑い日が続いておりますがいかがお過ごしでしょうか。南武さきです！",
+    "url": "https://note.com/nanbusaki/n/n3fb640c4e8d8",
+    "pass": 3
+   },
+   {
+    "quote": "楽しいからやっている！は変わらないスタンスですが、会いに来てくださる方も出来、お顔を知っている方も増え、優しいコメントを下さる方も出来。。とても恵まれているなと常々感じています。",
+    "url": "https://note.com/nanbusaki/n/n3fb640c4e8d8",
+    "pass": 3
+   },
+   {
+    "quote": "人生でこの時間は一度だけ、今は色んな撮影会さんにお邪魔していますがもしかしたら今後面白そう！！ってものがあれば若干のシフト変化はあるかもしれません。(嬉しいことに楽しそうなお話たくさん頂くので😊)ただ、楽しみながら心ゆくままに活動をすることは変わりませんので、今後もどうぞ応援して頂けるととても嬉しいです☺️🍀",
+    "url": "https://note.com/nanbusaki/n/n3fb640c4e8d8",
+    "pass": 3
+   },
+   {
+    "quote": "年末にかけてだんだぁん忙しくなるので、スケジュール管理頑張るぞ💪(˘ω˘ 💪)",
+    "url": "https://note.com/nanbusaki/n/n3fb640c4e8d8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "なんなん南武線（JR公式） (@nambu_linePT) / X 南武線沿線の職場で働く社員が中心になって、おすすめの観光施設やイベント、おでかけ情報など、南武線にスポットライトをあてた情報や魅力を発信していきます。（発信専用のため、リプライ・DMでのご返信は行っておりません。） 運行情報⇒@JRE_F_Tokaido （運営：JR東日本）",
+    "url": "https://x.com/nambu_linePT",
+    "pass": 3
+   },
+   {
+    "quote": "南武線なう (@nanbulinebot) / X 🔴南武線は、津田山駅での人身事故の影響で、武蔵溝ノ口～登戸駅間の上下線で運転を見合わせています。 運転再開は13時00分頃を見込んでいます。 川崎～武蔵溝ノ口駅間・登戸～立川駅間は運転を再開し、上下線に遅れがでています。",
+    "url": "https://x.com/nanbulinebot",
+    "pass": 3
+   },
+   {
+    "quote": "南武さき (@nanbusaki) / X テカテカムービー チェックしてね\\ ( *´ω`* )/ 🔬 #南武さきの実験室 【マイクロビキニ】 【2025年8月実験③】メタリック系マイクロビキニはチカチカとえちえちの組み合わせが刺激強すぎて直視できない?!",
+    "url": "https://x.com/nanbusaki",
+    "pass": 3
+   },
+   {
+    "quote": "南武イルカ㌠☆7 11/29 20 負けケット2 豊川堂本店 (@nambusen) / X 7h ちなみに飯田線は往復寝てました (w 76 南武イルカ㌠☆7 11/29 20 負けケット2 豊川堂本店 @nambusen 7h しかし、荷物を送ったのに ドンキリュック、焼塩バッグ入らないぐらいパンパンなんだろ (w",
+    "url": "https://x.com/nambusen",
+    "pass": 3
+   },
+   {
+    "quote": "南武さき (@nanbusaki) / X な、いろんな衣装たちです👙 どの衣装が一番好きですか？ チェックしてみてね💌 🔬 #南武さきの実験室 【下着】 【2025年8月実験④】衣装チェンジでエロさが加速する“多重破壊力”が最強説?! - 南武さきの実験室 (南武さき)の投稿｜ファンティア [Fantia]",
+    "url": "https://x.com/nanbusaki",
+    "pass": 3
+   },
+   {
+    "quote": "#南武さき - Search / X たかちゃん📷 @hcPXfvZwQd3jt1h Sep 19 フレッシュ撮影会プール撮影の思い出 モデル：南武さきさん @nanbusaki 撮影日2024.9.16 ※掲載確認済※ 以前投稿した写真の再レタッチ #南武さき #フレッシュ撮影会 南武さき🐯 5 264",
+    "url": "https://x.com/hashtag/南武さき",
+    "pass": 3
+   },
+   {
+    "quote": "南武さき on X: \"https://t.co/UDghJWMLOo そっ…っとお写真投稿用にイ... Aug 12, 2024 · https://t.co/UDghJWMLOo そっ…っとお写真投稿用にインスタのアカウントも作ってみました。 note同様、独り言のようなアルバム ...",
+    "url": "https://x.com/nanbusaki/status/1822801921188811203",
+    "pass": 3
+   },
+   {
+    "quote": "南武線南（なん）でも情報センター (@nambusennandemo) / X Dec 4, 2023 · 南武線南（なん）でも情報センター開設致します。南武線が好きな人が中の人で南武線情報投稿致します。中の人南武線住人で御座居ません為情報に時間がかかる事御座居ますので御諒承。★★☆☆フォローリポスト大歓迎で御座居ます★★☆☆フォロワー5000人目指します！！ #南でもスジ公開 ...",
+    "url": "https://x.com/nambusennandemo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）南武 - LinkedIn （株）南武 | 4 followers on LinkedIn.",
+    "url": "https://www.linkedin.com/company/（株）南武",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "南武朝鮮初級学校 - FacebookFacebook南武堂 | Tachikawa Tokyo - Facebook南武剣誠会 - Facebook南武朝鮮初級学校 - 東日本地方初級学校学生芸術発表会 (2026.10.17)....Facebook大阪南武育会 - Facebook Nov 20, 2026 · #南武朝鮮初級学校 #体験授業 #学校探検 #創立80周年 #ウリハッキョ #未来へつなぐ80年 幼稚部 七夕モイム（2026.7.4） 7月4日（土）、幼稚部では「七夕モイム」を行いまし た🎋 最初は、幼稚部保護者の皆さんによる七夕シアターを 観覧しました。 Connect and share with friends, family, and the world on Facebook. Sep 18, 2026 · 南武堂, Tachikawa. 234 followe",
+    "url": "https://www.facebook.com/nambu.korea/",
+    "pass": 3
+   },
+   {
+    "quote": "南武堂 | Tachikawa Tokyo - Facebook南武剣誠会 - Facebook南武朝鮮初級学校 - 東日本地方初級学校学生芸術発表会 (2026.10.17)....Facebook大阪南武育会 - Facebook Sep 18, 2026 · 南武堂, Tachikawa. 234 followers · 16 were here. 東京・立川に店を構え、竹刀や胴着などの防具を販売しております。 Nov 7, 2026 · 引き続き、南武剣誠会へのご声援をよろしくお願いい たします。 2026年9月27日 桜木杯争奪松井剣志会少年少女大会に出場しました。 結果は悔しさの残るものとなりましたが、選手一人ひと りが最後まで精一杯頑張りました。 Oct 28, 2026 · 南武朝鮮初級学校 added a new photo. 今回の演目は11月22日（日）に行われる【南",
+    "url": "https://www.facebook.com/nanbudou/",
+    "pass": 3
+   },
+   {
+    "quote": "南武剣誠会 - Facebook南武朝鮮初級学校 - 東日本地方初級学校学生芸術発表会 (2026.10.17)....Facebook大阪南武育会 - Facebook Nov 7, 2026 · 引き続き、南武剣誠会へのご声援をよろしくお願いい たします。 2026年9月27日 桜木杯争奪松井剣志会少年少女大会に出場しました。 結果は悔しさの残るものとなりましたが、選手一人ひと りが最後まで精一杯頑張りました。 Oct 28, 2026 · 南武朝鮮初級学校 added a new photo. 今回の演目は11月22日（日）に行われる【南武朝鮮初級学 校80周年記念 学芸会】でも披露しますので、ぜひ本校に 足を運んでいただき、学生達の姿を直接ご覧ください!!#南武朝鮮初級学校#芸術発表会#80周年記念学芸会 哲夫豊田 and 2 others When this happens, i",
+    "url": "https://www.facebook.com/nanbukenseikai/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nambu-cyl.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/company/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/company/video_companysummary.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/company/video_cylinder.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/company/video_rotary.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/company/video_ezero.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/standardcyl.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/specialcyl.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/rotarycyl.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/otoku_video.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/px_sensor.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/ezero.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/solve_your_problem.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/ezero_trimingpress.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/tunnel_hold.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/aoc.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/qs.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/spare.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/company/history.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/leaflets.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/developping.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/e-zero/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/e-zero/customize_product.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nambu-cyl.co.jp/news/2019/pdf/20190201tokyoshokoresearch.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/catalog_v26/data/41/src/41.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/pdf/leaflet_nakago.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/pdf/leaflet_pushtandem.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/pdf/leaflet_pulltandem.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/pdf/standards.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/pdf/leaflet_rotaryjoint.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/pdf/leaflet_px.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/e-zero_ban.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/aoc_ban.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/tunnel_ban.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/ls.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/sensor.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/acc.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/e-Zero.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/sv_menu_btn.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/catalog_v26/data/41/pl_thumb.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/1_nakago.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/2_c.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nambu-cyl.co.jp/product/image/4_elh.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bane-shisaku.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nanbukabu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://matching.idec.or.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%97%E6%AD%A6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nanbu-kogyo.com/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nanbukabu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanbu1964.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nanbusaki",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nanbusaki/n/n3fb640c4e8d8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nambu_linePT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nanbulinebot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nanbusaki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nambusen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/（株）南武",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nambu.korea/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nanbudou/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nanbukenseikai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nanbusaki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/南武さき",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nanbusaki/status/1822801921188811203",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nambusennandemo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "南武 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://www.bane-shisaku.com/products/",
+    "https://kouno-ss.com/small-lot/",
+    "http://se-bu.jp/",
+    "https://www.minamidesign.co.jp/",
+    "https://mono.ipros.com/cg1/試作/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "南武 会社概要 事業内容",
+   "results": [
+    "https://www.nambu-cyl.co.jp/company/summary.htm",
+    "https://nanbukabu.co.jp/",
+    "https://matching.idec.or.jp/株式会社南武",
+    "https://www.nanbu1964.com/company",
+    "https://fact-link.com/mem_profile.php?pl=jp&mem=00000369&page=00000868",
+    "https://www.atengineer.com/pr/nambu-cyl/company",
+    "http://www.nambu-cyl.co.jp/company/index.htm"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "南武 お問い合わせ メール",
+   "results": [
+    "https://nanbu-kogyo.com/contact/",
+    "https://nanbukabu.co.jp/",
+    "https://www.nanbu1964.com/contact",
+    "https://ja.nc-net.or.jp/company/83387/inquiry/input/",
+    "http://nanbu-yamato-scale.co.jp/contact/",
+    "https://www.nambu-cyl.co.jp/company/contact/contact.htm",
+    "https://www.nambu-cyl.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 南武",
+   "results": [
+    "https://note.com/nanbusaki/n/ne4d397c7fca2",
+    "https://note.com/nanbusaki",
+    "https://note.com/shoinoue_722/n/n8e58d3b5627b",
+    "https://note.com/nanbusaki/n/n3fb640c4e8d8",
+    "https://note.com/property__lover/n/ndbcac061c06e",
+    "https://note.com/tetsudobetter/n/n6ccd5ead7862",
+    "https://note.com/quiet_hippo7068/n/nb14ddd5a7b6d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 南武",
+   "results": [
+    "https://x.com/nambu_linePT",
+    "https://x.com/nanbulinebot",
+    "https://x.com/nanbusaki",
+    "https://x.com/nambusen",
+    "https://x.com/nambusennandemo",
+    "https://x.com/nambu_linePT/status/2105527828922122397",
+    "https://x.com/namb1000"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 南武",
+   "results": [
+    "https://www.linkedin.com/company/（株）南武",
+    "https://in.linkedin.com/in/dhankhar",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://www.linkedin.com/in/john-danka-65b28614",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://www.linkedin.com/pulse/how-make-linkedin-profile-updates-without-blasting-mcmillion-stemann-foc5e/",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 南武",
+   "results": [
+    "https://www.facebook.com/nambu.korea/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/nanbudou/",
+    "https://www.facebook.com/nanbukenseikai/",
+    "https://www.facebook.com/nambulinejp/",
+    "https://www.facebook.com/oosakamimnamibuikukai/",
+    "https://www.facebook.com/nambu.korea/photos/1609677520956202/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "南武 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://x.com/sadaaki",
+    "https://www.nambu-cyl.co.jp/company/topmessage.htm"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "南武 X 投稿",
+   "results": [
+    "https://x.com/nanbusaki",
+    "https://x.com/hashtag/南武さき",
+    "https://x.com/nanbusaki/status/1822801921188811203",
+    "https://x.com/nambusennandemo",
+    "https://x.com/hcPXfvZwQd3jt1h/status/2090724637911244831",
+    "https://x.com/hcPXfvZwQd3jt1h/status/2071912028973957229",
+    "https://x.com/kanu165/status/2106571004751569038"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式25頁／PDF・画像20件／外部24頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式25頁／PDF・画像20件／外部24頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式25頁／PDF・画像20件／外部24頁・検索9回）"
+ }
+}

@@ -1,0 +1,1032 @@
+{
+ "name": "竹田東京プロセスサービス株式会社 湘南藤沢センター、北陸センター、テクノセンター",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:23:02.699541+00:00",
+ "official_url": "https://www.tkd-topro.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "事業拠点一覧を御覧ください",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "215名（2026年9月現在）",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　太田 稔",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "スクリーンマスク・フォトマスク・メタルマスク・めっき製品の設計、製造、販売 設備機器、資材の販売 上記の付帯する一切の業務",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社製品に使用する原材料の調達に関するお知らせ",
+    "url": "https://www.tkd-topro.com/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品開発に向けてKISTEC製品化支援事業に採択されました",
+    "url": "https://www.tkd-topro.com/",
+    "pass": 1
+   },
+   {
+    "quote": "スクリーンマスクとは、スクリーン印刷⼯法で使⽤する原版のことで、プリント基板や電⼦部品などのエレクトロニクス製品を製造するために⽋かすことが出来ない製品です",
+    "url": "https://www.tkd-topro.com/product/screenmask-outline/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンなどの⾝近な製品にも私たちのスクリーンマスク技術が使われています",
+    "url": "https://www.tkd-topro.com/product/screenmask-outline/",
+    "pass": 1
+   },
+   {
+    "quote": "スクリーンマスク・フォトマスク・メタルマスク・めっき製品の設計、製造、販売",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   },
+   {
+    "quote": "マスク製品の短納期対応・解析提案など試作開発・課題解決サポート｜竹田東京プロセスサービス株式会社",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "丁寧迅速なお客様対応によりお客様の製品づくりをサポート",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "スクリーン印刷やフォトリソグラフィ転写技術など、マスク製品を使った工程の品質改善・コストダウン・納期短縮など、お客様のビジネスにおける課題、ご相談に対する提案と実績が多数ございます",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "2.国内外に5つの製造拠点を有しており、関東圏を拠点としている他社と比較してアジア圏のみならず世界中へいち早く製品をお届けします",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様により納期が変動しますので、まずはお気軽にご相談ください",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品へのテストを実施し、寸法・厚み・耐久性などお客様が求める仕様に合わせて、当社評価測定器などによる解析評価を行います",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な知識と経験、様々な分析データなどにより製品の開発・試作段階から強力にサポート致します",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "量産時には、短納期対応、安定品質での製品提供し、課題を抱えている製品に対する課題解決と技術相談などの納得いただけるサポートを提供します",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、品質の向上を図るため、 継続的な改善を行い、常に信頼される製品を提供することにより、お客様の繁栄に貢献したいと考えています",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "ステージ、クリーンチャンバーなど、高精度測定を実現するあらゆる技術を駆使し、品質向上と品質保証を行い、安定品質製品を提供しています",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "図面の作成やデザインチェックをはじめとして、金型などの製造工程で使用する設備データ、製品完成後の検査データなど、お客さまの製造環境に合わせたデータ補正などにも対応しております",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1948年の創業以来、 スクリーンマスク・フォトマスク・メタルマスクの生産を主軸とし、 エレクトロニクス製品の開発および生産に必要とされる、 高精度・高機能マスクの生産及び供給に尽力してまいりました",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、信頼できる製品の安定供給はもちろん、 次世代に向けた各種マスクの性能追及及び関連商品の開発を通じ、 ますます高度化・複雑化していく要求にお応えしております",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品開発に向けてKISTEC製品化支援事業に採択されました | 竹田東京プロセスサービス株式会社",
+    "url": "https://www.tkd-topro.com/topics/20250523/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品開発に向けてKISTEC製品化支援事業に採択されました",
+    "url": "https://www.tkd-topro.com/topics/20250523/",
+    "pass": 1
+   },
+   {
+    "quote": "令和７年度の「製品化・事業化支援事業【製品化支援】」に採択されました",
+    "url": "https://www.tkd-topro.com/topics/20250523/",
+    "pass": 1
+   },
+   {
+    "quote": "KISTEC様の支援をいただきながら、新製品の開発及び製品化を目指します",
+    "url": "https://www.tkd-topro.com/topics/20250523/",
+    "pass": 1
+   },
+   {
+    "quote": "より良い製品を作るために、我々は何を実践すれば良いのだろう？どう変化すれば良いのだろう？と「ナゼ」を常に考え進歩していくことで「お客様の満足」を追求し続ける",
+    "url": "https://www.tkd-topro.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレスや樹脂等スクリーン印刷メッシュと乳剤のラインナップ",
+    "url": "https://www.tkd-topro.com/product/mesh-emulsion-frame/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではフォトマスク製品のトータルピッチ測定検査にトータルピッチ測定装置を使用",
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度なフォトマスクの品質向上と品質保証と安定品質製品を提供するメーカーです",
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "pass": 1
+   },
+   {
+    "quote": "板厚精度、開口精度、位置精度に優れ、リピート製品においても高い再現性を誇ります",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な壁面平滑化技術より、お客さまが使用されているはんだペーストの抜け性向上に最適な製品をご提案します",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "各種様々な専門装置メーカーの製品を取り扱っております",
+    "url": "https://www.tkd-topro.com/product/material/",
+    "pass": 1
+   },
+   {
+    "quote": "エレクトロニクス製品の開発および生産に必要とされる、",
+    "url": "https://www.tkd-topro.com/info/message/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、信頼できる製品の安定供給はもちろん、",
+    "url": "https://www.tkd-topro.com/info/message/",
+    "pass": 1
+   },
+   {
+    "quote": "ピカイチの製品でお客様のご要望に応える集団",
+    "url": "https://www.tkd-topro.com/info/message/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田東京プロセスサービスは、開発提案企業としてオンリーワンの製品提供をめざし、社員一人ひとりが自主性を持って行動します",
+    "url": "https://www.tkd-topro.com/info/message/",
+    "pass": 1
+   },
+   {
+    "quote": "社名に「サービス」がついているように、私たちは、単なる製品の供給にとどまらず無形の価値を最大限提供できることに留意しています",
+    "url": "https://www.tkd-topro.com/info/message/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品の導入までの流れ｜竹田東京プロセスサービス株式会社",
+    "url": "https://www.tkd-topro.com/service/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を製作するにあたっては、担当営業が事前に現状のヒアリングを行い、課題点の抽出から導入後の運用までしっかりサポートさせていただきます",
+    "url": "https://www.tkd-topro.com/service/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "製作する製品や製品開発段階の内容などにより、コスト・納期とも変動致します",
+    "url": "https://www.tkd-topro.com/service/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発－各種マスク製品の最新技術の開発｜竹田東京プロセスサービス株式会社",
+    "url": "https://www.tkd-topro.com/service/research/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田東プロでは、刻々と厳しさを増していくユーザーの多様なニーズにお応えするために、マスクにかかわる諸問題の要因解析、従来製品の改良、新製品の開発等、さまざまな研究開発に取組んでいます",
+    "url": "https://www.tkd-topro.com/service/research/",
+    "pass": 1
+   },
+   {
+    "quote": "常にお客様から信頼されるより良い製品と無形のサービスを提供するため、品質マネジメントシステムを構築し、品質の維持・向上に努めています",
+    "url": "https://www.tkd-topro.com/service/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、一貫して「地球に優しい」企業であることを推進してきた当社は、これからも環境方針に基づき、環境に配慮した事業や新製品の開発を通じて、持続可能な社会の発展と地球環境保全に貢献していきます",
+    "url": "https://www.tkd-topro.com/service/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "4. 製品ライフサイクルの環境影響を考慮し、独自性のある製品の開発を目指す",
+    "url": "https://www.tkd-topro.com/service/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品に使用する原材料の調達に関するお知らせ | 竹田東京プロセスサービス株式会社",
+    "url": "https://www.tkd-topro.com/topics/20260416/",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品に使用する原材料の調達に関するお知らせ",
+    "url": "https://www.tkd-topro.com/topics/20260416/",
+    "pass": 1
+   },
+   {
+    "quote": "この情勢に影響を受け、当社製品の生産に使用する各種原材料においても、関連する仕入先各社に対しての状況確認や調整、交渉を鋭意進めており、向後2ヶ月間程度の生産活動につきましては、従来通りの生産量を維持し得る体制を整えております",
+    "url": "https://www.tkd-topro.com/topics/20260416/",
+    "pass": 1
+   },
+   {
+    "quote": "このため、お取引先様向け当社製品の",
+    "url": "https://www.tkd-topro.com/topics/20260416/",
+    "pass": 1
+   },
+   {
+    "quote": "2. 製品価格について",
+    "url": "https://www.tkd-topro.com/topics/20260416/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積書の有効期限内であっても、当社製品価格の改定をお願いする",
+    "url": "https://www.tkd-topro.com/topics/20260416/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ガラスマスクの破損・静電気リスクを防ぐ！特注マスクケースの選び方と主な種類",
+    "url": "https://www.tkd-topro.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度・低コストを両立するフィルムマスク—試作・研究開発を支える選択肢",
+    "url": "https://www.tkd-topro.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/screenmask-outline/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/screenmask-outline/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   },
+   {
+    "quote": "マスク製品の短納期対応・解析提案など試作開発・課題解決サポート｜竹田東京プロセスサービス株式会社",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD設計からマスク製造（試作・量産）までの一貫体制",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田東プロの試作は、マスクのみを試作するのではなく、",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "という全体が最適化されるための試作と提案で、お客様の求める仕様を実現致します",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な知識と経験、様々な分析データなどにより製品の開発・試作段階から強力にサポート致します",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/mesh-emulsion-frame/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/mesh-emulsion-frame/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/metal-screen-mask/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/metal-screen-mask/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/microsieve/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/microsieve/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/product/material/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/product/material/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/info/message/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/info/message/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/info/network/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/info/network/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/service/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/service/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/service/research/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/service/research/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に1枚から対応してもらいたい",
+    "url": "https://www.tkd-topro.com/service/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットでのご依頼など柔軟に対応しております",
+    "url": "https://www.tkd-topro.com/service/iso/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "竹田iPホールディングスの半導体マスク事業【紹介動画】を公開しました",
+    "url": "https://www.tkd-topro.com/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田東京プロセスサービスが担う、竹田iPホールディングスの半導体マスク事業【紹介動画】",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田印刷株式会社の半導体関連マスク事業を会社分割により承継し「竹田東京プロセスサービス株式会社」発足",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連マスク事業への第一歩として本社製版部にファインプロセス課を設け、高精度製版システムを確立",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連マスク事業拡充のため、物流センターを移設し、テクノセンターを開設",
+    "url": "https://www.tkd-topro.com/info/company/",
+    "pass": 1
+   },
+   {
+    "quote": "図面の作成やデザインチェックをはじめとして、金型などの製造工程で使用する設備データ、製品完成後の検査データなど、お客さまの製造環境に合わせたデータ補正などにも対応しております",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田東京プロセスサービスが担う、竹田iPホールディングスの半導体マスク事業【紹介動画】",
+    "url": "https://www.tkd-topro.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "普通自動車免許（AT限定可）、経験者優遇 ③④経験3年以上",
+    "url": "https://www.tkd-topro.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体や基板向けフォトマスク製造メーカー｜竹田TOPRO",
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "pass": 1
+   },
+   {
+    "quote": "フォトマスクとは、PETあるいはガラス基材により、電子部品（半導体）やプリント基板、MEMSなどの製造工程で使用されるパターンニングの原版になるものです",
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "pass": 1
+   },
+   {
+    "quote": "フォトマスクは、PWB・FPCなどのプリント基板やICパッケージ基板、液晶・タッチパネルなどの表示デバイス、半導体関係の電子部品など幅広い分野で使用されています",
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "pass": 1
+   },
+   {
+    "quote": "用途は、印刷用原版のみに留まらず、蒸着やスパッタ用途から各種装置向けの治具や金属部品など、幅広い分野でご採用いただいております",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界のみならず、近年ますます微小化する極小チップ部品にも対応可能です",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田iPホールディングスの半導体マスク事業【紹介動画】を公開しました | 竹田東京プロセスサービス株式会社",
+    "url": "https://www.tkd-topro.com/topics/20250626/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田iPホールディングスの半導体マスク事業【紹介動画】を公開しました",
+    "url": "https://www.tkd-topro.com/topics/20250626/",
+    "pass": 1
+   },
+   {
+    "quote": "竹田東京プロセスサービスが担う、竹田iPホールディングスの半導体マスク事業【紹介動画】を公開しました",
+    "url": "https://www.tkd-topro.com/topics/20250626/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "どんな時でも万全な体制でお客様のご要望やお問い合わせに丁寧迅速に対応致します",
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "pass": 1
+   },
+   {
+    "quote": "検査票データをメールで自動送信するサービスも行っています",
+    "url": "https://www.tkd-topro.com/service/flow/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "・LTCC、HTCCセラミック多層基板",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレスや樹脂等スクリーン印刷メッシュと乳剤のラインナップ",
+    "url": "https://www.tkd-topro.com/product/mesh-emulsion-frame/",
+    "pass": 1
+   },
+   {
+    "quote": "：ダイヤモンド、アルミナ、ガラス、セメント、酸化チタン など",
+    "url": "https://www.tkd-topro.com/product/microsieve/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "高価なCAD・CAMソフトの導入ができない",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "１．優秀な基板設計（CAD/CAM）人員が多数在籍",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "必要なときのみCAD・CAMの設計要員をアウトソーシングすることで、人材管理の工数や、育成にかかる時間・コストを大幅に削減することが出来ます",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "何故そこまで出来るのか？当社の基板設計（CAD・CAM設計）技術に関して",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "基板設計に必要なCAD・CAMに関して、あらゆるツールを保有しています",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "下記は弊社CAD・CAM保有ツール一覧表です",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "Downstream Technologies",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM350",
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "pass": 1
+   },
+   {
+    "quote": "【メタルマスク製造】アディティブマスク、エマルジョンマスクメーカー竹田TOPRO",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザ工法、アディティブ工法、エッチング工法という3種の加工方法を用いることで、高精度・高品質なメタルマスクをご提供しております",
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "pass": 1
+   },
+   {
+    "quote": "66/4 Moo 1,Hitech Industrial Estate Plot No.S1/11A,Tambol",
+    "url": "https://www.tkd-topro.com/info/network/",
+    "pass": 1
+   },
+   {
+    "quote": "Banlane,Amphur Bangpa-in,Ayutthaya 13160, Thailand",
+    "url": "https://www.tkd-topro.com/info/network/",
+    "pass": 1
+   },
+   {
+    "quote": "PROCESS LAB. MICRON VIETNAM CO., LTD.",
+    "url": "https://www.tkd-topro.com/info/network/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard factory No.9A, Plot No. H-1, Thang Long Industrial Park II,Di Su Ward, My Hao Town, Hung Yen Province, Viet Nam",
+    "url": "https://www.tkd-topro.com/info/network/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "竹田東京プロセスサービス | List of Catalogs | IPROS — Home others 竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター catalog list others Bookmarks list Bookmarks list You can't add any more bookmarks Free membership registration",
+    "url": "https://www.ipros.com/en/company/detail/2072929/catalog/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tkd-topro.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/screenmask-outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/info/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/service/s_system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/topics/20250523/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/screenmask-outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/mesh-emulsion-frame/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/metal-screen-mask/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/photomask/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/metalmask/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/cad_cam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/microsieve/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/product/material/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/info/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/info/network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/service/flow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/service/research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/service/iso/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/topics/20260416/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkd-topro.com/topics/20250626/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tkd-topro.com/document/screen_mesh_spec.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask04.jpg?20230404",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/common/banner-cadcam.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask-outline-mesh-st.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask-outline-mesh-sx.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask-outline-mesh-plating2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask-outline-mesh-poly.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask-outline-mesh-other.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/screenmask-outline-banner.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/circle.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tkd-topro.com/wp-content/themes/main/images/product/screenmask/double-circle.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2072929/category/43000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2072929/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai144omkz2.smartrelease.jp/info/network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai144omkz2.smartrelease.jp/contact_jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/en/company/detail/2072929/category/43000/",
+    "https://mono.ipros.com/company/detail/2072929/category/",
+    "https://ai144omkz2.smartrelease.jp/info/network/",
+    "https://www.ipros.com/en/company/detail/2072929/catalog/",
+    "https://www.ipros.com/en/company/detail/2072929/",
+    "https://www.tkd-topro.com/info/network/",
+    "https://www.tkd-topro.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター お問い合わせ メール",
+   "results": [
+    "https://www.tkd-topro.com/contact_jp/",
+    "https://www.tkd-topro.com/info/network/",
+    "https://ai144omkz2.smartrelease.jp/contact_jp/",
+    "https://ai144omkz2.smartrelease.jp/info/network/",
+    "https://mono.ipros.com/en/company/detail/2072929/category/43000/",
+    "https://ja.nc-net.or.jp/company/95517/inquiry/",
+    "https://www.takeda-prn.co.jp/company/locations"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター",
+   "results": [
+    "https://note.com/technoprodesign",
+    "https://note.com/nasdaq_kun/n/na2b0d4927065",
+    "https://note.com/blink_tech/n/n1709382c7a5e",
+    "https://note.com/jigyoshokeilabo/n/ne5b26ea37ec5",
+    "https://note.com/right_shrew7862/n/nb5e188ea8400",
+    "https://note.com/zerofield/n/na52223ea8e7a",
+    "https://note.com/arcmasters/n/n76f27ef254bf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター",
+   "results": [
+    "https://jf.x.com/images/media-preview/2113219970511618090",
+    "https://jf.x.com/images/media-preview/2098679297112424456",
+    "https://x.com/nikken_official/status/2090270093251084727",
+    "https://x.com/takeda_sekkei",
+    "https://x.com/operasymphony/status/2066699787966325230",
+    "https://x.com/ShusakuTakeda",
+    "https://x.com/KSC_ASNV"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター",
+   "results": [
+    "https://jp.linkedin.com/jobs/view/process-research-主任研究員-at-takeda-4456571722",
+    "https://www.linkedin.com/jobs/竹田東京プロセスサービス（株）-横浜-求人-jobs",
+    "https://jp.linkedin.com/in/kei-y-447baa152",
+    "https://www.linkedin.com/jobs/竹田東京プロセスサービス（株）-藤沢-求人-jobs",
+    "https://jp.linkedin.com/jobs/view/principal-scientist-early-in-process-analytics-biotherapeutics-process-development-pharmaceutical-sciences-at-takeda-4474030071",
+    "https://jp.linkedin.com/jobs/view/principal-scientist-process-chemistry-tsho-synthetic-molecule-process-development-pharmaceutical-sciences-r-d-at-takeda-4470131071",
+    "https://jp.linkedin.com/jobs/view/principal-scientist-associate-scientist-process-chemist-for-oligonucleotide-drug-substance-synthetic-molecule-process-development-pharmaceutical-sciences-at-takeda-3736506954"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター",
+   "results": [
+    "https://www.facebook.com/technosolver/",
+    "https://www.facebook.com/jicahokuriku/photos/新入職員が北陸センターでojt研修を受けました5月19日30日までの期間北陸センターにojt研修を受けに3名の新人職員が来所しましたそんなフレッシュな3人に①所/1023945259903095/",
+    "https://www.facebook.com/ダイエー-東京プロセスセンター-279583835817335/",
+    "https://www.facebook.com/100042207747209/",
+    "https://www.facebook.com/takedabrush.inc/posts/2065554426994434/",
+    "https://www.facebook.com/nihontechno/posts/湘南営業所本日より営業開始藤沢営業所の移転に伴い営業所を湘南営業所に変更しました引き続き神奈川県西部エリアをサポートしてまいりますので今後ともよろしくお願いいた/2336705919685681/",
+    "https://www.facebook.com/jpwc.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター note 社長",
+   "results": [
+    "https://www.tkd-topro.com/info/company/",
+    "https://ai144omkz2.smartrelease.jp/info/company/",
+    "https://www.tkd-topro.com/info/network/",
+    "https://mono.ipros.com/en/company/detail/2072929/",
+    "https://ai144omkz2.smartrelease.jp/info/network/",
+    "https://mono.ipros.com/en/company/detail/2072929/category/43000/",
+    "https://www.takeda-prn.co.jp/company/locations"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "竹田東京プロセスサービス 湘南藤沢センター、北陸センター、テクノセンター X 投稿",
+   "results": [
+    "https://www.tkd-topro.com/info/network/",
+    "https://mono.ipros.com/en/company/detail/2072929/category/43000/",
+    "https://ai144omkz2.smartrelease.jp/info/network/",
+    "https://mono.ipros.com/en/company/detail/2072929/",
+    "https://www.ipros.com/en/company/detail/2072929/",
+    "https://www.tkd-topro.com/topics/20260210/",
+    "https://www.takeda-prn.co.jp/company/locations"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式23頁／PDF・画像13件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式23頁／PDF・画像13件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式23頁／PDF・画像13件／外部4頁・検索9回）"
+ }
+}

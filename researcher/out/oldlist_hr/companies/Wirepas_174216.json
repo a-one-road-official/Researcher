@@ -1,0 +1,1044 @@
+{
+ "name": "Wirepas",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T11:10:13.509470+00:00",
+ "official_url": "https://wirepas.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "With Wirepas, resilience comes without compromise. The Wirepas Platform connects infrastructure-grade deployments, reliably, without vendor-lock-in, for the long-haul. Our solution is proven in millions of devices worldwide.",
+    "url": "https://wirepas.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Aidon, a Gridspertise company, has been using Wirepas since 2015. It’s a cost-efficient solution that is not tied to any specific platform. Today we have approximately three million Wirepas-connected devices in the field, in use, and we see typically an SLA of 99.5% with Wirepas technology,” said Mikael Österholm, Partner Manager of Aidon.",
+    "url": "https://wirepas.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Wirepas is our strategic differentiator, we can handle projects that none of our competitors can handle in terms of size, environment and data hungry smart building applications,” said Bastian de Groot, CEO of Ingy.",
+    "url": "https://wirepas.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Haltian and Wirepas go way back. Our combined solutions work across multiple use cases and provide the best economies of scale,” says Jarno Majava, Head of Technology Partnerships of Haltian.",
+    "url": "https://wirepas.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Browse partner products",
+    "url": "https://wirepas.com/",
+    "pass": 1
+   },
+   {
+    "quote": "25 Apr 2025",
+    "url": "https://wirepas.com/news/polaris-and-wirepas-partnership-india/",
+    "pass": 1
+   },
+   {
+    "quote": "Offers higher data transmission rates as originally designed for data-intensive applications such as voice or video. Offers long singlehop radio range.",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "Can support large numbers of devices but is prone to congestion in dense areas. Coverage may be limited. Requires special infrastructure to overcome black spots e.g. deep underground deployment. Sunset risks.",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "Kristian Sæther, the Product Director, Long Range",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "Jochen Homann, President of the Federal Network Agency",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "Masahiro Kinoshita, President",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "Kjetil Holstad, Executive Vice President Product Management",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "Vesa Laisi, former President",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner products - Accelerate your business with Wirepas Ecosystem",
+    "url": "https://wirepas.com/partner-products/",
+    "pass": 1
+   },
+   {
+    "quote": "EXPLORE SUPPORTED SILICON PROVIDERS",
+    "url": "https://wirepas.com/partner-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Try changing your search query or filters to find products",
+    "url": "https://wirepas.com/partner-products/",
+    "pass": 1
+   },
+   {
+    "quote": "24 Apr 2022",
+    "url": "https://wirepas.com/news/nr-interest-group/",
+    "pass": 1
+   },
+   {
+    "quote": "25 Apr 2024",
+    "url": "https://wirepas.com/news/nr-interest-group/",
+    "pass": 1
+   },
+   {
+    "quote": "24 Apr 2024",
+    "url": "https://wirepas.com/news/nr-interest-group/",
+    "pass": 1
+   },
+   {
+    "quote": "18 Apr 2025",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 1. Wirepas Mesh is the most reliable, optimized, and simple to use connectivity software for devices. All the protocol functionality is de-centralized to the devices. The devices implement the network functionality co-operatively using local decisions. No external intervention or central control is needed.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "ensures it is fit for the real world and addresses the breadth of IoT connectivity challenges. Unprecedented levels of scale, density and low power consumption have been achieved by Wirepas and customers in existing deployments. For example:",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "More than 1,000 radios per cubic meter proven without collisions;",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Mesh provides many benefits for enabling the implementation of large scale IoT applications. The main benefits are:",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Mesh provides unlimited scale in number of devices and coverage as all devices are able to route data and decisions are made locally. The networks can cover large geographical areas and provide connectivity in hard to reach places such as deep indoors and basements.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Mesh provides easy-to-use open API for applications to use the network services, and the network can be integrated to any system and used in any application. All the protocol intelligence is implemented in the Wirepas Mesh firmware and de-coupled from the physical layer. Thus, the firmware can run on multiple radio hardware.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Core Operation Principles of Wirepas Mesh",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "The disruptive operation of Wirepas Mesh builds on six core operation principles, highlighted in Figure 2:",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "All the intelligence is de-centralized to the devices in the network, which make decisions locally, such as selection of best neighbors, optimal TX powers, and most reliable frequency channels. This removes the need for central management and end-to-end network signaling, and guarantees that the protocol functionality is independent of network size or the location of a device in the network.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Since all devices are able to route, every device is also a possible connection point to the network providing high coverage independent of the environment. Also, there is no need to plan the network and device roles as all devices are homogeneous from the connectivity point of view.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-gateway operation provides means to expand system capacity easily. The routing balances load between gateways. Also, multiple gateways remove single-point of failure at the gateway-level as the routing automatically chooses best gateways.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 2. Wirepas Mesh builds on six main operation principles: 1) De-centralized operation, 2) all devices are able to route, 3) multi-gateway support, 4) efficient collision-free radio spectrum usage, 5) multi-channel operation, and 6) HW independent architecture.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 3. Wirepas Mesh supports multitude of applications with the same software asset. The application-specific features and optimizations are all in-built to the same product.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Can provide connectivity in hard to reach places, such as basements and deep indoor areas,",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Provide high tolerance against environment dynamics, and",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Provide high tolerance against wireless interferences.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "at any part of the network. At the node-level there is no single point of failure as every device can route data, and thus, there are inherently many different routes. The multi-gateway functionality removes single point of failure at the gateway-level. If a gateway is lost or there are problems with its backhaul connection, data is automatically routed to another working gateway.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "provides resilience against dynamic environments. The routing automatically finds new optimal routes as the network environment changes and/or if existing routes are lost.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": ". Channel blacklisting senses the interference in the used channels, and, if interference exists, a channel is locally blacklisted and avoided. This way, reliable, non-interfered frequency channels are used. Short TX time-on-air (enabled by the multi-hop operation) minimizes the probability of packet collisions with other systems even if same frequency channels are used.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "The low power and high energy-efficiency are enabled by contention-free time-slotted multi-channel access operation. All devices, including devices that route data, can achieve long battery lifetime. The main features enabling the high energy-efficiency are",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 8. Low latency operation is achieved using contention-based CSMA-CA channel access. This enables devices to transmit and receive data immediately.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Providing efficient OTAP capability for remote firmware upgrades.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "As Wirepas Mesh provides fully automatic operation, from network joining to run-time self-healing and –optimizing functionality,",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "As depicted in Figure 10, Wirepas Mesh provides high flexibility and can be used in multitude of IoT system implementations. Wirepas Mesh is highly agnostic on the components above and below the communication stack and",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Meshを利用した仏Promistel社の環境センサーデモシステムのデモ動画（音声ガイドがありますので、音量設定にご注意ください）は",
+    "url": "https://wireless-t.jp/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas社では、位置情報エンジンにより、アセットトラッキングの例では、下記の’5-5-5 promise’に基づいた提案も行っています",
+    "url": "https://wireless-t.jp/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、仏Promistel社の製品（ハード、ソフトウェア）も活用して、Wirepas Meshの導入を支援いたします",
+    "url": "https://wireless-t.jp/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "Promistel Gateway and Ruuvi Tag",
+    "url": "https://wireless-t.jp/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "off the shelf product",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "printed circuit board",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "minimal marketable product",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "minimum viable product",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "process ind and drives",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "pumps fans and compressors",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "safe release training engineer",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "These many degrees of freedom make Wirepas Mesh attractive for businesses that would prefer using the same network for dataflow in an ecosystem of applications. This includes future use cases that may be very different in scale and type from the ones we see today.",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas has come a long way since the first ideas formed at the University of Technology in Tampere at the beginning of the century. The Finnish tech company had previously worked to deliver an entire solution comprised of both hardware and software. Since 2014, they have focused exclusively on a best-in-class and hardware agnostic networking software for IoT applications.",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   },
+   {
+    "quote": "Asset tracking is a major use case for any business and is also the case for a hospital. Keeping track of the location of wheelchairs, beds, blood pressure meters and other medical equipment improves efficiency. If the nurses can locate a misplaced piece of equipment on their mobile phone, they can spend more time caring for patients.",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   },
+   {
+    "quote": "The proprietary protocol can in principle be used by any radio hardware, transmitting at any frequency. For instance, it can operate using hardware transmitting in either the global 2.4 GHz frequency band, or in a sub-GHz spectrum if a greater range is required.",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   },
+   {
+    "quote": "that use a single Wirepas Mesh to communicate in sub GHz frequency range. But the protocol is also robust in cramped spaces.",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Saint-Gobain Aerospace Division",
+    "url": "https://wirepas.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Licensed spectrum, owned and operated by mobile network operators.",
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "pass": 1
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "Building a network for an IoT application involves making trade-offs based on key parameters such as power efficiency, latency, wireless range, bandwidth and scalability. But not all applications have the same requirements. For corporations seeking to leverage benefits from industrial IoT, a lot of very different applications will contribute.",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   },
+   {
+    "quote": "The proprietary protocol can in principle be used by any radio hardware, transmitting at any frequency. For instance, it can operate using hardware transmitting in either the global 2.4 GHz frequency band, or in a sub-GHz spectrum if a greater range is required.",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   },
+   {
+    "quote": "We’re changing the face of IoT. To set a new standard. To skip the bullshit. To get infinitely scalable connectivity. Gentle on your wallet and way better than cellular 5G. In a network that never fails. Without middlemen or infrastructure. Totally self-managing. Tailored for commercial and industrial applications. Just more than you need. For less. We give you very very good IoT.",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Enable no single point of failure operation at any part of the system,",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "at any part of the network. At the node-level there is no single point of failure as every device can route data, and thus, there are inherently many different routes. The multi-gateway functionality removes single point of failure at the gateway-level. If a gateway is lost or there are problems with its backhaul connection, data is automatically routed to another working gateway.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": ". Channel blacklisting senses the interference in the used channels, and, if interference exists, a channel is locally blacklisted and avoided. This way, reliable, non-interfered frequency channels are used. Short TX time-on-air (enabled by the multi-hop operation) minimizes the probability of packet collisions with other systems even if same frequency channels are used.",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Revenue 2025: $34.3M Est.",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas has not published its revenue. Growjo puts it at about $34.3M a year (September 2025).",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas CEO & employees",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Teppo Hemiä is CEO of Wirepas. Wirepas has 89 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Wirepas' revenue?",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Growjo estimates Wirepas' revenue at about",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Wirepas have?",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "分散型大規模ネットワークソリューション開発を可能とするWirepas Meshネットワーク技術導入:FCLコンポーネント株式会社",
+    "url": "https://www.fcl-components.com/resources/news/press-releases/2018/20180621.html",
+    "pass": 3
+   },
+   {
+    "quote": "富士通コンポーネント株式会社（本社：東京都品川区、代表取締役社長 近藤博昭）は、最新の無線製品に搭載する技術としてWirepas Mesh ネットワークソフトウェア技術を導入しました",
+    "url": "https://www.fcl-components.com/resources/news/press-releases/2018/20180621.html",
+    "pass": 3
+   },
+   {
+    "quote": "ワードマークおよびロゴはBluetooth SIG Inc.が所有する登録商標であり、富士通コンポーネント株式会社は、これら商標を使用する許可を受けています",
+    "url": "https://www.fcl-components.com/resources/news/press-releases/2018/20180621.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではビル内では1,000 ppm以下、学校の教室では1,500 ppm以下というような基準値があります",
+    "url": "https://www.fcl-components.com/products/wireless-modules/mesh-products-et.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Wirepas Mesh overview — Wirepas Mesh overview Wirepas Developer Portal https://developer.wirepas.com > articles",
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "pass": 3
+   },
+   {
+    "quote": "wirepas mesh ble — wirepas mesh ble ワイヤレステクノロジー https://wireless-t.jp > wirepas",
+    "url": "https://wireless-t.jp/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "MINEW と WIREPAS が資産追跡と監視のための次世代 IoT ... — MINEW と WIREPAS が資産追跡と監視のための次世代 IoT ... Minew https://www.minew.com > minew-wirepas-iot-asset-tracki...",
+    "url": "https://www.minew.com/ja/minew-wirepas-iot-asset-tracking-monitoring/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic Partner - Wirepas — Nordic Partner - Wirepas Nordic Semiconductor https://response.nordicsemi.com > nor...",
+    "url": "https://response.nordicsemi.com/nordic-partner-wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas – Resilient mesh. Uninterrupted life. — Wirepas – Resilient mesh. Uninterrupted life. Wirepas https://wirepas.com",
+    "url": "https://wirepas.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas 2.4GHz Mesh - Siemens — Wirepas 2.4GHz Mesh - Siemens Siemens https://www.siemens.com > Home > 製品",
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "pass": 3
+   },
+   {
+    "quote": "富士通コンポーネントと WIREPAS メッシュと連携で ... — 富士通コンポーネントと WIREPAS メッシュと連携で ... PetapicoShop https://www.petapico.biz > 2021/04/20 > news0420",
+    "url": "https://www.petapico.biz/2021/04/20/news0420/",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas メッシュネットワーク技術 - FCLコンポーネント — Wirepas メッシュネットワーク技術 - FCLコンポーネント FCLコンポーネント株式会社 https://www.fcl-components.com > 製品 > 無線モジュール",
+    "url": "https://www.fcl-components.com/products/wireless-modules/mesh-products-et.html",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas IoT ソリューション: スケーラブル, 信頼性のある, 費用 ... — Wirepas IoT ソリューション: スケーラブル, 信頼性のある, 費用 ... Minew https://www.minew.com > Partners > Wirepas",
+    "url": "https://www.minew.com/ja/partners/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "Success stories – See Wirepas Mesh in action — Success stories – See Wirepas Mesh in action Wirepas https://wirepas.com > all-cases",
+    "url": "https://wirepas.com/all-resources/all-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "India's AMI Goals Met with RF Mesh Technology from Wirepas ... — India's AMI Goals Met with RF Mesh Technology from Wirepas ... Silicon Labs https://www.silabs.com > case-studies",
+    "url": "https://www.silabs.com/applications/case-studies/indias-ami-goals-met-with-rf-mesh-technology-from-wirepas-and-silicon-labs",
+    "pass": 3
+   },
+   {
+    "quote": "Distributed Intelligence with Wirepas Mesh — Distributed Intelligence with Wirepas Mesh Nordic Semiconductor https://blog.nordicsemi.com > distribu...",
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Mesh for indoor asset tracking: benefits, use cases ... — Wirepas Mesh for indoor asset tracking: benefits, use cases ... LinkedIn https://www.linkedin.com > pulse > w...",
+    "url": "https://www.linkedin.com/pulse/wirepas-mesh-indoor-asset-tracking-benefits-use-cases-3rrsf",
+    "pass": 3
+   },
+   {
+    "quote": "A Wirepas Mesh Case Study | Velavu Blog — A Wirepas Mesh Case Study | Velavu Blog velavu.com https://www.velavu.com > norcat",
+    "url": "https://www.velavu.com/blog/norcat",
+    "pass": 3
+   },
+   {
+    "quote": "Partner products - Accelerate your business with Wirepas ... — Partner products - Accelerate your business with Wirepas ... Wirepas https://wirepas.com > partner-products",
+    "url": "https://wirepas.com/partner-products/",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas - 2026 Company Profile, Team, Funding , Competitors ... — Wirepas - 2026 Company Profile, Team, Funding , Competitors ... Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/wirepas/__0-0jot6XeFteXMXLMmB7Y3snTUrJ1uCY16dkoZjWmAk",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Information - RocketReach — Wirepas Information - RocketReach RocketReach https://rocketreach.co > wirepas-profil...",
+    "url": "https://rocketreach.co/wirepas-profile_b5d7700cf42e3d17",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Revenue 2025: $34.3M Est. - GetLatka — Wirepas Revenue 2025: $34.3M Est. - GetLatka GetLatka https://getlatka.com > wirepas",
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas : Revenue , Competitors, Alternatives - Growjo — Wirepas : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Wirepas",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas's Competitors, Revenue , Number of Employees ... — Wirepas's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > wirepas",
+    "url": "https://www.owler.com/company/wirepas",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEM およびホワイトラベルのフルフィルメント",
+    "url": "https://www.minew.com/ja/partners/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "に設立 2007, Minew (ストックコード: 920374) は、ワイヤレス技術の革新者であり、IoT デバイスの大手メーカーです. Bluetoothに重点を置いています, LoRaWAN, 携帯電話 (LTE / NB-IoT / 4G / 5G), Wi-Fi, UWB, GPS/GNSS, 衛星通信技術, エンドツーエンドの OEM の提供, ODM, Bluetooth ビーコン用の JDM サービス, アセットトラッカー, 人事タグ, 産業センサー, IoTゲートウェイ, および FindMy 互換タグ.",
+    "url": "https://www.minew.com/ja/partners/wirepas/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Program contact form",
+    "url": "https://response.nordicsemi.com/nordic-partner-wirepas",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "When you submit the form below we will send you the direct contact information for this partner. A notification email will be sent to the partner and a Nordic Semiconductor sales representative.",
+    "url": "https://response.nordicsemi.com/nordic-partner-wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Wirepas",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Wirepas | LinkedIn Wirepas | LinkedIn LinkedIn Suomi https://fi.linkedin.com > wirepas",
+    "url": "https://fi.linkedin.com/company/wirepas",
+    "pass": 3
+   },
+   {
+    "quote": "Wirepas Mesh for indoor asset tracking: benefits, use cases ... Wirepas Mesh for indoor asset tracking: benefits, use cases ... LinkedIn https://www.linkedin.com > pulse > w...",
+    "url": "https://www.linkedin.com/pulse/wirepas-mesh-indoor-asset-tracking-benefits-use-cases-3rrsf",
+    "pass": 3
+   },
+   {
+    "quote": "Light-Powered IoT: A New Battery-Less Wirepas Mesh Anchor ... Light-Powered IoT: A New Battery-Less Wirepas Mesh Anchor ... LinkedIn https://www.linkedin.com > pulse > li...",
+    "url": "https://www.linkedin.com/pulse/light-powered-iot-new-battery-less-wirepas-mesh-anchor-sustainable-ygzye",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Wirepas smart meter connectivity reaches 12 million in India Wirepas smart meter connectivity reaches 12 million in India Facebook https://www.facebook.com > solarquarter > posts > wirepa...",
+    "url": "https://www.facebook.com/solarquarter/posts/wirepas-smart-meter-connectivity-crosses-12-million-units-across-india-wirepas-t/1798204548980407/",
+    "pass": 3
+   },
+   {
+    "quote": "Converting 4 wire PAS sensor to 3 wire controller? - Facebook Converting 4 wire PAS sensor to 3 wire controller? - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/338315429637032/posts/3801583669976840/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://wirepas.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wirepas.com/news/polaris-and-wirepas-partnership-india/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wirepas.com/all-resources/all-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wirepas.com/nr-5g-standard/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wirepas.com/partner-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wirepas.com/news/nr-interest-group/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fcl-components.com/resources/news/press-releases/2018/20180621.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wireless-t.jp/wirepas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minew.com/ja/minew-wirepas-iot-asset-tracking-monitoring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fcl-components.com/resources/news/press-releases/2018/20180621.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=222385585664_1790294400114",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://wireless-t.jp/wirepas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fcl-components.com/products/wireless-modules/mesh-products-et.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minew.com/ja/partners/wirepas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silabs.com/applications/case-studies/indias-ami-goals-met-with-rf-mesh-technology-from-wirepas-and-silicon-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/wirepas-mesh-indoor-asset-tracking-benefits-use-cases-3rrsf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://response.nordicsemi.com/nordic-partner-wirepas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/wirepas/__0-0jot6XeFteXMXLMmB7Y3snTUrJ1uCY16dkoZjWmAk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rocketreach.co/wirepas-profile_b5d7700cf42e3d17",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/wirepas.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Wirepas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi.linkedin.com/company/wirepas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/wirepas-mesh-indoor-asset-tracking-benefits-use-cases-3rrsf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/light-powered-iot-new-battery-less-wirepas-mesh-anchor-sustainable-ygzye",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solarquarter/posts/wirepas-smart-meter-connectivity-crosses-12-million-units-across-india-wirepas-t/1798204548980407/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/338315429637032/posts/3801583669976840/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wirepas 日本 導入",
+   "results": [
+    "https://developer.wirepas.com/support/solutions/articles/77000482372-wirepas-mesh-overview",
+    "https://www.fcl-components.com/resources/news/press-releases/2018/20180621.html",
+    "https://wireless-t.jp/wirepas/",
+    "https://www.minew.com/ja/minew-wirepas-iot-asset-tracking-monitoring/",
+    "https://response.nordicsemi.com/nordic-partner-wirepas",
+    "https://www.teltonika-gps.com/solutions/wirepas-mesh",
+    "https://elainnovation.com/en/wirepas/",
+    "https://www.vdma.eu/documents/34570/129782943/Technology_Wirepas+Mesh+2.4+GHz.pdf/821231d3-586d-0e14-5067-2ba68e5f3edd?t=1728295135258",
+    "https://www.youtube.com/watch?v=0-C8LcR-8YU",
+    "https://www.minew.com/ja/partners/wirepas/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Wirepas 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://wirepas.com/",
+    "https://www.fcl-components.com/resources/news/press-releases/2018/20180621.html",
+    "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=222385585664_1790294400114",
+    "https://www.petapico.biz/2021/04/20/news0420/",
+    "https://www.fcl-components.com/products/wireless-modules/wirepas-mesh.html",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://www.esrij.com/purchases/partners-list/",
+    "https://www.netskope.com/jp/partners/partner-list"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Wirepas Japan",
+   "results": [
+    "https://wireless-t.jp/wirepas/",
+    "https://wirepas.com/",
+    "https://www.fcl-components.com/products/wireless-modules/mesh-products-et.html",
+    "https://www.minew.com/ja/partners/wirepas/",
+    "https://www.ti.com/partner/WP",
+    "https://www.fujitsu.com/us/about/resources/news/press-releases/2021/fcai-20210629.html",
+    "https://wirepas.com/get-in-touch/",
+    "https://response.nordicsemi.com/nordic-partner-wirepas",
+    "https://my.avnet.com/silica/solutions/markets/smart-city/building-home-automation/wirepas/",
+    "https://www.siemens.com/ja-jp/products/wirepas-2-4ghz-mesh/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Wirepas manufacturing customer case study",
+   "results": [
+    "https://wirepas.com/all-resources/all-cases/",
+    "https://www.silabs.com/applications/case-studies/indias-ami-goals-met-with-rf-mesh-technology-from-wirepas-and-silicon-labs",
+    "https://blog.nordicsemi.com/getconnected/distributed-intelligence-with-wirepas-mesh",
+    "https://www.linkedin.com/pulse/wirepas-mesh-indoor-asset-tracking-benefits-use-cases-3rrsf",
+    "https://www.velavu.com/blog/norcat",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9630cS6VeP7_XEwW6HWu83nnwNjV6Jh3-i_ru3IPaT25AH5PAJ5W",
+    "https://ruuvi.com/wirepas-connectivity-mesh-networking/?srsltid=AY6E960kHkWtXPZeJMkMpsw-USgYz9BTFfMpJAFSUQo53Uc7wzxJzeEE",
+    "https://www.inpixon.com/case-studies/dwell-time-transport-process-optimization-material-flow-tracking",
+    "https://www.iotusecase.com/en/companies/wirepas",
+    "https://www.casestudies.com/company/klika-tech/case-study/wirepas-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Wirepas white label OR reseller OR partner program",
+   "results": [
+    "https://wirepas.com/partner-products/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://response.nordicsemi.com/nordic-partner-wirepas",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.intermedia.com/resellers",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://zift.io/white-label-payment-gateway-reseller/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Wirepas founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/wirepas/__0-0jot6XeFteXMXLMmB7Y3snTUrJ1uCY16dkoZjWmAk",
+    "https://rocketreach.co/wirepas-profile_b5d7700cf42e3d17",
+    "https://getlatka.com/companies/wirepas.com",
+    "https://growjo.com/company/Wirepas",
+    "https://www.owler.com/company/wirepas",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:a3a5f6ea-4cfa-417a-8480-682b7ae933ff/wirepas-forbuildings.pdf",
+    "https://www.crunchbase.com/organization/wirepas",
+    "https://wirepas.com/news/wirepas-raises-22-million-to-build-low-cost-low-energy-scalable-iot/",
+    "https://thehub.io/startups/wirepas",
+    "https://prospeo.io/c/wirepas-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Wirepas",
+   "results": [
+    "https://note.com/tinkermodejapan/n/n5b474c7f0151",
+    "https://note.com/nichirei_dx/n/n5927a4e92ed2",
+    "https://note.com/nichirei_dx/n/n5927a4e92ed2?hl=ko",
+    "https://note.com/hashkeydx/n/n7d4f60947518",
+    "https://note.com/joho_no_todai/n/n31eb0b244233?hl=en",
+    "https://note.com/scra/n/n77a9027260b3",
+    "https://note.com/lyco_pene/n/n091dde82be21",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com Wirepas",
+   "results": [
+    "https://x.com/inferrix?lang=es",
+    "https://x.com/ConfidexRFID",
+    "https://x.com/HighlandEurope",
+    "https://x.com/joho_no_todai/status/2120311407103394214",
+    "https://x.com/hashtag/Smartmeters",
+    "https://x.com/KPNventures",
+    "https://x.com/watrecoy",
+    "https://x.com/petapicoshop",
+    "https://x.com/SIDOevent",
+    "https://x.com/StimioFR"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Wirepas",
+   "results": [
+    "https://fi.linkedin.com/company/wirepas",
+    "https://www.linkedin.com/pulse/wirepas-mesh-indoor-asset-tracking-benefits-use-cases-3rrsf",
+    "https://fr.linkedin.com/in/youssefkamel",
+    "https://www.linkedin.com/pulse/light-powered-iot-new-battery-less-wirepas-mesh-anchor-sustainable-ygzye",
+    "https://www.linkedin.com/pulse/wirepas-mesh-bluetooth-lessons-from-7-years-deployments-jroze",
+    "https://fi.linkedin.com/in/hamalainenjari",
+    "https://ch.linkedin.com/in/miakarlsson",
+    "https://www.linkedin.com/posts/teltonika-telematics_want-to-understand-how-wirepas-mesh-works-activity-7447172740983181312-x9zK",
+    "https://www.linkedin.com/in/jussi-ylanen",
+    "https://fr.linkedin.com/in/sebastien-pellorce-31a7622"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com Wirepas",
+   "results": [
+    "https://www.facebook.com/solarquarter/posts/wirepas-smart-meter-connectivity-crosses-12-million-units-across-india-wirepas-t/1798204548980407/",
+    "https://www.facebook.com/GPSTraceGurtam/",
+    "https://www.facebook.com/WevolverApp/videos/nr-dect-2020-nr-is-a-non-cellular-5g-standard-designed-to-support-millions-of-de/1225987945708314/",
+    "https://www.facebook.com/groups/338315429637032/posts/3801583669976840/",
+    "https://www.facebook.com/SignalFireWirelessTelemetry/posts/how-to-connect-a-patriot-gateway-to-a-wireless-node-in-this-short-video-sandro-w/1485851686876116/",
+    "https://www.facebook.com/huawei/posts/dyk-passive-iot-combines-cellular-communications-and-passive-tagging-enabling-lo/880865457418626/",
+    "https://www.facebook.com/Iotexpochina/posts/see-wireless-innovation-in-action-what-does-the-future-of-wireless-connectivity/889708593824755/",
+    "https://www.facebook.com/cnxsoft/posts/open-source-implementation-of-the-dect-nr-standard-for-massive-iot-applications-/1514656930677586/",
+    "https://www.facebook.com/CanfordAudioLimited/posts/wireless-comms-take-a-major-stride-at-this-years-prolight-and-sound-exhibition-v/455347666837995/",
+    "https://www.facebook.com/Wirepas/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Wirepas note 社長",
+   "results": [
+    "https://wirepas.com/",
+    "https://www.siemens.com/ja-jp/ecosystem/wirepas/",
+    "https://www.highlandeurope.com/wirepas-raises-22-million-to-build-low-cost-low-energy-scalable-iot-networks-for-global-enterprise/",
+    "https://techcrunch.com/2023/10/31/wirepas-nabs-22m-to-expand-a-iot-business-based-on-distributed-mesh-technology/",
+    "https://wirepas.com/our-story/",
+    "https://www.reusables.org/wp-content/uploads/2022/05/We-are-Wirepas-ENG-2022.pdf",
+    "https://staceyoniot.com/wirepas-is-a-mesh-network-built-for-scale/",
+    "https://x.com/sadaaki",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://wirepas.com/ai-info-page/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Wirepas X 投稿",
+   "results": [
+    "https://wirepas.com/",
+    "https://wirepas.com/get-started/",
+    "https://publish.x.com/",
+    "https://www.mokosmart.com/ja/mokosmart-velavu-wirepas-mesh-safety-asset-tracking-kits/",
+    "https://www.awcc.uec.ac.jp/wire-x/",
+    "https://jq1yda.org/i/",
+    "https://wirexsystems.com/",
+    "https://ja.wix.com/app-market/twitter-x-post-feed",
+    "https://twitter.com/wirexapp/status/1685953739503321088",
+    "https://x.com/hashtag/wirepas"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

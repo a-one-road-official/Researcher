@@ -1,0 +1,1514 @@
+{
+ "name": "Dexterity",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T11:10:24.212834+00:00",
+ "official_url": "https://www.dexterity.ai/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$291.3M",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enterprise Physical AI",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous decisions in production",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Our world model for Physical AI - trained with experience from over 100 million autonomous actions in production.",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the packing problem firsthand",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Corporate Vice President of Operations Science and Advanced Technologies",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Enables Japanese companies to leverage proven technology already used by leading parcel, 3PL, and manufacturing companies in the U.S.",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "First Enterprise Deployment",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Mech deploys at its first Fortune 500 customer facility for autonomous truck loading. Dexterity becomes one of the first companies to put Physical AI into continuous production.",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Dexterity surpasses 10 million autonomous in-production actions across customer sites - each one a real decision made by AI in an unstructured physical environment.",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Operations expand to Japan through a strategic partnership with Sagawa Express and Sumitomo Corporation - bringing Physical AI to one of the world's most demanding logistics markets.",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Dexterity reaches 100 million autonomous in-production actions.",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Driving Enterprise Transformation",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Samir founded Dexterity with the conviction that AI must move beyond screens and into the physical world. He holds a PhD and MS in Computer Science from Stanford University, where his research focused on robotic control and simulation. Under his leadership, Dexterity has grown from a research vision to 100 million autonomous actions in production across Fortune 50 operations.",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Today we are publicly naming something we have been building for years. Foresight is Dexterity’s world model, the intelligence layer that lets our robots reason about the physical world, predict what will happen next, and act with confidence in environments where mistakes are expensive and safety is non-negotiable.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Foresight has been trained on experience from over 100 million autonomous actions in production across enterprise logistics operations. Not in simulation. Not in a lab. In real warehouses, on real shifts, handling real packages continuously.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous actions in production",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "We are sharing it now because we think the Physical AI community deserves to understand what production-grade world models actually look like. And because we built a game that lets you experience one small piece of the problem yourself.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Most world models in AI today are built for observation. They compress visual data, generate plausible future frames, or reconstruct scenes from novel viewpoints. They are impressive. They are also insufficient for robots that need to touch things.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Manipulation demands a fundamentally different kind of understanding. When a robot picks up a box, the world changes. Objects shift. Previously hidden surfaces become visible. Stability conditions evolve. The world model must not only perceive these changes: it must predict them before they happen, reason about them as they unfold, and update its beliefs based on what actually occurred.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Interpretable by Design",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Foresight is interpretable by design. Not as an afterthought. Not as a dashboard bolted onto an opaque model. Interpretability is architectural, woven into every layer of the system.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "A world model is only as valuable as what it enables. Foresight makes decisions possible by providing the rich, simulatable, physically grounded state that planners, orchestrators, and skill agents require.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Pragmatic decision-making",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive pipelining",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": ": While a robot arm is still executing an action, Foresight is already simulating the likely outcome. When the action completes and sensor data arrives, Foresight reconciles its prediction with reality and updates the world state. The next action is ready before the current one finishes.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Other frontier robotics companies publish videos that are sped up, or show robots operating at a fraction of human pace. Foresight operates at production speed: thousands of actions per shift, every shift.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Speed matters because logistics does not wait. A truck loading dock has a schedule. A fulfillment center has throughput targets. A robot that thinks carefully but acts slowly is a robot that gets replaced by a human. Foresight is built to be both safe and performant, because in production these properties are not optional and cannot be traded off against each other.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Humans are surprisingly good at this. We have deep spatial intuition built over a lifetime of interacting with physical objects. Most people can pack a truck to 40-60% density without thinking too hard about it.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Getting beyond that is where it gets interesting. The combinatorial space explodes. Every placement constrains every future placement. A locally optimal choice can lead to a globally suboptimal outcome. All of this must be navigated under time pressure, with imperfect information, in a sequence that cannot be controlled.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "We built a game that lets you experience the packing problem firsthand. It is a browser-based truck loading challenge: boxes arrive one at a time, and you place them to maximize density. It is simple to understand and genuinely difficult to master.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "We are sharing this not as a competition against Foresight, but as an invitation. Try the problem. Feel why it is hard. Gain an appreciation for the spatial reasoning that Physical AI systems need to handle, and then consider that packing is just one piece of what a production robot needs to do.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the packing problem firsthand",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "No simulator is provided. You will need to build your own understanding of the physics. One box at a time, full state returned. This is a real engineering challenge, the kind of problem where strong fundamentals in spatial reasoning, search, and physics modeling will matter more than compute budget.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Foresight is the result of years of work by a team that believes Physical AI should be interpretable, safe, and fast. Deployed at production scale, it has proven that these properties are not in tension: all three are achievable together.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "The game is a window into one small piece of what Foresight does. The challenge is an invitation to go deeper. And this is just the beginning; future rounds will expand the problem space and bring the full robot into the challenge.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "The 2026 challenge brought together students, researchers, and engineers who believe Physical AI is one of the most important unsolved problems in technology.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "合弁事業の調印式 (左：Presidio Ventures Inc.投資部門 CEO マスード・ピルザダ氏、中央：住友商事 自動車グループCEO 野中紀彦、右：Dexterity CEO サミール・メノン氏)",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "住友商事は、米国のコーポレートベンチャーキャピタル（CVC）であるPresidio Ventures Inc.を通じて2020年にDexterityに出資、2022年には日本向けの総代理店契約を締結しました",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Physical AI",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous decisions in production",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Our world model for Physical AI - trained with experience from over 100 million autonomous actions in production.",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Experience the packing problem firsthand",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Vice President of Operations Science and Advanced Technologies",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Enables Japanese companies to leverage proven technology already used by leading parcel, 3PL, and manufacturing companies in the U.S.",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Could history help predict the next two years of US politics? | Martin Wolf on the US midterms",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "The New Warehouse Video Podcast",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "92回視聴 • 2024/05/15 • The New Warehouse Video Podcast",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Tune in for a comprehensive look into the future of warehouse technology!",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "The decision to integrate Foxglove was driven by the need to eliminate visualization boundaries and streamline workflows. Dexterity undertook a deep integration process, migrating to Pub/Sub high-frequency data and overhauling their services to feed directly into",
+    "url": "https://foxglove.dev/customers/dexterity",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity is a Redwood City, California-based Physical AI and robotics company specializing in using Physical AI to embed robots with human-like dexterity. The company provides AI-powered robotic solutions for logistics, warehouses, and supply chains.",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity is privately held, so there is no Dexterity stock to buy. Investors valued it at $1.7B in its March 2025 funding round.",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "No. Dexterity is a private company, so its shares aren't traded on a stock exchange.",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Microprocessors / SoCs",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "“[Robots] can touch and recognize objects, are aware of and respond appropriately to surroundings, and will move gracefully and adjust as needed,” according to Samir Menon, founder and CEO of Dexterity. “The combination of those three is what we engineer and what we believe will drive the future of physical Al.”",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how your comment data is processed.",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Robots raises $500M to increase production capacity",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "Get the latest info on technologies, tools and strategies for Robotics Professionals.",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 19, 2024 08:07",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Backgrounds with proficiency in Dexterity or Charisma)",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Industry Leaders",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Enables Japanese companies to leverage proven technology already used by leading parcel, 3PL, and manufacturing companies in the U.S.",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Industry Leaders",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Foresight has been trained on experience from over 100 million autonomous actions in production across enterprise logistics operations. Not in simulation. Not in a lab. In real warehouses, on real shifts, handling real packages continuously.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "In industrial settings, a black box is not deployable. Operators must understand why a robot did what it did. Safety engineers must verify that behavior is bounded. When something goes wrong, which it will because the physical world is adversarial, the failure must be diagnosed, not simply trained around.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "Physical AI-powered Robots that Transform Warehouses",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by Industry Leaders",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Enables Japanese companies to leverage proven technology already used by leading parcel, 3PL, and manufacturing companies in the U.S.",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrating Robots Within the Warehouse with Dexterity - YouTube",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Integrating Robots Within the Warehouse with Dexterity",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "The New Warehouse 92回視聴 2 年前",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Experior Global in The New Warehouse!",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "AI Computer Vision for Faster Manufacturing Quality Control",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Tech AU",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse Intelligence Begins Before the First Robot",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Scheduling: Have You Outgrown Excel? | Scheduling Architect Rod Kerchner",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing KnowHow by Rain Engineering",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "AI Agents For Beginners – OpenClaw Case Study",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "The New Warehouse Video Podcast",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "92回視聴 • 2024/05/15 • The New Warehouse Video Podcast",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Join us on The New Warehouse Podcast as Cary Vandenavond, CRO of Dexterity, unveils how AI and robotics deliver flexible solutions within the warehouse.",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "作成者: The New Warehouse",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Tune in for a comprehensive look into the future of warehouse technology!",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity is transforming warehouse logistics and workflows with AI powered robotics.",
+    "url": "https://foxglove.dev/customers/dexterity",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity is a Redwood City, California-based Physical AI and robotics company specializing in using Physical AI to embed robots with human-like dexterity. The company provides AI-powered robotic solutions for logistics, warehouses, and supply chains.",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Warehouse Research Reports",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "DexR uses industrial robot arms with a 60 kg (132.2 lb.) payload, a reach of more than 5 m (16.4 ft.), and the ability to operate between 32° and 122°F (0° to 50°C). The mobile system also uses machine learning to get better at packing trailers over time, according to the",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "to Japanese warehouses by 2026.",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Enables Japanese companies to leverage proven technology already used by leading parcel, 3PL, and manufacturing companies in the U.S.",
+    "url": "https://dexterity.ai:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Operations expand to Japan through a strategic partnership with Sagawa Express and Sumitomo Corporation - bringing Physical AI to one of the world's most demanding logistics markets.",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "日本の卓越したロボティクスハードウェアと米国シリコンバレーの最先端ロボティクスソフトウェアの戦略的連携を促進し、物流業界の人手不足問題の解決を目指します",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "スタンフォード大学にて培った最先端AI技術と日本の強みであるロボティクスハードウェアを掛け合わせ、継続的な革新を追求し、まずは物流業界から人手不足問題を解決致します",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japanは日本及びアジア市場向けに米国Dexterity及び住友商事の合弁会社として2024年6月に設立されました",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "住友商事は米国のPhysical AI/ロボティクススタートアップであるDexterityへ大型投資し、日本向け販売代理店契約を締結することで、日本最大の社会課題である人手不足の解決を目指しています",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "日米の物流現場においても、EC市場の台頭及び人手不足問題によりロボットによる自動化が急務になっており、省人化・自動化を進める必要があるため、私たちは米国での実績を参考に日本向けロボット開発・導入を推進していきます",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の卓越したロボティクスハードウェアとシリコンバレーの先進的なロボティクスソフトウェアの戦略的連携を促進し、最先端AI搭載ロボットによって物流およびロボティクスハードウェア市場に変革をもたらすことを目指しています",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は米国シリコンバレーおよび日本国内の優秀なエンジニアの英知を結集し、最先端のPhysical AI搭載ロボットを開発しています",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "日米の現場においても解決すべき内容は非常に類似しており、省人化・自動化を進める必要があるため、Dexterityの実績を参考に弊社と連携して日本での開発・導入を推進していきます",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "© 2025 Dexterity-SC Japan Inc.",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "2024年6月、住友商事（以下、住商）と米国のユニコーン企業・Dexterity（デクステリティ）社による合弁会社「Dexterity-SC Japan」が設立されました",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "同社がまず目指すのは、Dexterity社が開発した新世代ロボットAIの実用化による、日本国内の物流課題の解決です",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japan 代表",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "20年のDexterity社への出資以降、同社の事業開発を担当し、24年6月に「Dexterity-SC Japan」を設立",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japan COO",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "24年6月から「Dexterity-SC Japan」でCOOを務める",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "こうした経緯から、住商は2020年に同社への出資を行い、以降、日本の物流業界に対応させるためにローカライズを進めてきました",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "実証実験は、SGホールディングス株式会社・佐川急便株式会社と共同で行っています",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "現在、日本特有のパッケージやラベル、トラック車両の耐荷重などのローカライズ対応を進めている状況です",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のオペレーションをしっかり見て、どういう配送環境なのかを把握するのが最初のフェーズで、その次がアメリカのロボットシステムを日本向けにカスタマイズしていくフェーズです",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "そこから、アメリカで開発したロボットシステムを日本に持ってきて、実際の物流オペレーションの中で動かしてみるのが三つ目のフェーズですね",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "2024年7月には、住商とDexterity社による合弁会社「Dexterity-SC Japan」が設立されました",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "二つ理由がありまして、一つは日本向けにサービスを提供していく際の体制構築を迅速に行うためです",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、アメリカ側だけではなく、日本側でも手厚くサポートできる組織体制をつくる必要性があると考え、合弁会社を設立しました",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "DexterityのロボットAIを日本向けにローカライズしていく上では、先述した日米の物流課題や物流事情を抑えておく必要があります",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "そういう意味では、われわれが主体となって国内企業の課題と真摯に向き合い、日本の物流環境に適した形で、ロボット活用による解決策を提示していくのが最善だと考えています",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "最後に、今後のDexterity-SC Japanの戦略や展望を教えてください",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "私たちDexterity-SC Japanがその担い手になれるように、これからも尽力していきたいですね",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japan公式HP",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japan株式会社の会社情報 - Wantedly",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japan株式会社",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルな物流革新を日本から推進する企業として成長を続けています",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japanでは、物流の未来を創造するために、高い専門性と情熱を持ったメンバーが集まっています",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japanは、技術を核に事業を展開するエンジニアドリブンの企業です",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "世界最先端の現場へ──Dexterity-SC Japanで体感する“シリコンバレーのリアル”",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区大手町一丁目9番2号",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "住友商事株式会社（本社：東京都千代田区、代表取締役 社長執行役員 CEO：上野 真吾、以下「住友商事」）と、米国のユニコーン企業であるDexterity, Inc.（以下「Dexterity」）は、日本においてAIロボティクスソフトウェアの販売を行うDexterity-SC Japan合弁会社（以下Dexterity-SC Japan）を設立しました",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "住友商事は、米国のコーポレートベンチャーキャピタル（CVC）であるPresidio Ventures Inc.を通じて2020年にDexterityに出資、2022年には日本向けの総代理店契約を締結しました",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "2023年12月からは、SGホールディングス株式会社、佐川急便株式会社を含めた4社で「AI搭載の荷積みロボット」の実証実験を行う共同プロジェクトを発足して、早期の実用化を目指しています",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterityのソフトウェアを本格的に販売していく上で、日本におけるサポート体制の構築、日米の顧客や施設の違いによるカスタマイズへのスピーディな対応など、販売代理店の枠を超えた取り組みを行うため、共同出資による合弁会社を設立しました",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterityが持つ技術力と米国における販売実績、住友商事が持つ国内の顧客ネットワークとグループ会社の三井住友ファイナンス&リース株式会社と連携したファイナンス機能などを活かして展開していきます",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "今後、Dexterity-SC Japanは、日本国内におけるDexterityのソリューション販売を中心に活動していきます",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区大手町１丁目６−１ 大手町ビルヂング 6階",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity-SC Japan公式HP",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "物流倉庫自動化の高精度ロボット日本総代理店契約の締結 およびRaaS事業への参入について",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "Enables Japanese companies to leverage proven technology already used by leading parcel, 3PL, and manufacturing companies in the U.S.",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Sumitomo, a Japan-based multinational trading and business investment company, is a customer of Dexterity. It signed",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "to Japanese warehouses by 2026.",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Mech deploys at its first Fortune 500 customer facility for autonomous truck loading. Dexterity becomes one of the first companies to put Physical AI into continuous production.",
+    "url": "https://dexterity.ai:443/about",
+    "pass": 1
+   },
+   {
+    "quote": ": While a robot arm is still executing an action, Foresight is already simulating the likely outcome. When the action completes and sensor data arrives, Foresight reconciles its prediction with reality and updates the world state. The next action is ready before the current one finishes.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "We built a game that lets you experience the packing problem firsthand. It is a browser-based truck loading challenge: boxes arrive one at a time, and you place them to maximize density. It is simple to understand and genuinely difficult to master.",
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "pass": 1
+   },
+   {
+    "quote": "~250 employees (Series C)",
+    "url": "https://foxglove.dev/customers/dexterity",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity Revenue 2025: $21.2M Est., $1.7B Valuation",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity has not published its revenue. GetLatka estimates it at about $21.2M a year (November 2025).",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity CEO, founders & employees",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Samir Menon founded Dexterity in 2017 and runs it as CEO. Dexterity has 192 employees (November 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Dexterity's revenue?",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Dexterity's revenue at about",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Dexterity have?",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of November 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Mergers & Acquisitions",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "Once you arrive at Baldur's Gate, it is finally time to put the finishing touches on this build.",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Dexterity -SC Japan — Dexterity -SC Japan Dexterity-SC Japan https://www.dexterity-sc.ai",
+    "url": "https://www.dexterity-sc.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity -SC Japan株式会社の会社情報 - Wantedly — Dexterity -SC Japan株式会社の会社情報 - Wantedly Wantedly https://www.wantedly.com > company_1023275",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity -SC Japan, Inc | LinkedIn — Dexterity -SC Japan, Inc | LinkedIn LinkedIn https://jp.linkedin.com > company > dexterity-sc-japan",
+    "url": "https://jp.linkedin.com/company/dexterity-sc-japan",
+    "pass": 3
+   },
+   {
+    "quote": "About Us 私たちについて - Dexterity-SC Japan — About Us 私たちについて - Dexterity-SC Japan Dexterity-SC Japan https://www.dexterity-sc.ai > about",
+    "url": "https://www.dexterity-sc.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "米国AIロボットのユニコーン企業 Dexterity との合弁会社を設立 — 米国AIロボットのユニコーン企業 Dexterity との合弁会社を設立 Sumitomo Corporation https://www.sumitomocorp.com > news > topics > group",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity - Physical AI — Dexterity - Physical AI Dexterity - Physical AI https://dexterity.ai",
+    "url": "https://dexterity.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity -SC Japan 株式会社の会社情報 - Wantedly — Dexterity -SC Japan 株式会社の会社情報 - Wantedly Wantedly https://www.wantedly.com > company_1023275",
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity -SC Japan , Inc | LinkedIn — Dexterity -SC Japan , Inc | LinkedIn LinkedIn https://jp.linkedin.com > company > dexterity-sc-japan",
+    "url": "https://jp.linkedin.com/company/dexterity-sc-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity , Inc. Introduces Intelligent Robots for Warehouse ... — Dexterity , Inc. Introduces Intelligent Robots for Warehouse ... SupplyChainBrain https://www.supplychainbrain.com > ...",
+    "url": "https://www.supplychainbrain.com/articles/31637-dexterity-inc-introduces-intelligent-robots-for-warehouse-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Integrating Robots Within the Warehouse with Dexterity — Integrating Robots Within the Warehouse with Dexterity YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity — Customer story | Foxglove — Dexterity — Customer story | Foxglove foxglove.dev https://foxglove.dev > dexterity",
+    "url": "https://foxglove.dev/customers/dexterity",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity Redefines Robotics in the Modern Warehouse — Dexterity Redefines Robotics in the Modern Warehouse Beckhoff USA Blog https://www.blog.beckhoffus.com > a...",
+    "url": "https://www.blog.beckhoffus.com/post/ai-ascendant-dexterity-redefines-robotics-in-the-modern-warehouse",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity Revenue 2025: $21.2M Est., $1.7B Valuation — Dexterity Revenue 2025: $21.2M Est., $1.7B Valuation GetLatka https://getlatka.com > dexterity",
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity's Competitors, Revenue , Number of Employees ... — Dexterity's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > dexterity2",
+    "url": "https://www.owler.com/company/dexterity2",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity picks up $95M in funding for container loading robots — Dexterity picks up $95M in funding for container loading robots The Robot Report https://www.therobotreport.com > de...",
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity - 2026 Company Profile, Team, Funding & Competitors — Dexterity - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/dexterity/__8n0ffaq17XENTNi4PmPy-_nq2AJ5vB-UsrExhXQMHjE",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity , Inc. has secured $95 million in new funding to ... — Dexterity , Inc. has secured $95 million in new funding to ... LinkedIn https://www.linkedin.com > posts > zieglerr_breaking-dex...",
+    "url": "https://www.linkedin.com/posts/zieglerr_breaking-dexterity-inc-has-secured-activity-7306244207453638727-cGiV",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[BG3] My Favorite Build: Dexterity -Focused Bardadin - note [BG3] My Favorite Build: Dexterity -Focused Bardadin - note note https://note.com > odashikonbu",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What exactly is 'manual dexterity ' capable of? - It's more than ... What exactly is 'manual dexterity ' capable of? - It's more than ... note https://note.com > greencog",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[BG3] My Favorite Build: Dexterity-Focused Bardadin｜odashikonbu",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[BG3] My Favorite Build: Dexterity-Focused Bardadin",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Covers the delay in obtaining Extra Attack for the Bardadin by leveling up the Bard side first.",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Compensates for the Paladin's greatest weakness, low Dexterity, through equipment.",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Optimizes ability scores throughout the game by planning a respec at Level 7.",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, I'm a Baldur's Gate 3 addict.",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Paladin is the most popular class in BG3, but when you actually use it, there are many inconvenient aspects to having it as your main character.",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity tends to be low (slow initiative, poor Dexterity saving throws, etc.)",
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What exactly is 'manual dexterity' capable of? - It's more than just pinching or writing -｜あつお｜療育 × 違和感編集部",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What exactly is 'manual dexterity' capable of? - It's more than just pinching or writing -",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What does 'manual dexterity' actually mean when you break it down?",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In settings for therapy and developmental support,",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "we often hear the phrase,",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "'This child has poor manual dexterity.'",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, when it comes to",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "explaining this to parents",
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dexterity Dexterity X https://x.com > dexterity",
+    "url": "https://x.com/dexterity",
+    "pass": 3
+   },
+   {
+    "quote": "dexterity (@dexteritylol) / X dexterity (@dexteritylol) / X X https://x.com > dexteritylol",
+    "url": "https://x.com/dexteritylol",
+    "pass": 3
+   },
+   {
+    "quote": "dexterity (@BetterThanChris) / X dexterity (@BetterThanChris) / X X https://x.com > BetterThanChris",
+    "url": "https://x.com/BetterThanChris",
+    "pass": 3
+   },
+   {
+    "quote": "The Dexterity Global Group (@DexterityGlobal) / X The Dexterity Global Group (@DexterityGlobal) / X X https://x.com > DexterityGlobal",
+    "url": "https://x.com/DexterityGlobal",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dexterity , Inc. - LinkedIn Dexterity , Inc. - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/dexterityinc",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity , Inc. | LinkedIn Dexterity , Inc. | LinkedIn LinkedIn https://jp.linkedin.com > company > dexterityinc",
+    "url": "https://jp.linkedin.com/company/dexterityinc",
+    "pass": 3
+   },
+   {
+    "quote": "Ishan Shrestha - Product - Dexterity | Physical AI, Robotics Ishan Shrestha - Product - Dexterity | Physical AI, Robotics LinkedIn https://www.linkedin.com > ishan-shr...",
+    "url": "https://www.linkedin.com/in/ishan-shrestha",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The Dexterity Global Group (@dexterityglobal) - Facebook The Dexterity Global Group (@dexterityglobal) - Facebook Facebook https://www.facebook.com > ... > Nonprofit organization",
+    "url": "https://www.facebook.com/dexterityglobal/",
+    "pass": 3
+   },
+   {
+    "quote": "Trying out this little dexterity game, normal level still pretty ... Trying out this little dexterity game, normal level still pretty ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/132851767828/posts/10162874147482829/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexterity (@MusicDexterity) - Facebook Dexterity (@MusicDexterity) - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/MusicDexterity/",
+    "pass": 3
+   },
+   {
+    "quote": "How do Torn City players feel about leaving Dexterity behind? How do Torn City players feel about leaving Dexterity behind? Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1306116916624531/posts/2288153718420841/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://dexterity.ai:443/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexterity.ai:443/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexterity.ai:443/blog/foresight",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://dexterity.ai:443/images/investors/lightspeed.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.dexterity-sc.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dexterity-sc-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dexterity-sc.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexterity.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dexterity-sc.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/company_1023275",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexterity.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexterity.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.supplychainbrain.com/articles/31637-dexterity-inc-introduces-intelligent-robots-for-warehouse-automation",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://foxglove.dev/customers/dexterity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omisoft.net/demo/dex-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getquantic.com/become-white-label-software-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hashcashconsultants.com/white-label-decentralized-exchange/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/dexterity.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/dexterity2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dexterity/__8n0ffaq17XENTNi4PmPy-_nq2AJ5vB-UsrExhXQMHjE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dexterity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dexteritylol",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BetterThanChris",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DexterityGlobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dexterityinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dexterityinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ishan-shrestha",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dexterityglobal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/132851767828/posts/10162874147482829/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MusicDexterity/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1306116916624531/posts/2288153718420841/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dexterityinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dexterity",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dexterity 日本 導入",
+   "results": [
+    "https://www.dexterity-sc.ai/",
+    "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "https://www.wantedly.com/companies/company_1023275",
+    "https://jp.linkedin.com/company/dexterity-sc-japan",
+    "https://www.dexterity-sc.ai/about",
+    "https://dexterity.ai/blog/mech-sagawa-express-x-relay",
+    "https://www.youtube.com/watch?v=Nt77EtN_MiM",
+    "https://www.therobotreport.com/dexterity-partners-with-sumitomo-to-deploy-1500-robots-in-japan/",
+    "https://www.bizreach.jp/companies/38952/",
+    "https://www.dexterity-sc.ai/news/jv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Dexterity 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dexterity-sc.ai/",
+    "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "https://dexterity.ai/",
+    "https://www.wantedly.com/companies/company_1023275",
+    "https://www.dexterity-sc.ai/about",
+    "https://www.sg-hldgs.co.jp/newsroom/newsrelease/20231215_1021.html",
+    "https://www.sumitomocorp.com/ja/jp/news/release/2022/group/16030",
+    "https://www.robot-digest.com/contents/?id=1665049097-291968",
+    "https://jp.linkedin.com/company/dexterity-sc-japan",
+    "https://dexterityglobalgroup.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Dexterity Japan",
+   "results": [
+    "https://www.dexterity-sc.ai/",
+    "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "https://www.wantedly.com/companies/company_1023275",
+    "https://dexterity.ai/",
+    "https://jp.linkedin.com/company/dexterity-sc-japan",
+    "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "https://www.dexterity-sc.ai/about",
+    "https://www.linkedin.com/company/dexterity-sc-japan",
+    "https://dexterity.co.jp/company/",
+    "https://dexterity.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Dexterity manufacturing customer case study",
+   "results": [
+    "https://dexterity.ai/",
+    "https://www.supplychainbrain.com/articles/31637-dexterity-inc-introduces-intelligent-robots-for-warehouse-automation",
+    "https://www.youtube.com/watch?v=FcZu9WrV238",
+    "https://foxglove.dev/customers/dexterity",
+    "https://www.blog.beckhoffus.com/post/ai-ascendant-dexterity-redefines-robotics-in-the-modern-warehouse",
+    "https://www.linkedin.com/company/dexterityinc",
+    "https://www.cbinsights.com/company/dexterity-1",
+    "https://nexthink.com/customers/customer-stories",
+    "https://dexterity.ai/blog/case-studies/fortune-100-retailer",
+    "https://www.casestudies.com/company/dexterity"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Dexterity white label OR reseller OR partner program",
+   "results": [
+    "https://omisoft.net/demo/dex-solutions/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.hashcashconsultants.com/white-label-decentralized-exchange/",
+    "https://www.paybito.com/white-label-decentralized-crypto-exchange-dex/",
+    "https://www.coinexra.com/white-label-decentralized-exchange",
+    "https://www.sotatek.com/white-label-solution-development/",
+    "https://www.docjacket.com/reseller",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Dexterity founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/dexterity.ai",
+    "https://www.owler.com/company/dexterity2",
+    "https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/",
+    "https://tracxn.com/d/companies/dexterity/__8n0ffaq17XENTNi4PmPy-_nq2AJ5vB-UsrExhXQMHjE",
+    "https://www.linkedin.com/posts/zieglerr_breaking-dexterity-inc-has-secured-activity-7306244207453638727-cGiV",
+    "https://forgeglobal.com/dexterity_ipo/",
+    "https://www.materialhandling247.com/article/dexterity-raises-95-million-expand-automation-robots-warehouse",
+    "https://pitchbook.com/profiles/company/228289-06",
+    "https://www.crunchbase.com/organization/dexterity-93d4",
+    "https://compworth.com/company/dexterity"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Dexterity",
+   "results": [
+    "https://note.com/npaka/n/n1c016c2b5274?hl=en",
+    "https://note.com/odashikonbu/n/n70017eca78b7?hl=en",
+    "https://note.com/greencog/n/nf6bc0bb1498f?hl=en",
+    "https://note.com/ojuken_scope/n/n29209540e26e?hl=en",
+    "https://note.com/examination0622/n/nc5d6e7648617?hl=en",
+    "https://note.com/harumigg/n/neb4c37615a4e?hl=en",
+    "https://note.com/bifur2/n/na180fc5c9564?hl=en",
+    "https://note.com/achu5793/n/n25c04ea6f7a8?hl=en",
+    "https://note.com/mitsurusaotome/n/ne0f448d81f14?hl=en",
+    "https://note.com/atoriekituki/n/ne71e6fca90e7?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Dexterity",
+   "results": [
+    "https://x.com/dexterity",
+    "https://x.com/dexteritylol",
+    "https://x.com/BetterThanChris",
+    "https://x.com/DexterityGlobal",
+    "https://x.com/DexterityInc",
+    "https://x.com/orcahand",
+    "https://x.com/MentorDex",
+    "https://x.com/ModernWarzone/status/1973805314073112731",
+    "https://x.com/lukas_m_ziegler/status/2092945900238729429",
+    "https://x.com/dexteritybooks"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com Dexterity",
+   "results": [
+    "https://www.linkedin.com/company/dexterityinc",
+    "https://jp.linkedin.com/company/dexterityinc",
+    "https://www.linkedin.com/in/ishan-shrestha",
+    "https://www.linkedin.com/in/robsun",
+    "https://www.linkedin.com/company/orcahand",
+    "https://www.linkedin.com/company/dexterity-capital",
+    "https://www.linkedin.com/in/samirmenon",
+    "https://www.linkedin.com/in/michael-root-4631aa36",
+    "https://www.linkedin.com/pulse/dexterity-problem-hand-karthee-madasamy-xscvc",
+    "https://www.linkedin.com/company/dexterityhq"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Dexterity",
+   "results": [
+    "https://www.facebook.com/dexterityglobal/",
+    "https://www.facebook.com/groups/132851767828/posts/10162874147482829/",
+    "https://www.facebook.com/MusicDexterity/",
+    "https://www.facebook.com/groups/1306116916624531/posts/2288153718420841/",
+    "https://www.facebook.com/groups/lisasphysiohub/posts/1433510047596423/",
+    "https://www.facebook.com/salon.dexterity/",
+    "https://www.facebook.com/DexterityDetailing/",
+    "https://www.facebook.com/groups/293974777651067/posts/2413799549001902/",
+    "https://www.facebook.com/dexterityrobotics/",
+    "https://www.facebook.com/dexteritybooks/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Dexterity note 社長",
+   "results": [
+    "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240719",
+    "https://www.dexterity-sc.ai/",
+    "https://dexterity.ai/about",
+    "https://jp.linkedin.com/company/dexterityinc",
+    "https://note.com/takuya_t/n/n861b8d5f167f",
+    "https://www.youtube.com/watch?v=Ag-RJb0QTI4",
+    "https://www.youtube.com/watch?v=Nt77EtN_MiM",
+    "https://www.mhi.org/content/2/1246899/sumitomo-corporation-and-dexterity-establish-joint-venture-to-accelerate-ai-powered-robot-adoption-in-japan",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Dexterity X 投稿",
+   "results": [
+    "https://x.com/dexterity",
+    "https://www.sumitomocorp.com/ja/jp/news/topics/2023/group/20231215_2",
+    "https://www.dexterity-sc.ai/news/press-release-with-sagawa",
+    "https://dexterity.ai/blog/mech-sagawa-express-x-relay",
+    "https://www.naw.org/mdm/news/fedex-dexterity-ai-team-on-robotics-truck-loading/",
+    "https://www.youtube.com/watch?v=UbKC-84IQgc",
+    "https://newsroom.fedex.com/newsroom/global-english/fedex-and-dexterity-expand-physical-ai-deployment-for-autonomous-trailer-loading-at-hagerstown-hub",
+    "https://www.facebook.com/interestingengineering/videos/have-robots-conquered-the-awkward-package-problem/759459539590132/",
+    "https://ja.jinxxy.com/dexterityvr/posts",
+    "https://www.facebook.com/xDexterityx/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部39頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部39頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部39頁・検索12回）"
+ }
+}

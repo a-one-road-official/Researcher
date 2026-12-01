@@ -1,0 +1,346 @@
+{
+ "name": "東京トランス株式会社 三鷹本社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T11:12:14.831671+00:00",
+ "official_url": "http://tokyo-trans.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒158-0083 東京都世田谷区奥沢1-15-8",
+    "url": "https://www.tokyo-trans.com/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒158-0083 東京都世田谷区奥沢1-15-8 >>交通案内はこちら",
+    "url": "https://www.tokyo-trans.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　岡田　浩明",
+    "url": "https://www.tokyo-trans.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "各種変圧器、リアクター",
+    "url": "https://www.tokyo-trans.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットからのご要望もお気軽にご相談ください",
+    "url": "https://www.tokyo-trans.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機用変圧器及び産業機器の受注生産を得意とした",
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、短納期や量産、小ロットでの生産にもお応えしております",
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "東京トランス株式会社 - 東京トランス株式会社 医療機用変圧器など産業機器を得意とした変圧器（トランス）メーカー｜三鷹市｜",
+    "url": "https://www.tokyo-trans.com/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都三鷹市の東京トランス株式会社は、 医療機用変圧器及び産業機器を得意とした",
+    "url": "https://www.tokyo-trans.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機用変圧器など産業機器を得意とした変圧器（トランス）メーカー",
+    "url": "https://www.tokyo-trans.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品案内 - 東京トランス株式会社 医療機用変圧器など産業機器を得意とした変圧器（トランス）メーカー｜三鷹市｜",
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機用変圧器及び産業機器の受注生産を得意とした",
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機用変圧器など産業機器を得意とした変圧器（トランス）メーカー",
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 - 東京トランス株式会社 医療機用変圧器など産業機器を得意とした変圧器（トランス）メーカー｜三鷹市｜",
+    "url": "https://www.tokyo-trans.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機用変圧器など産業機器を得意とした変圧器（トランス）メーカー",
+    "url": "https://www.tokyo-trans.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品案内 - 東京トランス株式会社 医療機用変圧器など産業機器を得意とした変圧器（トランス）メーカー｜三鷹市｜",
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tokyo-trans.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-trans.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/none/path/sd7d0b6de1ce4bd6c/image/ibc4c5c173a266e92/version/1447904179/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/none/path/sd7d0b6de1ce4bd6c/image/if139e3d5564598f6/version/1447904246/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/none/path/sd7d0b6de1ce4bd6c/image/i5f3a32a80a4a4e78/version/1447904103/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tokyo-trans.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-trans.com/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.totora.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-trans.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-trans.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.totora.co.jp/kaisha.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-trans.com/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tokyotrans.com/otoiawase.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-trans.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東京トランス 三鷹本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tokyo-trans.com/",
+    "https://www.tokyo-trans.com/製品案内-1/",
+    "http://www.totora.co.jp/",
+    "https://mono.ipros.com/company/detail/2049388/category/",
+    "https://mono.ipros.com/company/detail/2049388/",
+    "https://metoree.com/companies/3031/",
+    "http://www.totora.co.jp/seihin.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京トランス 三鷹本社 会社概要 事業内容",
+   "results": [
+    "https://www.tokyo-trans.com/",
+    "https://www.tokyo-trans.com/会社案内/",
+    "http://www.totora.co.jp/kaisha.html",
+    "https://metoree.com/companies/3031/",
+    "https://data-link-plus.com/jp/corporation/4012401012791",
+    "https://mono.ipros.com/company/detail/2049388/",
+    "http://www.totora.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京トランス 三鷹本社 お問い合わせ メール",
+   "results": [
+    "https://www.tokyo-trans.com/お問合せ/",
+    "http://tokyotrans.com/otoiawase.html",
+    "https://www.tokyo-trans.com/",
+    "https://trans-exp.co.jp/contact/",
+    "http://tokyo-transport.jp/contact",
+    "https://www.trans.co.jp/contact/",
+    "https://jtba.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 東京トランス 三鷹本社",
+   "results": [
+    "https://note.com/",
+    "https://note.com/brotherhood0307/n/n1ea474864887",
+    "https://note.com/takeshio/n/n92c27003ceac",
+    "https://note.com/transai_note/n/n798d8bf4d0f2",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/daikidomon/n/n238268ba8967"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 東京トランス 三鷹本社",
+   "results": [
+    "https://x.com/passage0771",
+    "https://x.com/",
+    "https://x.com/tokyotransmarch/status/2119267497581113654",
+    "https://x.com/satake_p/status/2126137638415745464",
+    "https://x.com/sore_shirabeta/status/2090013850024518041",
+    "https://x.com/Cardinals/status/1672987517052755969",
+    "https://x.com/str63"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 東京トランス 三鷹本社",
+   "results": [
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://www.linkedin.com/in/john-weis-princeton",
+    "https://business.linkedin.com/fr-fr/sales-solutions/social-selling/le-social-selling-index-ssi",
+    "https://jp.linkedin.com/company/トランス・コスモス（株）",
+    "https://jp.linkedin.com/company/transcosmos-inc-",
+    "https://www.linkedin.com/jobs/social-media-manager-jobs-los-angeles-ca"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 東京トランス 三鷹本社",
+   "results": [
+    "https://www.facebook.com/thornvilleumc/",
+    "https://www.facebook.com/TokyoTransmarch/",
+    "https://www.facebook.com/ShirleyTendick/",
+    "https://www.facebook.com/tcpartners.inc/posts/本社移転お知らせ2020年4月27日より本社が移転いたしました-今後とも一層のお引き立てを賜りますようお願い申し上げます本社-所在地東京都渋谷区代々木二丁目13/2725868987695639/",
+    "https://www.facebook.com/244192215664651/photos/pb.100057183833151.-2207520000/449730571777480/",
+    "https://www.facebook.com/tcpartners.inc/photos/本社移転お知らせ2020年4月27日より本社が移転いたしました-今後とも一層のお引き立てを賜りますようお願い申し上げます本社-所在地東京都渋谷区代々木二丁目13/2725854187697119/",
+    "https://www.facebook.com/translimit/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京トランス 三鷹本社 note 社長",
+   "results": [
+    "https://www.tokyo-trans.com/会社案内/",
+    "https://www.tokyo-trans.com/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "http://www.totora.co.jp/kaisha.html",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://compalyze.co.jp/company/4012401012791",
+    "https://www.tni.co.jp/company/index"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京トランス 三鷹本社 X 投稿",
+   "results": [
+    "https://www.tokyo-trans.com/",
+    "https://x.com/tokyotransmarch/status/2122687445741580395",
+    "http://www.totora.co.jp/kaisha.html",
+    "https://www.instagram.com/tokyotransmarch/",
+    "https://mono.ipros.com/en/company/detail/2049388/",
+    "https://www.mitaka-s.jp/navi-docs/2021051800058/",
+    "https://x.com/agehagehageha/status/1992456182460797058"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部9頁・検索9回）"
+ }
+}

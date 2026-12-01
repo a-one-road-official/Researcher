@@ -1,0 +1,1181 @@
+{
+ "name": "Haltian",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T11:43:28.522027+00:00",
+ "official_url": "https://haltian.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Haltian | Workplace Intelligence & IoT Product Development",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligence for your spaces. Engineering for your products.",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn your idea into a market-ready product",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From first concept to mass production, as your full engineering team or alongside your own.",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From Occupancy Analytics and Product Development Services to our broader smart-facility capabilities, our references reflect the same strength: we listen first, solve the right problem, and deliver solutions that keep working after launch.",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fast installation, great support, and scalable IoT. Read our case story on how Haltian helps Spica deliver global projects and offer excellent service to its customers with an optimized workplace experience.",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Seamless product development cooperation with Firstbeat",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Firstbeat is the leading platform for physiology-based coaching for sports and wellness solutions, providing accurate insights into exercise, stress, recovery, and sleep",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Looking to expand your IoT offerings and collaborate with other experts in the field? Join our IoT partner ecosystem. Together, we can deliver comprehensive solutions, and drive innovation in the industry. You’ll become part of a global community of IoT experts working to shape the future of everyday IoT. Let’s create something amazing together!",
+    "url": "https://haltian.com/haltian-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "At Haltian we push the boundaries by investing in the future. If you have a research program for us to join, let us know!",
+    "url": "https://haltian.com/haltian-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how many desks your hybrid workforce actually needs, based on measured use.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "Shape hybrid policy and the office experience around how people really work, not survey answers. No cameras, no personal data and no individual tracking, which makes it easier to approve with your privacy officer and employee representatives.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "Global professional services",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "“Using Haltian-provided data to power workplace experience and real-estate decision-making from hybrid work execution to premise utilization and air quality monitoring.”",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "Peel, stick, done. Data on day one, with no IT project. The sensors connect through their own wireless network and a gateway that plugs into a power socket, so nothing touches your IT infrastructure.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "European, built to pass privacy review.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "The platform is hosted in the EU, Haltian is ISO 27001 certified, and the solution is designed for GDPR compliance. Sensors designed and manufactured in Finland.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "A short call to go through the proposed solution.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Haltian’s sensors use passive infrared and detect presence or counts only. No cameras, microphones, biometrics or individual tracking.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "Haltian sensors and gateways are a one-time investment. After that, a SaaS subscription with built-in reports keeps your costs predictable, and it scales as you add",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "Spot no-shows and ghost bookings by comparing reservations with measured presence.",
+    "url": "https://haltian.com/solutions/room-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "How is room occupancy priced?",
+    "url": "https://haltian.com/solutions/room-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "Move from a desk per person to the number of desks your hybrid workforce actually needs.",
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "Combine our presence data with your desk booking system to see which reserved desks are actually used.",
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Haltian’s data shows presence only. There is no individual tracking and no personal data.",
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "How is desk occupancy priced?",
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "Haltian sensors and gateways are a one-time investment, and one gateway serves many desks, so a typical floor needs only a few. After that, a SaaS subscription with built-in reports keeps your costs predictable, and it scales as you add desks.",
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "People spent more time indoors than ever before. According to the U.S. Environmental Protection Agency, we now spend about 90% of our time indoors. It’s no surprise, then, that the air we breathe indoors has become a major concern.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Air quality has a direct effect on health, cognitive function, and overall comfort. Pollutants like carbon dioxide (CO2), volatile organic compounds (VOCs), and particulate matter can accumulate indoors, leading to issues such as fatigue, headaches, respiratory problems, and worsened allergy symptoms. By",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": ", you gain critical insights into pollutant levels and can make adjustments to improve ventilation or filtration as needed.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring your indoor environment goes beyond simple data collection. It empowers you to make informed decisions that improve air quality, regulate temperature, and maintain proper humidity levels. Here are some of the key benefits you can expect:",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "By addressing air quality issues, you can reduce health risks and create an environment that promotes well-being. Clean indoor air leads to better respiratory health, fewer allergy symptoms, and improved cognitive performance for employees or students.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimized Temperature Control for Comfort and Productivity",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Balanced Humidity Levels for Air Quality and Structural Protection",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Proper humidity levels play a role in both human comfort and the longevity of your building. When humidity is too high, moisture can collect on surfaces, leading to mold growth, which can harm both health and infrastructure. On the other hand, low humidity levels can cause dry skin, irritated eyes, and static electricity.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Indoor environment monitoring systems track humidity levels, ensuring they stay within the ideal range. This not only improves air quality but also helps protect your building’s structural integrity by preventing moisture damage.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "With indoor environment monitoring, you gain access to real-time data on air quality, temperature, and humidity. This allows you to respond quickly to changes and make necessary adjustments. Some systems also provide historical data that can be analyzed over time, helping you identify trends and optimize your indoor environment even further.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Air quality sensors measure pollutants like CO2 and TVOC, as well as temperature and humidity These sensors provide real-time data on air quality levels and can trigger alerts when any levels exceed safe thresholds. This allows you to take immediate action.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Shape hybrid policy and the office experience around how people really work, not survey answers. No cameras, no personal data and no individual tracking, which makes it easier to approve with your privacy officer and employee representatives.",
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "The parking sensors detect whether a space is occupied by a vehicle, not who’s driving it. There are no cameras and no personal data collected, which supports GDPR compliance by design.",
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Parking Intelligence is Haltian’s office parking management solution. Wireless sensors in each parking space detect in real time whether a car is present, and the data flows into the apps, screens, or workplace platforms you already use, so employees see which spaces are free before they even reach the lot.",
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The sensors only detect whether a vehicle is in the space. They don’t identify cars, drivers or license plates, and no personal data is collected, so the solution supports GDPR compliance by design.",
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "See all the products we offer",
+    "url": "https://haltian.com/client-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Hardware productization",
+    "url": "https://haltian.com/client-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Development Services",
+    "url": "https://haltian.com/client-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology enables the transformation of spaces into smarter, sustainable environments. We aim to boost efficiency and work-life quality for our customers, improving the everyday.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "Together, we are not just prepared for the future; we are helping to shape it with you.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in September 2012, Haltian emerged as an idea of five pioneering minds, experts hailing from Nokia’s product development team. In Oulu, Finland, known for its technology legacy, Haltian swiftly evolved into a haven for top-tier engineering talent, and Haltian story began.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "During this evolution, our focus has crystallized. Today, we’re at the vanguard of IoT solutions, bringing better spaces and a sustainable future to warehouses, logistics, hospitals, and office spaces. Yet, our ethos remains rooted in our engineering core, as we continue to make impossible easy in custom IoT projects as well.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "Haltian leadership team is responsible to provide strategic and operational management to the company. The CEO is supported by the leadership team.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "Looking to expand your IoT offerings and collaborate with other experts in the field? Join our IoT partner ecosystem. Together, we can deliver comprehensive solutions and drive innovation in the industry.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "Our set of rules outlining the Haltian norms, rules, and responsibilities or proper practices.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "International multidisciplinary applied research activities are an essential part of Haltian’s operations. Our studies addresses global challenges, improve quality of life, and fuel economic and technological growth.",
+    "url": "https://haltian.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Development – From idea to mass production and beyond | Haltian",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "From idea to mass production and beyond",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring us an idea, a need or a prototype. We turn it into a device you can manufacture and sell, and keep it on the market for years. One team covers every phase and every engineering discipline, so nothing gets lost between suppliers. We specialize in demanding devices, where size, battery life or harsh conditions leave no room for error.",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Products taken to market",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Product development in three phases, one team",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "In 6–12 months, take a validated concept through prototypes, certification and ramp-up into mass production.",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore productization",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by leading organizations worldwide",
+    "url": "https://haltian.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TRUSTED BY THE WORLD’S LARGEST ORGANIZATIONS",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "TRUSTED BY THE WORLD’S LARGEST ORGANIZATIONS",
+    "url": "https://haltian.com/solutions/room-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "TRUSTED BY THE WORLD’S LARGEST ORGANIZATIONS",
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "During this evolution, our focus has crystallized. Today, we’re at the vanguard of IoT solutions, bringing better spaces and a sustainable future to warehouses, logistics, hospitals, and office spaces. Yet, our ethos remains rooted in our engineering core, as we continue to make impossible easy in custom IoT projects as well.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "TRUSTED BY AMBITIOUS STARTUPS AND GLOBAL BRANDS",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Electronics, RF and antenna, mechanics, and industrial design in one team. Every design is built for real-world conditions and cost-efficient manufacturing.",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Wearables, portable devices and industrial devices are where our experience runs deepest. We also build products no one has made before.",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded and edge AI devices installed in factories, vehicles and buildings, and built to keep working whatever the conditions.",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "• Industrial IoT and embedded Linux devices",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by ambitious startups and global leaders",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "cameras, radios and field test equipment, and in industrial and rugged devices, including edge AI and embedded Linux devices. We also develop products that do not",
+    "url": "https://haltian.com/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "TRUSTED BY THE WORLD’S LARGEST ORGANIZATIONS",
+    "url": "https://haltian.com/workplace-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s largest organizations",
+    "url": "https://haltian.com/workplace-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "To digitize logistics and warehouse operations on a global scale, a vast IoT solution is required that functions seamlessly worldwide. Discover how Haltian has enabled a prominent logistics and warehouse company to implement an easy-to-use IoT solution in their warehouse pump rooms, enabling",
+    "url": "https://haltian.com/client-stories/iot-in-scale-case-with-a-leading-logistics-company/",
+    "pass": 1
+   },
+   {
+    "quote": "of commercial real estate. By doing so, the customer can significantly reduce the need for technicians to travel while also contributing to their water conservation efforts. Learn more about this story here.",
+    "url": "https://haltian.com/client-stories/iot-in-scale-case-with-a-leading-logistics-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Although there were numerous use-case ideas, the ideal starting point was the warehouse pump rooms, which house the technology necessary to maintain and run the buildings. In particular, fire pumps and their backup engines require manual inspections to ensure their proper functioning and avoid water leakage.",
+    "url": "https://haltian.com/client-stories/iot-in-scale-case-with-a-leading-logistics-company/",
+    "pass": 1
+   },
+   {
+    "quote": "With the Pump Room Kit, the customer can monitor the operation status of the building’s water systems remotely, helping them predict and prevent possible leaks and large building failures caused by water damage. The solution also helps to further the customer’s water conservation efforts.",
+    "url": "https://haltian.com/client-stories/iot-in-scale-case-with-a-leading-logistics-company/",
+    "pass": 1
+   },
+   {
+    "quote": "The Haltian solution ensures that the environmental and operational conditions are on the correct level, lessening the need for in-person routine monitoring. The customer estimates that the solution saves the maintenance technicians about 6,5 hours of time every week and lowers the emissions from technicians traveling to various locations.",
+    "url": "https://haltian.com/client-stories/iot-in-scale-case-with-a-leading-logistics-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Intralogistics optimization improves material flow, maximizes warehouse space, and enhances equipment utilization, resulting in better resource management.",
+    "url": "https://haltian.com/solutions/remote-building-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Genki Instruments - Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Methods, systems, and apparatuses for manufacturing wearable ring devices",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Expand your reach and grow your business by becoming our channel partner – get in touch to start reaching new customers.",
+    "url": "https://haltian.com/haltian-partners/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Looking to expand your IoT offerings and collaborate with other experts in the field? Join our IoT partner ecosystem. Together, we can deliver comprehensive solutions, and drive innovation in the industry. You’ll become part of a global community of IoT experts working to shape the future of everyday IoT. Let’s create something amazing together!",
+    "url": "https://haltian.com/haltian-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“We chose Haltian because we wanted to learn how our people use our offices and to make hybrid working as easy as possible for our employees.”",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "Workplace, facility and technology partners offer Haltian data as part of their own services and applications. Same data, from a partner you already know.",
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "See which days and areas carry the load, and adjust the policy on facts.",
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "pass": 1
+   },
+   {
+    "quote": "By addressing air quality issues, you can reduce health risks and create an environment that promotes well-being. Clean indoor air leads to better respiratory health, fewer allergy symptoms, and improved cognitive performance for employees or students.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "A wireless sensor at the front of each parking space detects the moment a car arrives or leaves. No cameras, no manual counting.",
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees see at a glance which spaces are free and which are taken, so no one has to circle the lot.",
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Parking Intelligence is Haltian’s office parking management solution. Wireless sensors in each parking space detect in real time whether a car is present, and the data flows into the apps, screens, or workplace platforms you already use, so employees see which spaces are free before they even reach the lot.",
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "With us, you can create something that has never been done before. You’ll be part of a culture that fosters growth, and encourages innovative thinking. We thrive on creativity and learning, embrace challenges, and celebrate every achievement, big or small.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "International multidisciplinary applied research activities are an essential part of Haltian’s operations. Learn more!",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 1
+   },
+   {
+    "quote": "International multidisciplinary applied research activities are an essential part of Haltian’s operations. Our studies addresses global challenges, improve quality of life, and fuel economic and technological growth.",
+    "url": "https://haltian.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy concerns block deployment before it starts. Employees resist anything that feels like surveillance.",
+    "url": "https://haltian.com/workplace-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Complex installations that require IT projects, cabling, and months of lead time before a single data point arrives.",
+    "url": "https://haltian.com/workplace-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless sensors for parking bays and garage areas. Reduce friction for employees while generating real data to inform parking policy decisions.",
+    "url": "https://haltian.com/workplace-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "CO₂, temperature, humidity, and VOC monitoring. Create healthier workspaces and provide employees the environment data they need to work at their best.",
+    "url": "https://haltian.com/workplace-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "“We chose Haltian because we wanted to learn how our people use our offices — and to make hybrid working as easy as possible for our employees.”",
+    "url": "https://haltian.com/workplace-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "多種多様な電子機器に半導体を提供する世界的半導体メーカーのSTマイクロエレトニス（NYSE:STM、以下ST）は、モーション・センサおよび32bitマイクロコントローラ（マイコン）が、フィンランドの設計・開発スタートアップ企業であるHaltian社のSnowfoxに採用されたことを発表しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000785.000001337.html",
+    "pass": 3
+   },
+   {
+    "quote": "Honeywell is a Fortune 100 company that invents and manufactures technologies to address tough challenges linked to global macrotrends such as safety, security, and energy. With approximately 129,000 employees worldwide, …",
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisitions (1)",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "To view Haltian’s complete acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian has 95 total employees.",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "What is Haltian’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Haltian is",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian Revenue 2025: $10.7M Est.",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian has not published its revenue. GetLatka estimates it at about $10.7M a year (December 2025).",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian has 97 employees (December 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Haltian's revenue?",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Haltian's revenue at about",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Haltian have?",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of December 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Interested to start monitoring indoor environment? Contact us.",
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "〒108-6017 東京都港区港南2-15-1",
+    "url": "https://prtimes.jp/main/html/rd/p/000000785.000001337.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区港南2-15-1",
+    "url": "https://prtimes.jp/main/html/rd/p/000000785.000001337.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Haltian | Workplace Intelligence & IoT Product Development — Haltian provides workplace intelligence (occupancy, indoor air quality and parking data) and end-to-end product development for connected devices.",
+    "url": "https://haltian.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Haltian — Founded in September 2012, Haltian emerged as an idea of five pioneering minds, experts hailing from Nokia’s product development team. In Oulu, Finland, known for its technology legacy, Haltian swiftly evolved into a haven for top-tier engineering talent, and Haltian story began.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 3
+   },
+   {
+    "quote": "STのチップ、子供・高齢者の安全を見守るHaltian社の携帯型追跡システ... — Apr 6, 2017 · 多種多様な電子機器に半導体を提供する世界的半導体メーカーのSTマイクロエレトニス（NYSE:STM、以下ST）は、モーション・センサおよび32bitマイクロコントローラ（マイコン）が、フィンランドの設計・開発スタートアップ企業であるHaltian社のSnowfoxに採用されたことを発表しました。",
+    "url": "https://prtimes.jp/main/html/rd/p/000000785.000001337.html",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Haltian — Our set of rules outlining the Haltian norms, rules, and responsibilities or proper practices.",
+    "url": "https://haltian.com/about-haltian/",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian - LinkedIn — We offer comprehensive IoT and product creation services, helping companies evolve ideas into finished products. Learn how every space can work better at haltian.com.",
+    "url": "https://www.linkedin.com/company/haltian-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian Case Study: Lindström – Lindström - Customer Case ... — Lindström (Textiles) partnered with Haltian (Computer Software) to solve key challenges. \"Lindström - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/haltian/case-study/lindstrom-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian Case Study: Monidor – Monidor - Customer Case Study ... — Monidor (Medical Devices) partnered with Haltian (Computer Software) to solve key challenges. \"Monidor - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/haltian/case-study/monidor-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "36 Haltian Case Studies, Success Stories, & Customer Stories ... — Narrow down 36 case studies by company size & industry to find out how Haltian works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "78 Haltian Customer Reviews & References | FeaturedCustomers — Learn more about Haltian - use cases, approaches, & end results from real customers; read customer reviews including 78 testimonials, videos, and case studies.",
+    "url": "https://www.featuredcustomers.com/vendor/haltian",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian 2026 Company Profile: Valuation, Funding & Investors ...Haltian Revenue 2025: $10.7M Est. - getlatka.comHaltian – Performance Metrics & Competitor Intelligence – 2026Haltian - 2026 Company Profile, Team, Funding & Competitors ...Haltian Information - RocketReachHaltian - Products, Competitors, Financials, Employees ...Haltian — Funding, Investors & Team | Seedtable — Information on valuati",
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian Revenue 2025: $10.7M Est. - getlatka.com — Aug 10, 2026 · Haltian is a Digital Wayfinding Software company based in Oulu, founded in 2012.",
+    "url": "https://getlatka.com/companies/haltian.com",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian – Performance Metrics & Competitor Intelligence – 2026 — Discover Haltian's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/haltian",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian - 2026 Company Profile, Team, Funding & Competitors ...Haltian Information - RocketReachHaltian - Products, Competitors, Financials, Employees ...Haltian — Funding, Investors & Team | Seedtable — Mar 4, 2026 · Haltian - About the company Haltian is a series C company based in Oulu (Finland), founded in 2012 by Pasi Leipälä. It operates as a Provider of end-to-end IoT solutions for enterpri",
+    "url": "https://tracxn.com/d/companies/haltian/__iq9liP6zvqZp4Ywl2KBnc0CkycSnm8IuwiTTE0qFNlA",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian Information - RocketReach — Haltian is a Software, Software Development, and Custom Software & Technical Consulting company located in Oulu, Northern Ostrobothnia with $35.3 million in revenue and 98 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/haltian-profile_b5ec085cf42e7293",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#Haltian\" - Results on X | Live Posts & Updates Results for \"#Haltian\" on X (Twitter). Find the latest posts, discussions, and updates about #Haltian. 20 results found.",
+    "url": "https://x.com/hashtag/Haltian",
+    "pass": 3
+   },
+   {
+    "quote": "@haltian | X The latest posts from @haltian",
+    "url": "https://x.com/haltian",
+    "pass": 3
+   },
+   {
+    "quote": "Haltian on X: \"How to start an #IoT project? Read our ... - x.com Nov 26, 2020 · Haltian on X: \"How to start an #IoT project? Read our interview with Marcus Stenstrand from Fingrid to find out how their IoT journey started, and how it's going ☺️ https://t.co/QVKd3SMczq #indusry40 #smartproduction\"",
+    "url": "https://x.com/haltian/status/1331885676258848768",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Haltian - LinkedIn Haltian | 10,645 followers on LinkedIn. Because every space can work better. | We are a leading IoT company focused on transforming workspaces into smarter, sustainable environments.",
+    "url": "https://www.linkedin.com/company/haltian-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Haitian L. - Syngenta | LinkedInPramod Bhave - Manager, Business Development at Haltian ...Halian | Managed Services, Recruitment Agency & Contract ...Haitian Lu - Special Assistant to Under Secretary-General at ...Haitian Group | LinkedInHaitian Precision USA - LinkedIn Experience: Syngenta · Education: Michigan State University · Location: Greensboro · 500+ connections on LinkedIn. View Haitian ",
+    "url": "https://www.linkedin.com/in/haitianlu",
+    "pass": 3
+   },
+   {
+    "quote": "Pramod Bhave - Manager, Business Development at Haltian ...Halian | Managed Services, Recruitment Agency & Contract ...Haitian Lu - Special Assistant to Under Secretary-General at ...Haitian Group | LinkedInHaitian Precision USA - LinkedIn These help me to put my experience in fields of Intelligent Infrastructures, Industrial and Process automation in real-life. · Experience: Haltian · Location: P",
+    "url": "https://in.linkedin.com/in/pramodbhave",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Haltian | Oulu - FacebookHaitian Americans - FacebookThe Haitian American - FacebookHaitian-American Community Coalition of SW Florida - FacebookH.A.U. (Haitian-Americans United, Inc.) | Mattapan MAHaitian Hearts - FacebookHaitian Bridge Alliance | San Diego CA - Facebook Sep 2, 2026 · By adopting Haltian’s IoT solutions, they transitioned to data-driven cleaning, ensuring their services meet cust",
+    "url": "https://www.facebook.com/Haltian/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://haltian.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/haltian-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/solutions/space-utilization-occupancy-analytics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/solutions/room-occupancy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/solutions/space-utilization-desk-occupancy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/solutions/indoor-environment-monitoring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/solutions/parking-intelligence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/client-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/about-haltian/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/product-development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/about-haltian/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/workplace-intelligence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/client-stories/iot-in-scale-case-with-a-leading-logistics-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haltian.com/solutions/remote-building-monitoring/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://haltian.com/haltian-partners/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000785.000001337.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autocar.jp/post/1298829",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/haltian-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://haitianinter.com/contact/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/haltian/case-study/lindstrom-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/haltian/case-study/monidor-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/161918-83",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/haltian.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/haltian",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/haltian/__iq9liP6zvqZp4Ywl2KBnc0CkycSnm8IuwiTTE0qFNlA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Haltian",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/haltian-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/haitianlu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/pramodbhave",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Haltian/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/haltian",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/haltian/status/1331885676258848768",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Haltian 日本 導入",
+   "results": [
+    "https://haltian.com/",
+    "https://haltian.com/about-haltian/",
+    "https://prtimes.jp/main/html/rd/p/000000785.000001337.html",
+    "https://www.autocar.jp/post/1298829",
+    "https://www.nomuratrading.co.jp/haitian/product/",
+    "https://www.nomuratrading.co.jp/haitian/",
+    "https://japan.zdnet.com/article/35248030/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haltian 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "http://www.hiratani.com/top.shtml",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haltian Japan",
+   "results": [
+    "https://haltian.com/",
+    "https://haltian.com/about-haltian/",
+    "https://www.linkedin.com/company/haltian-ltd",
+    "https://haitianinter.com/contact/japan/",
+    "https://www.haitian.com/",
+    "https://www.nomuratrading.co.jp/haitian/",
+    "https://www.nomuratrading.co.jp/haitian/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haltian manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/haltian/case-study/lindstrom-customer-case-study",
+    "https://www.casestudies.com/company/haltian/case-study/monidor-customer-case-study",
+    "https://haltian.com/",
+    "https://www.featuredcustomers.com/vendor/haltian/case-studies",
+    "https://www.featuredcustomers.com/vendor/haltian",
+    "https://haltian.com/client-stories/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/arena-solutions_haltian_702775.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haltian white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haltian founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/161918-83",
+    "https://getlatka.com/companies/haltian.com",
+    "https://compworth.com/company/haltian",
+    "https://tracxn.com/d/companies/haltian/__iq9liP6zvqZp4Ywl2KBnc0CkycSnm8IuwiTTE0qFNlA",
+    "https://rocketreach.co/haltian-profile_b5ec085cf42e7293",
+    "https://www.cbinsights.com/company/haltian",
+    "https://seedtable.com/companies/haltian"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Haltian",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/tuuli528/n/n5f589f6fca12?hl=en",
+    "https://note.com/tabi_choku/n/n9a6fd5da9eed",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Haltian",
+   "results": [
+    "https://x.com/hashtag/Haltian",
+    "https://help.x.com/en",
+    "https://x.com/HaitianForTrump",
+    "https://x.com/Haitianxx/status/2120687555482157139",
+    "https://x.com/Haitianxx",
+    "https://x.com/hashtag/Haitian",
+    "https://x.com/haitianpie_net"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Haltian",
+   "results": [
+    "https://www.linkedin.com/company/haltian-ltd",
+    "https://www.linkedin.com/in/haitianlu",
+    "https://in.linkedin.com/in/pramodbhave",
+    "https://www.linkedin.com/in/haitian-lu-43467a43",
+    "https://www.linkedin.com/company/haitian-group-official/",
+    "https://www.linkedin.com/company/haitianprecisionusa",
+    "https://www.linkedin.com/company/halian/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Haltian",
+   "results": [
+    "https://www.facebook.com/Haltian/",
+    "https://www.facebook.com/HaitianAmericans/",
+    "https://www.facebook.com/TheHaitianAmerican/",
+    "https://www.facebook.com/HaitianAmericanCommunityCoalitionofSWFlorida/",
+    "https://www.facebook.com/HaitianHearts1/",
+    "https://www.facebook.com/haitianbridge/",
+    "https://www.facebook.com/p/HAU-Haitian-Americans-United-Inc-100064704426667/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haltian note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://haltian.com/haltian-leadership/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://haltian.com/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haltian X 投稿",
+   "results": [
+    "https://x.com/haltian",
+    "https://haltian.com/",
+    "https://x.com/haltian/status/1331885676258848768",
+    "https://haltian.com/resourcetypes/news/",
+    "https://developer.haltian.io/",
+    "https://haltian.com/product-development/",
+    "https://x.com/HaL_h_l/status/1989313042635694504"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

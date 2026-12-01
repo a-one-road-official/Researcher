@@ -8,9 +8,1907 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-09T23:57:10.581333+00:00",
+ "researched_at": "2026-12-01T11:11:03.718796+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "遠方で発生したうねりが到達する海域もあるので、波向の季節変化に注意する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設置と運用の面では、海底面の平坦性（岩礁を避ける）、砂地盤の洗掘・埋没や軟弱地盤への沈下、記録容量と回収頻度、航路・漁場との調整、観測期間中の構造物建設による反射波の影響などにも注意します",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "南海トラフでは、震源域の一部で大きな地震が起きた後に残りの領域でも起きる可能性があるとして、「南海トラフ地震臨時情報（巨大地震警戒・巨大地震注意）」の運用が令和元年から始まり、令和6年8月に初めて巨大地震注意が出されました",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "もっとも多い誤りは、\\(P(B \\mid A)\\)と\\(P(A \\mid B)\\)を同じものとして扱ってしまうことです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りが独立に起きると仮定すれば、2回連続で陽性だった場合の確率はおよそ90.8%になります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注意したいのは、尤度は\\(\\theta\\)についての確率ではないという点です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この数値をモデルの失敗と読むかどうかは、目的によります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方で、注意すべき点もあります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成功か失敗かの2値",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "直感的には、\\( a \\) が成功の回数、\\( b \\) が失敗の回数に対応し、\\( a+b \\) が「事前にどれくらいの観測を経験したことにするか」を表す量になります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成功した数を \\( a \\) に足し、失敗した数を \\( b \\) に足す",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "無情報という言葉を「中立で安全」と読むと、判断を誤ります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "頻度論の枠組みでは、有意差が出るまで毎日結果を覗いて、出た時点で打ち切る運用は誤りを増やします",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "棄却を「失敗だから記録しない」と扱うと、密度の高い場所に長く留まるという性質が失われ、分布の形が歪みます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで注意すべきなのは、事前分布の広さが変数の単位に依存する点です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Stanは変数の型と制約を明示的に宣言させ、コンパイル時に多くの誤りを弾きます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PyMCは宣言を省ける代わりに、誤りが実行時まで表面化しないことがあります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "発散遷移は正確性の警告、木深度は効率の警告、と覚えておくと判断を誤りません",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注意したいのは、予測を「当てるゲーム」にしないことです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "頻度を上げれば必ず良くなるわけではなく、実績が十分にたまってから学習させないと、少ないサンプルに引っ張られて不安定になる点にも注意します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成長率の基本式、計算例、前年比やCAGRとの違い、実務での活用方法、判断時の注意点を順に整理します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算後は、差額が実際に12万円であること、基準値が80万円であることも併せて確認すると、桁や参照先の誤りに気づきやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数値を口頭で共有するときも、パーセントとパーセントポイントの違いに注意します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "年数は年度の数ではなく、始点から終点までに経過した年数を使う点に注意してください",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "初年度と最終年度の差が4年なのに、データ行が5行あることから年数を5と入力する、といった誤りは起こりやすいため、年度の数え方を確認します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "よくある誤りは、「前年比120％」を「120％増」と読み替えることです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "集計対象の変更を無視するのも避けたい誤りです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上の伸びが大きくても利益や資金が伴わない場合は注意が必要ですし、成長率が低くても利益の安定や顧客満足の向上が進んでいることもあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算例を通じて数値の読み方を確認し、導入時に起こりやすい誤解や注意点も取り上げます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "算定結果が現場の感覚と大きく異なる場合は、計算式の誤りだけでなく、資本の把握漏れや利益の調整、事業リスクの評価方法を見直します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一つ目の注意点は、EVAが計算前提に左右されることです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "税引前利益から計算する方法では、営業外損益や特別損益がEBITに残る点にも注意します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EBITを部門評価や報酬設計に結び付ける場合は、管理対象者がコントロールできない項目の扱いに注意が必要です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第一の注意点は、EBITを実際の現金収入と同じものだと考えないことです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EBITと営業利益の差を項目ごとに読み解けば、表面的な利益額だけでは分からない収益構造や比較上の注意点も把握できます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "機械受注統計は、「設備投資の先行指標」として非常に重要ですが、必ずしも実際の設備投資額と一対一で一致するわけではない点には注意が必要です",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Over the entire available time span of the household saving ratio, from Quarter 2 2017 to the latest period, the average revisions have been unbiased.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Some revisions correct mistakes. Many do not.",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples include a coding mistake, duplicate source records, a corrupted transformation, incorrect seasonal factors or an error reported by a data provider.",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Bias in revisions can reveal a systematic early-estimate problem",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A fictional worked example of revision bias",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "scale changes are mistaken for economic change.",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "communication of the mistake should be frank and th e revised data should be published at the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "revisions are more in one direction than another, suggesting possible bias in the earlier",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the average size of the revisions, but it cannot provide an indication of directional bias",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "be of limited use (also called “average bias”).",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "revision is statistically different from zero which may give an insight of whether a bias 7",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "7 One should be wary of concluding a bias exists for the earlier published estimate if the mean revision is",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Root mean square revision: it essentially combines the degree of bias (i.e. mean revision)",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Quartile deviation: if the bias is measured by the m edian, the quartile deviation is the fit",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "considering whether there is bias in the revision process (i.e. there may be some degree of",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "観測結果は波浪変形計算で対象地点の波に変換する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：健全度の将来の推移を予測する（マニュアルの劣化曲線、過去の点検結果の比較）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検結果を反映し、PDCAサイクルで計画を更新する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検結果には、点検者による判断のばらつきや誤認の可能性がある",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経路は対象地点ごとに複数設定し、最悪となる経路を通る条件の結果から区域図を作ります",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：海岸堤防・水門・河川堤防の決壊条件は浸水結果を大きく左右するため適切に設定する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "気象庁の津波予報は、事前に計算しておいた多数の結果から地震の規模と位置に合うものを選ぶ方式が基本で、さらに沖合の観測網のデータで精度を上げる技術が進んでいる",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "階層ベイズ、対戦データからの強さ推定、感染症モデル、状態空間モデル、ベイズ深層学習という実例を通し、最後に「いつベイズを使い、いつ使わないか」という実務判断で締めます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実例の章では、実際に動かしたコードと結果をそのまま載せています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第8章 実例で学ぶ、対戦データから強さを推定する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第9章 実例で学ぶ、感染症の収束をSIRモデルとベイズで予測する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測や推定の結果を意思決定に直結させる場面が増えるほど、「どのくらい確からしいのか」という情報の価値が上がります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "部分プーリング、縮約、地域別リスク推定の実例",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実例で学ぶ、対戦データから強さを推定する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実例で学ぶ、感染症の収束をSIRモデルとベイズで予測する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ計算を陰性側でも行うと、対照的な結果になります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ「陽性」という結果が、どんな集団に対して行われたかによって、意味がまるで変わるということです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "陽性という結果の尤度比は、感度99%を誤陽性率1%で割って99倍です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "lr_positive = sensitivity / (1 - specificity) # 陽性という結果の尤度比",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検査員はアラートを受け取った時点で19.3%の見立てを持ち、対象を目視した結果という新しい証拠でその見立てを更新しています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そして、その二つを組み合わせた結果として得られる事後分布です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "分析の結果が期待と違ったとき、どこを疑えばよいかを切り分けるためにも、この三分割は覚えておく価値があります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "外れ値は結果が出てから気づくのでは遅く、傾向から外れる兆候を早い段階で掴めるほど、予測を軌道修正できます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えばMazrica SalesのようなSFA/CRMでは、蓄積した営業情報やデータからAIが次のアクションを示唆したり、標準レポート（売上予測・売上推移・ファネル分析など）で予実の乖離を可視化したりできます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算そのものに加えて、結果をどう説明し、次の判断につなげるかまで理解しておくと、資料の読み違いや目標設定のずれを防ぎやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、成長率は過去の変化を表す指標であり、将来の結果を保証するものではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果は20％となり、前年度を基準に売上高が2割増えたと読み取れます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "現在の値を分母にしてしまうと、変化の割合を別の基準で表すことになり、一般的な成長率とは異なる結果になります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果は％で表すのが一般的ですが、割合と倍率を混同しないようにします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算結果は、対象の単位と一緒に説明すると伝わりやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「今月の問い合わせ件数は前月比15％増」のように、指標、比較期間、結果の三つを一文に含めます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算結果のセルをパーセント表示に設定すると、0.2が20％と表示されます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ゼロから売上が発生したケースを「成長率100％」などとするのは適切ではなく、「新規に売上が発生」「前期実績なし」と記載し、金額や件数の変化で説明します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どちらも計算式そのものは成長率の式と同じですが、比較相手となる期間が違うため、季節性のある事業では結果の意味が変わります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算結果をどう読み、成長の実態を判断するか",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "反対に、売上高が横ばいでも、採算の低い取引を見直した結果、利益が改善していることもあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予算や目標の管理では、成長率を単なる結果の報告で終わらせず、目標との差と理由を確かめます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果を百分率にするには100を掛けます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "目的に応じて複数の期間を計算し、結果の違いを説明します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、新規求人数や機械受注、消費者態度指数などが含まれます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "景気は、需要が増えてから生産が増え、雇用が改善し、所得や物価に波及するという順番で動くことが多いため、企業や家計が「これから先」を見て意思決定する領域の指標は、実体経済の結果が統計に表れる前に動きやすくなります",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "このように、制度的・契約的・行動的な「遅れ」が構造的に存在する指標は、景気の結果として後から変化します",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "逆に景気悪化の初期には一致系列が先に落ち、遅行系列は「遅いから役に立たない」のではなく、「景気の結果がどこまで広がったか」を確認するために重要なのです",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "● 第3次産業活動指数（対事業所サービス業）・・・景気の結果としてサービス活動が後から反映されやすい",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "● 最終需要財在庫指数・・・需要の結果として在庫が後から動きやすい",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "景気ウォッチャー調査の結果は、DI（ディフュージョン・インデックス）として集計されます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一方、景気ウォッチャー調査は月次で実施され、翌月上旬には結果が公表されるため、景気の変化を非常に早い段階で捉えることができます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "売上や生産量といった結果ではなく、「良いと感じているか」「悪いと感じているか」「先行きはどう見ているか」という意思決定の前段階の情報を集めているため、実体経済の変化を先取りしやすいという性格を持っています",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その為、実際の生産や売上の結果を示すものではありませんが、企業の意識決定や行動の方向性を把握する点で補完的な役割を果たします",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "実務や試験では、「日銀短観=企業側から見た景気判断」「景気ウォッチャー調査=地域・消費現場の実感」「GDP・生産指数=結果としての数量データ」と整理すると理解しやすくなります",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その結果、「意図して在庫を増やしたのか」「意図せずに在庫が増えたのか」といった違いが生じ、これが在庫循環の局面を分ける基準となります",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その結果、出荷が生産を上回り、在庫が想定以上に減少します",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この段階で在庫が減るのは、企業が「在庫を減らそう」と意図した結果ではなく、需要の回復が予想を上回った結果として起こるため、「意図せざる在庫の減少」呼ばれます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その結果、需要が落ちているにもかかわらず生産が高水準のままとなり、在庫が予想外に増加します",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "We are exploring how we can further assist users to interpret movements in our main economic statistics by developing a smoothed seasonally adjusted measure of monthly GDP, which is planned to be published before the end of 2026. An example of the application of smoothed estimates is available from the",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2026 revisions reflect those between the August 2026 and September 2026 vintages of quarterly estimates of volume GDP – this includes up to Quarter 2 (Apr to June) 2026.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "There will be some periods where revisions are larger, where this likely reflects higher levels of uncertainty in early estimates (for example, the coronavirus (COVID-19) pandemic) and/or where methodological and data changes have had more pronounced impacts in specific years. This can help to show what drives larger revisions to gross domestic product (GDP).",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Two examples of years that have seen larger annual GDP revisions over a number of subsequent Blue Books are 2012 and 2017. In this section, we explore how the level of GDP has been revised up in these years because of methodological and data improvements across subsequent Blue Books.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "in 2021 led to a revision from 1.7% to 2.1%. Another example is in",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "These case studies show how revisions not only reflect data revisions within the production cycle, but also methodological improvements that can take place beyond the three-year period of the first estimate.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "For example, the mean revision between the estimate published a year later (m plus 12) and this “final” estimate is 0.08 percentage points. It will then be zero by the time of the estimate that is published three years later, which is taken to be the “final” one.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "if the economy is contracting in real time. However, this is also conditional on the distribution of these growth rates for the first estimates. First estimates that are closer to no growth (for example, 0.0%) are more likely to change sign if there is a revision, where the mean revision over this entire sample is positive 0.13 percentage points. Our",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "For example, from the period May 2018 to August 2025, we find a mean revision between the first estimate and the one published a year later of positive 0.1 percentage points. As our sample increases, we will move to a “final” estimate that is the one that is published three years later to improve comparability.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2026 revisions reflect those between the August 2026 and September 2026 vintages of quarterly estimates of volume business investment – this includes up to Quarter 2 (Apr to June) 2026.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2025 revisions reflect those between the August 2025 and September 2025 vintages of quarterly estimates of volume GDP – this includes up to Quarter 2 (Apr to June) 2025.",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". The numerical examples below are illustrative, not claims about current economic data.",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples include a coding mistake, duplicate source records, a corrupted transformation, incorrect seasonal factors or an error reported by a data provider.",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A fictional worked example of revision bias",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A second worked example: sign reversal",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Eurostat revision-policy, vintage and national-accounts materials were checked for this edition on 5 September 2026. Numerical examples are original and hypothetical.",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Choose a familiar Primary Science example. Explain the evidence, the idea and the result without notes. Then change one condition and explain your prediction.",
+    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "from time series data. Finally, we illustrate with a detailed example",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples of benchmark revisions in Swiss GDP",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "For example: \\( y_1^t \\) is the estimate available at time \\( t \\) of",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "examples using GDP revision data.",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 1: Revisions Using an Interval",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The most common use case is to analyze how reported values evolve",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 2: Revisions Relative to a Fixed Reference Date",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 3: Revisions to the Nth Release",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "point against its nth release. For example, if we want to evaluate",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 4: How does the growth rate of GDP change over time?",
+    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "to extract revisions from time series data. Finally, we illustrate with a detailed example how data revisions can be extracted and illustrated.",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples of benchmark revisions in Swiss GDP measurement:",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "function to analyze revisions using different methods. Below are some practical examples using GDP revision data.",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 1: Revisions Using an Interval",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The most common use case is to analyze how reported values evolve over time. By setting",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 2: Revisions Relative to a Fixed Reference Date",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 3: Revisions to the Nth Release",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Instead of comparing consecutive releases, we can compare each data point against its nth release. For example, if we want to evaluate revisions between the first and last releases:",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 4: How does the growth rate of GDP change over time?",
+    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "to extract revisions from time series data. Finally, we illustrate with a detailed example how data revisions can be extracted and illustrated.",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples of benchmark revisions in Swiss GDP measurement:",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "function to analyze revisions using different methods. Below are some practical examples using GDP revision data.",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 1: Revisions Using an Interval",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The most common use case is to analyze how reported values evolve over time. By setting",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 2: Revisions Relative to a Fixed Reference Date",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 3: Revisions to the Nth Release",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Instead of comparing consecutive releases, we can compare each data point against its nth release. For example, if we want to evaluate revisions between the first and last releases:",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example 4: How does the growth rate of GDP change over time?",
+    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "the missing values are estimated. Since it is gener ally the case that the estimated values do not",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "and \"practice to be avoided\", following the success ful example of the ESS guidelines on seasonal",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "for users. More details, practical examples and ref erences are included in the ESS handbook on",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "in line with relevant improvements in the productio n process. This could be the case when",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Some examples are the adoption of a new classificat ion or changes in international",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In case of an update of the weights of an index series, the new index using updated weights is",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "be removed whenever necessary. In this case, the re ason for the removal should be posted. When",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "example, the magnitude of the correction could be c ompared to the magnitude of expected",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In the case of significant errors detected with del ay (referring to past or sometimes even far past",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "relevant figures, released as soon as possible with a pre-announcement. In the case of past errors",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "possible. In case of significant errors affecting past data a decision is taken based upon the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "should be mentioned. A draft example of a harmonised template is presented in annex.",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "similar economic conditions – for example for compa rable phases of business cycle, seasonal and",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• Finally, it is possible to focus on the diagonals l ooking for example to the differences",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "At the same time, some important series are never revised. The unemployment rate is one notable example: It remains unrevised because it is a survey-based measure and reported as-is, subject to all the concerns that this entails. But by and large, key economic data are constantly revised.",
+    "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ", annualized quarterly GDP growth is initially underreported by about half a percentage point. Ideally, this measurement error would be zero. Instead, these revisions suggest that the economy is typically stronger than it initially appears. For example, the initial estimate of second quarter GDP in 2025 came in at 3.0 percent and was revised upward in the final estimate to 3.8 percent.",
+    "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "example, a user may be interested in studying revision between first published data and",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "statistical agency publishing the data. For example, if reconciliation with annual data",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3.5 In the case of growth rates, how often is the later published growth rate in the",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "data points of the time series. For example, 1994Q1 – 2007Q3 represents 55",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "% of positive revisions : it returns the number of cases revised upward as a proportion of",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "% of negative revisions: it returns the number of cases revised down ward as a proportion",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "% of zero revisions: it returns the number of cases with null revision as a proportion of",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This is an extreme case of unreliability, although it may be that the change of a small",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "GDP revisions in Blue Book: 2026 - Office for National Statistics — GDP revisions in Blue Book: 2026 - Office for National Statistics Office for National Statistics https://www.ons.gov.uk > articles > g...",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "GDP revisions in Blue Book - Office for National Statistics — Oct 31, 2025 · We maintain a transparent approach in showing revisions to UK gross domestic product (GDP) estimates by publishing real-time estimates of GDP, alongside our data vintages, and by providing a...",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "GDP revisions in Blue Book - Office for National Statistics — Oct 31, 2025 · The T plus 3-month revision is actually more negative than the T plus 36-month vintage, but this is influenced by a couple of important periods during the pandemic period, when there were some large negative revisions in the early estimates, which were subsequently revised up when the more detailed data became available b",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "統計的にはおおむね有義波高の1.6〜2.0倍）、1/10最大波高 $H_{1/10}$（上位1/10の平均、有義波高の約1.27倍）、平均波高（有義波高の約0.63倍）です",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "開発は進んでいるが適用例が少なく、公共工事で積極的に採用する仕組みが必要",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：①点検・維持管理の観点（水中・沖合の施設は目視できず、変状を遠隔で把握する技術の精度と操作性が不十分）、②施工の観点（水中の無人化施工の適用例が少なく、採用を促す仕組みがない）、③基盤の観点（災害時に通信が途絶え、遠隔化が機能しない）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の考え方と使い方、MCMCから階層ベイズまで ｜ コラム ｜ Anagraft合同会社",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本コラムは、ベイズ統計を仕事で使えるようになるための入門記事としてまとめました",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計は、名前を聞く機会のわりに、実務の道具として使っている企業がまだ少ない分野だと感じています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数式が難しそうに見えること、MCMCという計算の仕組みがブラックボックスに感じられること、そして「普通の統計や機械学習と何が違うのか」が一言で伝わりにくいことです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の本質は、答えを1つの数字ではなく分布で持つことにあります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、ベイズ統計はデータが少ない場面に強い、という実務上の大きな利点があります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計や機械学習の基礎は知っているが、ベイズは避けてきた方",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Stat APIによる政府統計データの取得",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の歴史は古く、その中核であるベイズの定理は18世紀に生まれています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計は長らく「理屈は美しいが計算できない」統計学でした",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "深層学習を含む多くの機械学習手法は大量のデータを前提としますが、ベイズ統計は少ないデータと事前知識を組み合わせて、その時点で言える最善の推定を出す枠組みです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本コラムを通じて一貫して伝えたいのは、ベイズ統計が「難解な流派」ではなく「不確実性と付き合うための実用的な道具」だということです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計を学ぶときに最初につまずきやすいのは、数式そのものではありません",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "にもかかわらず、この式が統計学の大きな流れを作ってきたのは、式の解釈のしかたに幅があるからです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計的検定や信頼区間は、この立場のうえに組み立てられています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業の現場では、予測誤差の指標を難しい統計用語で語る必要はありません",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "需要予測は市場全体の需要量を統計的に見積もるのに対し、この記事で扱う売上予測（フォーキャスト）は、個別の案件や確度の積み上げから自社の着地を見込むものです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特にWACCは、株主資本コストや負債コスト、資本構成の見積もりを含み、決算書にそのまま記載されている値ではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "資料の作成者がどの方法を採用したかによって、同じ会社でもEBITの金額が違う可能性があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "利息以外の営業外損益や特別損益を含めるかどうかは、採用するEBITの定義によって異なります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "片方は営業利益をそのまま採用し、もう片方は税引前利益に支払利息を加えていると、数値の範囲が異なり比較の意味が薄れます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "まず有価証券報告書や決算資料から出発点となる利益を確認し、利息や営業外損益などの調整項目を一覧化すると、比較の前提が明確になります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "評価に採用する指標は、利益の範囲、調整の手続き、例外項目の承認者を明確にします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算資料や分析レポートにEBITが載っていたら、まず算出式や注記を探し、営業利益と同じ範囲の数値かを確認してください",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、決算日直前に受注したものの、商品をまだ出荷していない取引を考えてみましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日をまたいで入金された売上は、納品した期ではなく入金した期に記録されることになり、各期の販売実績が正確に表れにくくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの時点を採用するかは、名称だけで決めず、契約上の条件や取引の実態を調べます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "配送中に商品を失うリスクをどちらが負担するのか、顧客が受け取る前に売り手の履行が完了しているのかなど、契約条件や引き渡しの実態を確かめずに採用することはできません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上の計上時期を誤りやすいのが、決算日をまたぐ取引です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日前に受注したという理由だけで売上を計上したり、決算日前に出荷したという理由だけで提供完了と判断したりすると、契約条件や取引実態と合わないことがあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日をまたぐ取引は、受注日、出荷日、納品日、検収日、請求日、入金日を並べて確認し、採用している収益認識基準に照らして処理します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業部門は出荷日を売上日と捉え、経理部門は検収日を基準にするなど、社内で認識に食い違いがあると、決算時に修正が必要になったり、計上漏れが起きたりします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "単一の統計だけでは景気の全体像を把握しにくいため、複数の指標を組み合わせて「景気の方向感」をとらえる目的で作成されています",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、新規求人数や機械受注、消費者態度指数などが含まれます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "生産指数や有効求人倍率、商業販売額などが代表例で、政府の公式な景気判断では、この一致指数が最も重視されます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "■景気動向指数 採用系列一覧（2021年3月 第13次改定）",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "景気は、需要が増えてから生産が増え、雇用が改善し、所得や物価に波及するという順番で動くことが多いため、企業や家計が「これから先」を見て意思決定する領域の指標は、実体経済の結果が統計に表れる前に動きやすくなります",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "具体的には、企業が先行き需要を見込んで設備投資を検討する段階、採用計画を立てる段階、家計が将来不安を強めたり弱めたりする段階、そして金融市場が将来の業績や金利環境を織り込む段階で、先行的な変化が生じます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "たとえば、企業が需要減を感じ始めると、まず受注が鈍り、在庫が積み上がり、投資計画が慎重になり、採用が抑えられます",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "● 新規求人者数（除く学卒）・・・採用の入口で企業の雇用意欲を反映しやすい",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "● 有効求人倍率（除く学卒）・・・雇用需給の現状（人手不足・余剰）",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これらの人々は、統計数字が表れる前段階で、来店客数の変化、注文内容の変化、客層の変化などを肌感覚で捉えやすい立場にあります",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "GDPや鉱工業生産指数などのマクロ統計は、集計や推計に時間がかかるため、景気の変化を確認できるまでにタイムラグがあります",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "そのため、金融市場や政策当局では、統計が出揃う前の「先行的な景気の温度感」を測る材料として重視されています",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "このため、単月のDIだけで景気判断を断定するのではなく、数カ月のトレンドや、景気の動向指数・GDP・生産統計などの定量的指標と合わせて読むことが重要です",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "景気動向指数との関係で整理すると、景気ウォッチャー調査は「人の実感」集めたアンケート型の景気指標であり、CIやDIといった統計処理された客観指標とは性格が異なります",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "数値統計では捉えきれない「空気感」を補完する指標として、景気分析において重要な位置づけを持っています",
+    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "inflow of new data extracted from primary sources w ith vintages identification procedures. It",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "databases usually cover only subsets of variables available in primary sources (key indicators), on",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(http://www.oecd.org/dataoecd/44/37/40309451.pdf).",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.statistics.gov.uk/about/national_statistics/cop/downloads/revisions.pdf",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/44/36/40308976.pdf?contentId=40308977",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/20/26/34350524.pdf.",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2005, Paris http://www.oecd.org/dataoecd/55/17/35010765.pdf.",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Paris. http://www.oecd.org/dataoecd/13/49/35440080.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/44/38/40309461.pdf?contentId=40309462",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/45/29/36561675.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.cirano.qc.ca/fin/Real-timeData/2007/McKenzie.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/47/15/40315408.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ONS, UK. http://www.oecd.org/dataoecd/43/62/33779647.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：砕波帯の内側では波高が砕波で減衰し、沖波の推定に使いにくい",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：①既往台風の記録（中心気圧・経路）と潮位・波浪の観測記録（想定台風の設定と計算の検証）、②陸域・海域の地形と建物のデータ（計算モデルの作成）、③海岸堤防・水門・河川堤防の諸元と構造（決壊条件の設定）、④河川の流量と異常潮位の記録（外力の重なりの評価）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：想定台風と経路の設定 → 地形・施設モデルの作成 → 再現計算による検証 → 複数経路での計算と最大包絡 → 浸水区域・浸水深・浸水継続時間の図化 → 公表と周知",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Ⅲ-2 巨大地震時の被災状況把握（事前想定・即時推定・センシング）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地震発生 → 津波の発生予測 → 事前想定と即時推定で被災を想定 → 施設のリアルタイム監視（カメラ・センサー）とSNSの情報で状況を把握 → 重点地域にTEC-FORCEを派遣 → 昼間・天候を見て航空機・UAVで上空から把握 → 人工衛星の精度の高い情報で広い範囲を把握",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "プレート境界の震源域直上の観測波形から、地震の震源過程や波源を推定せずに、直接津波の数値計算を行う手法が開発されています",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：揺れの分布を即時に把握（推計震度分布）／被害そのものは分からない",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：観測波形から数分で浸水範囲を推定／計算の不確実性の扱い",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：①事前想定の観点（施設の地震被災を組み込んだ最悪想定が不十分）、②即時推定の観点（沖合の観測網と即時予測の活用手法が発展途上）、③情報統合の観点（衛星・航空・CCTV・SNSの情報が別々に扱われ、組み合わせて判断する仕組みが不十分）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データが数件しかない対象でも、事前知識や似た対象の情報を数理的に取り込んで、根拠のある推定を出せます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A/Bテストや効果検証で「有意差なし」の報告に物足りなさを感じている方",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データが少ない対象の推定・予測に困っているデータ分析担当の方",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズの定理、事前分布と事後分布、点推定と信用区間、MCMCの仕組み、StanとPyMCの使い方、検定のベイズ的な代替までを順に積み上げます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "階層ベイズ、対戦データからの強さ推定、感染症モデル、状態空間モデル、ベイズ深層学習という実例を通し、最後に「いつベイズを使い、いつ使わないか」という実務判断で締めます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズの定理を、推定の言葉で書き直す",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "オッズで見ると、更新は掛け算になる",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事後分布は事前分布と尤度の掛け算でできている",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第3章 ベイズ推定の実際、点推定と信用区間",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "点推定、分布を一点に押しつぶす",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの点推定を選ぶかは、外したときの損の形で決まる",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第8章 実例で学ぶ、対戦データから強さを推定する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "いまではノートPCとオープンソースのツールで、20年前なら論文になったようなモデルが数分で推定できます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測や推定の結果を意思決定に直結させる場面が増えるほど、「どのくらい確からしいのか」という情報の価値が上がります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "深層学習を含む多くの機械学習手法は大量のデータを前提としますが、ベイズ統計は少ないデータと事前知識を組み合わせて、その時点で言える最善の推定を出す枠組みです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "AI開発/業務システム開発/システム連携/検証・試作/品質・リリース",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかも、なぜずれたのかを検証できないまま、気づけば次の四半期の予測を作っている",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測は一度作れば当たるようになるものではなく、実績と突き合わせて原因を切り分け、直し続けて初めて精度が上がっていきます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "改善アクションは、後述する確度と実績受注率の突き合わせによる補正です",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、AIによる予測やスコアリングは、あくまでAIがデータから生成・推定する見立てであり、精度が100%になることはありません",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "継続改善では、実績と照らして「確度○%と付けた案件が実際にどれだけ受注したか」を検証し、定義を実態に合わせて更新します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "確度定義を検証する最も直接的な方法が、付与した確度と実際の受注率の突き合わせです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この突き合わせを確度の階層ごと（20%・40%・60%・80%など）に行うと、どの確度帯が実態からずれているかが見えます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "突き合わせでずれが見つかったら、確度基準そのものを更新します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "基準は一度決めて終わりではなく、実績との突き合わせを毎期繰り返して更新し続けます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定義を統一しても、その定義に沿って入力された情報が一つに集まっていなければ検証できませんし、逆に情報を集めても定義がばらばらなら足し合わせられません",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ツールで営業情報やデータが一元化されていると、この検証と見直しの負荷が下がります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これらのサイクルを回す前提として、営業情報やデータが一つの場所に集まり、予測と実績を突き合わせられる状態が必要です",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測と実績を突き合わせる作業を人手で毎期組み立てるより、こうしたツールで一元化されたデータから可視化できると、検証の負荷が下がります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "確度がチームや担当者でばらつくなら、確度定義を実績と突き合わせて更新することから始めます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "初期値がゼロなら割り算ができず、初期値がマイナスの場合も通常の成長率として解釈しにくくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "WACCを求めるには、負債コストと株主資本コストを推計します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "推計方法を変えればEVAも変わるため、算定した数字を精密な事実として扱うのは適切ではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EVAはデューデリジェンスや事業計画の検証を置き換えるものではなく、分析を補完する指標です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、株主資本コストを推計するための市場情報が限られるため、上場企業と同じ方法でWACCを定めにくい場合があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調整後EBITを使う場合は、何を加算・減算したのか、同様の費用が今後も発生しないと判断できるのかを検証します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "項目の性質、発生頻度、事業との関係を確認し、調整前と調整後の両方を示すと、数字の見え方を検証しやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業部門は出荷日を売上日と捉え、経理部門は検収日を基準にするなど、社内で認識に食い違いがあると、決算時に修正が必要になったり、計上漏れが起きたりします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "契約書や販売条件を確認し、実績と見積もりを定期的に照合しましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "防止策として、期末には売上の根拠資料と帳簿を突き合わせることが有効です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実務では、契約書、注文書、納品書、検収記録、請求書、入金記録を照合し、売上の根拠と計上時期を説明できる状態にしておきましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "対応後も、費用と成果を定期的に追跡し、想定した改善が実現したかを検証します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "減資の登記日だけで判断せず、前事業年度の課税状況と当年度末の貸借対照表を併せて照合しましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "派遣契約や企業年金の掛金など、通常の給与仕訳だけでは判別しにくい項目もあるため、人事・給与資料と契約書を照合して集計します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会計上の資本金だけから税額を推定することはできません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "したがって、先行系列は「当たる／外れる」を単独で決め打ちするのではなく、一致系列の動きと照合しながら、先行系列の変化が実体に波及していくかを確認する姿勢が重要になります",
     "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
@@ -686,6 +2584,336 @@
   ],
   "手順・やり方": [
    {
+    "quote": "また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "後半はゼロアップクロス法の定義と、有義波の求め方の手順です",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "プロジェクトの最初に必ず行う自然条件調査（波浪、気象、潮位、流況、漂砂、深浅測量、地盤調査、水理模型実験）について、次の4点を項目ごとに整理しておくと、技術者として長く役立ちます",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：たとえば波浪観測は、港湾計画（港内静穏度の評価）、構造物の設計（波力の評価）、施工計画（施工方法と稼働率の算定）、供用時の管理（船舶の安全）に使う",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "港湾部門でも令和2年度に「波浪の観測機器2種類の概要と、データの利活用方法」が出題されています",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（2）業務を進める手順について述べよ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "手順は箇条書きで明確に示すと伝わりやすくなります",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「海岸管理者は、その管理する海岸保全施設を良好な状態に保つように維持し、修繕し、もって海岸の防護に支障を及ぼさないように努めなければならない」と規定され、技術上の基準の省令で点検の方法・頻度が定められた",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "長寿命化計画（個別施設計画）の策定手順を提示",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. 予防保全型の維持管理",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "従来の「事後保全型」は、壊れてから修繕・更新するため、ライフサイクルで見ると費用が大きくなります",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「予防保全型」は、健全度が大きく下がる前に小規模な補修を重ねて施設を長く使い、安全・安心の水準を下げずにライフサイクルコスト（LCC）を縮減する考え方です",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（図：予防保全型維持管理のイメージと累積費用の比較〔",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：修繕・更新の方法の案ごとに、50年程度の期間のライフサイクルコストを算定して比べる",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の考え方と使い方、MCMCから階層ベイズまで ｜ コラム ｜ Anagraft合同会社",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "条件付き確率とベイズの定理から始めて、事前分布と事後分布の考え方、MCMCによる計算、StanやPyMCといった道具の使い方、階層ベイズモデル、そしてベイズ深層学習まで、考え方と使い方を一貫した流れで説明します",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズの定理、事前分布と事後分布、点推定と信用区間、MCMCの仕組み、StanとPyMCの使い方、検定のベイズ的な代替までを順に積み上げます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "導入の進め方、併走から始める",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採否の判断基準、導入の進め方、運用と報告様式",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サイコロの1が出る確率が\\(1/6\\)である、というときの使い方です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第4章で扱うMCMCは、この壁を計算の工夫で迂回する方法です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この積分を避けて事後分布を扱う方法として編み出されたのがマルコフ連鎖モンテカルロ法であり、その仕組みは第4章で扱います",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "選び方の目安として、事前予測チェックという方法があります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前分布からパラメータの値をランダムに取り出し、それを使って架空のデータを生成してみる、という手順です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここまでの内容を、実際の分析手順としてまとめます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "共役なら足し算で済み、そうでなければ第4章以降の方法を使う",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "手順6と7を省略しないことが要点です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "『ベイズ推論による機械学習入門』（須山敦志、講談社）：共役事前分布を軸に、指数型分布族の各組み合わせで事後分布がどう導かれるかを体系的に示した一冊です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1つは等裾区間で、両側の裾を2.5%ずつ切り落として残りを取る方法です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成果に近づける\"営業の型\"を組織に実装します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、予測を一度きりで終わらせず「上げ続ける」ための運用の型を、営業実務の視点で解説します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "案件単位まで下ろすと、特定の大型案件が全体を引っ張っていたことがわかる場合もあり、これは外れ値の問題につながります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特大の大型案件、想定外の失注、期末の駆け込み受注などが混ざると、平均的な傾向から作る予測がそれらに引っ張られます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業予測で扱う外れ値には、いくつかの典型があります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1件で桁が違う大型案件を通常案件と同じ計算に入れると、平均が引っ張られて全体の見立てが歪みます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大型案件は、平均に混ぜず個別に管理し、確度も個別に精査するのが実務的です",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大型案件の確度が急に変動した、あるチームの失注が普段より増えている、といった通常と違う動きを早く捉える発想が、継続改善では効いてきます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "確度定義を検証する最も直接的な方法が、付与した確度と実際の受注率の突き合わせです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "SFAを入れたのに、なぜ営業は変わらないのか？データを「報告用」から「意思決定用」に変える方法",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【基本から実務まで】成長率の計算方法と正しい見方をわかりやすく解説｜グロービス経営大学院 ナノ単科",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【基本から実務まで】成長率の計算方法と正しい見方をわかりやすく解説",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成長率の基本式、計算例、前年比やCAGRとの違い、実務での活用方法、判断時の注意点を順に整理します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特定の基準値を固定したい場合は絶対参照を使う方法もありますが、毎月の前月比を求める場合は、比較対象に合わせて参照先が変わる設計にします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "前年比は、ある期間の数値を前年の同じ期間と比べる方法です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "対象となる店舗やサービスの範囲、会計期間、集計方法、データの確定状況が前後で異なると、成長率の差に事業の変化以外の要因が入り込みます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【EVAと企業価値】経済的付加価値の計算方法から経営での活用まで解説",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここでは、EVAの基本的な考え方と計算式を整理したうえで、企業価値とのつながり、ROICなどの指標との違い、実務での活用方法を順に解説します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "投下資本は、事業を営むために使われている資本を指し、算定方法には有利子負債と株主資本を基礎にする方法などがあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "市場で観察できる金利や株価情報を参考にする方法がありますが、企業のリスク評価や資本構成の前提が結果を左右します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経営側が自ら改善できる利益率や資本の使い方と、外部環境による変化を分けて考えることが、EVAを企業価値の議論に使う際の基本です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "逆に、売上が横ばいでも、運転資本の見直しや採算改善によって資本の使い方がよくなれば、EVAが向上することがあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "過年度の数値にさかのぼって算定ルールを適用し、計算方法の変更による差と事業実績の変化を切り分けられるようにすることも重要です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "算定結果が現場の感覚と大きく異なる場合は、計算式の誤りだけでなく、資本の把握漏れや利益の調整、事業リスクの評価方法を見直します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数値目標の達成方法まで確認し、望ましい行動と避けるべき行動を明らかにしましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
     "quote": "したがって、先行系列を見る際のコツは、単に一つの指標の上下だけを見るのではなく、「在庫」「受注」「雇用の入口」「家計心理」「金融市場」の複数の分野で同じ方向の変化が出ているか、つまり、「先行きシグナルの重なり」を確認することです",
     "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
     "pass": 3,
@@ -1327,904 +3555,113 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "機械受注統計は、「設備投資の先行指標」として非常に重要ですが、必ずしも実際の設備投資額と一対一で一致するわけではない点には注意が必要です",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Over the entire available time span of the household saving ratio, from Quarter 2 2017 to the latest period, the average revisions have been unbiased.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Some revisions correct mistakes. Many do not.",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples include a coding mistake, duplicate source records, a corrupted transformation, incorrect seasonal factors or an error reported by a data provider.",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Bias in revisions can reveal a systematic early-estimate problem",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A fictional worked example of revision bias",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "scale changes are mistaken for economic change.",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "communication of the mistake should be frank and th e revised data should be published at the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "revisions are more in one direction than another, suggesting possible bias in the earlier",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the average size of the revisions, but it cannot provide an indication of directional bias",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "be of limited use (also called “average bias”).",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "revision is statistically different from zero which may give an insight of whether a bias 7",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "7 One should be wary of concluding a bias exists for the earlier published estimate if the mean revision is",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Root mean square revision: it essentially combines the degree of bias (i.e. mean revision)",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Quartile deviation: if the bias is measured by the m edian, the quartile deviation is the fit",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "considering whether there is bias in the revision process (i.e. there may be some degree of",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "GDP revisions in Blue Book: 2026 - Office for National Statistics — GDP revisions in Blue Book: 2026 - Office for National Statistics Office for National Statistics https://www.ons.gov.uk > articles > g...",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "GDP revisions in Blue Book - Office for National Statistics — Oct 31, 2025 · We maintain a transparent approach in showing revisions to UK gross domestic product (GDP) estimates by publishing real-time estimates of GDP, alongside our data vintages, and by providing a...",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "GDP revisions in Blue Book - Office for National Statistics — Oct 31, 2025 · The T plus 3-month revision is actually more negative than the T plus 36-month vintage, but this is influenced by a couple of important periods during the pandemic period, when there were some large negative revisions in the early estimates, which were subsequently revised up when the more detailed data became available b",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "単一の統計だけでは景気の全体像を把握しにくいため、複数の指標を組み合わせて「景気の方向感」をとらえる目的で作成されています",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、新規求人数や機械受注、消費者態度指数などが含まれます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "生産指数や有効求人倍率、商業販売額などが代表例で、政府の公式な景気判断では、この一致指数が最も重視されます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "■景気動向指数 採用系列一覧（2021年3月 第13次改定）",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "景気は、需要が増えてから生産が増え、雇用が改善し、所得や物価に波及するという順番で動くことが多いため、企業や家計が「これから先」を見て意思決定する領域の指標は、実体経済の結果が統計に表れる前に動きやすくなります",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "具体的には、企業が先行き需要を見込んで設備投資を検討する段階、採用計画を立てる段階、家計が将来不安を強めたり弱めたりする段階、そして金融市場が将来の業績や金利環境を織り込む段階で、先行的な変化が生じます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "たとえば、企業が需要減を感じ始めると、まず受注が鈍り、在庫が積み上がり、投資計画が慎重になり、採用が抑えられます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "● 新規求人者数（除く学卒）・・・採用の入口で企業の雇用意欲を反映しやすい",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "● 有効求人倍率（除く学卒）・・・雇用需給の現状（人手不足・余剰）",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これらの人々は、統計数字が表れる前段階で、来店客数の変化、注文内容の変化、客層の変化などを肌感覚で捉えやすい立場にあります",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "GDPや鉱工業生産指数などのマクロ統計は、集計や推計に時間がかかるため、景気の変化を確認できるまでにタイムラグがあります",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そのため、金融市場や政策当局では、統計が出揃う前の「先行的な景気の温度感」を測る材料として重視されています",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "このため、単月のDIだけで景気判断を断定するのではなく、数カ月のトレンドや、景気の動向指数・GDP・生産統計などの定量的指標と合わせて読むことが重要です",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "景気動向指数との関係で整理すると、景気ウォッチャー調査は「人の実感」集めたアンケート型の景気指標であり、CIやDIといった統計処理された客観指標とは性格が異なります",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "数値統計では捉えきれない「空気感」を補完する指標として、景気分析において重要な位置づけを持っています",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "inflow of new data extracted from primary sources w ith vintages identification procedures. It",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "databases usually cover only subsets of variables available in primary sources (key indicators), on",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(http://www.oecd.org/dataoecd/44/37/40309451.pdf).",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "http://www.statistics.gov.uk/about/national_statistics/cop/downloads/revisions.pdf",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "http://www.oecd.org/dataoecd/44/36/40308976.pdf?contentId=40308977",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "http://www.oecd.org/dataoecd/20/26/34350524.pdf.",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2005, Paris http://www.oecd.org/dataoecd/55/17/35010765.pdf.",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Paris. http://www.oecd.org/dataoecd/13/49/35440080.pdf",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "http://www.oecd.org/dataoecd/44/38/40309461.pdf?contentId=40309462",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "http://www.oecd.org/dataoecd/45/29/36561675.pdf",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "http://www.cirano.qc.ca/fin/Real-timeData/2007/McKenzie.pdf",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "http://www.oecd.org/dataoecd/47/15/40315408.pdf",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ONS, UK. http://www.oecd.org/dataoecd/43/62/33779647.pdf",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "例えば、新規求人数や機械受注、消費者態度指数などが含まれます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "景気は、需要が増えてから生産が増え、雇用が改善し、所得や物価に波及するという順番で動くことが多いため、企業や家計が「これから先」を見て意思決定する領域の指標は、実体経済の結果が統計に表れる前に動きやすくなります",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "このように、制度的・契約的・行動的な「遅れ」が構造的に存在する指標は、景気の結果として後から変化します",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "逆に景気悪化の初期には一致系列が先に落ち、遅行系列は「遅いから役に立たない」のではなく、「景気の結果がどこまで広がったか」を確認するために重要なのです",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "● 第3次産業活動指数（対事業所サービス業）・・・景気の結果としてサービス活動が後から反映されやすい",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "● 最終需要財在庫指数・・・需要の結果として在庫が後から動きやすい",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "景気ウォッチャー調査の結果は、DI（ディフュージョン・インデックス）として集計されます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一方、景気ウォッチャー調査は月次で実施され、翌月上旬には結果が公表されるため、景気の変化を非常に早い段階で捉えることができます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "売上や生産量といった結果ではなく、「良いと感じているか」「悪いと感じているか」「先行きはどう見ているか」という意思決定の前段階の情報を集めているため、実体経済の変化を先取りしやすいという性格を持っています",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その為、実際の生産や売上の結果を示すものではありませんが、企業の意識決定や行動の方向性を把握する点で補完的な役割を果たします",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実務や試験では、「日銀短観=企業側から見た景気判断」「景気ウォッチャー調査=地域・消費現場の実感」「GDP・生産指数=結果としての数量データ」と整理すると理解しやすくなります",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その結果、「意図して在庫を増やしたのか」「意図せずに在庫が増えたのか」といった違いが生じ、これが在庫循環の局面を分ける基準となります",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その結果、出荷が生産を上回り、在庫が想定以上に減少します",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この段階で在庫が減るのは、企業が「在庫を減らそう」と意図した結果ではなく、需要の回復が予想を上回った結果として起こるため、「意図せざる在庫の減少」呼ばれます",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その結果、需要が落ちているにもかかわらず生産が高水準のままとなり、在庫が予想外に増加します",
-    "url": "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "We are exploring how we can further assist users to interpret movements in our main economic statistics by developing a smoothed seasonally adjusted measure of monthly GDP, which is planned to be published before the end of 2026. An example of the application of smoothed estimates is available from the",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2026 revisions reflect those between the August 2026 and September 2026 vintages of quarterly estimates of volume GDP – this includes up to Quarter 2 (Apr to June) 2026.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "There will be some periods where revisions are larger, where this likely reflects higher levels of uncertainty in early estimates (for example, the coronavirus (COVID-19) pandemic) and/or where methodological and data changes have had more pronounced impacts in specific years. This can help to show what drives larger revisions to gross domestic product (GDP).",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Two examples of years that have seen larger annual GDP revisions over a number of subsequent Blue Books are 2012 and 2017. In this section, we explore how the level of GDP has been revised up in these years because of methodological and data improvements across subsequent Blue Books.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "in 2021 led to a revision from 1.7% to 2.1%. Another example is in",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "These case studies show how revisions not only reflect data revisions within the production cycle, but also methodological improvements that can take place beyond the three-year period of the first estimate.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "For example, the mean revision between the estimate published a year later (m plus 12) and this “final” estimate is 0.08 percentage points. It will then be zero by the time of the estimate that is published three years later, which is taken to be the “final” one.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "if the economy is contracting in real time. However, this is also conditional on the distribution of these growth rates for the first estimates. First estimates that are closer to no growth (for example, 0.0%) are more likely to change sign if there is a revision, where the mean revision over this entire sample is positive 0.13 percentage points. Our",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "For example, from the period May 2018 to August 2025, we find a mean revision between the first estimate and the one published a year later of positive 0.1 percentage points. As our sample increases, we will move to a “final” estimate that is the one that is published three years later to improve comparability.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2026 revisions reflect those between the August 2026 and September 2026 vintages of quarterly estimates of volume business investment – this includes up to Quarter 2 (Apr to June) 2026.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The revisions in each Blue Book relate to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication. For example, the Blue Book 2025 revisions reflect those between the August 2025 and September 2025 vintages of quarterly estimates of volume GDP – this includes up to Quarter 2 (Apr to June) 2025.",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". The numerical examples below are illustrative, not claims about current economic data.",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples include a coding mistake, duplicate source records, a corrupted transformation, incorrect seasonal factors or an error reported by a data provider.",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A fictional worked example of revision bias",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A second worked example: sign reversal",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Eurostat revision-policy, vintage and national-accounts materials were checked for this edition on 5 September 2026. Numerical examples are original and hypothetical.",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Choose a familiar Primary Science example. Explain the evidence, the idea and the result without notes. Then change one condition and explain your prediction.",
-    "url": "https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "from time series data. Finally, we illustrate with a detailed example",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples of benchmark revisions in Swiss GDP",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "For example: \\( y_1^t \\) is the estimate available at time \\( t \\) of",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "examples using GDP revision data.",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 1: Revisions Using an Interval",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The most common use case is to analyze how reported values evolve",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 2: Revisions Relative to a Fixed Reference Date",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 3: Revisions to the Nth Release",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "point against its nth release. For example, if we want to evaluate",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 4: How does the growth rate of GDP change over time?",
-    "url": "https://nationalcouncil.artsci.wustl.edu/web/packages/reviser/vignettes/understanding-revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "to extract revisions from time series data. Finally, we illustrate with a detailed example how data revisions can be extracted and illustrated.",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples of benchmark revisions in Swiss GDP measurement:",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "function to analyze revisions using different methods. Below are some practical examples using GDP revision data.",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 1: Revisions Using an Interval",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The most common use case is to analyze how reported values evolve over time. By setting",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 2: Revisions Relative to a Fixed Reference Date",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 3: Revisions to the Nth Release",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Instead of comparing consecutive releases, we can compare each data point against its nth release. For example, if we want to evaluate revisions between the first and last releases:",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 4: How does the growth rate of GDP change over time?",
-    "url": "https://rdrr.io/cran/reviser/f/inst/doc/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "to extract revisions from time series data. Finally, we illustrate with a detailed example how data revisions can be extracted and illustrated.",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples of benchmark revisions in Swiss GDP measurement:",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "function to analyze revisions using different methods. Below are some practical examples using GDP revision data.",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 1: Revisions Using an Interval",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The most common use case is to analyze how reported values evolve over time. By setting",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 2: Revisions Relative to a Fixed Reference Date",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 3: Revisions to the Nth Release",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Instead of comparing consecutive releases, we can compare each data point against its nth release. For example, if we want to evaluate revisions between the first and last releases:",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 4: How does the growth rate of GDP change over time?",
-    "url": "https://rdrr.io/cran/reviser/f/vignettes/understanding-revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "the missing values are estimated. Since it is gener ally the case that the estimated values do not",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "and \"practice to be avoided\", following the success ful example of the ESS guidelines on seasonal",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "for users. More details, practical examples and ref erences are included in the ESS handbook on",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "in line with relevant improvements in the productio n process. This could be the case when",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Some examples are the adoption of a new classificat ion or changes in international",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In case of an update of the weights of an index series, the new index using updated weights is",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "be removed whenever necessary. In this case, the re ason for the removal should be posted. When",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "example, the magnitude of the correction could be c ompared to the magnitude of expected",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In the case of significant errors detected with del ay (referring to past or sometimes even far past",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "relevant figures, released as soon as possible with a pre-announcement. In the case of past errors",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "possible. In case of significant errors affecting past data a decision is taken based upon the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "should be mentioned. A draft example of a harmonised template is presented in annex.",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "similar economic conditions – for example for compa rable phases of business cycle, seasonal and",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• Finally, it is possible to focus on the diagonals l ooking for example to the differences",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "At the same time, some important series are never revised. The unemployment rate is one notable example: It remains unrevised because it is a survey-based measure and reported as-is, subject to all the concerns that this entails. But by and large, key economic data are constantly revised.",
-    "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ", annualized quarterly GDP growth is initially underreported by about half a percentage point. Ideally, this measurement error would be zero. Instead, these revisions suggest that the economy is typically stronger than it initially appears. For example, the initial estimate of second quarter GDP in 2025 came in at 3.0 percent and was revised upward in the final estimate to 3.8 percent.",
-    "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "example, a user may be interested in studying revision between first published data and",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "statistical agency publishing the data. For example, if reconciliation with annual data",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3.5 In the case of growth rates, how often is the later published growth rate in the",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "data points of the time series. For example, 1994Q1 – 2007Q3 represents 55",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "% of positive revisions : it returns the number of cases revised upward as a proportion of",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "% of negative revisions: it returns the number of cases revised down ward as a proportion",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "% of zero revisions: it returns the number of cases with null revision as a proportion of",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This is an extreme case of unreliability, although it may be that the change of a small",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/yajirushi_works/n/n93360ad7b5b2",
+    "url": "https://note.com/medical_data_lab/n/n0eed6b10775f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/yajirushi_works/n/nfadc215c8c8c",
+    "url": "https://note.com/kouzoukaikaku/n/n61492d0a1a63",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/arima_planning/n/n896976d43a52",
+    "url": "https://note.toray/n/n7e3982a2b663?gs=93eb19c3246c66c90378a02f83306f1e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/satoruhiguchi/n/nef38cf36c558",
+    "url": "https://note.com/pharma_insight/n/n5a26e4cc2cdd",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hirokimiyano/n/n252326c05935",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/yamato_st8/n/ne3c12bed16fe",
+    "url": "https://note.com/tsunobuchi/n/n0b72b14e07cb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000368490.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
+    "url": "https://data-viz-lab.com/time-series-data-analysis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nira.or.jp/paper/report0810.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.mext.go.jp/a_menu/shotou/sougou/20230522-mxt_kyouiku_soutantebiki02_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.issoh.co.jp/column/details/5206/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/pdf/ap2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jsqc.org/wp/wp-content/uploads/2023/10/JSQC-Std-00-001_yougo.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/toppage/report/minikaisetsu/pdf/iip_mechanism.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nira.or.jp/pdf/0803iizuka.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=3930",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ism.ac.jp/ism_info_j/labo/column/116.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -2234,57 +3671,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
+    "url": "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2016/DP_05_201605.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000900563.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000949198.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/001016728.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://it-trend.jp/process_management/article/464-0007",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/esri/about/statistical_reform/main.html",
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
     "status": "ok",
     "method": "http"
    },
@@ -2299,23 +3691,23 @@
     "method": "http"
    },
    {
-    "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stats.je/revisions-policy/",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/revisions-to-official-data-on-u.s.-gnp-a-multivariate-assessment-of-different-vintages.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://www.escoe.ac.uk/revising-gdp-the-challenge-of-uncertainty/",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://cepr.org/voxeu/columns/facing-uncertainty-official-economic-statistics",
-    "status": "http_403",
+    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/australian-system-national-accounts-concepts-sources-and-methods/edition-8/chapter-24-quality-national-accounts/revisions",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -2324,16 +3716,16 @@
   {
    "query": "統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法 site:note.com",
    "results": [
-    "https://note.com/yajirushi_works/n/n93360ad7b5b2",
-    "https://note.com/yajirushi_works/n/nfadc215c8c8c",
-    "https://note.com/arima_planning/n/n896976d43a52",
-    "https://note.com/satoruhiguchi/n/nef38cf36c558",
-    "https://note.com/hirokimiyano/n/n252326c05935",
-    "https://note.com/yamato_st8/n/ne3c12bed16fe",
-    "https://note.com/hirokimiyano/n/nd59c76298f07",
-    "https://note.com/akiyama924/n/n16b7eb13017a",
-    "https://note.com/apotheke_umschau/n/na9cb57fd6a8f",
-    "https://note.com/reading_monkey/n/n6ea2542812c6"
+    "https://note.com/medical_data_lab/n/n0eed6b10775f",
+    "https://note.com/kouzoukaikaku/n/n61492d0a1a63",
+    "https://note.com/t_ccg/n/n7e3982a2b663",
+    "https://note.com/pharma_insight/n/n5a26e4cc2cdd",
+    "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "https://note.com/tsunobuchi/n/n0b72b14e07cb",
+    "https://note.com/pharma_insight/n/n26fa0d461437",
+    "https://note.com/kagawatomo/n/n4f59afa11247",
+    "https://note.com/kagawatomo/n/n9a17659f372a",
+    "https://note.com/kenji_tocho/n/n4d13a249425f"
    ],
    "engines": [
     "ddgs:bing",
@@ -2344,19 +3736,19 @@
   {
    "query": "統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法 note",
    "results": [
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.ism.ac.jp/ism_info_j/labo/column/116.html",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
-    "https://note.com/satoruhiguchi/n/nef38cf36c558",
-    "https://www.soumu.go.jp/main_content/001016728.pdf"
+    "https://anagraft.com/column/articleID=964/",
+    "https://www.soumu.go.jp/main_content/000368490.pdf",
+    "https://data-viz-lab.com/time-series-data-analysis",
+    "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "https://nira.or.jp/paper/report0810.pdf",
+    "https://www.mext.go.jp/a_menu/shotou/sougou/20230522-mxt_kyouiku_soutantebiki02_1.pdf",
+    "https://www.mizuhobank.co.jp/corporate/industry/sangyou/pdf/1070_all.pdf",
+    "https://www.moj.go.jp/isa/content/001440969.pdf",
+    "https://www.nier.go.jp/nier.go.jp/kankou_kiyou/155/155_all.pdf/223762380fd27be98de32564bf94dd1cecb55ed7.pdf",
+    "https://www.soumu.go.jp/main_content/000900563.pdf"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -2364,19 +3756,19 @@
   {
    "query": "統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法 やり方",
    "results": [
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.ism.ac.jp/ism_info_j/labo/column/116.html",
-    "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
-    "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
+    "https://data-viz-lab.com/time-series-data-analysis",
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou-3.pdf",
+    "https://www.issoh.co.jp/column/details/5206/",
+    "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/pdf/ap2025.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "https://jsqc.org/wp/wp-content/uploads/2023/10/JSQC-Std-00-001_yougo.pdf",
+    "https://www.meti.go.jp/statistics/toppage/report/minikaisetsu/pdf/iip_mechanism.pdf",
+    "https://www.05dong.com/jp/lecture_detail.php?id=224",
+    "https://www.soumu.go.jp/main_content/000935597.pdf",
     "https://www.soumu.go.jp/main_content/000900563.pdf"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -2384,16 +3776,16 @@
   {
    "query": "統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法 事例",
    "results": [
-    "https://www.ism.ac.jp/ism_info_j/labo/column/116.html",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "https://www.nira.or.jp/pdf/0803iizuka.pdf",
+    "https://www.tkfd.or.jp/research/detail.php?id=3930",
     "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html",
+    "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2016/DP_05_201605.pdf",
+    "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
     "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo.html",
-    "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
-    "https://www.soumu.go.jp/main_content/001016728.pdf"
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/2008wg/wg2/wg2_10/siryou_2.pdf",
+    "https://www.soumu.go.jp/main_content/000900563.pdf"
    ],
    "engines": [
     "ddgs:google",
@@ -2406,37 +3798,37 @@
    "results": [
     "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
     "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
-    "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions",
-    "https://stats.je/revisions-policy/",
-    "https://www.escoe.ac.uk/revising-gdp-the-challenge-of-uncertainty/",
-    "https://cepr.org/voxeu/columns/facing-uncertainty-official-economic-statistics",
+    "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
     "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/revisions-to-official-data-on-u.s.-gnp-a-multivariate-assessment-of-different-vintages.pdf",
     "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "https://www.nber.org/system/files/working_papers/w20098/w20098.pdf",
-    "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/revisionspoliciesforeconomicstatistics/nationalaccountsrevisionspolicyupdateddecember2017"
+    "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/australian-system-national-accounts-concepts-sources-and-methods/edition-8/chapter-24-quality-national-accounts/revisions",
+    "https://facultystaff.richmond.edu/~dcrousho/docs/Croushore%20Oxford%20Handbook%20paper.pdf",
+    "https://www.centralbankmalta.org/site/Reports-Articles/2024/QR-2024-3-Box-1.pdf?revcount=1769",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6475410/",
+    "https://link.springer.com/article/10.1007/s10260-014-0262-y"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "site:note.com 統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法",
    "results": [
-    "https://note.com/satoruhiguchi/n/nef38cf36c558",
-    "https://note.com/shigen_kanri/n/nc4bd67c4f537",
     "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "https://note.com/kagawatomo/n/n2fff224e04cb",
+    "https://note.com/satoruhiguchi/n/nef38cf36c558",
+    "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "https://note.com/shigen_kanri/n/nc4bd67c4f537",
     "https://note.com/reading_monkey/n/nb4f7a87c0dc0",
-    "https://note.com/pogohopper8/n/n36397cef54a9",
-    "https://note.com/kagawatomo/n/n687d06146be1",
-    "https://note.com/shigen_kanri/n/nfc32e998c42a",
+    "https://note.com/medley/n/n73fc0b554f12",
     "https://note.com/aa30192/n/nd7d497b0ebe7",
-    "https://note.com/brave_dietes50/n/n9f8aebd89d27",
-    "https://note.com/shigen_kanri/n/n8a81e7867b10"
+    "https://note.com/hecatoncheir/n/nc1d30ca61a4e",
+    "https://note.com/quirky_slug9760/n/na9adbc2f041b"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -2444,30 +3836,53 @@
   {
    "query": "site:x.com 統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法",
    "results": [
+    "https://x.com/KagawaTomo/status/2123542353877320112",
     "https://x.com/jpx_manebulab/status/2114910850633122223",
-    "https://x.com/KagawaTomo/status/2113752995628503144",
+    "https://x.com/KagawaTomo/status/2124290986109284489",
+    "https://x.com/KagawaTomo/status/2126800832318640254",
+    "https://x.com/KagawaTomo/status/2126218995150069966",
+    "https://x.com/KagawaTomo/status/2120439544151679198",
     "https://x.com/KagawaTomo/article/2077913764050190547",
-    "https://x.com/iidatetsunari/status/2095768343340855372",
-    "https://x.com/africanist_jp/article/2072969842462720392"
+    "https://x.com/iidatetsunari/status/2095768343340855372"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 5
+   "n_hits": 8
   },
   {
    "query": "site:linkedin.com 統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法",
    "results": [
-    "https://jp.linkedin.com/pulse/business-cycles-growth-rate-explained?tl=ja",
+    "https://jp.linkedin.com/pulse/business-cycles-growth-rate-explained-llqze?tl=ja",
+    "https://jp.linkedin.com/pulse/%E6%96%B0%E5%B9%B4%E5%BA%A6%E6%94%B9%E8%A8%82%E7%89%88%E6%97%A5%E6%9C%AC%E3%81%8C%E5%8F%96%E3%82%8B%E3%81%B9%E3%81%8D%E4%BB%8A%E5%BE%8C%E3%81%AEai%E6%88%A6%E7%95%A5-%E5%89%9B-%E6%A3%AE%E9%87%8E-5pvyc",
     "https://jp.linkedin.com/in/%E5%B0%9A%E5%8F%B2-%E5%A2%97%E6%B0%B8-164925156",
-    "https://jp.linkedin.com/pulse/%E3%81%AA%E3%81%9C%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC%E5%81%9C%E9%9B%BB%E8%87%AA%E5%8B%95%E3%83%AC%E3%83%99%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9-market%E3%81%AF2033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AB43%E3%81%AEcagr%E3%81%A7%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E6%B3%A8%E7%9B%AE%E3%81%99%E3%81%B9%E3%81%8D%E4%B8%BB%E8%A6%81%E8%A6%81%E5%9B%A0%E3%81%A8%E3%81%AF-gnrbe",
     "https://jp.linkedin.com/pulse/how-improve-production-planning-scheduling-better-output-amit-mittal-eyopf?tl=ja",
     "https://jp.linkedin.com/pulse/iso-90012026-what-new-revision-really-means-dr-kamran-moosa-jypdf?tl=ja",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7336587669252055040/",
     "https://tw.linkedin.com/pulse/品質工程統計製程管制statistical-process-control-spc的架構與使用-jeff-lee-asq-cqe",
     "https://www.linkedin.com/posts/masayuki-i-b951649a_イシューからはじめよ改訂版知的生産のシンプルな本質-activity-7299229730157838336-7JoG",
-    "https://www.linkedin.com/posts/eiji-press-inc._922発売イシューからはじめよ改訂版-イシューからはじめよ-activity-7237383994277851156-tYdF",
     "https://jp.linkedin.com/in/shoji-nomoto-2624892b6",
     "https://jp.linkedin.com/pulse/how-measure-employee-productivity-step-by-step-guide-leaders-brown-bvr8c?tl=ja"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法",
+   "results": [
+    "https://www.facebook.com/aquaculture.business/photos/%E6%96%B0%E9%AD%9A%E7%97%85%E5%9B%B3%E9%91%91-%E3%83%BC%E3%83%BC%E5%86%85%E5%AE%B9-%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%86%85%E3%81%AE%E9%A4%8A%E6%AE%96%E7%94%9F%E7%94%A3%E7%8F%BE%E5%A0%B4%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E7%B4%B0%E8%8F%8C%E7%97%85%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9%E7%97%85%E5%AF%84%E7%94%9F%E8%99%AB%E7%97%85%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E5%8E%9F%E5%9B%A0%E7%97%87%E7%8A%B6%E5%AF%BE%E7%AD%96%E3%82%92%E9%AE%AE%E6%98%8E%E3%81%AA%E3%82%AB%E3%83%A9%E3%83%BC%E5%86%99%E7%9C%9F%E3%81%A8%E7%B0%A1%E6%BD%94%E3%81%AA%E8%A7%A3%E8%AA%AC%E3%81%A7%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E7%B4%B9%E4%BB%8B/883521741720744/",
+    "https://www.facebook.com/groups/hoctiengnhatthuvi/posts/1647111452924817/",
+    "https://www.facebook.com/taihei.omura/",
+    "https://www.facebook.com/NARO.go.jp/photos/中山間地域の水田転換畑で課題となる排水不良に対応した排水対策技術sop改訂版を公開生産者が設計図を基に自ら排水性を改善できる技術です改訂版では小麦の収量約10向/1764455148301825/",
+    "https://www.facebook.com/satorsgroup/photos/srsホールディングス株式会社は情報処理の促進に関する法律に基づいた改訂版デジタルガバナンスコード30の基本的事項に対応する企業として経済産業省が定めるdx認定/1277348357759967/",
+    "https://www.facebook.com/maffjapan/posts/統計情報令和７年の漁業養殖業生産統計を公表しましたので概要を紹介します-令和７年の漁業養殖業の生産量は357万7400ｔで前年に比べて５万8800ｔ16減少しま/1468530048646536/",
+    "https://www.facebook.com/maffjapan/posts/統計情報令和7年産水陸稲の収穫量を公表しましたので概要を紹介します1-令和７年産の水稲の生産者が使用しているふるい目幅180mm190mmベースの収穫量主食用は/1303812571784952/",
+    "https://www.facebook.com/YamaguchiUniversityOfficial/photos/山口大学大学院医学系研究科医学専攻-医学系研究科医学部附属病院aiシステム医学医療研究教育センターの安部武志助教大学院医学系研究科医学専攻システムバイオインフォ/1164532201410623/",
+    "https://www.facebook.com/maffjapan/posts/統計情報令和6年農業産出額等を公表しましたので概要を紹介します1農業総産出額及び生産農業所得全国令和6年の農業総産出額は米や野菜の価格が上昇したこと等から前年に/1325893002910242/",
+    "https://www.facebook.com/bijicari/videos/0428_２級生産管理専門知識発刊/1286284988907494/"
    ],
    "engines": [
     "ddgs:google",
@@ -2476,34 +3891,36 @@
    "n_hits": 10
   },
   {
-   "query": "site:facebook.com 統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法",
-   "results": [
-    "https://www.facebook.com/NARO.go.jp/photos/中山間地域の水田転換畑で課題となる排水不良に対応した排水対策技術sop改訂版を公開生産者が設計図を基に自ら排水性を改善できる技術です改訂版では小麦の収量約10向/1764455148301825/",
-    "https://www.facebook.com/maffjapan/posts/統計情報令和７年の漁業養殖業生産統計を公表しましたので概要を紹介します-令和７年の漁業養殖業の生産量は357万7400ｔで前年に比べて５万8800ｔ16減少しま/1468530048646536/",
-    "https://www.facebook.com/alicjapan/photos/野菜ブック改訂版オンデマンド販売開始しました-野菜ブックはわが国の野菜生産の現状や特性などについて理解を深め健全な食生活を実践いただくための参考書として平成１６/702328712075502/",
-    "https://www.facebook.com/maffjapan/posts/統計情報令和6年農業産出額等を公表しましたので概要を紹介します1農業総産出額及び生産農業所得全国令和6年の農業総産出額は米や野菜の価格が上昇したこと等から前年に/1325893002910242/",
-    "https://www.facebook.com/maffjapan/posts/統計情報令和6年産の大豆の生産費を公表しましたので概要を紹介します1-個別経営体世帯で事業を行っている経営体令和6年産大豆の10a当たり資本利子地代全額算入生産/1230185112481032/",
-    "https://www.facebook.com/maffjapan/posts/農林水産統計調査専門調査員の令和7年度募集が始まります農林水産省では専門調査員の募集を令和7年1月から順次開始します専門調査員とは1農畜産物のコストなど経営に関/1022030153296530/",
-    "https://www.facebook.com/mextjapan/posts/学習指導要領の改訂に関する議論学校では学習指導要領をもとに学習の目標や内容を定めています現在約10年に一度行われる学習指導要領の改訂に向けた審議が進んでいますこ/1279969417499536/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
    "query": "統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法 note 社長",
    "results": [
     "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html",
-    "https://www.bloomberg.co.jp/news/articles/2010-07-14/L5JCD50D9L3501",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
     "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
     "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.rieti.go.jp/jp/papers/contribution/yasashii22/06.html",
     "https://note.com/todobuono/n/nd3a52dd79974",
-    "https://www.meti.go.jp/statistics/toppage/report/minikaisetsu/hitokoto_kako/20211126hitokoto.html",
-    "https://www.soumu.go.jp/main_content/001016728.pdf"
+    "https://www.rieti.go.jp/jp/papers/contribution/yasashii22/06.html",
+    "https://www.ism.ac.jp/ism_info_j/labo/column/116.html",
+    "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
+    "https://www.nikkei.com/article/DGXZZO76056900T20C14A8000058/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法 X 投稿",
+   "results": [
+    "https://www.nagasaki-np.co.jp/kijis/?kijiid=e792e31f156a43b9a9cee58a9b6320a6",
+    "https://www.mext.go.jp/content/20260831-mxt_kyoiku01-000051893-4.pdf",
+    "https://www.mlit.go.jp/kankocho/content/001889407.pdf",
+    "https://www.nihon-u.ac.jp/assets/20220328_fd09.pdf",
+    "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/260629/260629general_ref06_02.pdf",
+    "https://www.mizuhobank.co.jp/corporate/industry/sangyou/pdf/1079.pdf",
+    "https://www.ipa.go.jp/archive/publish/qv6pgp0000000zlp-att/000005144.pdf",
+    "https://statedu.jp/SESJSS/PDF/JCOTS26.pdf",
+    "https://www.cfs.chiba-u.ac.jp/koudai-renkei/news/past/2017/files/guidebook3_2.pdf",
+    "https://www.soumu.go.jp/main_content/000900563.pdf"
    ],
    "engines": [
     "ddgs:bing",
@@ -2512,48 +3929,1431 @@
    "n_hits": 16
   },
   {
-   "query": "統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法 X 投稿",
-   "results": [
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html",
-    "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.youtube.com/watch?v=Yz1BNGgPTzY",
-    "https://stat-expert.ism.ac.jp/wp/wp-content/uploads/2026/04/SSE-DP-2026-4.pdf",
-    "https://www.soumu.go.jp/main_content/001016728.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "national statistics revisions analysis vintages methodological change period uncertainty site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/real-time-ai-gdp-modeling-transforming-economic-age-andre-rvcue",
-    "https://www.linkedin.com/posts/review-of-finance_reviewoffinance-finance-activity-7510594196383182849-7OCu",
+    "https://za.linkedin.com/in/daan-steenkamp-48a42520",
     "https://www.linkedin.com/in/jinfei-sheng-99954294",
+    "https://www.linkedin.com/in/fernando-colunga-aa87402b",
+    "https://www.linkedin.com/in/arlenecotie",
+    "https://www.linkedin.com/in/jacksonpaul",
+    "https://ch.linkedin.com/in/daniel-hopp-94683369",
     "https://www.linkedin.com/in/rui-costa-2b286742",
-    "https://www.linkedin.com/in/cristianhomescu",
+    "https://www.linkedin.com/in/nik-shakeri-305268244",
     "https://www.linkedin.com/in/dpettenuzzo",
-    "https://www.linkedin.com/in/samuele-centorrino/fr",
-    "https://www.linkedin.com/in/robert-tetlow-63690616",
-    "https://www.linkedin.com/in/lisalines",
-    "https://ch.linkedin.com/in/daniel-hopp-94683369"
+    "https://lv.linkedin.com/in/dace-kalsone-77584ba"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 11,
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "遠方で発生したうねりが到達する海域もあるので、波向の季節変化に注意する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設置と運用の面では、海底面の平坦性（岩礁を避ける）、砂地盤の洗掘・埋没や軟弱地盤への沈下、記録容量と回収頻度、航路・漁場との調整、観測期間中の構造物建設による反射波の影響などにも注意します",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "南海トラフでは、震源域の一部で大きな地震が起きた後に残りの領域でも起きる可能性があるとして、「南海トラフ地震臨時情報（巨大地震警戒・巨大地震注意）」の運用が令和元年から始まり、令和6年8月に初めて巨大地震注意が出されました",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "もっとも多い誤りは、\\(P(B \\mid A)\\)と\\(P(A \\mid B)\\)を同じものとして扱ってしまうことです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りが独立に起きると仮定すれば、2回連続で陽性だった場合の確率はおよそ90.8%になります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注意したいのは、尤度は\\(\\theta\\)についての確率ではないという点です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この数値をモデルの失敗と読むかどうかは、目的によります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方で、注意すべき点もあります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成功か失敗かの2値",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "直感的には、\\( a \\) が成功の回数、\\( b \\) が失敗の回数に対応し、\\( a+b \\) が「事前にどれくらいの観測を経験したことにするか」を表す量になります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成功した数を \\( a \\) に足し、失敗した数を \\( b \\) に足す",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "無情報という言葉を「中立で安全」と読むと、判断を誤ります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "頻度論の枠組みでは、有意差が出るまで毎日結果を覗いて、出た時点で打ち切る運用は誤りを増やします",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "棄却を「失敗だから記録しない」と扱うと、密度の高い場所に長く留まるという性質が失われ、分布の形が歪みます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで注意すべきなのは、事前分布の広さが変数の単位に依存する点です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Stanは変数の型と制約を明示的に宣言させ、コンパイル時に多くの誤りを弾きます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PyMCは宣言を省ける代わりに、誤りが実行時まで表面化しないことがあります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "発散遷移は正確性の警告、木深度は効率の警告、と覚えておくと判断を誤りません",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注意したいのは、予測を「当てるゲーム」にしないことです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "頻度を上げれば必ず良くなるわけではなく、実績が十分にたまってから学習させないと、少ないサンプルに引っ張られて不安定になる点にも注意します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成長率の基本式、計算例、前年比やCAGRとの違い、実務での活用方法、判断時の注意点を順に整理します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算後は、差額が実際に12万円であること、基準値が80万円であることも併せて確認すると、桁や参照先の誤りに気づきやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数値を口頭で共有するときも、パーセントとパーセントポイントの違いに注意します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "年数は年度の数ではなく、始点から終点までに経過した年数を使う点に注意してください",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "初年度と最終年度の差が4年なのに、データ行が5行あることから年数を5と入力する、といった誤りは起こりやすいため、年度の数え方を確認します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "よくある誤りは、「前年比120％」を「120％増」と読み替えることです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "集計対象の変更を無視するのも避けたい誤りです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上の伸びが大きくても利益や資金が伴わない場合は注意が必要ですし、成長率が低くても利益の安定や顧客満足の向上が進んでいることもあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算例を通じて数値の読み方を確認し、導入時に起こりやすい誤解や注意点も取り上げます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "算定結果が現場の感覚と大きく異なる場合は、計算式の誤りだけでなく、資本の把握漏れや利益の調整、事業リスクの評価方法を見直します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一つ目の注意点は、EVAが計算前提に左右されることです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "税引前利益から計算する方法では、営業外損益や特別損益がEBITに残る点にも注意します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EBITを部門評価や報酬設計に結び付ける場合は、管理対象者がコントロールできない項目の扱いに注意が必要です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第一の注意点は、EBITを実際の現金収入と同じものだと考えないことです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EBITと営業利益の差を項目ごとに読み解けば、表面的な利益額だけでは分からない収益構造や比較上の注意点も把握できます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "観測結果は波浪変形計算で対象地点の波に変換する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：健全度の将来の推移を予測する（マニュアルの劣化曲線、過去の点検結果の比較）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検結果を反映し、PDCAサイクルで計画を更新する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検結果には、点検者による判断のばらつきや誤認の可能性がある",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経路は対象地点ごとに複数設定し、最悪となる経路を通る条件の結果から区域図を作ります",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：海岸堤防・水門・河川堤防の決壊条件は浸水結果を大きく左右するため適切に設定する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "気象庁の津波予報は、事前に計算しておいた多数の結果から地震の規模と位置に合うものを選ぶ方式が基本で、さらに沖合の観測網のデータで精度を上げる技術が進んでいる",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "階層ベイズ、対戦データからの強さ推定、感染症モデル、状態空間モデル、ベイズ深層学習という実例を通し、最後に「いつベイズを使い、いつ使わないか」という実務判断で締めます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実例の章では、実際に動かしたコードと結果をそのまま載せています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第8章 実例で学ぶ、対戦データから強さを推定する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第9章 実例で学ぶ、感染症の収束をSIRモデルとベイズで予測する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測や推定の結果を意思決定に直結させる場面が増えるほど、「どのくらい確からしいのか」という情報の価値が上がります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "部分プーリング、縮約、地域別リスク推定の実例",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実例で学ぶ、対戦データから強さを推定する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実例で学ぶ、感染症の収束をSIRモデルとベイズで予測する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ計算を陰性側でも行うと、対照的な結果になります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ「陽性」という結果が、どんな集団に対して行われたかによって、意味がまるで変わるということです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "陽性という結果の尤度比は、感度99%を誤陽性率1%で割って99倍です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "lr_positive = sensitivity / (1 - specificity) # 陽性という結果の尤度比",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検査員はアラートを受け取った時点で19.3%の見立てを持ち、対象を目視した結果という新しい証拠でその見立てを更新しています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そして、その二つを組み合わせた結果として得られる事後分布です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "分析の結果が期待と違ったとき、どこを疑えばよいかを切り分けるためにも、この三分割は覚えておく価値があります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "外れ値は結果が出てから気づくのでは遅く、傾向から外れる兆候を早い段階で掴めるほど、予測を軌道修正できます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えばMazrica SalesのようなSFA/CRMでは、蓄積した営業情報やデータからAIが次のアクションを示唆したり、標準レポート（売上予測・売上推移・ファネル分析など）で予実の乖離を可視化したりできます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算そのものに加えて、結果をどう説明し、次の判断につなげるかまで理解しておくと、資料の読み違いや目標設定のずれを防ぎやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、成長率は過去の変化を表す指標であり、将来の結果を保証するものではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果は20％となり、前年度を基準に売上高が2割増えたと読み取れます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "現在の値を分母にしてしまうと、変化の割合を別の基準で表すことになり、一般的な成長率とは異なる結果になります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果は％で表すのが一般的ですが、割合と倍率を混同しないようにします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算結果は、対象の単位と一緒に説明すると伝わりやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「今月の問い合わせ件数は前月比15％増」のように、指標、比較期間、結果の三つを一文に含めます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算結果のセルをパーセント表示に設定すると、0.2が20％と表示されます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ゼロから売上が発生したケースを「成長率100％」などとするのは適切ではなく、「新規に売上が発生」「前期実績なし」と記載し、金額や件数の変化で説明します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どちらも計算式そのものは成長率の式と同じですが、比較相手となる期間が違うため、季節性のある事業では結果の意味が変わります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算結果をどう読み、成長の実態を判断するか",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "反対に、売上高が横ばいでも、採算の低い取引を見直した結果、利益が改善していることもあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予算や目標の管理では、成長率を単なる結果の報告で終わらせず、目標との差と理由を確かめます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果を百分率にするには100を掛けます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "目的に応じて複数の期間を計算し、結果の違いを説明します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "統計的にはおおむね有義波高の1.6〜2.0倍）、1/10最大波高 $H_{1/10}$（上位1/10の平均、有義波高の約1.27倍）、平均波高（有義波高の約0.63倍）です",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "開発は進んでいるが適用例が少なく、公共工事で積極的に採用する仕組みが必要",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：①点検・維持管理の観点（水中・沖合の施設は目視できず、変状を遠隔で把握する技術の精度と操作性が不十分）、②施工の観点（水中の無人化施工の適用例が少なく、採用を促す仕組みがない）、③基盤の観点（災害時に通信が途絶え、遠隔化が機能しない）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の考え方と使い方、MCMCから階層ベイズまで ｜ コラム ｜ Anagraft合同会社",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本コラムは、ベイズ統計を仕事で使えるようになるための入門記事としてまとめました",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計は、名前を聞く機会のわりに、実務の道具として使っている企業がまだ少ない分野だと感じています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数式が難しそうに見えること、MCMCという計算の仕組みがブラックボックスに感じられること、そして「普通の統計や機械学習と何が違うのか」が一言で伝わりにくいことです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の本質は、答えを1つの数字ではなく分布で持つことにあります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、ベイズ統計はデータが少ない場面に強い、という実務上の大きな利点があります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計や機械学習の基礎は知っているが、ベイズは避けてきた方",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Stat APIによる政府統計データの取得",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の歴史は古く、その中核であるベイズの定理は18世紀に生まれています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計は長らく「理屈は美しいが計算できない」統計学でした",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "深層学習を含む多くの機械学習手法は大量のデータを前提としますが、ベイズ統計は少ないデータと事前知識を組み合わせて、その時点で言える最善の推定を出す枠組みです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本コラムを通じて一貫して伝えたいのは、ベイズ統計が「難解な流派」ではなく「不確実性と付き合うための実用的な道具」だということです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計を学ぶときに最初につまずきやすいのは、数式そのものではありません",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "にもかかわらず、この式が統計学の大きな流れを作ってきたのは、式の解釈のしかたに幅があるからです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計的検定や信頼区間は、この立場のうえに組み立てられています",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業の現場では、予測誤差の指標を難しい統計用語で語る必要はありません",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "需要予測は市場全体の需要量を統計的に見積もるのに対し、この記事で扱う売上予測（フォーキャスト）は、個別の案件や確度の積み上げから自社の着地を見込むものです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特にWACCは、株主資本コストや負債コスト、資本構成の見積もりを含み、決算書にそのまま記載されている値ではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "資料の作成者がどの方法を採用したかによって、同じ会社でもEBITの金額が違う可能性があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "利息以外の営業外損益や特別損益を含めるかどうかは、採用するEBITの定義によって異なります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "片方は営業利益をそのまま採用し、もう片方は税引前利益に支払利息を加えていると、数値の範囲が異なり比較の意味が薄れます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "まず有価証券報告書や決算資料から出発点となる利益を確認し、利息や営業外損益などの調整項目を一覧化すると、比較の前提が明確になります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "評価に採用する指標は、利益の範囲、調整の手続き、例外項目の承認者を明確にします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算資料や分析レポートにEBITが載っていたら、まず算出式や注記を探し、営業利益と同じ範囲の数値かを確認してください",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、決算日直前に受注したものの、商品をまだ出荷していない取引を考えてみましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日をまたいで入金された売上は、納品した期ではなく入金した期に記録されることになり、各期の販売実績が正確に表れにくくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの時点を採用するかは、名称だけで決めず、契約上の条件や取引の実態を調べます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "配送中に商品を失うリスクをどちらが負担するのか、顧客が受け取る前に売り手の履行が完了しているのかなど、契約条件や引き渡しの実態を確かめずに採用することはできません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上の計上時期を誤りやすいのが、決算日をまたぐ取引です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日前に受注したという理由だけで売上を計上したり、決算日前に出荷したという理由だけで提供完了と判断したりすると、契約条件や取引実態と合わないことがあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算日をまたぐ取引は、受注日、出荷日、納品日、検収日、請求日、入金日を並べて確認し、採用している収益認識基準に照らして処理します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業部門は出荷日を売上日と捉え、経理部門は検収日を基準にするなど、社内で認識に食い違いがあると、決算時に修正が必要になったり、計上漏れが起きたりします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：砕波帯の内側では波高が砕波で減衰し、沖波の推定に使いにくい",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：①既往台風の記録（中心気圧・経路）と潮位・波浪の観測記録（想定台風の設定と計算の検証）、②陸域・海域の地形と建物のデータ（計算モデルの作成）、③海岸堤防・水門・河川堤防の諸元と構造（決壊条件の設定）、④河川の流量と異常潮位の記録（外力の重なりの評価）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：想定台風と経路の設定 → 地形・施設モデルの作成 → 再現計算による検証 → 複数経路での計算と最大包絡 → 浸水区域・浸水深・浸水継続時間の図化 → 公表と周知",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Ⅲ-2 巨大地震時の被災状況把握（事前想定・即時推定・センシング）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地震発生 → 津波の発生予測 → 事前想定と即時推定で被災を想定 → 施設のリアルタイム監視（カメラ・センサー）とSNSの情報で状況を把握 → 重点地域にTEC-FORCEを派遣 → 昼間・天候を見て航空機・UAVで上空から把握 → 人工衛星の精度の高い情報で広い範囲を把握",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "プレート境界の震源域直上の観測波形から、地震の震源過程や波源を推定せずに、直接津波の数値計算を行う手法が開発されています",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：揺れの分布を即時に把握（推計震度分布）／被害そのものは分からない",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：観測波形から数分で浸水範囲を推定／計算の不確実性の扱い",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：①事前想定の観点（施設の地震被災を組み込んだ最悪想定が不十分）、②即時推定の観点（沖合の観測網と即時予測の活用手法が発展途上）、③情報統合の観点（衛星・航空・CCTV・SNSの情報が別々に扱われ、組み合わせて判断する仕組みが不十分）",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データが数件しかない対象でも、事前知識や似た対象の情報を数理的に取り込んで、根拠のある推定を出せます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A/Bテストや効果検証で「有意差なし」の報告に物足りなさを感じている方",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データが少ない対象の推定・予測に困っているデータ分析担当の方",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズの定理、事前分布と事後分布、点推定と信用区間、MCMCの仕組み、StanとPyMCの使い方、検定のベイズ的な代替までを順に積み上げます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "階層ベイズ、対戦データからの強さ推定、感染症モデル、状態空間モデル、ベイズ深層学習という実例を通し、最後に「いつベイズを使い、いつ使わないか」という実務判断で締めます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズの定理を、推定の言葉で書き直す",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "オッズで見ると、更新は掛け算になる",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事後分布は事前分布と尤度の掛け算でできている",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第3章 ベイズ推定の実際、点推定と信用区間",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "点推定、分布を一点に押しつぶす",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの点推定を選ぶかは、外したときの損の形で決まる",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第8章 実例で学ぶ、対戦データから強さを推定する",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "いまではノートPCとオープンソースのツールで、20年前なら論文になったようなモデルが数分で推定できます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測や推定の結果を意思決定に直結させる場面が増えるほど、「どのくらい確からしいのか」という情報の価値が上がります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "深層学習を含む多くの機械学習手法は大量のデータを前提としますが、ベイズ統計は少ないデータと事前知識を組み合わせて、その時点で言える最善の推定を出す枠組みです",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "AI開発/業務システム開発/システム連携/検証・試作/品質・リリース",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかも、なぜずれたのかを検証できないまま、気づけば次の四半期の予測を作っている",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測は一度作れば当たるようになるものではなく、実績と突き合わせて原因を切り分け、直し続けて初めて精度が上がっていきます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "改善アクションは、後述する確度と実績受注率の突き合わせによる補正です",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、AIによる予測やスコアリングは、あくまでAIがデータから生成・推定する見立てであり、精度が100%になることはありません",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "継続改善では、実績と照らして「確度○%と付けた案件が実際にどれだけ受注したか」を検証し、定義を実態に合わせて更新します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "確度定義を検証する最も直接的な方法が、付与した確度と実際の受注率の突き合わせです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この突き合わせを確度の階層ごと（20%・40%・60%・80%など）に行うと、どの確度帯が実態からずれているかが見えます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "突き合わせでずれが見つかったら、確度基準そのものを更新します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "基準は一度決めて終わりではなく、実績との突き合わせを毎期繰り返して更新し続けます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定義を統一しても、その定義に沿って入力された情報が一つに集まっていなければ検証できませんし、逆に情報を集めても定義がばらばらなら足し合わせられません",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ツールで営業情報やデータが一元化されていると、この検証と見直しの負荷が下がります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これらのサイクルを回す前提として、営業情報やデータが一つの場所に集まり、予測と実績を突き合わせられる状態が必要です",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "予測と実績を突き合わせる作業を人手で毎期組み立てるより、こうしたツールで一元化されたデータから可視化できると、検証の負荷が下がります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "確度がチームや担当者でばらつくなら、確度定義を実績と突き合わせて更新することから始めます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "初期値がゼロなら割り算ができず、初期値がマイナスの場合も通常の成長率として解釈しにくくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "WACCを求めるには、負債コストと株主資本コストを推計します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "推計方法を変えればEVAも変わるため、算定した数字を精密な事実として扱うのは適切ではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EVAはデューデリジェンスや事業計画の検証を置き換えるものではなく、分析を補完する指標です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、株主資本コストを推計するための市場情報が限られるため、上場企業と同じ方法でWACCを定めにくい場合があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調整後EBITを使う場合は、何を加算・減算したのか、同様の費用が今後も発生しないと判断できるのかを検証します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "項目の性質、発生頻度、事業との関係を確認し、調整前と調整後の両方を示すと、数字の見え方を検証しやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業部門は出荷日を売上日と捉え、経理部門は検収日を基準にするなど、社内で認識に食い違いがあると、決算時に修正が必要になったり、計上漏れが起きたりします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "契約書や販売条件を確認し、実績と見積もりを定期的に照合しましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "防止策として、期末には売上の根拠資料と帳簿を突き合わせることが有効です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実務では、契約書、注文書、納品書、検収記録、請求書、入金記録を照合し、売上の根拠と計上時期を説明できる状態にしておきましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "対応後も、費用と成果を定期的に追跡し、想定した改善が実現したかを検証します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "減資の登記日だけで判断せず、前事業年度の課税状況と当年度末の貸借対照表を併せて照合しましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "派遣契約や企業年金の掛金など、通常の給与仕訳だけでは判別しにくい項目もあるため、人事・給与資料と契約書を照合して集計します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会計上の資本金だけから税額を推定することはできません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "後半はゼロアップクロス法の定義と、有義波の求め方の手順です",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "プロジェクトの最初に必ず行う自然条件調査（波浪、気象、潮位、流況、漂砂、深浅測量、地盤調査、水理模型実験）について、次の4点を項目ごとに整理しておくと、技術者として長く役立ちます",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：たとえば波浪観測は、港湾計画（港内静穏度の評価）、構造物の設計（波力の評価）、施工計画（施工方法と稼働率の算定）、供用時の管理（船舶の安全）に使う",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "港湾部門でも令和2年度に「波浪の観測機器2種類の概要と、データの利活用方法」が出題されています",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（2）業務を進める手順について述べよ",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "手順は箇条書きで明確に示すと伝わりやすくなります",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「海岸管理者は、その管理する海岸保全施設を良好な状態に保つように維持し、修繕し、もって海岸の防護に支障を及ぼさないように努めなければならない」と規定され、技術上の基準の省令で点検の方法・頻度が定められた",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "長寿命化計画（個別施設計画）の策定手順を提示",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. 予防保全型の維持管理",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "従来の「事後保全型」は、壊れてから修繕・更新するため、ライフサイクルで見ると費用が大きくなります",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「予防保全型」は、健全度が大きく下がる前に小規模な補修を重ねて施設を長く使い、安全・安心の水準を下げずにライフサイクルコスト（LCC）を縮減する考え方です",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（図：予防保全型維持管理のイメージと累積費用の比較〔",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：修繕・更新の方法の案ごとに、50年程度の期間のライフサイクルコストを算定して比べる",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む",
+    "url": "https://note.com/quirky_slug9760/n/n4b239b1c3ca4",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズ統計の考え方と使い方、MCMCから階層ベイズまで ｜ コラム ｜ Anagraft合同会社",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "条件付き確率とベイズの定理から始めて、事前分布と事後分布の考え方、MCMCによる計算、StanやPyMCといった道具の使い方、階層ベイズモデル、そしてベイズ深層学習まで、考え方と使い方を一貫した流れで説明します",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベイズの定理、事前分布と事後分布、点推定と信用区間、MCMCの仕組み、StanとPyMCの使い方、検定のベイズ的な代替までを順に積み上げます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "導入の進め方、併走から始める",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採否の判断基準、導入の進め方、運用と報告様式",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サイコロの1が出る確率が\\(1/6\\)である、というときの使い方です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第4章で扱うMCMCは、この壁を計算の工夫で迂回する方法です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この積分を避けて事後分布を扱う方法として編み出されたのがマルコフ連鎖モンテカルロ法であり、その仕組みは第4章で扱います",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "選び方の目安として、事前予測チェックという方法があります",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事前分布からパラメータの値をランダムに取り出し、それを使って架空のデータを生成してみる、という手順です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここまでの内容を、実際の分析手順としてまとめます",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "共役なら足し算で済み、そうでなければ第4章以降の方法を使う",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "手順6と7を省略しないことが要点です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "『ベイズ推論による機械学習入門』（須山敦志、講談社）：共役事前分布を軸に、指数型分布族の各組み合わせで事後分布がどう導かれるかを体系的に示した一冊です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1つは等裾区間で、両側の裾を2.5%ずつ切り落として残りを取る方法です",
+    "url": "https://anagraft.com/column/articleID=964/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成果に近づける\"営業の型\"を組織に実装します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、予測を一度きりで終わらせず「上げ続ける」ための運用の型を、営業実務の視点で解説します",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "案件単位まで下ろすと、特定の大型案件が全体を引っ張っていたことがわかる場合もあり、これは外れ値の問題につながります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特大の大型案件、想定外の失注、期末の駆け込み受注などが混ざると、平均的な傾向から作る予測がそれらに引っ張られます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業予測で扱う外れ値には、いくつかの典型があります",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1件で桁が違う大型案件を通常案件と同じ計算に入れると、平均が引っ張られて全体の見立てが歪みます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大型案件は、平均に混ぜず個別に管理し、確度も個別に精査するのが実務的です",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大型案件の確度が急に変動した、あるチームの失注が普段より増えている、といった通常と違う動きを早く捉える発想が、継続改善では効いてきます",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "確度定義を検証する最も直接的な方法が、付与した確度と実際の受注率の突き合わせです",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "SFAを入れたのに、なぜ営業は変わらないのか？データを「報告用」から「意思決定用」に変える方法",
+    "url": "https://mazrica.com/product/businesslab/dx/forecast-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【基本から実務まで】成長率の計算方法と正しい見方をわかりやすく解説｜グロービス経営大学院 ナノ単科",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【基本から実務まで】成長率の計算方法と正しい見方をわかりやすく解説",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成長率の基本式、計算例、前年比やCAGRとの違い、実務での活用方法、判断時の注意点を順に整理します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特定の基準値を固定したい場合は絶対参照を使う方法もありますが、毎月の前月比を求める場合は、比較対象に合わせて参照先が変わる設計にします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "前年比は、ある期間の数値を前年の同じ期間と比べる方法です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "対象となる店舗やサービスの範囲、会計期間、集計方法、データの確定状況が前後で異なると、成長率の差に事業の変化以外の要因が入り込みます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【EVAと企業価値】経済的付加価値の計算方法から経営での活用まで解説",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここでは、EVAの基本的な考え方と計算式を整理したうえで、企業価値とのつながり、ROICなどの指標との違い、実務での活用方法を順に解説します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "投下資本は、事業を営むために使われている資本を指し、算定方法には有利子負債と株主資本を基礎にする方法などがあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "市場で観察できる金利や株価情報を参考にする方法がありますが、企業のリスク評価や資本構成の前提が結果を左右します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経営側が自ら改善できる利益率や資本の使い方と、外部環境による変化を分けて考えることが、EVAを企業価値の議論に使う際の基本です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "逆に、売上が横ばいでも、運転資本の見直しや採算改善によって資本の使い方がよくなれば、EVAが向上することがあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "過年度の数値にさかのぼって算定ルールを適用し、計算方法の変更による差と事業実績の変化を切り分けられるようにすることも重要です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "算定結果が現場の感覚と大きく異なる場合は、計算式の誤りだけでなく、資本の把握漏れや利益の調整、事業リスクの評価方法を見直します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数値目標の達成方法まで確認し、望ましい行動と避けるべき行動を明らかにしましょう",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1078",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 12,
  "first_researched_at": "2026-11-06T20:45:08.333390+00:00"
 }

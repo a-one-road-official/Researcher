@@ -1,0 +1,427 @@
+{
+ "name": "株式会社移動ロボット研究所 本店",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:24:32.104692+00:00",
+ "official_url": "http://www.irobo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "東北大学、筑波大学、茨城大学、信州大学、千葉工業大学、 工学院大学、東洋大学、大阪大学、九州大学、京都大学、 日本大学、公立はこだて未来大学、 日立中央研究所、豊田中央研究所、 自動車研究所、茨城県工業試験場、 日立アドバンストデジタル、日立パワーソリューションズ、 大学および研究機関等",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社移動ロボット研究所 | 株式会社移動ロボット研究所は、ロボットシステムの提案と開発を通じて、安全で豊かな社会の実現を目標にしています",
+    "url": "https://www.irobo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所の企業基本情報、グループ会社、交通アクセス・マップなどのご案内は、こちらから",
+    "url": "https://www.irobo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所は、幅広い分野でロボットの開発を展開しております",
+    "url": "https://www.irobo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットの開発から運用コンサルタントまで、ロボットに関する事はお任せください",
+    "url": "https://www.irobo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所は、ロボット開発を通じて、豊かな地域社会を実現するために、常に先進的で信頼性の高い商品をご提供してまいります",
+    "url": "https://www.irobo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アニメや映画の中で活躍するロボットもいます．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や電気製品の組立，部品や製品を搬送するロボットもいます．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "これらのロボットは“産業用ロボット”と呼ばれ，工場内などの限られた範囲で活動しています．日本は，世界中に優れた産業用ロボットを供給し，厳しい労働条件から人を解放し安全で健康的な労働環境を創設しています．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所は“サービスロボット”と呼ばれる分野のロボットを開発し販売するメーカーです．サービスロボットには，車いすロボット，リハビリ支援ロボットなど“医療・介護・生活支援に関するロボット”やレスキューロボット，災害時の情報収集ロボットなどで活躍する“災害対応ロボット”があります．サービスロボットは，人にサービスを施すことを目的に作られるため，ロボットとしての基本的な性能とともに，本質的な安全設計が求められます．また，産業用ロボットとは異なり､人と同じ空間を共有するため，人との親和性も重要な要素となります．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "移動ロボット研究所には，「技術をもって社会に貢献する」という社訓があります．人が生きていく中で最も大切にしなければならないのが､人としての尊厳と命です．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "弊社のロボットは，通常のシステムでは走行することのできない過酷な災害現場で「移動」可能なシステムを構築し，市民生活の安全と安心を支援するロボットの開発と運用を提供するメーカーです．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "サービスロボットを開発するには，人の優しさ，愛おしさがキーとなります．産業用ロボットは性能で世界一を築きました．サービスロボットの分野で，日本人のもつ優しさと真心を世界に届けること．株式会社移動ロボット研究所の願いです．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "自動車研究所、茨城県工業試験場、",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介・実績紹介 | 株式会社移動ロボット研究所",
+    "url": "https://www.irobo.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%BB%E5%AE%9F%E7%B8%BE%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "災害対応ロボット：Response Robots",
+    "url": "https://www.irobo.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%BB%E5%AE%9F%E7%B8%BE%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "点検ロボット：Inspection Robots",
+    "url": "https://www.irobo.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%BB%E5%AE%9F%E7%B8%BE%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "研究用ロボット：Research Robots",
+    "url": "https://www.irobo.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%BB%E5%AE%9F%E7%B8%BE%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシステムの試作開発では、",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所は、取得した個人情報を以下の目的で利用いたします",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所は、ロボットシステムの提案と開発を通じて、安全で豊かな社会の実現を目標にしています",
+    "url": "https://www.irobo.co.jp/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は，走行環境や路面の状況に応じて，車輪型，クローラ型，脚移動型のロボットを開発します",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットには，使用目的に応じた各種のセンサやマニピュレータを搭載し、お客様のご希望に適合した仕様で開発します",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "1台からお客様の仕様に適合したロボットシステム，センサシステム，マニピュレータを設計、試作、販売します",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットは機構部品，電気・電子部品，情報技術が融合したシステムであり，多くのトラブルはその境界領域で発生します．部品の寿命、破損､ソフトウェアのミスマッチなど思わぬトラブルも発生します",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシステムに必要な適切な保守点検，コントローラやソフトウェアのバージョンアップなど新たな改良も承ります",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で開発したロボットシステムを用いたインフラ点検業務を代行し､必要とされる情報を収集するとともに､有益で管理しやすいデータベースを構築し，ワンストップの運用サービスを提供します",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "お客様独自のオリジナルロボットの企画・開発からシステムの運用に至るまで，きめ細かなサービスを提供します",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所は、ロボットシステムの提案と開発を通じて、安全で豊かな社会の実現を目標にしています",
+    "url": "https://www.irobo.co.jp/archives/220",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社移動ロボット研究所は、ロボットシステムの提案と開発を通じて、安全で豊かな社会の実現を目標にしています",
+    "url": "https://www.irobo.co.jp/%E5%8B%95%E7%94%BB",
+    "pass": 1
+   },
+   {
+    "quote": "測域センサ揺動装置：Gim30° ㈱移動ロボット研究所",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/Gim30.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "測域センサ揺動装置：Gim30°を移動ロボット:",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/Gim30.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自律移動ロボット「山彦」の走行制御系と軌跡指示方式",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/B5_A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "走行制御系のソフトウエアは、筑波大学知能ロボット研究室が開発したものを",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/B5_A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "で公開されており、筑波大学知能ロボット研究室の web サイトから 入手する",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/B5_A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・その他移動ロボットのための要素技術開発と応用",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/B5_A.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "自動車や電気製品の組立，部品や製品を搬送するロボットもいます．",
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介・実績紹介 | 株式会社移動ロボット研究所",
+    "url": "https://www.irobo.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%BB%E5%AE%9F%E7%B8%BE%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "メカ、エレキ、ソフトウェアのそれぞれが共により良い製品の完成というゴールに向かって作業します",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ロボットシステムの試作開発では、",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "1台からお客様の仕様に適合したロボットシステム，センサシステム，マニピュレータを設計、試作、販売します",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "以下メールフォームからのお問い合わせも受け付けます",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォームより取得した個人情報の利用目的は、以下の通りです",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "・当社へお問い合わせ時のお問い合わせ内容確認およびお問い合わせへの回答を行うため",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、法令で定める場合を除き個人を特定できる情報（氏名、住所、電話番号、メールアドレス等）を取得目的の範囲を超えて当該個人の同意なしに第三者への提供や委託はいたしません",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "当社が保有している個人情報についてご本人よりの開示、訂正、削除等につきましては、下記の個人情報お問い合わせ窓口までご連絡ください",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "個人情報の管理に関するお問い合わせや、開示、訂正または削除等の依頼は下記までご連絡ください",
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせが多い移動体のベース車両やセンサシステムもご用意しています",
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "e-mail：kurotaki@irobo.co.jp",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/Gim30.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "TEL:06-6333-8619 E-mail:kawata@hokuyo-aut.co.jp 担当:川田",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/Gim30.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "e-mail:kurotaki@irobo.co.jp",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/B5_A.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "・自己位置推定と環境地図の同時実行（SLAM）",
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/B5_A.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.irobo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%BB%E5%AE%9F%E7%B8%BE%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E4%BC%81%E6%A5%AD%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E6%A5%AD%E5%8B%99%E6%A1%88%E5%86%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%BB%E5%AE%9F%E7%B8%BE%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/archives/220",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irobo.co.jp/%E5%8B%95%E7%94%BB",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/Gim30.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.irobo.co.jp/wp-content/uploads/2014/05/B5_A.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.irobo.co.jp/wp-content/themes/sta_robot/images/service_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.irobo.co.jp/wp-content/themes/sta_robot/images/service_3.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "移動ロボット研究所 本店 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "移動ロボット研究所 本店 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "移動ロボット研究所 本店 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 移動ロボット研究所 本店",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 移動ロボット研究所 本店",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 移動ロボット研究所 本店",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 移動ロボット研究所 本店",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "移動ロボット研究所 本店 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "移動ロボット研究所 本店 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部0頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部0頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部0頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部0頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部0頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部0頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部0頁・検索9回）"
+ }
+}

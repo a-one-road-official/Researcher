@@ -1,0 +1,1441 @@
+{
+ "name": "株式会社深沢製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:28:05.798324+00:00",
+ "official_url": "http://shisakubankinkakou.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "高須　充",
+    "url": "https://shisakubankinkakou.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒158-0081 東京都世田谷区深沢4-19-7 TEL: 03-3701-6492 FAX: 03-3701-7757 敷地面積: 330㎡ 建物面積: 450㎡",
+    "url": "https://shisakubankinkakou.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "神奈川工場",
+    "value": "〒259-0157 神奈川県足柄上郡中井町境7-1 TEL: 0465-80-1588 FAX: 0465-81-7311 敷地面積: 4,620㎡ 建物面積: 2,162㎡",
+    "url": "https://shisakubankinkakou.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "43名 (2013年5月現在）",
+    "url": "https://shisakubankinkakou.com/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "どのような材質に対応してるの？という声にお答えします",
+    "url": "https://shisakubankinkakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その他板金加工材料 - 材質から選ぶ - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/materials/material_07.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.comでは、様々な材質・材料の金属を用いて試作板金加工、精密板金加工の提案を行っております",
+    "url": "https://shisakubankinkakou.com/materials/material_07.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com その他の材質 加工事例",
+    "url": "https://shisakubankinkakou.com/materials/material_07.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他の材質加工事例 27",
+    "url": "https://shisakubankinkakou.com/materials/material_07.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他の材質加工事例 68",
+    "url": "https://shisakubankinkakou.com/materials/material_07.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工 材質技術情報 - 試作板金加工 技術情報 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "> 試作板金加工.com 技術情報 > 試作板金加工 材質技術情報",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "絶縁体には、ゴム、合成樹脂、繊維類があり、中間的存在に黒鉛、クルマニウムなどがある",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "最初の部分は、材質を表す",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質を表す記号(1の部分)",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質は英語、ローマ字または元素記号を用いて表している",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして、以上のそれぞれの工程ごとに異なった加工機械が稼働し、板金製品が生産されているのであるが、それぞれの機械の操作にも異なった技術が要求されるし、 また、加工の材質が変わるだけでその操作・調整技術にも異なったものが要求される[―見しただけでは、簡単に思える機械操作も、実は豊富な知識、技能、経験がなければ、思うに任せない)手加工の時代には、す丈術者自身のウテ、カン、経験による熟練技能が絶対的に要求されたが、現代の板金機械加工の時代にあっては、―見しただけでは、簡単に思える機械操作も、実は豊富な知識、技能、経験がなければ、思うに任せない、手加工の時代には、す丈術者自身のウテ、カン、経験による熟練技能が絶対的に要求されたが、現代の板金機械加工の時代にあっては、",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "一般に、キャンバーの量は板材の材質(均質性、不純物の度合)による",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "絞り比の値が材質によって一定の範囲内になるように、1段絞り、2段絞り、または3段絞りと工程を分ける目安にする",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質、板厚、圧延方向、端面の仕上げ状態等により決定される",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "スプリングバック量は、ワークの材質、板厚、内側曲げ半径などによって変化する",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質はSECC の板厚1.0mmを使用しております",
+    "url": "https://shisakubankinkakou.com/2756/",
+    "pass": 1
+   },
+   {
+    "quote": "注文数と納期、工数、材質などから最適の工法を選び、熟練者と若手の協力体制のもとに汎用型と即製仮型により時間短縮の極限を追求します",
+    "url": "http://www.fukazawa-ss.com/E4.htm",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【トピックス】短納期試作受け入れ状況（更新日：12月3日）",
+    "url": "https://shisakubankinkakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 試作板金加工事例一覧",
+    "url": "https://shisakubankinkakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工事例 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/process-trials/",
+    "pass": 1
+   },
+   {
+    "quote": "100個以下の試作板金加工なら試作板金加工.com",
+    "url": "https://shisakubankinkakou.com/process-trials/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から製作まで オーダーメイド型アルミケース",
+    "url": "https://shisakubankinkakou.com/process-trials/",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 試作板金加工事例一覧",
+    "url": "https://shisakubankinkakou.com/process-trials/",
+    "pass": 1
+   },
+   {
+    "quote": "加工設備一覧 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/facilities.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工一覧 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"のオートベンダー板金加工とは、ロボットシステムとベンディングマシンの複合機械です",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備としては、株式会社アマダ社の\"ASTRO 100NT\"になり、そこへ\"試作板金加工.com\"の専門的案技術と豊富な経験に基づく操作技術により、加工対応板厚がt0.6～2.3、加工工程を99回まで自動で曲げ加工が、安定した高品質で可能です",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com オートベンダー加工 加工事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com オートベンダー加工に関する問題解決事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金部品の測定・検査工数削減を実現する図面設計指示のポイント①",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作場板金加工.comでは、高精度な試作加工、精密加工に対応できるよう、リニアドライブのレーザー加工機を保有しています",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com レーザー加工 加工事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com レーザー加工に関する問題解決事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を削減する異形状曲げ部のある試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "レーザ加工により、薄物加工は熱影響の受けにくい加工・高速切断が可能で、少量多品種製品の加工にも非常に適しています",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 薄物レーザー加工 加工事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 薄物レーザー加工に関する問題解決事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "納期短縮を実現するスペーサーからの工法変換による試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.comでは、レーザー加工機の機能を最大限に活用するために、絞り形状に対し独自の簡易型（積層法）を活用しています",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "耐久性は低く量産加工には向かないが、試作等の少量産部品加工に低コストで対応できます",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 積層金型加工 加工事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 積層金型加工に関する問題解決事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "スタッキングのトラブルを防止する量産を考慮した試作板金部品設計のポイント②",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.comでは、曲げ加工ロウ低において、レーザー加工機の機能を最大限に活用するために、絞り形状に対し独自の簡易型（積層法）を活用しています",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 積層金型曲げ加工 加工事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 積層金型曲げ加工に関する問題解決事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精度切削加工からの工法変換を実現する試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "薄板の一般板金加工・精密板金においては、曲げ加工を行う前の平板の外形形状の抜き加工（ブランク加工）の加工方法・手段として、試作から量産まで最も良く用いられる板金加工方法の一つです",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com NCT加工 加工事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "運営会社 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "選ばれる理由 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"は年間2,000件以上の異なった形状の試作板金加工品をご提供しております",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様、メーカー様の試作品・開発品の開発スピードを支えることを第一に考えた結果、\"試作板金加工.com\"が出した答えが\"型レス板金\"です",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"型レス板金\"といっても、実際には金属を積層した簡易的な金型を製作し、その積層金型を試作板金加工に使用します",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "この方法を採用すれば、従来1ヶ月以上かかっていた試作金型を2週間以内に製作でき、お客様にご提供する試作板金品をこれまでに比べ物にならない納期でご提供することができます",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"では、これまで経験した\"型レス板金\"の技術により、本金型と同じくらいの品質の試作板金品を短納期でお届けいたします",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質と短納期を実現する\"型レス板金\"が\"試作板金加工.com\"の特徴となっています",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層による簡易型によって製作された試作板金品",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は未だ市場に存在しな開発製品に使用されることがほとんどです",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため試作品図面が完成した試作品であっても、製作⇒納品後に、設計の見直しが発生することがあります",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"ではこのような例を、\"試作品の2段階試作への対応\"と呼び、お客様にお役立ちできるように柔軟に対応しています",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "ここ数年で、この試作品を短期間で仕様変更が入るケースが急激に増えており、試作加工をする上でこのようなケースを想定しておくことが重要になります",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "10ロットの試作板金品の内、最初の3ロットをお客様に納品",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "3/10の試作品を納めた後、ご担当者様から残り7/10の試作品の設計変更を連絡を受ける",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"の技術対応によって、7/10の試作品の設計変更を実施",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "設計変更後の仕様で7/10の試作板金品を製作",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "当初の試作板金品3/10と、設計変更後の7/10を違う仕様で納品",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "同一案件内の試作品を2種類が存在 (2段階試作)",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に生産個数が1個、多くてもロット数が10個以下が多い試作品の場合、製品1個対しての金型代の負荷が大きくなる傾向にあります",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、試作板金加工を受けた板金加工会社がタレットパンチングプレスによって、いかに安く加工できるかは金型の保有数で決定するといっても過言ではないのです",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"では、豊富な保有金型のタレットパンチングプレス、場合によっては、レーザー加工による最適な加工工程を踏んで、お客様に最適なご提案を実施していますが、それらを可能としているのは保有金型数が証明する経験と実績にほかなりません",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の中でも10を越えるようなlot数の場合、\"試作板金加工.com\"のオートベンダーASTROⅡ-100NT （タイプ：EM-255NT）による加工であれば、日本国内で高品質で低価格でご提供することができます",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な曲げ工程が必要な試作板金加工品や、100個程度の試作量産品が必要なお客様は、是非、「",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "オートベンダー試作板金 VA/VE見積 技術相談室",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "スピードと精度を要求される試作板金加工品では、精度不適合品等を絶対に納めることができません",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 困りごと解決提案 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/solution/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2D CAD（M・CADAM）",
+    "url": "https://shisakubankinkakou.com/facilities.html",
+    "pass": 1
+   },
+   {
+    "quote": "Instagram @fukasawa_inc",
+    "url": "https://fukasawa-ss.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "下記のような形状の板金製品もフルオートで製作ができる、最新の設備になります",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "素材製品の掴み取りから曲げ加工後の整列並べまで完全自動化しています",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "0.01ミリ単位の寸法・公差に対応し、要求精度や製品の特徴に応じた機械を選択・加工いたします",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "レーザ加工により、薄物加工は熱影響の受けにくい加工・高速切断が可能で、少量多品種製品の加工にも非常に適しています",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は未だ市場に存在しな開発製品に使用されることがほとんどです",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型が既にあれば形状を出すために必要なイニシャルコストがかからず、低価格で製品を作成することが可能です",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に生産個数が1個、多くてもロット数が10個以下が多い試作品の場合、製品1個対しての金型代の負荷が大きくなる傾向にあります",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工の工程のひとつである、曲げ加工はこれまで自動加工が難しく、曲げ箇所が増えれば増えるほど人件費がかかり、製品自体のコストアップの原因になっていました",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様とのご契約時の取り決め、製品の打合せ、試作品の加工工程の検討内容等を記載した \"契約内容確認表\" を発行いたします",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "完成した製品の検査の方法を、細かく記載した \"QC工程表\" により、試作板金加工品の高い品質を安定的に実現しています",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工による製品は、大は航空機、自動車、電車などの交通機関から、製缶、建築関係さらに家庭用品の洗濯機、冷蔵庫、けい光灯その他事務機器があり、小は玩具にいたるまで実に広範囲に及んでいる",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工種類の多様化と、広範囲に及ぶ製品利用から板金材料の種類は非常に移く、つぎのように分類される",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "つぎの部分は、規格名または製品名を表す",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "規格名・製品名を表す記号(2の部分)",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして、これらの大半が板金加工という工程を経て製品となっている",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工とは、平らな板を切ったり、穴あけしたり、曲げたり、溶接したりして指定の形状を作りあげる加工を総称するものだが、その加工方式および加工製品は多岐にわたっている",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械板金(精密板金)とは、高度な板金加工機械を駆使して精密な製品を作りあげることから、いつとはなしによばれるようになった名称である",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "その登場、そして普及と共に、板金加工機械の高性能・高精度が注目され、徐々に多業種の多製品が板金加工されるようになったものである",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "殊に昭和39年の東京オリンピックを契機としての家庭電気製品の普及 は、板金加工の必然性・重要性を確固としたものにした",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "この開発・登場によって、従来はプレス加工の領域であった製品の加工が、板金加工領域に入り込んで来たのである",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "現代において、板金加工を必要とする業種、製品は以下のように多岐にわたっている",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工が多業種、多製品にわたる一方で、その加工工程も非常に広範である",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして、以上のそれぞれの工程ごとに異なった加工機械が稼働し、板金製品が生産されているのであるが、それぞれの機械の操作にも異なった技術が要求されるし、 また、加工の材質が変わるだけでその操作・調整技術にも異なったものが要求される[―見しただけでは、簡単に思える機械操作も、実は豊富な知識、技能、経験がなければ、思うに任せない)手加工の時代には、す丈術者自身のウテ、カン、経験による熟練技能が絶対的に要求されたが、現代の板金機械加工の時代にあっては、―見しただけでは、簡単に思える機械操作も、実は豊富な知識、技能、経験がなければ、思うに任せない、手加工の時代には、す丈術者自身のウテ、カン、経験による熟練技能が絶対的に要求されたが、現代の板金機械加工の時代にあっては、",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "短納期、多形状(多様製品)、低コストということも顕著である",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "シャー角を設けることによって切断荷重を少なくすることができるが、一方シャー角を大きくすると、切断された製品の変形、つまリボウ、ツイスト等が大きくなるため、一般的にはシャー角が小さい方が製品精度はよくなる",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "シャーリングにおいては一定の機械能力で薄板から厚板まで切断可能とするためシャー角可変機構を取り入れて製品を最適の状態で切断できるようにしたものもある6アマグのHタイプシャーリングが代表例",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレスによる絞り加工は図に示すように、あらかじめ製品のでき上がり寸法に合わせた素材(ブランク)をオ反押えで押さえながら、パンチを下降させて、形状を作る加工法である",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "V曲げ加工の場合、図4に示すように、V形のパンチと同形状の浦のあるダイとの間で材料を強く押しつけて加工するのが一般的であるが、キズを嫌う製品などで1よ、ウレタングイを用いることもある",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "折曲げ作業(とくにエアベンディング)において、製品角度が、加圧時の角度より大きくなる現象のこと",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作とは、主として量産時における製品のシミュレーションを目的として行われます",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン確認用の試作品ももちろんありますが、試作、特に量産前段階で行われる量産試作は、製品の製造工程を考慮した上での試作品設計・製作が必要です",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "通常の板金部品は量産を前提としたものが中心になりますが、\"試作\"板金加工では上記で触れたように目的が、量産を見据えた際の製品のデバッグが目的となります",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に板金部品の量産となると、金型を製作するケースが多くなり、試作の段階でどれだけ問題や課題を抽出して対処することが出来るかどうかということが、製品の品質やコストに大きく影響してきます",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作時の検証の質の差によって、量産時の製品品質やコストに差が生じます",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品価格はLot数によって1個当たりの価格が大きく異なります",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工事例 電気製品シャーシ - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/2756/",
+    "pass": 1
+   },
+   {
+    "quote": "本精密板金部品は、電気製品に内蔵されるシャーシです",
+    "url": "https://shisakubankinkakou.com/2756/",
+    "pass": 1
+   },
+   {
+    "quote": "製品価格はLot数によって1個当たりの価格が大きく異なります",
+    "url": "https://shisakubankinkakou.com/2756/",
+    "pass": 1
+   },
+   {
+    "quote": "圧入の際に板金の余肉が行き場を失い、製品に付着することがあります",
+    "url": "https://shisakubankinkakou.com/1428/",
+    "pass": 1
+   },
+   {
+    "quote": "板金の裏面の穴の周囲にC面を施すことで、圧入の際の板金の余肉が母材と分離し、製品に付着することを防ぎます",
+    "url": "https://shisakubankinkakou.com/1428/",
+    "pass": 1
+   },
+   {
+    "quote": "2026年人気 No1 製品",
+    "url": "https://fukasawa-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "業界の標準をはるかに凌駕する製品品質とスピードは、深沢製作所の人材教育から生まれています",
+    "url": "https://fukasawa-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "深沢製作所では、試作板金に関する技術情報を発信するサイトの運営、製品の開発期間短縮とVA/VEコストダウンを実現する試作板金設計に特化した技術ハンドブックなど、お客様のお役立ち情報を積極的に発信しております",
+    "url": "https://fukasawa-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プレス金型製造 各種治具制作 精密プレス製品製造 タップ面取り加工",
+    "url": "http://www.fukazawa-ss.com/E4.htm",
+    "pass": 3
+   },
+   {
+    "quote": "セミアッセンブリ製品製造 各種製品試作製造 ワイヤ−カット加工 放電加工",
+    "url": "http://www.fukazawa-ss.com/E4.htm",
+    "pass": 3
+   },
+   {
+    "quote": "開発用試作品と小ロット部品、量産型の立ち上げ迄の繋ぎなど、主にプレス製品の小物、高精度、短納期品を一ヶから１０００ヶ位を目処とした専門工場を深沢製作所第一工場、第二工場として開設致しております",
+    "url": "http://www.fukazawa-ss.com/E4.htm",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "\"試作板金加工.com\"のオートベンダー板金加工とは、ロボットシステムとベンディングマシンの複合機械です",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を削減する異形状曲げ部のある試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "※加工積層金型とは・・・本型の仕組みを簡素化し、凸型・凹型を平板の積層により構成したものです",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "独自の金型加工方法で短納期に対応しています",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金加工.com 積層金型加工 加工事例",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 2",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 3",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 4",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 5",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 6",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 11",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 12",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 14",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 15",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 16",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 18",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 19",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 21",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 22",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 23",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 24",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 25",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 26",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 27",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "積層金型加工加工事例 29",
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"型レス板金\"といっても、実際には金属を積層した簡易的な金型を製作し、その積層金型を試作板金加工に使用します",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "この方法を採用すれば、従来1ヶ月以上かかっていた試作金型を2週間以内に製作でき、お客様にご提供する試作板金品をこれまでに比べ物にならない納期でご提供することができます",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"では、これまで経験した\"型レス板金\"の技術により、本金型と同じくらいの品質の試作板金品を短納期でお届けいたします",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工をする上で、コストに大きな影響を与えるのが金型になります",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型が既にあれば形状を出すために必要なイニシャルコストがかからず、低価格で製品を作成することが可能です",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に生産個数が1個、多くてもロット数が10個以下が多い試作品の場合、製品1個対しての金型代の負荷が大きくなる傾向にあります",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、試作板金加工を受けた板金加工会社がタレットパンチングプレスによって、いかに安く加工できるかは金型の保有数で決定するといっても過言ではないのです",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "\"試作板金加工.com\"では、豊富な保有金型のタレットパンチングプレス、場合によっては、レーザー加工による最適な加工工程を踏んで、お客様に最適なご提案を実施していますが、それらを可能としているのは保有金型数が証明する経験と実績にほかなりません",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "1,000種類以上の豊富な金型",
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を削減する異形状曲げ部のある試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を削減するR 形状部のある試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工による製品は、大は航空機、自動車、電車などの交通機関から、製缶、建築関係さらに家庭用品の洗濯機、冷蔵庫、けい光灯その他事務機器があり、小は玩具にいたるまで実に広範囲に及んでいる",
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、工場板金の中の打出し板金を自動車板金という呼び方をすることもある",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "周知のようにNCタレットパンチプレスは、標準化された多くの金型を組み合 せることによって加工ができるのだが、これは、プレス加工が、加工品が変わるたびに高価な金型を作るということと比較して、大革新と呼ぶにふさわしいものがあった",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "標準金型の組み合せが安直にでき、加工速度も速いという利便性は、どんな少量生産も可能ということでもあり、多種少量生産から多量生産の領域に至るまで、板金加工の分野を拡大させるものであった",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、原子炉",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、農機",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "この加工法には、ハンマー等でたたいて容器の形を作る手加工、ブレス機械に金型を取り付け、ダイ(雌型)にパンチl雄型)を押し込んで形状を作るプレス加工、掟盤によく似た機械く回転する材料にへらを押し付けて形状を作るスピニング加工の3つの加工法がある",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に板金部品の量産となると、金型を製作するケースが多くなり、試作の段階でどれだけ問題や課題を抽出して対処することが出来るかどうかということが、製品の品質やコストに大きく影響してきます",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "一般には量産前試作と言われる段階ですが、板金部品においては金型製作のための検証が多くを占めます",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金部品のデバッグを実施後、設計修正によりもう一度部品がＯＫかどうかを確認し、金型の試作、金型の検証、と生産工程が進んで行きます",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "また金型が製作され、生産ラインが立ち上がった後の組立て時にトラブル等が発生する場合は、再度試作品を作り、問題の洗い出しを行うケースも多く存在します",
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型フリー,イニシャルコストカット,NCT点字加工 - 試作板金加工.comは試作板金加工の専門サイト",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工.COMでは、金型フリーで多種多様な文字の刻印が可能です",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法はポンチ金型での連続加工により、刻印の再現を行っております",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "ポンチ金型の基本はダボ加工の位置決めや、成形金型の位置決め等に使用しておりましたが、",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "高速加工が可能な為、ポンチ金型での連続加工が可能となります",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "また、本来刻印の金型を必要とする場合、概ね３万～８万程度のイニシャル費用が掛かります",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "納期についても金型製作に１０日間以上が必要になりますが、ポンチ金型のみの加工ですので、",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を待つことなく、その１０日間の間に部品は完成します",
+    "url": "https://shisakubankinkakou.com/2174/",
+    "pass": 1
+   },
+   {
+    "quote": "板金部品に抜き加工を行うのはタレットパンチプレスが一般的ですが、タレットパンチプレスは 複数の金型を組み合わせて加工を行うため、金型同士のノッチ（継ぎ目跡）が板金表面に僅かに ついてしまいます",
+    "url": "https://shisakubankinkakou.com/459/",
+    "pass": 1
+   },
+   {
+    "quote": "板金部品の抜き加工を行う際は、ＮＣＴ ( タレットパンチプレス) を用いることが一般的ですが、 ＮＣＴは複数の金型を組み合わせて加工を行うため、金型の継ぎ目が切断面に残ってしまい、精 密板金部品の場合は品質に問題が出るケースがあります",
+    "url": "https://shisakubankinkakou.com/459/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を削減する異形状曲げ部のある試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/solution/proposal_02/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を削減するR 形状部のある試作板金部品設計のポイント",
+    "url": "https://shisakubankinkakou.com/solution/proposal_02/",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器・半導体装置向け精密板金試作対応｜6月・7月案件募集",
+    "url": "https://fukasawa-ss.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お客様のものづくりを試作精密板金で支える深沢製作所 株式会社 深沢... — 会社概要 商品紹介 加工実績 沿革 精密板金加工設備 社員食堂 株式会社モテナス お問い合わせ アクセス情報 お取引先実績 特急お見積・製作サービス 試作板金加工.com 次亜塩素酸水生成装置 プライバシーポリシー 取り組み 品質方針 設計 生産体制 教育理念 ...",
+    "url": "https://fukasawa-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - fukasawa-ss事業内容 - fukazawa-ss.com会社案内 | 有限会社 深沢製作所株式会社深沢製作所の会社概要・製品情報 | Metoree深沢製作所 | 企業情報 | イプロスものづくり — 深沢製作所の会社概要、事業内容、沿革などを紹介します。 開発用試作品と小ロット部品、量産型の立ち上げ迄の繋ぎなど、主にプレス製品の小物、高精度、短納期品を一ヶから1000ヶ位を目処とした専門工場を深沢製作所第一工場、第二工場として開設致しております。 神奈川県の「がんばる中小企業発信事業」の一環で、独自の工夫等を実施して成長した県内の中小企業・小規模企業を県が認定し、広く県民や企業に周知することで、認定企業の社会的認知度や従業員等のモチベーションの向上を図り、更なる成長を目指すことを目的としたものです。 株式会社深沢製作所は1968年に設立された東京都世田谷区深沢4-",
+    "url": "http://fukasawa-ss.co.jp/jp/gaiyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - fukazawa-ss.com — 開発用試作品と小ロット部品、量産型の立ち上げ迄の繋ぎなど、主にプレス製品の小物、高精度、短納期品を一ヶから1000ヶ位を目処とした専門工場を深沢製作所第一工場、第二工場として開設致しております。",
+    "url": "http://www.fukazawa-ss.com/E4.htm",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 有限会社 深沢製作所株式会社深沢製作所の会社概要・製品情報 | Metoree深沢製作所 | 企業情報 | イプロスものづくり — 神奈川県の「がんばる中小企業発信事業」の一環で、独自の工夫等を実施して成長した県内の中小企業・小規模企業を県が認定し、広く県民や企業に周知することで、認定企業の社会的認知度や従業員等のモチベーションの向上を図り、更なる成長を目指すことを目的としたものです。 株式会社深沢製作所は1968年に設立された東京都世田谷区深沢4-19-7に本社が所在する会社です。 レーザー加工、板金加工、曲げ加工、ベンダー曲げ加工、板金曲げ加工、鉄板曲げ加工等を取り扱っています。 Mar 5, 2021 · 深沢製作所の会社概要 精密板金の試作から量産においてお客様のVA/VEを探求する企業です。 当社では、OA機器、薄型テレビ、家庭用ゲーム機器、ロボットやパソコンなどの",
+    "url": "http://fukasawa-ebina.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社深沢製作所の会社概要・製品情報 | Metoree — 株式会社深沢製作所は1968年に設立された東京都世田谷区深沢4-19-7に本社が所在する会社です。 レーザー加工、板金加工、曲げ加工、ベンダー曲げ加工、板金曲げ加工、鉄板曲げ加工等を取り扱っています。",
+    "url": "https://metoree.com/companies/46333/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ｜ 精密板金加工｜試作・少量多品種対応【半導体製造...お客様のものづくりを試作精密板金で支える深沢製作所 株式会社 深沢...メールでのお問い合せ | 安全衛生保護具のタニザワ（ヘルメット、フル...お問い合わせ - 深沢製作所 栃木県 小山市お問い合わせ | 株式会社田沢製作所お問い合わせ｜株式会社佐竹製作所 — お問い合わせ メールでのお問い合わせ メールでのお問い合わせには以下のフォームをご利用ください。 なお回答には多少お時間をいただく場合がございますのであらかじめご了承ください。 必要項目をご記入の上確認ボタンを押してください。 精密板金加工、試作板金加工なら神奈川県の深沢製作所にお任せください。 薄板加工・レーザー加工・曲げ加工や、NCT金型とオートベンダーを活かした少量高精度な短納期金属加工にも対応しています。 このページでは、タニザワ製品に関するお問い合",
+    "url": "https://fukasawa-ss.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のものづくりを試作精密板金で支える深沢製作所 株式会社 深沢... — 精密板金加工、試作板金加工なら神奈川県の深沢製作所にお任せください。 薄板加工・レーザー加工・曲げ加工や、NCT金型とオートベンダーを活かした少量高精度な短納期金属加工にも対応しています。",
+    "url": "https://fukasawa-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 深沢製作所 栃木県 小山市 — 深沢製作所へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/94797/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | ｜ 精密板金加工｜試作・少量多品種対応【半導体製造装置・ロボット・弱電】｜深沢製作所【神奈川】",
+    "url": "https://fukasawa-ss.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせには以下のフォームをご利用ください",
+    "url": "https://fukasawa-ss.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社深沢製作所 (@fukasawa_inc) / Posts / X 株式会社深沢製作所 (@fukasawa_inc) - Posts - 試作から量産までの精密板金加工・メカ設計・VA/VE提案からカート除菌全自動ロボット・コーヒー焙煎機・次亜塩素酸水関連製品の製造・販売もおこなっております♪ | X (formerly Twitter)",
+    "url": "https://x.com/fukasawa_inc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社深沢製作所 株式会社深沢製作所 (@fukasawa_inc). 18 likes 88 views. おはようございます 中井町の天気は晴れ🌞 本日の最高気温は8℃で、最低気温は2℃と昨日よりも更に寒くなっています🥶 ⸝⸝ 暖かい服装に、マフラーやカイロなどの防寒グッズは必須です！",
+    "url": "https://x.com/fukasawa_inc/status/2008328255489597652",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社深沢製作所 on X: \"おはようございます 中井町の天気は雨☔️ ... 株式会社深沢製作所 on X: \"おはようございます 中井町の天気は雨☔️ 本日の最高気温は22℃と涼しいと感じられる気温になってきています。 昨日よりも雨が強く降る予報です🌧☔️ 最近は雨で災害が起こることが多数あります。",
+    "url": "https://x.com/fukasawa_inc/status/2104722761595900009",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社深沢製作所 on X: \"おはようございます。 本日の中井町の天気... 株式会社深沢製作所 on X: \"おはようございます。 本日の中井町の天気はくもり︎︎☁ 最高気温は19度です。 11月に入り、朝晩の冷え込みも一段と感じられるようになってきました。 季節の変わり目ですので、体調管理にも気を配りましょう。",
+    "url": "https://x.com/fukasawa_inc/status/2117035974610018548",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社深沢製作所 (@fukasawa_inc) / Posts / X Apr 28, 2019 · 株式会社深沢製作所 (@fukasawa_inc) - Posts - 試作から量産までの精密板金加工・メカ設計・VA/VE提案からカート除菌全自動ロボット・コーヒー焙煎機・次亜塩素酸水関連製品の製造・販売もおこなっております♪ | X (formerly Twitter)",
+    "url": "https://x.com/fukasawa_inc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社深沢製作所 on X: \"おはようございます 中井町の天気は晴れ☀️... 11 hours ago · おはようございます 中井町の天気は晴れ☀️ 本日の最高気温は20℃で、昼にかけて気温が上がる見込みです。 今週から平均気温が上がる予定なので、着るものも、今までの服だと暑くなる可能性があります🥵💦 本日も一日よろしくお願いします🙇♂️ #企業公式つぶやき部 #企業公式",
+    "url": "https://x.com/fukasawa_inc/status/2127554002216960288",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "深沢製作所 深沢製作所 ... 深沢製作所",
+    "url": "https://www.facebook.com/深沢製作所-156195901147341/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://shisakubankinkakou.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/process-trials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/facilities.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/technology.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/reasons.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/materials/material_07.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/information/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/information/process.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/2174/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/2756/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/472/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/440/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/444/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/446/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/1416/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/1424/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/1428/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/1432/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/process-trials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/solution/proposal_03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/solution/proposal_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/459/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/472/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/1070/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/1334/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/solution/proposal_02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shisakubankinkakou.com/462/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://shisakubankinkakou.com/images/reasons/img_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://fukasawa-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://fukasawa-ss.co.jp/jp/gaiyou.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fukazawa-ss.com/E4.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.senbanya.com/%E3%83%A1%E3%83%BC%E3%83%AB/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fukasawa-ss.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukasawa-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/fukasawa_inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fukasawa_inc/status/2008328255489597652",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fukasawa_inc/status/2104722761595900009",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fukasawa_inc/status/2117035974610018548",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/深沢製作所-156195901147341/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fukasawa_inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fukasawa_inc/status/2127554002216960288",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "深沢製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "深沢製作所 会社概要 事業内容",
+   "results": [
+    "https://fukasawa-ss.jp/",
+    "http://fukasawa-ss.co.jp/jp/gaiyou.html",
+    "http://www.fukazawa-ss.com/E4.htm",
+    "http://fukasawa-ebina.co.jp/company.html",
+    "https://metoree.com/companies/46333/",
+    "https://mono.ipros.com/company/detail/2036340/",
+    "https://fukasawa-ss.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "深沢製作所 お問い合わせ メール",
+   "results": [
+    "https://www.senbanya.com/メール/",
+    "https://fukasawa-ss.jp/inquiry/",
+    "https://fukasawa-ss.jp/",
+    "https://www.tanizawa.co.jp/contact/mail/",
+    "https://ja.nc-net.or.jp/company/94797/inquiry/",
+    "https://www.tazawa.co.jp/contact.html",
+    "https://www.satake-s.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 深沢製作所",
+   "results": [
+    "https://note.com/fuzzballinn",
+    "https://note.com/idol_man_center/n/ne9b1538e8d7f",
+    "https://note.com/iza_zubatto/n/n00cebf2d6fc3",
+    "https://note.com/fukasawa_mama/n/n357c72e75ae8",
+    "https://note.com/stand_tech/n/n63b6ee458c29",
+    "https://note.com/stand_tech/n/nbd43d3c11431",
+    "https://note.com/junwalker/n/nc0beffddc681"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 深沢製作所",
+   "results": [
+    "https://x.com/fukasawa_inc",
+    "https://x.com/fukasawa_inc/status/2008328255489597652",
+    "https://x.com/fukasawa_inc/status/2104722761595900009",
+    "https://x.com/fukasawa_inc/status/2117035974610018548",
+    "https://x.com/fukasawa_inc/status/2127554002216960288",
+    "https://x.com/fukasawa_inc/status/2099280619834658926",
+    "https://x.com/fukasawa_inc_2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 深沢製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 深沢製作所",
+   "results": [
+    "https://www.facebook.com/深沢製作所-156195901147341/",
+    "https://www.facebook.com/nagasawaseisakujyo/",
+    "https://www.facebook.com/hukalabo/",
+    "https://www.facebook.com/p/株式会社-深沢-100042520916129/",
+    "https://www.facebook.com/nagasawa.mfg/",
+    "https://www.facebook.com/kkozawass/",
+    "https://www.facebook.com/smokingpipe.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "深沢製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://fukasawa-ss.jp/recruit/message/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://fukasawa-ss.jp/代表挨拶/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "深沢製作所 X 投稿",
+   "results": [
+    "https://x.com/fukasawa_inc",
+    "https://fukasawa-ss.jp/",
+    "https://x.com/fukasawa_inc/status/2127554002216960288",
+    "https://mobile.twstalker.com/fukasawa_inc",
+    "https://twstalker.com/fukasawa_inc",
+    "https://we.twstalker.com/fukasawa_inc",
+    "https://www.pixiv.net/artworks/152639808"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部13頁・検索9回）"
+ }
+}

@@ -1,0 +1,798 @@
+{
+ "name": "LOSMA",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T11:08:03.060898+00:00",
+ "official_url": "https://losma.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our wide range of versatile products allows us to effectively address the main suction and filtration needs during the most common mechanical machining operations. Select the application and discover the Losma product that best suits your needs.",
+    "url": "https://losma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Losma Spa will process your data pursuant to Article 13 of the Italian Legislative Decree 196/2003 and Article 13 of the European Directive no. 2016/679 (GDPR) and will be used only to send information regarding our business. Cancellation can be requested at any time by sending an email.",
+    "url": "https://losma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Preferred Language for LOSMA Communications",
+    "url": "https://losma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.capind.co.jp/product/detail.php?id=155",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.capind.co.jp/product/detail.php?id=155#duct_unit",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.capind.co.jp/product/detail.php?id=150",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.capind.co.jp/product/losma_galileo.php",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.capind.co.jp/product/detail.php?id=27",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.capind.co.jp/product/losma_darwin.php",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "LOSMA Inc. Engineers and Manufactures Air and Coolant Filtration Systems for machine tools and manufacturing operations, helping improve shop cleanliness, safety and equipment performance. Since 1974, Losma has delivered innovative purification solutions and technical support. Contact us at sales@losmausa.com/ Losma.com",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Safety Related Products",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Losma SpA, manufacturer for air and coolant filtration systems used in machine tools.",
+    "url": "https://losma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Sawing Machine",
+    "url": "https://losma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Washing Machines",
+    "url": "https://losma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "International Manufacturing Technology Show 2026 | LOSMA, Inc.",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "LOSMA Inc. Engineers and Manufactures Air and Coolant Filtration Systems for machine tools and manufacturing operations, helping improve shop cleanliness, safety and equipment performance. Since 1974, Losma has delivered innovative purification solutions and technical support. Contact us at sales@losmausa.com/ Losma.com",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Chip and Sludge Dragouts",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Coolant Reclamation Equipment",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Dust Collectors, Air Filtration and Treatment Equipment",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Environmental and Pollution Control Equipment",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Oil Filtration and Treatment Equipment",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Safety Related Products",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Operations and Maintenance Equipment > Water Filtration and Treatment Equipment",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Losma Spa will process your data pursuant to Article 13 of the Italian Legislative Decree 196/2003 and Article 13 of the European Directive no. 2016/679 (GDPR) and will be used only to send information regarding our business. Cancellation can be requested at any time by sending an email.",
+    "url": "https://losma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "・TEL：03-6222-8693、E-mail：",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "LOSMA Inc. Engineers and Manufactures Air and Coolant Filtration Systems for machine tools and manufacturing operations, helping improve shop cleanliness, safety and equipment performance. Since 1974, Losma has delivered innovative purification solutions and technical support. Contact us at sales@losmausa.com/ Losma.com",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "東京都江戸川区船堀4丁目8−8 キャプテンビルディング",
+    "url": "https://www.capind.co.jp/product/search.php?mcd=LOSMA",
+    "pass": 3
+   },
+   {
+    "quote": "＜新商品＞ フィルター交換時期が“見える” 新開発 ビジュアルインジケーター搭載 「LOSMA IoT(ロズマ・アイオーティー)」 水平方向にダクトを出せる新開発の「水平ダクトユニット」 2018年10月中旬から日本国内で販売開始 | 株式会社キャプテンインダストリーズ",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "2018年10月中旬から日本国内で販売開始",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "世界各地からハイエンドな工業・産業用周辺機器や各種ツール・ソフトウェアを輸入販売している技術商社の株式会社キャプテンインダストリーズ(東京本社：東京都江戸川区、取締役社長：山下 宏、資本金：9,800万円)は、メンテナンスレスで省エネ・軽量・省スペース設計のサイクロン式ミストコレクター「ガリレオPLUS(ガリレオ・プラス)」シリーズのオプション商品として、ユーザーが容易にメンテナンス状況を目視把握できる新開発のビジュアルインジケーターを搭載した「LOSMA IoT(ロズマ・アイオーティー)」と、これまで垂直方向のみに対応していた排気ダクトを水平方向にも対応可能にする新開発の「水平ダクトユニット」2商品を2018年10月中旬から日本国内で販売開始いたします",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "社名 ： 株式会社キャプテンインダストリーズ",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "所在地： 〒134-0091 東京都江戸川区船堀4-8-8 キャプテンビルディング",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "日本サイトwaldmann.jpが12月6日グランドオープン",
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAI、後追いの日本は「有利」 ウーブン・シティで家事データ収集",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   },
+   {
+    "quote": "決算調査で判明、日本の大規模ITプロジェクトの真実",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   },
+   {
+    "quote": "パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   },
+   {
+    "quote": "「商業施設」はJR東日本建築設計が首位独走、3桁増収の3社が順位浮上",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   },
+   {
+    "quote": "1位は「トンネル部材を無断で切削し完工、鹿島が東京都発注の下水道工事で」",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   },
+   {
+    "quote": "約1/3の消費電力、省エネでエコな高効率のミストコレクター ロズマ社の「ガリレオ・シリーズ」 | 株式会社キャプテンインダストリーズのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "11月1日（木）開催のJIMTOF 2012（第26回日本国際工作機械見本市）で本邦初公開",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "世界各地から主に工業･産業用機械部品や各種ツールを輸入販売する株式会社キャプテンインダストリーズ（東京本社：東京都江戸川区、取締役社長：渡辺敏、資本金：9,800万円 URL :",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "捕集効率最大99.98％でタービンだけでも75％ものミストを捕集できる最新のミストコレクター 「ガリレオ・シリーズ」を2012年11月1日（木）から開催されるJIMTOF 2012（第26回日本国際工作機械見本市）自社ブース（東5ホール ブース番号 E5029）で本邦初公開いたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "この製品は日本市場では初登場となり、工作機械や工場等から飛散・拡散するミストやクーラント・有害ガス等を捕集し、空間環境の改善や社員や周辺環境への健康被害防止が急務な企業へ販売を行っていきます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "場所:JIMTOF 2012（第26回日本国際工作機械見本市）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都江戸川区船堀4丁目8−8",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "pass": 3
+   },
+   {
+    "quote": "MarketReport.jp 「オイルミストコレクターの世界市場2017-2021」調査レポートを販売開始 | H&Iグローバルリサーチ株式会社のプレスリリース",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "H&Iグローバルリサーチ株式会社（本社：東京都中央区）は、この度、Technavio （Infiniti Research）が発行した「オイルミストコレクターの世界市場2017-2021」調査レポートの取扱・販売をMarketReport.jpサイト（取扱レポート数は日本最大級）にて開始しました",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "◆日本語タイトル：オイルミストコレクターの世界市場2017-2021",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "（H&Iグローバルリサーチ（株）はTechnavio社の日本における販売代理店です",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場レポート、アジア市場レポート、米国市場レポート、欧州市場レポート、世界市場レポートなど、多様な地域レポートを取り扱っています",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "・所在地：〒104-0033 東京都中央区新川1-6-12",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "H&Iグローバルリサーチ株式会社（エイチアンドアイグローバルリサーチカブシキガイシャ）",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0033東京都中央区新川1-6-12",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "H&Iグローバルリサーチ株式会社の最新プレスリリース",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "「データセンターインフラ管理（DCIM）システムの世界市場」調査レポート（日本市場規模も記載）を発行、年平均9.0%で成長する見込み",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "日本のバイオマスエネルギー市場：再生可能エネルギー発電、持続可能な...",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   },
+   {
+    "quote": "日本のチップレット半導体市場：NTTの光チップレット構想、Samsungのパ...",
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LOSMA - キャプテンインダストリーズ — LOSMA - キャプテンインダストリーズ キャプテンインダストリーズ https://www.capind.co.jp > product > search > mcd=LOS...",
+    "url": "https://www.capind.co.jp/product/search.php?mcd=LOSMA",
+    "pass": 3
+   },
+   {
+    "quote": "LOSMA ミストコレクター ガリレオ エクストラ | 商品情報 — LOSMA ミストコレクター ガリレオ エクストラ | 商品情報 キャプテンインダストリーズ https://www.capind.co.jp > product > detail",
+    "url": "https://www.capind.co.jp/product/detail.php?id=192",
+    "pass": 3
+   },
+   {
+    "quote": "Galileo Extra, Aspirator for oily mist - Air Filtration - Losma — Galileo Extra, Aspirator for oily mist - Air Filtration - Losma losma.com https://losma.com > galileo-extra",
+    "url": "https://losma.com/product/galileo-extra",
+    "pass": 3
+   },
+   {
+    "quote": "LOSMA , Inc. — LOSMA , Inc. IMTS 2026 https://directory.imts.com > exhibitor",
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Losma SpA, manufacturer for air and coolant filtration systems ... — Losma SpA, manufacturer for air and coolant filtration systems ... losma.com https://losma.com",
+    "url": "https://losma.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Losma SpA | LinkedIn — Losma SpA | LinkedIn LinkedIn Albania https://al.linkedin.com > losma-spa",
+    "url": "https://al.linkedin.com/company/losma-spa",
+    "pass": 3
+   },
+   {
+    "quote": "galileo — galileo DNC Técnica PDF https://www.dnctecnica.com > publicfiles > LOSMA ...",
+    "url": "https://www.dnctecnica.com/publicfiles/LOSMA%20-%20Galileo%20Extra%20catalog.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "LOSMA INDIA PRIVATE LIMITED - Company Profile - Tracxn — LOSMA INDIA PRIVATE LIMITED - Company Profile - Tracxn Tracxn https://tracxn.com > ... > India",
+    "url": "https://tracxn.com/d/legal-entities/india/losma-india-private-limited/__vdgAuSHiU7-BsCARWyNoIE6uAm5Eq0DnsysEzYy8je0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Losma USA - LinkedIn Losma USA - LinkedIn LinkedIn https://www.linkedin.com > losma-inc",
+    "url": "https://www.linkedin.com/company/losma-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Losma SpA | LinkedIn Losma SpA | LinkedIn LinkedIn Albania https://al.linkedin.com > losma-spa",
+    "url": "https://al.linkedin.com/company/losma-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Losma India Pvt. Ltd. - LinkedIn Losma India Pvt. Ltd. - LinkedIn LinkedIn https://www.linkedin.com > losma-india",
+    "url": "https://www.linkedin.com/company/losma-india",
+    "pass": 3
+   },
+   {
+    "quote": "Losma UK Ltd - LinkedIn Losma UK Ltd - LinkedIn LinkedIn https://uk.linkedin.com > losma-uk-ltd",
+    "url": "https://uk.linkedin.com/company/losma-uk-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Losma Picklers Court | Navotas - Facebook Losma Picklers Court | Navotas - Facebook Facebook https://www.facebook.com > Pages > Interest > Sports",
+    "url": "https://www.facebook.com/p/Losma-Picklers-Court-61586123531009/",
+    "pass": 3
+   },
+   {
+    "quote": "Amélie Losma - Facebook Amélie Losma - Facebook Facebook https://www.facebook.com > amelie.losma.1",
+    "url": "https://www.facebook.com/amelie.losma.1/",
+    "pass": 3
+   },
+   {
+    "quote": "Losma GmbH | Freiberg - Facebook Losma GmbH | Freiberg - Facebook Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/LosmaGmbH/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://losma.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.capind.co.jp/product/search.php?mcd=LOSMA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atpress.ne.jp/news/167833",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capind.co.jp/product/search.php?mcd=LOSMA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capind.co.jp/product/detail.php?id=192",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F5058",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dreamnews.jp/press/0000157811",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://al.linkedin.com/company/losma-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.madcapsoftware.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.looksomething.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/mobile-first-company-allo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/legal-entities/india/losma-india-private-limited/__vdgAuSHiU7-BsCARWyNoIE6uAm5Eq0DnsysEzYy8je0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/luma-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/losma-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://al.linkedin.com/company/losma-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/losma-india",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/losma-uk-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Losma-Picklers-Court-61586123531009/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amelie.losma.1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LosmaGmbH/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LOSMA 日本 導入",
+   "results": [
+    "https://www.capind.co.jp/product/search.php?mcd=LOSMA",
+    "https://www.atpress.ne.jp/news/167833",
+    "https://xtech.nikkei.com/atcl/nxt/news/18/02031/",
+    "https://prtimes.jp/main/html/rd/p/000000003.000004965.html",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E7%94%A3%E6%A5%AD%E7%94%A8%E9%81%A0%E5%BF%83%E6%B2%B9%E3%83%9F%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC%E5%B8%82%E5%A0%B4%E8%A6%8B%E9%80%9A%E3%81%972026-pellucidx-isghe",
+    "https://www.youtube.com/playlist?list=PLLqQdG1_bC4CELXVgURUptcCYM5XVt1eS",
+    "https://www.obayashi.co.jp/news/detail/news20201029_1.html",
+    "https://www.capind.co.jp/product/losma_galileo_plus.php",
+    "https://www.atpress.ne.jp/news/77437"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "LOSMA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.capind.co.jp/product/search.php?mcd=LOSMA",
+    "https://www.capind.co.jp/product/detail.php?id=192",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://www.dreamnews.jp/press/0000157811",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://www.lohasjapan.co/untitled",
+    "https://lojus.jp/service-2/",
+    "https://www.jmtia.gr.jp/directory/member/letterk.php?init=",
+    "http://www.lotos.co.jp/j_sub01/sub01.php"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "LOSMA Japan",
+   "results": [
+    "https://losma.com/product/galileo-extra",
+    "https://directory.imts.com/8_0/exhibitor/00001822/LOSMA-Inc",
+    "https://losma.com/",
+    "https://al.linkedin.com/company/losma-spa",
+    "https://www.dnctecnica.com/publicfiles/LOSMA%20-%20Galileo%20Extra%20catalog.pdf",
+    "https://www.durocmachinetool.com/losma",
+    "https://pdf.directindustry.com/pdf/losma/galileo-plus/14589-640151.html",
+    "https://www.travers.com/product/losma-mist-collectors-and-accessories-317445?srsltid=AY6E961rek0gADy4a2iXDFgfsEm1r6FZQMwFbUr8m2cznT19LjZi9WLR",
+    "https://www.yusaki-japan.com/losma",
+    "https://www.capind.co.jp/product/detail.php?id=192"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "LOSMA manufacturing customer case study",
+   "results": [
+    "https://www.factory-twin.com/casestudies",
+    "https://www.madcapsoftware.com/case-studies/",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://c3.ai/customers",
+    "https://www.molex.com/en-us/about/case-studies",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://nulogy.com/resources/case-studies/",
+    "https://losma.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "LOSMA white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.looksomething.com/resellers",
+    "https://losma.com/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://webinone.com/reseller-program",
+    "https://suitedash.com/white-label-business-software/",
+    "https://www.totalum.app/blog/white-label-ai-app-builder-2026",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "LOSMA founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/mobile-first-company-allo",
+    "https://tracxn.com/d/legal-entities/india/losma-india-private-limited/__vdgAuSHiU7-BsCARWyNoIE6uAm5Eq0DnsysEzYy8je0",
+    "https://bullfincher.io/",
+    "https://multiples.vc/private-comps/luma-ai",
+    "https://www.bioxconomy.com/investment/luma-group-closes-410m-life-sciences-fund-eyes-us-eu-israel-deals",
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-fintech-lambda/",
+    "https://superbcrew.com/luma-ai-raises-900-million-in-series-c-funding-round/",
+    "https://www.startupfrequency.com/?headquarter_location=Los%20Angeles,%20California,%20United%20States",
+    "https://sacra.com/c/luma-ai/",
+    "https://compworth.com/company/losma"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com LOSMA",
+   "results": [
+    "https://note.com/himawari_mama/n/na8894a8f52ac?hl=en",
+    "https://note.com/himawari_mama/n/ndf191b5036d0?hl=en",
+    "https://note.com/himawari_mama/m/m2e7f94ed567a/hashtag/%E3%83%AD%E3%82%BA%E3%83%9ENO9",
+    "https://note.com/himawari_mama/m/m47490fbca3b7/hashtag/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%90%E3%83%BC",
+    "https://note.com/paxi/n/n732a3e6775ec",
+    "https://note.com/woodberrycoffee/n/na5eccb39fa5c",
+    "https://note.com/ryumei/n/nd5ac2011cbd5",
+    "https://note.com/10_11/n/n09cfe2e7bd9f",
+    "https://note.com/verdyyyy_y7/n/nf30444240a62",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com LOSMA",
+   "results": [
+    "https://x.com/ItalyinMumbai",
+    "https://x.com/hololive_OCG/status/2126247158525358274",
+    "https://x.com/SMA_CL",
+    "https://x.com/toshichiba/status/2065988640317341995",
+    "https://x.com/Guts_of_Potara/status/2124179236810531132",
+    "https://x.com/Bridgeftc2026",
+    "https://x.com/DisneyJCBcard/status/1918123587321671948",
+    "https://x.com/beniyamiyake/status/2115930122096349629",
+    "https://x.com/Sifu_pokePress/status/1410486378563993602",
+    "https://x.com/Losma2020"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com LOSMA",
+   "results": [
+    "https://www.linkedin.com/company/losma-inc",
+    "https://al.linkedin.com/company/losma-spa",
+    "https://www.linkedin.com/company/losma-india",
+    "https://uk.linkedin.com/company/losma-uk-ltd",
+    "https://it.linkedin.com/company/losma-spa",
+    "https://www.linkedin.com/posts/themachinemaker_how-losma-india-is-transforming-shop-floor-activity-7480515680660787200-ehuO",
+    "https://www.linkedin.com/posts/themachinemaker_cleaner-smarter-manufacturing-losma-india-activity-7403015183612448768-x29K",
+    "https://www.linkedin.com/posts/losma-inc_one-month-ago-today-the-losma-inc-team-activity-7264730076326281218-DVUa",
+    "https://ec.linkedin.com/company/losma-inc",
+    "https://www.linkedin.com/company/losma-spa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com LOSMA",
+   "results": [
+    "https://www.facebook.com/SULESCOLAWPLLC.ORG/",
+    "https://www.facebook.com/p/Losma-Picklers-Court-61586123531009/",
+    "https://www.facebook.com/amelie.losma.1/",
+    "https://www.facebook.com/LosmaGmbH/",
+    "https://www.facebook.com/LosmaStudio/",
+    "https://www.facebook.com/losmaelectrica/",
+    "https://www.facebook.com/p/Losma-Coffee-100063684865470/",
+    "https://www.facebook.com/SuperintendenciadelMedioAmbiente/posts/recuerda-webinar-proyecto-de-ley-de-reforma-a-la-losma-acompa%C3%B1anos-en-esta-activ/1172106661809515/",
+    "https://www.facebook.com/sheila.triguerocabidog/posts/3-straight-nights-of-intense-pickleball-fights-at-losma-picklers-court-navotas-t/35509549408636029/",
+    "https://www.facebook.com/p/LosMa-61556535810374/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "LOSMA note 社長",
+   "results": [
+    "https://note.com/goodmorning_hiro",
+    "https://note.com/yuruhitori",
+    "https://note.com/ryonri",
+    "https://note.com/masa43zeals/n/nc136d3549cf9",
+    "https://dimension-note.jp/articles/interview/5576/",
+    "https://speakerdeck.com/noteinc/notenomu-zhi-sushi-jie-topurodakutomaneziya",
+    "https://www.fastgrow.jp/media_articles/5671",
+    "https://note.com/yanou/n/ne58073f9e730",
+    "https://www.enomoto.co.jp/news/%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E7%9C%81-%E9%96%A2%E6%9D%B1%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E5%B1%80%E6%A7%98-%E3%81%AE%E5%85%AC%E5%BC%8Fnote%E3%81%AB%E7%A4%BE%E9%95%B7%E3%82%A4%E3%83%B3/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "LOSMA X 投稿",
+   "results": [
+    "https://www.capind.co.jp/product/detail.php?id=263",
+    "https://x.com/LumaHQ",
+    "https://www.youtube.com/watch?v=UKnZxORQhS8",
+    "https://twitter.com/search?q=%23Los80",
+    "https://zenn.dev/microsoft/articles/3c5f6b8a2983a4",
+    "https://www.youtube.com/watch?v=UqK1B-tShBg",
+    "https://www.reddit.com/r/ROCm/comments/1ow64ws/ollama_models_hit_or_miss_on_strix_halo/?tl=ja",
+    "https://mad.mit.edu/news/mitdesignx-luma-design-innovation-studio-call-for-applications",
+    "https://github.com/wzhuang-xmu/losa"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

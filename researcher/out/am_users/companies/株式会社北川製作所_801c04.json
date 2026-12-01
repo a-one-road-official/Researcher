@@ -1,0 +1,489 @@
+{
+ "name": "株式会社北川製作所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T11:31:23.279198+00:00",
+ "official_url": "https://www.kgworks.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "神奈川県横浜市中区新山下3丁目1-18 >MAP",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　北川隆和",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "約３億円",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "１８名（パート６名）２０２６年３月現在",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "label": "採用人員",
+    "value": "各１～２名（男女問わず）",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主要事業",
+    "value": "・精密板金事業 情報映像機器、ネッワーク機器等ＩＴ関連の精密板金の試作、多品種少量短納期生産。 ・樹脂事業 試作品・少量生産品の機械加工、中量生産品の金型製作及び成型・組立加工。 ・板金金型・樹脂金型事業 板金プレスの金型、簡易金型、樹脂試作簡易金型、樹脂成型金型の設計・製作。 ・３次元計測・デザイン・プリンター事業 接触、非接触形状計測から製品設計・試作・金型設計の一貫業務。 ・３次元映像制作・フィギュア製作支援事業 映画、ＣＭ等のＣＧ用造形品の計測とＣＡＤ化業務。",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主取引先 (敬称略)",
+    "value": "株式会社日立製作所グループ２２社 東京エレクトロンデバイス 株式会社 株式会社 第一 ソニー 株式会社 海洋電子工業 株式会社 エブレン 株式会社 ＮＴＴエレクトロニクス 株式会社 アルパインマーケティング 株式会社 株式会社 浅野 株式会社 守谷商会 株式会社 多摩川電子 アライドテレシス株式会社 東邦電気株式会社 マクセルフロンティア株式会社 株式会社 東芝（火力・原子力） エレマテック株式会社 ＪＦＥプラントエンジ株式会社 有富設計株式会社 ドルマカバジャパン 株式会社 東京電力ホールディングス 株式会社 フェンディジャパン 株式会社 株式会社 ＬＩＸＩＬ ゼット・エフ・ジャパン 株式会社 株式会社ニューテック ブローゼジャパン株式会社 ストラパック株式会社 日本電計株式会社 ほか取引先９００社超 株式会社日立製作所グループ２２社 東京エレクトロンデバイス 株式会社 株式会社 第一 ソニー 株式会社 海洋電子工業 株式会社 エブレン 株式会社 ＮＴＴエレクトロニクス 株式会社 アルパインマーケティング 株式会社 株式会社 浅野 株式会社 守谷商会 株式会社 多摩川電子 アライドテ",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "label": "最終納入先",
+    "value": "防衛省、警察庁、ＪＲ、超伝導システム科学研究センターなど",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "超速試作や特急対応は、３Ｄでは掴めない臨場感を即座に実感出来るので製品化への開発期間短縮に向け即断即決が可能になります",
+    "url": "https://www.kgworks.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は機械、金型、治工具、ソフト（伝達・教育）という総合力で『製品そのものが営業である』と捉え、試作の段階から量産を見据えたアドバイスをする提案型企業であり続けたいと努力しています",
+    "url": "https://www.kgworks.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、造り続けてきた「モノ」は単なる「製品」ではなく「営業」という表現に置き換えられる「商品」です",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "製品自身が「営業」となりお客様が自然拡大していく満足、お客様から頂戴する「笑顔」「感謝の言葉」への充足感が糧となり誠意を持って日々努力する",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "接触、非接触形状計測から製品設計・試作・金型設計の一貫業務",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わるＣＳＲ活動に関して適用されるコンプライアンスを順守します",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "「結果を表示するボタン」で該当する製品が表示されます",
+    "url": "https://www.kgworks.co.jp/combination/",
+    "pass": 1
+   },
+   {
+    "quote": "持込みの既製品に各種の追加工をお請けします",
+    "url": "https://www.kgworks.co.jp/productcase/details.php?d=1000213",
+    "pass": 1
+   },
+   {
+    "quote": "※ 掲載の追加工製品は、ご依頼から納品まで４営業日です",
+    "url": "https://www.kgworks.co.jp/productcase/details.php?d=1000213",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "超速試作や特急対応は、３Ｄでは掴めない臨場感を即座に実感出来るので製品化への開発期間短縮に向け即断即決が可能になります",
+    "url": "https://www.kgworks.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は機械、金型、治工具、ソフト（伝達・教育）という総合力で『製品そのものが営業である』と捉え、試作の段階から量産を見据えたアドバイスをする提案型企業であり続けたいと努力しています",
+    "url": "https://www.kgworks.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "情報映像機器、ネッワーク機器等ＩＴ関連の精密板金の試作、多品種少量短納期生産",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・少量生産品の機械加工、中量生産品の金型製作及び成型・組立加工",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "板金プレスの金型、簡易金型、樹脂試作簡易金型、樹脂成型金型の設計・製作",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "接触、非接触形状計測から製品設計・試作・金型設計の一貫業務",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "少量板金（複合機、タレパン）",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄ-ＣＡＤ【TopSolid】及び特注ＣＡＭを制作導入",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "『量産を視野に入れて、試作の形状から設計変更や再設計が可能か』",
+    "url": "https://www.kgworks.co.jp/productcase/?c=104",
+    "pass": 1
+   },
+   {
+    "quote": "１９８３年頃の顧客要求は、『朝イチで手書き図面をＦＡＸするから夕方に試作が欲しい』というスピード感でした",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作に係わる仮型を外注していたのでは、最低でも５日、たて混んでいれば２週間を要します",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   },
+   {
+    "quote": "１００年の歴史のなかで本金型を製作してきたノウハウが、超速試作の為の仮型内製工程に生き続けています",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金試作、機械加工試作、樹脂加工試作、３Ｄプリンター、各種追加工",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   },
+   {
+    "quote": "超速試作個数 １個～ 少量生産個数 ～１０００個",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   },
+   {
+    "quote": "超速試作最短実績 ２時間～ 緊急対策品など少量生産日数（１０００個程度） ～２週間",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   },
+   {
+    "quote": "設計から仮型製作、プレス加工まで社内生産し超特急試作に対応しています",
+    "url": "https://www.kgworks.co.jp/productcase/details.php?d=1000213",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は機械、金型、治工具、ソフト（伝達・教育）という総合力で『製品そのものが営業である』と捉え、試作の段階から量産を見据えたアドバイスをする提案型企業であり続けたいと努力しています",
+    "url": "https://www.kgworks.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・少量生産品の機械加工、中量生産品の金型製作及び成型・組立加工",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "板金プレスの金型、簡易金型、樹脂試作簡易金型、樹脂成型金型の設計・製作",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "接触、非接触形状計測から製品設計・試作・金型設計の一貫業務",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛省、警察庁、ＪＲ、超伝導システム科学研究センターなど",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "メッキ（各種、防衛六価）",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "図面のない工作物(モックアップ、金型、芸術品、重要文化財)や人体、固形生命体などのリバース(復元、コピー、開発)に活用されています",
+    "url": "https://www.kgworks.co.jp/productcase/",
+    "pass": 1
+   },
+   {
+    "quote": "図面のない工作物(モックアップ、金型、芸術品、重要文化財)や人体、固形生命体などのリバース(復元、コピー、開発)に活用されています",
+    "url": "https://www.kgworks.co.jp/productcase/?c=102",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な製造ノウハウ（板金、樹脂、金型、組立）を理由に、多くのアドバイスを求められ設計部門を設けました",
+    "url": "https://www.kgworks.co.jp/productcase/?c=104",
+    "pass": 1
+   },
+   {
+    "quote": "『樹脂金型は着工しているので、設計変更を板金側にすることで追加コストを抑えられないか』",
+    "url": "https://www.kgworks.co.jp/productcase/?c=104",
+    "pass": 1
+   },
+   {
+    "quote": "想定以上のスピードで提供すべく３Ｄを追及し、仮金型も社内製作しています",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   },
+   {
+    "quote": "１００年の歴史のなかで本金型を製作してきたノウハウが、超速試作の為の仮型内製工程に生き続けています",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "板金プレスの金型、簡易金型、樹脂試作簡易金型、樹脂成型金型の設計・製作",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス（ＳＵＳ、アルミ、チタン）",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型（射出成型、注型成型、）",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂塗装（アクリル、ピアノブラック）",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "設計部門（機構設計、樹脂設計、強度解析、熱解析）を新設",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な製造ノウハウ（板金、樹脂、金型、組立）を理由に、多くのアドバイスを求められ設計部門を設けました",
+    "url": "https://www.kgworks.co.jp/productcase/?c=104",
+    "pass": 1
+   },
+   {
+    "quote": "『要求される機能を目標価格にするために、材質や工法を含め新設計できるか』",
+    "url": "https://www.kgworks.co.jp/productcase/?c=104",
+    "pass": 1
+   },
+   {
+    "quote": "『樹脂金型は着工しているので、設計変更を板金側にすることで追加コストを抑えられないか』",
+    "url": "https://www.kgworks.co.jp/productcase/?c=104",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金試作、機械加工試作、樹脂加工試作、３Ｄプリンター、各種追加工",
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "映画、ＣＭ等のＣＧ用造形品の計測とＣＡＤ化業務",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "ＲＰＤ（光造形法、粉末法）",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM2 measure",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM2 measure 10",
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kgworks.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/combination/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/?c=102",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/?c=104",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/?c=103",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/details.php?d=1000213",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi2-bg.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/setubi.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi4-bg.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kgworks.co.jp/productcase/images/catnavi3-bg.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "北川製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "北川製作所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "北川製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 北川製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 北川製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 北川製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 北川製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "北川製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "北川製作所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像10件／外部0頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像10件／外部0頁・検索9回）"
+ }
+}

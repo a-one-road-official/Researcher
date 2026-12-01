@@ -1,0 +1,1333 @@
+{
+ "name": "Nordic ID",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T11:13:31.636024+00:00",
+ "official_url": "https://www.nordicid.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Are you not 100% sure in which of your stock locations across the globe your products are?",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "There are many ways to lose a product: in transit, by theft, or by being lost in a corner of your warehouse. You can prevent this with different RFID innovations.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Have proof of your deliveries",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Is someone complaining even though you are sure you sent everything? Automated proof of delivery ensures that all products end up exactly where they should be.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A grocery retail chain wanted to speed up the checkout process to reduce wait times and optimise the customer experience. We implemented our full-fledged self-checkout system into the stores, allowing customers to scan an entire shopping cart or bag in one go, accelerating the checkout process significantly.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A delivery company wanted to find a way to prevent parcel loss and delivery errors, allowing them to minimise revenue loss and keep their customers satisfied. Implementing an RFID installation into the delivery van allowed couriers to better track cargo and ensure that all goods are loaded and no parcels get lost.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the contact form and we’ll provide you with the right RFID solution for your use case.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Work with our team of RFID experts to create a new industry standard. With our four decades of RFID experience and Brady’s top-of-the-line RFID products, we’ll help you build an RFID solution your competitors will want to imitate for years to come.",
+    "url": "https://www.nordicid.com/about-us/distributors/",
+    "pass": 1
+   },
+   {
+    "quote": "Struggling to manage your flow and count of items? Based on deep customer insights, we developed RADEA.IO (Real-Time Data on Enterprise Assets), a modular IoT platform that provides real-time data on item location, counts and flows.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Your digitally visible assets are accurately tracked, enabling you to optimise every aspect of your business. Select the exact modules that fit your needs and experience the advantages of total process transparency.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "After almost 4 decades of working with retail customers, no one understands your pressures better. We understand the time and money saved when you have a real-time, 99 % accurate overview of your inventory from production to point of sale.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Your salespeople are more productive when engaged with customers. However, customers tell us your people struggle with the amount of time routine tasks take.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "We can help you solve this problem with our RFID self-service retail solutions. With total transparency on the flow of items, you can release sales staff to work with customers, improve customer experiences, avoid out‐of‐stock situations, and sell more.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart technologies mean that you can remotely sell or rent goods in a totally secure, cost-efficient, and scalable way. The flexibility of an automated shop lets you prosper in locations that wouldn’t be possible for a traditional store. You’ll reach new customers as your store is always open and simple to maintain.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Accurate inventory management starts with reliable item data collection. Our high-grade Nordic ID Technology is used within a full range of Brady professional item tracking and data capture tools: wearable mobile and fixed RFID readers and writers.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the contact form and we’ll provide you with the right RFID solution for your use case.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Making smarter products with Nordic ID Technology",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Didn’t find any suitable RFID option on the market to solve your problems?",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you need a standalone product or a complete system, we will guide you from A to Z and provide you with a solution fully tailored to your requirements.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A grocery retail chain wanted to speed up the checkout process to reduce wait times and optimise the customer experience. We implemented our full-fledged self-checkout system to the stores, allowing customers to scan an entire shopping cart or bag in one go, accelerating the checkout process significantly.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A delivery company wanted to find a way to prevent parcel loss and delivery errors, allowing them to minimise revenue loss and keep their customers satisfied. Implementing an RFID installation into the delivery van allowed couriers to better track cargo, ensuring all goods are loaded and no parcels get lost.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "An ambulance service-provider needed a way for real-time tracking of life-saving medical equipment to avoid losses or misplacements during transport. By adding our RFID solution within the ambulance, the inventory can easily be checked and the personnel inside is alerted in case something is missing.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Firefighting services wanted to automate the inventory of warehouse stock, fire trucks, and protective gear to save time and reduce errors. The firefighters’ protective equipment and tools were RFID labelled, allowing them to be tracked real time to ensure that the right equipment is available during an intervention.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A warehouse wanted to track warehouse personnel and assets to considerably reduce inefficiencies and the number of lost items. The goods were fitted with RFID labels and security gates were placed on strategic locations within the warehouse, improving tracking of personnel and items.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the contact form and we’ll provide you with the right RFID solution for your use case.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Nordic ID Technology is more than a technology provider—we’re a partner for businesses ready to evolve. With innovation at our core, we’re here to help you reimagine how you operate.",
+    "url": "https://www.nordicid.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the contact form and we’ll provide you with the right RFID solution for your use case.",
+    "url": "https://www.nordicid.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.nordicid.com/wp-content/uploads/nordic-id-nur-05wl2-rfid-module_datasheet_eu_v1006.pdf",
+    "url": "https://pdf.directindustry.com/ja/pdf/nordic-id-11561.html",
+    "pass": 3
+   },
+   {
+    "quote": "Boise, Idaho - Kathy's life ended too soon on April 26,2022 after more than 5 ... and in the winter, she enjoyed Nordic (Skate) skiing,...",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "The new museum evokes innovative designs from Nordic artists of the present",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of radio frequency identification technologies designed to enhance visibility and efficiency in various operations. The company's platform provides robust tracking, automated proof of delivery, and real-time monitoring, enabling industries like logistics and retail to optimize their processes and prevent losses.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "This information is available in the PitchBook Platform. To explore Nordic ID‘s full profile, request access.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Lincolnshire, IL",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": ", a Corporation company based in Lincolnshire, IL.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": ". The deal was made on 12-Apr-2024.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "12-Apr-2024",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Printing Services (B2B)",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Is Nordic ID a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "[Complete Guide] How to Eliminate Face Distortion and Style Drift Across 26 Consecutive Cuts: AI MV Production Pros Reveal Character and Tone Consistency Techniques｜indo1999",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Complete Guide] How to Eliminate Face Distortion and Style Drift Across 26 Consecutive Cuts: AI MV Production Pros Reveal Character and Tone Consistency Techniques",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When using AI video generation tools, haven't you ever experienced this kind of despair?",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"When I tweaked the prompt to change the outfit, even the facial bone structure instantly collapsed.\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many of the tools currently buzzing as \"cinematic quality AI video\" are actually just outputting short, isolated 5-to-8-second cuts. However, if you try to produce a full-length music video (MV) for an entire song, you must seamlessly connect at least 20 to 30 consecutive scenes with",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Remarkably, the only visual information provided by the user was a single \"character reference photo.\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From just this single photo, how were 26 cuts with different angles, different outfits, and different lighting environments generated and woven into a single cohesive video without a single cut suffering from \"facial distortion\"?",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 1: Why Does Drawing Faces via Prompts Lead to Breakdown?",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"meticulously writing out the character's physical appearance in the prompt for every single cut.\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, no matter how precisely you write text like \"a woman in her 20s with Nordic features, brown medium bob, almond-shaped eyes, a melancholic expression...\", in the latent space of a diffusion model, text is merely a \"guidance of probability distribution.\" If the seed value or angle changes, sampling a different face every time is a mathematical certainty.",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Therefore, the approach we adopted was",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Struggle locating your items in your warehouse?",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "There are many ways to lose a product: in transit, by theft, or by being lost in a corner of your warehouse. You can prevent this with different RFID innovations.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a leading European manufacturer of high-grade RFID solutions. Our R&D team is fully dedicated to RFID, staying on top of innovations and new solutions to ensure we can always meet your changing needs. For nearly 4 decades, we’ve helped companies from different industries find the right RFID solution for their unique needs and circumstances.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "RFID Solutions & PaaS for Retail, Manufacturing and Asset Pooling",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Firefighting services wanted to automate the inventory of warehouse stock, fire trucks, and protective gear to save time and reduce errors. The firefighters’ protective equipment and tools were RFID labelled, allowing them to be tracked real time to ensure that the right equipment is available during an intervention.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A warehouse wanted to track warehouse personnel and assets to considerably reduce inefficiencies and the number of lost items. The goods were fitted with RFID labels and security gates were placed on strategic locations within the warehouse, improving tracking of personnel and items.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nordic ID. The two-tier and three-tier manufacturers can be included in the report, upon customization request from the client. However, this can be...",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A delivery company wanted to find a way to prevent parcel loss and delivery errors, allowing them to minimise revenue loss and keep their customers satisfied. Implementing an RFID installation into the delivery van allowed couriers to better track cargo and ensure that all goods are loaded and no parcels get lost.",
+    "url": "https://www.nordicid.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The solution gives you visibility on each article you own – anywhere, at any time. When it is ready for washing, when it enters and leaves your laundry, arrives at your customer, and at every step in between.",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "A delivery company wanted to find a way to prevent parcel loss and delivery errors, allowing them to minimise revenue loss and keep their customers satisfied. Implementing an RFID installation into the delivery van allowed couriers to better track cargo, ensuring all goods are loaded and no parcels get lost.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "正式名はMedea UHF RFID Adaptive Cross Dipole One-series",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "正式名はMedea UHF RFID Cross Dipole",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Cross Dipole型は放射出力ERP 1W・読取距離の目安5m、IP54、標準バッテリーで高負荷時最大30時間",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID Merlin UHF RFID Cross Dipole",
+    "url": "https://pdf.directindustry.com/ja/pdf/nordic-id-11561.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisitions (2)",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "To view Nordic ID’s complete acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID has 62 total employees.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "What is Nordic ID’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Nordic ID is",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "When was Nordic ID acquired?",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID was acquired on 21-May-2021.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Who acquired Nordic ID?",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID was acquired by",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Even for community-acquired pneumonia, treating with oral antibiotics within the care facility is the first-line choice if it is not severe.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Denmark, reporting to the municipality is mandatory for all restraints carried out exceptionally; the City of Copenhagen received 287 reports in 2024 (compared to 368 in 2023).",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you need to get in touch with a partner, please contact us",
+    "url": "https://www.nordicid.com/about-us/distributors/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to learn more »",
+    "url": "https://www.nordicid.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nordic ID RFIDリーダー・アンテナの選び方｜アジアメインディストリビューター｜シェン・ヒーロー株式会社",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "シェン・ヒーローはアジアメインディストリビューターとして、日本電波法認証取得製品の提供、SDK無償提供、技術サポートを一貫して提供しています",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic IDのリーダーとアンテナ・拡張機器を、形・接続・読取距離・保護等級・日本向け型番の記載で比べられます",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "記載あり（920MHz帯の中国・日本向け型番 HTH00011・HTH00012）",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Ethernet付きの旧日本向け型番は2018年12月に販売終了の告知）",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本向け型番の記載」は、メーカーが公開している資料で確認できた記載です",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー資料に日本向け（920MHz帯）型番の記載があるのはHH85です",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー資料に日本向け型番の記載があるのはFR22です（当社は2022年10月に、構内無線局の認証済みとして国内販売開始を発表しています）",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "早見表に載せた現行のリーダー10機種のうち、メーカーの公開資料で日本向け型番の記載を確認できたのは、HH85（920MHz帯の中国・日本向け型番HTH00011・HTH00012）とFR22（B-FR22-RFID-RDR-JP）です",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー資料には、日本の無線局の区分の記載がありません（当社の販売開始時の発表では、EXA21を特定小電力、HH83・HH85・FR22を構内無線局の区分でご案内しています）",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "日本向けの構成が特定小電力無線局（出力0.25W以下）として認証されていれば、利用者の免許・登録の手続きは不要です",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語版Keyboard Wedgeの紹介",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の電波法認証（免許局・特定小電力を含む）",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "シェン・ヒーローの日本語画面で、接続・テスト・入力を案内します",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "シェン・ヒーローが提供・サポートする日本語検証版の画面例",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の電波法（特定小電力・構内無線局）に対応した製品ラインアップも充実しています",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic IDの製品は日本国内で使えますか？",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー資料に日本向け型番の記載があるのはHH85です",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Windowsで読み取ったタグ番号を入力欄へ送る日本語版Keyboard Wedgeもご案内しています",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "読み取る物・距離・組み合わせる端末や設置場所をお知らせいただければ、日本向け構成を確認して機種をご提案します",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID STIX USB接続UHF RFIDリーダー｜シェン・ヒーロー株式会社",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカーの現行資料の周波数はETSI（865.6〜867.6MHz）とFCC/IC（902〜928MHz）で、日本向けの型番・周波数の記載はありません",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "現在の日本向けの型番・構成は見積時に確認します",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカーの現行資料に日本向けの型番・周波数の記載なし",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は2013年8月に新電波法対応として販売開始を発表（現在の日本向けの型番・構成は見積時に確認）",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "なし（旧日本向け型番 NPA00035・NPA00036 は2018年に販売終了告知）",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本向け型番の記載」はメーカー公開資料で確認できた記載です",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "現在の日本向けの型番・構成と認証は見積時に確認します",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "STIXの対応周波数は？日本で使えますか？",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "現在の日本向けの型番・構成は、見積時に当社がメーカーに確認します",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "日本向け型番の有無と出力の区分は、メーカーに確認したうえでお見積りします",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "Is It True That \"the Nordic Countries Protect Dignity, While Japan Practices Excessive Life Extension\"? -Comparing End-of-Life Care Using Primary Sources-｜dr_kohjimiyazaki",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is It True That \"the Nordic Countries Protect Dignity, While Japan Practices Excessive Life Extension\"? -Comparing End-of-Life Care Using Primary Sources-",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"The Nordic welfare states respect human dignity. Japan practices excessive life extension that disregards dignity.\"",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Japan really practicing \"excessive life extension that disregards dignity\"?",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Looking at three countries—Sweden, Denmark, and Japan—I collected and compared only official agency statistics and official guidelines, summarizing what could be confirmed and what could not.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Furthermore, the dichotomy of \"the Nordic countries respecting dignity, Japan disregarding dignity\" does not hold up. The official views of Japanese academic societies also point in the same direction as the Nordic countries. The 2025 position statement is an extension of that trend. The remaining difference lies not in their views, but in the number of implementations and systemic structures.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, among people who passed away in 2023, 64.4% died in hospitals and 1.3% in clinics. Combined, that is 65.7%. About two-thirds died in medical institutions. Nursing homes accounted for 11.5%, integrated facilities for medical and long-term care and long-term care health facilities accounted for 4.0%, and home accounted for 17.0% [2].",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are about 656,000 recipients of services in special nursing homes for the elderly, and residents with long-term care needs levels 4 and 5 make up about 70% of the total [7]. Just like in the Nordic countries, residents in Japan have high care needs.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The very fact that only outdated figures are available publicly seems to reflect Japan's \"lack of visibility.\"",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, the billed frequency of gastrostomy placement procedures was 64,358 in fiscal 2014 and 53,414 in fiscal 2016; thereafter, it hovered in the 53,000 to 55,000 range, reaching 51,622 in fiscal 2022 [9].",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Converted per 100,000 population, Japan's number of placements is approximately 41, which is about 1.8 times that of Sweden.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, because the comparison years differ (fiscal 2022 for Japan, 2019 for Sweden) and the scope of surgeries counted is not identical, please read this as a rough reference.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 4: Official Stances in Japan Are Also Approaching Those of the Nordic Countries",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What about Japan? The Ministry of Health, Labour and Welfare guidelines (revised in 2018) are centered around a procedure (process) in which the person's wishes are verified and the family discusses them with the medical and care team.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Japan Geriatrics Society issued a new position statement in June 2025.",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nordic ID製品 | アジアメインディストリビューター | シェン・ヒーロ... — シェン・ヒーローは、Nordic ID社のアジアメインディストリビューターです。 Nordic 北欧フィンランド発の洗練されたデザインと優れた機能性を兼ね備えた小型・軽量設計で、アパレル店舗やオフィスなど省スペース環境での導入に最適です。",
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID STIX USB接続UHF RFIDリーダー｜シェン・ヒーロー株式会社With Nordic ID's RFID solutions you have visibility on everythingNORDIC IDのすべてのカタログと技術パンフレットSupport - Nordic IDNordicID｜メーカー｜株式会社RYODENNordic ID RFIDアプリ - App Store — Nordic ID STIXは、53×79×7mm・22gの超小型USB接続UHF帯RFIDリーダーです。 特定小電力対応でプラグアンドプレイ接続。 読取距離調節機能搭載。 店舗販売、文書管理、入退出管理に最適。 PC/Android対応でコストパフォーマンスに優れたエントリーモデルです。 Nordic ID Technology powers a wide portfol",
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "pass": 3
+   },
+   {
+    "quote": "With Nordic ID's RFID solutions you have visibility on everything — Nordic ID Technology powers a wide portfolio of high-quality RFID devices that offer unparalleled reliability and performance, backed by European R&D and continuous innovation.",
+    "url": "https://www.nordicid.com/",
+    "pass": 3
+   },
+   {
+    "quote": "NORDIC IDのすべてのカタログと技術パンフレット — NORDIC ID EXA51 2 ページ NORDIC ID EXA31 2 ページ Nordic ID Sampo S1 One-series 1 ページ Nordic ID Merlin HF RFID Blade 2 ページ Nordic ID Merlin UHF RFID 2 ページ Nordic ID Merlin UHF RFID Cross Dipole 2 ページ Nordic ID Medea 2 ページ",
+    "url": "https://pdf.directindustry.com/ja/pdf/nordic-id-11561.html",
+    "pass": 3
+   },
+   {
+    "quote": "Support - Nordic ID — Contact information For technical enquiries regarding Nordic ID Technology devices or software development, please contact our Technical Support",
+    "url": "https://www.nordicid.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "With Nordic ID's RFID solutions you have visibility on everything — With RFID you have visibility on everything that is important to you, whether it is your reindeers, products, or logistics chain.",
+    "url": "https://www.nordicid.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Support - Nordic ID — Discover more about Nordic ID's comprehensive Support for You!",
+    "url": "https://www.nordicid.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic | 加賀デバイス株式会社Nordic ID製品 | アジアメインディストリビューター | シェン・ヒーロ...Nordicセミコンダクター正規代理店 — Nordic社最新情報の更新、デモ機情報配信、セミナーのご案内などの情報を定期的にお届けします. シェン・ヒーローは、Nordic ID社のアジアメインディストリビューターです。 Nordic 北欧フィンランド発の洗練されたデザインと優れた機能性を兼ね備えた小型・軽量設計で、アパレル店舗やオフィスなど省スペース環境での導入に最適です。 Nordic Semiconductorの正規代理店・販売パートナー一覧です。",
+    "url": "https://www.kgdev.co.jp/products/nordic/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Customers: Read Nordic ID's RFID Case Studies — Nordic ID Technology powers a broad portfolio of high-quality Brady RFID devices that are widely used in various applications and industries. Read our use cases to discover how we’ve helped transform our customers.",
+    "url": "https://www.nordicid.com/our-customers/",
+    "pass": 3
+   },
+   {
+    "quote": "Patrick Roger Customer Case Study: download the case study — How did Nordic ID help Patrick Roger improve their inventory management processes? Download the customer case study to learn more!",
+    "url": "https://www.nordicid.com/patrick-roger-customer-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Self-Checkout Case Study Insights | PDF | Point Of Sale ... — The Nordic ID self-checkout system, which uses RFID to scan an entire cart at once, has proven accurate and fast in multiple pilots, with customers preferring it even without queues.",
+    "url": "https://www.scribd.com/document/716233083/Nordic-ID-Self-Checkout-Case-Study-2",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID – Company Insights & Financial Strength – 2026 — Nordic ID's foundation includes estimated revenue of $7.3M, team of around 50+ employees, located in Salo, ensuring a stable trajectory.",
+    "url": "https://compworth.com/company/nordic-id",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID Information - RocketReachNordic ID: Revenue, Competitors, Alternatives - growjo.comNordic ID 2026 Company Profile: Valuation, Investors ...Nordic ID - 2026 Company Profile, Funding & Investors | The ...Nordic Revenue, Funding & ValuationNordic ID - Products, Competitors, Financials, Employees ... — Nordic ID is an IT Services and IT Consulting, Software General, and Information Technolog",
+    "url": "https://rocketreach.co/answers/what-is-the-annual-revenue-of-nordic-id_b5c69dd8f42e0c96",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID: Revenue, Competitors, Alternatives - growjo.com — Nordic ID is the leading European solution provider for rapid and accurate item tracking and tracing. We are passionate to grow and bring a digital soul to every item on the internet using proven RAIN RFID technology.",
+    "url": "https://growjo.com/company/Nordic_ID",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID 2026 Company Profile: Valuation, Investors ...Nordic ID - 2026 Company Profile, Funding & Investors | The ...Nordic Revenue, Funding & ValuationNordic ID - Products, Competitors, Financials, Employees ... — Information on acquisition, funding, investors, and executives for Nordic ID. Use the PitchBook Platform to explore the full profile. Sep 13, 2026 · Founded in 1986 and based in Salo,",
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID - 2026 Company Profile, Funding & Investors | The ... — Sep 13, 2026 · Founded in 1986 and based in Salo, Finland, Nordic ID operates in the RFID technology sector. Hardware such as handheld readers, antennas, and reader modules is offered, along with enhancements and a cloud-based platform for real-time item tracking, inventory counts, and flow monitoring.",
+    "url": "https://www.thecompanycheck.com/company/b/nordic-id/f9vyw3k3x51kpevmp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[Complete Guide] How to Eliminate Face Distortion and Style ... This time, using the 2.5-minute song \"Love Story\" as our subject, we conducted an experiment to autonomously generate a full-length 26-cut MV in an extremely delicate, cool tone: Nordic minimalism (nordic_minimalism). Remarkably, the only visual information provided by the user was a single \"character reference photo.\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is It True That \"the Nordic Countries Protect Dignity, While ... \"The Nordic welfare states respect human dignity. Japan practices excessive life extension that disregards dignity.\" The origin of this text is the book \"There Are No Bedridden Elderly in the West\" (Chuokoron-Shinsha, 2015), co-authored by physicians Kenji Miyamoto and Reiko Miyamoto [1]. Based on records of visits to facilities in E",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[Complete Guide] How to Eliminate Face Distortion and Style Drift Across 26 Consecutive Cuts: AI MV Production Pros Reveal Character and Tone Consistency Techniques｜indo1999",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Complete Guide] How to Eliminate Face Distortion and Style Drift Across 26 Consecutive Cuts: AI MV Production Pros Reveal Character and Tone Consistency Techniques",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When using AI video generation tools, haven't you ever experienced this kind of despair?",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"In the first cut, I miraculously got an adorably cute character, but in the next angle, they turned into a completely different person.\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"When I tweaked the prompt to change the outfit, even the facial bone structure instantly collapsed.\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"While character close-ups are photorealistic, only the establishing shots (scenery) of the city stand out awkwardly in an anime style.\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many of the tools currently buzzing as \"cinematic quality AI video\" are actually just outputting short, isolated 5-to-8-second cuts. However, if you try to produce a full-length music video (MV) for an entire song, you must seamlessly connect at least 20 to 30 consecutive scenes with",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"the exact same character\" and \"the exact same tone (art style)\"",
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is It True That \"the Nordic Countries Protect Dignity, While Japan Practices Excessive Life Extension\"? -Comparing End-of-Life Care Using Primary Sources-｜dr_kohjimiyazaki",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is It True That \"the Nordic Countries Protect Dignity, While Japan Practices Excessive Life Extension\"? -Comparing End-of-Life Care Using Primary Sources-",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, I'm Dr. K (Doctor Koji).",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On social media, posts like this often circulate:",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"In Denmark and Sweden, there are no bedridden elderly people. They don't insert feeding tubes, nor do they give IV drips. Even if someone develops pneumonia, antibiotics are administered only as oral medication. That's why physical restraints are unnecessary, too. Most people pass away before becoming bedridden.\"",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "And it continues like this:",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"The Nordic welfare states respect human dignity. Japan practices excessive life extension that disregards dignity.\"",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The origin of this text is the book \"There Are No Bedridden Elderly in the West\" (Chuokoron-Shinsha, 2015), co-authored by physicians Kenji Miyamoto and Reiko Miyamoto [1].",
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nordic ID Technology, by Brady - LinkedIn Nordic ID Technology powers a wide portfolio of high-quality RFID devices that offer unparalleled reliability. | We are a leading European manufacturer of high-grade RFID solutions.",
+    "url": "https://www.linkedin.com/company/nordic-id",
+    "pass": 3
+   },
+   {
+    "quote": "We’re now Nordic ID Technology – learn more on our new ... We are now Nordic ID Technology! 🎉 Going forward, we’re fully committed to providing RFID solutions that answer your specific business needs. What does this mean for you?",
+    "url": "https://www.linkedin.com/posts/nordic-id_were-now-nordic-id-technology-learn-more-activity-7328374569579253760-jIFQ",
+    "pass": 3
+   },
+   {
+    "quote": "Siri Lund – CEO Nordic ID | LinkedInNORD ID | LinkedInMika Karttunen - Nordic ID | LinkedInHenri Ojanen - Business Controller at Nordic ID | LinkedInPT Nordic Solusi Indonesia - LinkedIn CEO Nordic ID · Erfaring: Nordic ID · Utdanning: University of Oslo (UiO) · Sted: Kristiansund · 491 forbindelser på LinkedIn. Vis Siri Lunds profil på LinkedIn, et faglig fellesskap... NORD ID | 2,564 followers o",
+    "url": "https://no.linkedin.com/in/siri-lund-4035b435",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nordic ID | Salo - FacebookNordic Id - FacebookNordic ID - Want to learn more about Nordic ID S/MART and ...ID Nordic | Oslo - FacebookNordic-ID | Kristiansund - FacebookNordic ID Radea is a modular IoT-platform providing real-time ...Nordic ID - RFID is the smarter way to track assets and ... Apr 9, 2024 · We designed the Nordic ID EXA21 to make on-the-go data reading easier and more comfortable ",
+    "url": "https://www.facebook.com/NordicIDsolutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic Id - Facebook Nordic Id is on Facebook. Join Facebook to connect with Nordic Id and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/p/Nordic-Id-61571485920660/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic ID - Want to learn more about Nordic ID S/MART and ... Jul 25, 2019 · Want to learn more about Nordic ID S/MART and how #IoT and #RFID can change the landscape of convenience stores, grab and go markets, and more?",
+    "url": "https://www.facebook.com/NordicIDsolutions/posts/3042022039171468/",
+    "pass": 3
+   },
+   {
+    "quote": "Nordic-ID | Kristiansund - Facebook Aug 29, 2024 · Nordic-ID, Kristiansund. 310 likes · 3 were here. Et effektivt opplæringsløp på 133 dager i norsk språk og kultur for voksne innvandrere.",
+    "url": "https://www.facebook.com/p/Nordic-ID-100063488926370/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nordicid.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nordicid.com/about-us/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nordicid.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nordicid.com/our-customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nordicid.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://shenghero.co.jp/maker/nordicid/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shenghero.co.jp/product/nordicid/stix/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/nordic-id-11561.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgdev.co.jp/products/nordic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3124",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nordicsemi.com/About-us/FindDistributor/Asia-Pacific/Japan/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nordic-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgdev.co.jp/products/nordic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/716233083/Nordic-ID-Self-Checkout-Case-Study-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/nordic-id",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/answers/what-is-the-annual-revenue-of-nordic-id_b5c69dd8f42e0c96",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Nordic_ID",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/57949-93",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nordic-id",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/nordic-id_were-now-nordic-id-technology-learn-more-activity-7328374569579253760-jIFQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://no.linkedin.com/in/siri-lund-4035b435",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NordicIDsolutions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Nordic-Id-61571485920660/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NordicIDsolutions/posts/3042022039171468/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Nordic-ID-100063488926370/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nordic ID 日本 導入",
+   "results": [
+    "https://shenghero.co.jp/maker/nordicid/",
+    "https://shenghero.co.jp/product/nordicid/stix/",
+    "https://www.nordicid.com/",
+    "https://pdf.directindustry.com/ja/pdf/nordic-id-11561.html",
+    "https://www.nordicid.com/support/",
+    "https://www.ryoden.co.jp/business/maker/nordicid",
+    "https://apps.apple.com/jp/app/nordic-id-rfid/id1161741591",
+    "https://prtimes.jp/main/html/rd/p/000000170.000058804.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Nordic ID 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://www.kgdev.co.jp/products/nordic/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3124",
+    "https://www.nordicid.com/",
+    "https://www.nordicsemi.com/About-us/FindDistributor",
+    "https://www.n-denkei.co.jp/search/results/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nordic ID Japan",
+   "results": [
+    "https://www.nordicsemi.com/About-us/FindDistributor/Asia-Pacific/Japan/",
+    "https://nordic-jp.com/",
+    "https://www.nordicid.com/support/",
+    "https://www.kgdev.co.jp/products/nordic/",
+    "https://shenghero.co.jp/maker/nordicid/",
+    "https://www.nordicsemi.jp/company/distributors/",
+    "https://www.nordicid.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nordic ID manufacturing customer case study",
+   "results": [
+    "https://www.nordicid.com/our-customers/",
+    "https://www.nordicid.com/patrick-roger-customer-case-study/",
+    "https://www.scribd.com/document/716233083/Nordic-ID-Self-Checkout-Case-Study-2",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.impinj.com/library/customer-stories",
+    "https://www.translinkcf.com/wp-content/uploads/2022/03/Finland-Nordic-ID-Brady-Corporation-IT.pdf",
+    "https://www.nordicmojo.com/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nordic ID white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nordic ID founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/nordic-id",
+    "https://rocketreach.co/answers/what-is-the-annual-revenue-of-nordic-id_b5c69dd8f42e0c96",
+    "https://growjo.com/company/Nordic_ID",
+    "https://pitchbook.com/profiles/company/57949-93",
+    "https://www.thecompanycheck.com/company/b/nordic-id/f9vyw3k3x51kpevmp",
+    "https://prospeo.io/c/nordic-revenue",
+    "https://www.cbinsights.com/company/nordic-id"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nordic ID",
+   "results": [
+    "https://note.com/yasuhide1978/n/nd57d1f2b8b7f?hl=en",
+    "https://note.com/huge_rat9700/n/ncf3d800bcfbc?hl=en",
+    "https://note.com/dr_kohjimiyazaki/n/nd852859c4392?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/takeshi1230/n/necb4f5c00276?hl=en",
+    "https://note.com/nordiclog/n/ndc55e2fca515",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nordic ID",
+   "results": [
+    "https://x.com/thqnordic",
+    "https://x.com/NordicGame",
+    "https://x.com/Iddelf/status/2126349366453551396",
+    "https://x.com/aggreyamattaz",
+    "https://x.com/KOBENHAVN__",
+    "https://x.com/JayCampbell333",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nordic ID",
+   "results": [
+    "https://www.linkedin.com/company/nordic-id",
+    "https://www.linkedin.com/posts/nordic-id_were-now-nordic-id-technology-learn-more-activity-7328374569579253760-jIFQ",
+    "https://no.linkedin.com/in/siri-lund-4035b435",
+    "https://ee.linkedin.com/company/nord-id",
+    "https://fi.linkedin.com/in/mikakarttunen",
+    "https://fi.linkedin.com/in/henri-ojanen",
+    "https://id.linkedin.com/company/nordic-solutions-indonesia"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nordic ID",
+   "results": [
+    "https://www.facebook.com/NordicIDsolutions/",
+    "https://www.facebook.com/p/Nordic-Id-61571485920660/",
+    "https://www.facebook.com/NordicIDsolutions/posts/3042022039171468/",
+    "https://www.facebook.com/p/Nordic-ID-100063488926370/",
+    "https://www.facebook.com/NordicIDsolutions/videos/1503141219887420/",
+    "https://www.facebook.com/idnordic.no/",
+    "https://www.facebook.com/NordicIDsolutions/posts/rfid-is-the-smarter-way-to-track-assets-and-store-item-information-lets-explore-/785010586813224/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nordic ID note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.nordicid.com/",
+    "https://www.nordicid.com/about-us/",
+    "https://www.crunchbase.com/person/juuso-kustaa-lehmuskoski",
+    "https://www.cbinsights.com/company/nordic-id/people",
+    "https://www.bloomberg.com/profile/person/20859170",
+    "https://rocketreach.co/nordic-id-management_b5c69dd8f42e0c96"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nordic ID X 投稿",
+   "results": [
+    "https://www.nordicid.com/",
+    "https://www.nordicid.com/support/",
+    "https://github.com/orgs/NordicID/repositories",
+    "https://www.youtube.com/nordicid",
+    "https://nordicx.io/bots",
+    "https://x.com/nordic_farm/status/2083347374110589437",
+    "https://x.com/05cqfcf/status/2098946422582517982"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

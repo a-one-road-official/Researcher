@@ -1,0 +1,723 @@
+{
+ "name": "太洋工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:35:49.920702+00:00",
+ "official_url": "http://taiyo-i.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "太洋工業株式会社[医療用処置具・医療機器等のOEM製品の開発～設計～試作～量産迄一括して受託]",
+    "url": "https://taiyo-i.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は開発・設計から試作を経て、製品・半製品の形で量産まで",
+    "url": "https://taiyo-i.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに添った製品づくりのお手伝いをいたします",
+    "url": "https://taiyo-i.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成4年より当社製品作りを始め、米国向け水栓用各種カ－トリッジを生産販売するに至りました",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後、製品の多品種化・複雑化・低価格化・短納期化等のニ－ズに対応するため、開発設計及びプラスチック成形・金属プレスの内製化充実に着手",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在では受託した開発設計品の試作を経てＯDＭ製品としてお客様へ供給しております",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "今後はＯDＭ製品製作を中心に、さらにお客様のニーズに対応できる製品をお届けできますよう努力してまいります",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "取引先製品の多品種化ほか、時代のニーズに対応すべく、プラスチック成形・金属プレス・金属切削の内製化充実に着手",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品のブランド名を「UNIPROMEX」と決定",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "6 OEM 製品",
+    "url": "https://taiyo-i.com/top_catheter.jpg",
+    "pass": 2
+   },
+   {
+    "quote": "この製品に関するニュース（5）",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "これまで培ってきたFPC（フレキシブルプリント配線板）の製造技術、電子回路形成技術、精密加工技術を活かし、宇宙分野で求められる高信頼性・高品質な製品開発を推進してまいります",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "工程ごとの「強み」の向上こそが技術や品質の向上、あらたな製品開発に直結しています",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "製品ニュース一覧 (105)",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (73)",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな製品が欲しい」「あんなことは出来ないか」 漠然としたイメージにマッチする商品を",
+    "url": "https://taiyoindustry.com/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "太洋工業株式会社[医療用処置具・医療機器等のOEM製品の開発～設計～試作～量産迄一括して受託]",
+    "url": "https://taiyo-i.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は開発・設計から試作を経て、製品・半製品の形で量産まで",
+    "url": "https://taiyo-i.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後、製品の多品種化・複雑化・低価格化・短納期化等のニ－ズに対応するため、開発設計及びプラスチック成形・金属プレスの内製化充実に着手",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在では受託した開発設計品の試作を経てＯDＭ製品としてお客様へ供給しております",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "取引先製品の多品種化ほか、時代のニーズに対応すべく、プラスチック成形・金属プレス・金属切削の内製化充実に着手",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "フレキシブルプリント基板 FPC 薄型軽量・屈曲 小ロット短納期 | 太洋テクノレックス - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "フレキシブルプリント基板 FPC 薄型軽量・屈曲 小ロット短納期",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "試作1枚から量産まで対応",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "■少量の試作（研究開発用途）から量産対応までお任せください",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【TAIYO】★資料進呈★『FPCができるまで…』フレキシブルプリント基板がどのように製造されているのかご存じですか？ FPCの短納期・試作・量産メーカー、太洋工業の製造工程が資料になりました！ 教材としてご利用頂けるようにPowerPointもご用意！",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "標準的なフレキシブル基板の製造工程、少量多品種のご要望にも迅速に対応するための工夫についても少しばかり掲載しております",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "太洋テクノレックス株式会社は、フレキシブルプリント配線板(ＦＰＣ)の試作・開発とプリント配線板テストシステムのフィールドで活動し続けています",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "太洋工業株式会社[医療用処置具・医療機器等のOEM製品の開発～設計～試作～量産迄一括して受託]",
+    "url": "https://taiyo-i.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用処置具・光学機器・水栓金具等の生産をしています",
+    "url": "https://taiyo-i.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種装置・実験機・治具等、設計から製作まで致します",
+    "url": "https://taiyo-i.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療用処置具＝成形・挽物・プレス・鋳物・ロストワックス・ラバ－他",
+    "url": "https://taiyo-i.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "教材＝モック・インサ－ト成形・挽物・フォ－ミング 金型用内径六角貫通",
+    "url": "https://taiyo-i.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内では産業用温調器・光学機器・自動車用燃料噴射ポンプ等のメ－カ－へ、各種精密部品及びブロックアッシー部品を納入",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "主に医療用処置具・医療機器等の開発・製造を目的として本社に組立・検査部門及び開発技術部門を設置",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "デジタルカメラ・スマートフォン・ノートパソコン・ロボット・自動車・カーナビ・医療機器・航空宇宙 等で採用されています",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器（内視鏡、超音波診断装置、患者監視モニタ）",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "産業機器（ロボット、FA機器、半導体製造装置）",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙機器（人工衛星、衛星通信機器）",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【FPC】宇宙産業向けFPC（フレキシブル基板）｜宇宙空間での稼動想定",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【太洋テクノレックスのプレスリリース】 宇宙関連事業推進に向け株式会社WALLへ出資 FPC技術を活かし宇宙分野での事業拡大を加速",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "太洋テクノレックスは、宇宙関連事業の推進を目的として株式会社WALLへの出資を決定しました",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社WALLは、宇宙スタートアップ企業との連携や和歌山大学との共同研究を通じて、宇宙産業の振興と地域課題の解決に取り組む企業です",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は本取り組みを通じて、宇宙関連企業や研究機関とのネットワークを拡大し、技術実証や共同開発への参画機会の創出を目指します",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "これまで培ってきたFPC（フレキシブルプリント配線板）の製造技術、電子回路形成技術、精密加工技術を活かし、宇宙分野で求められる高信頼性・高品質な製品開発を推進してまいります",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "また、宇宙環境で培った技術や品質ノウハウを産業機器、検査装置、FA・ロボット分野などへ展開し、新たな事業機会の創出と技術競争力の向上を図ることで、持続的な成長と企業価値向上を目指してまいります",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "本技術は、ウェアラブル機器や医療機器に加え、高周波・高速伝送技術を必要とする次世代通信機器、AIサーバー関連機器、ADASや自動運転関連機器などへの展開が期待されています",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【TTL_展示会出展案内】第2回［九州］半導体産業展",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙産業向けFPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【宇宙探査機向け】FPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【宇宙太陽光発電】宇宙産業向けFPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【宇宙用アンテナ】宇宙産業向けFPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【宇宙ステーション】宇宙産業向けFPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【宇宙用ロボット】宇宙産業向けFPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【宇宙医療向け】宇宙産業向けFPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【衛星通信向け】宇宙産業向けFPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "【ロケット向け】FPC 軽量・高信頼性フレキ基板",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "基材材質・基材厚・基材品番：PI、LCP、MPI、フッ素複合樹脂対応",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "太洋テクノレックス公式 お問い合わせフォーム",
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 太洋工業株式会社 | TAIYO",
+    "url": "https://taiyoindustry.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "※お客様専用のお問い合わせフォームとなります",
+    "url": "https://taiyok.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "太洋工業株式会社 | 物流機器と梱包資材の製造･販売（段ボール､スト... — 太洋工業株式会社は物流機器と梱包・包装資材を製造・販売しています。 紙バンド、梱包機、ストレッチフィルム、OPPテープなどに対応。 創業70年を超える実績を基に東京・静岡を拠点に法人向けのご相談・お見積りを承ります。",
+    "url": "https://taiyoindustry.com/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱商品 | 太洋工業株式会社 | TAIYO — 段ボール 在庫品（80・100・120サイズ対応）・オーダーサイズ",
+    "url": "https://taiyoindustry.com/product",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 太洋工業株式会社 | TAIYO — 太洋工業株式会社の会社概要です。物流機器と包装資材で社会に貢献。人と社会を物流で支える会社「太洋工業株式会社」東京都港区南麻布2-13-16",
+    "url": "https://taiyoindustry.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "太洋工業株式会社 [会社概要] — 量産開始。 現代表者が太洋工業式会社を設立（資本金200万円）。 クリヤ工業の全事業を継承し、機械装置の設計・製作を開始。 増資（資本金800万円）。 水栓用各種カートリッジの米国企業への直接貿易を開始。 増資（資本金1,000万円）",
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業紹介 | 太洋工業株式会社 | TAIYO — WORK 事業紹介 資材調達の トータルサポート 包装資材以外にも、長年培って来たコネクションで様々な資材をご提供いたします。 商品を調べ、仕入先を調べ、数社問い合わせ。 その手間と時間を一括してお引き受けします。 「とりあえず太洋工業に聞いて ...",
+    "url": "https://taiyoindustry.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | 太陽工業株式会社太洋工業株式会社 | 板金加工と回転保管庫が太洋工業の事業の両輪会社概要 | 大陽工業株式会社｜大電流・高放熱基板｜装置設計・板金・... — 会社概要 数字で見る太陽工業 創業 1922年 創業年数 104年 建築物件数 （過去10年間） 27,806件 国内グループ企業 14社 その他 関連企業 9社 国内従業員数 642名 有資格者数 161名 一級建築士 構造設計一級建築士 管工事施工管理技士 建築施工管理技士 造園施工管理 ... 太洋技研が関西営業所を設立 令和元年11月 東京地裁において民事再生法の適用を申請 令和2年3月 相鐵株式会社の支援の下、新会社として再出発 令和5年4月 太洋工業が太洋技研を吸収合併。 板金加工事業部と回転保管庫事業部の2つの事業部として新たに ... 会社名 大陽工業株式会社 創業 昭和8年 設立 昭和2",
+    "url": "https://www.taiyokogyo.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "太洋工業株式会社 | 板金加工と回転保管庫が太洋工業の事業の両輪 — 太洋技研が関西営業所を設立 令和元年11月 東京地裁において民事再生法の適用を申請 令和2年3月 相鐵株式会社の支援の下、新会社として再出発 令和5年4月 太洋工業が太洋技研を吸収合併。 板金加工事業部と回転保管庫事業部の2つの事業部として新たに ...",
+    "url": "https://taiyokogyo.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 太洋工業株式会社 | TAIYO — 太洋工業株式会社のお問い合わせページです。製品に対する意見や質問を受け付けています。 こちらのページからお問い合わせください。物流機器と包装資材で社会に貢献。人と社会を物流で支える総合商社「太洋工業株式会社」",
+    "url": "https://taiyoindustry.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 太洋工業株式会社 — お問い合わせはこちらから Contact us ご質問、お見積り依頼など、お気軽にお問い合わせください。",
+    "url": "https://taiyok.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "太洋工業株式会社 [問い合わせ] — 太洋工業株式会社,神奈川県,川崎市,多摩区,栗谷,厚木市,水栓用機器,機械装置,精密部品,切削,樹脂成型,金属プレス,組立,加工,プラスチック成型,開発,設計,試作,製造,量産,プレス,医療用機器,光学機器,水栓金具,高速ラベラー,金型,OEM製品,OEM装置,代表取締役佐野 ...",
+    "url": "https://taiyo-i.com/toiawase_simple.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#太洋工業 - Search / X See posts about #太洋工業 on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/太洋工業",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "須崎 隆一 - 太洋工業株式会社のITエンジニア | LinkedIn 太洋工業株式会社のITエンジニア · 職歴: 太洋工業株式会社 · 場所: 5690821。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで須崎 隆一さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/隆一-須崎-65b065393",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "太陽工業株式会社／TaiyoKogyo Corporation | Osaka Osaka太陽工業株式会社 - Facebook太陽工業株式会社 - Facebook東洋工業株式会社 - Facebook太洋工業株式会社 - Facebook Nov 12, 2026 · 太陽工業株式会社／TaiyoKogyo Corporation, Osaka. 856 followers · 34 talking about this · 37 were here. 太陽工業は経済性、施工性、透光性、デザイン性に優れた大型膜面構造物のリーディングカンパニーです。... Sep 10, 2026 · 太陽工業は健康経営を推進しています。 下記の方針に沿って活動しています。 健康経営宣言 太陽工業株式会社はすべての社員が心身ともに健康で 個性や能力を最大限に発揮し働きがいのある会社を目 指します 健康経",
+    "url": "https://www.facebook.com/taiyokogyo/",
+    "pass": 3
+   },
+   {
+    "quote": "太陽工業株式会社 - Facebook太陽工業株式会社 - Facebook東洋工業株式会社 - Facebook太洋工業株式会社 - Facebook Sep 10, 2026 · 太陽工業は健康経営を推進しています。 下記の方針に沿って活動しています。 健康経営宣言 太陽工業株式会社はすべての社員が心身ともに健康で 個性や能力を最大限に発揮し働きがいのある会社を目 指します 健康経営方針 すべての社員が心身ともに健康で個性や能力を最大限 に発揮し ... Sep 25, 2020 · Not yet rated (0 reviews) Details. Photos. See all. Posts. 太陽工業株式会社. Sep 25, 2020 . . 延岡にある本社です。 Sep 15, 2026 · 9月1日に 株式会社フジホーム 様が関東ショールームへご来場くださいました。 お忙",
+    "url": "https://www.facebook.com/taiyogroup.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "太陽工業株式会社 - Facebook東洋工業株式会社 - Facebook太洋工業株式会社 - Facebook Sep 25, 2020 · Not yet rated (0 reviews) Details. Photos. See all. Posts. 太陽工業株式会社. Sep 25, 2020 . . 延岡にある本社です。 Sep 15, 2026 · 9月1日に 株式会社フジホーム 様が関東ショールームへご来場くださいました。 お忙しい中、関東ショールームへお越し頂きありがと うございました。 #TOYO関東ショールーム #ショールーム #展示場 #ガーデン #エクステリア #新商品 #庭 #アプローチ #舗装材 #ブロック 太洋工業株式会社",
+    "url": "https://www.facebook.com/taiyokgcom/",
+    "pass": 3
+   },
+   {
+    "quote": "太洋工業株式会社 - Facebook 太洋工業株式会社",
+    "url": "https://www.facebook.com/太洋工業株式会社-636832863064779/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://taiyo-i.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyo-i.com/jigyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyo-i.com/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyo-i.com/saiyou.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://taiyo-i.com/gaiyo_link_gry.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/link_img/jisyaseihin_bt.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/link_img/oem_bt.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/gaiyo_img.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/gaiyo_obi.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/link_img/co_gaiyo_bt.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/gaiyo_link_gry.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/gaiyo_link_gry.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/top_moencartridge.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://taiyo-i.com/top_catheter.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://taiyoindustry.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyoindustry.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyoindustry.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyoindustry.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyok.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyou-corp.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/太洋工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/隆一-須崎-65b065393",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/taiyokogyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/taiyogroup.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/taiyokgcom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/太洋工業株式会社-636832863064779/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/太洋工業",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "太洋工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://taiyoindustry.com/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/product/detail/2000604609/",
+    "http://taiyo-elc.com/business/011/",
+    "https://taiyoindustry.com/product",
+    "https://taiyok.co.jp/products/",
+    "https://www.taiyomfg.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋工業 会社概要 事業内容",
+   "results": [
+    "https://taiyoindustry.com/company",
+    "https://taiyo-i.com/gaiyo.html",
+    "https://taiyoindustry.com/about",
+    "https://www.taiyokogyo.co.jp/company/profile/",
+    "https://taiyokogyo.tech/",
+    "https://taiyo-technologies.jp/company/profile",
+    "https://www.taiyokogyo.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋工業 お問い合わせ メール",
+   "results": [
+    "https://taiyoindustry.com/contact",
+    "https://taiyok.co.jp/contact/",
+    "https://taiyou-corp.jp/contact",
+    "https://taiyo-i.com/toiawase_simple.html",
+    "https://taiyoukiso.co.jp/contact/",
+    "https://toyo-kougyou.jp/pages/5/",
+    "https://www.taiyokogyo.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 太洋工業",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-1758",
+    "https://note.com/tousi525/n/n72c796cd862a",
+    "https://note.com/capital_democra/n/n8dd6452eef50",
+    "https://note.com/tatsuya_sabato/n/n603b4e2f464e",
+    "https://note.com/tousi525/n/n4c5576ce9254",
+    "https://note.com/tousi525/n/n9b303902575a",
+    "https://note.com/mitumelab/n/nacdfcca25653"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 太洋工業",
+   "results": [
+    "https://x.com/hashtag/太洋工業",
+    "https://x.com/taiyomfg",
+    "https://x.com/_taiyokogyo",
+    "https://x.com/toyo_creative",
+    "https://x.com/_taiyokogyo/status/1890193103606431876",
+    "https://x.com/_taiyokogyo/status/2029451847748989225",
+    "https://x.com/_taiyokogyo/status/2114516771239817562"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 太洋工業",
+   "results": [
+    "https://jp.linkedin.com/company/taiyo-kogyo-corporation",
+    "https://jp.linkedin.com/in/隆一-須崎-65b065393",
+    "https://www.linkedin.com/login/",
+    "https://www.linkedin.com/pub/dir/yasuhiro/kawasaki",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://tw.linkedin.com/in/wenchi-ckig1101",
+    "https://ch.linkedin.com/in/vasee-moorthy-md-phd-21791599"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 太洋工業",
+   "results": [
+    "https://www.facebook.com/taiyokogyo/",
+    "https://www.facebook.com/taiyogroup.jp/",
+    "https://www.facebook.com/taiyokgcom/",
+    "https://www.facebook.com/太洋工業株式会社-636832863064779/",
+    "https://www.facebook.com/p/大洋工業-株式会社-100063523931955/",
+    "https://www.facebook.com/people/大洋工業-株式会社/100063523931955/",
+    "https://www.facebook.com/p/東洋工業株式会社-100050141927770/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jobtalk.jp/companies/2246/answers?question_codes=president",
+    "https://jobtalk.jp/companies/2246/answers/8562995",
+    "https://the-shashi.com/tse/6663/ceo/",
+    "https://www.taiyo-tx.com/company/message.html",
+    "https://shachojp.com/p/taiyo-technolex",
+    "https://www.nikkan.co.jp/articles/view/00730660"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋工業 X 投稿",
+   "results": [
+    "https://x.com/hashtag/太洋工業",
+    "https://taiyokogyo.tech/",
+    "https://www.youtube.com/@TAIYOINDUSTRY",
+    "https://x.com/taiyomfg",
+    "https://www.taiyokogyo.co.jp/",
+    "https://www.taiyokogyo.jp/",
+    "http://www.taiyou-kk.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像10件／外部15頁・検索9回）"
+ }
+}

@@ -1,0 +1,2219 @@
+{
+ "name": "Figure",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T11:10:58.066962+00:00",
+ "official_url": "https://figure.ai",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2022",
+    "url": "https://robot.digirise.ai/ja/companies/figure-ai",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$1.9B",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Figure is using Helix, AI that enables it to navigate unpredictable, ever-changing home environments.",
+    "url": "https://www.figure.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re hiring candidates who are hungry to make their impact across AI, engineering, and design at our headquarters in San Jose, CA.",
+    "url": "https://www.figure.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Figure is an equal opportunity employer that is committed to diversity and inclusion in the workplace. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other protected characteristic as outlined by federal, state, or local laws.",
+    "url": "https://www.figure.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "FIGURE IN THE WORKFORCE",
+    "url": "https://www.figure.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "After testing Figure in the workforce, F.03 was reimagined for home use. This version introduced numerous improvements, including a softer look and feel to better suit everyday living environments.",
+    "url": "https://www.figure.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Product First, Mission Focused",
+    "url": "https://www.figure.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our product and our mission are one in the same: to bring a commercially viable humanoid to market. We are builders, designers, and engineers united by a commitment to that mission. We avoid distraction and unrelated activities to remain laser-focused on shipping a safe, high quality product.",
+    "url": "https://www.figure.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "出典：Figure AI公式発表「F.03 Battery Development」（2025年7月17日）、「Introducing Figure 03」（2025年10月9日）、「BotQ: A High-Volume Manufacturing Facility for Humanoid Robots」（2025年3月15日）、「Ramping Figure 03 Production」（2026年4月29日）",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製品カタログ公式サイト（https://shoryokuka.smrj.go.jp/product_catalog/）の新着情報（2026年9月10日更新分を含む）を確認しましたが、ヒューマノイドロボットに関する製品カテゴリや、Figure社の製品登録は確認できませんでした",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI「F.02 Contributed to the Production of 30,000 Cars at BMW」（2025年11月19日・2026年9月14日閲覧）:",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.figure.ai/news/production-at-bmw",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI「Ramping Figure 03 Production」（2026年4月29日・2026年9月14日閲覧）:",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.figure.ai/news/ramping-figure-03-production",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "https://shoryokuka.smrj.go.jp/product_catalog/",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI「F.02 Contributed to the Production of 30,000 Cars at BMW」",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.therobotreport.com/bmw-group-deploys-figure-03-humanoid-after-tests-previous-version/",
+    "url": "https://robot.digirise.ai/ja/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.eweek.com/news/figure-03-humanoid-robot-production-helix-ai/",
+    "url": "https://robot.digirise.ai/ja/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "https://theprint.in/tech/robotics-startup-figure-ai-in-talks-for-new-funding-at-39-5-billion-valuation-bloomberg-news-reports/2496168",
+    "url": "https://robot.digirise.ai/ja/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "F.02 Contributed to the Production of 30,000 Cars at BMW",
+    "url": "https://physical-ai-rental.jp/figure-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Ramping Figure 03 Production",
+    "url": "https://physical-ai-rental.jp/figure-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03 at @f1lasvegasgrandprix",
+    "url": "https://physical-ai-rental.jp/figure-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "予約 プライム1スタジオ PRISMA WING Re:ゼロから始める異世界生活 エミリア グラス エディション 豪華版 笑顔パーツ付き 1/7 フィギュア SB78155U",
+    "url": "https://www.sodachi-toys.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "予約 threezero DLX 『トランスフォーマー/ロストエイジ』 オプティマスプライム 3Z1050 Transformers: Age of Extinction - Optimus Prime Action Figure アクション フィギュア",
+    "url": "https://www.mogandou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ホットトイズ 1/6 『プレデター』 プレデター （2.0版）［ボーナスアクセサリー付き］ MMS817 未開封新品 Predator - Predator (2.0) [With Bonus Accessories] Collectible Action Figure コレクティブル アクション フィギュア Hot Toys",
+    "url": "https://www.mogandou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Mercari Proxy shopping now on Plaza Japan, Search millions of items! →",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "from top brands. We feature one of the world’s largest selections of pop culture collectibles, from the hottest Japanese anime merch to plastic scale model kits you’ll be proud to display.",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "you’ll be proud to display.",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "[MERCARI] Prize Won In The Lottery: Mega 30th Celebration Premium Deck Set E",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "HASEPRO Haikyu!! Fluffy Face Pouch With Carabiner Number 4 Kozume Kenma",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Pokemon Card Game Pokemon TCG Battle Partners sv9 BOX (NO PROMO)",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Tamiya 15318 Mini 4WD Sprint Dash Motor",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Tamiya 15433 Mini 4WD Mach-Dash Motor Pro (Double Shaft Motor)",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Kato 24-818 Terminal Unijoiner (90cm/35' Leads) (N scale)",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Tamiya 15534 Mini 4WD Low Friction Small Dia. Low-Profile Tires (26mm) & Carbon Wheels (Fin Type)",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "We carry collectibles from a growing range of the most celebrated movies, shows, anime series, video games, and more from Japanese classics to international hits like Star Wars, Super Mario Bros., and Marvel and DC. Complete your collection, or start a new one with the latest and greatest from Japan!",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "If automotive models are your hobby, peruse our collection of premium diecast model kits and plastic scale model kits for rare vintage and modern vehicles. Don’t forget to pick up the extra parts you’ll need to customize your car.",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2004, Plaza Japan has been providing the best in authentic and hard-to-find merch, including rare action figures, toys and puzzles for all ages, and novelty goods to fans the world over, with lauded customer service and reliable shipping.",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "We strive to curate an unbeatable collection that appeals to everyone—from amateur hobby enthusiasts building their first model train kit to serious model collectors perfecting their Japanese action figure scenes. We are constantly updating our site with the hottest new products to meet our customers’ needs.",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Piapro Characters - Hatsune Miku - Figurizm Alpha - Sailor (Sega Fave)",
+    "url": "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "pass": 3
+   },
+   {
+    "quote": "Piapro Characters - Meiko - G.S. Collection - 1/7 - Vacation Ver. (Good Smile Company)",
+    "url": "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "pass": 3
+   },
+   {
+    "quote": "Digimon Adventure Movie: Bokura no War Game! - Omegamon - Precious G.E.M. - 2023 ver. - 2027 Re-release (MegaHouse) [Shop Exclusive]",
+    "url": "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "pass": 3
+   },
+   {
+    "quote": "Original - Sugar - Espresto - Sleepy Bunny, Another Color ver. (Bandai Spirits)",
+    "url": "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "pass": 3
+   },
+   {
+    "quote": "Book a demo to see how iFactory connects humanoid robot deployments to production intelligence.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "From contract signing to live production deployment",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 02 (initial) → Figure 03 (production)",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "BMW Manufacturing and Figure AI announce a commercial agreement to deploy humanoid robots at Spartanburg. The announcement is the first of its kind between a Tier-1 OEM and a humanoid robotics company for live production deployment — not research or pilot lab work.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Task Training and Safety Commissioning",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 02 robots undergo task-specific training for sheet metal panel loading at BMW's body shop workstations. Safety zones are commissioned per ISO/TS 15066 human-robot collaboration standards. MES integration is established to receive work order and vehicle build sequence data.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "With the BMW deployment in commissioning, Figure AI closes a $675M Series C round backed by Microsoft, OpenAI, Nvidia, Amazon, Intel Capital, and Jeff Bezos. The funding round — one of the largest in robotics history — validates the BMW deployment as proof of commercial viability. CEO Brett Adcock describes Spartanburg as the company's \"production proving ground.\"",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Live Production Deployment Begins",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 02 robots go live on the BMW Spartanburg body shop production line, handling sheet metal panels on an active production schedule. This marks the first time a general-purpose humanoid robot has operated on a live high-volume automotive assembly line — not a demonstration cell, but production-rate operation with real quality and throughput accountability.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI releases Figure 03, a significant hardware upgrade over Figure 02: improved hand dexterity (16-DOF vs 12-DOF), 25% greater payload capacity, extended battery runtime, and faster AI inference on-board. BMW begins transitioning the Spartanburg deployment to Figure 03, expanding the number of active units and the scope of tasks performed.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "BMW and Figure AI announce that humanoid robots have contributed to the assembly of over 30,000 vehicles at Spartanburg — a number that had not been reached by any humanoid robot deployment previously. The milestone validates not just task capability but operational durability: the robots maintained target performance across shift changes, model changeovers, and production ramp events.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Primary task — fully autonomous",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03 picks sheet metal panels from a defined rack position, orients them to the correct angle, and loads them into the body shop fixture. The task is performed at production cadence — one cycle approximately every 60–90 seconds — with a 98.7% reported success rate.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03's onboard vision system performs visual checks on panels during handling — flagging surface damage, incorrect part variants, or positional errors before they progress to the weld fixture. Quality data feeds back to BMW's quality management system via the MES integration layer.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Expanding Figure 03 operation from the current body shop zone into adjacent areas — final assembly ergonomic stations and logistics kitting — is identified as a longer-term objective dependent on task training maturity and safety framework expansion.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "The timing of Figure AI's Series C round is not coincidental. The $675M raise at a $2.6B valuation — one of the largest robotics funding rounds ever — closed in March 2024, exactly as the BMW Spartanburg deployment was transitioning from commissioning to live production. The BMW deployment was the proof of concept that unlocked the capital.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Heavy panel loading is an injury-prone task that is hard to staff. Targeting ergonomic risk creates immediate value on two dimensions: cost reduction and workforce safety — both measurable from day one.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "A robot that doesn't know what vehicle is being built, what variant is in the station, or what the production schedule says is operationally blind. BMW's integration of Figure 03 with MES work orders was fundamental to deployment success.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "出典：Figure AI公式発表「F.03 Battery Development」（2025年7月17日）、「Introducing Figure 03」（2025年10月9日）、「BotQ: A High-Volume Manufacturing Facility for Humanoid Robots」（2025年3月15日）、「Ramping Figure 03 Production」（2026年4月29日）",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI「BotQ: A High-Volume Manufacturing Facility for Humanoid Robots」（2025年3月15日・2026年9月14日閲覧）:",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "2024年の資金調達にはAmazon Industrial Innovation Fundも参加しており、資金面でも注目されています",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "T's Factory Sponge Bob Dice Cushion Friends",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "If automotive models are your hobby, peruse our collection of premium diecast model kits and plastic scale model kits for rare vintage and modern vehicles. Don’t forget to pick up the extra parts you’ll need to customize your car.",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Hololive - Himemori Luna - Lu-Knight - Nendoroid #2486 (Max Factory)",
+    "url": "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03 at BMW Spartanburg: 30,000+ Vehicle Humanoid Deployment Case Study Lessons",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Book a demo to see how iFactory connects humanoid robot deployments to production intelligence.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study — BMW Spartanburg",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03 at BMW Spartanburg: Inside the World's Most Documented Humanoid Manufacturing Deployment",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "11 months · 30,000+ vehicles · Sheet metal body shop · Figure AI Series C · The operational lessons that will define automotive humanoid scaling through 2028.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "The Context: Why BMW Spartanburg Was the Right Plant for This Experiment",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Contact iFactory to discuss humanoid integration for body shop environments.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "BMW Manufacturing Co., Spartanburg, South Carolina",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "400,000+ vehicles/year — BMW's largest plant globally",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "BMW Manufacturing and Figure AI announce a commercial agreement to deploy humanoid robots at Spartanburg. The announcement is the first of its kind between a Tier-1 OEM and a humanoid robotics company for live production deployment — not research or pilot lab work.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 02 robots go live on the BMW Spartanburg body shop production line, handling sheet metal panels on an active production schedule. This marks the first time a general-purpose humanoid robot has operated on a live high-volume automotive assembly line — not a demonstration cell, but production-rate operation with real quality and throughput accountability.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "10 Lessons From BMW Spartanburg Every Automotive Manufacturer Should Know",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "See iFactory's MES integration for humanoid robots.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "BMW transitioned from Figure 02 to Figure 03 mid-deployment. The lesson: automotive manufacturers should build hardware upgrade cycles into their humanoid deployment contracts — not assume the first platform version will be the final one.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "BMW's decision to deploy at Spartanburg — their highest-volume global plant — was a signal to the entire industry. Every other OEM's humanoid programme accelerated after this deployment became public. First-mover advantage in humanoid integration is real.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Every cycle Figure 03 completes at Spartanburg generates training data that improves the model. BMW's deployment is building Figure AI's automotive dataset — and BMW's own AI platform will accumulate proprietary performance intelligence that competitors cannot replicate without equivalent deployment time.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "The hardest part of the BMW deployment was not the robot — it was integrating task execution with MES schedules, quality systems, and safety protocols. Manufacturers who invest in this integration layer early will deploy faster and scale further.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "iFactory specialises in exactly this layer.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Book a demo to discuss humanoid deployment planning for your plant.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Apply the BMW Spartanburg Lessons to Your Plant's Humanoid Programme",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "iFactory provides the production integration layer — MES connectivity, quality data routing, and AI analytics — that made the BMW Spartanburg deployment operationally successful. Whether you are evaluating, piloting, or scaling humanoid robots, the integration architecture is where programmes succeed or stall.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Humanoid Robots Automotive Figure TESLA Aeon Comparison",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Humanoid Robots Factory Floor Figure Apollo Mercedes",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Plant OEE 58% → 82% with AI Case Study | iFactoryAi",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Condition Monitoring for Automotive Body Shop: Weld & Assembly",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "The short version of why it grew: Adcock funded a full humanoid team himself, signed BMW before the robot was finished, pulled the AI in-house after a short partnership with OpenAI, built his own factory, and sold investors on a future fleet long before that fleet existed.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "First commercial agreement, with BMW Manufacturing",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "BotQ factory announced with an initial line rated at 12,000 robots a year",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03 launches, designed for mass manufacturing and the home",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": ". The pitch was large from day one: a general-purpose humanoid for warehouses, factories and eventually homes.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "In January 2024, Figure announced its first commercial agreement, with BMW Manufacturing. The",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": ": first identify use cases, then begin staged deployment at BMW's plant in Spartanburg, South Carolina.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "that the plant would use just one robot in the first phase.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "said no Figure robots were then at the plant and no deployment timetable had been set.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "that the Amazon Industrial Innovation Fund also joined.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "5. Figure built its own factory",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Instead of relying on contract manufacturers, Figure built its own factory.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": ", a manufacturing plant whose first line would be able to build up to 12,000 humanoids a year. Figure said its supply chain could scale to 100,000 robots or 3 million actuators over four years.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": ", which invested in the round and opened its homes, offices and warehouses for data collection. In May 2026, Figure signed a",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "BMW told Forbes the 2026 project was a non-production test with two or three robots, that it had ended, and that no Figure robots were operating at the plant. BMW declined to say whether money changed hands.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "On robots, Figure says it has delivered 350+ Figure 03s, and Forbes counts about 1,000 humanoids built in total. For scale, about 7,000 humanoid robots were sold worldwide in 2025 for industrial and service use, according to International Federation of Robotics figures",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Capital pays for a factory and more robots.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Figure designs its own actuators, hands, batteries and AI, and builds robots in its own factory. Adcock's view is that a humanoid company cannot outsource the brain or the body.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Figure's named commercial customers are BMW, which has tested Figure 02 and Figure 03 robots at its Spartanburg plant, and Catalyst Brands, which signed an agreement in May 2026 to use Figure robots at its Reno distribution center. Figure also said it signed \"one of the biggest U.S. companies\" in 2025; people familiar with the matter told Forbes that customer is UPS, which has not commented.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Figure (PR Newswire): Figure announces commercial agreement with BMW Manufacturing — January 2024",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The State: South Carolina BMW plant to use humanoid robots — January 2024",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "TechCrunch: BMW will deploy Figure's humanoid robot at South Carolina plant — January 2024",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "BMW Group: Successful test of humanoid robots at BMW Group Plant Spartanburg — August 2024",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Figure: BotQ: A High-Volume Manufacturing Facility for Humanoid Robots — March 2025",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The company has delivered Figure 02 systems to paying customers by December 2024 and received a 2024 RBR50 Robotics Innovation Award for rapid humanoid robot development. Funds from later rounds support scaling AI platforms, manufacturing, robot training, and data collection.",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "Skild AI is a startup building foundation models for robotics that enable spatial intelligence and adaptive manipulation in unstructured environments. The company trains multimodal AI on real-world data from humanoid robots to handle tasks like grasping and navigation without task-specific programming. It focuses on warehouse automation and manufacturing applications.",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "Sineva is a Shenzhen-based robotics manufacturer producing transfer robots, test handlers, and intelligent factory automation systems. The company supplies equipment for semiconductor assembly, electronics testing, and service robotics applications in Asia.",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "Roark Aerospace develops autonomous defense systems and sensor networks, including counter-drone technology for drone detection, identification and tracking. It is headquartered in London, with offices in Cambridge and New York.",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "CMES Robotics Inc makes Physical AI solutions that combine 3D vision, AI and robotics to automate logistics and manufacturing work such as depalletizing, palletizing and piece picking. It is based in Seoul and has a US office near Chicago.",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Figure 03の価格・日本発売は？公式仕様と補助金の考え方",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03とは：価格非公表・日本未発売を最初に確認【2026年9月14日時点】",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03は日本で買えるのか：公式発表の確認結果【現状は未発表】",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "今すぐ検討できる代替案：日本国内で導入実績のある協働ロボット・ヒューマノイド",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "結論から言うと、Figure 03（フィギュア03）の価格は開発元のFigure AI社（米国）が公式に一切公表しておらず、日本国内での正規販売・代理店に関する発表も確認できません",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "日本向けの正規販売・代理店契約の公式発表も確認できません",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "を根拠にしており、価格や日本市場での相場についての推測は一切記載していません",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI公式サイト（https://www.figure.ai/ 、ニュース一覧 https://www.figure.ai/news を含む全ページ）に、日本市場向けの正規販売・代理店契約・日本語対応に関する発表は",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI公式サイト内に「Japan」「Tokyo」等の語を含む発表ページは見つかりませんでした",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内での正規販売や代理店契約についての公式発表は、本記事作成時点（2026年9月14日）で確認できませんでした",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "「Figure 03 日本発売」「Figure AI 代理店」といった見出しの記事を見かけた場合も、一次情報（figure.ai公式）に該当の発表が存在するかを必ず確認してください",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内拠点での導入・実証に関する同種の公式発表は、2026年9月14日時点で確認できていません",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "これは部品単位のコスト削減率であり、完成機の販売価格や日本での想定調達価格を示すものではない点に注意してください",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03のような海外メーカーの機体を日本企業が導入する場合、国内の補助金制度が海外製品をどう扱っているかを事前に確認しておく必要があります",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03のように国内代理店が存在しない機体の場合、この2者見積もりの要件を満たす調達方法を事前にFigure AI側と確認しておく必要があります",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03の日本導入が未発表である以上、省力化を急ぐ企業にとって現実的な選択肢は、すでに国内での導入実績・販売網が確認できる機種を検討することです",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure社の前世代機（本機と同じく価格・日本展開は要確認）",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "国内代理店・SIer網が確立した協働ロボット",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "これらの機種は国内代理店・販売店が明確で、見積もり取得や補助金申請の実務がFigure 03より具体的に進めやすいという特徴があります",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "figure.ai公式サイトの「Contact Us」から、日本での導入可否・時期について直接問い合わせることができます",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "代理店を名乗る第三者からの営業を受けた場合は、公式発表での裏付けを必ず確認してください",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場に関する発表が出る場合、まずここに掲載されます",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本価格◯◯万円」という記載を鵜呑みにしない",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "「正規代理店」を名乗る事業者にも公式発表の裏付けを確認する",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事はFigure 03の価格・日本での販売可否について、公式発表に基づかない推測を一切含みません",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIの導入事例｜BMW工場でのFigure 02の実績と導入効果とは - ロボットクラウド",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIの導入事例｜BMW工場でのFigure 02の実績と導入効果とは",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "3万台を超えるBMW X3の生産に貢献した実績も公表されており、ヒューマノイドロボットの実用性を判断するうえで重要な導入事例です",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、Figure AIのBMW導入事例をもとに、Figure 02の作業内容や導入実績、BMWが得た効果、投資判断のポイントを整理します",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03の最新動向や日本での導入状況も紹介するため、自社でヒューマノイドロボットを導入すべきか検討する際にお役立てください",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "【BMW導入事例】Figure 02はどのような作業を担当した？",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "BMWの導入事例から見るFigure AIへの投資判断のポイント",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIの導入費用・日本での導入状況",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIの導入事例に関するよくある質問",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "まとめ｜Figure AIのBMW導入事例から見る実用性と投資判断",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "板金部品を5mm以内の許容範囲で配置する作業にも対応しており、ヒューマノイドロボットを実際の製造工程で活用した代表的な導入事例です",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "BMWのFigure 02導入事例では、実際の生産ラインで一定の作業精度や稼働実績が確認されました",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内についても、現時点でFigure AIが正式な販売価格や一般向けの提供条件を公表した事実は確認できません",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "2026年9月時点で、Figure AIが日本向けの正式な販売価格や一般企業向けの提供条件を公表した事実は確認できません",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "日本で導入を検討する場合は、Figure AIの公式情報や国内での取扱状況を確認しながら、保守体制、安全基準、通信環境なども含めて検討する必要があります",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 02は日本導入できる？提供状況・Figure 03との違いを解説",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIの導入条件や日本での提供体制が明確でない段階では、最初から本格導入を前提にせず、PoCから検討する方法があります",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIに限定せず、日本国内で調達しやすいヒューマノイドロボットや用途特化型ロボットも比較すると、実現可能な導入方法を整理しやすいです",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIのBMW導入事例からも分かるように、ヒューマノイドロボットを導入する際は、機体の性能だけでなく、作業内容や設置環境、安全対策、運用コストまで含めて検討することが重要です",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "また、Figure AIのような最新モデルは、日本国内での提供状況や販売条件が明確でない場合があります",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットクラウドを運営するメトロノーム株式会社は、フィットネス機器のレンタル・リース・サブスク「GYMCLOUD」で第三者調査（日本マーケティングリサーチ機構調べ）による複数項目1位の実績を持っています",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIの導入事例や実用性について、多くの担当者が抱く疑問をまとめました",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "日本での提供条件や価格は明確になっていないため、最新情報を確認しながらPoCや代替機種も含めて検討しましょう",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年】ヒューマノイドロボット法人導入｜日本企業の価格・事例比較",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIの日本代理店はある？メーカー情報・Figure 02・03の国内取扱状況・導入方法を解説",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIとは｜ロボットの価格・最新動向・日本での導入｜Physical AI Labo",
+    "url": "https://robot.digirise.ai/ja/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "日本で Figure AI のロボットを導入できますか？",
+    "url": "https://physical-ai-rental.jp/figure-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Authentic Japanese Action Figures, Plastic Model Kits, Toys & More",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "#1 Store for Japanese Figures, Model Kits & Collectibles",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Mercari Proxy shopping now on Plaza Japan, Search millions of items! →",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Your #1 Source for Authentic Japanese Action Figures, Anime Merch, Plastic Scale Model Kits, and More!",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to Plaza Japan, where you’ll find authentic Japanese",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "from top brands. We feature one of the world’s largest selections of pop culture collectibles, from the hottest Japanese anime merch to plastic scale model kits you’ll be proud to display.",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "from top brands. We feature one of the world’s largest selections of pop culture collectibles, from the hottest Japanese",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Action Figures",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "商用分野での実証は、2026年6月30日の発表「F.03 Arrives at BMW」により、BMWグループ・プラント・スパータンバーグ（米国サウスカロライナ州）の物流工程（シーケンシング作業）に投入されたことが確認できます",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI「F.03 Arrives at BMW」（2026年6月30日・2026年9月14日閲覧）:",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "F.03 Arrives at BMW",
+    "url": "https://physical-ai-rental.jp/figure-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "予約 ASMUS TOYS 1/6 『ロード・オブ・ザ・リング／二つの塔』 ガラズリムの戦士 LOTR37 Galadhrim Warrior Collectible Action Figure コレクティブル アクション フィギュア",
+    "url": "https://www.mogandou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "予約 Manipple Studio 1/12 クローン・ウォリアー M99 Clone Warrior Action Figure アクション フィギュア",
+    "url": "https://www.mogandou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Jojo’s Bizarre Adventure",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Medicos Nendoroid Anime \"Steel Ball Run: JoJo's Bizarre Adventure\" Johnny Joestar DX",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Medicos Super Action Statue Star Platinum Third Figure (Jojo's Bizarre Adventure: Stardust Crusaders) (Reissue)",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Medicos Super Action Statue Jotaro Kujo Ver.2 Figure (Jojo's Bizarre Adventure: Stardust Crusaders)",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "KMC Card Barrier Perfect Size",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "We carry collectibles from a growing range of the most celebrated movies, shows, anime series, video games, and more from Japanese classics to international hits like Star Wars, Super Mario Bros., and Marvel and DC. Complete your collection, or start a new one with the latest and greatest from Japan!",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "We carry an extensive variety of the world’s most popular Japanese model kit brands, including",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "An anime-themed room can take many forms: a carefully arranged collection dedicated to one series, a",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03 was deployed on sheet metal loading — not \"general assembly help.\" The task was defined, repeatable, and measurable. Success in a narrow scope builds the data and confidence to expand.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "The hardest part of the BMW deployment was not the robot — it was integrating task execution with MES schedules, quality systems, and safety protocols. Manufacturers who invest in this integration layer early will deploy faster and scale further.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Origination revenue-share model",
+    "url": "https://www.figure.com/partner-heloc/",
+    "pass": 3
+   },
+   {
+    "quote": "Nick Ambrosini, CEO of Valley Strong Credit Union, shares how Figure Connect and a white-labeled Figure HELOC are a part of their strategy.",
+    "url": "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI revenue is not public.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The company has never disclosed it, and Forbes wrote in October 2026 that \"it's impossible to ballpark revenue accurately from available information.\" What is known: Figure says it has delivered more than 350 Figure 03 robots, Forbes counts about 1,000 humanoids built in total, and Figure has named two commercial customers, BMW and Catalyst Brands.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "At the time, Figure had about 80 employees, per TechCrunch. A company that size raising $675 million was unusual, and the names on the cap table did a lot of the selling.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The pattern repeated in 2025 and 2026. The Series C brought in Brookfield, LG, Salesforce, T-Mobile and Qualcomm alongside returning backers such as Nvidia and Intel Capital. Later, Nscale took an equity stake as part of a compute deal, and Brookfield helped open doors to a customer.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "How it was filled is unusual. Forbes reported that the term sheet reserved up to $1.2 billion for Parkway and Align Ventures, which filled their allocations with special-purpose vehicles that took checks as small as $100,000. An Align memo told those investors that 100,000 robots over four years would mean \"$9b in ARR under current pricing assumptions.\"",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "On revenue, nobody outside the company knows. Figure has never reported it. Writing in",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "in August 2026, investor Chan Yip Pang said third-party estimates put Figure's 2026 revenue in the low tens of millions of dollars. Treat that as an outside estimate, not a reported figure.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The loop's weak link is step 5. A demo or pilot is not the same as a paying fleet. Until customers confirm large deployments, the loop is powered mostly by investors, not by revenue.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Anduril valuation and revenue",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic revenue and growth",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "How much revenue does Figure AI make?",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI does not disclose revenue. Forbes said in October 2026 that it was impossible to estimate accurately from public information. One investor, writing in The Business Times, cited third-party estimates of low tens of millions of dollars for 2026, but that is not a reported figure.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "No, not through public markets. Figure is private and has no announced IPO. The company says any transfer of its shares, including through SPVs or secondary platforms, requires board approval.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Cohere Valuation and Revenue: How It Grew to a Reported $20B",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Cohere is in talks at a reported $20B (Sept 2026) after $240M ARR in 2025. See every round from Series A to E, revenue by year and the 9 moves behind it.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Gusto Valuation and Revenue: $9.3B, $1B+ and How It Grew",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Gusto is valued at $9.3B (June 2025 tender) and passed $1B in revenue in 2026. See every round from seed to Series E, revenue by year and 9 growth moves.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "OpenEvidence Valuation and Revenue: How It Grew to $15B",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "OpenEvidence hit a $15B valuation in September 2026 on a reported $300M run rate. See every funding round, revenue by year and the 9 moves behind it.",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI has not published its revenue, and GetLatka has no sourced estimate yet.",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI CEO, founders & employees",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Brett Adcock founded Figure AI in 2022 and runs it as CEO. Figure AI has 400 employees (May 2026, en.wikipedia.org estimate).",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Figure AI have?",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "Figure competitors include listed companies like Shenzhen Ldrobot Co and Kodiak AI, and private ones like Skild AI, NEURA Robotics, Physical Intelligence and Apptronik.",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "Is Figure publicly listed?",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "Figure: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "which carries the original nuance of",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I passed the illustration to TRIPO, and this is what was created. Fine details like glasses, the nose, and pockets are clearly generated. There are no noticeably strange parts, and I think the quality is quite good. It seems AI can model more cleanly from illustrations than from photos.",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Robotics（安川電機の完全子会社）、Highlanders、川崎重工のカレイド",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "物語が、先に上場する | フィジカルAIの奇妙な値付けと日本の隠れた勝ち組",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "価格を知りたい場合は、Figure AI公式サイトのお問い合わせフォーム（Contact Us）から直接確認することを推奨します",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "figure.ai公式サイトの「Contact Us」から、日本での導入可否・時期について直接問い合わせることができます",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Figure 03の価格・ 日本 発売は？公式仕様と補助金の考え方 — Figure 03の価格・ 日本 発売は？公式仕様と補助金の考え方 physical-ai-hojokin.jp https://physical-ai-hojokin.jp > 記事一覧 > 機体・製品別",
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "BMW工場での Figure 02の実績と 導入 効果とは — BMW工場での Figure 02の実績と 導入 効果とは robotcloud.jp https://robotcloud.jp > HOME > 人型ロボット",
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AIとは｜ロボットの価格・最新動向・ 日本 での 導入 — Figure AIとは｜ロボットの価格・最新動向・ 日本 での 導入 デジライズ（DigiRise） https://robot.digirise.ai > Physical AI Labo > メーカー",
+    "url": "https://robot.digirise.ai/ja/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI（ フィギュア AI）とは - フィジカルAIレンタル — Figure AI（ フィギュア AI）とは - フィジカルAIレンタル フィジカルAIレンタル https://physical-ai-rental.jp > メーカー一覧",
+    "url": "https://physical-ai-rental.jp/figure-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "BMW工場に“人型AIロボ” Figure 03が 導入 - ビジネス+IT — BMW工場に“人型AIロボ” Figure 03が 導入 - ビジネス+IT ビジネス+IT https://www.sbbit.jp > ... > 製造業種別 > ロボティクス",
+    "url": "https://www.sbbit.jp/article/st/185982",
+    "pass": 3
+   },
+   {
+    "quote": "Authentic Japanese Action Figures , Plastic Model Kits, Toys ... — Authentic Japanese Action Figures , Plastic Model Kits, Toys ... Plaza Japan https://www.plazajapan.com",
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "pass": 3
+   },
+   {
+    "quote": "Solaris Japan : Japanese Anime Store - Figures , Merchandise ... — Solaris Japan : Japanese Anime Store - Figures , Merchandise ... Solaris Japan https://solarisjapan.com",
+    "url": "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Figure Official (@japan_figure_official) - Instagram — Japan Figure Official (@japan_figure_official) - Instagram Instagram https://www.instagram.com > japan_fi...",
+    "url": "https://www.instagram.com/japan_figure_official/",
+    "pass": 3
+   },
+   {
+    "quote": "Hobby Genki | Official Anime Figures & Japan Import Store — Hobby Genki | Official Anime Figures & Japan Import Store Hobby Genki https://hobby-genki.com",
+    "url": "https://hobby-genki.com/?srsltid=AY6E962Y0FfwHd_dsmzebOPRuV43w6Ap3Ryo2JDjCJmewEAKFJugGNrh",
+    "pass": 3
+   },
+   {
+    "quote": "animota - Official Japanese Anime Figure and other Hobby ... — animota - Official Japanese Anime Figure and other Hobby ... animota https://animota.net",
+    "url": "https://animota.net/?srsltid=AY6E9628SmkhzHnaarcXHtC6CyT6K8_8tzU8DfdM9HjGOvXb9-MMcMlV",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 03 at BMW Spartanburg - iFactory AI — Figure 03 at BMW Spartanburg - iFactory AI iFactory AI https://ifactoryapp.com > industries",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI robotics founder: \"I spend a good chunk of my time ... — Figure AI robotics founder: \"I spend a good chunk of my time ... Reddit https://www.reddit.com > comments",
+    "url": "https://www.reddit.com/r/singularity/comments/1dg7820/figure_ai_robotics_founder_i_spend_a_good_chunk/",
+    "pass": 3
+   },
+   {
+    "quote": "Ramping Figure 03 Production - Figure AI — Ramping Figure 03 Production - Figure AI Figure https://www.figure.ai > news > rampi...",
+    "url": "https://www.figure.ai/news/ramping-figure-03-production",
+    "pass": 3
+   },
+   {
+    "quote": "Private labelled HELOC Lending Partnerships - Figure — Private labelled HELOC Lending Partnerships - Figure Figure Lending https://www.figure.com > partner-heloc",
+    "url": "https://www.figure.com/partner-heloc/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure Launches HELOC Wholesale Model — Figure Launches HELOC Wholesale Model National Mortgage Professional https://nationalmortgageprofessional.com > ...",
+    "url": "https://nationalmortgageprofessional.com/news/figure-launches-heloc-wholesale-model",
+    "pass": 3
+   },
+   {
+    "quote": "Inside the Figure HELOC: Borrower Experience From Start To ... — Inside the Figure HELOC: Borrower Experience From Start To ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=KklsBjYrpsQ",
+    "pass": 3
+   },
+   {
+    "quote": "End-to-end private label lending solution for banks & credit ... — End-to-end private label lending solution for banks & credit ... Figure Lending https://www.figure.com > partner-heloc",
+    "url": "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure adds four nonbanks to HELOC partnership program — Figure adds four nonbanks to HELOC partnership program National Mortgage News https://www.nationalmortgagenews.com > ...",
+    "url": "https://www.nationalmortgagenews.com/news/figure-adds-four-nonbanks-to-heloc-partnership-program",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI Valuation and Funding : How It Grew to $39B - Okara — Figure AI Valuation and Funding : How It Grew to $39B - Okara Okara https://okara.ai > Blog",
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI Funding 2025: $1.9B Raised - GetLatka — Figure AI Funding 2025: $1.9B Raised - GetLatka GetLatka https://getlatka.com > figure-ai",
+    "url": "https://getlatka.com/companies/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Figure Valuation, Funding & Investors - Multiples.vc — Figure Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/figure",
+    "pass": 3
+   },
+   {
+    "quote": "Figure : Revenue , Competitors, Alternatives - Growjo — Figure : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > company > Figure",
+    "url": "https://growjo.com/company/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "Figure Company Profile: $39B Valuation, 500 Employees — Figure Company Profile: $39B Valuation, 500 Employees TrueUp https://www.trueup.io > Companies",
+    "url": "https://www.trueup.io/co/figure-ai",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "BMW Manufacturing and Figure AI announce a commercial agreement to deploy humanoid robots at Spartanburg. The announcement is the first of its kind between a Tier-1 OEM and a humanoid robotics company for live production deployment — not research or pilot lab work.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "BMW's decision to deploy at Spartanburg — their highest-volume global plant — was a signal to the entire industry. Every other OEM's humanoid programme accelerated after this deployment became public. First-mover advantage in humanoid integration is real.",
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "pass": 3
+   },
+   {
+    "quote": "Private labelled HELOC Lending Partnerships",
+    "url": "https://www.figure.com/partner-heloc/",
+    "pass": 3
+   },
+   {
+    "quote": "Wholesale or white-label",
+    "url": "https://www.figure.com/partner-heloc/",
+    "pass": 3
+   },
+   {
+    "quote": "End-to-end private label lending solution for banks & credit unions",
+    "url": "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "pass": 3
+   },
+   {
+    "quote": "with white-labeled mortgage products.",
+    "url": "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "pass": 3
+   },
+   {
+    "quote": "Choose how you partner — via co-branded wholesale, white-label correspondent, or Figure Connect — and expand your product offerings.",
+    "url": "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "pass": 3
+   },
+   {
+    "quote": "Nick Ambrosini, CEO of Valley Strong Credit Union, shares how Figure Connect and a white-labeled Figure HELOC are a part of their strategy.",
+    "url": "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The Etymology and Polysemy of ' Figure ' - note The Etymology and Polysemy of ' Figure ' - note note https://note.com > 語学 > 英語学習",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「 figure out = 理解する」はなぜ？語源から完全攻略 - note 「 figure out = 理解する」はなぜ？語源から完全攻略 - note note https://note.com > 語学 > 英語学習",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "Using AI to 3D Print Figures ｜ファブラボ神田錦町 - note Using AI to 3D Print Figures ｜ファブラボ神田錦町 - note note https://note.com > DIY > DIY全般",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How to Coil a Hose Without Tangling: The Figure -Eight Coil How to Coil a Hose Without Tangling: The Figure -Eight Coil note https://note.com > DIY > ガーデニング",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本のヒューマノイドが、 Figure に「生配信」で殴り込み - note 日本のヒューマノイドが、 Figure に「生配信」で殴り込み - note note https://note.com > 科学・テクノロジー > ロボット技術",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "figure の人気・新着記事まとめ - note figure の人気・新着記事まとめ - note note https://note.com > tag > figure",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "The Etymology and Polysemy of 'Figure': A Complete Understanding Through the Core Meaning of 'Making the Vague Visible'｜掛谷拓也",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Etymology and Polysemy of 'Figure': A Complete Understanding Through the Core Meaning of 'Making the Vague Visible'",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Conclusion: The core meaning of figure is",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "“Something vague appearing as a form”",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you hold this image, all nouns, verbs, and adjectives will connect at once.",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Understanding figure through etymology",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The word figure originates from the Latin",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tracing it back further, there is the word",
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「figure out = 理解する」はなぜ？語源から完全攻略｜掛谷拓也",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "「figure out = 理解する」はなぜ？語源から完全攻略",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "👉「理解する・解決する」という意味で頻出です。",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "と考えると、直感的に意味がつながりにくいですよね。",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "医学部レベルの英文読解でも使える理解まで引き上げます。",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "1. 結論：figure out のコアイメージ",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "figure out = 「（頭の中で）形を作り上げて外に出す」",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "ぼんやりした情報 → はっきりした形にする → 理解する",
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "pass": 3
+   },
+   {
+    "quote": "You Can Create Even Without Modeling Skills: Using AI to 3D Print Figures｜ファブラボ神田錦町",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You Can Create Even Without Modeling Skills: Using AI to 3D Print Figures",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"I want to preserve my child's Shichi-Go-San outfit in 3D,\" or \"I want to keep a figure of my beloved dog who has passed away by my side.\" Creating figures is one of the things people often say they want to use a 3D printer for. However, when you actually try to make an original figure, you hit a wall. Modeling a figure takes time to master, and 3D scanning, which seems easy, often ends up looking",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI modeling tools solve these problems. In just",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", they generate 3D printable figure models with solid quality. Compared to modeling, which would take",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "several hours to several days if done manually, it is overwhelmingly faster and easier",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". In this article, I will show you how even a beginner can create a satisfying figure while actually making a human figure.",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Creating a model for 3D printing with 3D scanning is surprisingly difficult",
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How to Coil a Hose Without Tangling: The Figure-Eight Coil｜ホース屋【公式】",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How to Coil a Hose Without Tangling: The Figure-Eight Coil",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Whether it is a high-pressure hose, a gardening hose (used by attaching it to a faucet), or an electrical extension cord, I think you often have to coil them up when putting them away.",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you just coil them in a standard circular motion, you end up twisting the hose as you coil it, and you have to untwist it as you uncoil it to get it to lay straight. If the hose is very long, you might use a dedicated reel, but there is a convenient way to coil it without needing a reel.",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That method is the \"figure-eight coil.\" When you use the figure-eight coil, you do not need to twist the hose while coiling or uncoiling it.",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the photo below, the left side shows a figure-eight coil, and the right side shows a standard circular coil that has been pulled straight.",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The figure-eight coil (left) extends straight, while the standard coil (right) is tangled",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Types of Figure-Eight Coiling Methods",
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本のヒューマノイドが、Figureに「生配信」で殴り込み｜小倉崇＠シンクロボ代表取締役社長",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "日本のヒューマノイドが、Figureに「生配信」で殴り込み",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "2026年8月27日から、日本のヒューマノイドスタートアップ「アトム（ATOM, Inc.）」が、自社ヒューマノイドの物流作業を無編集で生配信している。",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "タイトルは「ATOM HUMANOID Livestream: Logistics」、説明文は「ATOM HUMANOID operating autonomously in logistics」だけ。派手なBGMもナレーションもない。ただロボットが荷物を扱い続けている映像が流れている。",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "これを見て私は「あ、Figureのやつだ」と思った。そしてこれは、日本のヒューマノイドベンチャーによる、世界最高峰への挑戦状であり、肩を並べようとする意志の表明だと感じた。その周辺を整理しておきたい。",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "オマージュ元：Figureの「言葉は安い。証明してみろ」事件",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "まず元ネタの話をする。これは2026年5月のロボット業界で一番おもしろかった事件だ。",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "きっかけは投資家からの挑発だった。RoboStrategyのScott Walterが、Figureの自律性を疑い「ヒューマノイドが本当に有用だと言うなら、人間並みの速度で、人間の介入なしに8時間連続稼働してみせろ」とXで要求した。Adcock（FigureのCEO）が「すでに毎日やっている」と返すと、Walterはこう返した。",
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "pass": 3
+   },
+   {
+    "quote": "figureの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   },
+   {
+    "quote": "AIが身体性を持ち、ロボットを通じて現実世界で活動するフィジカルAIが急速に発展しています。",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   },
+   {
+    "quote": "人型ロボットの量産や家庭への導入、産業現場での活用に関する最新動向が集まっています。",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   },
+   {
+    "quote": "AIが身体性を持ち、ロボットを通じて現実世界で活動するフィジカルAIが急速に発展…",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   },
+   {
+    "quote": "ブログ草案にスクショ画像の自動挿入できるプロンプトを組んでみた｜はてなブログ",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   },
+   {
+    "quote": "AIニュース｜迷い部 「AIが現役でいられる時間」",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   },
+   {
+    "quote": "AIの進化が速すぎる！本を読み終わる前に、未来がやってきた！",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットに要るのは器用な手でなく、コードを書くAIなのか",
+    "url": "https://note.com/tag/figure",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Figure - X Figure - X X https://x.com > Figure",
+    "url": "https://x.com/Figure",
+    "pass": 3
+   },
+   {
+    "quote": "Figure (@Figure_robot) / X Figure (@Figure_robot) / X X https://x.com > Figure_robot",
+    "url": "https://x.com/Figure_robot",
+    "pass": 3
+   },
+   {
+    "quote": "Highlights by Figure (@Figure_robot) / X Highlights by Figure (@Figure_robot) / X X https://x.com > highlights",
+    "url": "https://x.com/Figure_robot/highlights",
+    "pass": 3
+   },
+   {
+    "quote": "FIGURE (@ImFigure) / X FIGURE (@ImFigure) / X X https://x.com > ImFigure",
+    "url": "https://x.com/ImFigure",
+    "pass": 3
+   },
+   {
+    "quote": "Shingo Kato@がんゲノム医 on X: \"【Figure】 【論文投稿編】 英語論... 【Figure】 【論文投稿編】 英語論文を投稿するときに Figureで 使用するフォントはどれを使っていますか？ なお、内容勝負であることは分かっています。。。",
+    "url": "https://x.com/shinkato_unagi/status/2086260000436174998",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Figure - LinkedIn Figure - LinkedIn LinkedIn https://www.linkedin.com > figure-ai",
+    "url": "https://www.linkedin.com/company/figure-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Figure - LinkedIn Figure - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/figuretechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Ishan Prasad - VP of Capital Markets @ Figure | Securitization Ishan Prasad - VP of Capital Markets @ Figure | Securitization LinkedIn https://www.linkedin.com > ishanprasad",
+    "url": "https://www.linkedin.com/in/ishanprasad",
+    "pass": 3
+   },
+   {
+    "quote": "June O. - Co-Founder and President of Figure Markets | LinkedIn June O. - Co-Founder and President of Figure Markets | LinkedIn LinkedIn https://www.linkedin.com > juneou",
+    "url": "https://www.linkedin.com/in/juneou",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FIGURE (@IMFIGURE) - Facebook FIGURE (@IMFIGURE) - Facebook Facebook https://www.facebook.com > Pages > Media > Music",
+    "url": "https://www.facebook.com/IMFIGURE/",
+    "pass": 3
+   },
+   {
+    "quote": "Stick Figure (@stickfiguremusic) - Facebook Stick Figure (@stickfiguremusic) - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/stickfiguremusic/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure Painter International | Facebook Figure Painter International | Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/441585345964063/",
+    "pass": 3
+   },
+   {
+    "quote": "Figure Fantasy (@figurefantasy.official) - Facebook Figure Fantasy (@figurefantasy.official) - Facebook Facebook https://www.facebook.com > ... > Brand > Video Game",
+    "url": "https://www.facebook.com/figurefantasy.official/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.figure.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.figure.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.figure.ai/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotcloud.jp/media/archives/9828",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robot.digirise.ai/ja/companies/figure-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://physical-ai-rental.jp/figure-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sodachi-toys.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mogandou.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000119.000118219.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://et.9631.co.jp/index-3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/japan_figure_official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hobby-genki.com/?srsltid=AY6E962Y0FfwHd_dsmzebOPRuV43w6Ap3Ryo2JDjCJmewEAKFJugGNrh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961M_gW6v8pS0jKOXDRQFXT-DPW-GaSN2WzrqcWrLsIoKFV1yNcu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automate.org/robotics/case-studies/toolcraft-case-study-the-first-production-line-for",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/singularity/comments/1dg7820/figure_ai_robotics_founder_i_spend_a_good_chunk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.figure.com/partner-heloc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nationalmortgageprofessional.com/news/figure-launches-heloc-wholesale-model",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KklsBjYrpsQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okara.ai/blog/figure-ai-revenue-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/figure-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/figure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Figure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kaketani/n/n4322f8632524",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Figure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Figure_robot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Figure_robot/highlights",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ImFigure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/figure-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/figuretechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ishanprasad",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/juneou",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IMFIGURE/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stickfiguremusic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/441585345964063/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/figurefantasy.official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/otl_sr/n/n60072c2a1297",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/figure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shinkato_unagi/status/2086260000436174998",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Figure 日本 導入",
+   "results": [
+    "https://physical-ai-hojokin.jp/articles/figure-03-hojokin/",
+    "https://robotcloud.jp/media/archives/9828",
+    "https://robot.digirise.ai/ja/companies/figure-ai",
+    "https://physical-ai-rental.jp/figure-ai/",
+    "https://www.sbbit.jp/article/st/185982",
+    "https://ai-portal-jp.vercel.app/articles/company-figure-ai-japan/",
+    "https://blogs.itmedia.co.jp/serial/2025/09/figure_ai_1.html",
+    "https://forbesjapan.com/articles/detail/107890",
+    "https://www.atx-research.co.jp/contents/introducing-figure-03",
+    "https://ja.wikipedia.org/wiki/Figure_AI"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Figure 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.sodachi-toys.jp/",
+    "https://www.mogandou.com/",
+    "https://prtimes.jp/main/html/rd/p/000000119.000118219.html",
+    "https://et.9631.co.jp/index-3.html",
+    "https://farbe.kyoto/collections/disney?srsltid=AY6E960urAmqPduQ6IQNsaiCkfPJs3ZA8ZJ0YLMiicRh2OFVSQyNEb0G",
+    "https://www.hottoys.jp/home.html",
+    "https://famousgroup.co.jp/",
+    "https://item.rakuten.co.jp/sootanghobby/6927054401420/",
+    "https://hrks.jp/%E5%AA%92%E4%BD%93%E4%B8%80%E8%A6%A7/%E3%83%9B%E3%83%93%E3%83%BC%E9%9B%91%E8%AA%8C/%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/",
+    "https://figure-online.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Figure Japan",
+   "results": [
+    "https://www.plazajapan.com/?srsltid=AY6E962ZrjVhdtdyZAEm0aOL96wayCVjl6ua2xs4iNzKwDoqCmqrbZQi",
+    "https://solarisjapan.com/?srsltid=AY6E9607i8pHinkrF92FRGanfYOrJSBcStAR8_DrdgPlTP12hB_PXCZW",
+    "https://www.instagram.com/japan_figure_official/",
+    "https://hobby-genki.com/?srsltid=AY6E962Y0FfwHd_dsmzebOPRuV43w6Ap3Ryo2JDjCJmewEAKFJugGNrh",
+    "https://animota.net/?srsltid=AY6E9628SmkhzHnaarcXHtC6CyT6K8_8tzU8DfdM9HjGOvXb9-MMcMlV",
+    "https://japan-figure.com/?srsltid=AY6E962I57TOiHYEZ7XRrS8gZSqBb-8T91KlSeOIY0Q-H0iW1jWECF2H",
+    "https://www.reddit.com/r/AnimeFigures/comments/14p7jvz/japanfigurecom/",
+    "https://discover-en.zenmarket.jp/showcase/anime-and-manga/figures",
+    "https://grokipedia.com/page/Japan_Open_(figure_skating)",
+    "https://japan-figure.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Figure manufacturing customer case study",
+   "results": [
+    "https://ifactoryapp.com/industries/automotive-manufacturing/figure-03-bmw-spartanburg-case-study-humanoid",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961M_gW6v8pS0jKOXDRQFXT-DPW-GaSN2WzrqcWrLsIoKFV1yNcu",
+    "https://www.automate.org/robotics/case-studies/toolcraft-case-study-the-first-production-line-for",
+    "https://www.reddit.com/r/singularity/comments/1dg7820/figure_ai_robotics_founder_i_spend_a_good_chunk/",
+    "https://www.figure.ai/news/ramping-figure-03-production",
+    "https://www.shapeways.com/resources/case-studies?srsltid=AY6E961cB7kEUsdK2Ut9kMZbQbQzX8-HESlkSy2SIE2flP6TCaGcHS_I",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.youtube.com/watch?v=ZpvEYGU7T3Y",
+    "https://manufacturingdigital.com/articles/how-bmw-is-using-figure-ai-humanoid-robots-in-production",
+    "https://toyyie.com/action-figure-case-study/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Figure white label OR reseller OR partner program",
+   "results": [
+    "https://www.figure.com/partner-heloc/",
+    "https://nationalmortgageprofessional.com/news/figure-launches-heloc-wholesale-model",
+    "https://www.youtube.com/watch?v=KklsBjYrpsQ",
+    "https://www.figure.com/partner-heloc/banks-and-credit-unions/",
+    "https://www.nationalmortgagenews.com/news/figure-adds-four-nonbanks-to-heloc-partnership-program",
+    "https://www.mpamag.com/us/mortgage-industry/business-growth/figure-teams-up-with-four-wholesale-mortgage-lenders/452922",
+    "https://www.loanfactory.com/our-lenders/figure-heloc-wholesale-32968547406",
+    "https://www.hel.news/articles/broker/heloc-wholesale-platform-launched-by-figure/",
+    "https://credibly.com/partner/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Figure founded funding employees revenue",
+   "results": [
+    "https://okara.ai/blog/figure-ai-revenue-growth",
+    "https://getlatka.com/companies/figure-ai",
+    "https://multiples.vc/private-comps/figure",
+    "https://growjo.com/company/Figure",
+    "https://www.trueup.io/co/figure-ai",
+    "https://tracxn.com/d/companies/figure/__mGB8ifRJofxLs0K1QhT-K0x9b67g4bQIEIT7bBN3B7c",
+    "https://pitchbook.com/profiles/company/521074-54",
+    "https://finance.yahoo.com/technology/ai/articles/figure-ai-commits-3-5-124536120.html",
+    "https://research.contrary.com/company/figure",
+    "https://prospeo.io/c/figure-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Figure",
+   "results": [
+    "https://note.com/kaketani/n/necf5bbb7cbbf?hl=en",
+    "https://note.com/kaketani/n/n4322f8632524",
+    "https://note.com/fablabkn/n/nc0d0f5504b42?hl=en",
+    "https://note.com/hoseya/n/nb06ace38c546?hl=en",
+    "https://note.com/merry_fish5730/n/n2332a497ca7f",
+    "https://note.com/kmoriyama/n/nc89b0b27d27d",
+    "https://note.com/otl_sr/n/n60072c2a1297?hl=en",
+    "https://note.com/gaibushikin/n/n292e556bff85?hl=en",
+    "https://note.com/d4g/n/n1be18cdbaf40?hl=en",
+    "https://note.com/legal_tiger4588/n/n2c845adc229d?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Figure",
+   "results": [
+    "https://x.com/Figure",
+    "https://x.com/Figure_robot",
+    "https://x.com/Figure_robot/highlights",
+    "https://x.com/ImFigure",
+    "https://x.com/Figure/highlights",
+    "https://x.com/Figure_robot/status/2054603845393875452",
+    "https://x.com/Figure_robot/status/2105316680251650555",
+    "https://x.com/Figure_robot/status/2031038981333565949",
+    "https://x.com/Figure_robot/status/2054971079030968549",
+    "https://x.com/Figure_robot/status/2092303621392376314"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Figure",
+   "results": [
+    "https://www.linkedin.com/company/figure-ai",
+    "https://www.linkedin.com/company/figuretechnologies",
+    "https://www.linkedin.com/in/ishanprasad",
+    "https://www.linkedin.com/in/juneou",
+    "https://www.linkedin.com/pulse/how-much-figure-actually-worth-hint-isnt-39b-brittain-ladd-uuvvc",
+    "https://www.linkedin.com/pulse/figure-raises-1-billion-valuation-39b-andra-keay-b6bwc",
+    "https://www.linkedin.com/company/figure-ai/jobs",
+    "https://www.linkedin.com/posts/brettadcock_big-news-figure-has-exceeded-1b-in-funding-activity-7373703602512539648-efcg",
+    "https://www.linkedin.com/in/michelleso1",
+    "https://il.linkedin.com/in/or-shamosh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Figure",
+   "results": [
+    "https://www.facebook.com/IMFIGURE/",
+    "https://www.facebook.com/stickfiguremusic/",
+    "https://www.facebook.com/groups/441585345964063/",
+    "https://www.facebook.com/figurefantasy.official/",
+    "https://www.facebook.com/Figure/",
+    "https://www.facebook.com/usher/videos/ive-officially-made-it-back-to-vegas-permanently-my-new-wax-figure-is-now-at-mad/28784295997841103/",
+    "https://www.facebook.com/groups/studioj/",
+    "https://www.facebook.com/sixfiguresunrise/",
+    "https://www.facebook.com/usfigureskating/",
+    "https://secure.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Figure note 社長",
+   "results": [
+    "https://note.com/otl_sr/n/n60072c2a1297",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/tag/figure",
+    "https://note.com/startup_now0708/n/ne2b05632590f",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/otl_sr/all",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Figure X 投稿",
+   "results": [
+    "https://x.com/shinkato_unagi/status/2086260000436174998",
+    "https://zhuanlan.zhihu.com/p/385811397",
+    "https://zhuanlan.zhihu.com/p/688176304",
+    "https://japan.editverse.com/【図解】論文の図表作成ガイド｜figure・table-の作り方/",
+    "https://x.com/Figure_robot/status/2100657350952779925",
+    "https://journals.aps.org/prx/authors",
+    "https://japan.editverse.com/figure-resolution-formats/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部43頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部43頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部43頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部43頁・検索12回）"
+ }
+}

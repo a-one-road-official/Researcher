@@ -1,0 +1,2076 @@
+{
+ "name": "株式会社3D Printing Corporation",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T11:11:52.317740+00:00",
+ "official_url": "https://www.3dpc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "ホーコス株式会社（本社",
+    "value": "広島県、以下「ホーコス社」）と、ワイヤーDED（指向性エネルギー堆積）を開発するスペインのMeltio社（本社：スペイン・リナレス）は、5軸マシニングセンタと金属積層ヘッドを1台に統合したツインヘッド・ベッドレス型マシニングセンタ「NX70 DUO version AM」の販売を開始することを発表しました",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "この製品は、感染症予防と環境保護を両立させ、さらにIot技術を搭載することで液残量の見える化を行い、管理の効率化をはかっています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2025年大阪・関西万博では、この製品が展示・設置されます",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今後は、医療・介護分野向け製品開発を進め、部品の設計から製造までを自社内で完結できる体制を目指しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター・フィラメント製造機・表面処理装置｜製品一覧[実機見学可能]",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター・フィラメント製造機・表面処理装置取扱製品一覧",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "試作から、量産～最終製品向けまで多様な用途に対応可能なラインアップで、部品の高付加価値化、納期短縮、コスト削減を実現させます",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "1台にハードウェア、ソフトウェア、システムが統合されていることで効率的な運用が可能で、高品質な製品の安定供給を実現",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "従来の加工法よりも手軽で安全に使用でき、小規模なプロトタイプから最終製品まで幅広い用途に対応",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Ø 600 x 1000 mmの大型造形サイズを実現し、耐熱性や強度が求められる製品製造に最適",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "リサイクル活動を推進し、持続可能な製品開発をサポートします",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "汎用プラスチックやリサイクル材に対応し、持続可能な製品開発を推進します",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "大型のフィギュアなど約1200 mmサイズの製品・部品製造に最適で、ラピッドプロトタイピングや大量生産にも対応します",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "FX10は、試作品から最終製品まで、優れた品質でコスト効率の高い製造を提供します",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "※TWO Fusionから製品名称変更されました",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "※Composer 450から製品名称変更されました",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "【NX70 DUO version AM】製品情報ページ：",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "MadeHere取扱いMeltio社金属3Dプリンター製品ページ",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "積層後は、結合部やシャフトへの取付面など、超精密な寸法が必要な箇所だけをCNCで「仕上げ切削」することで、最終製品としてそのまま使用可能なクローズドインペラが完成します",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "この技術は、新製品の開発だけでなく、古い設備の補修部品の復元にも絶大な効果を発揮します",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "【Meltio社金属3Dプリンター製品詳細】",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing Industry Awards 受賞製品",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "現場が活用しやすい製品設計や、エネルギー効率を高める「ブルーレーザー」技術などが高く評価され、受賞しました",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "Meltio Horizon（ホライズン）は、Meltio製品のために開発された独自のツールパス生成ソフトウェアで、レーザーワイヤーDED専用に設計されています",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス金型はガラス産業において、溶融ガラスをボトル、容器、ガラス製品など様々な形状に成形するために使用されます",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "大型のガラス金型は、最終製品の形状や構造を決定する上で重要な役割を果たします",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの大型（１m以上）製品を、好きな材料で、効率的に生産できる",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "１から製品を作るだけでなく、既存部品の修理や、クラッディング（肉盛り加工）など、既存部品の性能を向上をさせることも可能",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "この一体型ブリスクは、Meltio Engine Robot を使用し、機械加工された製品の上から新たに48 枚のブレードが造形されています",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "従来製法の製品より材料が 60％、重量を 50% 削減することに成功しました",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン家具やアートなど、細部にこだわった最終製品に最適です",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、造形完了後にベッドが自動で回転して製品を取り外す機構を搭載しており、連続生産にも最適です",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "無人で製品を固定・取り外しできるオートメーション対応仕様",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "造形中は安定したグリップで製品を保持し、完了後には自動で製品を取り外して次工程へ",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/wasp",
+    "pass": 1
+   },
+   {
+    "quote": "汎用的な材料ではなく、特定の産業用途に最適化された専用レジンが豊富にラインナップされています",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "Voxeldance Additiveは、試作、靴型、歯科、ジュエリー、ヘルスケア、教育、金型、消費者製品など、様々な用途に対応する3Dプリンティングに最適なソフトウェアです",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、より早く新製品を市場に流通させたいという課題を抱えていました",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/moment",
+    "pass": 1
+   },
+   {
+    "quote": "主に製品の外観を確認する視覚的なプロトタイピングに最適で、高い化学耐性を持っています",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "BNP社は、25年以上にわたり作業員の健康と安全を重視したエルゴノミクス製品を設計・製造しているイタリアの企業です",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、Somfy社は試作から最終製品の製造、さらにはエンドユーザー向けの交換部品の生産まで、幅広く3Dプリンティング技術を活用しています",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "になり、Somfy社はより迅速かつコスト効率良く新しい製品の開発を進めています",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "※Filament Maker ONEはComposer 450」から製品名称変更されました",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "※Filament Maker TWOは「TWO Fusionから製品名称変更されました",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "低コストで広く使用される一般的な素材で、日常的な製品やプロトタイプに適しています",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "強度や耐熱性が求められる製品に使用され、機械的性能や耐衝撃性が必要な場合に最適です",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "環境負荷を低減しながら、機械的特性の調整が可能で、将来的にはエコフレンドリーな製品開発に活用されることが期待",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "今後も3Dプリンターには関心をおきながら、当社の新製品や要素技術の強化につなげていきたい",
+    "url": "https://www.3dpc.co.jp/products/3devo-gp20",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "産業用の金属・樹脂3Dプリンター、フィラメント製造機、表面処理装置を販売",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "横浜市鶴見区の本社工場にて、各種金属・樹脂3Dプリンターやフィラメント製造機、表面処理機の実機や造形サンプルを常設展示しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では樹脂・金属共に数ミリ単位のサイズに対応したものから、メートルクラスの大型造形が可能なロボットアーム型など各種プリンターを販売しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂造形：ご発注から最短2営業日～",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "対応できる材料（金属・樹脂）はどのようなものがありますか？",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "＜チタン合金＞Ti-6AL-4V",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂共に小型部品（数cm）から大型構造物（10m越えクラス）まで対応しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・金属各種造形方式の3Dプリンター/関連装置を販売",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Meltio社最新の金属3Dプリンターで、ステンレス、チタン、インコネル、銅などの金属材料に対応し、高精度なニアネットシェイプ造形を実現",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラに対応した先進的な3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "卓上にてアルミニウムと同等の強度を持つ部品の造形を可能にした連続炭素繊維（CFRP）3Dプリンターです",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）を用いて、航空宇宙、製造、医療分野などの厳しい環境下でも使用できる部品を製造可能",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "FX20 は、ULTEM™ 9085フィラメントを連続炭素繊維によってさらに補強できます",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Markforged社最新の3Dプリンターで、強靭で耐久性の高い部品の製造を目的として設計されており、カーボンファイバー強化複合材料や高温エンジニアリングポリマーに対応し、大型で複雑な部品も精密かつ安定して製造可能です",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社MadeHereは、金属・樹脂のさまざまな積層造形技術を用いた産業向け3Dプリンターを幅広く取り扱っています",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "石油大手エクソンモービル社が金属3Dプリンター「Meltio M600」を活用し、チタン部品の製造コスト42%削減、納期を6週間から58.8時間へ短縮した最新事例を解説",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "石油大手エクソンモービル社が金属3Dプリンター「Meltio M600」を活用し、チタン部品の製造コスト42%削減、納期を6週間から58.8時間へ短縮した最新事例を解説",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "Meltio社最新の金属3Dプリンターで、ステンレス、チタン、インコネル、銅合金などの金属材料に対応し、高精度なニアネットシェイプ造形を実現",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：150 x 150 x 135 mm 重量：1.46 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "寸法: 131 x 200 x 176 mm 重量: 6.4 kg 材質: インコネル 718、銅",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "寸法: 153 x 345 x 275 mm 重量: 18.6 kg 材質: SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：200 x 255 x 400 mm重量：95 kg材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "寸法: Ø 260 x 500 mm 重量: 25 kg 材質: SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：250 x 275 x 475 mm 重量：41.16 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：205 x 360 x 473 mm 重量：5.22 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：φ50 mm, 75 x 75 x 230 mm 重量：2.55 kg 材質：SUS 304の丸棒に SUS 316Lを被覆",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：φ500 mm sphere 重量：29.6 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：φ600 mm, 250 mm 重量：12.1 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：170 x 130 x 900 mm 重量：5.95 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：500 x 500 x 60 mm 重量：9.15 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：φ350 mm, 180 mm 重量：2.14 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：150 x 150 x 330 mm 重量：4.60 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：φ60 mm pipe, 354 x 376 x 525 mm 重量：3.56 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "寸法：130 x 903 x 855 mm 重量：5 kg 材質：SUS 316L",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙やエネルギー業界向けの⾼強度・⾼耐久部品に最適で、チタンやニオブなどの特殊材料にも対応可能です",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "使用機器：Vipra AM & XP | 寸法：550 x 350 x 120 mm | 重量：70 kg | 材質：Invar 36 | 造形時間：14 時間",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "使用機器：Vipra AM & XP | 寸法：700 x 700 x 350 mm | 重量：45 kg | 材質：CuAl8Ni6 | 造形時間：10.5 時間",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "使用機器：Vipra AM & XP | 寸法：270 x 270 x 110 mm | 重量：14 kg | 材質：Inconel625 & ER70S Steel | 造形時間：3 時間",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "使用機器：Vipra AM & XP | 寸法：1000 x 350 x 350 mm | 重量：85 kg | 材質：SS 316L | 造形時間：17.5 時間",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol Heron AM ペレット方式ロボットアーム⼤型樹脂3Dプリンター",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol社のロボットアーム式大型3Dプリンター「Heron AM」は、産業用ロボットアームとペレット押出機を組み合わせ、最大約30mサイズの造形に対応する樹脂大型3Dプリンターです",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "造形ヘッド、ペレット乾燥装置、仕上げツール、制御ソフトウェアなど必要な機能を一体化し、高性能ポリマー・複合材料・リサイクル材料など多様な材料に対応します",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂のペレットを熱で溶融し、大型のノズルから押し出して積層する「FDM（熱溶解積層法）」を大規模に進化させた造形方式です",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "バイオベースやリサイクル素材、高温処理された複合材料など、幅広い高性能ポリマーや複合材料に対応しています",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "CFRPは、オートクレーブ製造において最⼤130℃、3〜6バーまで耐えることができます",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "製造された型は、プリプレグ複合材のオートクレーブラミネーションに使⽤され、ドローンのノーズ部分を製造するための基盤となりました",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "最終的には、オートクレーブ⼯程で使⽤可能な型が完成し、Connova社の専⾨家によって、プリプレグを⽤いたオートクレーブラミネーションで複合材部品の製造が⾏われました",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性複合材料製パイプ部品の製造リードタイム・コスト削減",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol社は、エネルギー業界を代表する企業と協⼒し、LFAM技術を使⽤して熱可塑性複合材料によるパイプ部品を製造しました",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol社とTitans of CNCは、Gas Monkey Garageの1968年型シボレーC10のフロントグリルのカスタム設計に協⼒し、CFRPで実物⼤のモックアップを製作しました",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "これによりスーパーエンプラが使用可能になりました",
+    "url": "https://www.3dpc.co.jp/products/wasp",
+    "pass": 1
+   },
+   {
+    "quote": "真空吸着システムの導入により、使用材料に適した材質のビルドプレートの取り付け・取り外しが簡単にできます",
+    "url": "https://www.3dpc.co.jp/products/wasp",
+    "pass": 1
+   },
+   {
+    "quote": "事前に複数のサポート形状が用意されているため、部品の材質と形状に応じて選択できます",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "洗浄装置で余分な樹脂を効率よく除去し、硬化装置で造形物を強化することで、より滑らかな品質を実現します",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "空気撹拌システムと、樹脂クリーナーを使用することで、効果的に洗浄することができます",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "Photocentric の樹脂クリーナー",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "Photocentric の樹脂クリーナーは、Photocentricの機器で造形した部品を最適に洗浄できるように開発されています",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "専用の樹脂クリーナーを使用した部品は、複雑な形状や手の届かない隙間もきれいに洗浄することができ、IPAでの洗浄に比べて表面を非常にきれいに仕上げることが可能です",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "LC Magnaのために特別に開発された、優れた高性能樹脂シリーズです",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3ヵ月かかっていた試作品製作を10時間へ",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の製造方法では、在庫管理やカスタマイズ対応に時間がかかり、試作品の製作に1～3ヶ月を要していました",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、3Dプリンターを導入したことで、試作品の製作期間はわずか10時間に短縮され、コスト削減にも成功しました",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "開発期間の短縮： 試作品を内製化でき、設計から検証までのリードタイムを短縮",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "コスト削減： 金型不要で、少量生産や治具製作のコストを抑制",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種・オンデマンド生産： データから直接造形できるため、個別カスタマイズに柔軟対応",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産や治具・実用品の造形も可能ですか？",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の造形サービスは１点からの製作が可能で、試作はもちろん量産・補修・治具製造・最終部品製造にも対応しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から、量産～最終製品向けまで多様な用途に対応可能なラインアップで、部品の高付加価値化、納期短縮、コスト削減を実現させます",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "試作用途だけでなく、治具や最終部品の造形ができ、リードタイムの短縮やコスト削減が期待できます",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "FX10は、試作品から最終製品まで、優れた品質でコスト効率の高い製造を提供します",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "小規模生産や試作に最適で、射出成形品のような仕上がりを提供します",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、複雑形状部品の製造、補修、リマニュファクチャリング、試作などの用途で、積層造形と切削加工を組み合わせた加工が可能になります",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "型代ゼロの「型レス製造」で試作・小ロットのコストと納期を劇的に削減",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "型代ゼロの「型レス製造」で試作・小ロットのコストと納期を劇的に削減",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "試作・小ロット時の高額な鋳造木型コスト、数ヶ月におよぶリードタイム",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "国内鋳造企業の廃業・減少による調達難、試作時の高額な木型コストと長期納期",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "数個〜数十個の小ロット生産や試作であっても、高額な型を製作する必要があり、1個あたりの単価が跳ね上がる",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造による納期遅延や型代の高さに悩んでいる」「鋳造の製造先が廃業してしまい、代替の製造手段を探している」「インペラやプロペラ等の複雑な回転体を金属3Dプリンターで試作・製造したい」という企業様は、ぜひ株式会社MadeHereへご相談ください",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "大型のユニバーサルジョイントは、特に特注品が必要な場合、従来の調達方法では長いリードタイムを必要とすることがあります",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの大型（１m以上）製品を、好きな材料で、効率的に生産できる",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンティングを活用することにより、今までにない自由でシームレスな設計が可能になったため、モータースポーツのように生産量が少ない場合でも１個単位で試作できます",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、海洋、建築、デザイン業界などの大型部品製造や試作にも対応します",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "Voxeldance Additiveは、試作、靴型、歯科、ジュエリー、ヘルスケア、教育、金型、消費者製品など、様々な用途に対応する3Dプリンティングに最適なソフトウェアです",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "さらに1個から製造できるため、発注の最小ロットもありません",
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "pass": 1
+   },
+   {
+    "quote": "Sinterit SUZY & Lisa X｜コンパクトなSLS方式3Dプリンター、試作から量産まで対応",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "多素材対応で、試作から生産までスピーディーに対応",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、試作や小ロット生産の時間を大幅に短縮します",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "試作から少量生産に最適なコストパフォーマンスを実現",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業や実験室で使用されるタンクや配管、ホルダーなどの部品に適しており、低ストレス部品の少量生産にも対応します",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、Somfy社は試作から最終製品の製造、さらにはエンドユーザー向けの交換部品の生産まで、幅広く3Dプリンティング技術を活用しています",
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "pass": 1
+   },
+   {
+    "quote": "材料開発やリサイクル活用、試作用途に最適なこのシリーズは、コンパクトで扱いやすい「ONE」と、より高出力・高精度な製造を実現する「TWO」からお選びいただけます",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "少量を無駄なく活用することが求められていました",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "少量の高価な材料からでも精密なカスタムフィラメントの製造が可能",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "アリゾナ州ツーソンを拠点とする試作開発企業AZ3Dは、環境負荷の高いMJF（Multi Jet Fusion）材料の再利用に取り組んでいました",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "2〜5kg程度の少量材料からでも社内でカスタムフィラメントを製造",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "できるようになり、限られた資源の中で効率的に試作と検証を進めています",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "非標準的な素材や複合材料の試作にも柔軟に対応",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "、学生たちは少量の材料でポリマー素材の開発やリサイクル研究を行い、",
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "pass": 1
+   },
+   {
+    "quote": "【お困りごと解決】3Dプリント小ロット生産｜少量多品種・試作・部品製作｜クラウド造形® - 【3Dプリンター】アリエル｜製作依頼は出力／印刷サービス会社｜3D造形品・商品試作・見本品・特注品作り）、 3Dデータ作成～試作・製作・後加工、安く早くOne Stop対応！シリコンゴム,ABS,PC,PP,PLAプラスチック合成樹脂やアルミ,チタン,ステンレスSUS、豊富な材料素材で3Dプリンター／光造形、試作品・本生産品の制作",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "「透明部品を試作したい」｜3Dプリンティング・3D造形",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "【少量・中量・大量】１個～多量ロット生産",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "お得なプラン、納期プラン／試作+量産プラン",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンター｜試作品",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "【特注品】ワンオフ、オリジナルを１個",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "ノベルティグッズ｜１個の試作～本生産",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "【応急品】緊急対応、小ロット／必要数の製作",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "オンデマンド生産｜金型不要・1個からの少量多品種",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "金属・樹脂の切削加工｜マシニング・5軸加工・高精度試作",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "ロット生産／大量生産｜試作〜本生産・金型レス対応",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "医療現場の事例｜適合素材の医療器具、１個の試作",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "少量ロット生産｜3Dプリンター・光造形・切削・金型）製作加工",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "【試作・モノづくり辞典】造る／創れる｜お客様のニーズに応える",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "特注品｜3Dプリンター・光造形・切削・金型）製作加工",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイド｜3Dプリンター・光造形・切削・金型）製作加工",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット生産｜3Dプリンター・光造形・切削・金型）製作加工",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "少量多品種生産｜3Dプリンター・光造形・切削・金型）製作加工",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "【１個、少量製作～大量生産】試作／少量生産・小ロット～大量ロット生産",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "【一括対応】１個／２個～量産、数個～少量生産・大量ロット生産",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターで１個／２個／３個／数個の試作",
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "今後は、医療・介護分野向け製品開発を進め、部品の設計から製造までを自社内で完結できる体制を目指しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "コスト削減： 金型不要で、少量生産や治具製作のコストを抑制",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では樹脂・金属共に数ミリ単位のサイズに対応したものから、メートルクラスの大型造形が可能なロボットアーム型など各種プリンターを販売しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産や治具・実用品の造形も可能ですか？",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の造形サービスは１点からの製作が可能で、試作はもちろん量産・補修・治具製造・最終部品製造にも対応しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛・航空・医療・エネルギー分野などの厳しい品質基準にも対応実績があります",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアーム式 大型金属3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Vipra AMは、最先端のロボットアーム式金属3Dプリンターで、柔軟性、精度、高速な生産能力を兼ね備え、複雑な金属部品を迅速に製造します",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ペレット方式 ロボットアーム搭載大型3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "最大4m幅、拡張時には約12m幅までの大型造形を可能にするロボットアーム式3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "義肢や金型製造など、ラピッドプロトタイピング、大量生産に最適です",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "試作用途だけでなく、治具や最終部品の造形ができ、リードタイムの短縮やコスト削減が期待できます",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）を用いて、航空宇宙、製造、医療分野などの厳しい環境下でも使用できる部品を製造可能",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "高性能ツールや治具から、すぐに飛行可能な生産部品まで、あらゆるものに対応することを可能にした3Dプリンターで、高温部品用のULTEM™にも対応",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、防衛、エネルギー、重工業など、幅広い分野での活用が見込まれます",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "民間産業および防衛分野における受託3Dプリント製造事業で得た現場の知見を活かし、具体的な事業成果につながる3Dプリンター導入を総合的に支援しています",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "Meltioの多軸ロボットアームや5軸制御を組み合わせて活用することで、ノズルの角度を常に最適に保ちながら、サポート構造を最小限に抑えて内部流路を美しく積層します",
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "石油・ガス業界や航空宇宙分野で広く使用される",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、海洋、化学、医療業界で広く使用される",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "アルミは軽量で耐食性に優れ、航空機や自動車産業に活用されている",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "コンバッションチャンバー（燃焼室）とは、ロケットエンジンの中で推進剤の燃焼が行われる部分のことで、燃料と酸化剤が混合・反応し、大量の熱と高圧ガスを発生させる場所です",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "このエンジンブラケットは、部品が受ける静的・動的荷重に応じて必要な部分にのみ材料を使用するようトポロジー最適化がされています",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "ユニバーサル・ジョイント・カップリングは、自動車や産業界のさまざまな機械でよく使われる部品です",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "ギアなどの伝動装置は、自動車、風力タービン、鉱業、海洋、その他の産業分野など、数多くの産業で幅広く採用されています",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス金型はガラス産業において、溶融ガラスをボトル、容器、ガラス製品など様々な形状に成形するために使用されます",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "大型のガラス金型は、最終製品の形状や構造を決定する上で重要な役割を果たします",
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアームによる自動化と1m以上の大型部品製造対応で生産性向上",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "システムとロボットアーム、ポジショナーの統合により、導入後すぐの稼働ができる",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "お客様がお持ちのロボットアームへ搭載することも可能",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "Meltioシステムを搭載したロボットアームにより8軸造形が可能で、従来の3軸スライサーソフトのように簡単に操作できます",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、ロボット操作が容易になり、新たな視点や可能性を提供します",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "石油・ガス業界や航空宇宙分野で広く使用される",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、海洋、化学、医療業界で広く使用される",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "アルミは軽量で耐食性に優れ、航空機や自動車産業に活用されている",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "他の金属3Dプリンターでは、このように必要な角度を実現出来ないことが多いため、この機能は、容易に動かせない部品、特に大型の金型などの部品補修に有効です",
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol Vipra AM | ロボットアーム式大型金属3Dプリンターで効率的な生産を実現",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol Vipra AM ロボットアーム式大型金属3Dプリンター",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアーム式大型金属3Dプリンター",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Vipra AMは、最大幅2.5メートルの金属部品を迅速かつ効率的に製造することが可能なロボットアーム式大型金属3Dプリンターです",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、造船、エネルギー、自動車業界などでの利用が進んでおり、これらの業界における生産性向上を促進しています",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "高強度部品を製造し、航空宇宙やエネルギー業界の厳しい要求に対応しています",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "高度なカスタマイズや設計変更にも柔軟に対応し、金型コストを削減",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙やエネルギー業界向けの⾼強度・⾼耐久部品に最適で、チタンやニオブなどの特殊材料にも対応可能です",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状にも対応可能で、最⼩限の歪みで強度を保ち、航空宇宙、⾃動⾞、鉄道など多様な業界に対応します",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "LFAM（大型模金属積層造形）の設計、スライス戦略、ロボット工学の経験を活かし、複雑なツールパスの設定や生産パラメーターの精密な制御を実現します",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Vipra AMの製造工程をリアルタイムで監視し、センサーから得られる温度、圧力、ロボットの位置データなどを統合して表示します",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Vipra AMには、9軸産業用ロボットアームとポジショナーシステムが搭載されており、複雑な形状の部品を精密に製造できます",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "SUS17-4PHは、⾼強度・⾼硬度の析出硬化型ステンレス鋼で、優れた耐⾷性を持ち、航空宇宙、化学、原⼦⼒など⾼負荷がかかる部品に最適です",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "最⼤982°Cの⾼温に耐え、海洋、化学、航空宇宙などの多様な分野で使⽤されています",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "精密⾦型、貯蔵タンク、航空宇宙部品など",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Ti-6Al-4Vは、⾼強度・低密度で優れた耐腐⾷性を持つ素材で、特に航空宇宙分野で軽量さと強度が求められる部品に使⽤されます",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Al2319は、⾼強度で特に⾼温環境下で使⽤される航空宇宙部品に最適な素材です",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "航空機⽤成形型 | ⾼温対応＆⼨法安定性を維持",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol社は、航空機⽤の補強複合パネル製造⽤の成形型を製造しました",
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアーム式大型3Dプリンター｜Caracol Heron AM",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol Heron AM ペレット方式ロボットアーム⼤型樹脂3Dプリンター",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "最大30mの造形に対応するロボットアーム搭載大型3Dプリンター",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアーム式大型3Dプリンター",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "Caracol社のロボットアーム式大型3Dプリンター「Heron AM」は、産業用ロボットアームとペレット押出機を組み合わせ、最大約30mサイズの造形に対応する樹脂大型3Dプリンターです",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   },
+   {
+    "quote": "また、特に大型造形（LFAM）においては産業用ロボットを用いた多軸制御によって、斜め方向への積層や曲面に沿った積層も可能になります",
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "産業向け3Dプリンター販売事業｜株式会社MadeHere【横浜】",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業向け3Dプリンター販売事業サイト｜株式会社MadeHere",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用3Dプリンター販売",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用の金属・樹脂3Dプリンター、フィラメント製造機、表面処理装置を販売",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現品は2つの部品で構成されていましたが、自由自在な形状を造形できるAMの特徴活用し、部品を一体化して設計しました",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、3Dプリンターを導入したことで、試作品の製作期間はわずか10時間に短縮され、コスト削減にも成功しました",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター導入で新市場開拓を実現",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "MeltioのワイヤーDED技術を搭載、ホーコス株式会社の新型ハイブリッド加工機「NX70 DUO version AM」",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属積層造形の常識を覆す金属３Dプリンターメーカー「Meltio」とは",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】鋳造製造から3Dプリントへ転換：クローズドインペラを金属3Dプリンターで製造、型レスでリードタイムとコストを大幅削減",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用3Dプリンター導入のメリットは何ですか？",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用3Dプリンターの導入は、開発スピードの加速・コスト削減・設計自由度の拡大といった明確なメリットがあります",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計自由度の向上： 複雑形状・中空構造など、従来加工では難しかった造形が可能",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種・オンデマンド生産： データから直接造形できるため、個別カスタマイズに柔軟対応",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター実機や造形サンプルを見ることはできますか？",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "横浜市鶴見区の本社工場にて、各種金属・樹脂3Dプリンターやフィラメント製造機、表面処理機の実機や造形サンプルを常設展示しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の方には、実際の造形デモンストレーションも実施可能です",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では樹脂・金属共に数ミリ単位のサイズに対応したものから、メートルクラスの大型造形が可能なロボットアーム型など各種プリンターを販売しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "造形サイズ・精度・速度のバランスに応じて、お客様に最適なモデルをご提案します",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂造形：ご発注から最短2営業日～",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属造形：ご発注から最短2営業日～",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産や治具・実用品の造形も可能ですか？",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の造形サービスは１点からの製作が可能で、試作はもちろん量産・補修・治具製造・最終部品製造にも対応しています",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター・フィラメント製造機・表面処理装置｜製品一覧[実機見学可能]",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター・フィラメント製造機・表面処理装置取扱製品一覧",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・金属各種造形方式の3Dプリンター/関連装置を販売",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "約20種類の3Dプリンター、フィラメント製造機、表面処理装置を販売しています",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "初めて3Dプリンターを導入される方もご安心いただける体制を整えています",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "金属3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーDED方式 金属3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Meltio社最新の金属3Dプリンターで、ステンレス、チタン、インコネル、銅などの金属材料に対応し、高精度なニアネットシェイプ造形を実現",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ブルーレーザー搭載で高速かつ効率的な造形を可能にし、ワイヤーカット機能により異種金属も安定して造形できます",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社MadeHereはMeltio社3Dプリンターの日本総代理店です",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "付属のMeltio Engine Robotは鍛造品相当の強度を持つ大型部品の造形や修理、クラッディングに最適",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアーム式 大型金属3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Vipra AMは、最先端のロボットアーム式金属3Dプリンターで、柔軟性、精度、高速な生産能力を兼ね備え、複雑な金属部品を迅速に製造します",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社MadeHereはCaracol社3Dプリンターの日本総代理店です",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ADAM方式金属3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "熱溶解積層方式と金属粉末射出成形法を組み合わせた技術を使用し、ステンレスやインコネル、銅などの金属部品を迅速かつコスト効率よく安全に製造できます",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "横浜市鶴見の本社工場にて実機や、造形サンプルをご覧いただける見学会を随時無料で受け付けています",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターやフィラメント製造機の導入にご興味のある方はお気軽にご参加ください",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ペレット方式 ロボットアーム搭載大型3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "最大4m幅、拡張時には約12m幅までの大型造形を可能にするロボットアーム式3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "造形ヘッド、ペレットの乾燥装置、ソフトウェアなど造形に必要なツールすべてを1台に搭載",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ペレット方式3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラに対応した先進的な3Dプリンター",
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス株式会社が5軸マシニングとMeltio社のと金属積層ヘッドを統合したハイブリッド加工機「NX70 DUO version AM」を発表",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "MeltioのワイヤーDED技術を搭載、ホーコス株式会社の新型ハイブリッド加工機「NX70 DUO version AM」",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス株式会社（本社：広島県、以下「ホーコス社」）と、ワイヤーDED（指向性エネルギー堆積）を開発するスペインのMeltio社（本社：スペイン・リナレス）は、5軸マシニングセンタと金属積層ヘッドを1台に統合したツインヘッド・ベッドレス型マシニングセンタ「NX70 DUO version AM」の販売を開始することを発表しました",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "本機はホーコス社のマシニングセンタ「NX70-1510B」をベースに、積層造形（付加加工）と切削加工（除去加工）の機能を兼ね備えています",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、複雑形状部品の製造、補修、リマニュファクチャリング、試作などの用途で、積層造形と切削加工を組み合わせた加工が可能になります",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "「Meltio社の画期的なワイヤーDED技術と、ホーコス独自の精密技術、そして環境に配慮した水溶性iMQL®システムを融合させた「NX70 DUO version AM」を発表できることを大変うれしく思います",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "Meltio社 アジア太平洋地域セールスマネージャー Adam Hourigan氏",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "「本ソリューションにより、Meltioは、金属積層造形をハイブリッドシステムに組み込み、デュアルワイヤーによる異種金属部品の製作・補修を行いたい日本の産業パートナーやお客様にとって、信頼されるパートナーとしての役割をさらに強化します",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "NX70 DUO version AMでは、積層造形と切削加工を交互に行うハイブリッド加工プロセスを実現します",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "【NX70 DUO version AM】製品情報ページ：",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.horkos.co.jp/showroom/mac/product/n_series/nx70duoveram/",
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "事前予約制となりますので、お問い合わせフォームよりご連絡ください",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その他のご質問は下記お問い合わせフォームよりご質問ください",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせの際のメールアドレスは所属企業・団体のメールアドレスをご入力ください",
+    "url": "https://www.3dpc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@madehere.co.jp",
+    "url": "https://madehere.co.jp/company-profile",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業内容 | 日本3Dプリンター株式会社 — 3D PRINTING SOLUTION 3Dプリンティングソリューション 3Dプリンティングソリューション 3D 造形サービス DfAM デザインサービス 3D プリンター提案販売",
+    "url": "https://3dprinter.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 日本3Dプリンター株式会社株式会社MadeHere | 会社概要株式会社アリエル｜3Dプリント・3Dデータ・DXの会社概要 - 【3Dプリン...会社概要｜高精度3Dプリント技術と企業情報-BMF Japan 株式会社 — 日本3Dプリンター株式会社の会社概要、事業内容、沿革などを紹介しています。 会社名 株式会社MadeHere ※2025年9月1日に株式会社3D Printing Corporationより社名変更いたしました。 設立 2016年2月29日 代表 デヴォア・アレキサンダー デヴォア・愛子 資本金 92,498,819円（2026年10月8日現在） 所在地 〒230-0046 3Dプリント、3D造形、樹脂部品・プラスチック部品・機械部品の試作から小ロット製造・量産まで対応。 3DデータやCADデータがない場合も、図面・手描きスケッチ・写真・現物から3Dデータ",
+    "url": "https://3dprinter.co.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社MadeHere | 会社概要 — 会社名 株式会社MadeHere ※2025年9月1日に株式会社3D Printing Corporationより社名変更いたしました。 設立 2016年2月29日 代表 デヴォア・アレキサンダー デヴォア・愛子 資本金 92,498,819円（2026年10月8日現在） 所在地 〒230-0046",
+    "url": "https://madehere.co.jp/company-profile",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ |ココニ – KOKONI 3D Printing — 私たちがあなたの会社をどのように支援できるかについてご質問がありますか?メールでお問い合わせください。 24 時間以内にご連絡いたします。 電子メール:Support@kokoni3d.com",
+    "url": "https://www.kokoni3d.com/ja/pages/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "EDS Robotics: Smart Manufacturing and 3D Printing Thanks to 3D printing, EDS Robotics maintains flexibility in manufacturing and production. They print parts to check feasibility and rapidly advance designs for prototyping and testing.",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "簡易アライメントゲージ by 3D Printing｜mk Oct 9, 2025 · アライメント調整を楽しみたいけど 何度も測るコストは辛い！ でも半年に1回くらいは測りたいし 細かくアライメントを変えて変化を体感してみたい！ 激安店は予約が随分先しか取れない 思い立った時に測りたい 作っちゃおう！！！ アライメントを楽しむために 精度はマスト！ 安く！ 簡単 ...",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens and AGIBOT Announce AI Workflow for Automated Design ... Nov 22, 2026 · Direct output to 3D printing production: Data that passes verification is output directly as manufacturing data for EOS industrial 3D printers and AM Solutions' post-processing steps, allowing for an immediate transition to the fabrication of physical parts.",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "EDS Robotics: Smart Manufacturing and 3D Printing｜Prusa Research Japan",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "EDS Robotics: Smart Manufacturing and 3D Printing",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This article is a translation of",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "an article posted on November 1, 2024",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa Research Content Team",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "is a company dedicated to task automation. They develop and manufacture automated lines and tools tailored to customer needs, heavily utilizing 3D printing in the process!",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "EDS Robotics is a Spanish company and a member of the",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". Founded 25 years ago, their clients consist entirely of major companies in automotive, manufacturing, pharmaceuticals, and food processing—all within Spain (we cannot disclose company names, but you can probably guess 🙂). What makes EDS unique is how they use 3D printing. For them, 3D printing is an essential part of their workflow, and they have demonstrated that it can be useful for any compan",
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "簡易アライメントゲージ by 3D Printing｜mk",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "簡易アライメントゲージ by 3D Printing",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "細かくアライメントを変えて変化を体感してみたい！",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "インストール不要で使える計測メモツールはこちら",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "簡易ゲージで読み取った値を一般的なアライメント計測値に変換できます。",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "※過去の結果リストを読み込む場合は同じブラウザで開いてください",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "一般的なアライメント計測の結果に変換してくれるアプリです",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "質問、カスタマイズのご相談などあれば質問欄、Xなどでご連絡ください。",
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens and AGIBOT Announce AI Workflow for Automated Design of Humanoid Robot Hands via Natural Language—Unveiled at Formnext 2026, Enabling End-to-End 3D Printing Production | AI Robotics | Germany/China｜China Future Mobility",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens and AGIBOT Announce AI Workflow for Automated Design of Humanoid Robot Hands via Natural Language—Unveiled at Formnext 2026, Enabling End-to-End 3D Printing Production | AI Robotics | Germany/China",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "China Future Mobility",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 21, Siemens (Germany) announced a collaboration with Chinese humanoid robot leader AGIBOT, industrial 3D printer giant EOS, and post-processing solution provider AM Solutions at Formnext 2026, one of the world's largest additive manufacturing (3D printing) exhibitions currently being held in Frankfurt, Germany. They unveiled an",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI-driven automated design and manufacturing workflow for humanoid robot grippers (hands) initiated by text prompts (natural language instructions)",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative, which seamlessly connects generative AI agents, industrial CAD and simulation infrastructure, the humanoid robot itself, and industrial 3D printing production, is attracting attention as a key to resolving the biggest bottleneck for the full-scale adoption of humanoid robots in manufacturing environments.",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Automating everything from natural language instructions to 'design, virtual verification, and 3D print data output'",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At the core of the newly announced solution is an engineering workflow for agentic AI (autonomous AI agents) based on the 'Model Context Protocol (MCP),' which links AI models and external tools using standardized specifications.",
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "3D Printing Industry - LinkedIn 3D Printing Industry — The Authority on 3D Printing — is a global media company providing a dedicated resource for anyone interested in 3D printing — a technology field that is growing...",
+    "url": "https://www.linkedin.com/company/3d-printing-industry",
+    "pass": 3
+   },
+   {
+    "quote": "THINK3D | LinkedIn THINK3D is India's largest integrated 3D Printing service provider offering 3D Printing, 3D Scanning, 3D Designing & Low volume manufacturing. In 3D Printing, we offer SLS, MJF, DMLS, PJP, CJP, MJP, FDM, SLA technologies all in-house. We also have state-of-art post processing facility to do finishing services. In 3D Scanning, we offer Reverse Engineering, Dimension Inspection, M",
+    "url": "https://in.linkedin.com/company/think3dindia",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Petch - Editor-in-chief at 3D Printing Industry ... Michael Petch is Editor-in-Chief of 3D Printing Industry (3DPI), a specialist media platform with a combined social media audience of more than one million. Since 2012, he has reported on and...",
+    "url": "https://uk.linkedin.com/in/michael-petch-47206688",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "3D Printing Makers Group | STL, 3MF & Projects | Facebook 2 days ago · We share printing tips, troubleshooting, slicer settings, material guides (PLA, PETG, ABS), and real 3D print projects. Whether you're a beginner in 3D printing or an experienced maker, this community is the place to learn, ask questions, share files, and get inspired.",
+    "url": "https://www.facebook.com/groups/573138351904168/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Community ⚙️ - Facebook This group is a place where people can share/seek information and have discussions and inspiration around this topic of 3D printing with likeminded and similar interested people.",
+    "url": "https://www.facebook.com/groups/482533505156388/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing for Beginner and Advanced Users | Facebook The idea behind 3D PRINT EVERYTHING is simple: Share what you’re printing – cool projects, useful tools, or funny prints. Ask questions and learn – no experience level is too beginner or too advanced. Trade tips and tricks – slicer settings, filament choices, printer upgrades, troubleshooting, and design ideas.",
+    "url": "https://business.facebook.com/groups/3dmakerengineering/",
+    "pass": 3
+   },
+   {
+    "quote": "Navarre 3D Printing - Facebook Nov 14, 2026 · 🖨️ COMPLETE 3D PRINTING STARTUP PACKAGE — $500 OBO! Thinking about getting into 3D printing? Want to start making your own creations, custom parts, decorations, gifts, or products to sell? I'm selling my two Creality Ender 3 Pro 3D printers as a package!",
+    "url": "https://www.facebook.com/Navarre3DP/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "3D printing (@3dprinting) / X Cool Project! Build your own high-speed racer. The \"Lizard\" is a 3D printed RWD RC car with independent suspension – almost all parts print! Reaches 48km/h & runs 30+ mins. #3DPrinting #DIYRC #Engineering 🤖For more details: instructables.com/Lizard-3D-Prin…",
+    "url": "https://x.com/3dprinting",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.3dpc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/hardware-sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/articles/meltio-ded-horkos-nx70-duo-hybrid-machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/articles/meltio-case-closed-impeller-casting-replacement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/meltio-m600",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/caracol-vipra-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/caracol-heron-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/wasp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/photocentric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/markforged",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/moment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/sinterit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/3devo-filament-maker",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/products/3devo-gp20",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/61eccc366e7fdb0d66d9a66c/67f4c29d7dd2a8086d4836ad_Printing-Bed-Automatic.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/61eccc366e7fdb0d66d9a66c/67f4edb7fbea6674e9c859e2_Heron-AM-Drone-Nose2.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.3dmart.co.jp/collections/3d-printing-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/small-lot-3d-printed-prototyping-available/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.co.jp/company/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://madehere.co.jp/company-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kokoni3d.com/ja/pages/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.nova3dp.com/pages/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3d-printer.jp/contactform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mk_morly/n/na2ac85d692a2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/3d-printing-industry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/think3dindia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/michael-petch-47206688",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/573138351904168/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/482533505156388/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/3dmakerengineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Navarre3DP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3dprinting",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3D Printing 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.3dmart.co.jp/collections/3d-printing-service",
+    "https://www.ariel-inc.jp/cloud-zoukei/3d-print-lot/",
+    "https://newji.ai/procurement-purchasing/small-lot-3d-printed-prototyping-available/",
+    "https://chanhontech.com/ja/3Dプリントサービス/",
+    "https://3d.chibit.jp/",
+    "https://www.hechima.co.jp/3d-printer/",
+    "https://print-saku.com/ja/column/3d-print-prototype-small-batch-20261002-46xh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Printing 会社概要 事業内容",
+   "results": [
+    "https://3dprinter.co.jp/company/business/",
+    "https://3dprinter.co.jp/company/about/",
+    "https://madehere.co.jp/company-profile",
+    "https://www.bmf3d.co.jp/company/about",
+    "https://www.ariel-inc.jp/overview/",
+    "https://www.eos.info/ja/about-us",
+    "https://www.eos.info/ja/about-us/who-we-are"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Printing お問い合わせ メール",
+   "results": [
+    "https://www.kokoni3d.com/ja/pages/contact",
+    "https://store.nova3dp.com/ja-jp/pages/contact-us",
+    "https://www.3d-printer.jp/contactform/",
+    "https://www.3d-printer.jp/makerbot/troubleshoot/contactlpm/",
+    "https://3dprinter.co.jp/contact/",
+    "https://markforged.com/jp/contact-us",
+    "https://jlc3dp.com/jp/help"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 3D Printing",
+   "results": [
+    "https://note.com/prusa_japan/n/nda0e74779c24?hl=en",
+    "https://note.com/mk_morly/n/na2ac85d692a2",
+    "https://note.com/kamaln/n/n6a733a9586f4?hl=en",
+    "https://note.com/cfm_datalab/n/n6d44a7460209?hl=en",
+    "https://note.com/prusa_japan/n/n381157b21fd5?hl=en",
+    "https://note.com/s61sti0175/n/n247710657899?hl=en",
+    "https://note.com/tokyomakers/n/nc9a7c440d236?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3D Printing",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 3D Printing",
+   "results": [
+    "https://www.linkedin.com/company/3d-printing-industry",
+    "https://www.linkedin.com/company/3dfortify",
+    "https://in.linkedin.com/company/think3dindia",
+    "https://uk.linkedin.com/in/michael-petch-47206688",
+    "https://uk.linkedin.com/in/ravitoor",
+    "https://in.linkedin.com/company/divide-by-zero-technologies",
+    "https://cn.linkedin.com/company/hbd-metal-3d-printer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 3D Printing",
+   "results": [
+    "https://www.facebook.com/groups/573138351904168/",
+    "https://www.facebook.com/groups/482533505156388/",
+    "https://business.facebook.com/groups/3dmakerengineering/",
+    "https://www.facebook.com/Navarre3DP/",
+    "https://www.facebook.com/groups/makerbot/",
+    "https://business.facebook.com/groups/melbourne3dprinters/",
+    "https://l.facebook.com/marketplace/item/1130996653151265/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Printing note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://m.yeggi.com/q/アイジーエヴァース+note+社長/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.yeggi.com/q/岸本工業+note+社長/4/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/apt_fish9240/n/n0fad9ae2183a",
+    "https://dot.asahi.com/articles/-/292205?page=1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Printing X 投稿",
+   "results": [
+    "https://x.com/3dprinting",
+    "https://makerworld.com/ja/@3D_PRINTING_X",
+    "https://makerworld.com/zh-tw/@3D_PRINTING_X/upload",
+    "https://journals.sagepub.com/author-instructions/TDP",
+    "https://x.com/kyosuke_tbf2020/status/2104559182414561757",
+    "https://3dprinting.com/",
+    "https://www.snowx.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索9回）"
+ }
+}

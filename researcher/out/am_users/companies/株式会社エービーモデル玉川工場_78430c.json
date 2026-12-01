@@ -1,0 +1,1170 @@
+{
+ "name": "株式会社エービーモデル玉川工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:39:43.113451+00:00",
+ "official_url": "https://www.ab-model.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒216-0034 神奈川県川崎市宮前区梶ヶ谷1-3 TEL: 044-854-4311 / FAX: 044-854-4251",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　田中 耕",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "13名（ABグループ　国内130名、海外400名）",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "24名",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・各種試作品の製造 ・機械加工部品の製造 ・プラスチック射出成形用金型の設計製造",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作・部品・金型・成形の事業を展開しています",
+    "url": "https://www.ab-model.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品と部品の製作について早期から3次元CAD/CAMを導入し3Dデータによる部品設計から複雑で高精度な3次元加工まで社内で一貫して製作しております",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製作実績や事例の紹介デザインモデル、ワーキングモデル、試作モデル、教材用の金型クリアモデル、樹脂材やアルミ材の切削加工部品、射出成形用金型、射出成形品など、多種多様なニー...",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要望による形状変更のカスタム品、完全オーダーメイドも承っております",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要望による形状変更のカスタム品、完全オーダーメイドも承っております",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "デザインモデル、ワーキングモデル、試作モデル、教材用の金型クリアモデル、樹脂材やアルミ材の切削加工部品、射出成形用金型、射出成形品など、多種多様なニーズに対応しています",
+    "url": "https://www.ab-model.com/business/results/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や金型の製作に関わる渉外窓口担当です",
+    "url": "https://www.ab-model.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製造は、CAD/CAMを用いて3Dの加工データを作りプラスチック材料やアルミ等を機械加工し加工された部品の組立・仕上を担当します",
+    "url": "https://www.ab-model.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・部品事業 | 事業内容 | 株式会社エービーモデル",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "厳しい品質管理に室温管理など、より良い製品、試作品をお届け出来るよう社内環境を整えて製作しております",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用途：切削加工・注型・板金の各種試作品",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "部品用途：切削加工の小ロット量産部品の製造",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・部品事業 | 事業内容 | 株式会社エービーモデル",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "厳しい品質管理に室温管理など、より良い製品、試作品をお届け出来るよう社内環境を整えて製作しております",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用途：切削加工・注型・板金の各種試作品",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "部品用途：切削加工の小ロット量産部品の製造",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/ec%E4%BA%8B%E6%A5%AD%E3%81%8C%E6%97%A5%E5%88%8A%E5%B7%A5%E6%A5%AD%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介 | 株式会社エービーモデル",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社オリジナル製品「金型クリアモデル」関連商品について、オーダーメイド品の事例を紹介できることになりました",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド製作事例について紹介致します",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデル オーダーメイド品の事例紹介",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド品を紹介致します",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要望事項から製作したオーダーメイド品です",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "「開閉装置」は、オーダーメイド品に合わせて専用に設計製作しました",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "今回製作したオーダーメイド品と、弊社既製品ハンディサイズとの大きさを比較した写真です",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社オリジナル製品「金型クリアモデル」関連商品について、オーダーメイド品の事例を紹介できることになりました",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド製作事例について紹介致します",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/news-2/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で樹脂製品の試作事業をスタートしてから50年になります",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   },
+   {
+    "quote": "＜今までの受注試作、製作実績＞",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "試作・部品・金型・成形の事業を展開しています",
+    "url": "https://www.ab-model.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エービーとして金型製造部門を分離独立",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工用CNC(V33)と射出成形機を導入",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の設計製作と成形について射出成形用の金型の設計製造、及び量産成形を承っております",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品の開発と販売について弊社には、モデル（模型）の技術と金型の技術があります",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製作実績や事例の紹介デザインモデル、ワーキングモデル、試作モデル、教材用の金型クリアモデル、樹脂材やアルミ材の切削加工部品、射出成形用金型、射出成形品など、多種多様なニー...",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社には、モデル（模型）の技術と金型の技術があります",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデル （MOLD CM series）",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "外スライド、内スライド、傾斜スライド、突き出しピンなど基本的な金型構造の動きが手に取って実際に動かしながら理解できます",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形機で金型が開閉する時の様子をイメージし、ハンドルを回すことで、型閉じ・型開き・スライド類の動き・突出しピンなどの駆動を観察できます",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、サイズをお好みサイズにしたい、製品部の形状を希望のものにしたい、お客様の社内でよくある金型構造を盛り込みたい、などがよくあるご相談になります",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社には、モデル（模型）の技術と金型の技術があります",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデル （MOLD CM series）",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "外スライド、内スライド、傾斜スライド、突き出しピンなど基本的な金型構造の動きが手に取って実際に動かしながら理解できます",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形機で金型が開閉する時の様子をイメージし、ハンドルを回すことで、型閉じ・型開き・スライド類の動き・突出しピンなどの駆動を観察できます",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、サイズをお好みサイズにしたい、製品部の形状を希望のものにしたい、お客様の社内でよくある金型構造を盛り込みたい、などがよくあるご相談になります",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "デザインモデル、ワーキングモデル、試作モデル、教材用の金型クリアモデル、樹脂材やアルミ材の切削加工部品、射出成形用金型、射出成形品など、多種多様なニーズに対応しています",
+    "url": "https://www.ab-model.com/business/results/",
+    "pass": 1
+   },
+   {
+    "quote": "各種測定用、組み立て用治具",
+    "url": "https://www.ab-model.com/business/results/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や金型の製作に関わる渉外窓口担当です",
+    "url": "https://www.ab-model.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造は、プラスチック射出成形用金型を製作する工程で主に鋼材の機械加工や磨きなどを担当します",
+    "url": "https://www.ab-model.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製・ステンレス製の部品、測定用治具や組立用治具の製作を承っております",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "成形品をセット出来る加工用治具を作製して加工を施します",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "金型・成形事業 | 事業内容 | 株式会社エービーモデル",
+    "url": "http://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用の金型の設計製造、及び量産成形を承っております",
+    "url": "http://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "単色型に限らず、2色型、インサート型、ホットランナー型など各種金型の製作実績があります",
+    "url": "http://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の修理や改造、メンテナンス等の相談も承っております",
+    "url": "http://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック射出成形用の金型（30ton～450ton）",
+    "url": "http://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCADで設計された金型部品は、CNC加工機による切削加工で製作されます",
+    "url": "http://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "60tクラスの金型の場合、社内での一貫した成形が可能となっております",
+    "url": "http://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製・ステンレス製の部品、測定用治具や組立用治具の製作を承っております",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "成形品をセット出来る加工用治具を作製して加工を施します",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "金型・成形事業 | 事業内容 | 株式会社エービーモデル",
+    "url": "https://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用の金型の設計製造、及び量産成形を承っております",
+    "url": "https://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "単色型に限らず、2色型、インサート型、ホットランナー型など各種金型の製作実績があります",
+    "url": "https://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の修理や改造、メンテナンス等の相談も承っております",
+    "url": "https://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック射出成形用の金型（30ton～450ton）",
+    "url": "https://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCADで設計された金型部品は、CNC加工機による切削加工で製作されます",
+    "url": "https://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "60tクラスの金型の場合、社内での一貫した成形が可能となっております",
+    "url": "https://www.ab-model.com/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/ec%E4%BA%8B%E6%A5%AD%E3%81%8C%E6%97%A5%E5%88%8A%E5%B7%A5%E6%A5%AD%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルが日刊工業新聞に掲載されました",
+    "url": "https://www.ab-model.com/ec%E4%BA%8B%E6%A5%AD%E3%81%8C%E6%97%A5%E5%88%8A%E5%B7%A5%E6%A5%AD%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介 | 株式会社エービーモデル",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社オリジナル製品「金型クリアモデル」関連商品について、オーダーメイド品の事例を紹介できることになりました",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルが日刊工業新聞に掲載されました",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデル 製作事例 | 事業内容 | 株式会社エービーモデル",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデル オーダーメイド品の事例紹介",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド品を紹介致します",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型クリアモデル」本体の製品形状と金型構造はお客様からの依頼内容に基づき製作しました",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "ハンドルを回すことで、金型の開閉・スライドの動きなどをリアルに観察できます",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "この画像は、金型クリアモデル本体を開閉装置に取り付けた状態です",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社オリジナル製品「金型クリアモデル」関連商品について、オーダーメイド品の事例を紹介できることになりました",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルが日刊工業新聞に掲載されました",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルが日刊工業新聞に掲載されました",
+    "url": "https://www.ab-model.com/news-2/",
+    "pass": 1
+   },
+   {
+    "quote": "金型クリアモデルのオーダーメイド製作事例紹介",
+    "url": "https://www.ab-model.com/news-2/",
+    "pass": 1
+   },
+   {
+    "quote": "・その他精密機械部品、組立て用治具等",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   },
+   {
+    "quote": "金型クリアモデル （研修用金型、透明金型）",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "株式会社エービーモデルとして樹脂製品開発部門を分離独立",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品の開発と販売について弊社には、モデル（模型）の技術と金型の技術があります",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品 | 事業内容 | 株式会社エービーモデル",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "手軽に取り扱えるようコンパクトなサイズで設計、重い金属部品を樹脂部品に置き換える事により、さらに軽量＆コンパクトな製品に仕上がりました",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、サイズをお好みサイズにしたい、製品部の形状を希望のものにしたい、お客様の社内でよくある金型構造を盛り込みたい、などがよくあるご相談になります",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品 | 事業内容 | 株式会社エービーモデル",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "手軽に取り扱えるようコンパクトなサイズで設計、重い金属部品を樹脂部品に置き換える事により、さらに軽量＆コンパクトな製品に仕上がりました",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、サイズをお好みサイズにしたい、製品部の形状を希望のものにしたい、お客様の社内でよくある金型構造を盛り込みたい、などがよくあるご相談になります",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "厳しい品質管理に室温管理など、より良い製品、試作品をお届け出来るよう社内環境を整えて製作しております",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "一体加工は製品と同じ材質を一体で削り出す事により、製品強度や寸法精度を上げられる所にメリットがあります",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "精度や強度などを考慮した部品分割や組み上げ後の3次元寸法測定により精度の高い製品を提供しております",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型では、1つの切削加工品（マスターモデル）をもとにシリコンゴムによるゴム型を作りそこに樹脂を流し込み複数個の製品を製作する事が出来ます",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "製作した製品は、三次元測定機、工具顕微鏡などで測定し確認を行います",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の各測定箇所のXYZの数値情報をプローブを当てて読み取る事により測定物の外形寸法、リブや穴などの位置情報、幾何公差などをスピーディーに計算し測定できます",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "測定室の温度を一定になる様管理し、寸法精度の安定した部品や製品の供給に努めております",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "厳しい品質管理に室温管理など、より良い製品、試作品をお届け出来るよう社内環境を整えて製作しております",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "一体加工は製品と同じ材質を一体で削り出す事により、製品強度や寸法精度を上げられる所にメリットがあります",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "精度や強度などを考慮した部品分割や組み上げ後の3次元寸法測定により精度の高い製品を提供しております",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型では、1つの切削加工品（マスターモデル）をもとにシリコンゴムによるゴム型を作りそこに樹脂を流し込み複数個の製品を製作する事が出来ます",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "製作した製品は、三次元測定機、工具顕微鏡などで測定し確認を行います",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の各測定箇所のXYZの数値情報をプローブを当てて読み取る事により測定物の外形寸法、リブや穴などの位置情報、幾何公差などをスピーディーに計算し測定できます",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "測定室の温度を一定になる様管理し、寸法精度の安定した部品や製品の供給に努めております",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "令和5年4月7日（金）日刊工業新聞6面にて、弊社が取り組むオンライン事業（オリジナル製品の販売）が掲載されました",
+    "url": "https://www.ab-model.com/ec%E4%BA%8B%E6%A5%AD%E3%81%8C%E6%97%A5%E5%88%8A%E5%B7%A5%E6%A5%AD%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社オリジナル製品「金型クリアモデル」関連商品について、オーダーメイド品の事例を紹介できることになりました",
+    "url": "https://www.ab-model.com/news-4/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型クリアモデル」本体の製品形状と金型構造はお客様からの依頼内容に基づき製作しました",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "今回製作したオーダーメイド品と、弊社既製品ハンディサイズとの大きさを比較した写真です",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "（参考：小さい方が弊社既製品のハンディサイズで約100mm角の大きさです）",
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品 | 株式会社エービーモデル",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "令和5年4月7日（金）日刊工業新聞6面にて、弊社が取り組むオンライン事業（オリジナル製品の販売）が掲載されました",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社オリジナル製品「金型クリアモデル」関連商品について、オーダーメイド品の事例を紹介できることになりました",
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社で樹脂製品の試作事業をスタートしてから50年になります",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (5)",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "株式会社エービーモデルとして樹脂製品開発部門を分離独立",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製作実績や事例の紹介デザインモデル、ワーキングモデル、試作モデル、教材用の金型クリアモデル、樹脂材やアルミ材の切削加工部品、射出成形用金型、射出成形品など、多種多様なニー...",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "手軽に取り扱えるようコンパクトなサイズで設計、重い金属部品を樹脂部品に置き換える事により、さらに軽量＆コンパクトな製品に仕上がりました",
+    "url": "http://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "手軽に取り扱えるようコンパクトなサイズで設計、重い金属部品を樹脂部品に置き換える事により、さらに軽量＆コンパクトな製品に仕上がりました",
+    "url": "https://www.ab-model.com/business/products/",
+    "pass": 1
+   },
+   {
+    "quote": "デザインモデル、ワーキングモデル、試作モデル、教材用の金型クリアモデル、樹脂材やアルミ材の切削加工部品、射出成形用金型、射出成形品など、多種多様なニーズに対応しています",
+    "url": "https://www.ab-model.com/business/results/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A5052",
+    "url": "https://www.ab-model.com/business/results/",
+    "pass": 1
+   },
+   {
+    "quote": "PPE（ポリフェニレンエーテル、ノリル樹脂）",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "PA（ポリアミド、ナイロン樹脂）6N、66N、MCN",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "一体加工は製品と同じ材質を一体で削り出す事により、製品強度や寸法精度を上げられる所にメリットがあります",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "接着の出来る材質においては部品にバラしての分割接着加工で対応出来ます",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型では、1つの切削加工品（マスターモデル）をもとにシリコンゴムによるゴム型を作りそこに樹脂を流し込み複数個の製品を製作する事が出来ます",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "注型品は硬質の発泡ウレタン系樹脂を使い、ABS相当、PC相当、アクリル相当、エストラマ相当など用途に応じて選ぶ事が出来ます",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "PPE（ポリフェニレンエーテル、ノリル樹脂）",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "PA（ポリアミド、ナイロン樹脂）6N、66N、MCN",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "一体加工は製品と同じ材質を一体で削り出す事により、製品強度や寸法精度を上げられる所にメリットがあります",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "接着の出来る材質においては部品にバラしての分割接着加工で対応出来ます",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型では、1つの切削加工品（マスターモデル）をもとにシリコンゴムによるゴム型を作りそこに樹脂を流し込み複数個の製品を製作する事が出来ます",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "注型品は硬質の発泡ウレタン系樹脂を使い、ABS相当、PC相当、アクリル相当、エストラマ相当など用途に応じて選ぶ事が出来ます",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で樹脂製品の試作事業をスタートしてから50年になります",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3DCAD/CAM(Pro/Engineer)を導入",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターを導入",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品と部品の製作について早期から3次元CAD/CAMを導入し3Dデータによる部品設計から複雑で高精度な3次元加工まで社内で一貫して製作しております",
+    "url": "https://www.ab-model.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製造は、CAD/CAMを用いて3Dの加工データを作りプラスチック材料やアルミ等を機械加工し加工された部品の組立・仕上を担当します",
+    "url": "https://www.ab-model.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "早期から3次元CAD/CAMを導入し3Dデータによる部品設計から複雑で高精度な3次元加工まで社内で一貫して製作しております",
+    "url": "http://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "早期から3次元CAD/CAMを導入し3Dデータによる部品設計から複雑で高精度な3次元加工まで社内で一貫して製作しております",
+    "url": "https://www.ab-model.com/business/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://www.ab-model.com/info/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "2.5D CAD/CAM",
+    "url": "https://www.ab-model.com/info/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Miyamae-Ku, Kawasaki City",
+    "url": "https://data-link-plus.com/jp/corporation/1020001067515",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エービーモデル玉川工場 is a joint-stock company (kabushiki gaisha) with its head office in Miyamae-Ku, Kawasaki City, Kanagawa Prefecture, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/1020001067515",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要・沿革 | 会社情報 | 株式会社エービーモデル — 会社概要商号株式会社エービーモデル玉川工場所在地〒216-0034神奈川県川崎市宮前区梶ヶ谷1-3TEL: 044-854-4311 / FAX: 044-854-4251設立1968年（昭和43年）2月19日代表者代表取締役 田中 耕資本金4,500万円社員数13名（ABグループ 国内130名、海外400名）事業内容・各種試作品の製造・機械加工部品の製造 ...",
+    "url": "https://www.ab-model.com/info/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エービーモデル玉川工場（神奈川県）の会社概要 | Compalyze — 〒216-0034 神奈川県川崎市宮前区に本社を置く株式会社エービーモデル玉川工場の企業情報。株式会社エービーモデル玉川工場は、エービーグループの一員として、各種試作品の製造、機械加工部品の製造。MFG (MFG-06)、1968年設立、従業員（被保険者）9名。登記3件。",
+    "url": "https://compalyze.co.jp/company/1020001067515",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エービーモデル玉川工場（神奈川県川崎市宮前区） 概要 - 企... — 概要 株式会社エービーモデル玉川工場 （エービーモデルタマガワコウジョウ）は神奈川県川崎市宮前区にある企業です。法人番号は1020001067515、住所は神奈川県川崎市宮前区梶ケ谷1番地3号です。この法人は2015年（平成27年）10月5日に法人番号が指定されました。",
+    "url": "https://data-link-plus.com/jp/corporation/1020001067515",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エービーモデル玉川工場 - 化学業界の会社の企業情報 | Basec... — 株式会社エービーモデル玉川工場の企業情報ページ。化学業界の会社・従業員数8名。事業内容・役員・連絡先をBaseconnectで確認できます。",
+    "url": "https://baseconnect.in/companies/c27d2dd7-a477-4e46-978c-abdcccfc1c97",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エービーモデル 事業紹介 エービーモデル玉川工場 | イプロス... — 株式会社エービーモデルは、プラスチック&アルミ製精密部品・試作品を 製作する会社です。 当社では、早期から3次元CAD/CAMを導入しており、3Dデータによる 複雑で高精度な3次元加工が可能です。 お客様のご要望にあった試作モデルをご提供いたします。",
+    "url": "https://mono.ipros.com/product/detail/2000286937/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 エービーモデル 玉川工場 神奈川県 川崎市宮... — Dec 19, 2022 · エービーモデルでは、プラスチックの切削加工を中心に、OA機器、自動車部品、大学の研究開発などさまざまな分野での製品試作および治具作製等のお手伝いをさせていただいてます。樹脂・アルミの切削加工・3D光造形（3Dプリンター）・3D金属光造形・3Dスキャナ",
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "エービーモデル玉川工場 | 企業情報 | イプロスものづくり — Apr 19, 2022 · ものづくりのお手伝い！ 弊社で樹脂製品の試作事業をスタートしてから50年になります。 この間に多くの経験とノウハウを積み上げながら、日々、それらを更新し、また時には旧来のものをすべて捨て去って新しい製法へと転換したりしてきました。",
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 株式会社エービーモデル — エービーグループ グループ拠点情報国内玉川工場エービーモデル玉川工場住所〒216-0034神奈川県川崎市宮前区梶ヶ谷1-3TEL044-854-4311F... 続きを読む",
+    "url": "https://www.ab-model.com/info/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社 エービーモデル 玉川工場 神奈川県 川崎市宮前区",
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 エービーモデル 玉川工場へのお問い合わせ",
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日刊工業新聞 - エービーモデル玉川工場、教材向け金型模型拡販 透明... 【川崎】エービーモデル玉川工場（川崎市宮前区、田中耕社長）は、金型の実物を忠実に再現した透明アクリル製模型の売り込みを本格化する。自前のオンラインストアを開設し、インターネット販売を始めたのに続いて今... All reactions: 2 Like Comment Share Facebook Facebook Facebook Facebook Facebook Facebook ...",
+    "url": "https://www.facebook.com/nikkan.BusinessLine/posts/エービーモデル玉川工場教材向け金型模型拡販-透明樹脂で実物再現httpswwwnikkancojparticlesview00618322fb/4902755489756849/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ab-model.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/info/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ab-model.com/business/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/business/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/business/results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ab-model.com/business/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ab-model.com/business/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/business/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/business/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/ec%E4%BA%8B%E6%A5%AD%E3%81%8C%E6%97%A5%E5%88%8A%E5%B7%A5%E6%A5%AD%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/news-4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/info/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/info/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/business/results/results_mold-clear-model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/category/uncategorized/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-model.com/news-2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ab-model.com/wp-content/uploads/2022/04/107747d3e246dd387929c8784b8d88c9-1024x768.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://compalyze.co.jp/company/1020001067515",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/1020001067515",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ab-mold.com/contact/ab/input.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/84333/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/413623/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/nikkan.BusinessLine/posts/エービーモデル玉川工場教材向け金型模型拡販-透明樹脂で実物再現httpswwwnikkancojparticlesview00618322fb/4902755489756849/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エービーモデル玉川工場 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "エービーモデル玉川工場 会社概要 事業内容",
+   "results": [
+    "https://www.ab-model.com/info/profile/",
+    "https://compalyze.co.jp/company/1020001067515",
+    "https://data-link-plus.com/jp/corporation/1020001067515",
+    "https://baseconnect.in/companies/c27d2dd7-a477-4e46-978c-abdcccfc1c97",
+    "https://mono.ipros.com/product/detail/2000286937/",
+    "https://www.ab-model.com/info/",
+    "https://ja.nc-net.or.jp/company/84333/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エービーモデル玉川工場 お問い合わせ メール",
+   "results": [
+    "https://www.ab-mold.com/contact/ab/input.php",
+    "https://ja.nc-net.or.jp/company/84333/inquiry/",
+    "https://mono.ipros.com/company/detail/413623/",
+    "https://www.ab-model.com/inquiry/",
+    "https://www.ab-model.com/info/",
+    "https://store.ab-model.com/help/tradelaw",
+    "https://www.ab-mold.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エービーモデル玉川工場",
+   "results": [
+    "https://note.com/alogi0214/all",
+    "https://note.com/alogi0214",
+    "https://note.com/huge_acacia4916/n/n9a6636f8451b",
+    "https://note.com/huge_acacia4916/n/n0c5442c1ebea",
+    "https://note.com/light_business/n/n07e8cdf478ff",
+    "https://note.com/huge_acacia4916/n/n5ad793b78d82",
+    "https://note.com/denkinko/n/ndc0c1a734307"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エービーモデル玉川工場",
+   "results": [
+    "https://x.com/kiribou06341/status/2001762226932416554",
+    "https://x.com/edotamagawayaTW",
+    "https://x.com/imadegawa075/status/2045741573930172715",
+    "https://x.com/hashtag/玉川のモデル",
+    "https://x.com/kenchanphoto29/status/2122297318598938698",
+    "https://x.com/NEC_jp_pr/status/1830380112476520639",
+    "https://x.com/tamagawa_ramu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エービーモデル玉川工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com エービーモデル玉川工場",
+   "results": [
+    "https://www.facebook.com/nikkan.BusinessLine/posts/エービーモデル玉川工場教材向け金型模型拡販-透明樹脂で実物再現httpswwwnikkancojparticlesview00618322fb/4902755489756849/",
+    "https://www.facebook.com/p/株式会社エービー企画-100063932027193/",
+    "https://www.facebook.com/fabtrains/",
+    "https://www.facebook.com/旭ダイヤモンド工業株式会社-玉川工場-117209407993896/",
+    "https://www.facebook.com/miwayuhji/",
+    "https://www.facebook.com/people/株式会社エルエービー/100063958057042/",
+    "https://www.facebook.com/ablogistics.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エービーモデル玉川工場 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/1020001067515",
+    "https://works.aqsh.co.jp/companies/1020001067515",
+    "https://www.ab-model.com/info/profile/",
+    "https://www.ab-model.com/info/",
+    "http://www.ab-mold.com/company/company.html",
+    "https://ja.nc-net.or.jp/company/84333/history/",
+    "https://ab-mold.com/company/greet.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エービーモデル玉川工場 X 投稿",
+   "results": [
+    "https://www.ab-model.com/info/profile/",
+    "https://en-hyouban.com/company/10200090834/kuchikomi/",
+    "https://en-hyouban.com/company/10200090834/",
+    "https://www.ab-model.com/info/",
+    "https://www.ab-mold.com/",
+    "https://x.com/i/trending/2119073832057143612",
+    "https://www.ab-mold.com/company/office.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像1件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式18頁／PDF・画像1件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式18頁／PDF・画像1件／外部6頁・検索9回）"
+ }
+}

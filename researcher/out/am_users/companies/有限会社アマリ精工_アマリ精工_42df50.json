@@ -1,0 +1,436 @@
+{
+ "name": "有限会社アマリ精工 アマリ精工",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:14:52.464784+00:00",
+ "official_url": "http://www.amari-seikou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "拠点": [
+   {
+    "label": "工場・事務所",
+    "value": "横浜市青葉区恩田町2614",
+    "url": "http://www.amari-seikou.co.jp/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒227-0065 　横浜市青葉区恩田町2614",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "天利　義弘",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "セラミック事業部",
+    "value": "■ファインセラミック・磁性材料の切断、研削、ラップ、マシニングセンター加工と他全般加工 ■新素材によるあらゆる評価試験片の受託加工 ■製品・開発研究機関向けの試作品製作 ■その他、ファインセラミックに関する相談",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "label": "環境事業部",
+    "value": "■VOC（揮発性有機化合物）対策用、高温酸化触媒方式、脱臭・殺菌機「ニュー健一くん」と脱臭装置の製造・販売",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "label": "健美事業部",
+    "value": "■健康サポーター「Dr.セラ・イオン」豊富なマイナスイオン・遠赤外線・低線量放射線が常時放出されることで血流・血行を促進しリンパ液の流れを良くし、又ホルミシス効果で活性酸素を抑制する、免疫力を高める商品を製造販売",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "label": "健美事業部",
+    "value": "マイナスイオン・遠赤外線・低レベル放射線の放出による血流・血行を促進する「Dr.セラ・イオン」の開発と製造・販売",
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "横浜市,セラミックス加工,脱臭装置の【アマリ精工】",
+    "url": "http://www.amari-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス加工,脱臭機,脱臭装置のことなら",
+    "url": "http://www.amari-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "横浜市,セラミックス加工,脱臭装置の【アマリ精工】",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス加工,脱臭機,脱臭装置のことなら",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "■ファインセラミック・磁性材料の切断、研削、ラップ、マシニングセンター加工と他全般加工",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "■その他、ファインセラミックに関する相談",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "横浜市,セラミックス加工,脱臭装置の【アマリ精工】",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス加工,脱臭機,脱臭装置のことなら",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス・磁性材料など半導体製造装置部品、",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他、ファインセラミックスに関するご相談",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は1984年より、ファインセラミックスの曲げ試験片の加工方法について、",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックスは欠陥に極めて敏感な材料であるため、",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックスは金属に比べて破壊靭性は極めて低い",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスの破壊靭性評価方法にはJIS R1607に定められた、",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "横浜市,セラミックス加工,脱臭装置の【アマリ精工】",
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス加工,脱臭機,脱臭装置のことなら",
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックスのＪＩＳ曲げ 試験片の加工方法を、",
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "「評価試験片」の製作,セラミックス加工,脱臭装置【アマリ精工】",
+    "url": "http://www.amari-seikou.co.jp/business/ceramic.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス加工,脱臭機,脱臭装置のことなら",
+    "url": "http://www.amari-seikou.co.jp/business/ceramic.html",
+    "pass": 1
+   },
+   {
+    "quote": "■ファインセラミックス・磁性材料など半導体製造装置部品",
+    "url": "https://mono.ipros.com/company/detail/249891/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■その他、ファインセラミックスに関するご相談",
+    "url": "https://mono.ipros.com/company/detail/249891/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Amari Seiko Limited Company",
+    "url": "http://www.amari-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "info@amari-seikou.co.jp",
+    "url": "http://www.amari-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Amari Seiko Limited Company",
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Amari Seiko Limited Company",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ＳＥＰＢ（Sing Edge Prccracked Beam）法を",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Amari Seiko Limited Company",
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Amari Seiko Limited Company",
+    "url": "http://www.amari-seikou.co.jp/business/ceramic.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ファインセラミックス・磁性材料など半導体製造装置部品、",
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "これより半導体製造装置部品の安定した受注となる（特にSIC材）",
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "■ファインセラミックス・磁性材料など半導体製造装置部品",
+    "url": "https://mono.ipros.com/company/detail/249891/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "脱臭装置、４機種モデルチェンジで新製品発表",
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "アマリ精工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/249891/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/249891/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "下記「お問い合わせ」よりお気軽にご連絡ください",
+    "url": "https://mono.ipros.com/company/detail/249891/category/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.amari-seikou.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.amari-seikou.co.jp/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.amari-seikou.co.jp/business/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.amari-seikou.co.jp/history/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.amari-seikou.co.jp/business/ceramic.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.atengineer.com/pr/amari-seikou/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/249891/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/amari-seikou/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imari-seiko.co.jp/postmail/index.html",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arima-web.co.jp/toiawase.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アマリ精工 アマリ精工 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.amari-seikou.co.jp/business/index.html",
+    "https://www.atengineer.com/pr/amari-seikou/company",
+    "https://mono.ipros.com/company/detail/249891/category/",
+    "https://www.ipros.com/company/detail/249891/category/",
+    "https://mono.ipros.com/company/detail/249891/catalog/",
+    "https://www.ipros.com/company/detail/249891/catalog/",
+    "http://www.amari-seikou.co.jp/article/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アマリ精工 アマリ精工 会社概要 事業内容",
+   "results": [
+    "http://www.amari-seikou.co.jp/",
+    "https://www.atengineer.com/pr/amari-seikou/company",
+    "http://www.amari-seikou.co.jp/history/index.html",
+    "https://mono.ipros.com/company/detail/249891/",
+    "https://data-link-plus.com/jp/corporation/7012302000216",
+    "https://mono.ipros.com/product/detail/2000155826/",
+    "http://imari-seiko.co.jp/kigyou/kigyou.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アマリ精工 アマリ精工 お問い合わせ メール",
+   "results": [
+    "https://imari-seiko.co.jp/postmail/index.html",
+    "https://www.arima-web.co.jp/toiawase.html",
+    "http://www.amari-seikou.co.jp/",
+    "https://amariko.jp/contact.html",
+    "https://amiparis.my.site.com/support/ja/contact-us",
+    "http://www.morise.co.jp/contactus/",
+    "https://www.f-sk.co.jp/pages/18/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アマリ精工 アマリ精工",
+   "results": [
+    "https://note.com/pado/n/na42fee3b44f0",
+    "https://note.com/pado/n/n1c99b845a024",
+    "https://note.com/fab_kanano",
+    "https://note.com/amariel_ai/n/nf97f6a6610fc",
+    "https://note.com/aki_yamagishi/n/na9c4e023caf3",
+    "https://note.com/bua_17/n/n74e8cbe9e663",
+    "https://note.com/daikidomon/n/n238268ba8967"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アマリ精工 アマリ精工",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/Amarizo2pxr78",
+    "https://x.com/AMARI_1313",
+    "https://x.com/amari_sagiri",
+    "https://x.com/Dbsnupbt",
+    "https://x.com/amari_chiya/status/2122544849744507017",
+    "https://x.com/amari_chiya"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アマリ精工 アマリ精工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com アマリ精工 アマリ精工",
+   "results": [
+    "https://www.facebook.com/cafeamarillo/",
+    "https://www.facebook.com/HillbillyRamblin/",
+    "https://www.facebook.com/amarifarm/about/",
+    "https://www.facebook.com/100063863850952/",
+    "https://www.facebook.com/photo/?fbid=1401112965360819",
+    "https://www.facebook.com/photo/?fbid=1403607511778031",
+    "https://www.facebook.com/100063863850952/photos/1458141092991339/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アマリ精工 アマリ精工 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アマリ精工 アマリ精工 X 投稿",
+   "results": [
+    "http://www.amari-seikou.co.jp/",
+    "https://www.atengineer.com/pr/amari-seikou/company",
+    "https://data-link-plus.com/jp/corporation/7012302000216",
+    "https://mono.ipros.com/company/detail/249891/",
+    "https://www.ipros.jp/company/detail/249891/catalog",
+    "https://x.com/hinari_a8/status/2127048897063457230",
+    "https://www.instagram.com/p/DYb0CcHk_tf/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

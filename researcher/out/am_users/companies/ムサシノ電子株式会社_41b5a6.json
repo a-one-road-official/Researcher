@@ -1,0 +1,866 @@
+{
+ "name": "ムサシノ電子株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T11:09:56.797856+00:00",
+ "official_url": "https://www.musashino-denshi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒180-0002 東京都武蔵野市吉祥寺東町1丁目17番18号　三角ビル3F",
+    "url": "https://www.musashino-denshi.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "長坂 達也",
+    "url": "https://www.musashino-denshi.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "研究開発用機器の製造販売",
+    "url": "https://www.musashino-denshi.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "年々高度化する加工の要求精度と多様化するニーズに応え、独創的なアイデアにより特注設計・カスタマイズ製品の製造も行っています",
+    "url": "https://www.musashino-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "4) 環境に配慮した製品の販売と技術開発に注力する",
+    "url": "https://www.musashino-denshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "標準仕様のホルダーでは対応できない異形のサンプルも特注製品を用いることで加工が行えます",
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "多様なラインナップを用意しておりますので、あらゆる用途に応じてお使い分け頂けます",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "主に研究開発機関や品質管理を担う部署で、新材料の分析や製品の故障分析のために行われます",
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(29)",
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (29)",
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "特に半導体、セラミックス、光通信などの最先端技術の研究開発分野において多くの納入実績と高い信頼性を得ております",
+    "url": "https://www.musashino-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、常温硬化樹脂（テクノビット）、研磨盤、研磨剤、ダイヤモンドワイヤーなど消耗品も加工する試料の材質に合わせて豊富に取り揃えております",
+    "url": "https://www.musashino-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂埋め込み試料用チャック（φ18mm ~ φ30mm）",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット(Technovit®)は数分間で硬化する常温硬化包埋樹脂です",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 4000 (低収縮樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 4004 (透明樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 4006 (高透明度樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 4071 (迅速硬化樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 5000 (有導電性樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 5071 (溶解可能樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット EPOX (多孔質向け樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 2000 LC (光硬化樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット 3040 (表面転写用樹脂)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "研磨盤・研磨剤を適切に選択することで、多様な材質の試料を荒削りから鏡面仕上げ、CMP（化学機械研磨）まで研磨加工に対応可能です",
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "グラインディング盤・ラッピング盤（研磨盤）にはダイヤモンド砥粒を用いた精密研磨に最も適した複合材を用いております",
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "多様な冶具によりあらゆる形状のサンプルを固定し、切断砥石を取り替えることであらゆる材質のサンプル切断に対応します",
+    "url": "https://www.musashino-denshi.co.jp/blade/",
+    "pass": 1
+   },
+   {
+    "quote": "常温硬化包埋樹脂 テクノビット | ムサシノ電子株式会社",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "テクノビット(Technovit®)シリーズは、Kulzer社製の常温硬化型樹脂です",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "高温や圧力の影響を避けたい時、迅速にサンプルの埋め込みを行いたい時、埋め込み樹脂が硬く耐摩耗性が必要な時など、条件の厳しい試料の埋め込みにも御使用頂けます",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "※モールドも各種材質の物をご用意いたします",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "線収縮率(%)＝(モールドの寸法－硬化した樹脂の寸法)/モールドの寸法×100",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "体積収縮率(%)＝(モールドの体積－硬化した樹脂の体積)/モールドの体積×100",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "金属材料などを樹脂接着した仕上げ用研磨盤です",
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "pass": 1
+   },
+   {
+    "quote": "また、凹凸が多く上手く求める切断方向に固定できないサンプルは樹脂を使用して包埋した上で切断を行うといったアプローチも可能です",
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂包埋したサンプルであれば熱ワックスや両面粘着シートで固定するよりも、円柱形状をチャッキング可能な試料ホルダーを選定した方が同じ時間でより多くのサンプルを研磨できるでしょう",
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、板材の端面を試料研磨したい場合でもわざわざ樹脂に埋めて固定するよりも、押さえ板で垂直に固定できる挟み付けホルダーを用いた方が作業効率が格段に向上します",
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "試料研磨を行うに当たり、サンプルの材質に適した研磨剤を選択しなくてはなりません",
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、研磨材料の系統によっても適したサンプルが異なり、ダイヤモンドや炭化ケイ素などの炭化物系研磨剤では砥粒が鋭利な切削角を持っているため除去力が高く、セラミックスや半導体化合物などの脆性材料から金属材料など様々なサンプルの試料研磨に用いられています",
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "【片持チヤック治具+樹脂理め込み試料用チャック (包埋試料固定用) 】",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂理め込み試料用チャック 片持チヤック治具 + 樹脂埋め込み試料用チャック",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特に半導体やセラミックス、光通信などの最先端技術分野において多くの納入実績がございます",
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "年々高度化する加工の要求精度と多様化するニーズに応え、独創的なアイデアにより特注設計・カスタマイズ製品の製造も行っています",
+    "url": "https://www.musashino-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "標準仕様のホルダーでは対応できない異形のサンプルも特注製品を用いることで加工が行えます",
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "……特注冶具のご要望はお気軽にご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "CCDカメラによる位置決めや乾式システム、自動ステージ送り機構など特注仕様での製作も可能です",
+    "url": "https://www.musashino-denshi.co.jp/wire/",
+    "pass": 1
+   },
+   {
+    "quote": "……その他、特注冶具の作製も承ります",
+    "url": "https://www.musashino-denshi.co.jp/wire/",
+    "pass": 1
+   },
+   {
+    "quote": "また、ラウエアタッチメントや特注冶具によってあらゆる切断シーンに対応可能です",
+    "url": "https://www.musashino-denshi.co.jp/blade/",
+    "pass": 1
+   },
+   {
+    "quote": "標準仕様の装置の他にも、お客様のニーズに合わせた特注仕様品の設計・製造も承っております",
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "特に半導体、セラミックス、光通信などの最先端技術の研究開発分野において多くの納入実績と高い信頼性を得ております",
+    "url": "https://www.musashino-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "挟み付け斜め治具によるファイバーアレイ研磨、",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "挟み付け治具による断面研磨等の高精度研磨が可能です",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "２軸ゴニオメータ付き単結晶ラッピング治具(コロ式)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型２軸ゴニオメータ研磨治具(コロ式)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "MPC-200e 治具",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "4WAYチャック治具",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "MPC-130 治具",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "model 160 (model 200用試料研磨治具)",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "4WAYチャック治具",
+    "url": "https://www.musashino-denshi.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "二軸ゴニオメータ付き研磨治具(結晶方位の修正及びオフアングル用)",
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "MPC-200 治具",
+    "url": "https://www.musashino-denshi.co.jp/blade/",
+    "pass": 1
+   },
+   {
+    "quote": "(Model 200用治具)",
+    "url": "https://www.musashino-denshi.co.jp/microscope/",
+    "pass": 1
+   },
+   {
+    "quote": "また、研磨材料の系統によっても適したサンプルが異なり、ダイヤモンドや炭化ケイ素などの炭化物系研磨剤では砥粒が鋭利な切削角を持っているため除去力が高く、セラミックスや半導体化合物などの脆性材料から金属材料など様々なサンプルの試料研磨に用いられています",
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "[OCR] 【片持チヤック治具 (板状サンプル固定用) 】",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ラ板状のサンプルまたは、サンプルを貼り付けた素焼き板をチャック固定できる治具です",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "【片持チヤック治具+樹脂理め込み試料用チャック (包埋試料固定用) 】",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "う包埋試料のスライシングが可能なチャック治具になります",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂理め込み試料用チャック 片持チヤック治具 + 樹脂埋め込み試料用チャック",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試料締め付け部 ※38mm 六角レンチを使用 試料または治具の締め付け部 ※4mm 六角レンチを使用",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "⑤片持ちチャック治具を MPC-200 本体の試料送りステージへ固定します",
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特に半導体やセラミックス、光通信などの最先端技術分野において多くの納入実績がございます",
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/wire/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/blade/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/scriber/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/abrasives/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・お問い合わせは以下よりご連絡ください",
+    "url": "https://www.musashino-denshi.co.jp/microscope/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAMEO® DISK Platinium type 0",
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMEO® DISK Platinium type 1",
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMEO® DISK Platinium type 2",
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMEO® DISK Platinium type 3",
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMEO® DISK Platinium type 4",
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "pass": 1
+   },
+   {
+    "quote": "/ Ion Beam Preparation",
+    "url": "https://www.musashino-denshi.co.jp/microscope/",
+    "pass": 1
+   },
+   {
+    "quote": "/ Contamination Solutions",
+    "url": "https://www.musashino-denshi.co.jp/microscope/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 - ムサシノ電子株式会社 — 会社情報 - ムサシノ電子株式会社 ムサシノ電子株式会社 https://www.musashino-denshi.co.jp > company",
+    "url": "https://www.musashino-denshi.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ムサシノ電子 | 企業 情報 | イプロスものづくり — ムサシノ電子 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "pass": 3
+   },
+   {
+    "quote": "ムサシノ電子 株式 会社 の企業レビュー - Metoree — ムサシノ電子 株式 会社 の企業レビュー - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/40014/",
+    "pass": 3
+   },
+   {
+    "quote": "ムサシノ電子 株式会社（東京都）の 会社概要 ・役員 - Compalyze — ムサシノ電子 株式会社（東京都）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 精密機器・光学",
+    "url": "https://compalyze.co.jp/company/4012401011950",
+    "pass": 3
+   },
+   {
+    "quote": "J-GoodTech [ ムサシノ電子 株式 会社 ] | Appeal — J-GoodTech [ ムサシノ電子 株式 会社 ] | Appeal J-GoodTech https://jgoodtech.smrj.go.jp > corp > info",
+    "url": "https://jgoodtech.smrj.go.jp/corp/info/JC0000000034964?preview=false&createdLocale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ムサシノ電子株式会社 — お問い合わせ - ムサシノ電子株式会社 ムサシノ電子株式会社 https://www.musashino-denshi.co.jp > inquiry",
+    "url": "https://www.musashino-denshi.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "ムサシノ電子 株式会社 - 製品ナビ — ムサシノ電子 株式会社 - 製品ナビ 製品ナビ https://www.incom.co.jp > 企業情報",
+    "url": "https://www.incom.co.jp/corporation/top.php?company_id=13204",
+    "pass": 3
+   },
+   {
+    "quote": "ムサシノ電子 | 企業情報 | イプロスものづくり — ムサシノ電子 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.musashino-denshi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/product_index/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/grinder/kenma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wire/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/blade/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/scriber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/resin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/grindingplates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/abrasives/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/microscope/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/technical_data/polishing/about_sample_preparation_polishing/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/10/mpc-200_jigs.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_search_icon_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_search_icon_04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_01_polish.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_02_wire_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_03_blade.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_04_scriber.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/07/product_10_holder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_06_disk.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_07_slurry.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_08_f.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/08/product_05_technovit.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.musashino-denshi.co.jp/wp/wp-content/uploads/2019/07/product_10_expendables.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidesign.co.jp/lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2064348/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/40014/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.musasino.biz/jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.incom.co.jp/corporation/top.php?company_id=13204",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ムサシノ電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://lefixea.jp/mfg/articles/manufacturing-ota-buyer-fabrication-companies-084",
+    "https://ja.nc-net.or.jp/company/119526/product/detail/272555/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mitsudenshi.co.jp/service/simple_metallic_mold/",
+    "https://go-melos.jp/products/resin-technique/",
+    "https://www.indexpro.co.jp/SearchProduct/2579"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ムサシノ電子 会社概要 事業内容",
+   "results": [
+    "https://www.musashino-denshi.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2064348/",
+    "https://metoree.com/companies/40014/",
+    "https://compalyze.co.jp/company/4012401011950",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000034964?preview=false&createdLocale=ja_JP",
+    "https://www.buffett-code.com/company/1dlosfwey9/",
+    "https://www.musashino-denshi.co.jp/",
+    "https://www.incom.co.jp/corporation/top.php?company_id=13204",
+    "https://musasidensi.co.jp/",
+    "https://musasidensi.co.jp/introduction/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ムサシノ電子 お問い合わせ メール",
+   "results": [
+    "https://www.musashino-denshi.co.jp/inquiry/",
+    "https://www.musasino.biz/jp/contact/",
+    "https://www.incom.co.jp/corporation/top.php?company_id=13204",
+    "https://www.musashino-ad.co.jp/ask/",
+    "https://mono.ipros.com/company/detail/2064348/",
+    "https://www.musashino-denshi.co.jp/inquiry/privacy_policy/",
+    "https://ja.nc-net.or.jp/company/95007/product/",
+    "https://www.mko1955.com/contact/",
+    "https://metoree.com/companies/40014/",
+    "https://musasidensi.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ムサシノ電子",
+   "results": [
+    "https://note.com/living_sl/n/ncc3adcdd36f7",
+    "https://note.com/living_sl/n/n9fd91053a206",
+    "https://note.com/dbp65/n/ne6afe743ccd4",
+    "https://note.com/komei_denshiban/n/nb7cfa9b320c3",
+    "https://note.com/dbp65/n/nf985b9a9e1e9",
+    "https://note.com/komei_denshiban/n/ne0a6336e81f8?hl=en",
+    "https://note.com/ojukensensei/n/n67e442420fca",
+    "https://note.com/ma_musabi/n/n5f3e9b8ad049",
+    "https://note.com/living_sl/m/mf1117003c93b/archive/2026-11",
+    "https://note.com/milkprincess17/n/ne33a9cdfc60d"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ムサシノ電子",
+   "results": [
+    "https://x.com/NekotaBact/status/2121131880812867876",
+    "https://x.com/FEELYOUNG_ed/status/1556477717818019841",
+    "https://x.com/NekotaBact/status/2065442034631246191",
+    "https://x.com/NekotaBact/status/2115662011283681734",
+    "https://x.com/NekotaBact/status/1996912447538839582",
+    "https://x.com/musashino_hope/status/2103303474901565759/photo/1",
+    "https://x.com/NekotaBact",
+    "https://x.com/Fantast27778546/status/2121139878633300004",
+    "https://x.com/musashino_hope/status/2039538321064337413",
+    "https://x.com/tezuya"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ムサシノ電子",
+   "results": [
+    "https://jp.linkedin.com/company/jeol-ltd",
+    "https://jp.linkedin.com/company/jeoleurope",
+    "https://jp.linkedin.com/company/jeol?trk=public_profile_experience-item_profile-section-card_image-click",
+    "https://www.linkedin.com/company/%E6%97%A5%E6%9C%AC%E9%9B%BB%E5%AD%90%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/company/jeol",
+    "https://jp.linkedin.com/company/jeol/?trk=organization-update_share-update_actor-image",
+    "https://www.linkedin.com/company/jeol-ltd-ja",
+    "https://tw.linkedin.com/company/jeol-ltd?trk=ppro_cprof",
+    "https://www.linkedin.com/in/rickdesign",
+    "https://jp.linkedin.com/in/智明-倉持-979b6a104"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ムサシノ電子",
+   "results": [
+    "https://www.facebook.com/musashinocity/posts/%E7%8F%BE%E5%9C%A8%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8Blogo%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%AB%E9%9A%9C%E5%AE%B3%E3%81%8C%E7%99%BA%E7%94%9F%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E5%88%A9%E7%94%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E9%80%81%E4%BF%A1%E6%99%82%E3%81%AB%E3%82%A8%E3%83%A9%E3%83%BC%E7%94%BB%E9%9D%A2%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E7%94%B3%E8%AB%8B%E3%81%AF%E5%8F%97%E4%BB%98%E3%81%8C%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E9%9A%9C%E5%AE%B3%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%84%E5%BE%A9%E6%97%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%9C%80%E6%96%B0%E6%83%85%E5%A0%B1%E3%81%AF%E3%82%B5%E3%83%BC%E3%83%93/1654442113385467/",
+    "https://www.facebook.com/musashinocity/posts/%E4%B8%AD%E5%A4%AE%E5%B8%82%E6%94%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E4%BC%91%E6%97%A5%E9%96%8B%E5%BA%8111%E6%9C%8822%E6%97%A5%E6%97%A5%E4%B8%80%E9%83%A8%E6%A5%AD%E5%8B%99%E4%BC%91%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E5%85%A8%E5%9B%BD%E4%B8%80%E6%96%89%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%81%9C%E6%AD%A2%E6%97%A5%E3%81%AE%E3%81%9F%E3%82%81%E3%83%9E%E3%82%A4%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%89%E5%80%8B%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%82%AB%E3%83%BC%E3%83%89%E3%81%AE%E8%A8%98%E8%BC%89%E4%BA%8B%E9%A0%85%E5%A4%89%E6%9B%B4%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AA%E3%81%A9%E3%81%8C%E3%81%A7/1652250253604653/",
+    "https://www.facebook.com/musashinocity/posts/%E3%81%BF%E3%81%A9%E3%82%8A%E3%81%AE%E6%95%A3%E7%AD%96%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%82%A4%E3%83%B3%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E5%90%89%E7%A5%A5%E5%AF%BA%EF%BC%93%E6%9C%8828%E6%97%A5%E9%96%8B%E5%82%AC%E5%90%89%E7%A5%A5%E5%AF%BA%E3%81%AE%E8%8A%B1%E3%81%A8%E7%B7%91%E3%81%AE%E3%81%BE%E3%81%A1%E6%AD%A9%E3%81%8D%E3%82%92%E3%81%94%E4%B8%80%E7%B7%92%E3%81%AB%E6%A5%BD%E3%81%97%E3%81%BF%E3%81%BE%E3%81%97%E3%82%87%E3%81%86%E6%97%A5%E6%99%823%E6%9C%8828%E6%97%A5%E6%B0%B4%E5%8D%88%E5%89%8D10%E6%99%82%E6%AD%A3%E5%8D%88%E9%9B%86%E5%90%88jr%E5%90%89%E7%A5%A5%E5%AF%BA%E9%A7%85%E8%A9%B3%E7%B4%B0%E3%81%AF%E7%94%B3%E8%BE%BC%E8%80%85%E3%81%AB/1890311477732762/",
+    "https://www.facebook.com/media/set/?set=a.407109529386305.1073741833.399551626808762&type=1",
+    "https://www.facebook.com/musashinocity/posts/%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AF%E3%81%8A%E6%97%A9%E3%82%81%E3%81%AB%E4%B8%AD%E5%A4%AE%E5%B8%82%E6%94%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%A4%9C%E9%96%93%E7%AA%93%E5%8F%A3%E3%83%9E%E3%82%A4%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%89%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E6%9B%B4%E6%96%B0%E6%89%8B%E7%B6%9A%E3%81%AF%E4%B8%AD%E5%A4%AE%E5%B8%82%E6%94%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%A4%9C%E9%96%93%E7%AA%93%E5%8F%A3%E3%81%A7%E6%89%8B%E7%B6%9A%E3%81%8D%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E8%A6%81%E4%BA%88%E7%B4%84%E6%9C%AC%E6%97%A51%E6%9C%8815%E6%97%A5%E3%81%8B%E3%82%891%E6%9C%88/1375239731305708/",
+    "https://www.facebook.com/IEICE.org/posts/2025%E3%82%BD%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%86%E3%82%A3%E5%A4%A7%E4%BC%9A%E5%A4%A7%E4%BC%9Ahp%E3%81%AB%E3%81%A6%E4%BC%81%E7%94%BB%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7%E3%82%92%E5%85%AC%E9%96%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%9C%E3%81%B2%E3%81%94%E8%A6%A7%E4%B8%8B%E3%81%95%E3%81%84%E8%AC%9B%E6%BC%94%E5%8F%82%E5%8A%A0%E7%94%B3%E8%BE%BC%E5%8F%97%E4%BB%98%E4%B8%AD%EF%B8%8F%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89-ieice-2025%E3%82%BD%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%86%E3%82%A3%E5%A4%A7/1134743642024981/",
+    "https://www.facebook.com/musashinocity/posts/%E3%81%93%E3%81%86%E3%81%AE%E3%81%A8%E3%82%8A%E5%AD%A6%E7%B4%9A%E5%9C%9F%E6%9B%9C%E6%97%A5%E3%82%AF%E3%83%A9%E3%82%B9%E5%86%8D%E9%96%8B8%E6%9C%88%E3%81%8B%E3%82%89%E3%82%82%E3%81%86%E3%81%99%E3%81%90%E3%83%91%E3%83%91%E3%83%9E%E3%83%9E%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%81%93%E3%81%86%E3%81%AE%E3%81%A8%E3%82%8A%E5%AD%A6%E7%B4%9A%E5%9C%9F%E6%9B%9C%E6%97%A5%E3%82%AF%E3%83%A9%E3%82%B9%E3%82%92%E5%86%8D%E9%96%8B%E3%81%97%E3%81%BE%E3%81%998%E6%9C%8822%E6%97%A5%E5%AE%9F%E6%96%BD%E5%88%86%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%E3%82%928%E6%9C%883%E6%97%A5%E6%9C%88%E3%81%8B%E3%82%89%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E3%81%A7%E5%8F%97%E3%81%91%E4%BB%98%E3%81%91/3469906456439915/",
+    "https://www.facebook.com/musashinocity/posts/%E8%AA%8D%E5%8F%AF%E4%BF%9D%E8%82%B2%E6%96%BD%E8%A8%AD%E3%81%AE%E7%A9%BA%E3%81%8D%E7%8A%B6%E6%B3%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E8%AA%8D%E5%8F%AF%E4%BF%9D%E8%82%B2%E6%96%BD%E8%A8%AD%E3%81%AE%E7%A9%BA%E3%81%8D%E7%8A%B6%E6%B3%81%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E6%AF%8E%E6%9C%881%E6%97%A5%E6%9B%B4%E6%96%B0-utm_source-facebookutm_medium-socialutm/1340303124799369/",
+    "https://www.facebook.com/digitalmax.jp/",
+    "https://www.facebook.com/Muarrow/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ムサシノ電子 note 社長",
+   "results": [
+    "https://www.musashino-denshi.co.jp/company/",
+    "https://note.com/smaregi/n/n75bf47f7a8a6",
+    "https://note.com/techtouch_imuta/n/n29d3171b3b07",
+    "https://www.musashino-denshi.co.jp/info/relocation_202011/",
+    "https://www.musashinobank.co.jp/account/webnote/",
+    "https://www.city.musashino.lg.jp/kenko_fukushi/koureisha_fukushi/koreishafukushi_service/zaitakuservice/shukatsushien/1024215.html",
+    "https://note.com/mystar_group/n/nc57626a90142",
+    "https://note.com/archnote/n/nc6f96325a4e4",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.musashino-denshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ムサシノ電子 X 投稿",
+   "results": [
+    "https://www.musashino-denshi.co.jp/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%93%E3%83%83%E3%83%88/",
+    "https://metoree.com/companies/40014/",
+    "https://www.incom.co.jp/corporation/top.php?company_id=13204",
+    "https://mono.ipros.com/company/detail/2064348/",
+    "https://ja.nc-net.or.jp/company/95007/product/",
+    "https://www.musashino-denshi.co.jp/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F/",
+    "https://x.com/semicon_eng1",
+    "https://ja.nc-net.or.jp/company/95007/",
+    "https://www.musashino-denshi.co.jp/",
+    "https://www.musashino-denshi.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像13件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像13件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像13件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像13件／外部7頁・検索9回）"
+ }
+}

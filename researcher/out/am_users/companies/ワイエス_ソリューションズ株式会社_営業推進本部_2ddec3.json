@@ -1,0 +1,783 @@
+{
+ "name": "ワイエス・ソリューションズ株式会社 営業推進本部",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:22:46.033531+00:00",
+ "official_url": "http://www.ysol.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ラックマウントモデルや専用スタンドモデルもラインナップ",
+    "url": "https://ysol.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Austin Hughes：CyberView 製品一覧",
+    "url": "https://ysol.co.jp/ja/product/ah/drawer/k119",
+    "pass": 1
+   },
+   {
+    "quote": "Austin Hughes：CyberView 製品一覧",
+    "url": "https://ysol.co.jp/ja/product/ah/drawer/x119",
+    "pass": 1
+   },
+   {
+    "quote": "取り扱い製品一覧 | ワイエス・ソリューションズ 株式会社",
+    "url": "https://ysol.co.jp/ja/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "システムソリューションに特化した製品群の販売とサポート",
+    "url": "https://ysol.co.jp/ja/about",
+    "pass": 1
+   },
+   {
+    "quote": "（KVMスイッチ製品、ラック関連ソリューション製品、遠隔監視関連製品、Webテストウェア製品、他）",
+    "url": "https://ysol.co.jp/ja/about",
+    "pass": 1
+   },
+   {
+    "quote": "製品ご購入後のサポート窓口 | YSOL (ワイエス・ソリューションズ 株式会社)",
+    "url": "https://ysol.co.jp/ja/mail/support",
+    "pass": 1
+   },
+   {
+    "quote": "ご購入後の製品に関する技術サポート問い合わせメールフォームです",
+    "url": "https://ysol.co.jp/ja/mail/support",
+    "pass": 1
+   },
+   {
+    "quote": "(対象製品に接続している各種機器の情報をできるだけ詳細にご記入ください)",
+    "url": "https://ysol.co.jp/ja/mail/support",
+    "pass": 1
+   },
+   {
+    "quote": "(購入される製品の導入予定時期について、どれか一つお選びください)",
+    "url": "https://ysol.co.jp/ja/mail/estimate",
+    "pass": 1
+   },
+   {
+    "quote": "(お見積り対象製品およびその数量等について出来るだけ詳細にご記入下さい)",
+    "url": "https://ysol.co.jp/ja/mail/estimate",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "- 制御：Web/SSH/Telnet/SNMPv3/E-mail",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "SSHクライアント/サーバー、SSL/TLSメール送受信、SNMPv3に対応し、通信内容を暗号化してセキュリティを高めます",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "メール送信による電源制御、電源変化とアライブをメール通知 (HTMLメールにも対応しスマホからでも簡単にメール制御が可能)",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "Web (HTTP), Telnet, E-mail, SNMPv3, SSH, MPMP (明京独自方式)",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "SNMP(v1/v3), E-mail, syslog, MPMP (明京電機独自方式)",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "[アウトレット：2] [1000W] [Web/Telnet/SNMP/メール] [PING/PORT/ハートビート監視] [週間スケジュール]",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "[アウトレット：4] [1500W] [Web/Telnet/SNMP/メール] [PING/PORT/ハートビート監視] [温度センサー(オプション)] [週間スケジュール]",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "[アウトレット：4] [1500W] [Web/SSH/Telnet/SNMPv3/メール(SSL/TLS)] [PING/PORT/ハートビート監視] [温度センサー(オプション)] [週間スケジュール]",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "[アウトレット：4] [1500W] [Web/SSH/Telnet/SNMPv3/メール(SSL/TLS)] [PING/PORT/ハートビート監視] [温度センサー(オプション)] [週間スケジュール] [手動電源スイッチ (本体 + オプション)]",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "[アウトレット：4] [100V±10% 50/60Hz] [1500W] [Web/SSH/Telnet/SNMPv3/メール(SSL/TLS)] [PING/PORT/ハートビート監視] [デジタル入力：4] [デジタル出力：4] [温度センサー(オプション)] [年間スケジュール] [UPS連携]",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "[アウトレット：8 (3P抜け止め)] [100V±10% 50/60Hz] [1500W] [Web/SSH/Telnet/SNMPv3/メール(SSL/TLS)] [PING/PORT/ハートビート監視] [デジタル入力：4] [デジタル出力：4] [温度センサー(オプション)] [年間スケジュール] [UPS連携]",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "[PoE機器電源制御：8台] [アウトレット：2] [1050W] [Web/SSH/Telnet/SNMPv3/メール(SSL/TLS)] [PING/PORT/ハートビート監視] [週間スケジュール]",
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "pass": 1
+   },
+   {
+    "quote": "ご購入後の製品に関する技術サポート問い合わせメールフォームです",
+    "url": "https://ysol.co.jp/ja/mail/support",
+    "pass": 1
+   },
+   {
+    "quote": "』に基づき、お問い合わせに対する業務（ご返答・ご連絡など）に使用させて頂きます",
+    "url": "https://ysol.co.jp/ja/mail/support",
+    "pass": 1
+   },
+   {
+    "quote": "後日、弊社営業担当から電話またはメールにてご連絡をさせて頂きます",
+    "url": "https://ysol.co.jp/ja/mail/estimate",
+    "pass": 1
+   },
+   {
+    "quote": "』に基づき、お問い合わせに対する業務（ご返答・ご連絡など）に使用させて頂きます",
+    "url": "https://ysol.co.jp/ja/mail/estimate",
+    "pass": 1
+   },
+   {
+    "quote": "Ethernet ：WEB（HTTP），TELNET，E-mail，SNMP(v3)，SSH, MPMP（明京独自方式）",
+    "url": "https://ysol.co.jp/ja/download/meikyo/Specification_RSC_8NC_MT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "状態通知機能 ：SNMP(v1,v3)，E-mail，syslog，MPMP（明京独自方式）",
+    "url": "https://ysol.co.jp/ja/download/meikyo/Specification_RSC_8NC_MT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "included and in good condition. If anything is missing, or damaged, contact the supplier immediately.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "included and in good condition. If anything is missing, or damaged, contact the supplier immediately.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "If you have any other requests, please feel free to contact us.",
+    "url": "https://mono.ipros.com/en/company/detail/71494/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "damage to other equipment or injury to persons nearby.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "damaged by transient over-voltage.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "supply or on other hardware may cause damage, ﬁ re or electrical shock.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■ Only qualiﬁ ed service personnel should open the chassis. Opening it yourself could damage the equipment and",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■ If any part of the equipment becomes damaged or stops functioning, have it checked by qualiﬁ ed service personnel.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■ Damage, deterioration or malfunction resulting from:",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "□ Any damage of the product due to shipment.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1.2 Structure Diagram & Dimension P.1",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "included and in good condition. If anything is missing, or damaged, contact the supplier immediately.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "scratch or damage your display. Pressure damage is not covered under warranty.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "onto the screen or case can cause damage which is not covered under warranty.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Spray a small amount of non-abrasive cleanser on a microﬁ ber cloth.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "< 1.2 > Structure Diagram",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "servers and KVM are powered on may cause irreversible damage to the servers, KVM and LCD",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "console drawer is receiving power. The company is not responsible for damage caused in this way.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "luminous control : Control the dynamic brightness",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "All brand names, logo and registered trademarks are properties of their respective owners.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "which may appear in this publication. All brand names, logo and registered trademarks are properties of their respective owners.",
+    "url": "https://ysol.co.jp/ja/download/ah/PS-CV-K119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "damage to other equipment or injury to persons nearby.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "damaged by transient over-voltage.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "supply or on other hardware may cause damage, ﬁ re or electrical shock.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■ Only qualiﬁ ed service personnel should open the chassis. Opening it yourself could damage the equipment and",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■ If any part of the equipment becomes damaged or stops functioning, have it checked by qualiﬁ ed service personnel.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■ Damage, deterioration or malfunction resulting from:",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "□ Any damage of the product due to shipment.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1.2 Structure Diagram & Dimension P.1",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "included and in good condition. If anything is missing, or damaged, contact the supplier immediately.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "scratch or damage your display. Pressure damage is not covered under warranty.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "onto the screen or case can cause damage which is not covered under warranty.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Spray a small amount of non-abrasive cleanser on a microﬁ ber cloth.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "< 1.2 > Structure Diagram",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "servers and KVM are powered on may cause irreversible damage to the servers, KVM and LCD",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "console drawer is receiving power. The company is not responsible for damage caused in this way.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "HDMI Input PC Signal Same as VGA",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "luminous control : Control the dynamic brightness",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "for any error which may appear in this publication. All brand names, logo and registered trademarks are properties of their respective owners.",
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "which may appear in this publication. All brand names, logo and registered trademarks are properties of their respective owners.",
+    "url": "https://ysol.co.jp/ja/download/ah/PS-CV-X119.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "P | E N G | N E E R | NG 1 Pi 』 Fd WILLIAMSTON, MI 48895 U.S.A. MLR.",
+    "url": "https://ysol.co.jp/ja/download/pi/XKE-40-DD.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Tokyo/Chiyoda-ku/3-7-1 Kojimachi, Hanzomon Murayama Building, East Wing, 4th Floor",
+    "url": "https://mono.ipros.com/en/company/detail/71494/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo/ Chiyoda-ku/ 3-7-1 Kojimachi, Hanzomon Murayama Building, East Wing, 4th Floor",
+    "url": "https://mono.ipros.com/en/company/detail/71494/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ysol.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/new/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/meikyo/rsc-8nc-mt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/rextron/usbx-m311",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/ah/drawer/k119",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/ah/drawer/x119",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/product.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/product/meikyo/rsc-8nc-mt",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/cypress/cplus-44sm",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/opengear/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/lantronix/lm83x",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/vertiv/liebert",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/lindy/blocker_hdmi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/lindy/blocker_dp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/pi/xke-40-rgb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/pi/xke-40-rgb-rack",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product/pi/xke-40-rgb-up",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/product/gazai/gondola-pastel",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/kvm/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/remote/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/av/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/ah/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/ah/ultraview/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/product/meikyo/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/mail/support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/mail/estimate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/product.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ysol.co.jp/ja/download/meikyo/RSC-8NC-MT_Detail.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/download/meikyo/Specification_RSC_8NC_MT.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/download/meikyo/D_8NC-MT.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-K119.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/download/ah/PS-CV-K119.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/download/ah/UM-CV-X119.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/download/ah/PS-CV-X119.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/download/pi/XKE-40-DD.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ysol.co.jp/_images/top/new.png",
+    "status": "http_404",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/71494/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/71494/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/71494/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ysl.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/71494/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ysol.co.jp/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/71494/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ワイエス・ソリューションズ 営業推進本部 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ipros.jp/company/detail/71494/catalog/",
+    "https://ysol.co.jp/ja/",
+    "https://mono.ipros.com/company/detail/71494/",
+    "https://mono.ipros.com/company/detail/71494/catalog/",
+    "https://www.incom.co.jp/corporation/catalog_document.php?company_id=1852",
+    "https://www.incom.co.jp/corporation/top.php?company_id=1852",
+    "https://ysol.co.jp/ja/product.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワイエス・ソリューションズ 営業推進本部 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/71494/",
+    "https://ysol.co.jp/ja/",
+    "https://www.ysl.co.jp/company/",
+    "https://www.ipros.jp/company/detail/71494/catalog/",
+    "https://mono.ipros.com/company/detail/71494/catalog/",
+    "https://ysol.co.jp/ja/about",
+    "https://www.ysl.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワイエス・ソリューションズ 営業推進本部 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/71494/",
+    "https://ysol.co.jp/ja/",
+    "https://mono.ipros.com/en/company/detail/71494/",
+    "https://ysol.co.jp/ja/support",
+    "https://yssol.jp/apply/apply_register/index/1.html",
+    "https://ys-solution-office.com/contact/",
+    "https://www.ipros.jp/company/detail/71494/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ワイエス・ソリューションズ 営業推進本部",
+   "results": [
+    "https://note.com/wits_jp/n/ne00d521f6104",
+    "https://note.com/wits_jp/n/n50bcf1e59f3c",
+    "https://note.com/worldsky_recruit/n/n0d357bcda956",
+    "https://note.com/wits_jp/n/n5841fcafa16e",
+    "https://note.com/wingarc_warp/n/n20d86f40514d",
+    "https://note.com/kccs_recruit/n/n230e90b12e53",
+    "https://note.com/wits_jp/n/n2f201bb7e479"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ワイエス・ソリューションズ 営業推進本部",
+   "results": [
+    "https://jf.x.com/images/media-preview/2123970161539686461",
+    "https://jf.x.com/images/media-preview/2115407913393242185",
+    "https://x.com/nikonsolutions",
+    "https://x.com/nssol_jp/status/2082777057290055920",
+    "https://x.com/nssol_jp/status/2031982258194956369",
+    "https://x.com/ys_solution/status/1516278009795256321",
+    "https://x.com/voicecareer_jp/status/2114961385910378498"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ワイエス・ソリューションズ 営業推進本部",
+   "results": [
+    "https://jp.linkedin.com/in/孝典-西-97ba54413",
+    "https://www.linkedin.com/company/株式会社mayaビジネスソリューションズ",
+    "https://jp.linkedin.com/jobs/view/ソリューション事業の営業企画・販売企画（デジマ含）と営業【ew-ソリューションエンジニアリング本部】-at-panasonic-3911581081",
+    "https://id.linkedin.com/jobs/view/パートナーセールス（代理店営業）｜東京-at-dinii-inc-4473885634",
+    "https://www.linkedin.com/jobs/view/広域事業統括本部-ソリューション営業-at-amazon-web-services-aws-3031205120",
+    "https://cy.linkedin.com/jobs/view/営業【勤務地：東京】（2028新卒）-at-株式会社インターコム-4495093131",
+    "https://ca.linkedin.com/jobs/view/エンタープライズセールス｜チームで大手を動かす｜フルリモート-at-pksha-technology-4439443392"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ワイエス・ソリューションズ 営業推進本部",
+   "results": [
+    "https://www.facebook.com/WSIJP/",
+    "https://www.facebook.com/solution.sales/",
+    "https://www.facebook.com/p/合同会社ワイズソリューションズ-100086610545659/",
+    "https://www.facebook.com/kinoshita.dai.circus/videos/-オープンカンパニー開催by木下サーカス-営業推進本部2028年3月卒業予定の皆さんへサーカスの仕事ってどんなことをするの企画営業って具体的に何をするのそんな疑/2357603908396926/",
+    "https://business.facebook.com/latest/home/",
+    "https://www.facebook.com/hamamatsu.startup/posts/5938163416233938/",
+    "https://www.facebook.com/hisb2b/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワイエス・ソリューションズ 営業推進本部 note 社長",
+   "results": [
+    "https://mono.ipros.com/en/company/detail/71494/",
+    "https://ysol.co.jp/ja/",
+    "https://mono.ipros.com/company/detail/71494/",
+    "https://yssol.jp/",
+    "https://www.ys-solutions.jp/",
+    "https://www.ipros.jp/company/detail/71494/catalog/",
+    "https://www.ysl.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワイエス・ソリューションズ 営業推進本部 X 投稿",
+   "results": [
+    "https://mono.ipros.com/company/detail/71494/",
+    "https://www.ipros.jp/company/detail/71494/catalog/",
+    "https://ysol.co.jp/ja/",
+    "https://mono.ipros.com/en/company/detail/71494/",
+    "https://www.ys-solutions.jp/",
+    "https://yssol.jp/",
+    "https://www.solutions-ys.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式30頁／PDF・画像9件／外部9頁・検索9回）"
+ }
+}

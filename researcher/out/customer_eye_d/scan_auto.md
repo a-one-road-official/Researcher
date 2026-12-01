@@ -196,7 +196,7 @@
   - www.cas.go.jp と www.mlit.go.jp：品目の重なり 2/2（100%）
   - note.com と www.mlit.go.jp：品目の重なり 2/2（100%）
   - note.com と www.cas.go.jp：品目の重なり 2/2（100%）
-  - hojokin-agent.jp と corp.tanso-man.com：品目の重なり 1/1（100%）
+  - corp.tanso-man.com と hojokin-agent.jp：品目の重なり 1/1（100%）
   - www.mlit.go.jp と hojokin-agent.jp：品目の重なり 1/2（50%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）

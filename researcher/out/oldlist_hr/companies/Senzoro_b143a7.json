@@ -1,0 +1,836 @@
+{
+ "name": "Senzoro",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T11:45:39.246814+00:00",
+ "official_url": "https://en.senzoro.ai/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Forget selective improvement initiatives. On the basis of data, the improvements come automatically and repeatedly.",
+    "url": "https://en.senzoro.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "It is the same with data as with oil: the best benefit comes from processing.",
+    "url": "https://en.senzoro.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Up to 99% of the information is lost if sensor signals are processed incorrectly.",
+    "url": "https://en.senzoro.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud of what we have achieved",
+    "url": "https://en.senzoro.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Sensors provide valuable data, they just have to be extracted accordingly. We do it for you.",
+    "url": "https://en.senzoro.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We have written this data protection declaration (version 13.02.2019-211086599) in order to provide you with the information in accordance with the provisions of the General Data Protection Regulation (EU) 2016/679 and the",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Data Protection Act (DSG)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "the address (URL) of the previously visited page (referrer URL)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Paragraph 1 f GDPR",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "(Lawfulness of the processing) in the fact that there is a legitimate interest in enabling the error-free operation of this website by recording web server log files.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "The content of this page is saved on netlify.com. Personal data is only saved to the extent that it is absolutely necessary for operation. For more information, please visit",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.netlify.com/privacy/",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "We therefore only use your personal data for communication with those visitors who expressly request contact and for processing the services and products offered on this website. We do not pass on your personal data without your consent, but we cannot rule out that this data will be viewed in the event of illegal behavior.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "If you send us personal data by email - outside of this website - we cannot guarantee secure transmission and protection of your data. We recommend that you never send confidential data unencrypted by email.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Paragraph 1 a GDPR",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "(Lawfulness of processing) in that you give us your consent to process the data you have entered. You can revoke this consent at any time - an informal e-mail is sufficient, you will find our contact details in the imprint.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Rights according to the General Data Protection Regulation",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "According to the provisions of the GDPR and the Austrian",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Right to rectification (Article 16 GDPR)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Right to deletion (\"right to be forgotten\") (Article 17 GDPR)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Right to restriction of processing (Article 18 GDPR)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Right to notification - obligation to notify in connection with the correction or deletion of personal data or the restriction of processing (Article 19 GDPR)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Right to data portability (Article 20 GDPR)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Right of objection (Article 21 GDPR)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Right not to be subject to a decision based solely on automated processing - including profiling (Article 22 GDPR)",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "If you believe that the processing of your data violates data protection law or your data protection claims have otherwise been violated in any way, you can complain to the supervisory authority, which is the data protection authority in Austria whose website you can find at",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "In the following data protection declaration we inform you whether and how we evaluate data from your visit to this website. The evaluation of the collected data is usually anonymous and we cannot infer your person from your behavior on this website.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "You can find out more about how to object to this analysis of the visit data in the following data protection declaration.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "We use https to transfer data securely on the Internet (data protection through technology design",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Article 25 (1) GDPR",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "As part of a prediction of the remaining service life of the installed roller bearings in motors and pumps, the degree of cavitation was also determined at the pump chamber.",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "Compared to conventional methods (vibration measurement), the presented method has the advantage of measuring cavitation directly (cavitation = ultrasound) and not only indirectly (cavitation causes vibrations). This eliminates false alarms and enables optimised driving. Cavitation monitoring by means of ultrasound thus represents the most advanced and sensitive type of cavitation detection.",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of AI-powered sensor data analytics software designed to optimize industrial maintenance and prevent equipment failures.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of AI-powered sensor data analytics software designed to optimize industrial maintenance and prevent equipment failures. The company's platform utilizes artificial intelligence to extract meaningful information from sensor data, enabling clients to automatically derive actionable maintenance insights, prevent equipment outages, and achieve continuous operational improvements.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Is Senzoro a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Reliability Solutions focuses on data analysis and predictive maintenance within the technology sector. The company provides solutions that use data science to forecast machinery failures, with the goal of improving safety in industrial operations. Reliability Solutions serves sectors that need advanced predictive maintenance. It was founded in 2014 and is based in Krakow, Poland.",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "pass": 3
+   },
+   {
+    "quote": "Reliability Solutions focuses on data analysis and predictive maintenance within the technology sector. The company provides solutions that use data science to forecast machinery failures, with the goal of improving safety in industrial operations. Reliability Solutions serves sectors that need advanced predictive maintenance. It was founded in 2014 and is based in Krakow, Poland.",
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "). By using TLS (Transport Layer Security), an encryption protocol for secure data transmission on the Internet, we can ensure the protection of confidential data. You can recognize the use of this protection of data transmission by the small lock symbol in the top left of the browser and the use of the https (instead of http) scheme as part of our Internet address.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Feedwater pumps are a critical part of the infrastructure in CHP plants, as they are used for the continuous supply of water.",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "As part of a prediction of the remaining service life of the installed roller bearings in motors and pumps, the degree of cavitation was also determined at the pump chamber.",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "The measurement is carried out using Senzoro's",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "The Ultrasound Condition Monitoring System uses more than 400 different factors in the time and frequency signal to assess roller bearings. The \"classic view\" on images of time signal, bearing frequencies and frequency spectrum is not part of the analysis. The images of the time signal are therefore only used for illustration purposes to show the sensitivity of the system.",
+    "url": "https://www.senzoro.ai/post/case-study-slow-turning-bearings",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro has 2 total employees.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "What is Senzoro’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Senzoro is",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Personal data that you transmit to us electronically on this website, such as name, e-mail address, address or other personal information in the context of submitting a form or comments in the blog, are stored by us together with the time and the IP address. The address is only used for the specified purpose, stored securely and not passed on to third parties.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "If you send us personal data by email - outside of this website - we cannot guarantee secure transmission and protection of your data. We recommend that you never send confidential data unencrypted by email.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "(Lawfulness of processing) in that you give us your consent to process the data you have entered. You can revoke this consent at any time - an informal e-mail is sufficient, you will find our contact details in the imprint.",
+    "url": "https://en.senzoro.ai/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Email: markus@senzoro.com",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "Email: markus@senzoro.com",
+    "url": "https://www.senzoro.ai/post/case-study-slow-turning-bearings",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Senzoro GmbH - LinkedIn — World's most advanced predictive maintenance system | Senzoro combines Ultrasound and Artificial Intelligence for the world's most powerful predictive maintenance and condition monitoring...",
+    "url": "https://www.linkedin.com/company/senzoro",
+    "pass": 3
+   },
+   {
+    "quote": "Projekte | Senzoro.ai — In an interdisciplinary research project, Senzoro provides the onion layer for evaluating acoustic emissions. Components are corroded in a salt chamber in order to generate data for training an AI that detects the types of corrosion and predicts progress.",
+    "url": "https://en.senzoro.ai/projekte",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro (@senzorovrc) • Instagram photos and videos — 7,730 Followers, 7,812 Following, 28 Posts - Senzoro (@senzorovrc) on Instagram: \"Hi, I’m 24 and I love Paws, Tech & Music :)\"",
+    "url": "https://www.instagram.com/senzorovrc/",
+    "pass": 3
+   },
+   {
+    "quote": "Products | Senzoro.ai — Our robust ultrasonic sensor adheres magnetically to objects and enables point measurements.",
+    "url": "https://en.senzoro.ai/produkte",
+    "pass": 3
+   },
+   {
+    "quote": "HOW IT WORKS. HOW USERS WORK BETTER WITH SENZORO’S PRODUCTS — Oct 11, 2022 · A customer from the paper industry always had the problem that his slow-turning bearings failed unplanned. With Senzoro, he has finally found a way to monitor slow-turning bearings and replace them in time.",
+    "url": "https://fineeng.eu/how-it-works-how-do-users-work-better-with-senzoros-products/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Detection of insufficient lubrication - en.senzoro.ai — In order to maximise the service life of the roller bearings, the lubrication indicator was recorded in addition to the standard prediction of the remaining service life using Senzoro's Ultrasound Condition Monitoring System.",
+    "url": "https://en.senzoro.ai/post/case-study-detection-of-insufficient-lubrication",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Detection of cavitation - senzoro.ai — The measurement is carried out using Senzoro's Ultrasound Condition Monitoring System, which has combined ultrasonic sensors and artificial intelligence for the first time. The measurement results are displayed directly on the tablet and can be integrated into modern database systems.",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "Beitrag | Senzoro.ai — In this case study, roller bearings were monitored using the Ultrasound Condition Monitoring System from Senzoro, which evaluates acoustic emissions / ultrasound in the frequency range from 20 kHz up to 700 kHz with artificial intelligence.",
+    "url": "https://www.senzoro.ai/post/case-study-slow-turning-bearings",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Industrial edge AI equipment monitoring solution ... — Senzoro specializes in producing artificial intelligence systems for industrial machines. Specifically, the company focuses on maintenance solutions, aiming to use sensor data to the fullest potential.",
+    "url": "https://lembergsolutions.com/case-study/edge-ai-predictive-maintenance-solution-industrial-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro 2026 Company Profile: Valuation, Funding & Investors ...Senzoro Stock Price, Funding, Valuation, Revenue & Financial ...Senzoro - Products, Competitors, Financials, Employees ...Senzoro - 2025 Company Profile, Funding & Competitors - TracxnSenzoro - Overview, News & Similar companies | ZoomInfo.comSenzoro GmbH, Vienna, Austria - North DataTidio Funding, Revenue & Investors — $26.8M Raised ",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro Stock Price, Funding, Valuation, Revenue & Financial ... — See Senzoro funding rounds, investors, investments, exits and more. Evaluate their financials based on Senzoro's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro - Products, Competitors, Financials, Employees ... — Mar 18, 2022 · Further, it highlights five startups that we hand-picked based on criteria such as founding year, location, funding raised, and more. You get to explore the solutions of these five startups & scaleups in this report.",
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro - 2025 Company Profile, Funding & Competitors - Tracxn — Jul 10, 2025 · Explore Senzoro's in-depth company profile, including funding details, key investors, and competitors.",
+    "url": "https://tracxn.com/d/companies/senzoro/__dGDKu3WZ1RXxoq-wZ87ie0Kj1OG-OCkraFL6sMJwpFE",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro - Overview, News & Similar companies | ZoomInfo.com — View Senzoro (www.senzoro.com) location in Upper Austria, Austria , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/senzoro-gmbh/480491958",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Case study: Detection of cavitation",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "Feedwater pumps are a critical part of the infrastructure in CHP plants, as they are used for the continuous supply of water.",
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Slow turning bearings",
+    "url": "https://www.senzoro.ai/post/case-study-slow-turning-bearings",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of AI-powered sensor data analytics software designed to optimize industrial maintenance and prevent equipment failures.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of AI-powered sensor data analytics software designed to optimize industrial maintenance and prevent equipment failures. The company's platform utilizes artificial intelligence to extract meaningful information from sensor data, enabling clients to automatically derive actionable maintenance insights, prevent equipment outages, and achieve continuous operational improvements.",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "pass": 3
+   },
+   {
+    "quote": "Reliability Solutions focuses on data analysis and predictive maintenance within the technology sector. The company provides solutions that use data science to forecast machinery failures, with the goal of improving safety in industrial operations. Reliability Solutions serves sectors that need advanced predictive maintenance. It was founded in 2014 and is based in Krakow, Poland.",
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Discover 5 Top Acoustic Sensor Solutions impacting Manufacturing Companies",
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "pass": 3
+   },
+   {
+    "quote": "Reliability Solutions focuses on data analysis and predictive maintenance within the technology sector. The company provides solutions that use data science to forecast machinery failures, with the goal of improving safety in industrial operations. Reliability Solutions serves sectors that need advanced predictive maintenance. It was founded in 2014 and is based in Krakow, Poland.",
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Senzoro GmbH - LinkedIn World's most advanced predictive maintenance system | Senzoro combines Ultrasound and Artificial Intelligence for the world's most powerful predictive maintenance and condition monitoring...",
+    "url": "https://www.linkedin.com/company/senzoro",
+    "pass": 3
+   },
+   {
+    "quote": "Markus Loinig – Senzoro GmbH | LinkedInArah Mae Sensoro - Our Lady of Fatima University - San Jose ...Chester Jay Sensoro - National Capital Region, Philippines ...赵武阳 - SENSORO - 领英 Berufserfahrung: Senzoro GmbH · Ausbildung: Technical University Graz · Ort: Wien · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Markus Loinig Markus Loinig auf LinkedIn, einer... Karanasan: SGV & Co. · E",
+    "url": "https://at.linkedin.com/in/markus-loinig",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro GmbH on LinkedIn: #conditionmonitoring I-care Group SDT Ultrasound Solutions India NDI (Northern Digital Inc.) Elliptic Labs iSono Health Biometric Cables novosound VIBRA-Inc Distran Sonavation Inc. SonaVu™ Sunshine Corporation...",
+    "url": "https://in.linkedin.com/posts/senzoro_conditionmonitoring-activity-7025802373088321536-7zA4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sensorio | Paso Robles CA - FacebookSenzoro Senzo (@senzoro.senzo) • Facebook, Connect with friendsLog Into FacebookFacebook - log in or sign upSenzoro - FacebookSensoro - FacebookSenzoro - Facebook Nov 14, 2026 · Sensorio, Paso Robles. 24,944 followers · 218 talking about this · 18,343 were here. Sensorio: The intersection of art, technology, and nature, designed as a destination for entertainmen",
+    "url": "https://www.facebook.com/SensorioPaso/",
+    "pass": 3
+   },
+   {
+    "quote": "Senzoro Senzo (@senzoro.senzo) • Facebook, Connect with friends Senzoro Senzo is on Facebook. Join Facebook to connect with Senzoro Senzo and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/senzoro.senzo/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://en.senzoro.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.senzoro.ai/kontakt",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sens%C5%8D-ji",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/senzoro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/senzorovrc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fineeng.eu/how-it-works-how-do-users-work-better-with-senzoros-products/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.senzoro.ai/post/case-study-slow-turning-bearings",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/466909-93",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/senzoro/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/senzoro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/senzoro/__dGDKu3WZ1RXxoq-wZ87ie0Kj1OG-OCkraFL6sMJwpFE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/senzoro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/in/markus-loinig",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/posts/senzoro_conditionmonitoring-activity-7025802373088321536-7zA4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SensorioPaso/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/senzoro.senzo/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Senzoro 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Senzoro 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://senzo.tokyo/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Senzoro Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Sensō-ji",
+    "https://www.linkedin.com/company/senzoro",
+    "https://en.senzoro.ai/projekte",
+    "https://www.instagram.com/senzorovrc/",
+    "https://en.senzoro.ai/produkte",
+    "https://www.senzoro.ai/",
+    "https://senzo.tokyo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Senzoro manufacturing customer case study",
+   "results": [
+    "https://fineeng.eu/how-it-works-how-do-users-work-better-with-senzoros-products/",
+    "https://en.senzoro.ai/post/case-study-detection-of-insufficient-lubrication",
+    "https://www.senzoro.ai/post/case-study-detection-of-cavitation",
+    "https://www.senzoro.ai/post/case-study-slow-turning-bearings",
+    "https://lembergsolutions.com/case-study/edge-ai-predictive-maintenance-solution-industrial-equipment",
+    "https://www.casestudies.com/company/infiniti-research-ltd/case-study/rfid-sensor-manufacturing-firm-customer-case-study",
+    "https://en.senzoro.ai/post/easy-engineering-interview-how-users-work-better-with-senzoros-products"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Senzoro white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Senzoro founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/466909-93",
+    "https://www.cbinsights.com/company/senzoro/financials",
+    "https://www.cbinsights.com/company/senzoro",
+    "https://tracxn.com/d/companies/senzoro/__dGDKu3WZ1RXxoq-wZ87ie0Kj1OG-OCkraFL6sMJwpFE",
+    "https://www.zoominfo.com/c/senzoro-gmbh/480491958",
+    "https://www.northdata.com/Senzoro+GmbH,+Wien/509608z",
+    "https://www.tooljunction.io/ai-tools/tidio/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Senzoro",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/okouchi340045",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/punisuke5160",
+    "https://note.com/nobhori/n/na5470d891196",
+    "https://note.com/torikarafever/n/na1a38be675e6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Senzoro",
+   "results": [
+    "https://jf.x.com/images/media-preview/2097841293280096647",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://x.com/Sensorocorp/status/2125326583301128378",
+    "https://x.com/vincentsensoro",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Senzoro",
+   "results": [
+    "https://www.linkedin.com/company/senzoro",
+    "https://www.linkedin.com/company/sensoro-inc.",
+    "https://at.linkedin.com/in/markus-loinig",
+    "https://in.linkedin.com/posts/senzoro_conditionmonitoring-activity-7025802373088321536-7zA4",
+    "https://ph.linkedin.com/in/arah-mae-sensoro-b394071bb",
+    "https://ph.linkedin.com/in/chstrjy",
+    "https://cn.linkedin.com/in/武阳-赵-3b31a0bb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Senzoro",
+   "results": [
+    "https://www.facebook.com/SensorioPaso/",
+    "https://www.facebook.com/senzoro.senzo/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/senzoro.online/",
+    "https://www.facebook.com/sensoroglobal/",
+    "https://www.facebook.com/Senzoro-101206962034799/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Senzoro note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://note.com/sanshita_note/n/n06e080c63da4",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Senzoro X 投稿",
+   "results": [
+    "https://www.instagram.com/reel/DXCE7vXjF88/",
+    "https://www.tiktok.com/@senzorovrc",
+    "https://www.youtube.com/@SENZORO",
+    "https://www.youtube.com/@1senzoro1",
+    "https://www.pixiv.net/artworks/152639808",
+    "https://x.com/ZZZ_JP",
+    "https://addness.co.jp/media/x-publishing-post/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

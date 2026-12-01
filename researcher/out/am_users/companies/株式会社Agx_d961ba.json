@@ -1,0 +1,685 @@
+{
+ "name": "株式会社Agx",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:09:50.660015+00:00",
+ "official_url": "https://agx.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "サービスに関するお問い合わせ、",
+    "url": "https://agx.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact Us - AlphaGoX株式会社",
+    "url": "https://alphagox.com/contact-us/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "物流ドローンを使ったレベル４自律飛行による自動物流システム構築支援",
+    "url": "https://agx.jp/service-iotplatform",
+    "pass": 1
+   },
+   {
+    "quote": "特殊用途に対応: 軍用・防衛向けの「MILBOARD」や、鉄道向けの「RAIBOARD」など、より過酷な環境（ミッションクリティカル）に対応するモデルも展開",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "USB3、PCIe、10G、SATA、HDMI、DPはもちろん、CAN、RS-485、さらに航空・防衛規格（MIL-STD-1553、ARINC-429）まで、特殊な要求にも柔軟に対応します",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "MILBOARD-AGXは、防衛および航空宇宙分野の過酷な環境向けに設計されたキャリアボードです",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "建設業・物流業・倉庫業・製造業・医療機器メーカー",
+    "url": "https://mono.ipros.com/company/detail/2072931/",
+    "pass": 3
+   },
+   {
+    "quote": "第2に、AIエージェントが行政、医療、採用、教育の判断に組み込まれるほど、その判断に潜む偏りは、社会の偏りを制度として固定化する力を持ちます",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "本サービスは有償のPOC（Proof of Concept）として提供され、導入企業はそのまま製品版へ移行することも可能です",
+    "url": "https://agx.jp/posts/Ba1EyzJH",
+    "pass": 1
+   },
+   {
+    "quote": "FORECRはAI（人工知能）や機械学習の最新技術を投入した、堅牢で信頼性の高い多機能な製品開発に注力しています",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "また、その製品ラインアップは耐環境性に優れた製品、通常の産業用コンピュータ、小型で軽量なキャリアボードと多岐にわたります",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA社のPreferredパートナーであるFORECR社は前世代であるJetsonXavier世代から製品開発を行い、現在AGX OrinからOrin Nanoまでのプロセッサを搭載した小型のキャリアボードをラインアップしています",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "小型、軽量なものを得意とし、なかにはわずか60.5 mm x 91 mmで 43グラムの製品もあり、わずかな空きスペースに搭載することにより様々な用途での利用を可能にします",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2072931/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2072931/",
+    "pass": 3
+   },
+   {
+    "quote": "データとデジタル技術を活用して、製品・サービス、業務プロセス、組織文化、そして経営そのものを変えていくことがDXの核心です［1, 2］",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "[3] 内閣官房（2026）. 第3回日本成長戦略会議 資料2「先行して検討を進めている主要な製品・技術等の官民投資ロードマップ素案」.",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "FORECR社のNVIDIA® Jetson™用キャリアボードは、試作から量産（現場導入）までを迅速化する産業用コンピュータボードです",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "設計から試作、量産までをスムーズに完結",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "1,024個のCUDAコアを備えたNVIDIA AmpereアーキテクチャGPUを搭載しています",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "1,024個のCUDAコアを持つNVIDIA AmpereアーキテクチャGPUを搭載し、高速ネットワークによる迅速なデータ転送を支援します",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA Ampere GPUコアとArm64 CPUコアを搭載したNVIDIA Jetson Orin NX やOrin Nanoモジュールをベースにしています",
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "pass": 3
+   },
+   {
+    "quote": "This is used to test performance, power consumption, and real-time processing capabilities before incorporating AI models developed on standard PCs into actual small devices such as robots, drones, and smart cameras.",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "These specifications have enough power to run \"all kinds of models.\" In other words, it has sufficient performance to try out various AI fundamentals, such as image recognition and simple conversational AI, while getting hands-on experience.",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "By leveraging this performance, you can run advanced applications like a \"real time chatbot.\" Being able to use the latest language models such as \"Llama\" and \"Gemma\" means you have the potential to create an AI capable of natural, human-like conversation with your own hands.",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[13] NIST（2023）. Artificial Intelligence Risk Management Framework (AI RMF 1.0).",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品 についてデータ1 - ZERO MOLD｜株式会社AGX — 製品 についてデータ1 - ZERO MOLD｜株式会社AGX agx21.net http://agx21.net > data01",
+    "url": "http://agx21.net/data01",
+    "pass": 3
+   },
+   {
+    "quote": "Agx Inc | COMPANY - 株式 会社Agx — Agx Inc | COMPANY - 株式 会社Agx agx.jp https://agx.jp > company",
+    "url": "https://agx.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "Agx | 企業 情報 | イプロスものづくり — Agx | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > IT・情報通信",
+    "url": "https://mono.ipros.com/company/detail/2072931/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Agx （東京都）の 会社概要 ・役員 | Compalyze — 株式会社 Agx （東京都）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > SaaS",
+    "url": "https://compalyze.co.jp/company/7010401122204",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 - ZERO MOLD｜株式会社AGX — 企業 情報 - ZERO MOLD｜株式会社AGX agx21.net https://agx21.net > profile",
+    "url": "https://agx21.net/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT - Agx Inc — CONTACT - Agx Inc agx.jp https://agx.jp > contact",
+    "url": "https://agx.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "AGX -V シリーズ | よくあるご質問（FAQ） - Shimadzu — AGX -V シリーズ | よくあるご質問（FAQ） - Shimadzu 島津製作所 https://faq.an.shimadzu.co.jp > category > show",
+    "url": "https://faq.an.shimadzu.co.jp/category/show/47?site_domain=default",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "NVIDIA Jetson Orin Series: Introduction to Orin Nano, AGX ... NVIDIA Jetson Orin Series: Introduction to Orin Nano, AGX ... note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#2-1｜DXからAX・ AgX へ｜DXの次、 AgX とは何か｜浅沼 尚 #2-1｜DXからAX・ AgX へ｜DXの次、 AgX とは何か｜浅沼 尚 note https://note.com > 科学・テクノロジー > AI・機械学習",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "NVIDIA Jetson Orin Series: Introduction to Orin Nano, AGX Orin, and AGX Thor｜TechSage",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA Jetson Orin Series: Introduction to Orin Nano, AGX Orin, and AGX Thor",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Introduction: Get the 'Brain' for Your AI Robot",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "🎯 1.1. Purpose and Target Users of the Jetson Developer Kit",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The NVIDIA Jetson series and Jetson Developer Kit are all-in-one platforms that act like a 'small but powerful brain' to realize the concept of 'running AI on edge devices.'",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose: Rapidly perform 'prototyping' and 'verification' of AI development",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The primary purpose of the Jetson Developer Kit is to",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "rapidly develop prototypes for running AI algorithms in the real world and perform performance verification (PoC: Proof of Concept)",
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#2-1｜DXからAX・AgXへ｜DXの次、AgXとは何か｜浅沼 尚 | WIP",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "#2-1｜DXからAX・AgXへ｜DXの次、AgXとは何か",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "・DX、AX、AgXを、単なる技術導入の段階ではなく、人と機械の役割分担の変化として捉える視点",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "・AIが「道具」「補助者」から、目的に向かって動く「実行代理人」へ近づくことで何が変わるのか",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "・エージェント型AI時代に、なぜ「何を任せ、どこで人が関与するか」という委任と統治の設計が重要になるのか",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "DX、AX、AgXの違いは、「どの技術を使うか」という手段の違いではありません。",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "より本質的には、機械が担う役割が、道具から補助者へ、そして一定の範囲で実行を担う代理人へ変わっていくことです。",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   },
+   {
+    "quote": "AgXとは、AIを業務に追加することではなく、人間、組織、AIの役割分担を見直し、何を人が担い、何をAIに委ね、どこで監督し、どのように責任を持つのかを再設計することです。",
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "# agx - Search / X # agx - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/agx",
+    "pass": 3
+   },
+   {
+    "quote": "$ AGX .V - Search / X $ AGX .V - Search / X X https://x.com > search > q=$AGX.V",
+    "url": "https://x.com/search?q=%24AGX.V&src=cashtag_click",
+    "pass": 3
+   },
+   {
+    "quote": "AGIX | $ AGX (@0xAgix) / X AGIX | $ AGX (@0xAgix) / X X https://x.com > ...",
+    "url": "https://x.com/0xAgix",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AGX - LinkedIn AGX - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/agxcommunity",
+    "pass": 3
+   },
+   {
+    "quote": "AGX | LinkedIn AGX | LinkedIn LinkedIn https://www.linkedin.com > agx-co",
+    "url": "https://www.linkedin.com/company/agx-co",
+    "pass": 3
+   },
+   {
+    "quote": "AGX Freight - LinkedIn AGX Freight - LinkedIn LinkedIn https://www.linkedin.com > agxfreight",
+    "url": "https://www.linkedin.com/company/agxfreight",
+    "pass": 3
+   },
+   {
+    "quote": "AGX AI - LinkedIn AGX AI - LinkedIn LinkedIn https://www.linkedin.com > agx-ai",
+    "url": "https://www.linkedin.com/showcase/agx-ai/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AGX Siteworx | Opelika AL - Facebook AGX Siteworx | Opelika AL - Facebook Facebook https://www.facebook.com > ... > Construction Company",
+    "url": "https://www.facebook.com/p/AGX-Siteworx-61565001543533/",
+    "pass": 3
+   },
+   {
+    "quote": "AgX Film Collective | Waltham MA - Facebook AgX Film Collective | Waltham MA - Facebook Facebook https://www.facebook.com > ... > Community Organization",
+    "url": "https://www.facebook.com/agxfilm/",
+    "pass": 3
+   },
+   {
+    "quote": "AGX Logistics Group (@agxlogistics) - Facebook AGX Logistics Group (@agxlogistics) - Facebook Facebook https://www.facebook.com > agxlogistics",
+    "url": "https://www.facebook.com/agxlogistics/",
+    "pass": 3
+   },
+   {
+    "quote": "AgX Drone Distributors - Facebook AgX Drone Distributors - Facebook Facebook https://www.facebook.com > ... > Businesses > Agriculture",
+    "url": "https://www.facebook.com/p/AgX-Drone-Distributors-61577892368365/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://agx.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/service",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/service-iotplatform",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/service-AIdevelopment",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/service-APPDevelopment",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/service-aitraining",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/posts/Ba1EyzJH",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agx.jp/knowledges/chatbotui",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.marubun.co.jp/products/80941/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daitron.co.jp/products/electronic_components/search.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shimadzu.co.jp/sites/shimadzu.co.jp/files/ir/pdf/shimadzu_integrated_report_2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.agrex.co.jp/corporate/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2072931/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alphagox.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gxdx.jp/member/contacts.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takashi_asa_wip/n/n844104494917",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/agx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/search?q=%24AGX.V&src=cashtag_click",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/agxcommunity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/agx-co",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/agxfreight",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/agx-ai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/AGX-Siteworx-61565001543533/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/agxfilm/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/agxlogistics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/AgX-Drone-Distributors-61577892368365/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/0xAgix",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Agx 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.marubun.co.jp/products/80941/",
+    "https://www.daitron.co.jp/products/electronic_components/search.html",
+    "https://www.shimadzu.co.jp/sites/shimadzu.co.jp/files/ir/pdf/shimadzu_integrated_report_2025.pdf",
+    "http://agx21.net/data01",
+    "https://www.nsight.jp/blog/what-is-nvidia-jetson/",
+    "https://monoist.itmedia.co.jp/mn/series/4103/",
+    "https://asset.fujifilm.com/www/jp/files/2019-10/a2b78141b856eedf5ba0bb0c403c69fc/rd_report_ff_rd051_all.pdf",
+    "https://www.takumic.co.jp/pickup/renesas20260721/",
+    "https://www.miesc.or.jp/topics/1201/guide.pdf",
+    "https://www.an.shimadzu.co.jp/products/materials-testing/uni-ttm/agx-v/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Agx 会社概要 事業内容",
+   "results": [
+    "https://www.agrex.co.jp/corporate/outline.html",
+    "https://agx.jp/company",
+    "https://mono.ipros.com/company/detail/2072931/",
+    "https://compalyze.co.jp/company/7010401122204",
+    "https://agx21.net/profile/",
+    "https://baseconnect.in/companies/f70eb771-1da2-486e-a537-18ff90883dde",
+    "https://www.buffett-code.com/company/78egpyy1s2/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10009508971/",
+    "https://agx.jp/",
+    "https://alphagox.com/company-pofile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Agx お問い合わせ メール",
+   "results": [
+    "https://agx.jp/contact",
+    "https://alphagox.com/contact-us/",
+    "https://gxdx.jp/member/contacts.html",
+    "https://www.vecow.com/jp/supports/faqitem?cid=product-information&id=jetson-agx-orin-max-ai",
+    "https://faq.an.shimadzu.co.jp/category/show/47?site_domain=default",
+    "https://xgalx.com/contact/",
+    "https://gmp-international.com/contact",
+    "https://agx21.net/policy/",
+    "https://www.nvidia.com/ja-jp/contact/",
+    "https://agx21.net/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Agx",
+   "results": [
+    "https://note.com/gijutsu_lab/n/n01c244ae4885?hl=en",
+    "https://note.com/tomohiro2866/n/nfb599c3df3fb?hl=en",
+    "https://note.com/takashi_asa_wip/n/n844104494917",
+    "https://note.com/npaka/n/n44aec7e4bc22?hl=en",
+    "https://note.com/npaka/n/n10f80ae0e8b9?hl=en",
+    "https://note.com/akit37/n/nab8851916b37",
+    "https://note.com/tag/vm/investment_money/us_company-AGX",
+    "https://note.com/akit37/n/n5ab51aa26b03?hl=en",
+    "https://note.com/yokoyokko/n/ndb9e416587bd",
+    "https://note.com/tomohiro2866/n/nfb599c3df3fb"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Agx",
+   "results": [
+    "https://x.com/JonLampel/status/1752931740090532313",
+    "https://x.com/hashtag/agx",
+    "https://x.com/search?q=%24AGX.V&src=cashtag_click",
+    "https://x.com/FilippoTarpini/status/2110987693618270593",
+    "https://x.com/pissang1/status/2123289837876982105",
+    "https://x.com/AccesswireNews/status/2125930107646734768",
+    "https://x.com/0xAgix",
+    "https://x.com/seeedstudio/status/2084891653530431534",
+    "https://x.com/AGX015P/status/1971844001017090501",
+    "https://x.com/agxradio"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Agx",
+   "results": [
+    "https://www.linkedin.com/company/agxcommunity",
+    "https://www.linkedin.com/company/agx-co",
+    "https://www.linkedin.com/company/agxfreight",
+    "https://www.linkedin.com/showcase/agx-ai/",
+    "https://www.linkedin.com/company/agx-siteworx",
+    "https://www.linkedin.com/company/agx-funds",
+    "https://sc.linkedin.com/jobs/Who%20is%20Invadigm.agx-jobs",
+    "https://www.linkedin.com/company/agx-technology",
+    "https://www.linkedin.com/company/agx-inc"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Agx",
+   "results": [
+    "https://www.facebook.com/p/AGX-Siteworx-61565001543533/",
+    "https://www.facebook.com/agxfilm/",
+    "https://www.facebook.com/agxlogistics/",
+    "https://www.facebook.com/p/AgX-Drone-Distributors-61577892368365/",
+    "https://www.facebook.com/groups/darktable/posts/3401851543313733/",
+    "https://www.facebook.com/groups/bmwr1300gs/posts/1221087513487810/",
+    "https://www.facebook.com/groups/vaworkersph/posts/1445240694206636/",
+    "https://www.facebook.com/ETTransportSolutions/posts/agx-freight-has-shut-down-and-many-in-the-industry-are-trying-to-understand-what/1494827965985848/",
+    "https://www.facebook.com/groups/848310625911994/posts/1125935451482842/",
+    "https://www.facebook.com/agxexpressphilsinc/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Agx note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/alphadrive_diary/m/m96a77a00636b",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Agx X 投稿",
+   "results": [
+    "https://x.com/0xAgix",
+    "https://www.an.shimadzu.co.jp/industries/engineering-materials/cellulose-nanofiber/ags-x/index.html",
+    "https://www.agxbrooklyn.com/",
+    "https://agxtechnologies.com/",
+    "https://partnerhub.agoda.com/ja-jp/what-is-agoda-growth-express/",
+    "https://www.youtube.com/watch?v=gvbCoPOjdwA",
+    "https://www.instagram.com/photo.agx/reels/?__d=1utm_sourceig_embed",
+    "https://dxpo.jp/college/front/x-algorithm.html",
+    "https://guide.ag-boost.jp/%E5%BA%83%E5%91%8A%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%82%8B/dDfas2HBbfdSP2HwLKzSP2/x%E5%BA%83%E5%91%8A%E3%81%AE%E5%90%84%E3%83%97%E3%83%A9%E3%83%B3/763At5HPhBN8uAHgDC2vCa",
+    "https://agx.cool/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索9回）"
+ }
+}

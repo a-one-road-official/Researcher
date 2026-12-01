@@ -1,0 +1,253 @@
+{
+ "name": "株式会社Integrate TEIN",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T11:36:45.460914+00:00",
+ "official_url": "https://www.integrate-tein.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "Integrate TEINの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2108799/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2108799/category/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrate TEINの製品ラインアップ",
+    "url": "https://mono.ipros.com/company/detail/2108799/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社では、自動車部品組立、医療機器(カテーテル等)、半導体、食品、",
+    "url": "https://mono.ipros.com/company/detail/2108799/category/",
+    "pass": 3
+   },
+   {
+    "quote": "活躍の舞台は自動車・医療・半導体・食品・光学関係まで",
+    "url": "https://mono.ipros.com/company/detail/2108799/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 Integrate TEIN（インテグレートテイン）【公式】 — 株式会社 Integrate TEIN（インテグレートテイン）は、自動車部品、医療機器（カテーテル等）、半導体、食品、光学関係の生産ラインの自動設備において、機械設計、電気制御設計から組立（製造）、機械加工まで、社内一貫体制を構築している自動機器メーカーです。製品開発のパートナーを ...",
+    "url": "https://integrate-tein.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrate TEINの製品・サービス一覧｜イプロスものづくり — Jun 13, 2023 · Integrate TEIN の製品・サービス一覧です。 生産現場に「感動」と「革新」を 当社は、人手不足や生産性向上など、自動車部品や医療機器、半導体などの 生産ラインが直面している課題をオーダーメイドの「自動設備」で 解決している生産設備の自動機器メーカーです。 「機械設計・制御 ...",
+    "url": "https://mono.ipros.com/company/detail/2108799/category/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrate TEINのカタログ一覧 | イプロスものづくり — Jun 13, 2023 · Integrate TEINのカタログ一覧です。無料でダウンロードできます。Integrate TEINは、生産現場に「感動」と「革新」を当社は、人手不足や生産性向上など、自動車部品や医療機器、半導体などの生産ラインが直面している課題をオーダーメイドの「自動設備」で解決している生産設備の自動機器 ...",
+    "url": "https://mono.ipros.com/company/detail/2108799/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "総合お問合せ｜株式会社 Integrate TEIN（インテグレートテイン）【公... — 株式会社 Integrate TEIN（インテグレートテイン）は、自動車部品、医療機器（カテーテル等）、半導体、食品、光学関係の生産ラインの自動設備において、機械設計、電気制御設計から組立（製造）、機械加工まで、社内一貫体制を構築している自動機器メーカーです。製品開発のパートナーを ...",
+    "url": "https://integrate-tein.ai/contact/index.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.integrate-tein.ai/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://integrate-tein.ai/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tein.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2108799/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://integrate-tein.ai/contact/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://integrate-tein.ai/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tein.co.jp/en/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Integrate TEIN 取扱製品 試作 小ロット",
+   "results": [
+    "https://integrate-tein.ai/",
+    "https://www.tein.co.jp/",
+    "https://mono.ipros.com/company/detail/2108799/category/",
+    "https://mono.ipros.com/company/detail/2108799/catalog/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://integrate-tein.ai/about/project.html",
+    "https://mixercoltd.com/production-system/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Integrate TEIN 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Integrate TEIN お問い合わせ メール",
+   "results": [
+    "https://integrate-tein.ai/contact/index.html",
+    "https://integrate-tein.ai/",
+    "https://www.tein.co.jp/en/contact/",
+    "https://stby.tein.co.jp/product_contact.html",
+    "https://teinnext.co.jp/contact/",
+    "https://www.tein.jp/global_contact_jp.html",
+    "https://www.tein.co.jp/toiawase/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Integrate TEIN",
+   "results": [
+    "https://note.com/tenshinori369/n/n7472c5726c05?hl=en",
+    "https://note.com/go_twin_9999/n/nbad0814192c6?hl=en",
+    "https://note.com/uranaishi_mizuki/n/nb53ffa596b4d?hl=en",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/uii3/n/n35244e873815?hl=en",
+    "https://note.com/goku1up/n/n664f4cfd41e1",
+    "https://note.com/caffelover/n/n0e6fee367342"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Integrate TEIN",
+   "results": [
+    "https://x.com/TEIN_INC_E",
+    "https://x.com/TEIN_INC",
+    "https://x.com/fujitsulabs",
+    "https://x.com/TorgbeH/status/2116810125956485606",
+    "https://x.com/Integral_Maths",
+    "https://x.com/_pulseheartwin_",
+    "https://x.com/AaronGleeman/status/2126765139332415872"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Integrate TEIN",
+   "results": [
+    "https://www.linkedin.com/company/integrate-",
+    "https://www.linkedin.com/company/tein-technology",
+    "https://nl.linkedin.com/company/tein-technology",
+    "https://in.linkedin.com/company/we-integrate-technology",
+    "https://cl.linkedin.com/company/teingroup",
+    "https://be.linkedin.com/in/robbinkappelhof",
+    "https://be.linkedin.com/in/joerijoos"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Integrate TEIN",
+   "results": [
+    "https://www.facebook.com/TEIN.EN/",
+    "https://www.facebook.com/profile.php/?id=100067680247883",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/teinusa/",
+    "https://www.facebook.com/teinindia/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/p/TEIN-Hong-Kong-Service-Ltd-100063554902219/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Integrate TEIN note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://integrate-tein.ai/",
+    "https://integrate-tein.ai/company/index.html",
+    "https://www.tein.co.jp/company_profile/gaiyou/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/integrate/all",
+    "https://compalyze.co.jp/company/3021001024784"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Integrate TEIN X 投稿",
+   "results": [
+    "https://integrate-tein.ai/",
+    "https://www.tein.co.jp/",
+    "https://x.com/rikareina/status/1819921531373494282",
+    "https://integrate-tein.ai/about/index.html",
+    "https://www.youtube.com/watch?v=hoas06VG2lM",
+    "https://teinx.jp/",
+    "https://x.com/AIten1563135/status/2125907266159493124"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "name": "新越精機株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T11:07:07.994217+00:00",
+ "official_url": "http://www.shinetsuseiki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　藤塚　敏之",
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "東京都葛飾区立石8-54-7",
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "17名",
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "取扱品目",
+    "value": "精密プレス金型の製造販売 治具・自動機の製造販売 精密金型部品の製作 精密部品加工・製作",
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "マブチモーター株式会社 株式会社小林ワッシャー シミズ精工株式会社 日本水産株式会社 株式会社ガスター 藤倉ゴム工業株式会社",
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "材質・精度・形状・数量を考慮に入れ最適な方法を選択します",
+    "url": "https://www.shinetsuseiki.co.jp/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CAD・CAMを導入",
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品事例｜研削加工技術を駆使し、ミクロン精度要求にも対応｜新越精機株式会社",
+    "url": "https://www.shinetsuseiki.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "単品で、精度を出したい製品などの加工に非常に力を発揮します",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "正直、量産は難しい体制ではありますが、少ロットの製品であれば、高品質、短納期で対応させて頂きます",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2053358/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2053358/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "単品で、精度を出したい製品などの加工に非常に力を発揮します",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "治具研削加工で、角物でも小ロット、短納期で対応します｜新越精機株式会社",
+    "url": "https://www.shinetsuseiki.co.jp/jig-grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産には適さない半面、小ロットの研削においては、段取から加工まで短納期で対応することが出来ます",
+    "url": "https://www.shinetsuseiki.co.jp/jig-grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "また切削加工では、旋盤、NCフライス、マシニングなど小ロットに特化した機種を多数揃えるなど、丸モノ・角モノどちらにも対応でき、加工実績も驚くほど豊富",
+    "url": "https://mono.ipros.com/company/detail/2053358/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "新越精機株式会社では数ある研削加工の中でも、平面研削加工と、内面研削加工の一種である治具研削加工を行っています",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に治具研削加工機を導入してから30年、治具研削加工に関しては、かなりのノウハウを蓄積しております",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "内面研削の中でも通常は工具の位置は固定で、ワークを動かしますが、弊社の「治具研削機」は、ワークを固定し、工具の高速回転とＸＹ軸移動によって研削するので、固定治具とプログラムによってあらゆる形状のワークを研削することが出来ます",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "治具研削について、詳しく見る",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "それに対し、平面研削の中でも、治具を用いてワークの一部のみを研削する加工を「成形研削」、「成形研磨」といいます",
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "治具研削加工で、角物でも小ロット、短納期で対応します｜新越精機株式会社",
+    "url": "https://www.shinetsuseiki.co.jp/jig-grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "治具研削加工は通常の内面研削とは違い、高速回転する工具を固定させたワークに接触させて研削をおこないます",
+    "url": "https://www.shinetsuseiki.co.jp/jig-grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の治具研削機はムーアスペシャルツール製を長年使用しており、職人の技術力にも自信があります",
+    "url": "https://www.shinetsuseiki.co.jp/jig-grinding.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、主に精密プレス金型の製造販売や精密部品加工・製作などを行っている会社です",
+    "url": "https://mono.ipros.com/company/detail/2053358/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "研削加工技術を駆使し、ミクロン精度要求にも対応｜ 新越精機 ... — 研削加工技術を駆使し、ミクロン精度要求にも対応｜ 新越精機 ... 新越精機株式会社 https://www.shinetsuseiki.co.jp",
+    "url": "https://www.shinetsuseiki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜研削加工技術を駆使し、ミクロン精度要求にも対応 — 会社概要 ｜研削加工技術を駆使し、ミクロン精度要求にも対応 新越精機株式会社 https://www.shinetsuseiki.co.jp > company",
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "新越精機 | 企業情報 | イプロスものづくり — 新越精機 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2053358/",
+    "pass": 3
+   },
+   {
+    "quote": "新越精機 株式会社（東京都）の 会社概要 ・役員 - Compalyze — 新越精機 株式会社（東京都）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/6011801002005",
+    "pass": 3
+   },
+   {
+    "quote": "新越精機 株式 会社 — 新越精機 株式 会社 新越精機株式会社 https://www.shinetsuseiki.co.jp",
+    "url": "https://www.shinetsuseiki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新越精機 株式 会社 | 加工 会社 ナビ - 営業製作所 — 新越精機 株式 会社 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 東京都の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/iMCeDem1GW2F",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜研削加工技術を駆使し - 新越精機株式会社 — お問い合わせ ｜研削加工技術を駆使し - 新越精機株式会社 新越精機株式会社 https://www.shinetsuseiki.co.jp > contact",
+    "url": "https://www.shinetsuseiki.co.jp/contact.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.shinetsuseiki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsuseiki.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsuseiki.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsuseiki.co.jp/grinding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsuseiki.co.jp/jig-grinding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsuseiki.co.jp/surface-grinding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsuseiki.co.jp/facility.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2053358/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6011801002005",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2053358/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinrokuseiki.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新越精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.shinetsuseiki.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://nikko-kk.net/prototyping/",
+    "https://jp.arrk.com/service/lvp/",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "http://shinetsuseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "新越精機 会社概要 事業内容",
+   "results": [
+    "https://www.shinetsuseiki.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2053358/",
+    "https://compalyze.co.jp/company/6011801002005",
+    "https://www.shinetsuseiki.co.jp/",
+    "https://eigyo-mfg.com/service/navi/company/iMCeDem1GW2F",
+    "https://mono-sozo.com/archives/2571",
+    "https://doda.jp/DodaFront/View/Company/j_id__10010865970/",
+    "https://ja.nc-net.or.jp/company/72111/",
+    "https://www.youtube.com/watch?v=inE15qBZRQE",
+    "http://shinetsuseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "新越精機 お問い合わせ メール",
+   "results": [
+    "https://www.shinetsuseiki.co.jp/contact.html",
+    "https://mono.ipros.com/company/detail/2053358/",
+    "https://www.shinrokuseiki.co.jp/contact",
+    "https://araiseimitsu.com/contact/",
+    "https://www.shinetsuseiki.co.jp/",
+    "https://ja.nc-net.or.jp/company/72111/",
+    "https://shinetu.jp/contact/",
+    "https://shinetsu-seisaku.net/contact_form/",
+    "https://shin-etsu-kasei.co.jp/contact",
+    "https://shinkoseiki.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 新越精機",
+   "results": [
+    "https://note.com/1p_semicon/n/na80129a1f038",
+    "https://note.com/monojirei/n/n9a355163786c",
+    "https://note.com/q_thedog2/n/n2051dd7e1bf2",
+    "https://note.com/koji62/n/n09ab0582dc95",
+    "https://note.com/tag/%E6%96%B0%E9%AB%98%E5%80%A4%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF",
+    "https://note.com/petenshoku/n/ne2428c269f60",
+    "https://note.com/mobio_osaka/n/n48cc50beaf9d",
+    "https://note.com/sguion/n/n824f8495eb67",
+    "https://note.com/essaessassa2280/n/n8da6f18e644d",
+    "https://note.com/manamickey11/n/n5f724900cdd5"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 新越精機",
+   "results": [
+    "https://x.com/tokyo_connect_",
+    "https://x.com/KKyowaseiki",
+    "https://x.com/fujita_alumi",
+    "https://x.com/maaya1321",
+    "https://x.com/team_fukushima",
+    "https://x.com/machintoshn",
+    "https://x.com/narimasa",
+    "https://x.com/masubuchi_gumi",
+    "https://x.com/DG_yoshioka0914",
+    "https://x.com/hashtag/新越精機株式会社"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 新越精機",
+   "results": [
+    "https://tw.linkedin.com/in/eddy-liren-chang-8371a181",
+    "https://jp.linkedin.com/in/atsushi-koshio-2520b447",
+    "https://tw.linkedin.com/in/victorchang564",
+    "https://tw.linkedin.com/in/polly-chen-9834328a",
+    "https://tw.linkedin.com/directory/companies/c",
+    "https://tw.linkedin.com/in/will-chia",
+    "https://tw.linkedin.com/in/jeff-huang-11640358",
+    "https://tw.linkedin.com/in/deanie-vuong-02b2b525b",
+    "https://tw.linkedin.com/in/colin-lu-4636aa97",
+    "https://tw.linkedin.com/in/william-wu-39965030"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 新越精機",
+   "results": [
+    "https://www.facebook.com/katsushika.city/posts/%E4%BB%A4%E5%92%8C2%E5%B9%B4%E5%BA%A6-%E8%91%9B%E9%A3%BE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E8%91%9B%E9%A3%BE%E5%B7%A5%E5%A0%B4%E7%89%A9%E8%AA%9E%E8%AA%8D%E5%AE%9A%E8%A8%BC%E6%8E%88%E4%B8%8E%E5%BC%8F%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F10%E6%9C%889%E6%97%A5%E9%87%91%E4%BB%A4%E5%92%8C2%E5%B9%B4%E5%BA%A6%E8%91%9B%E9%A3%BE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E8%91%9B%E9%A3%BE%E7%94%BA%E5%B7%A5%E5%A0%B4%E7%89%A9%E8%AA%9E%E8%AA%8D%E5%AE%9A%E8%A8%BC%E6%8E%88%E4%B8%8E%E5%BC%8F%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E8%AA%8D%E5%AE%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%81%AE%E3%81%AF%E9%95%B7%E6%B2%A2%E3%83%99%E3%83%AB%E3%83%88/2073444739457514/",
+    "https://www.facebook.com/katsushika.live.factory/posts/%E7%9C%9F%E9%8D%AE%E6%9D%BF%E3%82%92%E5%8F%A9%E3%81%84%E3%81%A6%E4%BD%9C%E3%82%8D%E3%81%86-%E3%83%9F%E3%83%8B%E3%83%88%E3%83%AC%E3%83%BC%E5%B0%8F%E7%9A%BF-%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-%E3%82%A2%E3%82%BA%E6%B1%A0%E7%94%B0%E7%9C%9F%E9%8D%AE%E3%81%AE%E8%96%84%E6%9D%BF%E3%82%92%E3%83%8F%E3%83%B3%E3%83%9E%E3%83%BC%E3%81%A7%E9%87%91%E5%9E%8B%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6%E5%8F%A9%E3%81%84%E3%81%A6%E5%B0%8F%E7%9A%BF%E3%82%84%E3%83%9F%E3%83%8B%E3%81%8A%E9%A6%99%E7%AB%8B%E3%81%A6%E3%82%92%E8%A3%BD%E4%BD%9C%E9%87%91%E5%9E%8B%E5%BD%A2%E7%8A%B6%E3%81%AF%E5%8D%8A%E5%86%86%E5%9E%8B%E5%9B%9B%E8%A7%92%E9%8C%90%E5%9E%8B%E4%B8%89%E8%A7%92%E9%8C%90%E5%9E%8B%E3%81%AA%E3%81%A9%E3%81%AA/1363553979280573/",
+    "https://www.facebook.com/mypl.katsushika/videos/%E5%85%83%E6%B0%97%E3%81%A7%E6%A5%BD%E3%81%97%E3%81%84%E7%94%BA%E5%B7%A5%E5%A0%B4%E7%AC%AC4%E5%9B%9E%E3%81%8B%E3%81%A4%E3%81%97%E3%81%8B%E3%83%A9%E3%82%A4%E3%83%96%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC-2022%E5%B9%B410%E6%9C%8829%E6%97%A5%E5%9C%9F%E9%96%8B%E5%82%AC-%E3%81%9F%E3%81%BE%E7%A0%94%E3%81%95%E3%82%93-%E3%81%9F%E3%81%AE%E3%81%97%E3%81%84%E3%81%BE%E3%81%AA%E3%81%B3%E3%81%A8%E3%81%82%E3%81%9D%E3%81%B3%E3%81%AE%E7%A0%94%E7%A9%B6%E6%89%80-%E8%91%9B%E9%A3%BE%E5%8C%BA%E6%9F%B4%E5%8F%88-%E8%91%9B%E9%A3%BE%E3%81%AE%E3%83%88%E3%82%A5%E3%82%AF%E3%83%88%E3%82%A5%E3%82%AF-%E5%9C%B0/811055490113442/",
+    "https://www.facebook.com/katsushika.live.factory/videos/%E3%81%8A%E9%A6%99%E7%AB%8B%E3%81%A6%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86-%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E5%B1%B1%EF%A8%91%E7%B2%BE%E5%B7%A5%E5%8D%93%E4%B8%8A%E6%97%8B%E7%9B%A4%E3%81%A8%E3%81%84%E3%81%86%E6%A9%9F%E6%A2%B0%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%97%E3%81%A6%E8%87%AA%E5%88%86%E3%81%AE%E6%89%8B%E3%81%A7%E4%B8%96%E7%95%8C%E3%81%AB%E4%B8%80%E3%81%A4%E3%81%A0%E3%81%91%E3%81%AE%E3%81%8A%E9%A6%99%E7%AB%8B%E3%81%A6%E3%82%92%E4%BD%9C%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%E5%9B%9E%E8%BB%A2%E3%81%99%E3%82%8B%E7%9C%9F%E9%8D%AE%E3%81%AE%E6%A3%92%E3%81%AB%E5%88%83%E7%89%A9%E3%82%92%E5%BD%93%E3%81%A6%E3%81%A6%E5%89%8A%E3%82%8A%E3%81%BE%E3%81%99%E5%87%BA%E6%9D%A5%E4%B8%8A%E3%81%8C%E3%82%8B%E5%BD%A2/1595115658983003/",
+    "https://www.facebook.com/coba.industrialworks/videos/%E6%96%B0%E4%BD%9C%E5%93%81%E9%89%A2%E3%82%92%E3%82%B9%E3%83%A0%E3%83%BC%E3%82%BA%E3%81%AB%E6%8C%81%E3%81%A1%E9%81%8B%E3%81%B3%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%AB%E3%83%BC%E3%83%88hachi-car%E3%81%A7%E3%81%99%E5%AE%9F%E9%9A%9B%E4%BD%BF%E7%94%A8%E3%81%A7%E3%81%8D%E3%82%8B%E5%A0%B4%E6%89%80%E3%81%AFmusashinoyouhinten_misato-%E3%81%95%E3%82%93%E3%81%AB%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99cobain/3488225694669645/",
+    "https://www.facebook.com/FTVNews53/videos/%E7%86%B1%E6%90%9C%E6%96%B0%E8%81%9E%E9%84%AD%E9%BA%97%E6%96%87%E7%A8%B1%E6%B2%92%E9%84%AD%E7%BF%92%E6%9C%83%E7%84%A1%E8%B6%B3%E8%BC%95%E9%87%8D-%E5%90%B3%E5%B4%A2%E6%80%92%E6%89%B9%E5%B0%8F%E8%A6%B7%E5%8F%B0%E7%81%A3-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E-%E5%9C%8B%E6%B0%91%E9%BB%A8%E4%B8%BB%E5%B8%AD%E9%84%AD%E9%BA%97%E6%96%87%E8%A8%AA%E7%BE%8E%E8%A1%8C%E9%A2%A8%E6%B3%A2%E4%B8%8D%E6%96%B7%E7%AC%AC%E4%B8%80%E5%A0%B4%E8%88%8A%E9%87%91%E5%B1%B1%E5%83%91%E5%AE%B4%E5%9C%A8%E5%8F%B0%E4%B8%8A%E8%AA%AA%E6%B2%92%E6%9C%89%E9%84%AD%E7%BF%92%E6%9C%83%E6%88%91%E5%8F%AA%E4%B8%8D%E9%81%8E%E6%98%AF%E4%B8%80%E5%80%8B-%E9%99%BD%E6%98%A5%E7%9A%84%E9%BB%A8%E4%B8%BB%E5%B8%AD%E5%B0%8D%E6%AD%A4%E6%B0%91/858114936817890/",
+    "https://www.facebook.com/DMGMORI.CO/posts/%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0-%E6%97%8B%E7%9B%A4-%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5-%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5-%E8%A3%BD%E9%80%A0%E6%A5%ADproductsalx-cmx-v-series-at-a-new-price-alx-cmx-v%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%92%E6%96%B0%E4%BE%A1%E6%A0%BC%E3%81%A7%E8%B2%A9/1400186842115149/",
+    "https://www.facebook.com/maruyasuseiki/?locale=ja_JP",
+    "https://www.facebook.com/61591481055675/posts/%E6%96%B0%E6%B8%A9%E6%B3%89%E7%94%BA%E3%82%92%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%8C%E6%B5%81%E3%82%8C%E3%82%8B%E9%9F%B3%E6%A5%BD%E3%81%AE%E7%94%BA%E3%81%AB%E3%81%9D%E3%81%AE%E7%9B%AE%E6%A8%99%E3%82%92%E6%8E%B2%E3%81%92%E3%81%A6%E6%B4%BB%E5%8B%95%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%8C%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E3%82%B7%E3%83%B3%E9%9F%B3%E6%B3%89%E3%81%A7%E3%81%99%E3%82%B7%E3%83%B3%E9%9F%B3%E6%B3%89%E3%81%AE%E4%BB%A3%E8%A1%A8%E7%90%86%E4%BA%8B%E4%BB%B2%E5%B7%9D%E5%92%8C%E5%BF%97%E3%81%95%E3%82%93%E3%81%AF%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E9%87%9D%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B%E6%97%A5%E6%9C%AC%E7%B2%BE%E6%A9%9F%E5%AE%9D%E7%9F%B3%E5%B7%A5%E6%A5%AD%E6%A0%AA/122140173069382701/",
+    "https://www.facebook.com/100064469568812/posts/1363141689178137/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "新越精機 note 社長",
+   "results": [
+    "https://mono-sozo.com/archives/2571",
+    "https://mono-sozo.com/archives/2589",
+    "https://www.youtube.com/watch?v=_Cq-1pgJV7Q",
+    "https://www.nikkan.co.jp/articles/view/797889",
+    "https://www.shinetsuseiki.co.jp/company.html",
+    "https://mono-sozo.com/archives/2578",
+    "https://note.com/tech_nomad/n/n5eefb5eda986",
+    "https://www.nikkei.com/article/DGXZTSJF20101_R01C26A2000000/",
+    "https://compalyze.co.jp/company/6011801002005",
+    "http://shinetsuseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "新越精機 X 投稿",
+   "results": [
+    "https://x.com/niigataseiki",
+    "https://www.shinetsuseiki.co.jp/",
+    "https://mono-mado.techport.co.jp/dictionary/machining-processing",
+    "https://www.shinetsuseiki.co.jp/precision.html",
+    "https://x.com/nishikiseiki",
+    "https://shinetu.jp/",
+    "https://www.shinetsuseiki.co.jp/contact.html",
+    "https://x.com/niigataseiki/status/2067117851220246840",
+    "https://x.com/hashtag/新越精機株式会社",
+    "http://shinetsuseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

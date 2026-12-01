@@ -1,0 +1,292 @@
+{
+ "name": "誘恵工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T11:46:32.982083+00:00",
+ "official_url": "http://www.u-k.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "133-0054 東京都江戸川区上篠崎3丁目9番地16号 TEL 03-3679-7080 FAX 03-3679-7086",
+    "url": "https://www.u-k.co.jp/kaisya.htm",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "半導体装置用光学部品、医療関連光学部品、",
+    "url": "https://www.u-k.co.jp/kaisya.htm",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2079172/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/74603/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "誘恵工業のカタログ一覧 | イプロスものづくり — 無料でダウンロードできます。 誘恵工業は、半導体装置用工学部品・精密光学硝子部品・特殊硝子加工のことなら当社にお任せ当社では、半導体装置用工学部品や、医療関連工学部品など特殊硝子の加工・販売を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2079172/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "誘恵工業株式会社ホームページ — HOME 会社案内 取引先 製品案内 MAP Q&A",
+    "url": "http://www.u-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "誘恵工業株式会社ホームページ - u-k.co.jp — 製品用途 半導体装置用光学部品 医療関連光学部品 オプトエレクトロニクス光学部品 精密光学ガラス部品 工業用ガラス製品 ガラスファイバー関係 デフロストガラス（ヒーターガラス） その他特殊ガラス加工販売 取り扱い材質 石英ガラス PYREX TMPAX 赤外線 ...",
+    "url": "https://www.u-k.co.jp/seihin.htm",
+    "pass": 3
+   },
+   {
+    "quote": "誘恵工業の製品・サービス一覧｜イプロスものづくり — Apr 18, 2019 · 半導体装置用光学部品をはじめ、半導体装置用光学部品、 オプトエレクトロニクス光学部品など、多数製品を取り扱っております。 また、取扱い材質も、石英ガラスやPYREXなど、豊富にございますので、 ご要望の際はお気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/company/detail/2079172/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 誘恵工業株式会社 東京都 江戸川区 — 誘恵工業株式会社へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/74603/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォーム - 誘恵工業株式会社 - えどがわ産業ナビ — 誘恵工業株式会社 メールフォーム * は必須入力の項目です。",
+    "url": "https://edogawanavi.jp/shop/600980/mail/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 誘恵工業株式会社 東京都 江戸川区",
+    "url": "https://ja.nc-net.or.jp/company/74603/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/74603/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/74603/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/74603/inquiry/input/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.u-k.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.u-k.co.jp/kaisya.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-k.co.jp/seihin.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-k.co.jp/kaisya.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-k.co.jp/seihin.htm",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2079172/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/74603/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edogawanavi.jp/shop/600980/mail/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankei-kogyo.jp/contents/mail/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "誘恵工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2079172/catalog/",
+    "http://www.u-k.co.jp/",
+    "https://www.u-k.co.jp/seihin.htm",
+    "https://morpha.co.jp/work/precision/",
+    "https://mono.ipros.com/company/detail/2079172/category/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.h-k-k.co.jp/small_lot/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誘恵工業 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "誘恵工業 お問い合わせ メール",
+   "results": [
+    "https://ja.nc-net.or.jp/company/74603/inquiry/",
+    "https://edogawanavi.jp/shop/600980/mail/",
+    "https://www.sankei-kogyo.jp/contents/mail/index.html",
+    "https://keikogyo.jp/inquiry/",
+    "https://megumi-group.co.jp/お問い合わせ/",
+    "http://www.u-k.co.jp/",
+    "https://megumik-izumo.jp/pages/3/?b_id=7&r_id=1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 誘恵工業",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/kuroe1160/n/n34153fd955ff",
+    "https://note.com/megu22",
+    "https://note.com/like_sedum7200/n/n1937291f8f54",
+    "https://note.com/monojirei/n/n2dc36c106b40",
+    "https://tales.note.com/",
+    "https://note.com/uq0820/n/n3347418b61db"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 誘恵工業",
+   "results": [
+    "https://x.com/suzunuikougyo/status/2071836129490276447",
+    "https://x.com/megumishinji801",
+    "https://x.com/suzunuikougyo",
+    "https://x.com/jomo_news/status/2085674710663340427",
+    "https://x.com/yukinekodao",
+    "https://x.com/TEKKOSHIMBUN/status/2115202882371043419",
+    "https://x.com/0818saru/status/2127580636924031063"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 誘恵工業",
+   "results": [
+    "https://jp.linkedin.com/in/恵-喜多-383904195",
+    "https://jp.linkedin.com/in/啓悟-伊藤-0a49a0175",
+    "https://tw.linkedin.com/in/鈺恵-陳-ab34b53aa",
+    "https://www.linkedin.com/login/",
+    "https://my.linkedin.com/in/恵-望月-493607357",
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/posts/japanci_join-our-cloud-hd-video-meeting-activity-7526917132429971456-EKH7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 誘恵工業",
+   "results": [
+    "https://www.facebook.com/megumikougyo/",
+    "https://www.facebook.com/megumi.kogyo.hyogo/",
+    "https://www.facebook.com/megumigroup88/",
+    "https://www.facebook.com/恵工業-580926651938033/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/megumi.kogyo.hyogo/photos/184991093857664/",
+    "https://www.facebook.com/megumi.kogyo.hyogo/posts/恵工業です️かご枠工事️施工の様子です最近は急な豪雨️がありますが施工いい感じです️️天気がころころ変わりますが頑張りましょう️恵工業株式会社megumi外構外/203740055316101/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誘恵工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.u-k.co.jp/kaisya.htm",
+    "https://compalyze.co.jp/company/9011701008099",
+    "https://www.atengineer.com/pr/u-k/company",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "http://www.u-k.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "誘恵工業 X 投稿",
+   "results": [
+    "https://www.u-k.co.jp/kaisya.htm",
+    "http://www.u-k.co.jp/",
+    "https://x.com/diver_kyo/status/2119372191624310949",
+    "https://x.com/NASYAKE_02/status/2117265749630968148",
+    "https://www.instagram.com/megumisan2026/",
+    "https://www.instagram.com/megumikougyou/",
+    "https://www.facebook.com/norinchu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

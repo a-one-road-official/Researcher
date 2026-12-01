@@ -1,0 +1,1270 @@
+{
+ "name": "Factry",
+ "aliases": [],
+ "context": "旧営業リスト｜製造データ基盤｜AI送信済み",
+ "researched_at": "2026-12-01T11:29:30.821629+00:00",
+ "official_url": "https://www.factry.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our platform helps manufacturers gain full control over their operations by collecting, analyzing, and visualizing production data. Factry makes it easy to optimize processes, reduce downtime, and ensure efficiency.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "It’s hard to monitor production performance and identify inefficiencies.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Reactive instead of proactive",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide complete visibility into your production, allowing you to quickly spot inefficiencies and improve processes.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With Factry, you make fast, data-backed decisions based on real-time data, allowing you to take proactive action.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Factry Historian captures and contextualizes your process data for real-time and historical analysis.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers, QA, Operators, and others can explore production data with a few clicks, gaining the insights and context they need to improve every shift and batch.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Data accessibility should be built in, not bolted on. Bring in data easily through our expanding library of collectors, or integrate programmatically via our industry-standard OpenAPI REST API. And when it's time to retrieve or share data? No black boxes, no vendor lock-in.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect & analyze production events automatically",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture key moments like batch completions, product changes, and unplanned downtime. Align events with time-series data. See how process variables impact quality, OEE, and energy efficiency.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Track & improve productivity",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Run production, end to end",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From order execution to material tracking and recipe management, FactryOS digitizes production workflows across teams and systems. Operators know exactly what to do, with the right parameters and inputs at the right time. Materials are fully traceable, and machines run on validated, up-to-date settings.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Many production environments struggle with disconnected systems, manual data exports, and a lack of visibility. We start with unifying all data sources into a single, real-time hub. Factry Historian makes this possible by seamlessly integrating everything from PLCs and SCADA systems to MES platforms and spreadsheets. The result: one reliable source of truth for all your production data.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralizing your data is only the beginning. Next, your data is contextualized by assigning it a place in the asset hierarchy, giving it production context, adding metadata, and transforming it into valuable information. This step transforms raw signals into structured, meaningful insights that are easy to interpret and ready to drive action across your entire team.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Move from reactive to proactive operations with FactryOS. You can detect and address issues as they happen by providing live dashboards, real-time alerts, and key performance indicators, rather than uncovering them days too late. With this immediate insight, you gain the foresight to intervene early, prevent disruptions, and keep your production running smoothly.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate guesswork across your entire operation. With Factry's self-service tools, no SQL or IT support is needed. Everyone from operators, engineers, quality leads, and managers works with the same accurate, real-time data. This shared source of truth empowers your team to find answers instantly and make confident, fact-based decisions.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Local wins grow into scalable improvements",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't settle for isolated improvements. Factry's open platform is built to grow with your ambitions, whether you're optimizing a single line or scaling across multiple plants. It enables you to standardize and share data-driven best practices across teams and locations, driving continuous improvement with every batch, every shift, and every new insight.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Download the white paper \"How to Get Started with Data Collection\" for free and get your IIoT project off on the right foot.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Through oversight, and improved response times to issues, we’ve noticed a significant reduction in changeover times, especially in how quickly we now swap rolls of packing foil on our packaging machines.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "When scaling to a new production site in Hungary, armed with insights from our initial rollout in Belgium, we were able to embed an effective data model and reporting system from the outset.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Faced with a 20% production increase, Factry tools have revealed the key often lies not in acquiring more equipment but in optimising our existing processes. This has led to considerable cost savings.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Having once been a consultant in IT and MES implementation projects with similar functionality, I think Factry’s solutions are hard to beat in terms of flexibility, speed and cost-effectiveness.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Process insights and analytics",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Production Execution and Optimization",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "FactryOS helps you run production more efficiently. It provides real-time insights for confident decision-making and ensures smooth operations on the shop floor.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From batch traceability to process optimization, Factry helps specialty chemical manufacturers gain full control over complex, high-variation operations.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From asset monitoring to operational efficiency, Factry helps energy and utility providers unlock insights from their data to reduce downtime, manage complexity, and drive smarter decisions.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling up new processes comes with uncertainty. Factry helps process engineers turn early-stage production data into clarity, control, and confident decision-making.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From modernising legacy systems to reducing scrap and energy use, Factry helps heavy industry manufacturers take control of their data and unlock measurable production gains.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "With Factry, you can improve product consistency, reduce resource consumption, gain deeper insight into production parameters, and simplify compliance management through a single, integrated platform.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Some batches are simply too expensive to fail. Some run on razor-thin margins. Others are notoriously hard to control (read Fermentation). Factry connects production and process data in real time, helping manufacturers detect deviations early and move closer to the golden batch. Compare every batch to your best-performing one in real-time. Reveal where variability starts and how to eliminate it.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Connect utilities such as electricity, gas, water, compressed air to production, quality and yield. Get insights into energy usage per batch, shift, or line. Factry is the industrial data foundation that enables energy managers and process engineers to connect, structure, and contextualize data from all sources to enable energy usage reduction for the process industry.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Belgian food producer Agristo uses Factry Historian to streamline its operations, leading to significant gains in efficiency, reduced downtime, and higher production output.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Read how we helped Group Vandamme gain more control over its processes and increase turnover.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Why thermal energy solutions provider EISA chose Factry Historian to monitor and analyse IIoT data from its biomass boilers.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Read articles on our products, insights or perspectives, and get a peek behind the scenes.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Read more about how our products work.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Optimise production processes through digitalisation",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Data-driven process optimization experts for industrial plants",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your Partner for digital Transformation in the Process Industry",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Stay updated on the latest Factry news and gain insights to improve the way your factory works.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "RPR Gent - BTW BE 0655.839.170",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Care to receive our newsletter? No spam, we promise!",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Factry ⎮ Increased efficiency and profit for EISA's biomass boilers with Factry Historian ⎮ EISA",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Increased efficiency and profit for EISA's biomass boilers with Factry Historian",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "EISA, experts in thermal energy solutions, required sharper insights into their biomass boilers. Their search for an IIoT solution led them to Factry Historian. Here’s how they optimised their processes and profitability.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "sought a flexible, user-friendly and maintainable solution to collect, store and visualise data from their biomass boilers. One that would deliver valuable data insights, and allow for a continuous optimisation of their processes and services. With",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Nestled amidst the breathtaking landscapes of Chile, Energías Industriales S.A. (EISA) specialises in the design, construction, and operation of biomass boilers. Since 2022, they have used Factry Historian to monitor their five biomass installations across the country, and provide their industrial clients with precise data insights to save on energy, and enhance operations.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "EISA needed better and faster process information to enable root cause analysis, more streamlined processes, and informed decision-making.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "With Factry Historian, we delivered an all-in-one solution for process data acquisition, data storage, and visual dashboarding.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Before, EISA was using a proprietary historian to monitor and analyse process data from their biomass boilers. However,",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": ". This time, they wanted a solution that was more flexible, looked better, and empowers people on the production floor and beyond with frictionless access to production data.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Gain deeper insights in processes",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "When burning biomass, several crucial variables, including combustion parameters and the type of biomass used, must be carefully considered to achieve the optimal production output. That’s why they needed a solution to",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "analyse these processes in detail, in an intuitive, accessible and visually attractive way",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": ". This would allow them to implement a continuous learning and improvement cycle.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": ", we provided EISA with a cutting-edge solution for data collection, storage, and dashboarding. A",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Factry ⎮ The digital backbone your factory needs to thrive",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The best way to optimize manufacturing",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform helps manufacturers gain full control over their operations by collecting, analyzing, and visualizing production data. Factry makes it easy to optimize processes, reduce downtime, and ensure efficiency.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Challenges factories face today",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers, QA, Operators, and others can explore production data with a few clicks, gaining the insights and context they need to improve every shift and batch.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Hands-on control for operators",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators don’t just see what’s happening, they take action. With FactryOS, they are guided through their work on the factory floor.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Create a structured, digital foundation for your operations. With FactryOS, your factory is modeled according to the ISA-95 standard. Mapping every piece of equipment, material, and order into a standardized data model and terminology.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From order execution to material tracking and recipe management, FactryOS digitizes production workflows across teams and systems. Operators know exactly what to do, with the right parameters and inputs at the right time. Materials are fully traceable, and machines run on validated, up-to-date settings.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate guesswork across your entire operation. With Factry's self-service tools, no SQL or IT support is needed. Everyone from operators, engineers, quality leads, and managers works with the same accurate, real-time data. This shared source of truth empowers your team to find answers instantly and make confident, fact-based decisions.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't settle for isolated improvements. Factry's open platform is built to grow with your ambitions, whether you're optimizing a single line or scaling across multiple plants. It enables you to standardize and share data-driven best practices across teams and locations, driving continuous improvement with every batch, every shift, and every new insight.",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Get Started with Industrial Data Collection",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Business Analyst Manufacturing, Roger & Roger",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Put your industrial data to work",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "FactryOS helps you run production more efficiently. It provides real-time insights for confident decision-making and ensures smooth operations on the shop floor.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From batch traceability to process optimization, Factry helps specialty chemical manufacturers gain full control over complex, high-variation operations.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From modernising legacy systems to reducing scrap and energy use, Factry helps heavy industry manufacturers take control of their data and unlock measurable production gains.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From the shop floor to the top floor, with Factry, everyone’s up to date about line status, the context, and history. No more asking around. No more finding out too late.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Some batches are simply too expensive to fail. Some run on razor-thin margins. Others are notoriously hard to control (read Fermentation). Factry connects production and process data in real time, helping manufacturers detect deviations early and move closer to the golden batch. Compare every batch to your best-performing one in real-time. Reveal where variability starts and how to eliminate it.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Connect utilities such as electricity, gas, water, compressed air to production, quality and yield. Get insights into energy usage per batch, shift, or line. Factry is the industrial data foundation that enables energy managers and process engineers to connect, structure, and contextualize data from all sources to enable energy usage reduction for the process industry.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming pilot-plant operations with digital workflows",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "It's agile and it's hugely effective. But what does a smart factory actually look like? Meet Helioscreen, users of FactryOS.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-plant digital revolution, without breaking the bank - Why AGC Glass Europe chose Factry Historian as its new standard platform for data collection and dashboarding across multiple sites.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Factry Historian v8.3 is live! Plants can change shared reference values once instead of in every calculation, catch stalled data feeds sooner, and run heavy calculations with less memory.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We collaborate with partners worldwide to help factories implement our solutions.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Insight Inc.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Data-driven process optimization experts for industrial plants",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial energy monitoring",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Data-driven solutions for industrial excellence.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Let’s grow together. Join our vibrant community of partners and help factories worldwide unlock their full potential.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Put your industrial data to work",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Stay updated on the latest Factry news and gain insights to improve the way your factory works.",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Specialised in thermal energy solutions for industrial companies,",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Nestled amidst the breathtaking landscapes of Chile, Energías Industriales S.A. (EISA) specialises in the design, construction, and operation of biomass boilers. Since 2022, they have used Factry Historian to monitor their five biomass installations across the country, and provide their industrial clients with precise data insights to save on energy, and enhance operations.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "the solution lacked usability and was therefore underused by machine operators",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Standing out as a robust and reliable choice for industrial environments,",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Boiler operators now have focused, real-time data available",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": ", even on their mobile phones, allowing them to monitor the boiler’s status at any given moment, pinpoint issues, and address them promptly. During shift changes, operators can easily explain incidents by referencing the graphs, offering a clear visual representation of past occurrences, and improving collaboration.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "The software looks great, and you’d be surprised to see how important it is for graphs to look good in order to be used. Previously, machine operators had graphs available, but no one ever used them. Only since we decided to replicate the dashboards in Grafana, they started using them on a daily basis. - Javier Calvo",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "The historian also brings value to their client’s Engineering department, as clients can now better understand how their plant is running, and measure their optimisation efforts. This has enabled them to",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "What we needed was better information to make better decisions. Faster, more clear, and easier for people to understand. Pulling data from local sites and bringing it to the cloud has brought a clear overview of our installations, and has been very useful in understanding how our plants are running.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Put your industrial data to work",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Discover success stories from factories like yours.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming pilot-plant operations with digital workflows",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "It's agile and it's hugely effective. But what does a smart factory actually look like? Meet Helioscreen, users of FactryOS.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Stay updated on the latest Factry news and gain insights to improve the way your factory works.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "FactryOS helps you run production more efficiently. It provides real-time insights for confident decision-making and ensures smooth operations on the shop floor.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "From batch traceability to process optimization, Factry helps specialty chemical manufacturers gain full control over complex, high-variation operations.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "From modernising legacy systems to reducing scrap and energy use, Factry helps heavy industry manufacturers take control of their data and unlock measurable production gains.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "From the shop floor to the top floor, with Factry, everyone’s up to date about line status, the context, and history. No more asking around. No more finding out too late.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Some batches are simply too expensive to fail. Some run on razor-thin margins. Others are notoriously hard to control (read Fermentation). Factry connects production and process data in real time, helping manufacturers detect deviations early and move closer to the golden batch. Compare every batch to your best-performing one in real-time. Reveal where variability starts and how to eliminate it.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Connect utilities such as electricity, gas, water, compressed air to production, quality and yield. Get insights into energy usage per batch, shift, or line. Factry is the industrial data foundation that enables energy managers and process engineers to connect, structure, and contextualize data from all sources to enable energy usage reduction for the process industry.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming pilot-plant operations with digital workflows",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "It's agile and it's hugely effective. But what does a smart factory actually look like? Meet Helioscreen, users of FactryOS.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-plant digital revolution, without breaking the bank - Why AGC Glass Europe chose Factry Historian as its new standard platform for data collection and dashboarding across multiple sites.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Factry Historian v8.3 is live! Plants can change shared reference values once instead of in every calculation, catch stalled data feeds sooner, and run heavy calculations with less memory.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "We help process manufacturers stay competitive in a rapidly evolving industry. By turning raw production data into actionable insights, our software empowers teams to make smarter, faster decisions. Our clients boost efficiency, reduce waste, and drive continuous improvement on the factory floor.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Good decisions start with good data. We help factories unlock insights so they can continuously improve, stay agile, and remain competitive. But we never forget that it’s people - not machines - who make change happen.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Put your industrial data to work",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Stay updated on the latest Factry news and gain insights to improve the way your factory works.",
+    "url": "https://www.factry.io/company/about",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "FactryOS makes operational intelligence part of the daily flow. It captures data from machines and people, detects downtime and waste, and feeds it into actionable dashboards and reports. Whether it’s OEE, waste, defects, or performance loss, you’ll understand the “why” behind the numbers",
+    "url": "https://www.factry.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With Factry Historian, we delivered an all-in-one solution for process data acquisition, data storage, and visual dashboarding.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Factry Historian data is also utilised to create an additional revenue stream, offering clients customised energy optimisation services.",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "✔ Enabled a new revenue stream",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   },
+   {
+    "quote": "How we delivered Ekopak a scalable software platform for process data acquisition, machine monitoring and dashboarding.",
+    "url": "https://www.factry.io/industries/energy",
+    "pass": 1
+   },
+   {
+    "quote": ". Moreover, they aim to increase automation on the Nazareth site, and take on a more proactive approach to process analysis. We're proud to be part of their ongoing journey.",
+    "url": "https://www.factry.io/customer-stories/agristo-production-analysis",
+    "pass": 1
+   },
+   {
+    "quote": "Lesaffre is a family group operating since 1853, with a turnover of €3.2 billion, around 11,700 employees, and people in 100 countries. Its pilot plant in Lille is where new strains and processes are proven before they reach industrial plants around the world.",
+    "url": "https://www.factry.io/customer-stories/lesaffre",
+    "pass": 1
+   },
+   {
+    "quote": "First came the paperless shift. Operators no longer walk between benches with clipboards. Measurements are recorded directly into tablets, and data arrives in Historian as it happens, which removes a manual re-entry step.",
+    "url": "https://www.factry.io/customer-stories/lesaffre",
+    "pass": 1
+   },
+   {
+    "quote": ", part of Dutch multinational Hunter Douglas, has built a global reputation as a",
+    "url": "https://www.factry.io/customer-stories/helioscreen-smart-factory-mes",
+    "pass": 1
+   },
+   {
+    "quote": "to an unlimited number of employees. Planning department employees can work from home, using the same screens, displaying real time information on planning, orders and efficiency.",
+    "url": "https://www.factry.io/customer-stories/helioscreen-smart-factory-mes",
+    "pass": 1
+   },
+   {
+    "quote": "AGC Glass Europe is a leading manufacturer of flat glass, laminated glass, and other high-performance materials. With over a century of knowhow, it offers a wide range of glass products for various industries, going from Building glass to Automotive glass. It is part of the global enterprise AGC Glass, headquartered in Tokyo, Japan, with operations in over 30 regions and countries worldwide.",
+    "url": "https://www.factry.io/customer-stories/agc-glass-europe-multi-site-digitisation",
+    "pass": 1
+   },
+   {
+    "quote": ", and get employees on board fast with a user-friendly system that would enable them to work, troubleshoot, and exchange insights fluently.",
+    "url": "https://www.factry.io/customer-stories/agc-glass-europe-multi-site-digitisation",
+    "pass": 1
+   },
+   {
+    "quote": "By leveraging open technologies, instead of relying on the knowledge of one or two employees,",
+    "url": "https://www.factry.io/customer-stories/agc-glass-europe-multi-site-digitisation",
+    "pass": 1
+   },
+   {
+    "quote": "Due to its rapid international expansion and numerous acquisitions, Puratos is spread out over many production sites, both small and large. Therefore,",
+    "url": "https://www.factry.io/customer-stories/puratos-the-factry-historian-bake-off",
+    "pass": 1
+   },
+   {
+    "quote": "Before Factry arrived at Puratos, process data were only available for a restricted period of time, for a limited number of users, and solely on-site. We set out to better collect, store and visualise the company’s manufacturing process data, making the data more accessible to those who need them.",
+    "url": "https://www.factry.io/customer-stories/puratos-the-factry-historian-bake-off",
+    "pass": 1
+   },
+   {
+    "quote": "We replaced cumbersome spreadsheets and reporting with automated data acquisition and dashboarding through",
+    "url": "https://www.factry.io/customer-stories/group-vandamme-industrial-data-collection",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Want to become a partner?",
+    "url": "https://www.factry.io/platform/partners",
+    "pass": 1
+   },
+   {
+    "quote": "connection had to be established between EISA’s biomass installations, and certain government agencies",
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AGC Glass Europe is a leading manufacturer of flat glass, laminated glass, and other high-performance materials. With over a century of knowhow, it offers a wide range of glass products for various industries, going from Building glass to Automotive glass. It is part of the global enterprise AGC Glass, headquartered in Tokyo, Japan, with operations in over 30 regions and countries worldwide.",
+    "url": "https://www.factry.io/customer-stories/agc-glass-europe-multi-site-digitisation",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "In case of potential issues, especially temperature anomalies, management, production managers or operators are instantly notified through email alerts and alarms. This enables them to intervene when e.g. a silo of raw materials or natural oil reaches a too high temperature due to biological processes.",
+    "url": "https://www.factry.io/customer-stories/group-vandamme-industrial-data-collection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Factry – Revenue, Valuation & Top Competitors – 2026 – Ghent — Discover Factry's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/factry",
+    "pass": 3
+   },
+   {
+    "quote": "Factry – Valuation, Revenue & Market Scope – 2026 – Montreal — Discover Factry's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/factryca",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Factry (@factry) / X Hey XLR8 - Shop prices on many offers have changed in conjunction with multi-core functionality being added to customization content. With Season 4, we saw new shop offers reflect a new pricing model to account for new coatings being multi-core enabled. With Season 5, many Show more 1 32 Factry @factry Sep 6, 2023 Trop cool ^^",
+    "url": "https://x.com/Factry",
+    "pass": 3
+   },
+   {
+    "quote": "Factry (@factrymtl) / X La Factry s'associe avec Daniel Lamarre, l’homme d’affaires derrière le Cirque du Soleil. Découvrez les détails dans notre article de blogue et profitez-en pour vous inscrire, car les places sont limitées factry.ca/blogue/entrevu…",
+    "url": "https://x.com/factrymtl",
+    "pass": 3
+   },
+   {
+    "quote": "factry nora (@FactryN) / X 0 followers · 0 following. Joined Aug 2022. See the latest conversations with @FactryN",
+    "url": "https://x.com/FactRyn",
+    "pass": 3
+   },
+   {
+    "quote": "️竹65 (´ (ｪ)`） (@FactryF) / X テレマークスキーやってます。 有言実行だから無口 カップ麺探検家、打率6割、焼きそば好き この物語りは、すべファンタジーです。 夏はドンパチってよく言います。",
+    "url": "https://x.com/FactryF",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Factry - LinkedIn Factry | 3,604 followers on LinkedIn. The digital backbone your factory needs to thrive. Factry unlocks insights and plant-wide performance for everyone. | The best way to optimize...",
+    "url": "https://www.linkedin.com/company/factry.io",
+    "pass": 3
+   },
+   {
+    "quote": "Factry - LinkedIn Factry | The open IIoT platform for Industry 4.0 Factry Historian is a powerful and easy-to-use IIoT data management platform for collecting, storing and visualising industrial process data.",
+    "url": "https://www.linkedin.com/products/factry.io-factry/",
+    "pass": 3
+   },
+   {
+    "quote": "Jeroen Coussement - Factry | LinkedInFactry Historian | LinkedInFactry Employees, Location, Alumni | LinkedInFactryOS - LinkedInFactory - LinkedIn Experience: Factry · Education: Universiteit Gent · Location: Ghent · 500+ connections on LinkedIn. View Jeroen Coussement’s profile on LinkedIn, a professional community of 1 billion members. Factry Historian | The open IIoT platform for Industry 4.0 F",
+    "url": "https://be.linkedin.com/in/coussej",
+    "pass": 3
+   },
+   {
+    "quote": "Factry Historian | LinkedIn Factry Historian | The open IIoT platform for Industry 4.0 Factry Historian is a powerful and easy-to-use IIoT data management platform for collecting, storing and visualising industrial...",
+    "url": "https://de.linkedin.com/products/factry.io-factry-historian/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Factry | Montreal QC - FacebookFactry | Ghent - FacebookFacebook - log in or sign upFactry - Facebook| Sapphire Rogers - FacebookFactry-F - Facebook#factry #human #wholesale | Liqng Junjiqo - Facebook Nov 4, 2024 · Une très très bonne nouvelle est arrivée à la @Factry. Et nous pouvons enfin vous en faire part 👀 👉 À la Factry, nous croyons fort que la relève va faire partie de la solution. Mar 21, ",
+    "url": "https://www.facebook.com/lafactry/",
+    "pass": 3
+   },
+   {
+    "quote": "Factry | Ghent - FacebookFacebook - log in or sign upFactry - Facebook| Sapphire Rogers - FacebookFactry-F - Facebook#factry #human #wholesale | Liqng Junjiqo - Facebook Mar 21, 2023 · Straight from graduation to the Factry floor, meet our programming physicist turned Customer Data Engineer Sibe Bleuzé! Find out why he joined us in our latest blog: Connect with friends and the world around you on ",
+    "url": "https://www.facebook.com/factrybe/",
+    "pass": 3
+   },
+   {
+    "quote": "Factry - Facebook Sep 16, 2023 · Details Page · Gaming video creator Not yet rated (0 Reviews) Factry Sep 16, 2023 ·",
+    "url": "https://www.facebook.com/p/Factry-61551703372641/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.factry.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/platform/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/eisa-iiot-data-collection-dashboarding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/company/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/industries/food",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/industries/specialty-chemicals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/industries/energy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/industries/new-emerging-technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/industries/heavy-industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/industries/textiles",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/agristo-production-analysis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/lesaffre",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/helioscreen-smart-factory-mes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/agc-glass-europe-multi-site-digitisation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/roger-and-roger-operational-excellence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/puratos-the-factry-historian-bake-off",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factry.io/customer-stories/group-vandamme-industrial-data-collection",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kyodonewsprwire.jp/release/202612011342",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.infoseek.co.jp/article/kyodopr202612011342/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://factory.com/news/factory-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://home.kingsoft.jp/news/pr/businesswire/20261130973377.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.faradaygroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://factory.com/news/factory-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thejapanesefactory.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.japanwondertravel.com/best-factory-tours-in-japan-52121",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/factry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/exapedia/factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/factory.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/factryca",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Factry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/factrymtl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FactRyn",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FactryF",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/factry.io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/factry.io-factry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/coussej",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/products/factry.io-factry-historian/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lafactry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/factrybe/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Factry-61551703372641/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Factry 日本 導入",
+   "results": [
+    "https://kyodonewsprwire.jp/release/202612011342",
+    "https://news.infoseek.co.jp/article/kyodopr202612011342/",
+    "https://factory.com/news/factory-japan",
+    "https://home.kingsoft.jp/news/pr/businesswire/20261130973377.html",
+    "https://news.toremaga.com/computer/ai/4382684.html",
+    "https://ifactory.tokyo/",
+    "https://sol.kepco.jp/useful/taiyoko/w/smart-factory/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factry 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendo02.html",
+    "https://factstory.jp/",
+    "https://factelier.base.shop/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factry Japan",
+   "results": [
+    "https://www.faradaygroup.com/",
+    "https://factory.com/news/factory-japan",
+    "https://thejapanesefactory.com/",
+    "https://blog.japanwondertravel.com/best-factory-tours-in-japan-52121",
+    "https://www.tf-jpn.com/",
+    "http://factoryjapan.jp/",
+    "https://factstory.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factry manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "https://www.rockwellautomation.com/en-us/company/news/case-studies.html",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factry white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factry founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/factry",
+    "https://exa.ai/exapedia/factory",
+    "https://getlatka.com/companies/factory.ai",
+    "https://compworth.com/company/factryca",
+    "https://pitchbook.com/profiles/company/531310-96",
+    "https://growjo.com/company/Factry",
+    "https://exa.ai/exapedia/factory-funding"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Factry",
+   "results": [
+    "https://note.com/himukai_an/n/n6a23e6a24a6a",
+    "https://note.com/ysfactory",
+    "https://note.com/factory900_tb",
+    "https://note.com/kait_39/n/n546df9efd1b1",
+    "https://tales.note.com/",
+    "https://note.com/quick_stoat2378/n/n54b265fe2b07",
+    "https://note.com/curiosityfactory/n/n5c843d049fa1?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Factry",
+   "results": [
+    "https://x.com/Factry",
+    "https://x.com/factrymtl",
+    "https://x.com/FactRyn",
+    "https://x.com/FactryF",
+    "https://x.com/factory",
+    "https://x.com/factoryai",
+    "https://x.com/facrty"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Factry",
+   "results": [
+    "https://www.linkedin.com/company/factry.io",
+    "https://www.linkedin.com/products/factry.io-factry/",
+    "https://be.linkedin.com/in/coussej",
+    "https://de.linkedin.com/products/factry.io-factry-historian/",
+    "https://www.linkedin.com/school/factry/",
+    "https://www.linkedin.com/products/factry.io-factryos/",
+    "https://www.linkedin.com/company/factory-hq"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Factry",
+   "results": [
+    "https://www.facebook.com/lafactry/",
+    "https://www.facebook.com/factrybe/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/Factry-61551703372641/",
+    "https://www.facebook.com/choclte.factry/videos/64fec43d/1029214176175247/",
+    "https://www.facebook.com/factryf/",
+    "https://www.facebook.com/61591640586776/videos/2098341591072581/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factry note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://factornotes.com/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factry X 投稿",
+   "results": [
+    "https://www.factory-x.com/",
+    "https://x.com/factoryu08/status/2125930904447234070",
+    "https://factory-x.jp/",
+    "https://factory-x.org/",
+    "https://x.com/pixivFACTORY",
+    "https://factory-x.jp/login",
+    "https://nagoyastartupnews.jp/factory-x/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

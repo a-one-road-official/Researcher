@@ -1,0 +1,820 @@
+{
+ "name": "株式会社アイエムジェイ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T11:19:59.537733+00:00",
+ "official_url": "https://imj-enpla.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様にご満足いただける製品を提供しています",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS、AL加工製品の取り扱い",
+    "url": "https://imj-enpla.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの工場で作成されたプラスチック（樹脂）部品は、半導体製造装置、液晶パネル製造装置部品、飲料容器製造装置部品、電子機器、医療機器など様々な製品に組込まれます",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "当社が製作するプラスチック製品は、お客様各々のニーズに合わせたカスタマイズ部品となります",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工とは、材料から不要な部分を削り落として、製品を作る加工です",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "（工場で加工された製品を）専用の器具を使用し、検査します",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "確かな製品をお届けするために、三次元測定機をはじめ",
+    "url": "https://imj-enpla.com/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "アイエムジェイの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(36)",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "未充填の当製品は、未充填の「SP-1」よりも耐プラズマ性、寸法安定性、",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当製品の特殊な炭素繊維フィラー系は、機械強度向上と102～104Ω/spの",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■狭ピッチの製品(薄肉部品)でも、安定した帯電防止効果を実現",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "トップページ | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NASAやAFMLと協力して開発された超高性能樹脂です",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "全芳香族ポリイミド樹脂の粉末を高度な技術を用いて成形した樹脂です",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ビフェニルテトラカルボン酸二無水（BPDA）とジアミンとの縮重合による，全芳香族系ポリイミド樹脂です",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂の中でも最高レベルの強度と耐薬品性、260℃を超える耐熱性をもつ高機能なプラスチックです",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "圧縮成形では他の成形法に比べて、成形中の樹脂の流動が小さいため、成形された素材中の残留応力および異方性が小さいという特徴があります",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "結晶性樹脂で耐熱性（連続使用温度220°C程度）機械的強度、剛性、難燃性、耐薬品性、電気特性および寸法安定性に優れている",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ふっ素樹脂の持つ優れた化学安定性、電気的特性、低摩擦係数などの特性を利用して、コネクター、ターミナル、その他の電気部品",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "非結晶性樹脂で、優れた耐熱性と機械的強度を持つイミド結合と良好な加工性、耐熱性（連続使用温度250°C）",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "エンプラ、スーパーエンプラ等の高機能樹脂などの加工でお困りのことはありませんか？",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンジニアリングプラスチック（スーパーエンプラ）は、以下のような特性を持つ素材です",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「樹脂射出成形・金属加工等の取扱い」にもお答えできます",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内 | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/business",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンジニアリングプラスチック（スーパーエンプラ）に",
+    "url": "https://imj-enpla.com/business",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの工場で作成されたプラスチック（樹脂）部品は、半導体製造装置、液晶パネル製造装置部品、飲料容器製造装置部品、電子機器、医療機器など様々な製品に組込まれます",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "その場合、スーパーエンプラのプロとして、材料の選定から、CADを使用した図面の作成までご提案として、お客様とともに行います",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/access",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラ加工(PBI･セラゾール･ポリイミド･ベスペル･PI.･PEEK)",
+    "url": "https://imj-enpla.com/access",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工のこと、小ロット製造のことなど、",
+    "url": "https://imj-enpla.com/access",
+    "pass": 1
+   },
+   {
+    "quote": "PAI樹脂 | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/material/pai",
+    "pass": 1
+   },
+   {
+    "quote": "非結晶性樹脂であり、優れた耐熱性と機械的強度を持つイミド結合と良好な加工性、強靱性を示すアミド結合が組合わされたものです",
+    "url": "https://imj-enpla.com/material/pai",
+    "pass": 1
+   },
+   {
+    "quote": "IMJの強み | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "各種樹脂の特性に合わせた高度な加工技術によりよって、",
+    "url": "https://imj-enpla.com/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "「樹脂射出成形・金属加工・セラミックス等の取扱い」にも",
+    "url": "https://imj-enpla.com/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "設備案内の情報を更新しました | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/archives/712",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラ加工(PBI･セラゾール･ポリイミド･ベスペル･PI.･PEEK)",
+    "url": "https://imj-enpla.com/archives/712",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工のこと、小ロット製造のことなど、",
+    "url": "https://imj-enpla.com/archives/712",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工素材 | 精密樹脂加工の株式会社アイエムジェイ(IMJ)",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "NASAやAFMLと協力して開発された超高性能樹脂です",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "全芳香族ポリイミド樹脂の粉末を高度な技術を用いて成形した樹脂です",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "ビフェニルテトラカルボン酸二無水（BPDA）とジアミンとの縮重合による，全芳香族系ポリイミド樹脂です",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂の中でも最高レベルの強度と耐薬品性、260℃を超える耐熱性をもつ高機能なプラスチックです",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "圧縮成形では他の成形法に比べて、成形中の樹脂の流動が小さいため、成形された素材中の残留応力および異方性が小さいという特徴があります",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "結晶性樹脂で耐熱性（連続使用温度220°C程度）機械的強度、剛性、難燃性、耐薬品性、電気特性および寸法安定性に優れている",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "ふっ素樹脂の持つ優れた化学安定性、電気的特性、低摩擦係数などの特性を利用して、コネクター、ターミナル、その他の電気部品",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "非結晶性樹脂で、優れた耐熱性と機械的強度を持つイミド結合と良好な加工性、耐熱性（連続使用温度250°C）",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "ポリイミド樹脂(PI樹脂)の精密切削加工【セプラSA201】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PI樹脂の特性に合わせた高度な加工技術で、お客様のニーズにお応えします",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ポリイミド樹脂(PI樹脂)の精密切削加工【セプラSA101】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ポリイミド樹脂(PI樹脂)の精密切削加工【SCM8000】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PBI樹脂の特性に合わせた高度な加工技術で、お客様のニーズにお応えします",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ポリイミド樹脂(PI樹脂)の精密切削加工【SCP-5000】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "最高レベルであることが特長のポリイミド樹脂です",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ポリイミド樹脂の特性に合わせた高度な加工技術によって、",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PEEK樹脂加工 TECAPEEK ELS CF30 black",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "Ensinger社のPEEK樹脂 TECAPEEK ELS CF30 blackの切削加工を承ります",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "導電性30％炭素繊維添加PEEK素材です",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当製品の特殊な炭素繊維フィラー系は、機械強度向上と102～104Ω/spの",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、炭素繊維変性素材は、ガラス繊維変性素材よりも摩耗がより",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PEEK樹脂の精密切削加工【TECAPEEK ST black】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "Ensinger社のPEEK樹脂 TECAPEEK ST blackの精密切削加工を承ります",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『TECAPEEK ST black』は、PEEKを越える耐熱性樹脂で、ポリアリール",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PEEK樹脂加工 TECAPEEK ELS nano black",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "Ensinger社のPEEK樹脂 TECAPEEK ELS nano blackの切削加工を承ります",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PEEK樹脂の切削加工【TECAPEEK PVX black】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "Ensinger社のPEEK樹脂 TECAPEEK PVX blackの精密切削加工を承ります",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PTFE、グラファイト、炭素繊維をそれぞれ10％添加",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "PEEK樹脂加工【TECAPEEK CF30 natural】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "難切削材の小ロット、",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高機能材を切削加工にて仕上げ、低コストで小ロット製造にも対応しています",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工のこと、小ロット製造のことなど、",
+    "url": "https://imj-enpla.com/access",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工のこと、小ロット製造のことなど、",
+    "url": "https://imj-enpla.com/archives/712",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット1個から量産まで！",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1個～量産まで",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1個から量産まで",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット1個から",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "熟練技術と高性能設備を駆使し、試作から量産まで安定した品質で提供",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、厳格な品質管理体制のもと、試作から量産まで柔軟に対応した",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■小ロット・試作品・コスト等を含めトータルで提案",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "全芳香族ポリイミド樹脂の粉末を高度な技術を用いて成形した樹脂です",
+    "url": "https://imj-enpla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "昼休みは、12:00-13:00で、 AM/PMに休憩が各10分あります",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "ブラスト機 AM-8",
+    "url": "https://imj-enpla.com/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "全芳香族ポリイミド樹脂の粉末を高度な技術を用いて成形した樹脂です",
+    "url": "https://imj-enpla.com/material",
+    "pass": 1
+   },
+   {
+    "quote": "abet ー | tian | (Senn | cossnm | Gemw) | ogeww) | (75mm) Sam | YOM | VO時| (osnm) | \"9当| 0当| ー | nmm| xm) | sm | ~",
+    "url": "https://imj-enpla.com/wp-content/uploads/pai.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・PTFE単体またはPTFEに各種無機質充填材を配合した粉末原料を加え圧縮成形",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "私たちの工場で作成されたプラスチック（樹脂）部品は、半導体製造装置、液晶パネル製造装置部品、飲料容器製造装置部品、電子機器、医療機器など様々な製品に組込まれます",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "液晶・半導体製造装置などへの使用で効果を発揮",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体素子を静電気放電による損傷から保護しつつ、且つ高い",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "寸法安定性と清浄度を必要とする半導体および電子機器製造装置の",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "並外れた特性により、自動車、海運、原子力、ダウンホール油井、",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エレクトロニクス、航空宇宙分野のほか、一般産業の重要な分野で",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "SCM7000HP 半導体製造工程用PBIナチュラルグレード樹脂の精密切削加工を承ります",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【SCM7000HP 半導体製造工程用PBIナチュラルグレードの特長】",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体や液晶、航空・宇宙、自動車部品、燃料・水素電池など",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※エントリーは、直接お電話いただくか、お問い合わせからお願いいたします",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "※エントリーは、お電話いただくか、お問い合わせからお願いいたします",
+    "url": "https://imj-enpla.com/recruit",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アイエムジェイの製品・サービス一覧｜イプロスものづくり — Oct 8, 2024 · 小ロット1個から量産まで！ 『TECAPEEK ST black』は、PEEKを越える耐熱性樹脂で、ポリアリール エーテルケトン (PAEK)の一つです。 高いガラス転移点、強度、硬度により、部品が高温に晒されても優れた 機械特性を発揮。",
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "pass": 3
+   },
+   {
+    "quote": "事業案内 | 精密樹脂加工の株式会社アイエムジェイ(IMJ) — お問い合わせ 樹脂加工のこと、小ロット製造のことなど、 ご不明な点はお気軽にご相談ください 0466-86-9038 平日 9:00～17:30 mail お問い合わせ",
+    "url": "https://imj-enpla.com/business",
+    "pass": 3
+   },
+   {
+    "quote": "ポリイミド樹脂（PI樹脂）の精密切削加工 アイエムジェイ | イプロス... — Dec 12, 2024 · 短納期・小ロット・試作品・コスト等を含め、トータル面でご提案 させていただきますので、ご要望の際はお気軽にお問い合わせください。 製品・サービス一覧 (36) ポリイミド樹脂（PI樹脂）の精密切削加工【デュポン SP-1】 素材・材料",
+    "url": "https://mono.ipros.com/product/detail/2001483905/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 精密樹脂加工の株式会社アイエムジェイ(IMJ) — 男性：18名 女性：13名 所在地 〒252-0816 神奈川県藤沢市遠藤2020-25 ⇒アクセス TEL：0466-86-9038 FAX：0466-86-9048 事業内容 プラスチック製品の切削加工 SUS、AL加工製品の取り扱い 取引銀行 きらぼし銀行 海老名支店 横浜銀行 藤沢中央支店",
+    "url": "https://imj-enpla.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "トップ | 株式会社アイエムジェイ — メールでのお問合せ [関連書籍のご案内] ご購入、詳細はこちら お問合せはこちらへ 株式会社アイエムジェイ アイエムジェイ労務経営管理事務所 新宿オフィス 〒169－0072 東京都新宿区大久保2－4－15 6階 TEL:03－6228－0025 メールでのお問合せ",
+    "url": "https://www.imj-tokyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 株式会社アイエムジェイ — 住所2 電話番号 - - FAX番号 - - お問合せ内容 * 控えメールの送信 送信する 送信しない こんな時はご相談ください 「人が定着しない」 「評価の仕組みがない」 「人が育たない」 「労務トラブルが発生した」 「自社で使えそうな助成金は？ 」 ⇒「人に関する ...",
+    "url": "https://www.imj-tokyo.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密樹脂加工の株式会社アイエムジェイ(IMJ) — お問い合わせ 樹脂加工のこと、小ロット製造のことなど、 ご不明な点はお気軽にご相談ください 0466-86-9038 平日 9:00～17:30 mail お問い合わせ",
+    "url": "https://imj-enpla.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "精密樹脂加工のアイエムジェイ (@IMJ_info) / X 精密樹脂加工の株式会社アイエムジェイのインフォメーション用アカウントです。 スーパーエンプラ等の高機能樹脂などの加工のことならお任せください。 imj-net.com Joined January 2011 0 Following 20 Followers Mention Follow Reposts 精密樹脂加工のアイエムジェイ @IMJ_info",
+    "url": "https://x.com/imj_info",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://imj-enpla.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/material/pai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/strengths",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/archives/712",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/material",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imj-enpla.com/strengths",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://imj-enpla.com/wp-content/uploads/pai.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2112695/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%BB%E3%82%A8%E3%83%A0%E3%83%BB%E3%82%B8%E3%82%A7%E3%82%A4",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imj-tokyo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imj-tokyo.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imco.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/imj_info",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイエムジェイ 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2112695/category/",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "https://imj-enpla.com/business",
+    "https://www.imt-inc.co.jp/",
+    "https://mono.ipros.com/product/detail/2001483905/",
+    "https://imj-enpla.com/",
+    "http://ibtj.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエムジェイ 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイ・エム・ジェイ",
+    "https://imj-enpla.com/company",
+    "https://www.imj-tokyo.com/",
+    "https://www.imco.co.jp/company/",
+    "https://www.imco.co.jp/",
+    "https://k-mij.com/",
+    "https://japan.zdnet.com/company/20012005/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエムジェイ お問い合わせ メール",
+   "results": [
+    "https://www.imj-tokyo.com/contact.html",
+    "https://imj-enpla.com/contact",
+    "https://www.imco.co.jp/contact/",
+    "https://k-mij.com/contact/",
+    "https://mjeinc.co.jp/contact/",
+    "https://www.jp-emi.com/contact.htm",
+    "https://www.jim.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイエムジェイ",
+   "results": [
+    "https://note.com/iajcoltd/all",
+    "https://note.com/mjnet",
+    "https://note.com/",
+    "https://note.com/login",
+    "https://note.com/clever_roses2041/n/n306944a4b26a",
+    "https://note.com/iajcoltd/n/n52f43da5052b",
+    "https://note.com/iajcoltd/n/n11eb1fdb272e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイエムジェイ",
+   "results": [
+    "https://x.com/imj_info",
+    "https://jf.x.com/images/media-preview/2126602297509920994",
+    "https://jf.x.com/images/media-preview/2119761902398210121",
+    "https://x.com/imj_official",
+    "https://x.com/iajcoltd",
+    "https://x.com/MayJamileh",
+    "https://x.com/MJ_TokyoJapan/status/2121559752241188883"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイエムジェイ",
+   "results": [
+    "https://jp.linkedin.com/in/泰博-内田-78070b16b",
+    "https://jp.linkedin.com/in/弘樹-森清-64b93741",
+    "https://in.linkedin.com/company/ijbridge-inc",
+    "https://www.linkedin.com/pub/dir/真大/阿部",
+    "https://api.linkedin.com/login/",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/company/ijbridge-inc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイエムジェイ",
+   "results": [
+    "https://www.facebook.com/iajcoltd/",
+    "https://www.facebook.com/pages/株式会社アイ・エム・ジェイ/119670958071202/",
+    "https://www.facebook.com/ihj.jp/",
+    "https://www.facebook.com/株式会社アイエムジェイ-633259780029682/",
+    "https://www.facebook.com/Aiemu.Japan/",
+    "https://www.facebook.com/aji.towada/",
+    "https://www.facebook.com/mj.illumination/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエムジェイ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイ・エム・ジェイ",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://imj-enpla.com/company",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/capnovel/m/mb108054c1041"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエムジェイ X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイ・エム・ジェイ",
+    "https://x.com/imj_official",
+    "https://x.com/XMfqiejm/status/2127374107490795618",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures",
+    "https://note.com/aoashi_xlab/n/n4eba2bcad559"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）"
+ }
+}

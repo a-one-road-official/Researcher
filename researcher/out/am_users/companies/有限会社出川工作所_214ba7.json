@@ -1,0 +1,762 @@
+{
+ "name": "有限会社出川工作所",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T11:18:17.626307+00:00",
+ "official_url": "http://www.degawa.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "神奈川県藤沢市辻堂新町3丁目5番24号",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒251-0052 神奈川県藤沢市藤沢5-3-7",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒964-0811 福島県二本松市宮戸82-8",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "神奈川県藤沢市辻堂新町3丁目5番24号",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒251-0052 神奈川県藤沢市藤沢5-3-7",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒964-0811 福島県二本松市宮戸82-8",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 神奈川県 藤沢市 [地図を見る] 担当者 斎藤　孝道",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "神奈川県藤沢市辻堂新町3丁目5番24号",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒251-0052 神奈川県藤沢市藤沢5-3-7",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒964-0811 福島県二本松市宮戸82-8",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "〒251-0042 神奈川県藤沢市辻堂新町3丁目5番24号",
+    "url": "https://www.atengineer.com/pr/degawa/company",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒964-0811 福島県二本松市宮戸82-8",
+    "url": "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "出川正人",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "出川正人",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "出川正人",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "出川正人",
+    "url": "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "40名（2022年10月時点）",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "40名（2022年10月時点）",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "40名（2022年10月時点）",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "社員数",
+    "value": "20名（2026年4月現在）",
+    "url": "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "藤沢本社工場　　神奈川県藤沢市藤沢5-3-7 二本松工場　　　福島県二本松市宮戸82-8",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "・精密機械加工を専門とする部品の製造、販売",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "藤沢本社工場　　神奈川県藤沢市藤沢5-3-7 二本松工場　　　福島県二本松市宮戸82-8",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "・精密機械加工を専門とする部品の製造、販売",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "藤沢本社工場　　神奈川県藤沢市藤沢5-3-7 二本松工場　　　福島県二本松市宮戸82-8",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "・精密機械加工を専門とする部品の製造、販売",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "生産用器具製造",
+    "url": "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "NOK株式会社　各事業場 日立Astemo株式会社 関東航空計器株式会社 株式会社IHI物流産業システム 菱電湘南エレクトロニクス株式会社",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "有限会社出川工作所 多品種少量×短納期につよい 部品加工工場",
+    "url": "http://degawa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "無料DL 【機械加工・多品種・小ロット】展示会でのサンプル品です！ご相談ください！ - 有限会社 出川工作所",
+    "url": "https://ja.nc-net.or.jp/company/93022/product/detail/115727/",
+    "pass": 3
+   },
+   {
+    "quote": "【機械加工・多品種・小ロット】展示会でのサンプル品です！ご相談ください！",
+    "url": "https://ja.nc-net.or.jp/company/93022/product/detail/115727/",
+    "pass": 3
+   },
+   {
+    "quote": "単品から量産品まで治工具・金型等の機械部品を製作",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量・短納期の精密部品加工はお任せください",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工／小ロット（1個から）対応",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "（ 試作開発・少量生産 / ＮＣ機械加工 ）",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "☆治具製作・精密部品製作の小ロットから量産品まで対応致します！☆",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "・金型・治具・各種部品の単品、小ロットから量産品まで対応可能！",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ロボット搬入装置付きNC複合加工機を導入（事業再構築補助金）",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東北自動車道 二本松インターチェンジから10分です",
+    "url": "http://degawa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット搬入装置付きNC複合加工機を導入（事業再構築補助金）",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東北自動車道 二本松インターチェンジから10分です",
+    "url": "http://degawa.jp//index.php/company/",
+    "pass": 1
+   },
+   {
+    "quote": "単品から量産品まで治工具・金型等の機械部品を製作",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "☆治具製作・精密部品製作の小ロットから量産品まで対応致します！☆",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "・各種治具製作（検査治具、組付治具、受け治具、治具部品）",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "・金型・治具・各種部品の単品、小ロットから量産品まで対応可能！",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "☆出川工作所は、治工具・金型等の機械部品を製作しております",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット搬入装置付きNC複合加工機を導入（事業再構築補助金）",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東北自動車道 二本松インターチェンジから10分です",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "金型各種・治工具各種・機械部品・フライス加工・旋盤加工・研磨加工・バフ加工",
+    "url": "https://www.atengineer.com/pr/degawa/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールフォームからのご応募もしくは、履歴書と職務経歴書を藤沢本社工場or",
+    "url": "http://degawa.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・見積もり対応はお問い合わせ頂いてから即日対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/93022/product/detail/115727/",
+    "pass": 3
+   },
+   {
+    "quote": "※図面をお持ちの方は、メールにて送付をお願いいたします",
+    "url": "https://degawa.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "本入力フォームおよびメールでご連絡いただきました、お客様の個人情報につきましては、厳重に管理を行っております",
+    "url": "https://degawa.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※図面をお持ちの方は、メールにて送付をお願いいたします",
+    "url": "https://degawa.jp/contact-check/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "技術・製品情報(33)",
+    "url": "https://ja.nc-net.or.jp/company/93022/product/detail/115727/",
+    "pass": 3
+   },
+   {
+    "quote": "「できない理由より、できる方法を考えて動く会社」をスローガンとし「お客様に喜ばれる製品」を合言葉に日々生産しております",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "製品等の追加工・組立・修理部品各種・焼処理・表面処理（メッキ・各種）・板金加工",
+    "url": "https://www.atengineer.com/pr/degawa/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社出川工作所 多品種少量×短納期につよい 部品加工工場 — May 28, 2025 · 多品種少量×短納期の部品加工工場、出川工作所のオフィシャルサイトです。 最短当日から3日の短納期対応力がつよみです。 鉄、ステンレス、アルミ、樹脂、銅など様々な素材に対してハイレベルな切削加工技術で製品化します。",
+    "url": "http://degawa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【機械加工・多品種・小ロット】展示会でのサンプル品です！ご相談く... — ご相談ください！ ＜出川工作所の機械加工について＞ ・NC旋盤・マシニング加工がメインです。 ・材質はほぼなんでも大丈夫です。 ・研磨・ワイヤーカットもあります。 ＜出川工作所の対応について＞ ・小ロットから量産加工まで対応いたします。",
+    "url": "https://ja.nc-net.or.jp/company/93022/product/detail/115727/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期の部品加工メーカー 有限会社 出川工作所 ｜神奈川県・福島県 — PRコメント ☆治具製作・精密部品製作の小ロットから量産品まで対応致します！☆ 【事業内容】 ・各種治具製作（検査治具、組付治具、受け治具、治具部品） ・工作機械部品 ・輸送機器部品 【特徴】 ・金型・治具・各種部品の単品、小ロットから量産品まで対応可能！ ・短納期案件承り ...",
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 有限会社出川工作所 - degawa.jp有限会社出川工作所 多品種少量×短納期につよい 部品加工工場有限会社出川工作所 - 会社概要有限会社出川工作所 - Nihonmatsu有限会社出川工作所（神奈川県藤沢市） 概要 - 企業情報有限会社出川工作所 - 金属加工請負業界の会社の企業情報 | Baseconne...有限会社出川工作所の会社概要・製品情報 | Metoree — 社長メッセージ 有限会社出川工作所は皆様のお力添えにより30年以上にわたり事業を継続することが出来ました。 お得意様、協力会社の皆様等、当社に関係のある皆様に深く感謝申し上げます。 May 28, 2025 · 多品種少量×短納期の部品加工工場、出川工作所のオフィシャルサイトです。 最短当日から3日の短納期対応力がつよみです。 鉄、ステンレス、アルミ、樹脂、銅など様々な素材に対してハイレベルな切削加",
+    "url": "https://degawa.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社出川工作所 - 会社概要 — 企業プロフィール 企業名 有限会社出川工作所 企業名かな でがわこうさくしょ 住所 〒251-0042 神奈川県藤沢市辻堂新町3丁目5番24号 ホームページ 有限会社出川工作所のホームページ",
+    "url": "https://www.atengineer.com/pr/degawa/company",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社出川工作所 - Nihonmatsu — 企業概要 所在地 〒964-0811 福島県二本松市宮戸82-8 代表者 出川正人 創業 1984年 資本金 500万円 社員数 20名（2026年4月現在） 連絡先 電話番号：0243-22-2474 ／ FAX：0243-22-1543 メール otoiawase@degawa.jp ホームページ https://degawa.jp/ 事業内容 生産用器具製造 主要製品 ...",
+    "url": "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社出川工作所（神奈川県藤沢市） 概要 - 企業情報 — Oct 5, 2015 · 有限会社出川工作所 （デガワコウサクショ）は神奈川県藤沢市の企業です。法人番号は4021002000552、住所は神奈川県藤沢市藤沢5丁目3番7号です。",
+    "url": "https://data-link-plus.com/jp/corporation/4021002000552",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社出川工作所 — 短納期につよい出川工作所のお問い合わせフォームです。必要事項を入力し、お気軽にお問い合わせください。",
+    "url": "https://degawa.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社出川工作所 — ※お急ぎの方は、電話にてお問合せください。 ※図面をお持ちの方は、メールにて送付をお願いいたします。",
+    "url": "https://degawa.jp/contact-check/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社出川工作所 - Nihonmatsu — 職人の技術を育て「お客様に喜んでいただける」ように日々邁進しております。 企業概要 所在地 〒964-0811 福島県二本松市宮戸82-8 代表者 出川正人 創業 1984年 資本金 500万円 社員数 20名（2026年4月現在） 連絡先 電話番号：0243-22-2474 ／ FAX：0243-22-1543 メール ...",
+    "url": "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社 出川工作所 | Nihommatsu-shi Fukushima有限会社 出川工作所 | Facebook有限会社 出川工作所 | Facebook有限会社 出川工作所 | Facebook有限会社 出川工作所 | Facebook有限会社 出川工作所 - ものづくりレビュー誌に弊社が掲載されました ...有限会社 出川工作所 - Facebook Mar 3, 2026 · 有限会社 出川工作所 is at コラッセふくしま. 今日から21日までコラッセ福島で ふくいろキラリプロジェクト成果発表3days 製品展示会、開発製品販売会をやっております。 弊社開発品【あだたら吟醸カップ】も展示、販売してお ります。 Sep 27, 2024 · 今日から21日までコラッセ福島で ふくいろキラリプロジェクト成果発表3days 製品展示会、開発製品販売会をやっております。 弊社開発品【",
+    "url": "https://www.facebook.com/degawakousakusyo/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 出川工作所 | Facebook Dec 4, 2024 · 出川工作所の紹介リールです。 宜しくお願いします #出川工作所#藤沢市#二本松市#神奈川県#福島県 後藤大介 and 3 others 4 有限会社 出川工作所 Feb 8",
+    "url": "https://www.facebook.com/degawakousakusyo/posts/1074694307788964/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 出川工作所 | Facebook テクニカルショウヨコハマ2025、本日最終日です。 17 時まで。 お待ちしてます♪ # テクニカルショウヨコハマ #出川工作所 李晓丽 and 7 others 8",
+    "url": "https://www.facebook.com/degawakousakusyo/posts/1120918323166562/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 出川工作所 | Facebook Aug 9, 2022 · 有限会社 出川工作所 Aug 9, 2022 皆様おはようございます！ 暑い日が続いておりますが 元気に乗り切りたいと思っております。 夏季休業日のお知らせです。 夏季休業日 8/13～18 先日、近隣の中学校様に朝日写真ニュースを寄贈 させていただきました。",
+    "url": "https://www.facebook.com/degawakousakusyo/posts/530309942227406/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 出川工作所 - 久しぶりの投稿です。 以前、野球用のピッチン... Jun 9, 2020 · 有限会社 出川工作所 Jun 9, 2020 久しぶりの投稿です。 以前、野球用のピッチングマシンを修理したときに 勉強用に購入した壊れかけのピッチングマシンの 復元を始めました。 たくさんの人のアドバイスを頂き少しずつですが 復元していきます。",
+    "url": "https://www.facebook.com/degawakousakusyo/posts/久しぶりの投稿です以前野球用のピッチングマシンを修理したときに勉強用に購入した壊れかけのピッチングマシンの復元を始めましたたくさんの人のアドバイスを頂き少しずつ/4484700754889174/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://degawa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp//index.php/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://degawa.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/pdf/%E5%87%BA%E5%B7%9D%E5%B7%A5%E4%BD%9C%E6%89%80sdgs%E5%AE%A3%E8%A8%80%E6%9B%B8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/mainvisual/mainvisual-product.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/machining-icon.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/lathe-icon.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/edm-icon.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/grinding-icon.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/assembly-icon.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/img01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/full-img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/img02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/full-img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/img03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://degawa.jp/wp/wp-content/themes/degawa-design/assets/img/product/full-img03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://degawa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/93022/product/detail/115727/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/93022/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://degawa.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://degawa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/degawa/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://degawa.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://degawa.jp/contact-check/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/degawakousakusyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/degawakousakusyo/posts/1074694307788964/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/degawakousakusyo/posts/1120918323166562/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/degawakousakusyo/posts/530309942227406/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/degawakousakusyo/posts/久しぶりの投稿です以前野球用のピッチングマシンを修理したときに勉強用に購入した壊れかけのピッチングマシンの復元を始めましたたくさんの人のアドバイスを頂き少しずつ/4484700754889174/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "出川工作所 取扱製品 試作 小ロット",
+   "results": [
+    "http://degawa.jp/",
+    "https://ja.nc-net.or.jp/company/93022/product/detail/115727/",
+    "https://ja.nc-net.or.jp/company/93022/",
+    "https://www.tsugawa.co.jp/",
+    "https://morpha.co.jp/work/precision/",
+    "https://degawa.jp/product/",
+    "https://www.kiw.co.jp/prod/material/small-lot-products/small-lot"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "出川工作所 会社概要 事業内容",
+   "results": [
+    "https://degawa.jp/company/",
+    "http://degawa.jp/",
+    "https://www.atengineer.com/pr/degawa/company",
+    "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "https://data-link-plus.com/jp/corporation/4021002000552",
+    "https://baseconnect.in/companies/3e193518-af0c-4da2-940b-7f0e905104bf",
+    "https://metoree.com/companies/7745/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "出川工作所 お問い合わせ メール",
+   "results": [
+    "https://degawa.jp/contact/",
+    "https://degawa.jp/contact-check/",
+    "https://www.city.nihonmatsu.lg.jp/company.php?mode=detail&ac=1&code=20",
+    "http://degawa-print.com/contact/",
+    "https://sumikawa-works.co.jp/お問い合わせ/",
+    "https://ja.nc-net.or.jp/company/93022/inquiry/input/",
+    "http://www.cyojyunoishi.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 出川工作所",
+   "results": [
+    "https://note.com/otona_arukikata/n/n1b0e7c78c0b9",
+    "https://note.com/otona_arukikata/n/n76f5ba3b5a68",
+    "https://tales.note.com/princekyo",
+    "https://tales.note.com/quirky_puma6264/w76iewatcko7c",
+    "https://note.com/clipcorporation/n/n2b308f9cc995",
+    "https://note.com/ecoplanets/n/ncbe3cd0b8d3e",
+    "https://note.com/otona_arukikata/n/na29ceb44a836"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 出川工作所",
+   "results": [
+    "https://x.com/NTY_No1",
+    "https://x.com/st_fu_chan318",
+    "https://x.com/keiba_maruto",
+    "https://x.com/Finding8964/status/2127125442335543446",
+    "https://x.com/ichikawa913",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/ST_fu_chan318/status/2020478337420791894"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 出川工作所",
+   "results": [
+    "https://jp.linkedin.com/in/degawa",
+    "https://jp.linkedin.com/in/久敏-出川-a97578154",
+    "https://my.linkedin.com/in/lesxian13",
+    "https://www.linkedin.com/in/itikotiyal",
+    "https://cn.linkedin.com/in/jie-hao-820814106",
+    "https://tw.linkedin.com/in/chuan1988",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 出川工作所",
+   "results": [
+    "https://www.facebook.com/degawakousakusyo/",
+    "https://www.facebook.com/degawakousakusyo/posts/1074694307788964/",
+    "https://www.facebook.com/degawakousakusyo/posts/1120918323166562/",
+    "https://www.facebook.com/degawakousakusyo/posts/530309942227406/",
+    "https://www.facebook.com/degawakousakusyo/posts/837576411500756/",
+    "https://www.facebook.com/100057452139569/videos/1596710877021524/",
+    "https://www.facebook.com/degawakousakusyo/posts/1025231949401867/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "出川工作所 note 社長",
+   "results": [
+    "https://degawa.jp/company/",
+    "http://degawa.jp/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://compalyze.co.jp/company/4021002000552",
+    "https://www.instagram.com/demoyan_0221/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://cyojyunoishi.com/degawa.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "出川工作所 X 投稿",
+   "results": [
+    "http://degawa.jp/",
+    "https://degawa.jp/company/",
+    "https://www.facebook.com/degawakousakusyo/posts/久しぶりの投稿です以前野球用のピッチングマシンを修理したときに勉強用に購入した壊れかけのピッチングマシンの復元を始めましたたくさんの人のアドバイスを頂き少しずつ/4484700754889174/",
+    "https://www.instagram.com/demoyan_0221/",
+    "https://search.yahoo.co.jp/realtime/search/出川/",
+    "https://x.com/Kinu_you0/status/2127388130118672550",
+    "https://x.com/akutagawamasaa1/status/1802463371834613918"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像13件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像13件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像13件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式9頁／PDF・画像13件／外部14頁・検索9回）"
+ }
+}

@@ -1,0 +1,1414 @@
+{
+ "name": "Device Authority",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜AI送信済み",
+ "researched_at": "2026-12-01T11:41:05.745937+00:00",
+ "official_url": "https://deviceauthority.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Before an autonomous machine acts, it should prove what it is, what state it’s in and what it’s permitted to do. KeyScaler gives every machine a hardware-rooted identity, even when it has no keys and no crypto chip, plus continuous authorization and an audit-ready lifecycle record.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When a compromised credential reaches a machine that moves, the loss is no longer a data breach. It’s a collision, an unauthorized movement or a hardware failure. These machines run for a decade or more, and regulators now ask for proof that they stay trustworthy for all of it.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority is in production across medical device, automotive, industrial and utility fleets, with more than 100 million keys generated and tens of millions of device operations.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you make the machines or run them, here’s how we prove they can be trusted.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Authorization that continues after onboarding",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler’s key management generates, distributes and audits keys across your plants and suppliers, so every new product leaves the line with a trusted identity. For machines already in service, which were never given keys at the factory, DDKG creates them on the device itself, without adding a crypto chip or redesigning hardware. Where a certificate already exists, DDKG can use it.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "100M+ keys generated in production",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every use is logged centrally, and each key links to an identity KeyScaler manages for the product’s life.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove the machines you run can be trusted, continuously.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Know every machine on your network is the device it claims to be, re-check its standing after onboarding, and keep the lifecycle evidence regulators and customers now ask for. KeyScaler Risk & Compliance, now in preview, packages that evidence against the EU Cyber Resilience Act and the Machinery Regulation",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Liability Directive",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All CRA obligations apply to products on the EU market.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler in production",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every authentication, certificate and provisioning event below was secured by KeyScaler. Hover over a location to see its activity.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "certificates provisioned",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“KeyScaler provides device security in a constructive manner. We can authenticate the devices remotely, increase efficiency of the services and most importantly secure devices from cyber attacks.”",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Program Manager, Diesel Engine Manufacturer",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": ": Simplify firmware and software updates to protect against vulnerabilities.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Device Discovery",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": ": Identify unmanaged and at-risk devices within IoT ecosystems to streamline onboarding and proactively mitigate security gaps.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Top Value Propositions for MSSPs",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhanced Customer Retention",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide advanced security services like device credential management, patch management, and compliance enforcement to lock in client loyalty.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive Risk Mitigation",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain real-time visibility into IoT and OT ecosystems with advanced discovery tools, anomaly detection, and automated incident response to protect against emerging threats.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "A major vehicle manufacturer utilizes PKI Certificates for vehicle identity, authentication to network services, and data encryption. ​Throughout the vehicle’s lifetime ownership needs to be securely transferred if the vehicle is sold or leased to a new owner, requiring a new certificate to be securely provisioned to the vehicle. ​",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority’s KeyScaler is used to provide: ​",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "PKI Services for IoT with Automated Identity Lifecyle Management including certificate provisioning, renewals, and revocations for connected vehicles​",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority’s KeyScaler and Entrust PKI were implemented to provide:",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "A hybrid and high scale PKI service to provision digital certificates as a trusted identity, unique to each OEM",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Certificate Lifecycle Management capabilities to reduce management overheads and risk",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Through automation of manual security processes.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler® delivers secure, scalable key and certificate provisioning for high‑volume manufacturing. It streamlines how OEMs and contract manufacturers generate, import, distribute, and audit cryptographic material across global plants—so every ECU, controller, or smart device leaves the line with a verifiable identity and the right keys, every time.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern vehicles and industrial assets rely on dozens of embedded controllers that must be provisioned with unique keys, passwords, and certificates. Keys arrive from multiple OEMs, models change frequently, and factories operate in different regions with uneven connectivity. Without a centralized, policy‑driven system, teams face:",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Risk of key sprawl and manual handling errors",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inconsistent processes across plants and suppliers",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler replaces fragile, ad‑hoc processes with a secure, automated platform that scales with your production.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "An extension of the KeyScaler® platform designed for manufacturing environments, the solution provides:",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "to centrally store keys and associated metadata, with HSM‑backed protection and granular access controls.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "to receive encrypted key bundles at factory sites, decrypt via on‑prem HSM, and deliver into local SDRs for use on the line.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "for device registration, authentication, and controlled key retrieval at tester/programmer stations.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority’s KeyScaler and Entrust PKI were implemented to provide:",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A hybrid and high scale PKI service to provision digital certificates as a trusted identity, unique to each OEM",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Certificate Lifecycle Management capabilities to reduce management overheads and risk",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Identity For Connected Products",
+    "url": "https://deviceauthority.com/partners/strategic-partners-and-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "DDKG – our proven technology",
+    "url": "https://deviceauthority.com/partners/strategic-partners-and-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority has cultivated strategic partnerships with the following industry-leading technology providers that are helping set the standard for IoT security. In addition, our extended partner ecosystem includes technical integrations to major enterprise application providers and close relationships with global system integrators.",
+    "url": "https://deviceauthority.com/partners/strategic-partners-and-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Identity For Connected Products",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "DDKG – our proven technology",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted onboarding and certificate lifecycle automation",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "Integration with leading PKI, HSM, cloud, and enterprise security platforms",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy enterprise-grade machine identity security in minutes, not months.",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "KSaaS removes the complexity of designing, deploying, and maintaining machine identity infrastructure. Device Authority manages the complete platform, including policy automation, cryptographic services, secure gateways, integrations, and platform updates, allowing your teams to focus on securing connected products and operational environments rather than managing infrastructure.",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the full capabilities of KeyScaler in your own private cloud environment with a fully featured 14-day trial.",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "An Enterprise KSaaS license is available with just a few clicks through the Azure Marketplace.",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   },
+   {
+    "quote": "A private offer tailored to your requirements can be purchased using your regular Azure billing account and will count towards your Microsoft Azure Consumption Commitment where applicable.",
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Device Authority is in production across medical device, automotive, industrial and utility fleets, with more than 100 million keys generated and tens of millions of device operations.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler’s key management generates, distributes and audits keys across your plants and suppliers, so every new product leaves the line with a trusted identity. For machines already in service, which were never given keys at the factory, DDKG creates them on the device itself, without adding a crypto chip or redesigning hardware. Where a certificate already exists, DDKG can use it.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keys generated, distributed and audited across plants and suppliers",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure distribution to plants",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keys reach each factory and supplier through a hub-and-spoke model.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how manufacturers keep control of their keys across every plant and supplier.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler Risk & Compliance · for operators",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers must report actively exploited vulnerabilities.",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transport & Automotive",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CISO, Healthcare manufacturer",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Program Manager, Diesel Engine Manufacturer",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A major vehicle manufacturer utilizes PKI Certificates for vehicle identity, authentication to network services, and data encryption. ​Throughout the vehicle’s lifetime ownership needs to be securely transferred if the vehicle is sold or leased to a new owner, requiring a new certificate to be securely provisioned to the vehicle. ​",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leaders in automotive, healthcare, and industrial IoT sectors.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Key Management for Automotive & Industrial Manufacturing - Device Authority",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Key Management for Automotive & Industrial Manufacturing",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler® delivers secure, scalable key and certificate provisioning for high‑volume manufacturing. It streamlines how OEMs and contract manufacturers generate, import, distribute, and audit cryptographic material across global plants—so every ECU, controller, or smart device leaves the line with a verifiable identity and the right keys, every time.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure distribution to plants",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The manufacturing challenge",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern vehicles and industrial assets rely on dozens of embedded controllers that must be provisioned with unique keys, passwords, and certificates. Keys arrive from multiple OEMs, models change frequently, and factories operate in different regions with uneven connectivity. Without a centralized, policy‑driven system, teams face:",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inconsistent processes across plants and suppliers",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "An extension of the KeyScaler® platform designed for manufacturing environments, the solution provides:",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "to receive encrypted key bundles at factory sites, decrypt via on‑prem HSM, and deliver into local SDRs for use on the line.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "so a central data center distributes keys to every plant and receives reconciliation logs back for end‑to‑end integrity.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Build Trusted Connected Products from Manufacturing to End of Life",
+    "url": "https://deviceauthority.com/solutions/machine-identity-connected-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re manufacturing medical devices, industrial equipment, connected vehicles, energy infrastructure, or intelligent edge systems, every device must be able to prove its identity, establish trusted communications, receive secure software updates, and remain compliant throughout its operational life.",
+    "url": "https://deviceauthority.com/solutions/machine-identity-connected-products/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler provides the operational machine identity platform for connected products, automating identity lifecycle management from manufacturing and onboarding through deployment, software updates, servicing, ownership changes, and end of life.",
+    "url": "https://deviceauthority.com/solutions/machine-identity-connected-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlike traditional PKI or enterprise identity platforms, KeyScaler is purpose-built for operational environments where machine identities are tied to physical devices, embedded software, manufacturing processes, and regulatory obligations.",
+    "url": "https://deviceauthority.com/solutions/machine-identity-connected-products/",
+    "pass": 1
+   },
+   {
+    "quote": "A major vehicle manufacturer utilizes PKI Certificates for vehicle identity, authentication to network services, and data encryption. ​Throughout the vehicle’s lifetime ownership needs to be securely transferred if the vehicle is sold or leased to a new owner, requiring a new certificate to be securely provisioned to the vehicle. ​",
+    "url": "https://deviceauthority.com/solutions/machine-identity-connected-products/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler provides a complete machine identity lifecycle that establishes trust from manufacturing through to end of life.",
+    "url": "https://deviceauthority.com/solutions/machine-identity-connected-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Meeting the Cyber Resilience Act is about far more than passing an audit. Manufacturers must continuously demonstrate that connected products remain secure throughout their operational lifetime, while responding rapidly to newly discovered vulnerabilities, software changes, and evolving regulatory obligations.",
+    "url": "https://deviceauthority.com/solutions/keyscaler-risk-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "to explore the quantum threat landscape, understand why traditional IT identity tools fall short in industrial environments, and learn how automated machine identity management can simplify the journey to post-quantum security.",
+    "url": "https://deviceauthority.com/solutions/post-quantum-readiness-for-cyber-physical-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "A major vehicle manufacturer utilizes PKI Certificates for vehicle identity, authentication to network services, and data encryption. ​Throughout the vehicle’s lifetime ownership needs to be securely transferred if the vehicle is sold or leased to a new owner, requiring a new certificate to be securely provisioned to the vehicle. ​",
+    "url": "https://deviceauthority.com/solutions/pki-automation-for-iot/",
+    "pass": 1
+   },
+   {
+    "quote": "A Manufacturing Plant’s Success with Automated Privileged Access Management",
+    "url": "https://deviceauthority.com/solutions/pam-for-iot/",
+    "pass": 1
+   },
+   {
+    "quote": "In this hypothetical use case we explore a modern manufacturing plant, where IoT/OT devices and machinery are increasingly being interconnected to optimize production, monitor equipment health and ensure safety compliance. However, with the growing number of connected devices comes a significant challenge:",
+    "url": "https://deviceauthority.com/solutions/pam-for-iot/",
+    "pass": 1
+   },
+   {
+    "quote": "Due to legacy deployments and configuration of its IoT/OT assets, the factory was vulnerable to unauthorized access and potential cyberattacks. Manual processes for managing machine identities and device updates were not only time-consuming but also prone to human error, leading to potential security risks, unnecessary downtime, poor OEE and questionable data integrity.",
+    "url": "https://deviceauthority.com/solutions/pam-for-iot/",
+    "pass": 1
+   },
+   {
+    "quote": "devices managed by IT Security in its administration centers. By integrating Device Authority’s KeyScaler automated identity security platform with their existing Privileged Access Management (PAM) solution, they addressed these same challenges across their factory environment, allowing the factory to extend privileged access controls to assets beyond the reach of traditional IT systems.",
+    "url": "https://deviceauthority.com/solutions/pam-for-iot/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler enabled the security team to extend centralized authorization policies to critical IoT/OT devices on the factory floor, ensuring that only authorized users could access sensitive systems and data critical to the manufacturing process.",
+    "url": "https://deviceauthority.com/solutions/pam-for-iot/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2016, Device Authority has earned its place as a trusted identity security platform for some of the world’s most demanding enterprises — securing millions of machine identities across automotive, healthcare, energy, and industrial environments where the stakes of a compromised device are measured in safety, not just data.",
+    "url": "https://deviceauthority.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "As organizations embrace AI, automation, cloud-connected products, software-defined systems, and industrial digital transformation, a new security challenge has emerged: the rapid growth of non-human identities.",
+    "url": "https://deviceauthority.com/about-the-market/",
+    "pass": 1
+   },
+   {
+    "quote": "This challenge is especially acute across connected products, manufacturing systems, operational technology, healthcare devices, transportation networks, utilities, and critical infrastructure. As a result, machine identity security is becoming a board-level concern for security, risk, and compliance leaders.",
+    "url": "https://deviceauthority.com/about-the-market/",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional identity platforms were largely designed for enterprise IT and cloud environments. However, many of today’s highest-risk identities exist within connected products, manufacturing operations, industrial environments, and field-deployed assets.",
+    "url": "https://deviceauthority.com/about-the-market/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing facilities, medical devices, energy infrastructure, transportation systems, and industrial operations increasingly rely on software, connectivity, and machine-to-machine communication. As these environments become more connected, cyber risks increasingly have physical consequences.",
+    "url": "https://deviceauthority.com/about-the-market/",
+    "pass": 1
+   },
+   {
+    "quote": "This shift is driving demand for solutions that can establish trust across the entire lifecycle of a machine identity, from manufacturing and onboarding through deployment, operation, servicing, and end-of-life.",
+    "url": "https://deviceauthority.com/about-the-market/",
+    "pass": 1
+   },
+   {
+    "quote": "This creates significant risk for industries such as healthcare, automotive, energy, utilities, industrial manufacturing, and critical infrastructure, where connected assets often have long operational lifecycles and limited opportunities for cryptographic upgrades.",
+    "url": "https://deviceauthority.com/about-the-market/",
+    "pass": 1
+   },
+   {
+    "quote": ". This is a library used by CM to extend the set of data available to KSaaS in making an authentication decision – for example, the MAC address of a device’s Network Interface Card.",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "Connected Pharmaceutical Factory",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "A medical device manufacturer specializing in sterilization and surgical products requires automated Identity Lifecycle Management using x.509 certificates which must support devices connected directly to the cloud as well as offline Edge devices that connect via gateways.",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "This collaboration will initially focus on energy and utilities, manufacturing, healthcare, and critical infrastructure, where the scale, longevity, and criticality of connected device deployments present the greatest security and compliance challenges.",
+    "url": "https://deviceauthority.com/device-authority-and-xalient-partner-to-strengthen-iot-security-for-enterprise-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Security researchers reported that many units appear to have been running with factory credentials.",
+    "url": "https://deviceauthority.com/freezer-hack-never-about-fridges/",
+    "pass": 1
+   },
+   {
+    "quote": "None of this is exotic. Device identity, certificate-based access and network segmentation are standard practice in banking, energy and industrial plants, and are set out in frameworks such as IEC 62443. The tools exist and are proven. Retail refrigeration simply hadn’t been treated as critical infrastructure until now.",
+    "url": "https://deviceauthority.com/freezer-hack-never-about-fridges/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority works with device manufacturers to build those answers in from the start, so strong identity, secure provisioning and trusted software updates ship with the product rather than being retrofitted in the field. That gives suppliers a clear path to meeting the secure-by-design expectations of the Cyber Resilience Act.",
+    "url": "https://deviceauthority.com/freezer-hack-never-about-fridges/",
+    "pass": 1
+   },
+   {
+    "quote": "This is one of the reasons Device Authority and Telit Cinterion are working together to combine hardware-backed device identity with automated identity lifecycle management. The objective is to provide manufacturers with a trusted foundation for secure provisioning, device authentication and credential management throughout the product lifecycle, as part of a broader security architecture.",
+    "url": "https://deviceauthority.com/freezer-hack-never-about-fridges/",
+    "pass": 1
+   },
+   {
+    "quote": "Venafi is the Immune System for the Internet™ that protects the foundation of all cybersecurity—cryptographic keys and digital certificates—so they can’t be misused by bad guys in attacks. In today’s …",
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Discover the benefits of an OEM-owned Key Management Solution",
+    "url": "https://deviceauthority.com/",
+    "pass": 1
+   },
+   {
+    "quote": ": Use multi-tenant KSaaS®, white-labeling, or direct integration with your services.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly integrate with Azure Marketplace, AWS, and major certificate authorities. White-label options available.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "A hybrid and high scale PKI service to provision digital certificates as a trusted identity, unique to each OEM",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler® delivers secure, scalable key and certificate provisioning for high‑volume manufacturing. It streamlines how OEMs and contract manufacturers generate, import, distribute, and audit cryptographic material across global plants—so every ECU, controller, or smart device leaves the line with a verifiable identity and the right keys, every time.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "– Keys are generated in KeyScaler or imported from OEMs and encrypted to HSM‑bound public keys before being placed in the central SDR.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern vehicles and industrial assets rely on dozens of embedded controllers that must be provisioned with unique keys, passwords, and certificates. Keys arrive from multiple OEMs, models change frequently, and factories operate in different regions with uneven connectivity. Without a centralized, policy‑driven system, teams face:",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A hybrid and high scale PKI service to provision digital certificates as a trusted identity, unique to each OEM",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the benefits of an OEM-owned Key Management Solution",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Device Authority and Entrust partnered to provide solutions to a global manufacturer of automotive components that has multiple secure manufacturing lines that require a Key Distribution and Management System and PKI service to provision digital certificates to each OEM.",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "A hybrid and high scale PKI service to provision digital certificates as a trusted identity, unique to each OEM",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "KeyScaler, a key distribution and management solution backed by the PKI, to securely transport keys from the OEMs of production equipment to remote factories worldwide",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Modern vehicles and industrial assets rely on dozens of embedded controllers that must be provisioned with unique keys, passwords, and certificates. Keys arrive from multiple OEMs, models change frequently, and factories operate in different regions with uneven connectivity. Without a centralized, policy‑driven system, teams face:",
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "New revenue generation (DaaS)",
+    "url": "https://deviceauthority.com/developers/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivered as part of Xalient’s managed “as‑a‑service” security model, the joint offering enables customers not only to automate device identity, but to continuously monitor, analyze, and improve their security posture over time.",
+    "url": "https://deviceauthority.com/device-authority-and-xalient-partner-to-strengthen-iot-security-for-enterprise-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Investigators have not yet said who was behind the attack or why. But the way it was carried out points to the logic behind attacks on this kind of infrastructure.",
+    "url": "https://deviceauthority.com/freezer-hack-never-about-fridges/",
+    "pass": 1
+   },
+   {
+    "quote": "This is one of the reasons Device Authority and Telit Cinterion are working together to combine hardware-backed device identity with automated identity lifecycle management. The objective is to provide manufacturers with a trusted foundation for secure provisioning, device authentication and credential management throughout the product lifecycle, as part of a broader security architecture.",
+    "url": "https://deviceauthority.com/freezer-hack-never-about-fridges/",
+    "pass": 1
+   },
+   {
+    "quote": "Entrust Datacard creates trust in a digital world. Their technologies enable trusted identities and secure transactions on-site, in the cloud and on a device. Consumers, citizens and employees increasingly expect …",
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged)",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) Valuation & Funding",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "3. Merger/Acquisition",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "To view DeviceAuthority (Acquired/Merged)’s complete valuation and funding history, request access »",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) Cap Table",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "To view DeviceAuthority (Acquired/Merged)’s complete cap table history, request access »",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) Signals",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) Former Investors (1)",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "To view DeviceAuthority (Acquired/Merged)’s complete investors history, request access »",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) FAQs",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "When was DeviceAuthority (Acquired/Merged) founded?",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) was founded in 2013.",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "Where is DeviceAuthority (Acquired/Merged) headquartered?",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) is headquartered in Fremont, CA.",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "What is the size of DeviceAuthority (Acquired/Merged)?",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) has 3 total employees.",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "What industry is DeviceAuthority (Acquired/Merged) in?",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged)’s primary industry is Network Management Software.",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "Is DeviceAuthority (Acquired/Merged) a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "What is DeviceAuthority (Acquired/Merged)’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for DeviceAuthority (Acquired/Merged) is",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "How much funding has DeviceAuthority (Acquired/Merged) raised over time?",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) has raised $4.2M.",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home - Device Authority — Device Authority is in production across medical device, automotive, industrial and utility fleets, with more than 100 million keys generated and tens of millions of device operations. Whether you make the machines or run them, here’s how we prove they can be trusted.",
+    "url": "https://deviceauthority.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Device Authority — Device Authority was founded in 2016 and is focused on securing connected device ecosystems. We are also recognised as the global leader in Device Identity Lifecycle Management.",
+    "url": "https://deviceauthority.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority - Entrust — The state-of-the-art KeyScaler platform has been continuously developed over the years to provide advanced technology for customers. Device Authority helps renowned customers around the world protect their brand integrity and develop new IoT devices with built-in security measures from the start.",
+    "url": "https://www.entrust.com/ja/partners/directory/device-authority",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority - LinkedIn 日本 — Device Authority enables end to end cyber resilience for connected devices through the discovery, visibility and automated security of large IoT/OT deployments.",
+    "url": "https://jp.linkedin.com/company/deviceauthority",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority B2B Case Studies & Customer Successes — See how Device Authority solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/device-authority",
+    "pass": 3
+   },
+   {
+    "quote": "8 Device Authority Case Studies, Success Stories, & Customer ... — Discover how other companies use Device Authority, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority – Company Profile & Market Insights – 2026 — Financial stats for DeviceAuthority include estimated revenue of $6M, team of around 30+ employees, operating from Fremont, suggesting steady progress.",
+    "url": "https://compworth.com/company/deviceauthority",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority 2026 Company Profile: Valuation, Funding ...DeviceAuthority (Acquired/Merged) 2026 Company Profile ...Device Authority - 2026 Company Profile, Team, Funding ...Device Authority Stock Price, Funding, Valuation, Revenue ...DeviceAuthority: Revenue, Competitors, Alternatives - GrowjoDevice Authority — Company Profile & Funding | Indexed.vc — Information on valuation, funding, acquisi",
+    "url": "https://pitchbook.com/profiles/company/97449-04",
+    "pass": 3
+   },
+   {
+    "quote": "DeviceAuthority (Acquired/Merged) 2026 Company Profile ...Device Authority - 2026 Company Profile, Team, Funding ...Device Authority Stock Price, Funding, Valuation, Revenue ...DeviceAuthority: Revenue, Competitors, Alternatives - GrowjoDevice Authority — Company Profile & Funding | Indexed.vc — Feb 11, 2014 · Information on acquisition, funding, cap tables, investors, and executives for DeviceAut",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority - 2026 Company Profile, Team, Funding ... — Mar 6, 2026 · Explore Device Authority's in-depth company profile, including funding details, key investors, leadership, and competitors.",
+    "url": "https://tracxn.com/d/companies/deviceauthority/__G1hbNmev-oOyBX3LGi08NPMP2vJb-0nUu2n3af-WHPI",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority Stock Price, Funding, Valuation, Revenue ... — Jan 3, 2025 · See Device Authority funding rounds, investors, investments, exits and more. Evaluate their financials based on Device Authority's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/deviceauthority-fka-cryptosoft/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "The Pakistan Telecommunication Authority (PTA) is upgrading ... The Pakistan Telecommunication Authority (PTA) is upgrading the Device Identification, Registration and Blocking System (DIRBS) to better serve both the general public and commercial entities.",
+    "url": "https://x.com/PTAofficialpk/status/2072624685519339584",
+    "pass": 3
+   },
+   {
+    "quote": "SolWhale Labs on X: \"Clear signing on the device is a big ... Clear signing on the device is a big step. The same idea works one layer earlier: decode the final unsigned transaction and check it against your own rules (which accounts change, who gets authority, what fees apply) before it reaches the wallet. Readable and checked.",
+    "url": "https://x.com/solwhalelabs/status/2127677640022663676",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority on X: \"TLS certificates expire every 47 days ... TLS certificates expire every 47 days. Manual renewal is time-consuming. Our ROI calculator helps you understand the cost savings of using KeyScaler. Try the calculator: hubs.ly/Q03NHkzP0 #ROI #IoTSecurity #TLS #CertificateAutomation #Cybersecurity #KeyScaler",
+    "url": "https://x.com/DeviceAuthority/status/1978453780451504407",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Device Authority - LinkedIn Device Authority enables end to end cyber resilience for connected devices through the discovery, visibility and automated security of large IoT/OT deployments.",
+    "url": "https://www.linkedin.com/company/deviceauthority",
+    "pass": 3
+   },
+   {
+    "quote": "Device Authority | LinkedIn Device Authority enables end to end cyber resilience for connected devices through the discovery, visibility and automated security of large IoT/OT deployments.",
+    "url": "https://in.linkedin.com/company/deviceauthority",
+    "pass": 3
+   },
+   {
+    "quote": "Tyler Gannon - Device Authority | LinkedInDarron Antill - CEO at Device Authority | LinkedInJames Penney - CTO at Device Authority | LinkedInMedical Device Authority - LinkedInGeorge Samenuk - Director and Investor at DEVICE AUTHORITY ... · Experience: Device Authority · Education: Babson College - Franklin W. Olin Graduate School of Business · Location: Greater Boston · 500+ connections on Linked",
+    "url": "https://www.linkedin.com/in/tylergannon",
+    "pass": 3
+   },
+   {
+    "quote": "Darron Antill - CEO at Device Authority | LinkedInJames Penney - CTO at Device Authority | LinkedInMedical Device Authority - LinkedInGeorge Samenuk - Director and Investor at DEVICE AUTHORITY ... CEO at Device Authority · Location: Reading · 500+ connections on LinkedIn. View Darron Antill’s profile on LinkedIn, a professional community of 1 billion members. CTO at Device Authority · Experience: ",
+    "url": "https://uk.linkedin.com/in/darronantill",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Device Authority | Reading - Facebook Sep 1, 2023 · Device Authority is hiring! We are on the look out for a Azure DevOps Engineer to support the automation and deployment needs on a range of projects. You will work hand-in-hand with our Agile development teams to implement KeyScaler as a Service (Device Authority cloud based solution) and KeyScaler solutions to build, test, integrate, and deploy",
+    "url": "https://www.facebook.com/deviceauthority/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Device Authority - MDA | Cyberjaya - FacebookWe are proud to announce the expansion... - Device Authority ...Registrations are now open for the... - Device AuthorityDevice Authority is hiring! We are on... - Device Authority ...Cybeats Partners with Device Authority ... - FacebookScan. Verify. Stay... - Medical Device Authority - MDA ... Nov 5, 2026 · Before using a medical device, take a ",
+    "url": "https://www.facebook.com/MedicalDeviceAuthority/",
+    "pass": 3
+   },
+   {
+    "quote": "We are proud to announce the expansion... - Device Authority ... May 17, 2023 · 1 Device Authority Join us on September 7th as we examine a real-world use case where Entrust and Device Authority united to combine their expertise to address the challenges faced by a global manufacturer of automotive components. Register for this joint webinar today: DEVICEAUTHORITY.COM Securing Automotive Manufactu",
+    "url": "https://www.facebook.com/deviceauthority/posts/we-are-proud-to-announce-the-expansion-of-our-global-team-by-welcoming-our-new-v/730668722393948/",
+    "pass": 3
+   },
+   {
+    "quote": "Registrations are now open for the... - Device Authority May 25, 2023 · Registrations are now open for the Device Authority Virtual Summit. This years summit focuses on Creating Sustainability in Your Supply Chain.",
+    "url": "https://www.facebook.com/deviceauthority/posts/registrations-are-now-open-for-the-device-authority-virtual-summit-this-years-su/736964321764388/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://deviceauthority.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/key-management-automotive-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/partners/strategic-partners-and-ecosystem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/ksaas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/machine-identity-connected-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/keyscaler-risk-compliance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/post-quantum-readiness-for-cyber-physical-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/pki-automation-for-iot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/pam-for-iot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/hsm-access-control/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/solutions/code-signing-secure-updates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/about-us/ddkg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/partners/solutions-for-mssps-channel/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/about-the-market/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/developers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/device-authority-and-xalient-partner-to-strengthen-iot-security-for-enterprise-customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deviceauthority.com/freezer-hack-never-about-fridges/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.entrust.com/ja/partners/directory/device-authority",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/deviceauthority",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/device-authority",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/deviceauthority",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/97449-04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/61435-90",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/deviceauthority/__G1hbNmev-oOyBX3LGi08NPMP2vJb-0nUu2n3af-WHPI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PTAofficialpk/status/2072624685519339584",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/solwhalelabs/status/2127677640022663676",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DeviceAuthority/status/1978453780451504407",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/deviceauthority",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/deviceauthority",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/tylergannon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/darronantill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/deviceauthority/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MedicalDeviceAuthority/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/deviceauthority/posts/we-are-proud-to-announce-the-expansion-of-our-global-team-by-welcoming-our-new-v/730668722393948/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/deviceauthority/posts/registrations-are-now-open-for-the-device-authority-virtual-summit-this-years-su/736964321764388/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Device Authority 日本 導入",
+   "results": [
+    "https://deviceauthority.com/",
+    "https://deviceauthority.com/about-us/",
+    "https://www.entrust.com/ja/partners/directory/device-authority",
+    "https://jp.linkedin.com/company/deviceauthority",
+    "https://learn.microsoft.com/ja-jp/intune/fundamentals/setup-mdm-authority",
+    "https://support.apple.com/ja-jp/guide/deployment/depb1bab77f8/web",
+    "https://support.apple.com/ja-jp/guide/deployment/welcome/web"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Device Authority 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.sidebizz.net/blog/agent/general-agency/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Device Authority Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Device Authority manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/device-authority",
+    "https://deviceauthority.com/9977-2/",
+    "https://deviceauthority.com/case-study-3d-systems/",
+    "https://www.featuredcustomers.com/vendor/device-authority/case-studies",
+    "https://www.digitalauthority.me/case-studies/omron/",
+    "https://www.featuredcustomers.com/vendor/device-authority",
+    "https://www.linkedin.com/posts/deviceauthority_use-case-a-manufacturing-plants-success-activity-7262525496008007681-q2FE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Device Authority white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.cohesity.com/partners/",
+    "https://androidenterprisepartners.withgoogle.com/resellers"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Device Authority founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/deviceauthority",
+    "https://pitchbook.com/profiles/company/97449-04",
+    "https://pitchbook.com/profiles/company/61435-90",
+    "https://tracxn.com/d/companies/deviceauthority/__G1hbNmev-oOyBX3LGi08NPMP2vJb-0nUu2n3af-WHPI",
+    "https://www.cbinsights.com/company/deviceauthority-fka-cryptosoft/financials",
+    "https://growjo.com/company/DeviceAuthority",
+    "https://indexed.vc/companies/device-authority"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Device Authority",
+   "results": [
+    "https://note.com/royal_vole835",
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/kentabright",
+    "https://note.com/fumi_shingai/n/n05867452bdb2",
+    "https://note.com/krhtj/n/nb1473a6efa26?hl=en",
+    "https://note.com/hinacom/n/n51deba1ce569?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Device Authority",
+   "results": [
+    "https://x.com/PTAofficialpk/status/2072624685519339584",
+    "https://legal.x.com/content/dam/legal-twitter/asset-download-files/The-Twitter-User-Agreement-3102017.pdf",
+    "https://x.com/solwhalelabs/status/2127677640022663676",
+    "https://x.com/DeviceAuthority/status/1978453780451504407",
+    "https://help.x.com/en/forms/authenticity/impersonation/me-or-someone-i-represent/someone-i-represent",
+    "https://help.x.com/en/rules-and-policies/paid-partnerships-policy",
+    "https://legal.x.com/en/purchaser-terms.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Device Authority",
+   "results": [
+    "https://www.linkedin.com/company/deviceauthority",
+    "https://in.linkedin.com/company/deviceauthority",
+    "https://www.linkedin.com/in/tylergannon",
+    "https://uk.linkedin.com/in/darronantill",
+    "https://uk.linkedin.com/in/jjpenney",
+    "https://www.linkedin.com/company/mdamalaysia",
+    "https://www.linkedin.com/in/george-samenuk-208b3810"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Device Authority",
+   "results": [
+    "https://www.facebook.com/deviceauthority/",
+    "https://www.facebook.com/MedicalDeviceAuthority/",
+    "https://www.facebook.com/deviceauthority/posts/we-are-proud-to-announce-the-expansion-of-our-global-team-by-welcoming-our-new-v/730668722393948/",
+    "https://www.facebook.com/deviceauthority/posts/registrations-are-now-open-for-the-device-authority-virtual-summit-this-years-su/736964321764388/",
+    "https://www.facebook.com/deviceauthority/posts/device-authority-is-hiring-we-are-on-the-look-out-for-a-azure-devops-engineer-to/805242361603250/",
+    "https://www.facebook.com/deviceauthority/posts/cybeats-partners-with-device-authority-a-global-leader-in-securing-machine-ident/636810848446403/",
+    "https://www.facebook.com/MedicalDeviceAuthority/posts/-scan-verify-stay-safeeasily-check-registered-medical-devices-with-the-mdar-qr-c/1432535355570926/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Device Authority note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://deviceauthority.com/",
+    "https://deviceauthority.com/our-leaders/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://www.linkedin.com/company/deviceauthority"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Device Authority X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式19頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

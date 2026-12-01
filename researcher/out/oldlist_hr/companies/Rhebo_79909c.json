@@ -1,0 +1,929 @@
+{
+ "name": "Rhebo",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜AI送信済み",
+ "researched_at": "2026-12-01T11:46:09.813529+00:00",
+ "official_url": "https://www.rhebo.com/en/home",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Rhebo Industrial Protector",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo Managed Protection",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Professional support for operating your network-based intrusion detection system",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Identifiying prevalent vulnerabilities and security gaps",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Bridging the skills shortage through on-the-job training",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Localizing network problems and misconfigurations",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Get your OT security questions answered - live and via on-demand video",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Find and download all white paper and product flyers",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo provides simple and effective cybersecurity and intrusion detection “Made in Germany” for Operational Technology (OT) and Industrial IoT (IIoT) for the energy sector, critical infrastructure and manufacturing.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Updates about your safety and our products",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Insecure SSL/TLS standards are a common – and easily preventable – attack vector on Windows systems used in OT. Penetration tester Patrick Latus shows how these standards can be disabled quickly and without complicated registry configuration.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»We know our networks and service companies very well. Nevertheless, Rhebo’s intrusion detection system keeps surprising us by alerting us to security risks and irregularities that still remain in our OT communication.«",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»The audit has given us a clearer picture of all processes in our complex industrial control system. This enabled us to analyze all communication traffic extensively and check the ICS specifically for vulnerabilities. We were impressed by the smooth process. The direct development of effective measures optimally prepared us for future cyber security risks.«",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»Sabotage from in-house sources is very difficult to detect because the processes take place within the secured zones. With Rhebo Industrial Protector, we were able to open up a view into the control system and monitor every communication process. The storage of all anomaly details enabled us to perform a very accurate analysis and trace the incident to a particular workstation....«",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»With Rhebo, we can centrally and reliably secure our energy supply as well as the municipal utilities and over 16,000 decentralized energy producers we serve. The newly gained transparency and continuous monitoring visibly increases our network quality«.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Advisor Process IT and Interfaces",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»Although the building automation isn't connected to the internet, Rhebo has helped us proactively find security vulnerabilities and anomalies in the control system. Rhebo Industrial Protector and regular support enable us to make these visible and eliminate them at an early stage.«",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo secures communication in industrial infrastructures - from the central control room to the IIoT Edge, from discrete manufacturing to critical supply processes.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Webinars, podcasts, events, blog posts and videos",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Expanding OT cybersecurity footprint across DACH industrial markets",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Everfield has signed a definitive agreement to acquire Rhebo. The acquisition marks Everfield’s further investment in OT security and strengthens its presence in the DACH region.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "In a recent interview, Ariana Lynn, Principal Analyst at The Fast Mode spoke to Dr. Frank Stummer, Co-Founder of Rhebo on the impact of traffic visibility on modern IP networks. Frank joins us in a series of discussions with leading networking, analytics and cybersecurity companies, assessing the need for traffic filtering technologies that can deliver real-time, granular application awareness.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 10, 2022",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Show all press reports",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "A Leipzig-based OT and IIoT security company providing non-intrusive network anomaly detection and monitoring for critical infrastructure and industrial operators.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo has sustained a decade of continued product investment in OT/IIoT anomaly detection since 2014, evidenced by continued independent operation and technology development in Leipzig through two ownership changes, though a detailed public product roadmap is not independently available.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Being acquired twice in five years (Landis+Gyr in 2021, then Everfield in 2026) is a meaningful strategic-value signal, but neither transaction disclosed pricing beyond a 'low double-digit million USD' figure for the first deal, and no independent customer-growth or revenue figures were found to corroborate broader momentum.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Passive network-traffic baselining for OT anomaly detection is now a well-established approach used by most serious OT security vendors (Dragos, Claroty, Nozomi Networks); Rhebo's contribution is competent execution within an established category rather than a novel technique.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "No independent third-party technical evaluation (e.g., a named MITRE ATT&CK for ICS evaluation) of Rhebo's detection engine was found; efficacy evidence rests primarily on the fact that a smart-metering leader (Landis+Gyr) judged the technology valuable enough to acquire and integrate for five years, which is a meaningful but indirect signal rather than a published benchmark.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo differentiates on its passive, non-interfering monitoring approach purpose-built for OT/IIoT environments and its European (German) base, which may appeal to EU critical-infrastructure operators with data-sovereignty considerations, versus larger US-headquartered OT security platforms.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "A durable, technically credible OT/IIoT anomaly detection specialist that has proven its worth through two acquisitions in five years without losing its Leipzig technology base; smaller in scale than category leaders Dragos, Claroty, and Nozomi Networks, making it a reasonable fit for EU-based critical infrastructure buyers rather than a default global choice.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Landis+Gyr press release - Rhebo acquisition (2021)",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Morningstar/PR Newswire - Landis+Gyr sells Rhebo to Everfield",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Cyber-physical systems protection platform securing industrial, healthcare and enterprise IoT devices for critical infrastructure operators.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "OT and industrial control system cybersecurity built for zero operational disruption, protecting legacy manufacturing and critical infrastructure devices…",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Secure Connectivity Platform unifying zero-trust network access, identity, and privileged access for OT and critical infrastructure.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2007, Elon Musk Predicted Everything (Rare Lost Interview)",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   },
+   {
+    "quote": "16回視聴 • 2026/09/22 • #CyberSecurity #BusinessGrowth #ProjectManagement",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   },
+   {
+    "quote": "In this customer story, Rhebo shows how invisible risks in critical infrastructure become visible — before they turn into incidents. Through advanced anomaly detection in industrial networks, Rhebo protects operational continuity for energy and industrial companies.",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   },
+   {
+    "quote": "As the company grows, Beenia connects HubSpot sales signals directly to structured growth initiatives. Leads, pilot projects, and enterprise deals are aligned with clear strategic goals — transforming complex opportunities into measurable progress.",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Rhebo Industrial Protector",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo Industrial Security Assessment",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo Industrial Pentesting",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Discreet manufacturing",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Energy storage manufacturers",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo provides simple and effective cybersecurity and intrusion detection “Made in Germany” for Operational Technology (OT) and Industrial IoT (IIoT) for the energy sector, critical infrastructure and manufacturing.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo fully supports companies along the industrial cybersecurity lifecycle from the initial risk analysis to managed OT monitoring with intrusion and anomaly detection.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "How critical infrastructure operators solve multiple challenges at once with OT attack detection",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Attack detection systems in municipal utilities, water works, and network operators",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»The audit has given us a clearer picture of all processes in our complex industrial control system. This enabled us to analyze all communication traffic extensively and check the ICS specifically for vulnerabilities. We were impressed by the smooth process. The direct development of effective measures optimally prepared us for future cyber security risks.«",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»Sabotage from in-house sources is very difficult to detect because the processes take place within the secured zones. With Rhebo Industrial Protector, we were able to open up a view into the control system and monitor every communication process. The storage of all anomaly details enabled us to perform a very accurate analysis and trace the incident to a particular workstation....«",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "»Although the building automation isn't connected to the internet, Rhebo has helped us proactively find security vulnerabilities and anomalies in the control system. Rhebo Industrial Protector and regular support enable us to make these visible and eliminate them at an early stage.«",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo secures communication in industrial infrastructures - from the central control room to the IIoT Edge, from discrete manufacturing to critical supply processes.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Intrusion Detection System for residential & commercial energy storage vendors and operators",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Expanding OT cybersecurity footprint across DACH industrial markets",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "The security of OT environments is a core element of cybersecurity in the Industrial IoT. A risk and vulnerability assessment, as offered by Rhebo, can be an effective first step.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "When discussing industrial cybersecurity requirements, the term “intrusion detection system” is often mentioned. But what exactly does it entail? And what capabilities must it offer in industrial environments?",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "With the resurgence of the TRITON malware and as these threats reach the industrial control systems (ICS) and supply chain frameworks, there is once again an...",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo is actively committed to Industrial Security & Continuity",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "A Leipzig-based OT and IIoT security company providing non-intrusive network anomaly detection and monitoring for critical infrastructure and industrial operators.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo's passive, non-intrusive monitoring architecture is purpose-built for the operational constraints of critical infrastructure (power, water, manufacturing) where active scanning risks downtime, and the retained Leipzig-based management team and technology base through two acquisitions suggests operational continuity rather than disruption.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Passive network-traffic baselining for OT anomaly detection is now a well-established approach used by most serious OT security vendors (Dragos, Claroty, Nozomi Networks); Rhebo's contribution is competent execution within an established category rather than a novel technique.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "OT and IIoT visibility remains a critical, underserved need for critical infrastructure operators facing increasing targeting of industrial control systems, keeping non-intrusive anomaly detection directly relevant to utilities and industrial security teams.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "A CISO or OT security lead at a utility or industrial operator gets non-intrusive network visibility into control-system communications without the downtime risk of active scanning, backed by technology that a major smart-metering vendor found valuable enough to own and integrate for five years.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo differentiates on its passive, non-interfering monitoring approach purpose-built for OT/IIoT environments and its European (German) base, which may appeal to EU critical-infrastructure operators with data-sovereignty considerations, versus larger US-headquartered OT security platforms.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Cyber - Everfield to acquire Rhebo",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Cyber-physical systems protection platform securing industrial, healthcare and enterprise IoT devices for critical infrastructure operators.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "OT and industrial control system cybersecurity built for zero operational disruption, protecting legacy manufacturing and critical infrastructure devices…",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Israeli OT/ICS cyber-recovery vendor whose air-gapped, USB-deployed backup hardware restores infected industrial workstations to operation in under a…",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial cybersecurity platform giving OT/ICS teams visibility, threat detection and incident response for critical infrastructure networks.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "How do you scale industrial cybersecurity without losing control of growth?",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   },
+   {
+    "quote": "In this customer story, Rhebo shows how invisible risks in critical infrastructure become visible — before they turn into incidents. Through advanced anomaly detection in industrial networks, Rhebo protects operational continuity for energy and industrial companies.",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   },
+   {
+    "quote": "#IndustrialInfrastructure",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Everfield has signed a definitive agreement to acquire Rhebo. The acquisition marks Everfield’s further investment in OT security and strengthens its presence in the DACH region.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Rhebo's passive, non-intrusive monitoring architecture is purpose-built for the operational constraints of critical infrastructure (power, water, manufacturing) where active scanning risks downtime, and the retained Leipzig-based management team and technology base through two acquisitions suggests operational continuity rather than disruption.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Being acquired twice in five years (Landis+Gyr in 2021, then Everfield in 2026) is a meaningful strategic-value signal, but neither transaction disclosed pricing beyond a 'low double-digit million USD' figure for the first deal, and no independent customer-growth or revenue figures were found to corroborate broader momentum.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "A durable, technically credible OT/IIoT anomaly detection specialist that has proven its worth through two acquisitions in five years without losing its Leipzig technology base; smaller in scale than category leaders Dragos, Claroty, and Nozomi Networks, making it a reasonable fit for EU-based critical infrastructure buyers rather than a default global choice.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Landis+Gyr press release - Rhebo acquisition (2021)",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo GmbH: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Rhebo | OT Security Made Simple | NIDS for OT & ICS — Everfield has signed a definitive agreement to acquire Rhebo. The acquisition marks Everfield’s further investment in OT security and strengthens its presence in the DACH region.",
+    "url": "https://www.rhebo.com/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo | OT Security Made Simple | OT Angriffserkennung & NIDS — \"Unser wichtigstes Ziel ist es, Einschnitte und Sicherheitsrisiken in der Stromversorgung für die Monheimer Bürgerinnen und Bürger zu vermeiden. Mit dem Sicherheitskonzept von Rhebo fühlen wir uns gut gerüstet gegen die wachsende Gefahr von Cyberangriffen.\"",
+    "url": "https://www.rhebo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo OT & IIoT Security - LinkedIn 日本 — Rhebo provides simple and effective cybersecurity solutions for Operational Technology and distributed industrial assets for the energy sector, critical infrastructure and manufacturing.",
+    "url": "https://jp.linkedin.com/company/rhebo",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo | OT Security Made Simple | OT Angriffserkennung & NIDS — Rhebo unterstützt Unternehmen entlang des gesamten Lebenszyklus der OT-Cybersicherheit, von der anfänglichen Risikoanalyse bis hin zum gemanagten OT-Monitoring mit Anomalie- und Angriffserkennung.",
+    "url": "https://www.rhebo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo OT & IIoT Security | LinkedIn — Rhebo provides simple and effective cybersecurity solutions for Operational Technology and distributed industrial assets for the energy sector, critical infrastructure and manufacturing.",
+    "url": "https://jp.linkedin.com/company/rhebo",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo - Cyber Defense Genius — Smart-metering giant Landis+Gyr acquired Rhebo in January 2021 specifically to strengthen cybersecurity in its smart-grid and metering products, keeping Rhebo as a distinct subsidiary rather than folding it into an existing product line.",
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Landis+Gyr Announces Sale of Rhebo to Everfield — Apr 30, 2026 · Rhebo’s solutions help industrial companies and operators detect anomalies and cyber threats across OT networks and IIoT edge devices without interfering with ongoing operations. Rhebo has been part of Landis+Gyr Group since 2021.",
+    "url": "https://www.landisgyr.com/us/en/home/news-media/newsroom/2026/Landis-Gyr-Announces-Sale-of-Rhebo-to-Everfield",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo | Download | Success Stories & Case Studies — Success Stories & Case Studies EWR Netz: Securing The Energy Supply Of 64,000 People Success Stories & Case Studies Leipziger Wasserwerke: Verification of network segmentation at a German water utility Success Stories & Case Studies Mega Monheim: Defense-in-Depth in the OT networks",
+    "url": "https://www.rhebo.com/en/download-categories/success-storys-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo | Video | Case Studies — At the enviaTel data center, Rhebo's network monitoring continuously monitors the communication within the building automation, which ensures the reliable operation of the servers, from the locking system to the fire protection.",
+    "url": "https://www.rhebo.com/en/video-categories/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Story: Rhebo - YouTube — How do you scale industrial cybersecurity without losing control of growth?In this customer story, Rhebo shows how invisible risks in critical infrastructure...",
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "pass": 3
+   },
+   {
+    "quote": "The developers of the Rhebo Industrial Protector from Leipzig ... — Jul 13, 2017 · Industry 4.0 is the future. But digital networking also creates risks. Rhebo GmbH has developed a product that monitors digital systems in industrial environments and identifies, reports and documents anomalies.",
+    "url": "https://www.kfw.de/stories/economy/innovation/unternehmensportraet-gruender-rhebo/",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo: Acquired by Everfield & $4.01M Funding | Mandos — Nov 18, 2026 · Rhebo was acquired by Everfield in 2026 and has about 27 employees. See recent company activity, products, competitors, latest funding, hiring and Mandos Momentum data.",
+    "url": "https://mandos.io/data/companies/rhebo",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo GmbH: Revenue, Competitors, Alternatives - growjo.com — Rhebo GmbH top competitors are QuantiTech, ChipRewards and Dynetics Technical Solutions and they have annual revenue of $3.8M and 33 employees.",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo 2026 Company Profile: Valuation, Investors, Acquisition ...Rhebo GmbH – Competitor List & Expansion Signals – 2026Rhebo - Products, Competitors, Financials, Employees ...Rhebo Information - RocketReachRhebo - 2025 Company Profile, Team, Funding, Competitors ... — Information on acquisition, funding, investors, and executives for Rhebo. Use the PitchBook Platform to explore the full profile. ",
+    "url": "https://pitchbook.com/profiles/company/161920-54",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo GmbH – Competitor List & Expansion Signals – 2026 — Discover Rhebo GmbH's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/rhebo-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo - Products, Competitors, Financials, Employees ... — Rhebo serves sectors including waste-to-energy plants, manufacturing, utilities, food and beverage, energy storage, pharmaceuticals, chemicals, water treatment, oil and gas, renewable energy, and healthcare. It was founded in 2014 and is based in Leipzig, Germany.",
+    "url": "https://www.cbinsights.com/company/rhebo",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "RAD (@RADdatacomms) / Posts / X Join us for a RAD-Rhebo webinar on protection and visibility in substations and Distributed Energy Resources (DER), April 15, 12pm UTC. Reserve your seat here: hubs.la/Q0460k8Y0",
+    "url": "https://x.com/raddatacomms",
+    "pass": 3
+   },
+   {
+    "quote": "sketch for Rhebo! - x.com Apr 14, 2026 · 🔞Perv (@myoukky). 236 likes. sketch for Rhebo!",
+    "url": "https://x.com/myoukky/status/2044103107257540843",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Rhebo OT & IIoT Security | LinkedIn Rhebo provides simple and effective cybersecurity solutions for Operational Technology and distributed industrial assets for the energy sector, critical infrastructure and manufacturing.",
+    "url": "https://www.linkedin.com/company/rhebo",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo OT Security - LinkedIn The dedicated OT network security monitoring with anomaly & intrusion detection of Rhebo OT Security ensures both OT visibility and the continuous monitoring of the OT communication.",
+    "url": "https://www.linkedin.com/products/rhebo-ot-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Beitrag von Rhebo OT & IIoT Security - LinkedIn Deutschland As a fast-growing, innovative IT start-up with a future-oriented vision and a highly qualified and open-minded team, Rhebo offers me an inspiring environment that motivates me to contribute my...",
+    "url": "https://de.linkedin.com/posts/rhebo_welcome-to-the-team-klari-apel-as-our-activity-6952925037620289536-bHsa",
+    "pass": 3
+   },
+   {
+    "quote": "Rhebo IIoT Security - LinkedIn Combining powerful communication monitoring with anomaly and intrusion detection, Rhebo IIoT Security establishes visibility and cybersecurity in high-value distributed IIoT assets.",
+    "url": "https://www.linkedin.com/products/rhebo-iot-device-protection",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "RHEBO Events Styling Services - Facebook RHEBO Events Styling Services. 175 followers · 3 talking about this. For Booking ang Inquiries just message or Contact me 09677769406 Hair & Make-Up artist",
+    "url": "https://www.facebook.com/p/RHEBO-Events-Styling-Services-61566868581582/",
+    "pass": 3
+   },
+   {
+    "quote": "REBO SA | Port-au-Prince - FacebookRHEBO Events Styling Services - FacebookFacebook REBO SA, Port-au-Prince. 18,219 followers · 2 talking about this · 679 were here. Established in 1970 - REBO is a Haitian brand mostly known for its high quality coffee. Feb 27, 2026 · RHEBO Events Styling Services. 175 likes. For Booking ang Inquiries just message or Contact me 09677769406 Hair & Make-Up artist 5.",
+    "url": "https://www.facebook.com/ReboSAHaiti/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.rhebo.com/en/home",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/664467277be2b08102448586/6787eab6b510a07a7b943bd2_Industry_Manufacturing.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/rhebo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rebomix.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://raybow.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/rhebo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cyberdefensegenius.com/company/rhebo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rebo-group.us/case-study/cost-savings-through-innovation-how-our-manufacturing-expertise-delighted-a-customer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mandos.io/data/companies/rhebo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://growjo.com/company/Rhebo_GmbH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/161920-54",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/rhebo-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/raddatacomms",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rhebo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/rhebo-ot-security/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/rhebo_welcome-to-the-team-klari-apel-as-our-activity-6952925037620289536-bHsa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/rhebo-iot-device-protection",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/RHEBO-Events-Styling-Services-61566868581582/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ReboSAHaiti/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/myoukky/status/2044103107257540843",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Rhebo 日本 導入",
+   "results": [
+    "https://www.rhebo.com/en/home",
+    "https://www.rhebo.com/",
+    "https://jp.linkedin.com/company/rhebo",
+    "https://rebomix.com/",
+    "https://www.eisai.co.jp/news/2026/news202662.html",
+    "https://prtimes.jp/main/html/rd/p/000000242.000013608.html",
+    "https://response.jp/article/2026/12/01/419630.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rhebo 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://raybow.com/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.roche-diagnostics.jp/about/company",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.ucbjapan.com/about-ucb/summary",
+    "https://www.b-zone.biz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rhebo Japan",
+   "results": [
+    "https://www.rhebo.com/en/home",
+    "https://www.rhebo.com/",
+    "https://jp.linkedin.com/company/rhebo",
+    "https://cyberdefensegenius.com/company/rhebo/",
+    "https://www.landisgyr.com/us/en/home/news-media/newsroom/2026/Landis-Gyr-Announces-Sale-of-Rhebo-to-Everfield",
+    "https://www.cybersecurityintelligence.com/rhebo-3796.html",
+    "https://revo-international.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rhebo manufacturing customer case study",
+   "results": [
+    "https://www.rhebo.com/en/download-categories/success-storys-case-studies",
+    "https://www.rhebo.com/en/video-categories/case-studies",
+    "https://www.youtube.com/watch?v=reuS9HSpytY",
+    "https://www.rebo-group.us/case-study/cost-savings-through-innovation-how-our-manufacturing-expertise-delighted-a-customer/",
+    "https://www.kfw.de/stories/economy/innovation/unternehmensportraet-gruender-rhebo/",
+    "https://www.iotusecase.com/en/companies/rhebo-ot-and-iiot-security",
+    "https://www.infor.com/customer-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rhebo white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rhebo founded funding employees revenue",
+   "results": [
+    "https://mandos.io/data/companies/rhebo",
+    "https://growjo.com/company/Rhebo_GmbH",
+    "https://pitchbook.com/profiles/company/161920-54",
+    "https://compworth.com/company/rhebo-gmbh",
+    "https://www.cbinsights.com/company/rhebo",
+    "https://rocketreach.co/rhebo-profile_b59708a7f6214336",
+    "https://tracxn.com/d/companies/rhebo/__hPrBOAxmfyynidVJNPIJv0u6uHE0LGsKhfhLkcuHtKw"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Rhebo",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/生徒会",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/beloved_tomoka/n/na4603dc493f8",
+    "https://note.com/osirius3150/n/n164c9a6f7cf8",
+    "https://note.com/powerpoint_jp/n/nef4eb14dc50f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Rhebo",
+   "results": [
+    "https://x.com/raddatacomms",
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2116470247012106274",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://jf.x.com/images/media-preview/2106053861144408253",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Rhebo",
+   "results": [
+    "https://www.linkedin.com/company/rhebo",
+    "https://www.linkedin.com/products/rhebo-ot-security/",
+    "https://de.linkedin.com/posts/rhebo_welcome-to-the-team-klari-apel-as-our-activity-6952925037620289536-bHsa",
+    "https://www.linkedin.com/products/rhebo-iot-device-protection",
+    "https://www.linkedin.com/products/rhebo-managed-protection",
+    "https://www.linkedin.com/in/todd-wiedman",
+    "https://www.linkedin.com/posts/rhebo_what-happens-when-an-attacker-compromises-activity-7531663036504236032-t06y"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Rhebo",
+   "results": [
+    "https://www.facebook.com/p/RHEBO-Events-Styling-Services-61566868581582/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/ReboSAHaiti/",
+    "https://www.facebook.com/people/RHEBO-Events-Styling-Services/61566868581582/",
+    "https://www.facebook.com/pages/RH-E-BO/113972551599798/",
+    "https://www.facebook.com/michael.reboroso.3/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rhebo note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.rhebo.com/en/home",
+    "https://note.com/pablo_ceo/n/n45ff8eb75f1c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rhebo X 投稿",
+   "results": [
+    "https://www.rhebo.com/en/home",
+    "https://www.rhebo.com/",
+    "https://www.youtube.com/channel/UCvswbU5ip2oZ6UhNoRZf3LQ",
+    "https://x.com/myoukky/status/2044103107257540843",
+    "https://x.com/myoukky/status/1777378228618862833",
+    "https://x.com/rubeo_dayo/status/2126273693106176242",
+    "https://x.com/seiheki_robo/status/1997262785227653616"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

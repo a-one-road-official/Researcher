@@ -1,0 +1,429 @@
+{
+ "name": "株式会社エス・ティ・シー",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T11:09:14.633267+00:00",
+ "official_url": "https://www.stctokyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "ロジャーリッター",
+    "url": "https://www.stctokyo.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "欧州の工作機械、工具、輸入販売",
+    "url": "https://www.stctokyo.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒194-0013 東京都町田市原町田1-14-4 HL MACHIDA 202号室",
+    "url": "https://www.stctokyo.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "Klosbachstr. 67, Postfach, 8032 Zurich, Swizerland",
+    "url": "https://www.stctokyo.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒194-0013　東京都町田市原町田1-14-4 HL MACHIDA 202号室",
+    "url": "https://www.stctokyo.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "機械技術と最新の電子技術を組み合わせた、時代のニーズに合わせた製品のラインナップをご⽤意しております",
+    "url": "https://www.stctokyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "時代のニーズに合わせた製品のラインナップをご⽤意しております",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "SCHAUBLIN 102 旋盤は、その品質が世界中で認められている実績のある製品です",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "収納、作業台、ワークベンチ、キャビネットなどの製品を提供しています",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "VOCフリー製品を中心とした地球環境に優しい洗剤を取り扱っています",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療・ジュエリー等の複雑で高精度な加工ができる工作機械です",
+    "url": "https://www.stctokyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や微細な部品の加工に適しており、精密な時計部品や医療部品、ジュエリー業界などの製造に広く導入されています",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療・ジュエリー等の複雑で高精度な加工ができる工作機械です",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車産業や航空宇宙産業、医療機器産業などで需要があります",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療用合金（1.4441IMPLANT、Chronifer465KL、455KL）",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連、工場でご愛顧頂いております",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "チタン（Grade4等）",
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お問い合わせ - 株式会社エス・ティ・シー — お問い合わせ - 株式会社エス・ティ・シー 株式会社エス・ティ・シー https://www.stctokyo.co.jp > contact",
+    "url": "https://www.stctokyo.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "木村 俊一 - 株式会社 エス ・ ティ ・ シー - 代表取締役 | LinkedIn 木村 俊一 - 株式会社 エス ・ ティ ・ シー - 代表取締役 | LinkedIn LinkedIn https://jp.linkedin.com > 俊一-木村-1609847b",
+    "url": "https://jp.linkedin.com/in/%E4%BF%8A%E4%B8%80-%E6%9C%A8%E6%9D%91-1609847b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.stctokyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/hero-pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/FLEURY.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/bumotec.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/schaublin.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/strausak.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/tajmac.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/lista.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/L.klein.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.stctokyo.co.jp/img/products/bio.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://softwaretechnology.co.jp/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://staff-creative.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stcnet.co.jp/company/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://suntrust-stc.co.jp/contact-entry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stc-toyooka.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E4%BF%8A%E4%B8%80-%E6%9C%A8%E6%9D%91-1609847b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エス・ティ・シー 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.stctokyo.co.jp/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.xeffect.com/small/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://newji.ai/procurement-purchasing/manufacturing-methods-and-considerations-for-small-batch-prototyping/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "エス・ティ・シー 会社概要 事業内容",
+   "results": [
+    "https://softwaretechnology.co.jp/overview/",
+    "https://staff-creative.co.jp/company/",
+    "https://www.stcnet.co.jp/company/",
+    "https://job.mynavi.jp/27/pc/search/corp110500/outline.html",
+    "https://www.stc-sew.co.jp/corporate-outline/",
+    "https://suntrust-stc.co.jp/company/",
+    "https://stc-jp.net/about.html",
+    "https://t.co/kGm7EOiC6A",
+    "https://www.stctokyo.co.jp/company.html",
+    "https://suntrust-stc.co.jp/service/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "エス・ティ・シー お問い合わせ メール",
+   "results": [
+    "https://www.stctokyo.co.jp/contact.html",
+    "https://suntrust-stc.co.jp/contact-entry/",
+    "https://www.stc-toyooka.com/contact",
+    "http://www.stc-jp.net/contact.php",
+    "https://www.stc.group/jp/contact",
+    "https://www.stjapan.co.jp/contactus",
+    "https://www.stc-consul.com/contact-us/",
+    "https://www.soliton.co.jp/support/contact/form_stc.php",
+    "https://stc-6600.jp/form.php",
+    "https://sct-ci.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com エス・ティ・シー",
+   "results": [
+    "https://note.com/shionsankan/n/n773eaff008df",
+    "https://note.com/skillshift/n/n00c6019d1a5b",
+    "https://note.com/calm_phlox701/n/n8c673edf9cd5",
+    "https://note.com/tag/vm/investment_money/company-2685",
+    "https://note.com/proper_ivy625/n/na601272b4c86",
+    "https://note.com/bricscad/n/n578a3a9bbb41",
+    "https://note.com/dr_yutai/n/n610efef14a86",
+    "https://note.com/clever_rue7260/n/n43ad98895ecd",
+    "https://note.com/mgsk_kwbk/n/n30aaf9bdf58d",
+    "https://note.com/proper_ivy625/n/n15e2032eb26d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com エス・ティ・シー",
+   "results": [
+    "https://x.com/shimapatobu/status/2087736901893570927",
+    "https://x.com/shimapatobu/status/2040302846860534219",
+    "https://x.com/stw_travel",
+    "https://x.com/025Shizuka/status/2047988346593710245",
+    "https://x.com/andst_official/status/1748178464736231672",
+    "https://x.com/andst_official/status/1729102114956406926",
+    "https://x.com/EsteeLauder_JP/status/925512715866660865?ref_src=twsrc%5Etfw",
+    "https://x.com/gamegetnavi/status/2125773538934272394",
+    "https://x.com/andst_official/status/1767894629834465645",
+    "https://x.com/shigetsfa/status/2119961204626223329"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com エス・ティ・シー",
+   "results": [
+    "https://jp.linkedin.com/in/%E4%BF%8A%E4%B8%80-%E6%9C%A8%E6%9D%91-1609847b",
+    "https://jp.linkedin.com/in/toshiaki-asahi-84042818b",
+    "https://jp.linkedin.com/pub/dir/%E4%BF%8A%E4%B8%80/%E6%9C%A8%E6%9D%91/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Shunichi/Kimura",
+    "https://jp.linkedin.com/in/%E6%99%B4%E8%A1%8C-%E5%92%8C%E7%94%B0-8a388690",
+    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%A8%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%83%BC%E3%83%94%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%81%E3%83%AF%E3%82%A4%E3%82%A8%E3%83%AB%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%BC%E3%82%B7%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%AB%E3%82%A2%E3%82%A4%E3%82%A8%E3%83%8C%E3%82%A8%E3%83%95%E3%82%A4%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC-7516228130639122432-aog2f/",
+    "https://www.linkedin.com/company/aquent",
+    "https://jp.linkedin.com/pub/dir/Shunichi/Kimura/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Toshiaki/Asahi"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com エス・ティ・シー",
+   "results": [
+    "https://www.facebook.com/100046564223185/posts/stc%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%A8%E3%83%BC%E3%82%BA%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%AB%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%A7%E4%B8%80%E7%B7%92%E3%81%AB%E5%83%8D%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%E3%81%9D%E3%82%93%E3%81%AAstc%E3%81%AE%E9%A1%94%E3%81%A7%E3%81%82%E3%82%8B%E4%BA%BA%E4%BA%8B%E9%83%A8%E6%8E%A1%E7%94%A8%E9%83%A8%E9%9A%8A%E3%81%9D%E3%81%AE%E5%90%8D%E3%82%82%E3%82%B5%E3%82%A4%E3%83%A8%E3%83%BC%E3%82%BA%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%92%E5%8F%96%E6%9D%90%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E5%86%99%E7%9C%9F%E3%81%AE%E6%96%B9/440575147791545/",
+    "https://www.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B7%E3%83%BC/462863433811411",
+    "https://www.facebook.com/st.trigger/",
+    "https://www.facebook.com/NHSpartanNation/videos/1490429592983806/",
+    "https://www.facebook.com/STJOHNCLARKSVILLE/videos/theres-no-greater-love-than-god-dr-alvin-miller-pastor-st-john-clarksville/1131279336530769/",
+    "https://www.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B7%E3%83%BC/1380561652256565",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%82%B7%E3%83%BC%E3%83%86%E3%82%A3-61569077113634/",
+    "https://www.facebook.com/CPLT20/videos/highlights-trinbago-knight-riders-vs-st-kitts-nevis-patriots-cpl-2025/756620513825489/",
+    "https://www.facebook.com/stjapan.stgenetics/",
+    "https://www.facebook.com/pages/エスティーシー株式会社/669773989545740/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "エス・ティ・シー note 社長",
+   "results": [
+    "https://note.com/rstc_nonaka",
+    "https://note.com/p2m_group/m/mf7b7a0258369",
+    "https://note.com/tag/%E3%83%AA%E3%83%84%E3%82%A2%E3%83%B3STC",
+    "https://note.com/rstc_nonaka/n/nf9640dcb4244",
+    "https://note.com/rstc_nonaka/n/nd5ad8f05ab31",
+    "https://note.com/export_control/n/nef92e045416d",
+    "https://www.stctokyo.co.jp/",
+    "https://note.com/ritsuan_stc/n/n32f6a9763434",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "エス・ティ・シー X 投稿",
+   "results": [
+    "https://x.com/stc",
+    "https://www.stctokyo.co.jp/",
+    "https://www.stcnet.co.jp/",
+    "https://www.instagram.com/stc_saiyoz/",
+    "https://www.youtube.com/watch?v=9vxZs8dGRGA&vl=ja",
+    "https://www.reddit.com/r/Daytrading/comments/1sp9uta/alertsify_stc_orphaned_position_issues/?tl=ja",
+    "https://softwaretechnology.co.jp/news/",
+    "https://suntrust-stc.co.jp/contact-entry/",
+    "https://www.threads.com/@stc_saiyoz",
+    "https://x.com/stchips"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像9件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像9件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像9件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像9件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式3頁／PDF・画像9件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像9件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像9件／外部9頁・検索9回）"
+ }
+}

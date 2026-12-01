@@ -1,0 +1,148 @@
+{
+ "name": "FURONTEER",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T11:20:15.288040+00:00",
+ "official_url": "https://furonteer.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Smartphone manufacturing facilities",
+    "url": "https://furonteer.com/",
+    "pass": 1
+   },
+   {
+    "quote": "eco-friendly industrial technology",
+    "url": "https://furonteer.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-MAIL : ethics@furonteer.com",
+    "url": "https://furonteer.com/company",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://furonteer.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://furonteer.com/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://furonteer.com/Company/ci-introduction-section/JPG.zip",
+    "status": "ok",
+    "method": "table"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://fonts.gstatic.com/s/i/productlogos/translate/v14/24px.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://furonteer.com/Main2/ecosystem-section2/7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "FURONTEER 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FURONTEER 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FURONTEER Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FURONTEER manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FURONTEER white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FURONTEER founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com FURONTEER",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com FURONTEER",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com FURONTEER",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com FURONTEER",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FURONTEER note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FURONTEER X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）"
+ }
+}

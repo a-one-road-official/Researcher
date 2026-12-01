@@ -1,0 +1,183 @@
+{
+ "name": "SYNCRON",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T11:25:10.658397+00:00",
+ "official_url": "https://syncron.co.kr/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "can improve productivity, quality and customer satisfaction",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "that inspects for fine defects using precise cameras",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "It provides unique speed and more precise solutions",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise measurement of vague marks or cracks between",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The production line can inspect hundreds or thousands of parts per minute",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "By applying machine vision technology across production facilities,",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "You can download and check the product data.",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy / Terms & Policy",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Syncron Industrial Camera – VIEWORKS, High-Resolution & High-Speed Cameras",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Syncron Industrial Camera",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "SYNCRON’s solutions applied to smart factories",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The production line can inspect hundreds or thousands of parts per minute",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "AUTOMOTIVE PARTS INSPECTION",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "we are solving complex supply chains and defects for OEMs.",
+    "url": "https://syncron.co.kr/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://syncron.co.kr/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "SYNCRON 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNCRON 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNCRON Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNCRON manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNCRON white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNCRON founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SYNCRON",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SYNCRON",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com SYNCRON",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SYNCRON",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNCRON note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNCRON X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}

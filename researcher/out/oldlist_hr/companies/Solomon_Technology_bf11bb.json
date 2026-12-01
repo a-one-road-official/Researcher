@@ -1,0 +1,1434 @@
+{
+ "name": "Solomon Technology",
+ "aliases": [],
+ "context": "旧営業リスト｜工場・物流向け画像AI｜AI送信済み",
+ "researched_at": "2026-12-01T11:25:27.243723+00:00",
+ "official_url": "https://www.solomon-3d.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Solomon excels in industrial automation and augmented intelligence, specializing in AI inspection, process optimization, and empowering frontline workers with AI-powered AR solutions.",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What sets Solomon apart is the rapid AI model training embedded in our systems, allowing users to customize models with minimal time investment. Our strong focus on productivity and innovation positions us at the forefront of industrial AI and 3D vision applications, excelling in defect detection, bin picking, and workforce optimization.",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With a global presence, Solomon delivers tailored solutions to renowned customers across diverse industries, including semiconductor, automotive, medical, luxury goods, logistics, and food & beverage. Our commitment to practical, efficient solutions establishes Solomon as a trusted partner in industrial AI and automation.",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Products | SOLOMON 3D",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "SolMotion is a program for optimized vision guided robotics that automatically recognizes the location of objects and adjusts the robot’s path according.",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "SolVision is a machine vision-based AI inspection system for automated visual inspection and quality control in manufacturing environments. It enables fast defect detection, quality inspection, classification, and OCR using as few as 1–5 sample images for rapid deployment across production lines.",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in touch to find out how Solomon can support your project",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Comments / Project Description",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon addresses complex production and operational challenges for companies across diverse industries such as electronics, manufacturing, food and beverage, pharmaceuticals, textiles, and logistics. Leveraging our innovative",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in touch to find out how Solomon can support your project",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Comments / Project Description",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Product​ Case Studies",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolVision automates tablet and capsule presence/absence inspection on high-speed pharmaceutical packaging lines, identifying filling defects despite reflective blister surfaces.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolMotion combines AI and vision-guided robotics for precise body panel sealing, enhancing quality and efficiency in automotive manufacturing.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolMotion AI optimizes automotive assembly by detecting randomly placed auto parts with precision, regardless of orientation, using vision guided robotics.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolMotion offers precise and continuous laser marking with AI-based 3D scanning technology, enabling real-time part positioning for robots to identify and mark objects accurately.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "A multinational manufacturer automated CNC machine tending with AccuPick. The robotic bin picking system detects unpolished metal workpieces, generates 3D picking coordinates, and guides the robot for precise bin picking and placement.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens achieved precise, collision-free robotic handling of steel switchgear parts with a 6-second cycle time using Solomon’s AccuPick AI bin picking system.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AccuPick + SolScan enhance bin picking for a European auto parts manufacturer, cutting cycle time to 1.6 seconds and boosting efficiency with rapid AI training.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated eggshell inspection helps producers maintain consistent quality grading on high-speed production lines. SolVision uses deep learning to detect cracks and pores, classify eggs by shell condition, and reduce reliance on manual inspection.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-Based Processed Food Inspection for Conveyor Production Lines",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolVision uses AI-based machine vision to inspect processed foods on moving conveyor lines, identifying visual defects such as overcooking, burning, grease, and conjoined products despite variations in appearance and position.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Product Label Inspection with OCR and Defect Detection",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolVision combines AI-based OCR and defect detection to inspect electronics product labels, identify damaged characters, and digitize printed information for production and inventory management.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in touch to find out how Solomon can support your project",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Comments / Project Description",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "for industrial automation and process optimization. With our award-winning suite of AI-powered",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Solomon is committed to boosting productivity, profitability, and operational efficiency for our customers.",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": ". These include defect detection, vision guided robotics, bin picking, machine tending, depalletizing, and empowering frontline workers with",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon provides cutting-edge",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", supported by our international team of expert field application engineers. We offer a full range of project support services, from feasibility studies and",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "free proof of concept",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "to guidance on complex automation challenges, ensuring your success and helping you to achieve your project goals.",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Headquartered in Taipei, with branch offices and affiliates in North America, Europe, LATAM, and across Asia-Pacific, Solomon delivers comprehensive",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "for our AI and 3D vision solutions, and we are dedicated to continue providing our world-leading industrial AI solutions to customers globally.",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in touch to find out how Solomon can support your project",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Comments / Project Description",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon introduces its “Super Vision” humanoid robot, designed for AI vision and automated inspection, combining advanced 3D vision technology with NVIDIA Jetson to enable high-precision industrial applications.",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet Solomon, the humanoid robot equipped with Solomon AI and 3D Vision technology, running on NVIDIA Jetson. Leveraging few-shot learning adaptive AI vision and vision-language models (VLM), this redefines automation and precision inspection, enabling Solomon to:",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "✅ Identify & pick up prescription contact lenses using QR code scanning",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in touch to find out how Solomon can support your project",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Comments / Project Description",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in touch to find out how Solomon can support your project",
+    "url": "https://www.solomon-3d.com/news-events/company-news/accupick-3d-vision-nvidia-isaac/",
+    "pass": 1
+   },
+   {
+    "quote": "Comments / Project Description",
+    "url": "https://www.solomon-3d.com/news-events/company-news/accupick-3d-vision-nvidia-isaac/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.solomon-3d.com/news-events/company-news/accupick-3d-vision-nvidia-isaac/",
+    "pass": 1
+   },
+   {
+    "quote": ", a state enterprise that manufactures and distributes tobacco for local consumption and export.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "TAOT had a specific requirement for a solution to enable their Comau robots to pick boxes that were randomly positioned in sets of one, two, or three at a time, and transfer them onto an adjacent conveyor belt. However, managing the entire fleet of robots was challenging due to unstable lighting conditions and the irregular placement of boxes during the handling process.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Successfully integrated a previously unsupported robot brand with a PLC for efficient control",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how our automated bin picking solution AccuPick successfully detects, picks, and places semi-transparent items with speed, precision, and efficiency.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "AccuPick enhances automotive component manufacturing with automated gear loading. The AI-driven vision system ensures precise picking and collision avoidance.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Get in touch to find out how Solomon can support your project",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Comments / Project Description",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical blister packaging, also known as push-through packaging (PTP), protects tablets and capsules from moisture while providing convenient individual doses. These packages typically consist of transparent PVC, aluminum foil backing, and PVDC barrier layers to reduce moisture permeability.",
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "High-speed PTP production lines process thousands of tablets or capsules per hour, requiring consistent inspection of individual blister cavities. Occasional filling errors, including empty cavities and defective tablets or capsules, can compromise packaging quality. Reliable inspection is essential to identifying these defects before products proceed through subsequent production stages.",
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon excels in industrial automation and augmented intelligence, specializing in AI inspection, process optimization, and empowering frontline workers with AI-powered AR solutions.",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What sets Solomon apart is the rapid AI model training embedded in our systems, allowing users to customize models with minimal time investment. Our strong focus on productivity and innovation positions us at the forefront of industrial AI and 3D vision applications, excelling in defect detection, bin picking, and workforce optimization.",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With a global presence, Solomon delivers tailored solutions to renowned customers across diverse industries, including semiconductor, automotive, medical, luxury goods, logistics, and food & beverage. Our commitment to practical, efficient solutions establishes Solomon as a trusted partner in industrial AI and automation.",
+    "url": "https://www.solomon-3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon offers a range of innovative augmented intelligence and industrial automation solutions, software, and systems, that deliver",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "SolVision is a machine vision-based AI inspection system for automated visual inspection and quality control in manufacturing environments. It enables fast defect detection, quality inspection, classification, and OCR using as few as 1–5 sample images for rapid deployment across production lines.",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon Robotics Suite is a unified AMR control system that combines SolRobo for robot control and SolSim for simulation in a connected Sim-to-Real workflow for industrial automation.",
+    "url": "https://www.solomon-3d.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon addresses complex production and operational challenges for companies across diverse industries such as electronics, manufacturing, food and beverage, pharmaceuticals, textiles, and logistics. Leveraging our innovative",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial AI technology",
+    "url": "https://www.solomon-3d.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-based yarn inspection with SolVision identifies irregular defects such as knots, stains, and color inconsistencies, supporting automated quality control in textile manufacturing.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolMotion combines AI and vision-guided robotics for precise body panel sealing, enhancing quality and efficiency in automotive manufacturing.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolMotion vision guided robotics enables AI-driven automation of rail edge trimming, enhancing efficiency and supply in railway manufacturing.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Assembly Using Vision Guided Robotics + AI",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "SolMotion AI optimizes automotive assembly by detecting randomly placed auto parts with precision, regardless of orientation, using vision guided robotics.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "A sanitary equipment manufacturer automated plastic part transfer with AccuPick, using 3D bin picking to identify changing part positions and guide a UR10 cobot through the picking workflow.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "A multinational manufacturer automated CNC machine tending with AccuPick. The robotic bin picking system detects unpolished metal workpieces, generates 3D picking coordinates, and guides the robot for precise bin picking and placement.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AccuPick + SolScan enhance bin picking for a European auto parts manufacturer, cutting cycle time to 1.6 seconds and boosting efficiency with rapid AI training.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated eggshell inspection helps producers maintain consistent quality grading on high-speed production lines. SolVision uses deep learning to detect cracks and pores, classify eggs by shell condition, and reduce reliance on manual inspection.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-Based Processed Food Inspection for Conveyor Production Lines",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "for industrial automation and process optimization. With our award-winning suite of AI-powered",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial AI and 3D vision applications",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial AI solutions",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "for our AI and 3D vision solutions, and we are dedicated to continue providing our world-leading industrial AI solutions to customers globally.",
+    "url": "https://www.solomon-3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon introduces its “Super Vision” humanoid robot, designed for AI vision and automated inspection, combining advanced 3D vision technology with NVIDIA Jetson to enable high-precision industrial applications.",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "develops AI vision and 3D vision systems for industrial automation, enabling advanced robotics and inspection applications in complex industrial environments.",
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/news-events/company-news/accupick-3d-vision-nvidia-isaac/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/news-events/company-news/accupick-3d-vision-nvidia-isaac/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "combines AI deep learning with machine vision for automated depalletizing by picking and placing multiple boxes at a time. In the TAOT warehouse, AccuPick enabled the Comau robots to use multiple suction grippers based on the surface area detected by the camera. Even with limited space for placement, AccuPick located the boxes, removed them from the pallet, and placed them in the desired location.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI-based material handling system optimizes automotive assembly and kitting with a fully automated assembly line, reducing cycle times to under 5 seconds.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "AccuPick enhances automotive component manufacturing with automated gear loading. The AI-driven vision system ensures precise picking and collision avoidance.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how AccuPick solved complex small parts bin picking for a leading aerospace manufacturer. Read our case study on automated kitting efficiency with AI.",
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "High-speed PTP production lines process thousands of tablets or capsules per hour, requiring consistent inspection of individual blister cavities. Occasional filling errors, including empty cavities and defective tablets or capsules, can compromise packaging quality. Reliable inspection is essential to identifying these defects before products proceed through subsequent production stages.",
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "SolVision performs automated presence/absence inspection by identifying individual blister cavities and verifying their contents. The system detects empty cavities and classifies visible tablet or capsule defects, helping operators identify nonconforming products during packaging inspection.",
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com",
+    "pass": 1
+   },
+   {
+    "quote": "Solomon excels in industrial automation and augmented intelligence, specializing in AI inspection, process optimization, and empowering frontline workers with AI-powered AR solutions.",
+    "url": "https://www.solomon-3d.com",
+    "pass": 1
+   },
+   {
+    "quote": "What sets Solomon apart is the rapid AI model training embedded in our systems, allowing users to customize models with minimal time investment. Our strong focus on productivity and innovation positions us at the forefront of industrial AI and 3D vision applications, excelling in defect detection, bin picking, and workforce optimization.",
+    "url": "https://www.solomon-3d.com",
+    "pass": 1
+   },
+   {
+    "quote": "With a global presence, Solomon delivers tailored solutions to renowned customers across diverse industries, including semiconductor, automotive, medical, luxury goods, logistics, and food & beverage. Our commitment to practical, efficient solutions establishes Solomon as a trusted partner in industrial AI and automation.",
+    "url": "https://www.solomon-3d.com",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Get a free pricing estimate for our advanced 3D vision and industrial AI solutions. Fill out the form to get started.",
+    "url": "https://www.solomon-3d.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "With a global presence, Solomon delivers tailored solutions to renowned customers across diverse industries, including semiconductor, automotive, medical, luxury goods, logistics, and F&B. Our commitment to practical, efficient solutions establishes Solomon as a trusted partner in industrial AI and automation.",
+    "url": "https://www.solomon-3d.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing | SOLOMON 3D",
+    "url": "https://www.solomon-3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Solutions",
+    "url": "https://www.solomon-3d.com/industries/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.solomon-3d.com/industries/manufacturing/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Reflective aluminum surfaces and subtle color differences complicate coffee capsule packaging inspection. SolVision uses AI-based machine vision to verify capsule types, detect missing capsules, and identify incorrect tray arrangements.",
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical blister packaging, also known as push-through packaging (PTP), protects tablets and capsules from moisture while providing convenient individual doses. These packages typically consist of transparent PVC, aluminum foil backing, and PVDC barrier layers to reduce moisture permeability.",
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "Reflective aluminum surfaces and subtle color differences complicate coffee capsule packaging inspection. SolVision uses AI-based machine vision to verify capsule types, detect missing capsules, and identify incorrect tray arrangements.",
+    "url": "https://www.solomon-3d.com/industries/food-and-beverage/",
+    "pass": 1
+   },
+   {
+    "quote": "Master technical SEO, programmatic content strategies, and organic acquisition frameworks.",
+    "url": "https://www.solomon.technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Settuna is a smart seating arrangement app...",
+    "url": "https://www.solomon.technology/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Solutions Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Solutions Revenue",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Solomon Technology Solutions",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Solomon Technology Solutions?",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Solutions generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Solomon Technology Solutions have?",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology (TPE:2359) Revenue",
+    "url": "https://stockanalysis.com/quote/tpe/2359/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Revenue",
+    "url": "https://stockanalysis.com/quote/tpe/2359/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology had revenue of 1.03B TWD in the quarter ending September 30, 2026, with 11.45% growth. This brings the company's total for the last twelve months to 4.43B, up 5.84% year-over-year. In the year 2025, Solomon Technology had annual revenue of 4.25B with 21.27% growth. That makes Solomon Technology the 20,558th largest company in the world by revenue and 801st in Taiwan.",
+    "url": "https://stockanalysis.com/quote/tpe/2359/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/tpe/2359/revenue/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "台湾の工業向けAI製品メーカーSOLOMONが日本に本格参入 アウトソーシングテクノロジー、「META-aivi」の販売を開始",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アウトソーシングテクノロジー（本社：東京都千代田区、代表取締役社長：笠井 嘉明、以下OSTech） は、先進のAIを内蔵したマシンビジョン製品による顧客の生産性や利益の向上を目指し、Solomon Technology Corporation（本社：台湾台北市、董事長：陳 政隆、以下SOLOMON）と販売代理店契約を締結したことを発表いたします",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "今回、取り扱う製品「META-aivi」は日本市場へ初の導入となります",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、日本国内の顧客に対して産業用AIおよび拡張知能の分野で最適な価値提供を目指してまいります",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "優れたエンジニアが多く所属し、日本の製造業で広大なネットワークと多くの実績を持つアウトソーシングテクノロジー様とのパートナーシップを心より喜ばしく感じております",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "アウトソーシングテクノロジー様の「現場伴走型支援」と、当社の「産業用AIテクノロジー」のコラボレーションは、日本のあらゆるお客様の現場における様々なデジタル変革を成功に導くものであることを確信しております",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "この様な形で日本の産業発展に寄与できることは、弊社にとって大変意義があることです",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区丸の内一丁目８番３号 丸の内トラストタワー本館16・17階",
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology日本株式会社（東京都世田谷区） 概要 - 企業情報",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology日本株式会社",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "〒154-0014 東京都世田谷区新町2丁目24番15-603号",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "（ソロモンテクノロジー）は東京都世田谷区の企業です",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "法人番号は3010001236242、住所は東京都世田谷区新町2丁目24番15-603号です",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology日本株式会社の求人情報・採用情報を検索",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "求職活動を公的にサポートしてくれる窓口として、正社員、アルバイト、派遣社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、勤務地、賃金、職種などの条件を指定して検索できます",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology日本株式会社の法人番号が指定されたのは2023年（令和5年）6月20日、法人データが国税庁で更新されたのは2026年（令和8年）11月13日です",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "東京都世田谷区新町2丁目24番15-603号",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology日本株式会社 is a joint-stock company (kabushiki gaisha) with its head office in Setagaya-Ku, Tokyo, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Move your site, email, and DNS off GoDaddy onto Microsoft Azure with zero downtime. Faster hosting, real security, and infrastructure you control.",
+    "url": "https://www.solomon.technology/",
+    "pass": 3
+   },
+   {
+    "quote": "New promos, free resources, and launches from the lab. One email, no spam.",
+    "url": "https://www.solomon.technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SOLOMON TECHNOLOGY NIHON K.K. Company Profile | CHIYODA-KU ... — Find company research, competitor information, contact details & financial data for SOLOMON TECHNOLOGY NIHON K.K. of CHIYODA-KU, TOKYO. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.solomon_technology_nihon_kk.719dea7ca56b4288e5fa0430dd0d7725.html",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology | Premium Technology Solutions — Get the latest insights on AI automation, lead generation, and technology strategy delivered to your inbox.",
+    "url": "https://www.solomon.technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology日本株式会社（東京都千代田区） 概要 - 企業情報 — Jun 20, 2023 · Solomon Technology日本株式会社 is a joint-stock company (kabushiki gaisha) with its head office in Chiyoda-Ku, Tokyo, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "pass": 3
+   },
+   {
+    "quote": "About Solomon Technology | R&D Venture Incubation Hub — Solomon Technology is an R&D venture incubation hub building brands, hardware, software, and systems. Learn about our mission, milestones, and portfolio ventures.",
+    "url": "https://www.solomon.technology/about",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Solomon Technology — Book a technical audit to see exactly how we can map your market. Results Solomon Technology has delivered for clients.",
+    "url": "https://www.solomon.technology/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Solutions Revenue, Funding & Valuation — Solomon Technology Solutions was founded in 1979, making it 47 years old. The company has established itself as a significant player in its industry over this time.",
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology (TPE:2359) Revenue - Stock Analysis — 15 hours ago · Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/tpe/2359/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology (TPE:2359) Financials Overview — 3 days ago · Financials overview for Solomon Technology (TPE:2359) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends.",
+    "url": "https://stockanalysis.com/quote/tpe/2359/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Solutions – Overview – Funding, Revenue & G… — Discover Solomon Technology Solutions's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/solomon-technology-solutions",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Solomon Technology Corporation was established in 1973 and ... Apr 22, 2025 · Vision and Outlook: Solomon Technology focuses on technological innovation in AI and 3D vision to pioneer the future of industrial automation. Together with its global customers, the company pursues solutions that dramatically improve productivity and efficiency.",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Solomon Technology Corporation was established in 1973 and has rapidly grown into a global leader in the fields of 3D vision, industrial AI, and augmented intelligence. Its headquarters are in Taiwan.｜MasaT. 武富 正人",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Corporation was established in 1973 and has rapidly grown into a global leader in the fields of 3D vision, industrial AI, and augmented intelligence. Its headquarters are in Taiwan.",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Corporation was established in 1973 and has rapidly grown into a global leader in the fields of 3D vision, industrial AI, and augmented intelligence. Headquartered in Taipei, Taiwan, the company has branches and affiliates across North America, Europe, Latin America, and the Asia-Pacific region.",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Business Scope and Expertise: Solomon develops advanced deep learning software platforms and high-performance 3D cameras for industrial automation and process optimization. Its AI-powered machine vision solutions address diverse industrial needs, including defect detection, vision-guided robotics, bin picking, machine tending, depalletizing, and AR-assisted worker guidance. From manufacturing to t",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Innovative Automation Solutions: Solomon's industrial AI solutions utilize cutting-edge technology, such as SOP (Standard Operating Procedure) verification using AR glasses like the META-aivi AR + AI vision system. An international team of field application engineers provides support at every stage of a project, from feasibility studies and free Proof of Concept (PoC) to guidance on complex automa",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Global Customer Support: Based at its Taipei headquarters, Solomon provides comprehensive AI and 3D vision solutions and support through a global network of partners and system integrators. It offers rapid, localized responses to meet the specific needs of customers in North America, Europe, the Asia-Pacific region, and Latin America.",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Awards and Recognition: Solomon has received numerous awards for its innovative technology, including the Taiwan Excellence 2023, the 2020 Red Dot Award (Best of the Best for Interface Design), and the Vision Systems Design 2019 Innovators Gold Award. The excellence of its AI and 3D vision solutions is internationally recognized. The company will continue to provide world-leading industrial AI sol",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Vision and Outlook: Solomon Technology focuses on technological innovation in AI and 3D vision to pioneer the future of industrial automation. Together with its global customers, the company pursues solutions that dramatically improve productivity and efficiency.",
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Alex Solomon (@AsolomonAlex) / X Sep 4, 2014 · Alex Solomon @AsolomonAlex President/CEO Solomon Technology Solutions Inc. Scottsdale,Arizona solomontech.com",
+    "url": "https://x.com/asolomonalex",
+    "pass": 3
+   },
+   {
+    "quote": "Mike Solomon (@solomania) / X I like technology. I have some notes. Currently Product at @ CodeAndTheory, previously @ Hearst and @ CondeNast. Some of my funny tweets get up to 3 likes.",
+    "url": "https://x.com/solomania",
+    "pass": 3
+   },
+   {
+    "quote": "Peter Solomon (@petesolomon) / X you don’t get a fever from bad technology. you don’t get a warning that you’re sick.",
+    "url": "https://x.com/petesolomon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Solomon Technology - LinkedIn Solomon Technology | 25 followers on LinkedIn. Innovative technology solutions for the future. From AI-powered tools to cutting-edge development. | Architecting the Future. We reject...",
+    "url": "https://www.linkedin.com/company/solomon-technology-llc",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Solutions, Inc. - LinkedIn Solomon Technology Solutions, Inc. | 58 followers on LinkedIn. We are an 8 (a) certified government contractor specializing in Information Operations and Strategic Communication analysis,...",
+    "url": "https://in.linkedin.com/company/solomon-technology-solutions-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technologies Limited | LinkedIn We are serving our clients with solutions in the business Registrations, Translations, Research, Brand Imaging, Technology, Energy, Healthcare, Defense, Cosmetology, Real Estate, Fashion,...",
+    "url": "https://in.linkedin.com/company/solomontechnologieslimited",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SOLOMON Technology Corp | Taipei - FacebookSolomon Technology Ltd - FacebookSolomon AI and 3D Vision | Taipei - FacebookTechTalk With Solomon - Facebook所羅門2025 COMPUTEX｜... - SOLOMON Technology Corp | FacebookSolomon 即將亮相 NVIDIA GTC 2025！ ... - SOLOMON Technology Corp ...AI機器人新紀元：不是未來，就是現在！ 今年在... - SOLOMON Technolo... Jun 24, 2026 · AI機器人新紀元：不是未來，就是現在！ 今年在 COMPUTEX TAIPEI 2026，所羅門 Solomon 將直接展示多項",
+    "url": "https://www.facebook.com/solomon2359/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon Technology Ltd - Facebook Dec 25, 2025 · Solomon Technology Ltd. 146 likes · 1 talking about this. IT Services provider in Trinidad and Tobago",
+    "url": "https://www.facebook.com/SolomonTechnologyLtd/",
+    "pass": 3
+   },
+   {
+    "quote": "Solomon AI and 3D Vision | Taipei - FacebookTechTalk With Solomon - Facebook所羅門2025 COMPUTEX｜... - SOLOMON Technology Corp | FacebookSolomon 即將亮相 NVIDIA GTC 2025！ ... - SOLOMON Technology Corp ...AI機器人新紀元：不是未來，就是現在！ 今年在... - SOLOMON Technolo... Introducing \"Super Vision\" Robots for AI Vision and Automated Inspection! 🤖 Meet Solomon, the humanoid robot equipped with Solomon AI and 3D Vision technol",
+    "url": "https://www.facebook.com/solomon3d/",
+    "pass": 3
+   },
+   {
+    "quote": "TechTalk With Solomon - Facebook所羅門2025 COMPUTEX｜... - SOLOMON Technology Corp | FacebookSolomon 即將亮相 NVIDIA GTC 2025！ ... - SOLOMON Technology Corp ...AI機器人新紀元：不是未來，就是現在！ 今年在... - SOLOMON Technolo... 6 days ago · Addressing students, faculty, and community school youth, Solomon unpacked critical ideas from his latest book, \"Artificial Intelligence: The Last Invention, or the End of Invention?\" SO",
+    "url": "https://www.facebook.com/TechTalkWithSolomon/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.solomon-3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/jp/%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/news-events/company-news/super-vision-humanoid-robot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/news-events/company-news/accupick-3d-vision-nvidia-isaac/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/case-studies/accupick/warehouse-depalletizing-of-randomly-positioned-boxes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/case-studies/solvision/pharmaceutical-blister-pack-inspection-using-ai-vision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/aerospace-and-defense/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/energy-renewables/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/petrochemicals-plastics-and-rubber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/food-and-beverage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/pharmaceuticals-and-medical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon-3d.com/industries/construction/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20600%20600'%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "https://www.solomon-3d.com/wp-content/uploads/xai-vision-automotive-industry-scaled.jpg.pagespeed.ic.B50dHKv3Po.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.solomon-3d.com/wp-content/uploads/ai-vision-manufacturing-industry.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.solomon-3d.com/wp-content/uploads/ai-vision-smart-manufacturing-solutions-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://technology.brexa.com/news/2024/20240315/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idec-fs.com/solomon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.solomon_technology_nihon_kk.719dea7ca56b4288e5fa0430dd0d7725.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon.technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/3010001236242",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomon.technology/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solomoninsight.com/industries/refining/benchmarking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/solomon-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tpe/2359/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tpe/2359/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/asolomonalex",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/solomania",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/petesolomon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/solomon-technology-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/solomon-technology-solutions-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/solomontechnologieslimited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solomon2359/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SolomonTechnologyLtd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solomon3d/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TechTalkWithSolomon/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Solomon Technology 日本 導入",
+   "results": [
+    "https://www.solomon-3d.com/jp/company/",
+    "https://technology.brexa.com/news/2024/20240315/",
+    "https://idec-fs.com/solomon/",
+    "https://www.solomon-3d.com/jp/ホームページ/",
+    "https://prtimes.jp/main/html/rd/p/000000089.000017540.html",
+    "https://prtimes.jp/main/action.php?page=searchkey&search_word=Ｓｏｌｏｍｏｎ　Ｔｅｃｈｎｏｌｏｇｙ日本株式会社",
+    "https://infinity-press.jp/press/68301"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Solomon Technology 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Solomon Technology Japan",
+   "results": [
+    "https://www.solomon-3d.com/jp/company/",
+    "https://www.dnb.com/business-directory/company-profiles.solomon_technology_nihon_kk.719dea7ca56b4288e5fa0430dd0d7725.html",
+    "https://www.solomon.technology/",
+    "https://data-link-plus.com/jp/corporation/3010001236242",
+    "https://www.solomon.technology/about",
+    "https://idec-fs.com/solomon/",
+    "https://www.solomon-3d.com/jp/ホームページ/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Solomon Technology manufacturing customer case study",
+   "results": [
+    "https://www.solomon.technology/case-studies",
+    "https://www.solomon-3d.com/case-studies/",
+    "https://www.solomon-3d.com/industries/manufacturing/",
+    "https://www.solomoninsight.com/industries/refining/benchmarking/",
+    "https://www.solomoninsight.com/assets/files/Data-Quality-and-Benchmarking-Methodology-Whitepaper.pdf",
+    "https://www.solomontech.io/",
+    "https://www.solomon.technology/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Solomon Technology white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.seoreseller.com/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Solomon Technology founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/solomon-technology-solutions-revenue",
+    "https://prospeo.io/c/solomon-revenue",
+    "https://stockanalysis.com/quote/tpe/2359/revenue/",
+    "https://stockanalysis.com/quote/tpe/2359/financials/",
+    "https://compworth.com/company/solomon-technology-solutions",
+    "https://pitchbook.com/profiles/company/57247-93",
+    "https://pitchbook.com/profiles/company/165584-53"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Solomon Technology",
+   "results": [
+    "https://note.com/vueloo_blog/n/nfee246e8a68c?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/vueloo_blog/n/nfee246e8a68c",
+    "https://note.com/fumiya_meguro/n/na3efb767609f?hl=en",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Solomon Technology",
+   "results": [
+    "https://x.com/asolomonalex",
+    "https://x.com/solomania",
+    "https://x.com/petesolomon",
+    "https://x.com/Solomon_3D/status/2059451170041835671",
+    "https://x.com/SolomonMg/status/2118327975058002144",
+    "https://x.com/ad_dice",
+    "https://x.com/kampala_solomon/status/2122040938487050503"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Solomon Technology",
+   "results": [
+    "https://www.linkedin.com/company/solomon-technology-llc",
+    "https://www.linkedin.com/company/solomon-tech",
+    "https://in.linkedin.com/company/solomon-technology-solutions-inc.",
+    "https://in.linkedin.com/company/solomontechnologieslimited",
+    "https://tw.linkedin.com/in/johnny-chen-1546ba21",
+    "https://il.linkedin.com/in/solomondoron",
+    "https://th.linkedin.com/in/solomon-technology-thailand-9539a014b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Solomon Technology",
+   "results": [
+    "https://www.facebook.com/solomon2359/",
+    "https://www.facebook.com/SolomonTechnologyLtd/",
+    "https://www.facebook.com/solomon3d/",
+    "https://www.facebook.com/TechTalkWithSolomon/",
+    "https://www.facebook.com/solomon2359/posts/所羅門2025-computex從影像辨識語意理解到機器人精密操作所羅門展出前所未見的-ai-視覺技術整合將視覺能力從看到進化到理解一舉突破傳統感知框架打造能真/1190910399714139/",
+    "https://www.facebook.com/solomon2359/posts/-solomon-即將亮相-nvidia-gtc-2025我們很高興能在-nvidia-gtc-展示所羅門最新的-ai-機器人解決方案引領並為工業自動化領域帶來/1130828389055674/",
+    "https://www.facebook.com/solomon2359/posts/ai機器人新紀元不是未來就是現在今年在-computex-taipei-2026所羅門-solomon-將直接展示多項-ai-智慧應用從固定式工作站進化到人形機/1515605590577950/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Solomon Technology note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://zh.wikipedia.org/wiki/所羅門集團",
+    "https://www.solomon.com.tw/",
+    "https://www.solomon.com.tw/wp-content/uploads/2025/09/STC-Professional-Background-Description-of-the-13th-Board-of-Directors20250610.pdf",
+    "https://simplywall.st/stocks/tw/tech/twse-2359/solomon-technology-shares/management",
+    "https://www.solomon.technology/",
+    "https://www.ctee.com.tw/news/20240916700076-439901"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Solomon Technology X 投稿",
+   "results": [
+    "https://x.com/TechSolomon",
+    "https://www.solomon.technology/",
+    "https://www.solomon.com.tw/",
+    "https://www.solomon-3d.com/tw/關於我們/",
+    "https://www.solomon-3d.com/company",
+    "https://www.solomon.technology/about",
+    "https://x.com/solomon_tech/status/2118868378152767759"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）"
+ }
+}

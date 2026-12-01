@@ -1,0 +1,767 @@
+{
+ "name": "Iiwari",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜未接触",
+ "researched_at": "2026-12-01T11:19:25.336948+00:00",
+ "official_url": "https://iiwari.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Use location and presence information to support more relevant alerts and avoid duplicate responses.",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Add indoor positioning to the software and services your customers already use. Iiwari provides the positioning technology and location data; you build the experience around your customers' needs.",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Finnish engineering. Practical experience.",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "In practice: Iiwari Care",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Nurses hear where assistance is needed. Their presence in the room automatically acknowledges the call.",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Presence data supports automatic reporting of response times, time spent with residents and workload distribution, without manual time logging. Staff reports are anonymous; management cannot view individual nurses' live locations or location histories.",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Nurses and managers from across Finland share how everyday work calms down and safety improves.",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Various UI improvements and bug fixes.",
+    "url": "https://play.google.com/store/apps/details?id=com.iiwari.app&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari is leading a revolution in increasing business efficiency and security. Iiwari’s indoor positioning technology has been developed for more than 10 years at VTT, one of Europe’s leading research institutes. The technology provides real-time visibility of people, assets and equipment in addition to powerful analytics and planning tools.",
+    "url": "https://voimaventures.com/portfolio-items/iiwari/",
+    "pass": 3
+   },
+   {
+    "quote": "WithIiwari’s technology, it is possible to create a more responsible world. The company helps companies reduce their transport costs and streamline their production processes. The team aims to improve safety at work in all kinds of working environments, in order to help to take better care of the disadvantaged in society, such as children and the elderly.",
+    "url": "https://voimaventures.com/portfolio-items/iiwari/",
+    "pass": 3
+   },
+   {
+    "quote": "The goal was not just a new website, but also a new way of developing it. Lovable was chosen as the solution. Sales Communications built the starting point for the project, helped with scoping and coached Iiwari to continue the development work independently.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "The result is a website whose content, structure and functionality Iiwari can flexibly develop on its own.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari's previous website contained a lot of content accumulated over the years that no longer described the company's current focus well enough.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "At the same time, Iiwari wanted to move away from a model where developing the website constantly requires separate development projects. Updating content, testing new ideas and developing the structure had to happen quickly.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Lovable offered Iiwari a combination of speed, flexibility and control. AI could be used as a genuine part of the work, and developing the website did not require a constant hand-off between design, content and technical implementation.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Communications was responsible for the project's groundwork, scoping and building the context. The aim was to create the best possible starting point from which Iiwari could continue the work on its own.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to the technical foundation, hands-on coaching was essential. During the project, Iiwari received sparring and support whenever it was needed.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "— Kaarina Päivinen, Head of Marketing, Iiwari",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "One of the biggest benefits of the new way of working was the speed of development. Content, structure and implementation could move forward without every change going through several different people.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "When an idea came up, it could also be tried out quickly in practice. During the project, the structure could be changed without heavy rework, and new functionality and integrations could be built as needs became clearer.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Developing the website thus became continuous work instead of a one-off project.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Head of Marketing, Iiwari",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "What did the renewal change in practice?",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Old content was not simply moved to the new website; the content was built to reflect Iiwari's current business.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Content, structure and functionality can be changed and tested without a heavy, separate development round.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Contact options were made more prominent, so the website better guides interested customers into a conversation with Iiwari.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Clear content sections and a natural next step.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "A website is no longer a one-off project",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "The iiwari.com project showed that renewing a website is also an opportunity to change the way the website is developed.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "How the project progressed",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari develops content, structure and functionality on its own.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "What does Sales Communications do in the project?",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "How is the website edited in practice?",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "If you want a website that is easy to develop and doesn't get stuck in a heavy development process, let's talk. Sales Communications helps you build a working starting point, a clear way forward and hands-on support, so development can continue in your own hands.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Locate a patient or resident carrying a tag, even when they are away from their room.",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Calls that recognise when help arrives",
+    "url": "https://iiwari.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Lovable offered Iiwari a combination of speed, flexibility and control. AI could be used as a genuine part of the work, and developing the website did not require a constant hand-off between design, content and technical implementation.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to the technical foundation, hands-on coaching was essential. During the project, Iiwari received sparring and support whenever it was needed.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "It was really easy for me to carry on from there, because the groundwork had been done.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Sparring and support exactly when it was needed.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Tracking Solutions Oy: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "UWB Indoor Positioning for Care & Custom Apps | Iiwari — Accurate UWB indoor positioning you can build your own applications on. Proven in care homes with Iiwari Care nurse call and staff duress.",
+    "url": "https://iiwari.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Build with Iiwari UWB Indoor Positioning | Partners — Bring Iiwari's accurate, real-time indoor positioning into your own software or service – without developing the positioning technology yourself.",
+    "url": "https://iiwari.com/en/partners",
+    "pass": 3
+   },
+   {
+    "quote": "IIWARI マニュアルとユーザーガイド - Manuals+ — User manual and safety information for the iiwari AN02 UWB Anchor, including installation guidelines, FCC compliance, and operational requirements.",
+    "url": "https://ja.manuals.plus/category/iiwari",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari App - Google Play のアプリIiwari App日本初の「トイレ用ロボット」が注目 業務用掃除ロボ「IWITH ROBOTICS... — Iiwari App は、介護環境における真の救世主となる適応性のある正確な追跡ソリューションを備え、さまざまな業界の需要を満たすように設計されています。 最終更新日 2025/12/19 地図＆ナビ Password LOG IN Feb 18, 2025 · 日本製ロボットの品質の高さと充実した品ぞろえを売り物に、ショッピングセンターやオフィスビルでの採用拡大を目指す。 アイウイズの王馳・代表取締役が36Kr Japanのインタビューで経営方針を語った。",
+    "url": "https://play.google.com/store/apps/details?id=com.iiwari.app&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari App — Password LOG IN",
+    "url": "https://iiwari.app/",
+    "pass": 3
+   },
+   {
+    "quote": "UWB Indoor Positioning for Care & Custom Apps | Iiwari — Iiwari brings accurate, real-time indoor location data to your software or service. Jenni Strengell has been appointed Director, International Business, and Teemu Lätti Head of International Solutions.",
+    "url": "https://iiwari.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Motion - Iiwari — Motion can play a vital part in demonstrating our product. Copyright © 2022 Iiwari. All rights reserved.",
+    "url": "https://brand.iiwari.com/motion",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari - Voima Ventures — Iiwari is leading a revolution in increasing business efficiency and security. Iiwari’s indoor positioning technology has been developed for more than 10 years at VTT, one of Europe’s leading research institutes.",
+    "url": "https://voimaventures.com/portfolio-items/iiwari/",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Dashboard — If you need support, contact support@iiwari.com LOG IN",
+    "url": "https://dash.iiwari.cloud/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer stories – Iiwari Care — Oct 31, 2025 · Nurses and managers share how Iiwari Care works in the everyday flow of care homes: safer nights, calmer days and faster help for residents.",
+    "url": "https://iiwari.com/en/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Resources: Customer Stories, Articles and Guides | Iiwari — Customer stories, articles and guides on real-time indoor positioning – in one place.",
+    "url": "https://iiwari.com/en/resources",
+    "pass": 3
+   },
+   {
+    "quote": "Case Iiwari: website renewal with Lovable | Sales Communications — The renewal set out to clarify three things in particular: what Iiwari does now, how its solutions help customers, and what the natural next step on the website is.",
+    "url": "https://iiwari.salescommunications.fi/en",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari 2026 Company Profile: Valuation, Funding & Investors ...Iiwari Tracking Solutions Oy – Growth Analysis & Alternative C…Iiwari Tracking Solutions — Company Profile & FundingIiwari Tracking Solutions Oy: Revenue, Competitors, AlternativesIiwari - Company Profile - TracxnIiwari Tracking Solutions: Funding, Team & InvestorsIiwari Tracking Solutions - Products, Competitors, Financials ... — Info",
+    "url": "https://pitchbook.com/profiles/company/435844-09",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Tracking Solutions Oy – Growth Analysis & Alternative C… — Revenue, valuation, and funding figures for Iiwari Tracking Solutions Oy are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/iiwari-tracking-solutions-oy",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Tracking Solutions — Company Profile & Funding — Iiwari Tracking Solutions company profile with HQ in Vuokatti, Finland, founded 2018. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/iiwari-tracking-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Tracking Solutions Oy: Revenue, Competitors, Alternatives — Iiwari Tracking Solutions Oy top competitors are QuantiTech, ChipRewards and Dynetics Technical Solutions and they have annual revenue of $957k and 11 employees.",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari - Company Profile - Tracxn — Iiwari - Provider of UWB-based indoor positioning solutions for enterprises. Raised a total funding of $1.67M over 1 round from 3 investors. Iiwari has 464 competitors.",
+    "url": "https://tracxn.com/d/companies/iiwari/__QFnRSH4ORo1PnFLJ49dI2XgF9IwzEXSnxOY238yE8tY",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Iiwari Tracking Solutions (@IiwariSolutions) / X Iiwari has a solution for cost efficient high accuracy indoor positioning to boost your business.",
+    "url": "https://x.com/iiwarisolutions",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Tracking Solutions (@IiwariSolutions) / X Iiwari osallistuu What’s going on in retail -seminaariin 15.-16.3.! Asiantuntijamme @ mikaelhautala kertoo kiinnostavasti uusista kaupan alan ratkaisuista, teknologiasta ja analytiikasta. #retailtech #analytics #uwb #iiwari #rtls",
+    "url": "https://x.com/iiwarisolutions",
+    "pass": 3
+   },
+   {
+    "quote": "\"#iiwari\" - Results on X | Live Posts & Updates Results for \"#iiwari\" on X (Twitter). Find the latest posts, discussions, and updates about #iiwari. 7 results found.",
+    "url": "https://x.com/hashtag/iiwari",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Iiwari Tracking Solutions - LinkedIn Iiwari develops Finnish indoor positioning technology that brings safety and clarity to everyday care. Developed together with nurses, Iiwari Care is a location-aware nurse call system.",
+    "url": "https://www.linkedin.com/company/iiwari",
+    "pass": 3
+   },
+   {
+    "quote": "Nurse Call system - LinkedIn Discover Iiwari's innovative nurse call system, designed for ease of use and automatic acknowledgment, improving patient care.",
+    "url": "https://www.linkedin.com/products/iiwari-nurse-call-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Aleksi Kolehmainen - Head of Iiwari Retail | LinkedInIiwari Tracking Solutions on LinkedIn: #retailtech # ...Jukka Kämäräinen - Principal Engineer & Co-Founder at Iiwari ...Iiwari Indoor positioning system - LinkedInAusten Mulinder - Chairman : Matilda Cloud, Iiwari, 501 ... Head of Iiwari Retail · 🔷 Business director with over 17 years in leadership, business development and sales management. I'v",
+    "url": "https://fi.linkedin.com/in/aleksikolehmainen",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Tracking Solutions on LinkedIn: #retailtech # ... Iiwari created an application that runs on top of the location system to minimize the need to check the expiration dates. For example, the Yogurt category has about 500 SKUs (Stock Keeping...",
+    "url": "https://rs.linkedin.com/posts/iiwari_retailtech-innovation-iiwari-activity-7034421341059452928-06P8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Iiwari Tracking Solutions - Facebook𝗦𝘁𝗿𝗲𝗮𝗺𝗹𝗶𝗻𝗲 𝗛𝗲𝗮𝗹𝘁𝗵𝗰𝗮𝗿𝗲 𝘄𝗶𝘁𝗵... - Iiwari Tr...The AirView Pro Drone brings the sky to your hands. With its ...The great strength of Iiwari’s... - Iiwari Tracking Solutions ...Iiwari Kundan - FacebookThe power of easy... - Iiwari Tracking Solutions | FacebookThe employee alarm system... - Iiwari Tracking Solutions ... Tässä auttaa meillä Iiwari-järjestelmän hoitaja",
+    "url": "https://www.facebook.com/IiwariTrackingSolutions/",
+    "pass": 3
+   },
+   {
+    "quote": "𝗦𝘁𝗿𝗲𝗮𝗺𝗹𝗶𝗻𝗲 𝗛𝗲𝗮𝗹𝘁𝗵𝗰𝗮𝗿𝗲 𝘄𝗶𝘁𝗵... - Iiwari Tr... Jun 6, 2024 · Kehitysvammaisten asumisyksiköissä Iiwari Care tukee sekä asukkaiden avunsaantia että ohjaajien turvallisuutta. Asukas voi kutsua apua painikkeella, ja ohjaaja voi pyytää tarvittaessa työkaverin tuekseen. Asukkaita ei paikanneta. Hälytyksestä kuuluu ääneen, kuka apua tarvitsee, joten huomio voi pysyä kohtaamisessa.",
+    "url": "https://www.facebook.com/IiwariTrackingSolutions/posts/-𝗦𝘁𝗿𝗲𝗮𝗺𝗹𝗶𝗻𝗲-𝗛𝗲𝗮𝗹𝘁𝗵𝗰𝗮𝗿𝗲-𝘄𝗶𝘁𝗵-𝗘𝗮𝘀𝘆-𝗔𝘀𝘀𝗲𝘁-𝗧𝗿𝗮𝗰𝗸𝗶𝗻𝗴-in-hospitals-nursing-facilities-/787222013392203/",
+    "pass": 3
+   },
+   {
+    "quote": "The great strength of Iiwari’s... - Iiwari Tracking Solutions ... The great strength of Iiwari’s indoor positioning solution is that it does not require large investments in equipment and even an old building can be...",
+    "url": "https://www.facebook.com/IiwariTrackingSolutions/posts/the-great-strength-of-iiwaris-indoor-positioning-solution-is-that-it-does-not-re/339315868182822/",
+    "pass": 3
+   },
+   {
+    "quote": "Iiwari Kundan - Facebook Iiwari Kundan is on Facebook. Join Facebook to connect with Iiwari Kundan and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/iiwari.kundan/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://iiwari.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.manuals.plus/category/iiwari",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.iiwari.app&hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brand.iiwari.com/motion",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://voimaventures.com/portfolio-items/iiwari/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iiwari.salescommunications.fi/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/435844-09",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/iiwari-tracking-solutions-oy",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/iiwari-tracking-solutions",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/iiwarisolutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/iiwari",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/iiwari-nurse-call-system/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fi.linkedin.com/in/aleksikolehmainen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rs.linkedin.com/posts/iiwari_retailtech-innovation-iiwari-activity-7034421341059452928-06P8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IiwariTrackingSolutions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IiwariTrackingSolutions/posts/-𝗦𝘁𝗿𝗲𝗮𝗺𝗹𝗶𝗻𝗲-𝗛𝗲𝗮𝗹𝘁𝗵𝗰𝗮𝗿𝗲-𝘄𝗶𝘁𝗵-𝗘𝗮𝘀𝘆-𝗔𝘀𝘀𝗲𝘁-𝗧𝗿𝗮𝗰𝗸𝗶𝗻𝗴-in-hospitals-nursing-facilities-/787222013392203/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IiwariTrackingSolutions/posts/the-great-strength-of-iiwaris-indoor-positioning-solution-is-that-it-does-not-re/339315868182822/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/iiwari.kundan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iiwarisolutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/iiwari",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Iiwari 日本 導入",
+   "results": [
+    "https://iiwari.com/",
+    "https://iiwari.com/en/partners",
+    "https://ja.manuals.plus/category/iiwari",
+    "https://play.google.com/store/apps/details?id=com.iiwari.app&hl=ja",
+    "https://iiwari.app/",
+    "https://car.watch.impress.co.jp/docs/news/2153268.html",
+    "https://36kr.jp/330058/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iiwari 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.gaishikei.net/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iiwari Japan",
+   "results": [
+    "https://iiwari.com/",
+    "https://iiwari.com/en/partners",
+    "https://brand.iiwari.com/motion",
+    "https://voimaventures.com/portfolio-items/iiwari/",
+    "https://dash.iiwari.cloud/",
+    "https://www.youtube.com/channel/UCU_bWZ5yTGg6zVrLCmhakSg",
+    "https://iiwari.app/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iiwari manufacturing customer case study",
+   "results": [
+    "https://iiwari.com/en/customer-stories",
+    "https://iiwari.com/en/resources",
+    "https://iiwari.salescommunications.fi/en",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.infor.com/customer-stories",
+    "https://www.cisco.com/c/en/us/solutions/internet-of-things/resources/case-studies.html",
+    "https://www.castren.fi/cases/voima-ventures-investment-in-iiwari-tracking-solutions/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iiwari white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.bartendersoftware.com/partners"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iiwari founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/435844-09",
+    "https://compworth.com/company/iiwari-tracking-solutions-oy",
+    "https://acquirezy.com/organization/iiwari-tracking-solutions",
+    "https://growjo.com/company/Iiwari_Tracking_Solutions_Oy",
+    "https://tracxn.com/d/companies/iiwari/__QFnRSH4ORo1PnFLJ49dI2XgF9IwzEXSnxOY238yE8tY",
+    "https://startupintros.com/orgs/iiwari-tracking-solutions",
+    "https://www.cbinsights.com/company/iiwari-tracking-solutions"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Iiwari",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/winracingclub",
+    "https://note.com/india_in_japanes/n/nd42ad696c3a1",
+    "https://tales.note.com/",
+    "https://note.com/ai_nanyakanya/n/n0db26f87d9fc",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Iiwari",
+   "results": [
+    "https://x.com/iiwarisolutions",
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2106005528241422751",
+    "https://jf.x.com/images/media-preview/2118972847402205319",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Iiwari",
+   "results": [
+    "https://www.linkedin.com/company/iiwari",
+    "https://www.linkedin.com/products/iiwari-nurse-call-system/",
+    "https://fi.linkedin.com/in/aleksikolehmainen",
+    "https://rs.linkedin.com/posts/iiwari_retailtech-innovation-iiwari-activity-7034421341059452928-06P8",
+    "https://fi.linkedin.com/in/jukka-kämäräinen-89880b10",
+    "https://www.linkedin.com/products/iiwari-indoor-positioning-system/",
+    "https://www.linkedin.com/in/austen-mulinder-1a587540"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Iiwari",
+   "results": [
+    "https://www.facebook.com/IiwariTrackingSolutions/",
+    "https://www.facebook.com/IiwariTrackingSolutions/posts/-𝗦𝘁𝗿𝗲𝗮𝗺𝗹𝗶𝗻𝗲-𝗛𝗲𝗮𝗹𝘁𝗵𝗰𝗮𝗿𝗲-𝘄𝗶𝘁𝗵-𝗘𝗮𝘀𝘆-𝗔𝘀𝘀𝗲𝘁-𝗧𝗿𝗮𝗰𝗸𝗶𝗻𝗴-in-hospitals-nursing-facilities-/787222013392203/",
+    "https://www.facebook.com/IiwariTrackingSolutions/posts/the-great-strength-of-iiwaris-indoor-positioning-solution-is-that-it-does-not-re/339315868182822/",
+    "https://www.facebook.com/iiwari.kundan/",
+    "https://www.facebook.com/IiwariTrackingSolutions/posts/the-power-of-easy-installation-the-great-strength-of-iiwaris-indoor-positioning-/103244818248163/",
+    "https://www.facebook.com/IiwariTrackingSolutions/posts/the-employee-alarm-system-brings-occupational-safety-to-a-new-level-not-only-in-/660693896045016/",
+    "https://www.facebook.com/IiwariTrackingSolutions/videos/the-airview-pro-drone-brings-the-sky-to-your-hands-with-its-intuitive-flight-sys/936419702737347/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iiwari note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/ine_pr/m/m9f603fabbde1",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/yoheionishi_ine"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iiwari X 投稿",
+   "results": [
+    "https://x.com/iiwarisolutions",
+    "https://x.com/hashtag/iiwari",
+    "https://iiwari.com/",
+    "https://dash.iiwari.cloud/",
+    "https://iiwari.app/",
+    "https://www.iwara.tv/create",
+    "https://twiranking.net/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

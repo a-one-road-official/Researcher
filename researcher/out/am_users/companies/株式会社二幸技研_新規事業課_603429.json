@@ -1,0 +1,504 @@
+{
+ "name": "株式会社二幸技研 新規事業課",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:31:02.719838+00:00",
+ "official_url": "https://3ni-nylon.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ロボティクス・ロジスティクスに使われる製品",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "川崎市内中小製造業等の製品・技術のうち、独自性、先進性、品質管理力、販売実績、将来性、社会貢献度等の面で優れたものとして認定された製品・技術であることを示すものです",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NT-1200 製品情報を公開しました",
+    "url": "https://3ni-nylon.jp/notice/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E4%BA%8B%E6%A5%AD%E8%B2%BB%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%8C%E6%8E%A1%E6%8A%9E%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "NT-1200 製品情報を公開しました",
+    "url": "https://3ni-nylon.jp/notice/nt1200-%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "K-80 SYSTEM NT1200製品ページへ",
+    "url": "https://3ni-nylon.jp/notice/nt1200-%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "通常3000tクラスの成形機を使用する大型製品をシリコーン型を用いて真空注型可能な真空層です",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "※製品の外観・仕様は予告なく変更する場合がございます",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "3NI-NYLONの製品群を使用したNT-1200におけるナイロン注型の基本的な工程フローです",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "EV化が進む自動車製品やロボティクス、医療・介護向け製品など",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(18)",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社二幸技研は多種多様な「研究開発試作品の製造」を主の事業とし、多品種少量の樹脂製品製造に対して3D造形技術・切削加工技術・熱硬化性樹脂全般の注型技術など1984年の設立から積み上げて来ました",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (18)",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "神奈川・川崎市で長年｢ウレタン(熱硬化性樹脂)｣の加工技術を主力にする株式会社二幸技研",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特許番号：6543648｜MODULE4L（樹脂成形装置）",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "ナイロン注型装置の設計・製造を担う西川鉄工（株）と共同開発で実現した樹脂成形装置K-80SYSTEM｜MODULE4L",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社二幸技研は多種多様な「研究開発試作品の製造」を主の事業とし、多品種少量の樹脂製品製造に対して3D造形技術・切削加工技術・熱硬化性樹脂全般の注型技術など1984年の設立から積み上げて来ました",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "その総合的樹脂加工技術をベースに「熱可塑性である6ナイロンを注型可能としたナイロン注型技術」を独自技術として確立",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "○ナイロン注型、ウレタン注型、粉末造形による自動車樹脂部品の試作開発・製造",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末材料スーパーエンプラ「PBTパウダーGB」",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末材料スーパーエンプラ PBF製法｜粉末材料「PBTパウダー」",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末材料スーパーエンプラ PBF製法「PPSパウダーCF」",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "自動車試作から得た経験・知識を活かして開発した新しい技術を",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社二幸技研は多種多様な「研究開発試作品の製造」を主の事業とし、多品種少量の樹脂製品製造に対して3D造形技術・切削加工技術・熱硬化性樹脂全般の注型技術など1984年の設立から積み上げて来ました",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な分野の多品種少量生産に求められるQCD課題解決のために素材から装置及びそのシステムの研究開発を行っております",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "○ナイロン注型、ウレタン注型、粉末造形による自動車樹脂部品の試作開発・製造",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "○真空成形、金型によるプラスチック試作品の製造",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型レス、唯一のナイロン注型システム",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "すでに実用化されているドローンでの配達やIT・IoTを駆使した未来の農業",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "インフラを気にしない環境の手助けやAI・ロボティクスを活用した医療",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車試作から得た経験・知識を活かして開発した新しい技術を",
+    "url": "https://3ni-nylon.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "EV化が進む自動車製品やロボティクス、医療・介護向け製品など",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "○ナイロン注型、ウレタン注型、粉末造形による自動車樹脂部品の試作開発・製造",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "○切削加工によるマスターモデル製造 治具、検具の設計・製造",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "○真空成形、金型によるプラスチック試作品の製造",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールでのお問い合わせは二幸技研サイトから",
+    "url": "https://3ni-nylon.jp/notice/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E4%BA%8B%E6%A5%AD%E8%B2%BB%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%8C%E6%8E%A1%E6%8A%9E%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでのお問い合わせは二幸技研サイトから",
+    "url": "https://3ni-nylon.jp/notice/nt1200-%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "マスターモデルの制約が無いので簡易3Dプリンタなどの光造形モデルをマスターにすることも可能です",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形等を使用してマスターモデルを作成しゲート*を取り付けます",
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社二幸技研は多種多様な「研究開発試作品の製造」を主の事業とし、多品種少量の樹脂製品製造に対して3D造形技術・切削加工技術・熱硬化性樹脂全般の注型技術など1984年の設立から積み上げて来ました",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "大型ハイエンド3Dプリンタを設置した「生田PBFファクトリー」と連携して展開しております",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "○ナイロン注型、ウレタン注型、粉末造形による自動車樹脂部品の試作開発・製造",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "様々なコストや破損リスクを大幅削減！『3Dプリンタ加工サービス』",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末材料スーパーエンプラ「PBTパウダーGB」",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末材料スーパーエンプラ PBF製法｜粉末材料「PBTパウダー」",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末材料スーパーエンプラ PBF製法「PPSパウダーCF」",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "PBF製法｜ナイロン６粉末造形サービスカタログ",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "二幸技研 | 企業情報 | イプロスものづくり株式会社二幸技研 新規事業課株式会社 二幸技研 - takatsucraft.com当社について - nikougiken.jp事業者名:株式会社二幸技研 - portal.monodukuri-hojo.jp株式会社二幸技研 - 埼玉県 — 株式会社二幸技研は多種多様な「研究開発試作品の製造」を主の事業とし、多品種少量の樹脂製品製造に対して3D造形技術・切削加工技術・熱硬化性樹脂全般の注型技術など1984年の設立から積み上げて来ました。 2009年より技術開発を柱にナイロン注型事業を手掛け顧客要望に応えながら実績を積み上げ、高強度・高耐熱の「複合ナイロン注型技術」として『第11回川崎ものづくりブランド』の認定を受けました。 樹脂加工 ナイロン6による真空注型（樹脂鋳造）を可能にしたシステム「3NI-NYLON」。特許取得の装置・モノマー原料を",
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社二幸技研 新規事業課 — 2009年より技術開発を柱にナイロン注型事業を手掛け顧客要望に応えながら実績を積み上げ、高強度・高耐熱の「複合ナイロン注型技術」として『第11回川崎ものづくりブランド』の認定を受けました。",
+    "url": "https://mono.ipros.com/company/detail/2044502/category/34722/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "秀倉 裕嗣 - 【ナイロン製品を金型レスで製作可能!!】金型を作らない...株式会社二幸技研 新規事業課株式会社 二幸技研 - takatsucraft.com 2005年～株式会社二幸技研 入社 現場でのバリ取り、仕上げ、型作り、ASSY作業を経て営業職へ。 入社2年目から採用も担当し、組織改革や社員教育を手掛ける。 2013年 取締役就任 2019年 代表取締役就任 2009年より技術開発を柱にナイロン注型事業を手掛け顧客要望に応えながら実績を積み上げ、高強度・高耐熱の「複合ナイロン注型技術」として『第11回川崎ものづくりブランド』の認定を受けました。 樹脂加工 ナイロン6による真空注型（樹脂鋳造）を可能にしたシステム「3NI-NYLON」。特許取得の装置・モノマー原料を独自に開発いたしました。自動車関連部品からロボット・医療介護向け部品などFRPの置き換えや代替、生産数希少品に最適で",
+    "url": "https://jp.linkedin.com/in/裕嗣-秀倉-830bb7258",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://3ni-nylon.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3ni-nylon.jp/notice/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E4%BA%8B%E6%A5%AD%E8%B2%BB%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%8C%E6%8E%A1%E6%8A%9E%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3ni-nylon.jp/notice/nt1200-%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3ni-nylon.jp/nt-1200/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nikougiken.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nikougiken.jp/machining/%E8%A9%A6%E4%BD%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jgoodtech.smrj.go.jp/corp/info/JC0000000031017?preview=false&createdLocale=ja_JP&tabSelected=outline",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nikougiken.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2044502/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nikougiken.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nikougiken.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nikougiken.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daikou-giken.jp/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/裕嗣-秀倉-830bb7258",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "二幸技研 新規事業課 取扱製品 試作 小ロット",
+   "results": [
+    "https://nikougiken.jp/",
+    "https://nikougiken.jp/machining/試作/",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000031017?preview=false&createdLocale=ja_JP&tabSelected=outline",
+    "https://mono.ipros.com/company/detail/2044502/catalog/",
+    "https://mono.ipros.com/company/detail/2044502/category/",
+    "https://www.aperza.com/catalog/company/2592/",
+    "https://www.aperza.com/catalog/page/2592/8283/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "二幸技研 新規事業課 会社概要 事業内容",
+   "results": [
+    "https://nikougiken.jp/",
+    "https://mono.ipros.com/company/detail/2044502/",
+    "https://nikougiken.jp/company/",
+    "https://portal.monodukuri-hojo.jp/pdf/2814110073.pdf",
+    "https://mono.ipros.com/company/detail/2044502/category/34722/",
+    "https://www.takatsucraft.com/post/株式会社-二幸技研",
+    "https://www.pref.saitama.lg.jp/robotics/database/0457.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "二幸技研 新規事業課 お問い合わせ メール",
+   "results": [
+    "https://nikougiken.jp/inquiry/",
+    "https://nikougiken.jp/",
+    "https://www.daikou-giken.jp/contact",
+    "https://gikenkk.co.jp/contact.html",
+    "https://www.giken.com/ja/contact/",
+    "https://itoigawa-nikoh.co.jp/otoiawase.html",
+    "https://ja.nc-net.or.jp/company/71842/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 二幸技研 新規事業課",
+   "results": [
+    "https://note.com/shjfkd/n/n982b878c088c",
+    "https://note.com/miraikyoso/n/nbcf5b06f61ab",
+    "https://note.com/miraikyoso/n/n487d5d4c132c",
+    "https://note.com/nantogiken/n/nb15ec5717e4f",
+    "https://note.com/yoheikomoto/n/n92b2856cc623",
+    "https://note.com/maco0411/n/n194d78228ae5",
+    "https://note.com/alphadrive_diary/n/n0e386fc42c43"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 二幸技研 新規事業課",
+   "results": [
+    "https://x.com/saikou0571",
+    "https://x.com/takugiken711",
+    "https://x.com/JIR_by_JBpress/status/2069556184344903997",
+    "https://x.com/OSGikenOfficial/status/2032013810048122935",
+    "https://x.com/doublegikenr",
+    "https://x.com/sc_sagamihara/status/2125099349252386896",
+    "https://x.com/DAITOGIKEN_JP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 二幸技研 新規事業課",
+   "results": [
+    "https://jp.linkedin.com/in/裕嗣-秀倉-830bb7258",
+    "https://jp.linkedin.com/in/慶彦-伊藤-508bb843b",
+    "https://www.linkedin.com/pub/dir/+/秀",
+    "https://tw.linkedin.com/in/幸婷-詹-815718101",
+    "https://tw.linkedin.com/in/kei-shinkoda-a8a618185",
+    "https://in.linkedin.com/company/wissen-technology",
+    "https://www.linkedin.com/posts/裕嗣-秀倉-830bb7258_株式会社二幸技研で代表取締役の秀倉裕嗣と申します-初めての投稿となります-どうぞ-activity-7009773840423669760-Pbxg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 二幸技研 新規事業課",
+   "results": [
+    "https://www.facebook.com/nikou250/",
+    "https://www.facebook.com/YouXianHuiSheErXing/",
+    "https://www.facebook.com/KBIC.Kawasaki/posts/入居企業紹介株式会社二幸技研httpsyoutubejuortn8xqnq30年以上プラスチックの開発試作を行っている会社です熱可塑性注型材を使用して多様化する/3087427331573950/",
+    "https://www.facebook.com/61575171595219/",
+    "https://www.facebook.com/people/株式会社-二幸/100092706152666/",
+    "https://www.facebook.com/p/糸魚川二幸株式会社-61575171595219/",
+    "https://www.facebook.com/wakamatsu.giken/posts/新規事業部が立ち上がり早７ヶ月になります毎日新しいお客様を求めて走りまわっております我が社の取り扱い製品の良さを解かって頂くお客様にお会いできる日を目標に日々努/460946880590261/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "二幸技研 新規事業課 note 社長",
+   "results": [
+    "https://www.jimotto.jp/jimotononinaite/nikou/",
+    "https://nikougiken.jp/",
+    "https://mono.ipros.com/company/detail/2044502/",
+    "https://jp.linkedin.com/in/裕嗣-秀倉-830bb7258",
+    "https://mono.ipros.com/company/detail/2044502/category/34720/",
+    "https://www.takatsucraft.com/post/株式会社-二幸技研",
+    "https://nikoh-sng.co.jp/company/president_message.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "二幸技研 新規事業課 X 投稿",
+   "results": [
+    "https://nikougiken.jp/",
+    "https://nikougiken.jp/privacy_policy/",
+    "https://www.jimotto.jp/jimotononinaite/nikou/",
+    "https://mono.ipros.com/company/detail/2044502/category/34720/",
+    "https://x.com/shinki_IR/status/2105287128125182237",
+    "https://mono.ipros.com/company/detail/2044502/category/34724/",
+    "https://x.com/GIKEN_1967"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

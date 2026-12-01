@@ -1,0 +1,1373 @@
+{
+ "name": "Dropzone",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜返信あり",
+ "researched_at": "2026-12-01T11:07:52.920345+00:00",
+ "official_url": "https://www.dropzone.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Dropzone AI, the agentic SOC you operate, works every alert as it lands, hunts the leads each one opens, and puts new threat intel to work the day it arrives. Nothing waits for someone to have a free hour. Your analysts own every verdict.",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "400+ security teams already run Dropzone AI in production.",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We're your agent layer that plugs into what you already run, covering the functions your team never had the headcount for. Coordinated and proven in production today.",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "See how security teams at enterprises and MSSPs use Dropzone AI to investigate faster, expand coverage, and stay ahead of threats.",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Security Operations",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Dropzone AI further advances CBTS's security capabilities by automating critical SOC tasks and streamlining complex investigations with deep insights and knowledge. This empowers our global team of security professionals to improve our clients' security posture and resilience against malicious actors.\"",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, Privacy, Trust",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Already in production across federal and defense environments",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "production deployments",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "The hiring gap will not close",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Every finding comes decision-ready. You approve the response, or authorize it in advance for the alerts you choose",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Guide the agent in plain language to follow your procedures, priorities and rules of engagement. Contextual memory learns what normal looks like in your environment, and the correction sticks.",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Authorized at the mission-critical tier, for systems where a compromise would cause severe harm to agency operations.",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "How is Dropzone AI priced for federal agencies?",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Security, Privacy, Trust",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "production deployments",
+    "url": "https://www.dropzone.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Dropzone AI is the agentic SOC you operate. A collective of specialized AI agents investigates every alert, hunts every lead, and actions every advisory around the clock, while your analysts stay in command. Proven in production across 400+ environments, Dropzone closes the coverage gap human capacity alone can't.",
+    "url": "https://www.dropzone.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Dropzone AI was built so investigation depth stops depending on headcount. A collective of specialized AI agents works around the clock while your analysts own every verdict. Founder and CEO Edward Wu previously built network detection products at ExtraHop.",
+    "url": "https://www.dropzone.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "• First production deployments.",
+    "url": "https://www.dropzone.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Help build the agentic SOC that security teams operate. Current openings are on the careers page. Find press releases and media coverage in the newsroom.",
+    "url": "https://www.dropzone.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Security, Privacy, Trust",
+    "url": "https://www.dropzone.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program | Resell, Manage, Integrate | Dropzone AI",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dropzone AI partner program",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "MSSPs and MDR providers that run security operations for their clients.",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A conversation about integrating your platform with Dropzone AI, to add investigation depth to the signal it produces for the customers you share.",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "production deployments",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "For MSSPs and MDR providers managing many client environments, the Tenant Tree switches between tenants and the Fleet Dashboard shows investigations and key metrics across all of them in one view.",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“Dropzone AI has been an incredible tool in our stack. It feels like an AI SOC analyst as advertised, and the team behind Dropzone has been very professional and attentive to our needs and questions.”",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“Dropzone is a great product, with a team that works hard to ensure that it's set up to be the most impactful in your environment.”",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“Overall, the product has performed exceptionally well in a space that requires product trust.”",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Security, Privacy, Trust",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From Fortune 500 enterprises to fintech startups, security teams choose Dropzone AI to investigate every alert and adapt their defenses. Here's what they have to say.",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Security Operations",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "\"Dropzone saves you and your team so much time from distracting redundant tasks that add little to no value. It gives you an accurate analysis of data sources that you would never think of looking through. The embedded AI capabilities allow you to solve critical problems that you and your team don't have the bandwidth to solve.\"",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "Net Promoter Score (NPS)",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "\"Dropzone AI’s performance is exceptional, delivering detailed, high-fidelity alerts within minutes. This transparent, rapid processing and accuracy significantly elevates threat response capabilities.\"",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "“Dropzone AI has been an incredible tool in our stack. It feels like an AI SOC analyst as advertised, and the team behind Dropzone has been very professional and attentive to our needs and questions.”",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "“Dropzone is a great product, with a team that works hard to ensure that it's set up to be the most impactful in your environment.”",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "“Overall, the product has performed exceptionally well in a space that requires product trust.”",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "Security, Privacy, Trust",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic SOC Pricing: Four AI Agents, One Package | Dropzone AI",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A SOC works as a whole. We price it as one.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Four AI agents investigate your alerts, hunt across your environment, and track the threats aimed at your industry. Enterprise is sized on employees; federal and MSSP are priced to how you run.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "All three are priced on the size of your organization. What differs is how the package is assembled.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The complete Agentic SOC, procured the federal way. Built per agent and per capacity level, scaled to size, on federal terms. FedRAMP High (Class D) Certified, and every agent action is recorded in a full audit trail your assessors can read.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Runs hypothesis-driven hunts across your environment, using prebuilt hunt packs or the hypothesis your team brings. Indiana Farm Bureau reported that hunting work which used to take up to 40 hours came down to about one.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re one enterprise tenant, a federal program, or an MSSP running thirty environments, the commercial shape is different and the product isn’t. Everything below is standard.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Unlimited programmatic actions",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Automated containment runs at machine speed at no extra cost, scoped to blocking malicious IPs and disabling compromised accounts, and firing only on threats the AI agents have confirmed.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "GreyNoise, ReversingLabs and other premium feeds are included at no additional cost, already wired into how the agents investigate and hunt.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Role-based access decides what your team can reach. Consent profiles decide what Dropzone AI can do in your tenant. Change either whenever, and our actions land in System Events next to yours.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Questions about pricing",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How is Dropzone AI priced?",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Can we run a proof of concept first?",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Security, Privacy, Trust",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Dropzone AI gives your team a collective of specialized AI agents that investigates every alert and runs the threat hunts your clients pay for, across your entire portfolio. Increase capacity, protect margins, and grow your client base without growing headcount.",
+    "url": "https://www.dropzone.ai/solutions/mssp",
+    "pass": 1
+   },
+   {
+    "quote": "production deployments",
+    "url": "https://www.dropzone.ai/solutions/mssp",
+    "pass": 1
+   },
+   {
+    "quote": "More clients shouldn’t mean more complexity. As your client base grows, so does alert volume, putting pressure on analyst capacity, margins, and the quality of service you deliver. Dropzone AI works as an extension of your team, investigating every alert across your client portfolio and handing your analysts a finished, evidence-backed case in minutes.",
+    "url": "https://www.dropzone.ai/solutions/mssp",
+    "pass": 1
+   },
+   {
+    "quote": "More clients means more alerts means more analysts. Linear headcount growth erodes the margins that make MDR profitable.",
+    "url": "https://www.dropzone.ai/solutions/mssp",
+    "pass": 1
+   },
+   {
+    "quote": "Hiring security analysts is slow, expensive, and competitive. Turnover resets institutional knowledge and training investment.",
+    "url": "https://www.dropzone.ai/solutions/mssp",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Dropzone AI, the agentic SOC you operate, works every alert as it lands, hunts the leads each one opens, and puts new threat intel to work the day it arrives. Nothing waits for someone to have a free hour. Your analysts own every verdict.",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "One defensive loop, carrying the work across your security operations",
+    "url": "https://www.dropzone.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "An alert arrives from the tools you already run. Dropzone AI investigates it autonomously: it starts with the signal, follows the evidence across your stack, connects what it finds and reaches a verdict it can show its work for. Then it hands the case to your team.",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforcements have arrived",
+    "url": "https://www.dropzone.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "From Fortune 500 enterprises to fintech startups, security teams choose Dropzone AI to investigate every alert and adapt their defenses. Here's what they have to say.",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "Four AI agents investigate your alerts, hunt across your environment, and track the threats aimed at your industry. Enterprise is sized on employees; federal and MSSP are priced to how you run.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Four agents, each owning a full function end to end. Intel opens the loop, hunts carry it, investigations close it, and each finding sharpens the next pass. Nobody on your team has to stand between the steps.",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Arriving 2027",
+    "url": "https://www.dropzone.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "There’s a line in every SOC where the queue stops getting worked, and it moves with how many people are on shift that week. Dropzone AI erases it: every alert, every connected source, all the time, each arriving as a verdict with the reasoning attached.",
+    "url": "https://www.dropzone.ai/solutions/soc-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Every source touched and every query run, raw response alongside the processed one, the actions taken and the questions that drove them. The record runs from the alert arriving to the conclusion being approved. None of it is a summary written afterwards. Your team can take any query, run it in your own tools, and see whether the answer holds up.",
+    "url": "https://www.dropzone.ai/solutions/soc-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Reasoning, queries, and sources arrive with the finding, so reviewing it is a decision, not a second investigation.",
+    "url": "https://www.dropzone.ai/solutions/soc-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Real security work across 400+ environments, including Fortune 500, Global 100 and federal agencies.",
+    "url": "https://www.dropzone.ai/solutions/soc-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Depth in CrowdStrike isn’t depth in identity. Some investigations only really move when the right person is at their desk, and the system now carries that depth across everything you’ve connected.",
+    "url": "https://www.dropzone.ai/solutions/soc-capacity",
+    "pass": 1
+   },
+   {
+    "quote": "Benign volume closes itself wherever your policy allows it to. What does reach someone overnight arrives as a finding with the evidence attached, so it's a decision to make rather than an investigation started from a phone.",
+    "url": "https://www.dropzone.ai/solutions/24-7-soc",
+    "pass": 1
+   },
+   {
+    "quote": "Your AI SOC Analyst forms a hypothesis, collects the data to test it, and keeps pulling where the picture isn't settled, until it reaches one of four verdicts: Malicious, Suspicious, Benign, Inconclusive. The hour it arrived has no bearing on any of that.",
+    "url": "https://www.dropzone.ai/solutions/24-7-soc",
+    "pass": 1
+   },
+   {
+    "quote": "A hunt turns something up on Thursday. Whether it becomes a detection depends on who has a free hour next week, because the queue has a clock on it and that step doesn’t. Dropzone AI agents carry the handoff instead, so what one finds is where the next one starts.",
+    "url": "https://www.dropzone.ai/solutions/agentic-soc",
+    "pass": 1
+   },
+   {
+    "quote": "Your AI Threat Intel Analyst condenses related reporting into one story, scored on how serious, exploitable and huntable it is. The ones worth hunting arrive with a pack already drafted for your SIEM and EDR. Your team decides when it runs.",
+    "url": "https://www.dropzone.ai/solutions/agentic-soc",
+    "pass": 1
+   },
+   {
+    "quote": "Findings and guidance carry forward",
+    "url": "https://www.dropzone.ai/solutions/agentic-soc",
+    "pass": 1
+   },
+   {
+    "quote": "This organization has no public members. You must be a member to see who’s a part of this organization.",
+    "url": "https://github.com/react-dropzone",
+    "pass": 3
+   },
+   {
+    "quote": "We've paid fanatical attention to every detail and built an app that looks and feels like an integral part of macOS.",
+    "url": "https://apps.apple.com/jp/app/dropzone-4/id1485052491?mt=12",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   },
+   {
+    "quote": "✅ Robust security meeting international standards (uses domestic AWS servers, ISO/IEC 27017, 27001, 27018, 27701 information security certifications acquired, certified by the Ministry of Land, Infrastructure, Transport and Tourism)",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "AI SOC Analyst for Federal Agencies",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "federal agencies need more incident-response staff",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "How is Dropzone AI priced for federal agencies?",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program | Resell, Manage, Integrate | Dropzone AI",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dropzone AI partner program",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Resellers that already sell security software and services to SOC teams.",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Real security work across 400+ environments, including Fortune 500, Global 100 and federal agencies.",
+    "url": "https://www.dropzone.ai/solutions/soc-coverage",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Reinforce your federal SOC with an AI analyst that investigates every alert across your SIEM, EDR, cloud, identity and email. Model inference runs inside the authorization boundary, keeping agency telemetry, evidence and findings within it. Your analysts get evidence-backed findings and retain control of every decision.",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Every alert is worked end to end across your SIEM, EDR, cloud, identity and email tools, on every shift. No one has to start it, and no one has to pick which alerts are worth the time.",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Receives alerts from your security tools across SIEM, EDR, cloud, identity and email. Nothing to route, nothing to normalize.",
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "integrations across SIEM, EDR, cloud, identity, email, and ticketing",
+    "url": "https://www.dropzone.ai/solutions/mssp",
+    "pass": 1
+   },
+   {
+    "quote": "100+ integrations across endpoint, cloud, identity, network and email. Findings land back in your SIEM, ticketing and chat. Nothing runs off a playbook, so there are no rules to keep current.",
+    "url": "https://www.dropzone.ai/solutions/24-7-soc",
+    "pass": 1
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Read the ECS case study",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 400+",
+    "url": "https://www.dropzone.ai/customer-love",
+    "pass": 1
+   },
+   {
+    "quote": "Share this case study",
+    "url": "https://www.dropzone.ai/insights/case-studies/leading-north-american-managed-it-solutions-provider-improves-clients-data-protection-with-dropzone-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Dropzone is a robust library trusted by millions. It started in 2012 with compatibility in",
+    "url": "https://www.dropzone.dev/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "react- dropzone — react- dropzone react-dropzone https://react-dropzone.js.org",
+    "url": "https://react-dropzone.js.org/",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone .js — Dropzone .js Dropzone.js https://www.dropzone.dev",
+    "url": "https://www.dropzone.dev/",
+    "pass": 3
+   },
+   {
+    "quote": "React Dropzone - GitHub — React Dropzone - GitHub GitHub https://github.com > react-dropzone",
+    "url": "https://github.com/react-dropzone",
+    "pass": 3
+   },
+   {
+    "quote": "[React]ドラッグ&ドロップのファイルアップロードを簡単実装 ... — [React]ドラッグ&ドロップのファイルアップロードを簡単実装 ... 会津ラボ https://aizulab.com > blog > react-dropzone",
+    "url": "https://aizulab.com/blog/react-dropzone/",
+    "pass": 3
+   },
+   {
+    "quote": "react- dropzone - NPM — react- dropzone - NPM NPM https://www.npmjs.com > package > r...",
+    "url": "https://www.npmjs.com/package/react-dropzone",
+    "pass": 3
+   },
+   {
+    "quote": "使用しているウェブサイト Dropzone European Free Trade ... — 使用しているウェブサイト Dropzone European Free Trade ... BuiltWith https://trends.builtwith.com > Dropzone > EFTA",
+    "url": "https://trends.builtwith.com/ja/websitelist/Dropzone/EFTA",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone 4アプリ - App Store — Dropzone 4アプリ - App Store Apple https://apps.apple.com > app > dropzone-4",
+    "url": "https://apps.apple.com/jp/app/dropzone-4/id1485052491",
+    "pass": 3
+   },
+   {
+    "quote": "AI SOC Customer Success Stories | Case Studies - Dropzone AI — AI SOC Customer Success Stories | Case Studies - Dropzone AI Dropzone AI https://www.dropzone.ai > Insights",
+    "url": "https://www.dropzone.ai/insights/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI Reviews & Ratings 2026 | Gartner Peer Insights — Dropzone AI Reviews & Ratings 2026 | Gartner Peer Insights Gartner https://www.gartner.com > dropzone-ai",
+    "url": "https://www.gartner.com/reviews/product/dropzone-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Program | Resell, Manage, Integrate - Dropzone AI — Partner Program | Resell, Manage, Integrate - Dropzone AI Dropzone AI https://www.dropzone.ai > partners",
+    "url": "https://www.dropzone.ai/partners",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI: Revenue , Competitors, Alternatives - Growjo — Dropzone AI: Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Dropzone_AI",
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI Announces $37M Series B Funding Round for ... — Dropzone AI Announces $37M Series B Funding Round for ... Dropzone AI https://www.dropzone.ai > ... > Blog",
+    "url": "https://www.dropzone.ai/insights/blog/dropzone-ai-37m-series-b-funding",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI 2026 Company Profile - PitchBook — Dropzone AI 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/533179-99",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI Raises $37M to Scale Cybersecurity Automation — Dropzone AI Raises $37M to Scale Cybersecurity Automation Built In Seattle https://www.builtinseattle.com > articles",
+    "url": "https://www.builtinseattle.com/articles/dropzone-ai-raises-37m-series-b-20250728",
+    "pass": 3
+   },
+   {
+    "quote": "Seattle startup Dropzone AI raises $37M to supercharge its 'AI ... — Seattle startup Dropzone AI raises $37M to supercharge its 'AI ... GeekWire https://www.geekwire.com > seattle-st...",
+    "url": "https://www.geekwire.com/2025/seattle-startup-dropzone-raises-37m-to-supercharge-its-ai-soc-analyst-security-software/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Skydiving Locations in Japan",
+    "url": "https://skydivingsource.com/dropzones/asia/japan/",
+    "pass": 3
+   },
+   {
+    "quote": ".Ai Agent provider Customer Cloud has proposed the concept of 'LBAI' (Japan's first corporate AI brain) and 'AI2AI' (where AI evolves AI), and has successfully led the DX and AI implementation for hundreds of legacy industry companies. We will work closely with your company's real-world challenges to create a system that 'leads to results' together.",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "✅ Innovating PR with Japan's first LLMO-specialized service '.Ai SEO'",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「 Dropzone AI」に見る自律型AI SOCアナリストの技術解剖と ... 「 Dropzone AI」に見る自律型AI SOCアナリストの技術解剖と ... note https://note.com > 科学・テクノロジー > セキュリティ",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "About the Generative AI ' Dropzone AI' — Explained by Genspark About the Generative AI ' Dropzone AI' — Explained by Genspark note https://note.com > ... > AI・機械学習",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "react- dropzone でファイルの指定をシンプル実装｜宮島武 - note react- dropzone でファイルの指定をシンプル実装｜宮島武 - note note https://note.com > コンピュータ・IT > ウェブ開発",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「Dropzone AI」に見る自律型AI SOCアナリストの技術解剖とSOC改革のインパクト：1アラート100回のLLM呼び出し｜ITインフラ技術トレンド",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "「Dropzone AI」に見る自律型AI SOCアナリストの技術解剖とSOC改革のインパクト：1アラート100回のLLM呼び出し",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "1. はじめに：SOCが直面する構造的限界と「Agentic SOC」への進化",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "現代のセキュリティ運用センター（SOC）は、限界を超えたアラートの大量発生（アラート爆発）と壊滅的なアナリスト不足という構造的な危機に直面しています。多層防御の深化に伴い、EDR、SIEM、クラウド、アイデンティティ、メールセキュリティなどの多様なセキュリティツールから日々吐き出されるアラートの山に対し、従来の人手主導型アプローチはすでに破綻を迎えつつあります。",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "この実態は定量的なデータからも明白です。SANSインスティテュートの調査によると、発生したセキュリティアラートの約半数が調査すらされずに放置されています。さらに、",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "が2026年6月に欧州の大企業750社（英国・フランス・ドイツ）を対象に実施した実態調査『Can the SOC Keep Pace? Closing the Investigation Gap in European Security Operations』によれば、欧州企業が",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "調査できているアラートは平均でわずか55%",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "全アラートの完全調査を達成している企業は全体のわずか2%に過ぎません",
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "pass": 3
+   },
+   {
+    "quote": "About the Generative AI 'Dropzone AI' — Explained by Genspark｜木下寛士",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "About the Generative AI 'Dropzone AI' — Explained by Genspark",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI is an innovative technology that functions as an autonomous AI SOC (Security Operations Center) analyst in the field of cybersecurity.",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is primarily capable of automatically investigating security warnings and performing Tier 1 alert triage, reducing the burden of manual work.",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous Investigation",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Dropzone AI automatically investigates security alerts. In this process, it does not require specific playbooks or code; the AI independently analyzes information and prioritizes alerts.",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Dropzone AI operates continuously, monitoring the user's security infrastructure around the clock. This enables rapid response to potential threats.",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": While adopting an automated approach, it enhances coordination with security teams to manage threats more effectively. It helps optimize team resources and supports their professional development.",
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "react-dropzoneでファイルの指定をシンプル実装｜宮島武",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   },
+   {
+    "quote": "react-dropzoneでファイルの指定をシンプル実装",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   },
+   {
+    "quote": "ファイル指定の為のコンポーネントライブラリである、react-dropzoneを最近知ったので、復習も兼ねて記事にしてみます。",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   },
+   {
+    "quote": "この辺りを自前で実装しようと思うと意外に面倒くさいことが多いと思うのですが、このライブラリを使うとその辺りの面倒事が隠蔽されていて大変便利でした。",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   },
+   {
+    "quote": "npm install --save react-dropzone",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   },
+   {
+    "quote": "yarn add react-dropzone",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   },
+   {
+    "quote": "下の処理では画像ファイルのみを受け付ける、「select files」エリアにファイルをドラックするかクリックしてファイルを指定し、指定したファイルが画像ファイルであれば、onDropAccepted関数内で何らかの処理をします。画像ファイルでなければ、onDropRejected関数でエラー処理をします。",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   },
+   {
+    "quote": "指定されるファイルを制限するにはuseDropzoneに渡すpropsでacceptを指定します。指定方法は許可するメディアタイプを指定すればOKです。",
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DropZone (@DropZone211) / X DropZone (@DropZone211) / X X https://x.com > DropZone211",
+    "url": "https://x.com/DropZone211",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone AI (@DropzoneAI) / X Dropzone AI (@DropzoneAI) / X X https://x.com > DropzoneAI",
+    "url": "https://x.com/DropzoneAI",
+    "pass": 3
+   },
+   {
+    "quote": "Drop Zone (@dropzoneffc) / X Drop Zone (@dropzoneffc) / X X https://x.com > dropzoneffc",
+    "url": "https://x.com/dropzoneffc",
+    "pass": 3
+   },
+   {
+    "quote": "Man Utd still in drop zone after heavy Brentford defeat - X Man Utd still in drop zone after heavy Brentford defeat - X X https://x.com > @BBCNews",
+    "url": "https://x.com/BBCNews/status/2126723224075395454",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dropzone AI | LinkedIn Dropzone AI | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/dropzone-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Chase Christensen - Dropzone AI | LinkedIn Chase Christensen - Dropzone AI | LinkedIn LinkedIn https://www.linkedin.com > chase-chr...",
+    "url": "https://www.linkedin.com/in/chase-christensen",
+    "pass": 3
+   },
+   {
+    "quote": "Edward Wu - Founder/CEO at Dropzone AI - LinkedIn Edward Wu - Founder/CEO at Dropzone AI - LinkedIn LinkedIn https://www.linkedin.com > edwardxwu",
+    "url": "https://www.linkedin.com/in/edwardxwu",
+    "pass": 3
+   },
+   {
+    "quote": "\"Why did you name the company Dropzone AI?\" I ... - LinkedIn \"Why did you name the company Dropzone AI?\" I ... - LinkedIn LinkedIn https://www.linkedin.com > posts > edwardxwu_why-did-...",
+    "url": "https://www.linkedin.com/posts/edwardxwu_why-did-you-name-the-company-dropzone-ai-activity-7303468012102197248-5LWH",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dropzone Solutions | East Tampa FL - Facebook Dropzone Solutions | East Tampa FL - Facebook Facebook https://www.facebook.com > dropzonesolutions",
+    "url": "https://www.facebook.com/dropzonesolutions/",
+    "pass": 3
+   },
+   {
+    "quote": "The DropZone - Facebook The DropZone - Facebook Facebook https://www.facebook.com > ... > Burger Restaurant",
+    "url": "https://www.facebook.com/p/The-DropZone-61564679266912/",
+    "pass": 3
+   },
+   {
+    "quote": "What are some drop zones to replace dropzone .com? What are some drop zones to replace dropzone .com? Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/887317907960919/posts/29657302413869085/",
+    "pass": 3
+   },
+   {
+    "quote": "Dropzone (@dropzonefest) - Facebook Dropzone (@dropzonefest) - Facebook Facebook https://www.facebook.com > ... > Other > Event > Festival",
+    "url": "https://www.facebook.com/dropzonefest/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dropzone.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/solutions/for-federal-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/customer-love",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/solutions/mssp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/solutions/soc-coverage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/solutions/soc-capacity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/solutions/24-7-soc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/solutions/agentic-soc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/insights/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.ai/insights/case-studies/leading-north-american-managed-it-solutions-provider-improves-clients-data-protection-with-dropzone-ai",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://framerusercontent.com/images/Ak5wWvyqiCsE1B542WzE79AuA.jpg?width=1200&height=630",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://framerusercontent.com/images/wXOwKePowBI5glnogTIidNv6To.webp?width=1200&height=630",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://framerusercontent.com/images/r9Ixyw3bJoMrkHkbLwteOc6QMk.webp?width=1200&height=630",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://framerusercontent.com/images/8yXdWWaZQODxZytxWQCDilAxBg.webp?width=1200&height=630",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://react-dropzone.js.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/react-dropzone",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aizulab.com/blog/react-dropzone/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://builtwith.com/human-test/continue?return=https%3A%2F%2Ftrends.builtwith.com%2Fja%2Fwebsitelist%2FDropzone%2FEFTA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dairitenboshu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skydivingsource.com/dropzones/asia/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/dropzone-4/id1485052491?mt=12",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dropzone.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/react-dropzone",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.looksomething.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Dropzone_AI",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/533179-99",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.builtinseattle.com/articles/dropzone-ai-raises-37m-series-b-20250728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/miyazi777/n/nd01c08cedffa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DropZone211",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DropzoneAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dropzoneffc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BBCNews/status/2126723224075395454",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dropzone-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/chase-christensen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/edwardxwu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/edwardxwu_why-did-you-name-the-company-dropzone-ai-activity-7303468012102197248-5LWH",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dropzonesolutions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/The-DropZone-61564679266912/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/887317907960919/posts/29657302413869085/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dropzonefest/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DropZone211",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dropzone 日本 導入",
+   "results": [
+    "https://react-dropzone.js.org/",
+    "https://www.dropzone.dev/",
+    "https://github.com/react-dropzone",
+    "https://aizulab.com/blog/react-dropzone/",
+    "https://www.npmjs.com/package/react-dropzone",
+    "https://kumatech-lab.com/dropzone-js",
+    "https://codezine.jp/article/detail/15759",
+    "https://blog.openreplay.com/ja/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90-dropzone/",
+    "https://bsblog.casareal.co.jp/archives/5235",
+    "https://news-gennai.com/ai-blog/dropzone-ai-company-products/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Dropzone 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://b-seeds.com/",
+    "https://trends.builtwith.com/ja/websitelist/Dropzone/EFTA",
+    "https://dairitenboshu.com/",
+    "https://www.wadax.ne.jp/company/agent/",
+    "https://www.bgent.net/",
+    "https://www.licenseonline.jp/95829/contents/static/special/problem_10.html?argument=PQGtTQKM&dmai=LOL_SEO_Art10",
+    "https://ecnomikata.com/blog/51120/",
+    "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Dropzone Japan",
+   "results": [
+    "https://skydivingsource.com/dropzones/asia/japan/",
+    "https://apps.apple.com/jp/app/dropzone-4/id1485052491",
+    "https://www.dropzone.dev/",
+    "https://github.com/react-dropzone",
+    "https://react-dropzone.js.org/",
+    "https://linkco.re/tN7hF3s2?lang=ja",
+    "https://www.facebook.com/100094392711161/videos/skydive-azul-%E3%83%A9%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B33-%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%80%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0-japan-dropzone-%E3%83%91%E3%83%A9%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88-%E3%82%AD%E3%83%A3%E3%83%8E%E3%83%94%E3%83%BC/4567937263479722/",
+    "https://segaretro.org/Dropzone",
+    "https://aptonic.com/",
+    "https://dzspotter.com/dropzones/japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Dropzone manufacturing customer case study",
+   "results": [
+    "https://www.dropzone.ai/insights/case-studies",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://c3.ai/customers",
+    "https://www.gartner.com/reviews/product/dropzone-ai",
+    "https://revalizesoftware.com/revalize-case-studies/",
+    "https://www.crescentind.com/dfm-case-study-for-injection-molding-crescent-industries",
+    "https://www.rzsoftware.com/case-studies",
+    "https://mkgmarketinginc.com/case-studies/driving-137-roi-for-dropzone-ai/",
+    "https://www.dropzone.ai/resources/customer-case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Dropzone white label OR reseller OR partner program",
+   "results": [
+    "https://www.dropzone.ai/partners",
+    "https://www.looksomething.com/resellers",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.intermedia.com/resellers",
+    "https://www.agentz.ai/partners",
+    "https://wayfront.com/features/resellers",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.makeitapp.com/en/reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Dropzone founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Dropzone_AI",
+    "https://www.dropzone.ai/insights/blog/dropzone-ai-37m-series-b-funding",
+    "https://pitchbook.com/profiles/company/533179-99",
+    "https://www.builtinseattle.com/articles/dropzone-ai-raises-37m-series-b-20250728",
+    "https://www.geekwire.com/2025/seattle-startup-dropzone-raises-37m-to-supercharge-its-ai-soc-analyst-security-software/",
+    "https://www.youtube.com/watch?v=KznMR3zgKd4",
+    "https://tracxn.com/d/companies/dropzone-ai/__YykbiAF4p4eS0z7oJfwcj220fn9CFnp--1lSsClG0JY",
+    "https://www.zoominfo.com/c/dropzone-ai/566157863",
+    "https://settervc.com/company/dropzone-ai",
+    "https://compworth.com/company/dropzone-ai"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Dropzone",
+   "results": [
+    "https://note.com/it_tech_trends/n/n136cd6772baf",
+    "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en",
+    "https://note.com/miyazi777/n/nd01c08cedffa",
+    "https://note.com/iwata9999/n/neefc49ac1b84",
+    "https://note.com/goodpatch/n/n04a35b21d9b2?hl=en",
+    "https://note.com/sasurai_zaregoto/n/nc652554d71b6?hl=en",
+    "https://note.com/seyanote/n/nc1b9f503e892",
+    "https://note.com/jansnap/n/nff8cd301d27a",
+    "https://note.com/startup_now0708/n/n3775f17ba792",
+    "https://note.com/hiroshikinoshita/n/nbc7e61e2aefc"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Dropzone",
+   "results": [
+    "https://x.com/DropZone211",
+    "https://x.com/DropzoneAI",
+    "https://x.com/dropzoneffc",
+    "https://x.com/BBCNews/status/2126723224075395454",
+    "https://x.com/BRKeno/status/2123823966980583855",
+    "https://x.com/ChrisMedlandF1/status/2126746939836572152",
+    "https://x.com/Nokokopuffs/status/2018747075157242220",
+    "https://x.com/DropZoneSA",
+    "https://x.com/DropZoneSolana",
+    "https://x.com/dropzonecom"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Dropzone",
+   "results": [
+    "https://www.linkedin.com/company/dropzone-ai",
+    "https://www.linkedin.com/in/chase-christensen",
+    "https://www.linkedin.com/in/edwardxwu",
+    "https://www.linkedin.com/posts/edwardxwu_why-did-you-name-the-company-dropzone-ai-activity-7303468012102197248-5LWH",
+    "https://www.linkedin.com/posts/johnhammond010_another-linkedin-exclusive-chatting-with-activity-7299790253395976192--v1o",
+    "https://www.linkedin.com/in/cdabella",
+    "https://www.linkedin.com/pulse/peoplesoft-drop-zone-new-interesting-feature-aithandal-muralidhar",
+    "https://www.linkedin.com/in/alexburner",
+    "https://www.linkedin.com/in/maxgeorge",
+    "https://www.linkedin.com/company/thedropzone"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Dropzone",
+   "results": [
+    "https://www.facebook.com/dropzonesolutions/",
+    "https://www.facebook.com/p/The-DropZone-61564679266912/",
+    "https://www.facebook.com/groups/887317907960919/posts/29657302413869085/",
+    "https://www.facebook.com/dropzonefest/",
+    "https://www.facebook.com/groups/887317907960919/posts/29524282490504412/",
+    "https://www.facebook.com/groups/887317907960919/posts/31972598199006150/",
+    "https://www.facebook.com/DZCDFC/",
+    "https://www.facebook.com/DropZoneNE/",
+    "https://www.facebook.com/groups/887317907960919/posts/38656262020639701/",
+    "https://www.facebook.com/p/DropZoneAU-61574970562557/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Dropzone note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/dropbox_japan",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.ch-files.net/note/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Dropzone X 投稿",
+   "results": [
+    "https://x.com/DropZone211",
+    "https://stackoverflow.com/questions/32132711/dropzone-js-checkmark-and-x-icons-show-after-upload",
+    "https://www.dropzone.dev/",
+    "https://wordpress.org/plugins/wp-dropzone/",
+    "https://medium.com/@umairarifqureshi/dropzone-js-sortable-js-updating-form-with-already-stored-images-d21aff4b6585",
+    "https://github.com/enyo/dropzone/blob/main/README.md",
+    "https://shopify.dev/docs/api/app-home/latest/web-components/forms/drop-zone",
+    "https://starwind.dev/docs/components/dropzone/",
+    "https://login.dropzone.ai/",
+    "https://x.com/DropZoneSolana"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部37頁・検索12回）"
+ }
+}

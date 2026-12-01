@@ -1,0 +1,994 @@
+{
+ "name": "oculavis",
+ "aliases": [],
+ "context": "旧営業リスト｜品質検査・予知保全｜AI送信済み",
+ "researched_at": "2026-12-01T11:24:43.705934+00:00",
+ "official_url": "https://oculavis.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Sprechen. Zeit sparen. Qualität steigern.",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Moderne Zusammenarbeit mit Videosupport & Chats",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Systemgrenzen überwinden & nahtlose Prozesse schaffen",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fertigung & Produktion",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsausfälle im regulierten Umfeld vermeiden",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hohe Produktionsmengen trotz kurzer Wartungsfenster sicher beherrschen",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Robuste Prozesse zur Erfüllung staatlicher Sicherheitsaufgaben",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Best Practice, Trends & Neuigkeiten",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prozesse digitalisieren",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecken Sie, wie moderne Instandhaltung mit Maintastic funktioniert – von KI-gestütztem Ticketing über mobile Instandhaltung bis hin zu digitalen Arbeitsaufträgen. Das CMMS vereint intelligente Funktionen mit einfacher Bedienung und sorgt für mehr Effizienz, Transparenz und Maschinenverfügbarkeit im gesamten Instandhaltungsprozess.",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arbeitsaufträge bündeln alle relevanten Informationen und enthalten Aufgaben, Fristen und Zuständigkeiten. Ihre Techniker können Aufträge einfach filtern, bearbeiten und mit Kommentaren, Fotos oder Videos mobil abschließen.",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Checklisten, Prüfprotokolle und Arbeitsanweisungen",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Digitale Checklisten und Arbeitsanweisungen führen Ihre Techniker und Maschinenbediener sicher durch alle Arbeitsschritte. Prüfprotokolle helfen dabei, Wartungsarbeiten einfach und strukturiert zu dokumentieren.",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprechen statt tippen – mit dem KI Assistenten",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Der KI Assistent ermöglicht sprachgesteuerte Meldungen in jeder Sprache, übersetzt automatisch und erstellt Tickets mit hoher Datenqualität.",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maintastic verbindet Instandhalter, Maschinenbediener und Produktionsmitarbeiter zu einer starken Einheit auf dem Shopfloor. Mit der innovativen Instandhaltungssoftware digitalisieren Sie Ihre Prozesse nachhaltig, erhöhen die Maschinenverfügbarkeit und verbessern Ihre",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In der Pharmaindustrie und den Life Sciences zählt jede Minute, denn Stillstände gefährden nicht nur die Produktivität, sondern auch die Qualität und Sicherheit sensibler Produktions- und Analyseprozesse. Als modernes",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In der Lebensmittelindustrie treffen Schichtbetrieb, hohe Produktionsmengen und kurze Wartungsfenster auf strenge Hygiene- und Qualitätsanforderungen. Damit Anlagen trotz häufiger Format- und Produktwechsel, wiederkehrender Reinigungszyklen und saisonaler Lastspitzen kontinuierlich laufen, ist eine effiziente und",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Energieanlagen, Batteriespeicher sowie Strom-, Gas-, Fernwärme- und Wassernetze müssen kontinuierlich verfügbar sein, um eine sichere Versorgung zu gewährleisten. Dafür sind Wartungen zu planen, Störungen effizient zu beheben und durchgeführte Maßnahmen sowie Sicherheitsprüfungen zu dokumentieren. Maintastic unterstützt Stadtwerke, Netzbetreiber, Versorger und Anlagenbetreiber dabei, ihre",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Instandhaltungsprozesse",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der Einführung der Maintastic Instandhaltungssoftware haben wir unser Fehlermanagement im Reinraum deutlich effizienter gestalten können. Das hat es uns ermöglicht, die Produktion gezielt zu optimieren, Ausfallzeiten spürbar zu reduzieren und unseren Produktions-Support nachhaltig zu verbessern.\"",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Director Production Engineering",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der leistungsstarken Schnittstelle von Maintastic sind wir in der Lage, unsere Condition Monitoring und Predictive Maintenance Lösung einfach in Maintastic zu integrieren. Das versetzt uns in die Lage, unseren Kunden proaktive Wartungsdienstleistungen anzubieten, noch bevor es zu einer Störung kommt.\"",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Business Projects / Solution Architect",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Finden Sie heraus, wie Maintastic Ihre Prozesse verbessern kann",
+    "url": "https://maintastic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The system is the go-to choice for mobile-first teams and transforms how maintenance work is organized, executed, and documented. It puts everything maintenance professionals need right at their fingertips. With its intuitive mobile app for day-to-day operations, Maintastic enables teams to ensure machine availability and stay productive.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "Whether capturing issues, managing assets and tickets, creating work orders, providing checklists and instructions for standard operating procedures (SOPs), or collaborating with machine suppliers via video and chat – Maintastic brings clarity, consistency, and efficiency to every task.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Bugfixes & general improvements",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Automated Task Generation: When creating a ticket manually, predefined tasks are automatically added based on the ticket type (if preconfigured in the Management Panel). This ensures standardized work steps for all maintenance activities – now for unplanned tickets, as already available for planned maintenance.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "Bugfixes & general improvements",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- View linked maintenance plans and upcoming dates directly in the asset details to better track preventive work.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Maintenance Plan: Launched a system to create and manage recurring preventive plans.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- General Improvements: Added voice-to-text rich text support, included task descriptions in PDF reports, and expanded API editing for ticket custom fields and assets.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Set mandatory fields to improve data quality",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Create and manage custom task types, including billable (productive) and non-billable (non-productive) categories",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- View productivity with new metric cards: total, billable, non-billable task times, and productivity",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Workflow List View Improvements: Delete workflow reports, see version numbers at a glance, and benefit from a \"new workflow\" badge. Mobile users get a new overall “My Executions & Reports” view with improved filters.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Enhanced Comments & Attachments: Add photos, PDFs, and documents to ticket comments with inline display and full-screen preview.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Improved Usability & UI: Refreshed ticket layout, clearer asset visibility, and smoother overall experience.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Web Improvements: Easily move folders and assets within the functional location tree.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Faster navigation: View asset (former product) and ticket types directly in the main menu.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "Minor bugfixes and improvements",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Enhanced Case Creation: External users, such as customers, can now create cases with photos and videos.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Optimized Chats: The new chat features offer improved organization and a practical search function.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Mixed small improvements",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "Small fix for videos in workflows",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Flexible Case details: Use case types with predefined or custom case details to structure use case related metadata.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Face Anonymization: Anonymize faces during a video call.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "- Several security and performances improvements, bugfixes.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "• Screensharing: Share your entire Screen during a video call",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "Save time & money by solving problems remotely. Redefine the way service and maintenance is done today. With smart glasses, augmented reality and the multiple award winning remote support solution oculavis SHARE!",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "AFTER SALES SERVICES in customer support like acceptance testing, commissioning, training, troubleshooting.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "TRAINING of operators of the machine by remote video support.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "IDENTIFYING SPARE PARTS during remote video support sessions.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "AR - ANNOTATIONS for live guidance in video calls and assisted problem solving. Shared pointer, zooming function & technical navigation mode.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "MULTI-USER CALLS and scheduled video calls for customer service workflows. Guest user onboarding in mobile browser call.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "HD VIDEO (1920x1080); audio, desktop or document sharing.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "INTEGRATED DOCUMENTATION: Saving process related information (videos, screenshots) in service cases.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "WORKFLOWS: Structured knowledge about machinery & equipment and processes on any device",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "AR - VIEWER: 3D visualization of components for distributing machine content where it is needed.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "- New Home View: Faster access to tickets, tasks, assets, chats, and workflows designed for machine operators and maintenance technicians.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "Empolis Industrial Knowledge",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "Award winning remote expert support for machine manufacturers and plant operators",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "TRAINING of operators of the machine by remote video support.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "SETUP INSTRUCTIONS for technicians or the end customer.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "Award winning remote expert support for machine manufacturers and plant operators",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "TRAINING of operators of the machine by remote video support.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "SETUP INSTRUCTIONS for technicians or the end customer.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Manage tickets and work orders from the shop floor",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "General Manufacturing",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "Keep chemical plants running safely and stay compliant",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "Maximum uptime for fleet operators & mobile equipment manufacturers",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "With the rebranding from oculavis to Maintastic, we’re signaling externally what has already taken place internally: the evolution of our company from an augmented reality startup to a leading industrial platform for maintenance management software. Our recent advancements in artificial intelligence form the foundation for the next phase of growth – ushered in by the launch of Maintastic.",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "Keep plants running safely and stay compliant",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "of service technicians and know-how",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "carriers from manufacturing companies",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and technicians with mobile devices such as",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "call optimised for industrial applications",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturers and plant operators.",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Remote expert support for machine manufacturers and plant operators.",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Machine and Equipment Manufacturers",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Automotive Industry",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to technicians or to the end customer",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Remote video to help technicians or the",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Training of operators of the machine by",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Episode 6 – FENG Webinar: Use cases of immersive Technology (AR/VR/XR) in Manufacturing",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Boosting Efficiency with OCULAVIS in Manufacturing",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Another exciting topic was the future of immersive technology in manufacturing. Martin expressed skepticism about the widespread adoption of mixed-reality headsets like Apple Vision Pro due to maintenance and usability issues. Instead, the focus is on leveraging the Internet of Things (IoT) and predictive maintenance to empower operators and increase transparency.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "OCULAVIS provides visual support for the manufacturing industry with features like augmented reality, ticketing, asset management, and automatic service reports.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "OCULAVIS helps address the shortage of skilled workers by centralizing knowledge and supporting field service technicians.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "The future of immersive technology in manufacturing is uncertain, with mixed-reality headsets facing maintenance and usability challenges.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "The focus is on leveraging IoT and predictive maintenance to empower operators and improve transparency.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "The conversation with Martin Plutz provided valuable insights into how OCULAVIS helps companies in the manufacturing industry optimize their service and maintenance processes while developing new digital business models.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "- From oculavis to Maintastic: Rebranding with a new interface tailored for maintenance and service.",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "With the rebranding from oculavis to Maintastic, we’re signaling externally what has already taken place internally: the evolution of our company from an augmented reality startup to a leading industrial platform for maintenance management software. Our recent advancements in artificial intelligence form the foundation for the next phase of growth – ushered in by the launch of Maintastic.",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "Martin also pointed out that adopting new software tools is not always easy. It requires well-planned change management and buy-in from leadership to ensure a smooth transition to new systems. OCULAVIS addresses these challenges by offering a white-label option, allowing companies to customize the tool with their own branding.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "- Enhanced Mobile Task Filters: Quickly narrow down tasks by due date, status, assigned user, ticket type, functional location, or simply show “My open tasks.”",
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "carriers from manufacturing companies",
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "oculavis GmbH: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "「oculavis SHARE」をApp Storeでoculavis SHARE Remote Support | Microsoft Marketplaceoculavis SHARE Remote Support - marketplace.microsoft.comMac・Windows・Linux向けOculavis - WebCatalogNeue CMMS Instandhaltungssoftware: Aus oculavis wird Maintastic — oculavis SHARE offers machine manufacturers and plant operators the following features: • Full-HD multi-user video calls with augmented reality annotations, ",
+    "url": "https://apps.apple.com/jp/app/oculavis-share/id1351261560",
+    "pass": 3
+   },
+   {
+    "quote": "oculavis SHARE Remote Support | Microsoft Marketplaceoculavis SHARE Remote Support - marketplace.microsoft.comMac・Windows・Linux向けOculavis - WebCatalogNeue CMMS Instandhaltungssoftware: Aus oculavis wird Maintastic — Award winning remote expert support for machine manufacturers and plant operators Remote Collaboration for the Industry Save time & money by solving problems remotely. Redefine the way",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "pass": 3
+   },
+   {
+    "quote": "oculavis SHARE Remote Support - marketplace.microsoft.comMac・Windows・Linux向けOculavis - WebCatalogNeue CMMS Instandhaltungssoftware: Aus oculavis wird Maintastic — Award winning remote expert support for machine manufacturers and plant operators Remote Collaboration for the Industry Save time & money by solving problems remotely. Redefine the way service and maintenance is done today. With smart gl",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/saas/oculavisgmbh1619783212459.share_cm_002?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Mac・Windows・Linux向けOculavis - WebCatalog — OculavisのデスクトップアプリをMac、Windows、Linux向けにダウンロード。 Oculavisは、ARを活用したリモートサポートアプリで、機械の文書提供やリアルタイムの問題解決を可能にします。",
+    "url": "https://webcatalog.io/ja/apps/oculavis",
+    "pass": 3
+   },
+   {
+    "quote": "Neue CMMS Instandhaltungssoftware: Aus oculavis wird Maintastic — Oct 15, 2025 · Maintastic ersetzt oculavis: Das neue CMMS mit KI und kollaborativer Instandhaltung im Überblick.",
+    "url": "https://maintastic.com/news-blogs/aus-oculavis-wird-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "From oculavis to Maintastic – the new AI-powered CMMS — Oct 15, 2025 · With the rebranding from oculavis to Maintastic, we’re signaling externally what has already taken place internally: the evolution of our company from an augmented reality startup to a leading industrial platform for maintenance management software.",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Industry oculavis GmbH — To massively reduce travel costs and increase productivity, oculavis offers oculavis SHARE, the solution for the digital transformation of cross-location processes in maintenance, customer service or quality tasks.",
+    "url": "https://www.eitdigital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prize-winning scaleup Oculavis uses AR to redefine customer ... — Dec 11, 2019 · Scaleup Oculavis, that’s based out of Aachen, Germany, has come up with an AR based approach to simplify customer service in the manufacturing industry. It also won the first prize at the EIT Digital Challenge in the Digital Industry category.",
+    "url": "https://siliconcanals.com/scaleup-oculavis-ar-customer-service-manufacturing-industry/",
+    "pass": 3
+   },
+   {
+    "quote": "Episode 5 – Martin Plutz – OCULAVIS – Visual Support with AR ... — Aug 23, 2024 · The conversation with Martin Plutz provided valuable insights into how OCULAVIS helps companies in the manufacturing industry optimize their service and maintenance processes while developing new digital business models.",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Oculavis SHARE: a new tool for production and operations ... — Functionality and structure of individual modules in oculavis SHARE cover specific requirements in service processes. Fields of application with direct customer relevance, such as commissioning and troubleshooting are ideally suited to be executed remotely with expert support.",
+    "url": "https://www.themanufacturer.com/articles/the-remote-age-augmented-reality-in-service-processes/",
+    "pass": 3
+   },
+   {
+    "quote": "oculavis GmbH – Funding, Acquisitions & Key Rivals – 2026 — Discover oculavis GmbH's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/oculavis-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Oculis - 2026 Company Profile, Team, Funding & Competitors ...Oculavis — Company Profile | The Company Checkoculavis GmbH: Revenue, Competitors, Alternatives - GrowjoOCULUS Revenue, Funding & Valuation - prospeo.ioOculus - 2026 Company Profile, Team, Funding & Competitors ...oculavis - Overview, News & Similar companies | ZoomInfo.com — Nov 15, 2026 · Oculis is a public company based in Pully (Swi",
+    "url": "https://tracxn.com/d/companies/oculis/__Soyglo1VKRABgLlpZseHTrxGIo1tWl7TU241_n_fHtc",
+    "pass": 3
+   },
+   {
+    "quote": "Oculavis — Company Profile | The Company Check — Jan 1, 2016 · Oculavis is a company based in Aachen (Germany) founded in 2016 by Philipp Siebenkotten, Martin Plutz, and Markus Grobe Bockmann. The company has 69 employees as of December 31, 2021.",
+    "url": "https://www.thecompanycheck.com/company/b/oculavis/rdyw1ajrblqe64sqn",
+    "pass": 3
+   },
+   {
+    "quote": "oculavis GmbH: Revenue, Competitors, Alternatives - Growjo — oculavis GmbH emerged from the Fraunhofer Institute for Production Technology and RWTH Aachen University at the beginning of 2016 and currently employs more than 50 people. The constantly growing of our international team consists of development engineers, scientists, consultants and professionals.",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Reach us your way – email, call, or visit us!",
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "pass": 3
+   },
+   {
+    "quote": "If you feel you can add value to this podcast series and want to be our guest, send an email to",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales@DigitalituM.com",
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "oculavis SHARE | LinkedIn oculavis SHARE is the leading smart service & connected worker platform for machine and equipment manufacturers. From smart services for customer and product support to intelligent tools for maintenance teams – oculavis SHARE is a device-agnostic solution that connects technicians, experts and users of machinery & equipment around the world. The oculavis API guarantees se",
+    "url": "https://ph.linkedin.com/products/oculavis-gmbh-oculavis-share",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "oculavis GmbH - Facebook oculavis GmbH, Aachen, Germany. 460 likes · 3 were here. Augmented Reality (AR) based solutions for mechanical engineering and the manufacturing industry",
+    "url": "https://www.facebook.com/oculavis/photos/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "@oculavis | X The latest posts from @oculavis",
+    "url": "https://x.com/oculavis",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://maintastic.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://apps.apple.com/jp/app/maintastic/id1351261560",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002?tab=overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webcatalog.io/ja/apps/oculavis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oculis.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oculeus.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.avizor.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/OceanVeil",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://28digital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.facebook.com/OculusJapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/pure-creative/case-study/the-oculus-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/enigma-visual-solutions/case-study/oculus-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://siliconcanals.com/scaleup-oculavis-ar-customer-service-manufacturing-industry/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/oculavis-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/oculis/__Soyglo1VKRABgLlpZseHTrxGIo1tWl7TU241_n_fHtc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/oculavis/rdyw1ajrblqe64sqn",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/oculavis_GmbH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ph.linkedin.com/products/oculavis-gmbh-oculavis-share",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/oculavis/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/oculavis",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "oculavis 日本 導入",
+   "results": [
+    "https://apps.apple.com/jp/app/oculavis-share/id1351261560",
+    "https://marketplace.microsoft.com/ja-jp/product/oculavisgmbh1619783212459.share_cm_002",
+    "https://marketplace.microsoft.com/ja-jp/product/saas/oculavisgmbh1619783212459.share_cm_002?tab=overview",
+    "https://webcatalog.io/ja/apps/oculavis",
+    "https://maintastic.com/news-blogs/aus-oculavis-wird-maintastic/",
+    "https://www.nsl.nikon.com/jpn/products/ophthalmic/corvis_st/",
+    "https://dev.medicalonline.jp/index/product/eid/66089"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "oculavis 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://oculis.com/",
+    "https://oculeus.com/",
+    "https://www.avizor.com/",
+    "https://www.ucbjapan.com/about-ucb/summary",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "oculavis Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/OceanVeil",
+    "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "https://www.eitdigital.eu/fileadmin/files/2020/accelerator/factsheets/Oculavis_Factsheet.pdf",
+    "https://www.facebook.com/OculusJapan/",
+    "https://www.oculus.com/sitemap/?locale=ja_JP",
+    "https://www.oculus.com/jp",
+    "https://oculis.com/our-company/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "oculavis manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/pure-creative/case-study/the-oculus-customer-case-study",
+    "https://www.casestudies.com/company/enigma-visual-solutions/case-study/oculus-customer-case-study",
+    "https://siliconcanals.com/scaleup-oculavis-ar-customer-service-manufacturing-industry/",
+    "https://digitalitum.com/episode-5-martin-plutz-oculavis-visual-support-with-ar-ticketing-asset-management-in-maintenance-service/",
+    "https://www.themanufacturer.com/articles/the-remote-age-augmented-reality-in-service-processes/",
+    "https://fineeng.eu/interview-with-oculavis/",
+    "https://www.planview.com/our-customers/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "oculavis white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.youtube.com/watch?v=_rJqOGn7Urg",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "oculavis founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/oculavis-gmbh",
+    "https://tracxn.com/d/companies/oculis/__Soyglo1VKRABgLlpZseHTrxGIo1tWl7TU241_n_fHtc",
+    "https://www.thecompanycheck.com/company/b/oculavis/rdyw1ajrblqe64sqn",
+    "https://growjo.com/company/oculavis_GmbH",
+    "https://prospeo.io/c/oculus-revenue",
+    "https://tracxn.com/d/companies/oculus/__t3j3bzOkxb397phcFarJY-Z7g0Yurbta0cjtL7rnwmM",
+    "https://www.zoominfo.com/c/oculavis-gmbh/477706776"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com oculavis",
+   "results": [
+    "https://note.com/tag/HDRP",
+    "https://note.com/tag/ビューポート",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/joyous_curlew541",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com oculavis",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com oculavis",
+   "results": [
+    "https://www.linkedin.com/company/ocularis-24",
+    "https://www.linkedin.com/company/ocularis.ong",
+    "https://ph.linkedin.com/products/oculavis-gmbh-oculavis-share",
+    "https://sg.linkedin.com/company/oculus-pte-ltd",
+    "https://fr.linkedin.com/company/ocularis-centre-d-ophtalmologie",
+    "https://br.linkedin.com/company/ocularisoftalmo",
+    "https://mx.linkedin.com/in/juan-carlos-flores-gonzalez-a884b437"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com oculavis",
+   "results": [
+    "https://www.facebook.com/oculavis/photos/",
+    "https://www.facebook.com/OCULUSusa/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://l.facebook.com/marketplace/category/search/?query=oculus+quest",
+    "https://www.facebook.com/OculusSantaFe/",
+    "https://developers.facebook.com/v2/products/oculus/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "oculavis note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "oculavis X 投稿",
+   "results": [
+    "https://x.com/oculavis",
+    "https://maintastic.com/en/news-blog-en/oculavis-becomes-maintastic/",
+    "https://x.com/twitcasting_jp/status/2100831269575868441",
+    "https://pixivi.net/",
+    "https://www.jvid.com/Models",
+    "https://github.com/MTfloder/yivideox",
+    "https://careers.microsoft.com/v2/global/en/home.html?lc=Boydton,+Virginia,+United+States&l=en_us&pg=1&pgSz=20&o=Relevance&flt=true"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

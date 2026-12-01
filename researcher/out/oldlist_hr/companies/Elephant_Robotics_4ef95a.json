@@ -1,0 +1,1416 @@
+{
+ "name": "Elephant Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜Education / Childcare｜未接触",
+ "researched_at": "2026-12-01T11:05:48.676296+00:00",
+ "official_url": "https://www.elephantrobotics.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "myCobot Pro 630",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "myCobot Pro 450",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "myCobot Pro 600(停售，获取Gitbook)",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "myCobot Pro 600",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "我们自主研发的产品线包括消费级协作机器人（ myCobot / mechArm / ultraArm / myPalletizer / myBuddy / myArm / myAGV ）、仿生陪伴机器人（ MarsCat / metaCat / metaDog / metaPanda）、专业级协作机器人（ Panda / Catbot / myCobot Pro及关节模组 ）、人形机器人（Mercury）等",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "人形机器人批量交付！大象机器人完成Pre-B轮融资，致力打造全新机器人生态！",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "近日，深圳市大象机器人科技有限公司，完成Pre-B轮融资，本轮融资由清辉投资领投、云卓资本跟投，资金将用于人形机器人产线升级及持续研发迭代",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://shop.elephantrobotics.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "テガラ株式会社、Elephant Robotics社製品を日本市場へ本格展開〜RSJ2025にて最新ロボティクスを展示予定〜 | PR名古屋｜名古屋・東海地方のプレスリリース・ニュースリリース配信サービス",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "テガラ株式会社（本社：静岡県浜松市、代表取締役：佐藤俊彦）は、ロボットアームや移動ロボット分野で世界的に注目されるElephant Robotics社（中国・深圳）の日本正規代理店として、MyArmシリーズ、Mercury Humanoidシリーズ、myCobot Pro 630などの先進的なロボティクス製品の取り扱いを開始しました",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "https://files.value-press.com/czMjYXJ0aWNsZSMyMzIyOCMzNjAyMTEjMjMyMjhfV01vb0FwRFZMSi5qcGc.jpg",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.unipos.net/products/mercury-humanoid-robot-series/",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "・myCobot Pro 630",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.unipos.net/products/mycobot-pro630/",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "0円からできるプレスリリース・ニュースリリース配信サービスのPR 名古屋",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "PR名古屋は名古屋、東海地方の企業、店舗、サービス、ビジネスなどの紹介を無料掲載できるプレスリリースサイトです",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://shop.elephantrobotics.com/ja/pages/about-elephant-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "「proFRAMEベースボード3.1 PXIe」は、最新の車載映像伝送規格に対応しています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "MX5000B-XA MXM 3.1 Type B GPUモジュールは、NVIDIA RTX PRO 5000 Blackwell GPUを統合し、最新のNVIDIA CUDAとレイトレーシング技術を搭載しています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "統合型24GHzレーダーを搭載し、最高時速320 kmのANPR速度検知が可能な「TS5510-GVH」の取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIAのPreferredパートナーとして、NVIDIA Jetson™プラットフォームを活用したVecow社のAIエッジコンピュータ製品の取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Solectrix社（ドイツ）の「proFRAME 3.0」の取り扱いをしています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Solectrix社の正規代理店として、モジュール式ビデオグラバー＆プレイバックシステム「proFRAME 3.0」の取り扱いをしています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "非接触の温度計とアルコール消毒が1つになった「非接触式オートディスペンサー 検温器」【ASM-K9 Pro Plus】",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "「非接触式オートディスペンサー 検温器」【ASM-K9 Pro Plus】の販売を開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Windows10 Pro 64bit シングルボードコンピューター「LattePanda alpha」",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Windows10 Pro 64bitが動くシングルボードコンピューターLattePandaの2世代目「LattePanda alpha」の取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "米国Videology Imaging Solutions社の低照度下での撮影能力に定評のあるSONY製IMX291センサーを搭載した、1080P 200万画素ボードカメラEX-SDI/HD-SDIの取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "COM Express Type 7 GPU組み込みシステム発表",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Connect Techは新COMExpress®Type7+GPU組み込みシステムリリースしています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Videology社はSony製10倍ズームカメラと比べ、よりコンパクトな小型ズームカメラを御提供しています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Component prices fall for",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "XPeng Delays Humanoid Robot Mass Production to 2027",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "South Korea Backs Yuil Robotics in $11M Humanoid Projects",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese distributor is offering the six-axis myCobot Pro 630 for light industrial automation, expanding local access to a robot already sold internationally.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "With Asmech, the automation supplier, now selling the myCobot Pro 630 in Japan, Elephant Robotics gains a local sales channel for its six",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "(Japanese-language report); according to Elephant Robotics, the myCobot Pro 630 has a 2 kilograms payload, 630-milimeter reach and repeat positioning accuracy of ±0.1 milimeters.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics has been selling the myCobot Pro 630 internationally for several years, with a 2024 product brochure already listing the same core specifications. As of now, the company's online store lists the arm at",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "finger dexterous hand. The latter connects straight to the arm and provides six controllable joints, the maker’s documentation states.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics has traditionally targeted education and research with smaller, relatively inexpensive robot arms. Asmech describes the Pro 630 as part of the manufacturer's move toward industrial automation, although its 2-kg payload limits it to relatively light handling tasks.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Asmech's announcement did not identify Japanese customers, disclose sales targets or say whether any Pro 630 units are deployed in Japanese factories.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "EngineAI Announces $150M Support Program for Humanoid Developers",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Physical AI Developers Tackle the Problem of Robot Error Recovery",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "NEURA, XPeng Step Up Humanoid Research and Training",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Bigwave Robotics Connects a Walking Humanoid to an Automotive Production Line",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "The Weekly Letter for Robotics Professionals, Summarizing the Most Important Industry Moves, Launches, Deals and Signals.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "120,000+ robotics professionals follow Robot24.com",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing & Sales team",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit us on social media:",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "EIN Presswire provides this news content “as is” without warranty of any kind. We do not accept any responsibility or liability",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "for the accuracy, content, images, videos, licenses, completeness, legality, or reliability of the information contained in this",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Information contained on this page is provided by an independent third-party content provider. XPRMedia and this Site make no warranties or representations in connection therewith. If you are affiliated with this page and would like it removed please contact",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "pressreleases@xpr.media",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "myCobot Pro 450",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "myCobot Pro 630",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics stands as a beacon of innovation in the field of robotics, with a focus on comprehensive services encompassing research and development, education solutions, and intelligent manufacturing services.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Follow current events, exhibitions, and product moments from Elephant Robotics.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From the first line of code to the next production line, our robot platforms are made to be explored, adapted, and put to work.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Cutting-edge and grade-appropriate courses",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "One-button start program",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "大象机器人的产品以其卓越的质量和智能化解决方案赢得了全球市场的认可，特别是在中国、英国、美国、德国、法国、日本等核心市场",
+    "url": "https://www.elephantrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "テガラ株式会社、Elephant Robotics社製品を日本市場へ本格展開〜RSJ2025にて最新ロボティクスを展示予定〜 | PR名古屋｜名古屋・東海地方のプレスリリース・ニュースリリース配信サービス",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "テガラ株式会社、Elephant Robotics社製品を日本市場へ本格展開〜RSJ2025にて最新ロボティクスを展示予定〜",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "テガラ株式会社（本社：静岡県浜松市、代表取締役：佐藤俊彦）は、ロボットアームや移動ロボット分野で世界的に注目されるElephant Robotics社（中国・深圳）の日本正規代理店として、MyArmシリーズ、Mercury Humanoidシリーズ、myCobot Pro 630などの先進的なロボティクス製品の取り扱いを開始しました",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年9月に東京科学大学で開催される「第43回日本ロボット学会学術講演会（RSJ2025）」では、MyArmシリーズの実機展示を行い、研究開発者の皆様に直接ご体験いただける機会を提供します",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "テガラ株式会社が運営する「ユニポス」は、国内外の研究開発者向けに、世界中の先進的な製品を迅速かつ確実に提供する調達・コンサルテーションサービスです",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "■ 国内導入も安心：TELEC・PSE取得済み",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "ご紹介するElephant Robotics社製品は、日本国内での使用に必要な技術基準適合証明（TELEC）および電気用品安全法（PSE）を取得済みです",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年9月2日（火）〜5日（金）に東京科学大学大岡山キャンパスで開催される「第43回日本ロボット学会学術講演会（RSJ2025）」にて、テガラ株式会社はElephant Robotics製品の実機展示を行います",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "AI EXPO 2023 （東京ビッグサイト）出展",
+    "url": "https://www.switch-science.com/pages/elephant-robotics-aiexpo?srsltid=AY6E962K1wkamySrtQe9Q8xzjOr0rx0EMmuDkBhU9QFFxamVIS_062MX",
+    "pass": 3
+   },
+   {
+    "quote": "ElephantRobotcs社製協働ロボット Cシリーズ｜日本バイナリー",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_C.html",
+    "pass": 3
+   },
+   {
+    "quote": "ElephantRobotcs社製協働ロボット Pシリーズ｜日本バイナリー",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_P.html",
+    "pass": 3
+   },
+   {
+    "quote": "asmec ビジネス ／ アスメック株式会社 横浜市青葉区",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "オープンソースロボットアーム製品資料（日本語を掲載しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Solectrix社の正規代理店として、モジュール式ビデオグラバー＆プレイバックシステム「proFRAME 3.0」の取り扱いをしています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "中国RAYTOL社の正規代理店契約締結のお知らせ",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Nvidiaを搭載した自動運転等に適した製品を提供するRAYTOL社と正式に代理店契約を締結し、日本市場におけるサポート体制を大幅に強化することをお知らせいたします",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "ベルギーのボルネムに本社を構えるDAB-Embedded株式会社の代理店のお知らせ",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "DAB-Embedded株式会社は、主に最先端の組み込みシステムソリューションを提供しており、高性能かつ信頼性の高いハードウェアおよびソフトウェアの設計・開発を専門としています",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "アスメック株式会社では、NOVEL社製品の歯科用カメラの取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ティアフォー社の自動運転モビリティ用HDR(High Dynamic Range)カメラ「C1」の代理店窓口、取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "オープンソースロボットアーム製品資料（日本語）",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics $6,999 Cobot Goes on Sale in Japan",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Asmech Starts Selling $6,999 Elephant Robotics Cobot in Japan",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese distributor is offering the six-axis myCobot Pro 630 for light industrial automation, expanding local access to a robot already sold internationally.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "With Asmech, the automation supplier, now selling the myCobot Pro 630 in Japan, Elephant Robotics gains a local sales channel for its six",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "(Japanese-language report); according to Elephant Robotics, the myCobot Pro 630 has a 2 kilograms payload, 630-milimeter reach and repeat positioning accuracy of ±0.1 milimeters.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Asmech's announcement did not identify Japanese customers, disclose sales targets or say whether any Pro 630 units are deployed in Japanese factories.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "成功のためのパートナーシップ：協働パートナーシップが日本のメーカーコミュニティをどのようにサポートするかを明らかにする",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "まず、メーカー支援とオープンソースハードウェアソリューションの提供に注力する日本企業、スイッチサイエンスについて",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "高須氏は、「日本のメイカーコミュニティは世界トップクラスであり、日本のDIYはメイカーによる実り豊かなエコシステムです」と強調しました",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "日本には、高いイノベーション力と最先端技術の導入への取り組みで知られる数多くのテクノロジー企業が存在します",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "特に東京は、活気に満ちたテクノロジーコミュニティで際立っており、技術革新の重要な拠点となっています",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "、文化の違いを認識し、日本市場向けに広範なローカリゼーションに取り組んできました",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "の日本各地での地域市場活動への支援、販促資料の日本語翻訳およびローカライズ支援、そして日本市場で影響力のあるキーオピニオンリーダー（KOL）との連携などです",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "これは、スイッチサイエンスの日本における強固な販売代理店ネットワークの構築におけるエレファント・ロボティクスのサポートの重要性を浮き彫りにし、ソフトウェアエンジニアや研究機関におけるロボティクスへの関心の高まりに効果的に対応することを可能にしました",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "スイッチサイエンスとのより緊密な連携を目指し、エレファント・ロボティクスは日本国内のイベントに積極的に参加し、ユーザーと直接対話することで、貴重なニーズやフィードバックを収集します",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "：スイッチサイエンスは、ものづくりをより簡単にする、メーカーに特化した日本の企業です",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "当社の顧客のうち、33%は大学・高校、33%は企業・研究所、そして33%は日本全国の個人メーカーです",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "日本のメイカーコミュニティは世界トップクラスで、多くのプロジェクトがメイカー自身によって作られており、その質の高さと優れたアイデアは高く評価されています",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "日本のDIYは、メイカーによる実りあるエコシステムです",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業や大学も、メイカーと連携しています",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "Q5: どのようにして Elephant Robotics を知り、同社の販売代理店になることを選んだのですか?",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "日本への進出はおそらく2020年頃からです",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトウェアエンジニアなど、多くの日本のユーザーがロボットを試してみたいと考えており、myCobotシリーズを購入しています",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "そこで私はチャンスがあると判断し、スイッチサイエンス社とElephant Robotics社の間で販売代理店契約を締結しました",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "Q6: 日本市場でロボットを宣伝するためにどのような手法を採用していますか?",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "私は、Robot、Factory Automation、そしてMakerといった日本のロボティクスコミュニティを応援しています",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "：日本のエンジニアの中には、myCobotに関する書籍を読んでいる人もいます",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "東京のメーカーフェアの後、myCobotのプロジェクトを4～5件見ましたが、もっと増やしていく必要があります",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "：日本の市場では、多くの日本のユーザーがデスクトップ コンピューターで myCobot を使用しているため、M5 が最適なバージョンです",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "スイッチサイエンスは引き続き日本のユーザーの皆様へのカスタマーサポートを行っておりますが、修理パーツの入手性向上や、ロボットアームのチュートリアルの充実は重要です",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "：昨年、Elephant Roboticsは東京のMaker Fairに出展し、日本のユーザーの方々に直接お話を伺いました",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "低周波治療機器の使い方「伊藤超短波 エスパージ」TENSの設定方法やパッド・周波数・パルス幅の基礎的な使い方！【東京都台東区浅草橋鍼灸・整体】",
+    "url": "https://www.youtube.com/watch?v=Jtj_6MCU-Z4",
+    "pass": 3
+   },
+   {
+    "quote": "BODYREMAKER 鍼灸治療院 東京都台東区浅草橋",
+    "url": "https://www.youtube.com/watch?v=Jtj_6MCU-Z4",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@elephantrobotics.com",
+    "url": "https://shop.elephantrobotics.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "info@elephantrobotics.com",
+    "url": "https://shop.elephantrobotics.com/ja/pages/about-elephant-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/166791-07",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "https://www.unipos.net/?s=MyArm",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.unipos.net/products/mercury-humanoid-robot-series/",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.unipos.net/products/mycobot-pro630/",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.unipos.net/",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA JETSONTX1/TX2対応 AVerMedia社製 AI用Carrierボード「EX731-AA」",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA社のGPU（JETSON TX1/TX2/TX2i）モジュールに対応したAI用Carrierボード「EX731-AA」（AVerMedia社）の取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA JETSONTX1/TX2 サーバー型製品「TX2/TX1 Array Server」",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIAのGPU（JETSONTX1/TX2）モジュール搭載、サーバー型製品「TX2/TX1 Array Server」の取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA JETSON TX1/TX2/TX2i 対応 Connect Tech AI用Carrierボード「Astro」",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIAのGPU（JETSON TX1/TX2/TX2i）モジュールに対応したConnect Tech社製AI用Carrierボード「Astro」の販売取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA JETSON TX1/TX2/TX2i 対応 Connect Tech AI用Carrierボード「Orbitty」",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIAのGPU（JETSON TX1/TX2/TX2i）モジュールに対応したConnect Tech社製AI用Carrierボード「Orbitty」の販売取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA JETSONTX1/TX2 対応 Connect Tech AI用Carrierボード「Spacely」",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIAのGPU（JETSONTX1/TX2）モジュールに対応したConnect Tech社製AI用Carrierボード「Spacely」の販売取り扱いを開始しました",
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics has traditionally targeted education and research with smaller, relatively inexpensive robot arms. Asmech describes the Pro 630 as part of the manufacturer's move toward industrial automation, although its 2-kg payload limits it to relatively light handling tasks.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "YOUIBOT Clears Hong Kong IPO Listing Hearing",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "EIN Presswire provides this news content “as is” without warranty of any kind. We do not accept any responsibility or liability",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Information contained on this page is provided by an independent third-party content provider. XPRMedia and this Site make no warranties or representations in connection therewith. If you are affiliated with this page and would like it removed please contact",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics has 39 total employees.",
+    "url": "https://pitchbook.com/profiles/company/166791-07",
+    "pass": 3
+   },
+   {
+    "quote": "What is Elephant Robotics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/166791-07",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Elephant Robotics is",
+    "url": "https://pitchbook.com/profiles/company/166791-07",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SmallBu用のロボットアームを購入する - Elephant Robotics — SmallBu用のロボットアームを購入する - Elephant Robotics Elephant Robotics Shop https://shop.elephantrobotics.com > ...",
+    "url": "https://shop.elephantrobotics.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "テガラ株式会社、 Elephant Robotics 社製品を 日本 市場へ本格 ... — テガラ株式会社、 Elephant Robotics 社製品を 日本 市場へ本格 ... PR名古屋 https://prnagoya.jp > テガラ株式会社、elephant-robotics...",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics - AIEXPO - スイッチサイエンス — Elephant Robotics - AIEXPO - スイッチサイエンス スイッチサイエンス https://www.switch-science.com > elephant-robotics-aiexpo",
+    "url": "https://www.switch-science.com/pages/elephant-robotics-aiexpo?srsltid=AY6E962K1wkamySrtQe9Q8xzjOr0rx0EMmuDkBhU9QFFxamVIS_062MX",
+    "pass": 3
+   },
+   {
+    "quote": "ElephantRobotcs社製協働ロボット Cシリーズ - 日本バイナリー — ElephantRobotcs社製協働ロボット Cシリーズ - 日本バイナリー 日本バイナリー株式会社 http://www.nihonbinary.co.jp > ElephantRobotics_C",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_C.html",
+    "pass": 3
+   },
+   {
+    "quote": "教育・研究用から製造現場へ 中国 Elephant Robotics の協働 ... — 教育・研究用から製造現場へ 中国 Elephant Robotics の協働 ... ロボスタ https://robotstart.info > ロボット > 産業・協働ロボット",
+    "url": "https://robotstart.info/article/2026/10/07/382495.html",
+    "pass": 3
+   },
+   {
+    "quote": "エレファントロボティクス について - Elephant Robotics — エレファントロボティクス について - Elephant Robotics Elephant Robotics Shop https://shop.elephantrobotics.com > about-elephant-robotics",
+    "url": "https://shop.elephantrobotics.com/ja/pages/about-elephant-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "ElephantRobotcs社製協働ロボット Pシリーズ - 日本バイナリー — ElephantRobotcs社製協働ロボット Pシリーズ - 日本バイナリー 日本バイナリー http://www.nihonbinary.co.jp > ElephantRobotics_P",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_P.html",
+    "pass": 3
+   },
+   {
+    "quote": "テガラ株式会社、 Elephant Robotics 社製品を日本市場へ本格 ... — テガラ株式会社、 Elephant Robotics 社製品を日本市場へ本格 ... PR名古屋 https://prnagoya.jp > テガラ株式会社、elephant-robotics...",
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "スイッチサイエンス、 Elephant Robotics 社モーション ... — スイッチサイエンス、 Elephant Robotics 社モーション ... PR TIMES https://prtimes.jp > 商品サービス",
+    "url": "https://prtimes.jp/main/html/rd/p/000000218.000064534.html",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics : Designer & Manufacturer of Robotic Arms ... — Elephant Robotics : Designer & Manufacturer of Robotic Arms ... 大象机器人官网 https://www.elephantrobotics.com > ...",
+    "url": "https://www.elephantrobotics.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Asmech Starts Selling $6999 Elephant Robotics Cobot in Japan — Asmech Starts Selling $6999 Elephant Robotics Cobot in Japan robot24.com https://robot24.com > asmech-starts-s...",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Exclusive Interview Series 2: Education Technology in Robotics — Exclusive Interview Series 2: Education Technology in Robotics Elephant Robotics Shop https://shop.elephantrobotics.com > p...",
+    "url": "https://shop.elephantrobotics.com/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics Brings Open Robotics Platforms and ... — Elephant Robotics Brings Open Robotics Platforms and ... Kitsap Sun https://www.kitsapsun.com > story > e...",
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics - RobotShop — Elephant Robotics - RobotShop RobotShop https://www.robotshop.com > elephan...",
+    "url": "https://www.robotshop.com/collections/elephant-robotics?srsltid=AY6E9631DhjgyksuFqk8pV8RmcTriBJeqT6UC2EqjE4LSYL6r-whEJbe",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics - Elephant Robotics — Elephant Robotics - Elephant Robotics 大象机器人官网 https://americas.elephantrobotics.com",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Become a distributor - Elephant Robotics - 大象机器人 — Become a distributor - Elephant Robotics - 大象机器人 大象机器人官网 https://www.elephantrobotics.com > b...",
+    "url": "https://www.elephantrobotics.com/en/become-a-distributor/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics's Articles - IEEE Spectrum — Elephant Robotics's Articles - IEEE Spectrum IEEE Spectrum https://spectrum.ieee.org > elephant-r...",
+    "url": "https://spectrum.ieee.org/u/elephant-robotics-2",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics on Robotic Arms You Can Actually Afford — Elephant Robotics on Robotic Arms You Can Actually Afford YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=Jtj_6MCU-Z4",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics | Shenzhen - Facebook — Elephant Robotics | Shenzhen - Facebook Facebook https://www.facebook.com > ... > Robotics Company",
+    "url": "https://www.facebook.com/mycobotcreator/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics - SOSV — Elephant Robotics - SOSV SOSV https://sosv.com > elephant-robotics",
+    "url": "https://sosv.com/company/elephant-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics : Revenue , Competitors, Alternatives - Growjo — Elephant Robotics : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > company > Elep...",
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics 2026 Company Profile - PitchBook — Elephant Robotics 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/166791-07",
+    "pass": 3
+   },
+   {
+    "quote": "Invest In Elephant Robotics Stock | Buy Pre-IPO Shares — Invest In Elephant Robotics Stock | Buy Pre-IPO Shares EquityZen https://equityzen.com > company > el...",
+    "url": "https://equityzen.com/company/elephantrobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Our company 2023 - Elephant Robotics - 大象机器人 — Our company 2023 - Elephant Robotics - 大象机器人 大象机器人官网 https://www.elephantrobotics.com > o...",
+    "url": "https://www.elephantrobotics.com/en/our-company-2023-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics Valuation & Funding History - Caplight — Elephant Robotics Valuation & Funding History - Caplight Caplight https://www.caplight.com > company",
+    "url": "https://www.caplight.com/company/elephantrobotics",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "hospitals and warehouses",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese distributor is offering the six-axis myCobot Pro 630 for light industrial automation, expanding local access to a robot already sold internationally.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "axis arm targeting research, education and light industrial automation.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics has traditionally targeted education and research with smaller, relatively inexpensive robot arms. Asmech describes the Pro 630 as part of the manufacturer's move toward industrial automation, although its 2-kg payload limits it to relatively light handling tasks.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Asmech's announcement did not identify Japanese customers, disclose sales targets or say whether any Pro 630 units are deployed in Japanese factories.",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Hyundai and Kia Enter Industrial Market With MobED Robot",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Bigwave Robotics Connects a Walking Humanoid to an Automotive Production Line",
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "pass": 3
+   },
+   {
+    "quote": "私は、Robot、Factory Automation、そしてMakerといった日本のロボティクスコミュニティを応援しています",
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics stands as a beacon of innovation in the field of robotics, with a focus on comprehensive services encompassing research and development, education solutions, and intelligent manufacturing services.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From the first line of code to the next production line, our robot platforms are made to be explored, adapted, and put to work.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics stands as a beacon of innovation in the field of robotics, with a focus on comprehensive services encompassing research and development and intelligent manufacturing services. Since our establishment in 2016, we have stayed focused on one vision: “Enjoy Robots World.” We bring practical robots and hands-on experiences closer to people in the real world.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With annual shipments exceeding 60,000 units and a global customer base of over 500, Elephant Robotics now serves users in more than 70 countries and regions. Our robotic products and solutions support manufacturing, healthcare, logistics, retail, education, and research teams worldwide.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Robotic products and solutions for manufacturing, healthcare, logistics, retail, education, and research.",
+    "url": "https://americas.elephantrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "designs and produces a diverse line of collaborative robots and other intelligent systems used in industrial and commercial applications, as well as in education and research. The company is headquartered in Shenzhen, China.",
+    "url": "https://spectrum.ieee.org/u/elephant-robotics-2",
+    "pass": 3
+   },
+   {
+    "quote": "Inside the Shenzhen Robot Factory That's Reinventing CNC",
+    "url": "https://www.youtube.com/watch?v=Jtj_6MCU-Z4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Elephant Robotics - Robotic Arms (@CobotMy) / X Elephant Robotics - Robotic Arms (@CobotMy) / X X https://x.com > CobotMy",
+    "url": "https://x.com/CobotMy",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered bionic robotic pets from Elephant Robotics ... - X AI-powered bionic robotic pets from Elephant Robotics ... - X X https://x.com > @steube",
+    "url": "https://x.com/steube/status/2050225819558060409/video/1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Elephant Robotics - 领英 Elephant Robotics - 领英 LinkedIn https://cn.linkedin.com > company",
+    "url": "https://cn.linkedin.com/company/elephantrobotics",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics Brings Embodied AI Innovations to IROS ... Elephant Robotics Brings Embodied AI Innovations to IROS ... LinkedIn https://www.linkedin.com > pulse > f...",
+    "url": "https://www.linkedin.com/pulse/future-robotics-open-elephant-brings-embodied-ai-innovations-kceme",
+    "pass": 3
+   },
+   {
+    "quote": "Demian Li - APAC Regional Manager at Elephant Robotics ... Demian Li - APAC Regional Manager at Elephant Robotics ... LinkedIn https://cn.linkedin.com > ...",
+    "url": "https://cn.linkedin.com/in/demian-li-5430b3373",
+    "pass": 3
+   },
+   {
+    "quote": "Junyi Song - CEO &Co-Founder at 大象机器人 Elephant Robotics Junyi Song - CEO &Co-Founder at 大象机器人 Elephant Robotics LinkedIn https://cn.linkedin.com > ...",
+    "url": "https://cn.linkedin.com/in/junyi-song-692a8486",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Elephant Robotics | Shenzhen - Facebook Elephant Robotics | Shenzhen - Facebook Facebook https://www.facebook.com > ... > Robotics Company",
+    "url": "https://www.facebook.com/mycobotcreator/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics -Marscat | Shenzhen - Facebook Elephant Robotics -Marscat | Shenzhen - Facebook Facebook https://www.facebook.com > marscatofficial",
+    "url": "https://www.facebook.com/marscatofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Elephant Robotics myAGV Pro: 50kg Payload, 10° Slope ... Elephant Robotics myAGV Pro: 50kg Payload, 10° Slope ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/mycobotcreator/videos/elephantrobotics-is-proud-to-unveil-our-brand-new-autonomous-guided-vehicle-myag/1448825762972331/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elephantrobotics.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://shop.elephantrobotics.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.switch-science.com/pages/elephant-robotics-aiexpo?srsltid=AY6E962K1wkamySrtQe9Q8xzjOr0rx0EMmuDkBhU9QFFxamVIS_062MX",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_C.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.elephantrobotics.com/ja/pages/about-elephant-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_P.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asmec.co.jp/business/pickuplist.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.elephantrobotics.com/ja/blogs/news/partnering-interview-series",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hal.science/hal-04720760v1/file/Robotic%20Elephant%20Theory%20Dr.%20NicholasJ.Pirro%201.7.2024%20-%20PDF%20%281%29.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kcl.ac.uk/news/scientists-create-worlds-first-tactile-robot-inspired-by-elephants-trunk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://americas.elephantrobotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://functionbay.com/en/success-story/single/169",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://spectrum.ieee.org/u/elephant-robotics-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Jtj_6MCU-Z4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/mycobotcreator/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/Elephant_Robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/166791-07",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://equityzen.com/company/elephantrobotics/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CobotMy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/steube/status/2050225819558060409/video/1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/elephantrobotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/future-robotics-open-elephant-brings-embodied-ai-innovations-kceme",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/demian-li-5430b3373",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/junyi-song-692a8486",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mycobotcreator/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/marscatofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mycobotcreator/videos/elephantrobotics-is-proud-to-unveil-our-brand-new-autonomous-guided-vehicle-myag/1448825762972331/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CobotMy",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Elephant Robotics 日本 導入",
+   "results": [
+    "https://shop.elephantrobotics.com/ja",
+    "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "https://www.switch-science.com/pages/elephant-robotics-aiexpo?srsltid=AY6E962K1wkamySrtQe9Q8xzjOr0rx0EMmuDkBhU9QFFxamVIS_062MX",
+    "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_C.html",
+    "https://robotstart.info/article/2026/10/07/382495.html",
+    "https://www.ryukoku.ac.jp/nc/news/entry-15899.html",
+    "https://robotics.growbotics.ai/ja/suppliers/elephant-robotics",
+    "https://shop.elephantrobotics.com/ja/pages/about-elephant-robotics",
+    "https://www.elsa-jp.co.jp/cat-products/elephant-robotics/",
+    "https://shop.elephantrobotics.com/ja/pages/robotics-projects-and-case-studies-by-universities"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Elephant Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://shop.elephantrobotics.com/ja/pages/about-elephant-robotics",
+    "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics_P.html",
+    "https://prnagoya.jp/%E3%83%86%E3%82%AC%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%81elephant-robotics%E7%A4%BE%E8%A3%BD%E5%93%81%E3%82%92%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%B1%95/",
+    "https://www.asmec.co.jp/business/pickuplist.php",
+    "https://prtimes.jp/main/html/rd/p/000000218.000064534.html",
+    "https://www.switch-science.com/pages/elephant-robotics?srsltid=AY6E961VfrK5Ndp2qJ5jMQ6mW_qDKZhCcIJKRaKJ7ZncFYww6MUR7Mdp",
+    "https://www.ryukoku.ac.jp/nc/news/entry-15899.html",
+    "https://robotstart.info/article/2023/05/16/326378.html",
+    "https://www.nikkan.co.jp/releases/view/202454"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Elephant Robotics Japan",
+   "results": [
+    "https://www.elephantrobotics.com/en/",
+    "https://robot24.com/asmech-starts-selling-usd6-999-elephant-robotics-cobot-in-japan",
+    "https://shop.elephantrobotics.com/blogs/news/partnering-interview-series",
+    "https://www.kitsapsun.com/press-release/story/779778/elephant-robotics-brings-open-robotics-platforms-and-embodied-ai-innovations-to-iros-2026/",
+    "https://www.robotshop.com/collections/elephant-robotics?srsltid=AY6E9631DhjgyksuFqk8pV8RmcTriBJeqT6UC2EqjE4LSYL6r-whEJbe",
+    "https://www.youtube.com/c/elephantrobotics",
+    "http://www.nihonbinary.co.jp/Products/Robot/ElephantRobotics.html",
+    "https://cn.linkedin.com/company/elephantrobotics",
+    "https://www.robotsasia.com/Elephant-Robotics.htm",
+    "https://www.elephantrobotics.com/en/our-company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Elephant Robotics manufacturing customer case study",
+   "results": [
+    "https://hal.science/hal-04720760v1/file/Robotic%20Elephant%20Theory%20Dr.%20NicholasJ.Pirro%201.7.2024%20-%20PDF%20%281%29.pdf",
+    "https://www.kcl.ac.uk/news/scientists-create-worlds-first-tactile-robot-inspired-by-elephants-trunk",
+    "https://americas.elephantrobotics.com/",
+    "https://functionbay.com/en/success-story/single/169",
+    "https://www.jelep.com/files/2408/2408-dd36d61c-5134-d9a3-e6a6-95b23b9299c7.pdf",
+    "https://www.hackster.io/Elephant-Robotics-Official/advanced-grasping-techniques-using-mercury-x1-humanoid-robot-9c1cf2",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories/manufacturing/festo-3d-printing-small-batch-production-of-bionic-grippers",
+    "https://www.youtube.com/watch?v=Jtj_6MCU-Z4",
+    "https://www.elephantrobotics.com/en/category/casestudy/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Elephant Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://www.elephantrobotics.com/en/become-a-distributor/",
+    "https://spectrum.ieee.org/u/elephant-robotics-2",
+    "https://www.youtube.com/watch?v=Jtj_6MCU-Z4",
+    "https://www.facebook.com/mycobotcreator/",
+    "https://sosv.com/company/elephant-robotics/",
+    "https://americas.elephantrobotics.com/",
+    "https://community.robotshop.com/blog/show/yahboom-elephant-robotics-jointly-launch-ai-robotic-arm",
+    "https://robozaps.com/brands/elephant-robotics?srsltid=AY6E962Q1LkI7ZrcFgeGgiazGUiZnknN0yvrXA6vnLqMkm3ZstBgV7XA",
+    "https://www.robotsinternational.com/Elephant-Robotics.htm",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Elephant Robotics founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Elephant_Robotics",
+    "https://pitchbook.com/profiles/company/166791-07",
+    "https://equityzen.com/company/elephantrobotics/",
+    "https://www.elephantrobotics.com/en/our-company-2023-en/",
+    "https://www.caplight.com/company/elephantrobotics",
+    "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+    "https://sosv.com/company/elephant-robotics/",
+    "https://www.therobotreport.com/2016-best-year-ever-for-funding-robotics-startup-companies/",
+    "https://agfundernews.com/%F0%9F%8E%A5-carbon-robotics-100m-revenue-new-machine-and-a-path-to-ipo"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Elephant Robotics",
+   "results": [
+    "https://note.com/npaka/n/n995087b5e39c?hl=en",
+    "https://note.com/npaka/n/n30624766eee5?hl=en",
+    "https://note.com/npaka/n/ncbb3c25bcbdd",
+    "https://note.com/npaka/n/n9b7d2cc88515?hl=en",
+    "https://note.com/npaka/n/n600b473e34f4?hl=en",
+    "https://note.com/_5884/n/n305595d2d719",
+    "https://note.com/shu127/n/n3b8d481f517c",
+    "https://note.com/satotaiki/n/n38ca430956d7",
+    "https://note.com/mick_etoh/n/n5d1dfdeecc87",
+    "https://note.com/tasty_rhino5561/n/n77a69f838688"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Elephant Robotics",
+   "results": [
+    "https://x.com/CobotMy",
+    "https://x.com/steube/status/2050225819558060409/video/1",
+    "https://x.com/EvanKirstel/status/2125455421007892919",
+    "https://x.com/CobotMy/status/1983432260159193534",
+    "https://x.com/corl_conf/with_replies",
+    "https://x.com/Gentledudeee",
+    "https://x.com/CobotMy/status/1919919672713216061",
+    "https://x.com/PKU1898/status/2114235512903160069",
+    "https://x.com/BotJunkie"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Elephant Robotics",
+   "results": [
+    "https://cn.linkedin.com/company/elephantrobotics",
+    "https://www.linkedin.com/pulse/future-robotics-open-elephant-brings-embodied-ai-innovations-kceme",
+    "https://cn.linkedin.com/in/demian-li-5430b3373",
+    "https://cn.linkedin.com/in/junyi-song-692a8486",
+    "https://www.linkedin.com/posts/elephantrobotics_automation-ultraarm-robotics-activity-7517872489398484992-JivZ",
+    "https://www.linkedin.com/posts/elephantrobotics_robot-mycobot-robotics-activity-7495419247234281472-hYhN",
+    "https://www.linkedin.com/posts/shahab-khokhar_robotics-manipulator-cobot-activity-7445476226158252051-7BP5",
+    "https://www.linkedin.com/posts/elephantrobotics_elephant-robotics-to-showcase-robotics-education-activity-7530837549188120576-35Nm",
+    "https://www.linkedin.com/pulse/q3-spotlight-elephant-robotics-captivates-global-audiences-qx3mc",
+    "https://www.linkedin.com/company/elephantrobotics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Elephant Robotics",
+   "results": [
+    "https://www.facebook.com/mycobotcreator/",
+    "https://www.facebook.com/marscatofficial/",
+    "https://www.facebook.com/groups/2887722654805239/",
+    "https://www.facebook.com/mycobotcreator/videos/elephantrobotics-is-proud-to-unveil-our-brand-new-autonomous-guided-vehicle-myag/1448825762972331/",
+    "https://www.facebook.com/shacknews/videos/meta-cats-from-elephant-robotics-pets-robot-robotic-cats-ces/1553786785768941/",
+    "https://www.facebook.com/GIGadgets.Fans/posts/this-robotic-arm-is-versatile-enough-to-help-you-accomplish-a-bunch-of-things-de/4251290428283547/",
+    "https://www.facebook.com/mycobotcreator/videos/want-to-see-what-the-robot-arm-mycobot-280-m5-can-do-with-the-ai-kit-watch-this/713641788195388/",
+    "https://www.facebook.com/groups/873320370652494/posts/1249021036415757/",
+    "https://www.facebook.com/mycobotcreator/videos/what-if-robot-control-felt-as-natural-as-moving-your-own-arm-powered-by-the-myc/1450763216882111/",
+    "https://www.facebook.com/mycobotcreator/reels/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Elephant Robotics note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ROBOTICS;NOTES",
+    "https://robotics-notes.fandom.com/wiki/Elephant_Mouse_Syndrome",
+    "https://docs.elephantrobotics.com/docs/Mercury_A1_en/9-AboutUs/9.1-company.html",
+    "https://sosv.com/company/elephant-robotics/",
+    "https://www.youtube.com/watch?v=YRL53OpIDAc",
+    "https://roboticsnotes.tv/staffcast/",
+    "https://roboticsnotes.jp/",
+    "https://www.kagaku-adv.com/titles/roboticsnotes/",
+    "https://www.elephantrobotics.com/en/",
+    "https://cn.linkedin.com/in/junyi-song-692a8486"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Elephant Robotics X 投稿",
+   "results": [
+    "https://x.com/CobotMy",
+    "https://www.elephantrobotics.com/en/10-anniversary/",
+    "https://www.youtube.com/c/elephantrobotics",
+    "https://www.youtube.com/watch?v=jhva2epxu_8",
+    "https://spectrum.ieee.org/u/elephant-robotics-2",
+    "https://www.facebook.com/mycobotcreator/",
+    "https://americas.elephantrobotics.com/",
+    "https://www.therobotreport.com/?p=584979",
+    "https://x.com/hashtag/ElephantRobotics",
+    "https://www.elephantrobotics.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

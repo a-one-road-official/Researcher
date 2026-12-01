@@ -1,0 +1,1678 @@
+{
+ "name": "Decagon",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T11:13:38.368046+00:00",
+ "official_url": "https://decagon.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Seed",
+    "value": "Announced Jun 2024 $5M - Andreessen Horowitz (lead)",
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$226,000,000",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "100 1st St, San Francisco, California 94105, US",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Powering concierge experiences for the world’s leading enterprises.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "With the previous vendor, at least half my week was dedicated to maintaining their system. With Decagon, it’s been a night-and-day difference.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Though we already had a robust Voice of the Customer program and an understanding of customer inquiries we thought we could deflect, we saw 10x higher deflection at launch than we anticipated.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The Decagon team consistently finds ways to make things work. They really understand what we’re asking for, get creative in how we solve problems, and keep pace with how quickly we want to stand things up.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agent Operating Procedures (AOPs)",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every update to your agent shouldn’t require an engineering sprint or vendor ticket.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Decagon enables rapid iteration across the entire agent lifecycle, so teams can ship new workflows faster and continuously improve performance over time.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The tab content text displays here",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Carrot uses Decagon to provide thorough responses more quickly, helping members move forward on their family-forming journeys.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Varo Bank is building toward proactive customer experiences with Decagon",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Varo is seeing higher chatbot containment, smoother product launches, and valuable insights that inform its roadmap.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "With Proactive Agents, Hertz anticipates customers needs to free up human agents for support their highest-value interactions.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "The Decagon team consistently finds ways to make things work. They really understand what we’re asking for, get creative in how we solve problems, and keep pace with how quickly we want to stand things up.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Though we already had a robust Voice of the Customer program and an understanding of customer inquiries we thought we could deflect, we saw 10x higher deflection at launch than we anticipated.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "With the previous vendor, at least half my week was dedicated to maintaining their system. With Decagon, it’s been a night-and-day difference.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How SimplePractice is transforming customer support into product intelligence with Decagon Duet.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Rituals adopted Decagon to protect their brand while scaling customer experiences globally.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "For the technology and services firms helping enterprises put AI agents into production.",
+    "url": "https://decagon.ai/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Decagon connects to the models, data, and systems an enterprise already uses. Our partners build and deploy on top of that, wherever the customer needs an agent.",
+    "url": "https://decagon.ai/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Win new enterprise deals together",
+    "url": "https://decagon.ai/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Work with our sales team on joint pipeline and co-marketing for the businesses you serve.",
+    "url": "https://decagon.ai/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Shape the program from the start",
+    "url": "https://decagon.ai/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Early partners get direct influence on our go-to-market and a line to our product team.",
+    "url": "https://decagon.ai/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent email that understands context, stays on brand, and handles complex customer threads.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Provide fast, on-brand replies without growing your team or compromising on quality.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Resolve complex threads with context",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce backlog, improve consistency, and help teams move closer to inbox zero.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Understand long-running threads, multi-part questions, and prior customer details to respond accurately.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Provide faster, higher-quality service",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Live translation helps representatives connect clearly and naturally with customers worldwide.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated analytics hub provides visibility into adoption and business outcomes.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Powering concierge experiences for the world’s leading enterprises.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world's leading enterprises across all industries and use cases.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "With the previous vendor, at least half my week was dedicated to maintaining their system. With Decagon, it’s been a night-and-day difference.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Though we already had a robust Voice of the Customer program and an understanding of customer inquiries we thought we could deflect, we saw 10x higher deflection at launch than we anticipated.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "The Decagon team consistently finds ways to make things work. They really understand what we’re asking for, get creative in how we solve problems, and keep pace with how quickly we want to stand things up.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "The AI partner that enables teams to build self-improving AI agents.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "is your agent building partner, distilling best practices from hundreds of deployments and putting that expertise in your hands.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "As conversations reveal gaps and new opportunities, Duet automatically iterates on your agent, from the first launch through every improvement after.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Automate agent improvement",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Autopilot converts production signals into informed agent updates.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure enterprise governance",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "How SimplePractice uses Duet to accelerate agent building",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze past customer interactions to automatically generate Agent Operating Procedures (AOPs) rooted in actual customer needs.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive gap detection",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Conversational design best practices",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Validate AOPs against proven conversational design principles, so every conversation is consistent and on-brand.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive simulations",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically generate tests tailored to your agent's workflows, stress-testing edge cases and unexpected tool outputs before they reach production.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Incorporate human QA feedback into a continuous improvement loop, allowing teams to validate fixes and close gaps faster with every review cycle.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Scale with Duet to act on the biggest improvements",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Generate tailored reports that highlight patterns in customer behavior, recurring issues, and opportunities to improve workflows and resolution rates.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Identify which intents are dragging performance, and get targeted recommendations to drive improvements faster.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Powering concierge experiences for the world’s leading enterprises.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world's leading enterprises across all industries and use cases.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "With the previous vendor, at least half my week was dedicated to maintaining their system. With Decagon, it’s been a night-and-day difference.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Though we already had a robust Voice of the Customer program and an understanding of customer inquiries we thought we could deflect, we saw 10x higher deflection at launch than we anticipated.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "The Decagon team consistently finds ways to make things work. They really understand what we’re asking for, get creative in how we solve problems, and keep pace with how quickly we want to stand things up.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Fast, intelligent voice AI agents built for natural dialog and fully customizable to your brand.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Customize language, length, greetings, signatures, and formatting so every response reflects your brand.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "revenue from fully AI-handled conversations",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Carrot delivers faster, more empathetic member support with Decagon",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Carrot uses Decagon to provide thorough responses more quickly, helping members move forward on their family-forming journeys.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Hunter Douglas is turning AI-powered conversations into revenue across their brands",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "revenue from fully AI-handled conversations",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Hunter Douglas Group is turning AI-powered conversations into revenue across their brands.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We support every path of parenthood with Carrot Fertility benefits and generous parental leave.",
+    "url": "https://decagon.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Launching AI agents in the Fortune 500",
+    "url": "https://decagon.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Driving revenue with outbound voice AI: Our top 6 use cases",
+    "url": "https://decagon.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "How Hunter Douglas Group is turning AI-powered conversations into revenue across their brands.",
+    "url": "https://decagon.ai/case-studies/notion",
+    "pass": 1
+   },
+   {
+    "quote": "How Hunter Douglas is turning AI-powered conversations into revenue across their brands",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "revenue from fully AI-handled conversations",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "The Result: Unlocking $1M revenue through AI-powered conversations",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "As support efficiency increased, Hunter Douglas increasingly saw AI-led conversations as a way to actively drive revenue.",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "Order data shows that customers who interacted with AI agents were placing significantly larger orders, with an average order value 85% higher than customers who did not engage with an agent. Additionally, more than $1 million in revenue has already come from conversations fully handled by AI, without ever being escalated to a human.",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "What started as a customer support initiative is quickly showing real revenue potential. Early data suggests that AI-led conversations are influencing how customers buy and contributing to net new revenue, creating opportunities that simply didn’t exist in traditional support interactions.",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "What’s Next: Scaling revenue-first conversational commerce",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "Hunter Douglas is continuing to expand Decagon across its ecommerce businesses with a clear focus on revenue impact. What began as a modernization of customer support has become a broader transformation of how customers research, purchase, and interact with Hunter Douglas brands.",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "Carrot uses Decagon to provide thorough responses more quickly, helping members move forward on their family-forming journeys.",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "For Perplexity’s support organization, that visibility is an important part of building trust in the agent.",
+    "url": "https://decagon.ai/case-studies/perplexity",
+    "pass": 1
+   },
+   {
+    "quote": "The concierge experience doesn't end when a guest leaves the chat window. Madison Reed is exploring how Madi could extend into voice and SMS, carrying the same context and personality across the channels where guests interact with the brand.",
+    "url": "https://decagon.ai/case-studies/madison-reed",
+    "pass": 1
+   },
+   {
+    "quote": "How Hunter Douglas Group is turning AI-powered conversations into revenue across their brands.",
+    "url": "https://decagon.ai/case-studies/flashfood",
+    "pass": 1
+   },
+   {
+    "quote": "revenue from fully AI-handled conversations",
+    "url": "https://decagon.ai/get-a-demo",
+    "pass": 1
+   },
+   {
+    "quote": "上場企業や金融分野、規制業界の顧客も多いため、この部分は非常に重要だと考えています",
+    "url": "https://techblitz.com/startup-interview/decagon/",
+    "pass": 3
+   },
+   {
+    "quote": "Annualized revenue 1.5億米ドル（約236.3億円）",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "IPOの兆しと海外公開情報から読み解く日本での成長性とリスク",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "IPO時期、日本法人設立、日本向け採用の計画は公式に確認できない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "一方、製品別ARR、NRR、日本での継続率は非公開",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Japan launchを決める顧客数、ARR、partner、product条件は",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "$131M co-led by Accel and Andreessen Horowitz; Decagon says it grew from zero to eight-figure ARR in 2024",
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Decagon",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Decagon?",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Decagon have?",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ARRはその時点の売上ペースを1年分に換算した推計値、企業価値は投資家が株式に合意した評価額、調達額はこれから使う資金です",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "TechCrunchは、Decagonの年間経常収益(ARR)が2024年末までに「8桁」(1,000万ドル以上)を超えたと報じています",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Decagon unifies chat, voice, and email within a single intelligence layer, ensuring customer experiences stay consistent across every channel.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Always-on, intuitive email experiences to resolve issues quickly and accurately.",
+    "url": "https://decagon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Email AI for Customer Service | Decagon",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Email agents built to move conversations forward",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent email that understands context, stays on brand, and handles complex customer threads.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Email that does more than answer",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Make email feel as responsive as live support",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Understand the nuances of email communication and take the right next steps.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Route and respond to emails from the systems your teams already use, including Intercom, Zendesk, Salesforce, and more.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform enables leading enterprises like Avis Budget Group, Chime, Oura Health, 1-800-FLOWERS.COM, and Hunter Douglas to deploy AI agents that deliver deeply satisfying, tailored experiences across voice, chat, email, SMS, and every other customer channel.",
+    "url": "https://decagon.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology helps the world's leading companies power personalized, always-on interactions across voice, chat, email, and more.",
+    "url": "https://decagon.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Previously, DET worked with another AI vendor to handle email inquiries, deflecting about 30% of tickets. However, launching chat automation proved difficult. After a year of effort, the previous solution still wasn’t ready to support live chat, leaving agents to manually handle an overwhelming volume of inquiries.",
+    "url": "https://decagon.ai/case-studies/duolingo",
+    "pass": 1
+   },
+   {
+    "quote": "Ian’s team is now focused on creating a scalable QA process to ensure ongoing accuracy and consistency in all customer interactions. In early 2025, DET plans to expand Decagon’s capabilities to include email support. Additionally, DET is exploring Decagon’s playbook functionality to further enhance automation and efficiency.",
+    "url": "https://decagon.ai/case-studies/duolingo",
+    "pass": 1
+   },
+   {
+    "quote": "Hunter Douglas Group’s ecommerce customers were buying online, but still needed to call or email for help. Simple questions about measurements, delivery, or installation required human intervention, slowing resolution times and increasing operational cost. Existing voice systems relied on rigid IVR trees, forcing customers through “press 1, press 2” workflows that felt outdated and frustrating.",
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "pass": 1
+   },
+   {
+    "quote": "Perplexity initially handled support through a single channel through email. As the company grew, so did the volume and complexity.",
+    "url": "https://decagon.ai/case-studies/perplexity",
+    "pass": 1
+   },
+   {
+    "quote": "AI concierge for enterprise customer experience: agents across voice, chat and email, built on Agent Operating Procedures",
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "AI customer-service agents across voice, chat, email, SMS and other customer channels",
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "AI customer-support agents across voice, chat and email. Customers include Notion, Rippling, Duolingo and Block. Series C (Jun 2025) raised $131M at a $1.5B valuation, co-led by Accel and Andreessen Horowitz; Series D (Jan 2026) raised $250M at $4.5B, co-led by Coatue and Index Ventures. Decagon was founded in 2023 and is headquartered in San Francisco, CA.",
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon is the leading conversational AI platform empowering every brand to deliver concierge customer experience. Our AI agents provide intelligent, human-like responses across chat, email, and voice, resolving millions of customer inquiries across every language and at any time.",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the world's leading enterprises across all industries and use cases.",
+    "url": "https://decagon.ai/product/email",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world's leading enterprises across all industries and use cases.",
+    "url": "https://decagon.ai/product/duet",
+    "pass": 1
+   },
+   {
+    "quote": "Putting support operators in control of the AI experience",
+    "url": "https://decagon.ai/case-studies/perplexity",
+    "pass": 1
+   },
+   {
+    "quote": "That changes the role of the support team. Instead of monitoring an AI system, operators can actively strategize and improve it based on what they're seeing from customers.",
+    "url": "https://decagon.ai/case-studies/perplexity",
+    "pass": 1
+   },
+   {
+    "quote": "AI customer-support agents across voice, chat and email. Customers include Notion, Rippling, Duolingo and Block. Series C (Jun 2025) raised $131M at a $1.5B valuation, co-led by Accel and Andreessen Horowitz; Series D (Jan 2026) raised $250M at $4.5B, co-led by Coatue and Index Ventures. Decagon was founded in 2023 and is headquartered in San Francisco, CA.",
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "In the 'Generative AI Case Study Collection,' we feature a series called 'Winning Horses,' which provides detailed explanations of successful generative AI startups in the United States. We publish articles at a pace of two per week. Each week, one article is free, and the other is a paid article. (This article is a paid article.)",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The individual membership provides access to articles only, while the corporate membership includes access to articles, detailed explanatory slides, and a company list (spreadsheet). For details on the 'Winning Horses' series of the Generative AI Case Study Collection, including the differences between the individual and corporate versions, please click here.",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "自社の導入事例が報告している実績は次の通り",
+    "url": "https://www.eesel.ai/ja/blog/decagon-rebyu",
+    "pass": 3
+   },
+   {
+    "quote": "自社の導入事例からは、契約が成立すれば速く進められることがうかがえる",
+    "url": "https://www.eesel.ai/ja/blog/decagon-rebyu",
+    "pass": 3
+   },
+   {
+    "quote": "Hunter DouglasのCXディレクターは導入事例でこのチームを直接評価している",
+    "url": "https://www.eesel.ai/ja/blog/decagon-rebyu",
+    "pass": 3
+   },
+   {
+    "quote": "規制の厳しい金融業界では文言のルールが厳格で、そのすべてがエージェントの指示に組み込まれているため、導入事例の言葉を借りれば、eeselが言ってよい内容を変えることは「is a text edit, not a project」だという",
+    "url": "https://www.eesel.ai/ja/blog/decagon-rebyu",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | Decagon | Claude by Anthropic",
+    "url": "https://claude.com/ja/customers/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "―日本企業とのパートナーシップについてはどのようにお考えでしょうか?",
+    "url": "https://techblitz.com/startup-interview/decagon/",
+    "pass": 3
+   },
+   {
+    "quote": "いくつかの日本企業との対話もすすめています",
+    "url": "https://techblitz.com/startup-interview/decagon/",
+    "pass": 3
+   },
+   {
+    "quote": "Decagonの日本進出可能性・営業としての魅力・企業研究 — Genba",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場でのニーズと3-5年の成長性の見立て",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場でのニーズと3-5年の成長性の見立てを閉じる",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人、国内顧客、日本求人、日本語の製品・支援は未確認で、正式進出とは扱わない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "今後3〜5年の日本進出は、Sydneyから国内の有償顧客と更新を再現し、日本語の音声・業務品質、現地導入支援、データ審査を満たせるかが分岐点になる",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "米国Decagonと結びつく日本法人・事業所を特定できず、日本法人での想定従業員数を0人とは扱わない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "公式Careersと140件を確認し、Japan・Tokyo勤務は確認できず",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "IPOの兆しと海外公開情報から読み解く日本での成長性とリスク",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Sydney拠点と豪州の販売・技術体制を優先しており、日本固有の需要検証は未確認",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "公式事例のHunter Douglasは日本を含む11カ国で事業を営むが、展開事例は英国・米国・豪州・フランスで、日本導入は確認できない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人、国内拠点、日本求人、日本語製品・支援、国内顧客事例は未確認",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Sydneyから日本の有償顧客と継続利用を再現できるまで進出とは扱わない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "IPO時期、日本法人設立、日本向け採用の計画は公式に確認できない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "音声、チャット、メールと複数地域への展開実績は確認できるが、日本語の精度、UI、導入、支援、国内データ要件の同等性は未確認",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本のcommercial proofが進出判断を左右",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業名、用途、成果を示す公式事例を確認できない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本語音声・文章の精度、敬語、商習慣、業界別業務での実績は未確認",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Japan・Tokyoの公式拠点は確認できない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "海外求人は確認できるが、Japan・Tokyoを勤務地または担当市場とする求人は確認できない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "豪州の顧客と運用の再現後に、日本語と国内導入の負荷を正当化できるかが分岐点",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "設計、連携、試験、品質改善、障害対応を日本語・日本時間で担う人材が必要",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "営業だけでなく、技術営業、導入、顧客成功、支援を日本語で提供する",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "日本のquota、達成率、ACV、cycle、昇進分布は十分に公開されていない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "公式情報から、製品投資と日本向け採用を確認できる",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "匿名レビューの少数意見を日本営業組織の事実として一般化できない",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "アイデアより先に顧客を調べた二人が、Decagonを45億ドル企業に育てた｜bespfjapan",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Decagonとは？AIカスタマーサポートの革命児が業務効率を劇的に向上さ... — Feb 5, 2025 · 導入企業では平均して対応時間の短縮、コスト削減、顧客満足度向上を同時に実現しており、今後ますます多くの企業での採用が期待されます。 カスタマーサポートの課題でお悩みの企業は、Decagonの導入を検討してみてはいかがでしょうか。",
+    "url": "https://generative-ai.co.jp/usecase/business-efficiency-ai/ai-startup-usecase-decagon/",
+    "pass": 3
+   },
+   {
+    "quote": "Decagonレビュー2026:機能、料金、どんな企業向きか | eesel AI — 1 day ago · Decagonのサイトのどの導線もデモ申請につながります。 まずAIエージェントが実際のチケットに返信案を作る様子を見たいなら、eeselには100クレジット付きでカード不要の 7日間トライアル があります。 Decagonの導入にはどれくらい時間がかかりますか?",
+    "url": "https://www.eesel.ai/ja/blog/decagon-rebyu",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | Decagon | Claude by Anthropic — Decagon が Claude を活用して、24時間365日のホワイトグローブカスタマーサービスを提供する AI エージェントを構築し、過剰推論を70% 削減しながら B2B および B2C 企業の満足度を向上させた事例をご紹介します。",
+    "url": "https://claude.com/ja/customers/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon、ElevenLabsと提携しAI音声エージェントをカスタマーサービス... — Feb 24, 2025 · ElevenLabsの非常に自然で表現力豊かな音声モデルと、Decagonのエージェント型AIプラットフォームを組み合わせることで、電話サポートをライブチャットと同じようにシームレスで信頼性が高く、効率的なものにします。",
+    "url": "https://elevenlabs.io/ja/blog/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon AIレビュー2026：価格と代替ツール8選 — Dec 27, 2025 · このように自動化への依存が高まる中、企業はコストを抑えつつ顧客の期待に応えるため、最適なツール選びを急いでいます。 Decagon AIは、先進的な生成AIを活用し、カスタマーサポート自動化に特化した急成長中のプラットフォームです。",
+    "url": "https://www.gptbots.ai/ja_JP/blog/decagon-ai-review",
+    "pass": 3
+   },
+   {
+    "quote": "a16zやAccelが出資、顧客企業を理解したAIエージェントで急成長 Decag... — Feb 27, 2025 · 目次 ・ ChatGPT登場後の起業ながら急成長 ・ 顧客企業を理解したAIエージェントを提供 ・ AIエージェントで人々の働き方が変わる ・ すべての個人がAIエージェントを持つ世界が訪れる ChatGPT登場後の起業ながら急成長 ―経歴とDecagonを立ち上げた理由についてお聞かせください。 ハーバード大学 ...",
+    "url": "https://techblitz.com/startup-interview/decagon/",
+    "pass": 3
+   },
+   {
+    "quote": "The Decagon House Murders (TV series) - Wikipedia — In December 2023 was announced that Hulu Japan was producing a live action adaptation of the novel The Decagon House Murders. Akira Uchikata is set to direct the adaptation, while the script will be written by Hiroyuki Yatsu, Madoka Hayano, and Kaori Fujii.",
+    "url": "https://en.wikipedia.org/wiki/The_Decagon_House_Murders_(TV_Series)",
+    "pass": 3
+   },
+   {
+    "quote": "Decagonの日本進出可能性・営業としての魅力・企業研究 — Genba — Nov 2, 2026 · Decagonは企業向け顧客対応AIで急成長し、2026年にSydney拠点と豪州の営業・技術営業を立ち上げた。 公式事例のHunter Douglasは日本を含む11カ国で事業を営むが、展開事例は英国・米国・豪州・フランスで、日本導入は確認できない。",
+    "url": "https://genbajapan.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon | The AI concierge for every customer — Decagon unifies chat, voice, and email within a single intelligence layer, ensuring customer experiences stay consistent across every channel. Fast, intelligent voice AI agents built for natural dialog and fully customizable to your brand. Flexible, personalized chat that executes complex workflows reliably and empathetically.",
+    "url": "https://decagon.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "顧客サポートを変えるDecagonのAI、大手企業と契約続々 — Decagonは、AIエージェントを活用して企業の顧客サポートを革新し、EventbriteやSubstackなどの大手企業と提携。 このAIは顧客対話を通じて学習し、カスタマイズされた対応を生成します。",
+    "url": "https://innovatopia.jp/ai/ai-news/32301/",
+    "pass": 3
+   },
+   {
+    "quote": "a16zやAccelが出資、顧客企業を理解したAIエージェントで急成長 Decag... — Feb 27, 2025 · それがDecagonの始まりです。 現在、Decagonでは、AIカスタマーサービスエージェントを提供しています。 多くのユーザーを抱える製品に対して、私たちのAIが個人アシスタントやコンシェルジュとして、質問に答え、問題を解決します。",
+    "url": "https://techblitz.com/startup-interview/decagon/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories | Decagon AI — Explore how enterprise companies successfully use Decagon to achieve exceptional results.",
+    "url": "https://decagon.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon B2B Case Studies & Customer Successes — See how Decagon solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Tremendous Customer Success Story | Decagon AI — With Decagon, the team can take greater ownership of those improvements without relying on engineering for every change. Using Duet, Tremendous built an internal tool for managing abusive recipients in a matter of weeks, without requiring its own engineering team.",
+    "url": "https://decagon.ai/case-studies/tremendous",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Rituals eliminates peak-season backlog with ... — Rituals eliminates peak-season backlog across 19 countries with Decagon Rituals, a global cosmetics and lifestyle brand, faced a challenge scaling its customer support while maintaining its high-quality, on-brand experience.",
+    "url": "https://www.casestudies.com/company/decagon/case-study/rituals-eliminates-peak-season-backlog-across-19-countries-with-decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon Case Study: How Jesse Zhang Built $35M ARR AI Support ... — Feb 15, 2026 · Decagon case study examines how two technical founders turned aggressive customer discovery into a $4.5 billion AI customer support company serving 100+ enterprise clients in under two years.",
+    "url": "https://bloggerprosperity.com/decagon-case-study-jesse-zhang-35m-arr-ai-support/",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon: Valuation, Funding & Metrics | Sterling — Decagon was founded in 2023 and is headquartered in San Francisco, CA. How much funding has Decagon raised? Decagon has raised $100M through the Series B (Oct 2024), plus a $131M Series C and a $250M Series D in total at a $4.5B (Jan 2026 Series D and Mar 2026 employee tender) valuation, based on the funding rounds Sterling tracks.",
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon – Financial Footprint & Growth Factors – 2026 — Current figures suggest that Decagon earns about $43.7M per year. Per employee, Decagon is estimated to generate $94.9K in revenue. So far, investors have poured $481M into Decagon. Estimates suggest that Decagon's valuation stands at $4.5B. Decagon's workforce currently comprises over 400+ employees.",
+    "url": "https://compworth.com/company/decagon-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon - 2026 Company Profile, Team, Funding & Competitors ...Decagon Revenue, Funding & Valuation - prospeo.ioDecagon 2026 Company Profile: Valuation, Funding & Investors ...Decagon (Business/Productivity Software) 2026 Company Profile ...Decagon revenue, valuation & funding | Sacra — Aug 14, 2026 · Decagon has raised $476M in funding from investors like Accel, Andreessen Horowitz and Index Vent",
+    "url": "https://tracxn.com/d/companies/decagon/__olYF07yDINmnEYN1sXz7oaGNvyUoHt9yehLP3T7iuYc",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon Revenue, Funding & Valuation - prospeo.io — Decagon has raised a total of $226,000,000 across 3 funding rounds. This investment has helped the company grow and expand its operations. Decagon has revenue of $16,900,000, estimated valuation of $54,000,000, $226,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon 2026 Company Profile: Valuation, Funding & Investors ...Decagon (Business/Productivity Software) 2026 Company Profile ...Decagon revenue, valuation & funding | Sacra — Information on valuation, funding, cap tables, investors, and executives for Decagon. Use the PitchBook Platform to explore the full profile. Oct 15, 2024 · Information on valuation, funding, cap tables, investors, and execu",
+    "url": "https://pitchbook.com/profiles/company/458725-87",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Yukito Ayatsuji's 'Decagon House' Series Reading Order ... The 'Decagon House' series is Yukito Ayatsuji's representative mystery work. While many are interested, quite a few people hesitate, wondering 'in what order should I read them,' 'is the series finished,' or 'do I need to follow the chronological order?'",
+    "url": "https://note.com/shino_tsuzuri/n/nc85704554408?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Two people who researched customers before ideas grew Decagon ... Oct 21, 2026 · TechCrunch reported that Decagon's Annual Recurring Revenue (ARR) exceeded \"eight figures\" (over $10 million) by the end of 2024. Forbes reported that the ARR exceeded at least $30 million for the year 2025.",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yukito Ayatsuji's 'Decagon House' Series: No Misses! Spoiler ... May 30, 2026 · I have read up to the 7th book in the Decagon House series.There are 10 books in total (including those currently being written). Here is what I have read so far.",
+    "url": "https://note.com/a_taruto/n/nce586f24c8b8?hl=en-US",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon: The New Standard in Customer Support Pioneered by ... In this article, we will thoroughly unravel why Decagon is attracting so much attention, exploring its technology, business model, and the keys to its success across six sections.",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "アイデアより先に顧客を調べた二人が、Decagonを45億ドル企業に育てた｜bespfjapan",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "アイデアより先に顧客を調べた二人が、Decagonを45億ドル企業に育てた",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "📌 毎朝更新の「AI起業事例」シリーズです。",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2023年8月、二人の創業者が「何を作るか」を決めないまま会社を始めました。2年半後、その会社は45億ドルの企業価値をつけられていました。",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "創業者はJesse ZhangさんとAshwin Sreenivasさんです。Decagonという会社を作りました。どちらも初めての起業ではありません。Zhangさんはソーシャルゲームのクリップ共有アプリ「Lowkey」を作り、2021年にNianticへ売却した経験があります。Sreenivasさんはリアルタイム動画AIのスタートアップ「Helia」を作り、2020年にScale AIへ売却、その後はPalantirで働いていました。二人とも、学生時代に数学・科学オリンピックで競った経験も共通しています。",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達も同じペースで進みました。シード500万ドル、シリーズA 3,000万ドル、シリーズB 6,500万ドルを経て、2025年6月のシリーズCで1億3,100万ドルを調達し、企業価値15億ドルの評価を受けました。そして2026年1月、Coatue ManagementとIndex Venturesが主導したシリーズDで2億5,000万ドルを追加調達し、企業価値は前回ラウンドの3倍にあたる45億ドルへ跳ね上がりました。2026年3月には、その45億ドルの評価額で最初のテンダーオファー(社員や初期投資家による株式売却)を完了したと、TechCrunchが報じています。",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ここで数字の読み方に注意が必要です。年間経常収益も、企業価値も、調達額も、会社がすでに手にした純利益ではありません。ARRはその時点の売上ペースを1年分に換算した推計値、企業価値は投資家が株式に合意した評価額、調達額はこれから使う資金です。Decagonが監査済みの純利益を公表したという資料は、確認した範囲では見当たりません。また、2025年末以降の数字の多くは会社の公式発表ではなく、リサーチ会社による推計だという点もはっきりさせておく必要があります。",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "二人には、多くの人にはない条件もありました。どちらもすでに一度会社を売却した経験があり、それによって投資家からの信頼とシリコンバレーの太い人脈を得ていました。誰もがそのまま真似できる条件ではありません。",
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon: The New Standard in Customer Support Pioneered by Autonomous AI｜生成AI事例集",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon: The New Standard in Customer Support Pioneered by Autonomous AI",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Generative AI has evolved beyond a mere technical trend into a foundational technology that is fundamentally transforming corporate business processes and customer experiences. Decagon is bringing innovation through generative AI to the customer support sector, where the understanding of emotion and context is essential.",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon aims to be a next-generation support AI that goes beyond responding to routine questions to handle more advanced problem-solving. What they are creating are AI agents that behave like a company's 'best support representative' and autonomously resolve complex issues. It is an experience akin to having a dedicated digital concierge for every customer.",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Having completed a $35 million funding round in June 2024, followed by another $65 million just four months later in October, their momentum shows no signs of slowing down. Top Silicon Valley investors such as Andreessen Horowitz (a16z) and Accel have flocked to support them, and global companies like Duolingo and Notion have already implemented their services.",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will thoroughly unravel why Decagon is attracting so much attention, exploring its technology, business model, and the keys to its success across six sections. Let us explore the true value that generative AI brings to business and the future of customer experience.",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the 'Generative AI Case Study Collection,' we feature a series called 'Winning Horses,' which provides detailed explanations of successful generative AI startups in the United States. We publish articles at a pace of two per week. Each week, one article is free, and the other is a paid article. (This article is a paid article.)",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since approximately four paid articles are published each month, a membership is more cost-effective than purchasing individual articles.",
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Decagon (@DecagonAI) / X Browser Actions are now available in Decagon, enabling agents to complete tasks across virtually any web-based system. Powered by browser automation, our agents can navigate dynamic UIs, fill out forms, and execute multi step workflows without needing an API.",
+    "url": "https://x.com/DecagonAI",
+    "pass": 3
+   },
+   {
+    "quote": "Building an inference stack that improves itself | Decagon ... At Decagon, we built AutoResearch to carry out that cycle: agents investigate the serving stack, test changes against production traffic replays, and build on previous findings to uncover further gains.",
+    "url": "https://x.com/DecagonAI/article/2115511110120120437",
+    "pass": 3
+   },
+   {
+    "quote": "DECAGON (@D3cagon) / Posts / X DECAGON (@D3cagon) - Posts - Writer ️ 23 Year Old Boy • Crypto Enthusiast • Philosopher • Daily growth • Millonaire • BSc. In App... | X (formerly Twitter)",
+    "url": "https://x.com/D3cagon",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon on X: \"Today, we're open-sourcing the Personal Agent ... Oct 6 Read more: Introducing the Personal Agent Consent & Trust Protocol (PACT) From decagon.ai 2 1 38",
+    "url": "https://x.com/DecagonAI/status/2107544569340694705",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon (@DecagonAI) / X Just wrapped our second annual Decagon Dialogues. We shared some of our biggest product updates yet, including Voice 3 and Personal Agent Gateway and heard from industry leaders shaping the future of CX.",
+    "url": "https://x.com/DecagonAI",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon ⚡️ (@decaagon) / Posts / X Jan 28, 2018 · Check your winnings on bench.markets. If you win, submit your RTG. @benchdotmarkets Steps: • Go to Profile • Select the “Won” tab • View your winning positions • Click on RTG • Connect your Discord • Submit your X profile link.",
+    "url": "https://x.com/decaagon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Decagon - LinkedIn Decagon empowers customer experience, product, and engineering teams with Agent Operating Procedures, combining natural language instructions with code-level precision to launch AI agents quickly...",
+    "url": "https://www.linkedin.com/company/decagon-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon - LinkedIn Decagon Technology, Information and Media Creativity in Ten Different Ways About us Industry Technology, Information and Media Company size 11-50 employees",
+    "url": "https://www.linkedin.com/company/decagon-company",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon - LinkedIn Decagon empowers customer experience, product, and engineering teams with Agent Operating Procedures, combining natural language instructions with code-level precision to launch AI agents quickly...",
+    "url": "https://uk.linkedin.com/company/decagon-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon Asset Management - LinkedIn Decagon Asset Management LLP was founded in 2022, with offices in London and New York. The firm employs a global hard-catalyst event-driven strategy, focused on announced corporate actions.",
+    "url": "https://uk.linkedin.com/company/decagon-asset-management",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Decagon Events Place - Facebook A space that brings every gathering together! With a theater-style setup, Decagon Events Place can accommodate up to 600 guests, making it a versatile venue for conferences, presentations, corporate gatherings, and other large-scale events.",
+    "url": "https://www.facebook.com/decagoneventsplace/",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon - Facebook Feb 5, 2026 · Janelle Sallenave from @chime shared some real phone conversations their customers had with Decagon’s voice agent! Voice is what gives a brand its personality and transforms routine support interactions into moments that build lasting customer loyalty.",
+    "url": "https://www.facebook.com/61574605474708/",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon | Lagos - FacebookDecagon Gallery | New York NY - Facebookdecagon.ph | Paombong - FacebookDecagon Fashion | Mirpur - Facebook Jul 19, 2024 · Decagon, Lagos. 9,686 likes · 5 talking about this · 100 were here. We are a Digital Product Engineering Agency. Let us build your next product! Jun 4, 2026 · Decagon Gallery is at Moma-Museum of Modern Arts in Tbilisi. On March 28, Decagon Gallery, b",
+    "url": "https://www.facebook.com/decagonhq/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://decagon.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/product/email",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/product/duet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/american-airlines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/mercado-libre",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/notion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/chime",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/hertz-proactive-outbound",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/duolingo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/hunter-douglas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/rituals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/perplexity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/madison-reed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/noom",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/case-studies/flashfood",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decagon.ai/get-a-demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/683e5da0b6d8a19de4875ae7/6ae482a894bf15f231df53bd_partnership-illustration-1.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/683e5da0b6d8a19de4875ae7/6ae3f4707e8d49103109202a_partnership-illustration-2.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/683e5da0b6d8a19de4875ae7/6ae3f471bd6a41ddae58348f_partnership-illustration-3.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/683e5da0b6d8a19de4875ae7/6ae3f471b2bd0d7c1fd82edc_partnership-illustration-4.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://generative-ai.co.jp/usecase/business-efficiency-ai/ai-startup-usecase-decagon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eesel.ai/ja/blog/decagon-rebyu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://claude.com/ja/customers/decagon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elevenlabs.io/ja/blog/decagon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/1321/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/decagon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/ja/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Decagon_House_Murders_(TV_Series)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://genbajapan.com/companies/decagon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://innovatopia.jp/ai/ai-news/32301/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/decagon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/decagon/case-study/rituals-eliminates-peak-season-backlog-across-19-countries-with-decagon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sterlingcharts.com/companies/decagon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/decagon-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/decagon/__olYF07yDINmnEYN1sXz7oaGNvyUoHt9yehLP3T7iuYc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/decagon-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shino_tsuzuri/n/nc85704554408?hl=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/a_taruto/n/nce586f24c8b8?hl=en-US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DecagonAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DecagonAI/article/2115511110120120437",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/D3cagon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DecagonAI/status/2107544569340694705",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/decagon-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/decagon-company",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/decagon-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/decagon-asset-management",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/decagoneventsplace/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61574605474708/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/decagonhq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DecagonAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/decaagon",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Decagon 日本 導入",
+   "results": [
+    "https://generative-ai.co.jp/usecase/business-efficiency-ai/ai-startup-usecase-decagon/",
+    "https://www.eesel.ai/ja/blog/decagon-rebyu",
+    "https://claude.com/ja/customers/decagon",
+    "https://elevenlabs.io/ja/blog/decagon",
+    "https://www.gptbots.ai/ja_JP/blog/decagon-ai-review",
+    "https://genbajapan.com/companies/decagon",
+    "https://blackford.co.jp/columns/0374-enterprise-customer-service-ai-production-patterns-2026-nov"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Decagon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/1321/distributors/",
+    "https://techblitz.com/startup-interview/decagon/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://hexagon.com/ja/company/partner-directory-and-programmes",
+    "https://hexagon.com/ja/company/partner-directory-and-programmes/partner-directory",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Decagon Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/The_Decagon_House_Murders_(TV_Series)",
+    "https://genbajapan.com/companies/decagon",
+    "https://decagon.ai/",
+    "https://innovatopia.jp/ai/ai-news/32301/",
+    "https://techblitz.com/startup-interview/decagon/",
+    "https://metergroup.com/ja/company/about-us/history/",
+    "https://www.decagon-cloud.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Decagon manufacturing customer case study",
+   "results": [
+    "https://decagon.ai/case-studies",
+    "https://www.casestudies.com/company/decagon",
+    "https://decagon.ai/case-studies/tremendous",
+    "https://www.casestudies.com/company/decagon/case-study/rituals-eliminates-peak-season-backlog-across-19-countries-with-decagon",
+    "https://bloggerprosperity.com/decagon-case-study-jesse-zhang-35m-arr-ai-support/",
+    "https://welcome.ai/company/decagon/case-studies",
+    "https://claude.com/customers/decagon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Decagon white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Decagon founded funding employees revenue",
+   "results": [
+    "https://sterlingcharts.com/companies/decagon",
+    "https://compworth.com/company/decagon-ai",
+    "https://tracxn.com/d/companies/decagon/__olYF07yDINmnEYN1sXz7oaGNvyUoHt9yehLP3T7iuYc",
+    "https://prospeo.io/c/decagon-revenue",
+    "https://pitchbook.com/profiles/company/458725-87",
+    "https://pitchbook.com/profiles/company/539828-92",
+    "https://sacra.com/c/decagon/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Decagon",
+   "results": [
+    "https://note.com/shino_tsuzuri/n/nc85704554408?hl=en",
+    "https://note.com/bespfjapan/n/ne883f85797d5?hl=en",
+    "https://note.com/a_taruto/n/nce586f24c8b8?hl=en-US",
+    "https://note.com/gen_ai/n/n25d66bef93b3?hl=en",
+    "https://note.com/yuya_harry/n/n59a8fe1cba65?hl=en",
+    "https://note.com/kuroneko_hon4343/n/nbf6eae8972de?hl=en",
+    "https://note.com/shimonoda/n/n3b1aa41e0d23?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Decagon",
+   "results": [
+    "https://x.com/DecagonAI",
+    "https://x.com/DecagonAI/article/2115511110120120437",
+    "https://x.com/D3cagon",
+    "https://x.com/DecagonAI/status/2107544569340694705",
+    "https://x.com/Decagon1o/status/2123770718974607686",
+    "https://x.com/DecagonAI/status/2120559038719311947",
+    "https://x.com/DecagonAI/status/2105711564427018642"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Decagon",
+   "results": [
+    "https://www.linkedin.com/company/decagon-ai",
+    "https://www.linkedin.com/company/decagon-company",
+    "https://uk.linkedin.com/company/decagon-ai",
+    "https://uk.linkedin.com/company/decagon-asset-management",
+    "https://au.linkedin.com/company/decagon-projects",
+    "https://www.linkedin.com/school/decagon/",
+    "https://www.linkedin.com/company/decagon-ai/jobs/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Decagon",
+   "results": [
+    "https://www.facebook.com/decagoneventsplace/",
+    "https://www.facebook.com/61574605474708/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/decagonhq/",
+    "https://www.facebook.com/decagongallery/",
+    "https://www.facebook.com/decagonph/",
+    "https://www.facebook.com/decagonfashion/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Decagon note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://exa.ai/websets/directory/decagon-executives",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Decagon X 投稿",
+   "results": [
+    "https://x.com/DecagonAI",
+    "https://www.decagongallery.com/self-entry",
+    "https://www.decagongallery.com/",
+    "https://x.com/decaagon",
+    "https://decagon.ai/",
+    "https://www.instagram.com/decagon_x/",
+    "https://www.youtube.com/@decagonx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

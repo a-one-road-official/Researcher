@@ -1,0 +1,868 @@
+{
+ "name": "スピック株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:24:50.542339+00:00",
+ "official_url": "http://www.e-spic.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "スピック株式会社（CFRP CFRTPのプレス成形）",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、炭素繊維等の",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/CFRTPの成形を得意としております",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維や樹脂の選定、プリプレグの加工",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工は機械加工の他、3Dプリンター、3Dプリンター用フィラメントの製作を行なっております",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオナイロンとリサイクル炭素繊維を用いたコンポジット材料の開発を行いました",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内｜スピック株式会社（CFRP CFRTPのプレス成形）",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオマスと植物由来樹脂の活用によりＳＤＧｓの推進に繋がります",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "木粉、米粉、衣類端材、食品（貝殻）、企業活動で発生する不用品などと再生樹脂、植物由来樹脂を組み合わせてサステナビリティな製品、部品に転換する提案",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂：POM、UHMW、ABS、PET、テフロン、ベークライト等対応可能です",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "難加工品であるチタン材の加工を手掛けています",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン材の他、セラミック材の加工も得意としております",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報｜スピック株式会社（CFRP CFRTPのプレス成形）",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2010年より祖業で培った技術、伝統を生かしてCFRP・CFRTP事業に新規参入し、現在まで取り組んでおります",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現在までにCFRP・CFRTPなどの複合材成形技術は、当社の基幹分野に育つまでに至っております",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも、複合材事業を中心に社員一丸となり、信頼の伝統（Tradition of trust）、 顧客本位（Client Focus）をモットーに技術革新し続ける企業を目指してまいります",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/CFRTPの成形を得意としております",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維や樹脂の選定、プリプレグの加工",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工は機械加工の他、3Dプリンター、3Dプリンター用フィラメントの製作を行なっております",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『金属加工技術を生かした軽量・高強度複合材加工技術によるヒンジ（蝶番）の試作開発』",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『熱可塑性炭素繊維強化プラスチック（CFRTP）のプレス金型技術の高度化』",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『薄層プリプレグシートを用いた航空機構造部品用熱可塑性樹脂複合材料の成形技術及び工程管理・検査技術の開発』",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『炭素繊維の工程端材及び高機能バイオ由来ナイロンを活用した環境配慮型フォージドカーボン用成形材料の開発』",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜スピック株式会社（CFRP CFRTPのプレス成形）",
+    "url": "https://www.e-spic.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・軽量高強度材料である炭素繊維（カーボンファイバー）を用いたものづくりのお仕事です",
+    "url": "https://www.e-spic.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・具体的な仕事は、炭素繊維や樹脂フィルムをカット、積層、成形、測定していただきます",
+    "url": "https://www.e-spic.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プレス成形を基軸にプレス金型の設計製作、賦形は試作から量産まで対応",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量、難切削材の加工にも対応",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス成形を基軸にプレス金型の設計製作、賦形は試作から量産まで対応",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "少量、難切削材の加工にも対応",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『金属加工技術を生かした軽量・高強度複合材加工技術によるヒンジ（蝶番）の試作開発』",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくり中小企業・小規模事業者試作開発補助金",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・航空機・自動車・ドローン・建築資材などの部品製作や将来実用化するための試作開発事業です",
+    "url": "https://www.e-spic.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型の設計から二次加工、",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス成形を基軸にプレス金型の設計製作、賦形は試作から量産まで対応",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マンガ（ポンチ絵）1枚より、またモデルより、金型の設計・製作可能",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "お持ちの金型の改造、修理お受けいたします",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型のみ（売り型）の製作もお受けいたします",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の製作、治工具の製作を15台の放電加工機により、お客様の要望にお応えしています",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型～プレス加工～表面処理（塗装、鍍金、アルマイト処理等）～組立までの一貫生産によりお客様のニーズにお応えしています",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1946年の創業以来、金属板金と金型製造を生業とし、主に自動車産業に貢献してきました",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス成形を基軸にプレス金型の設計製作、賦形は試作から量産まで対応",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ホットプレスで金型加熱→冷却プレスでの金型冷却",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『熱可塑性炭素繊維強化プラスチック（CFRTP）のプレス金型技術の高度化』",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『薄層プリプレグシートを用いた航空機構造部品用熱可塑性樹脂複合材料の成形技術及び工程管理・検査技術の開発』",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・航空機・自動車・ドローン・建築資材などの部品製作や将来実用化するための試作開発事業です",
+    "url": "https://www.e-spic.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "保健医療福祉情報システム工業会（JAHIS）",
+    "url": "https://www.spic.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器ネットワーク協会（@MD-Net）",
+    "url": "https://www.spic.co.jp/company/outline/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "樹脂加工は機械加工の他、3Dプリンター、3Dプリンター用フィラメントの製作を行なっております",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "『sampe Japan 先端材料技術展2026』に出展いたします",
+    "url": "https://www.e-spic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工は機械加工の他、3Dプリンター、3Dプリンター用フィラメントの製作を行なっております",
+    "url": "https://www.e-spic.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Lypo-C Vitamin C＋Cera（リポ・カプセル ビタミンシープラスセラ）2月16日（月）より発売開始",
+    "url": "https://www.spic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【更新】『WELLNEXUS KAMAKURA』に鎌倉市の共催が決定 2/13(金)まで応募受付中",
+    "url": "https://www.spic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Lypo-C Vitamin C, C+D",
+    "url": "https://www.spic.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "【マッチデー協賛レポート】2026/5/24 第7節｜株式会社スピック｜鎌倉インターナショナルFC｜Kamakura International FC",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "鎌倉インターナショナルFC｜Kamakura International FC",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "https://kamakura-inter.com/sponsors/info",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "View this post on Instagram",
+    "url": "https://note.com/large_minnow2787/n/nc71c1f76ded8",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "木粉、米粉、衣類端材、食品（貝殻）、企業活動で発生する不用品などと再生樹脂、植物由来樹脂を組み合わせてサステナビリティな製品、部品に転換する提案",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "サステナビリティな製品、部品に循環する提案",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "放電加工機、マシニングセンター、倣いフライスなどの設備により様々な加工製品・部品を1個から量産加工まで対応致します",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な鋼種（鉄、アルミ、ステンレス、銅）に製品を製作しています",
+    "url": "https://www.e-spic.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "国際的アンチドーピング認証を取得した新製品「Lypo-C for SPORTS（C+Cera 28包入）」2026年10月5日（月）発売いたしました",
+    "url": "https://www.spic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "毎日使用する製品に最高品質のこだわりを目指し、",
+    "url": "https://www.spic.com/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "URL https://www.e-spic.co.jp/ MAIL info@e-spic.co.jp",
+    "url": "https://www.e-spic.co.jp/assets/pdf/spic_calendar.pdf?1776814767",
+    "pass": 2
+   },
+   {
+    "quote": "商品・サービス・その他に関するお問い合わせはこちら",
+    "url": "https://www.spic.com/outline",
+    "pass": 3
+   },
+   {
+    "quote": "商品・サービス・その他に関するお問い合わせはこちら",
+    "url": "https://www.spic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スピック｜お問い合わせ 読み込まれました",
+    "url": "https://www.spic.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "）は、お客様からのお問い合わせに際してご提供いただく個人情報を当社内部規則に従い厳重に管理するとともに、以下の通りに取扱います",
+    "url": "https://www.spic.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail：privacy@spic.com",
+    "url": "https://www.spic.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "商品・サービス・その他に関するお問い合わせはこちら",
+    "url": "https://www.spic.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容によって返答できない場合や、回答に時間がかかる場合がございますので、あらかじめご了承ください",
+    "url": "https://www.spic.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お急ぎの場合、電話でのお問い合わせも受け付けておりますので、ご利用ください",
+    "url": "https://www.spic.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社スピック｜会社概要 — 会社概要 会社名 株式会社スピック ( 英語名 SPIC Corporation ) 代表取締役 芝田 崇行 設立 1988年1月27日 資本金 9,800万円 事業内容 Lypo-Cをはじめとする健康関連商品、美容関連商品、オリジナルブランド商品の開発及び販売 本社所在地",
+    "url": "https://www.spic.com/outline",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報-会社概要 | 株式会社エスピック株式会社スピック / SPIC Corporationホーム | 株式会社エスピック会社概要 | SPIC | SPICスピック株式会社（CFRP CFRTPのプレス成形）株式会社スピック - 会社概要 — 一般事業主行動計画 （104.8KB） アクセス SPIC[スピック]は、「未来の健康を、つくる。-ライフスタイルクリエイター」をコンセプトに、リポ-カプセルのビタミンCサプリメント『Lypo-C（リポC）』などの商品開発、医療系の経営コンサルティング、美と癒しのサービスの指導育成、SPIC Salonのフランチャイズ経営を行っております。 SPICがトータルでサポート。 エスピックは、企業向けアプリケーションソフトを開発する独立系ソフトウェア会社です。 お客さまが抱えていらっしゃる課題を抽出し、ご要望をお聞きし、 それらを解決するために「シス",
+    "url": "https://www.spic.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スピック / SPIC Corporation — SPIC[スピック]は、「未来の健康を、つくる。-ライフスタイルクリエイター」をコンセプトに、リポ-カプセルのビタミンCサプリメント『Lypo-C（リポC）』などの商品開発、医療系の経営コンサルティング、美と癒しのサービスの指導育成、SPIC Salonのフランチャイズ経営を行っております。",
+    "url": "https://www.spic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ホーム | 株式会社エスピック — SPICがトータルでサポート。 エスピックは、企業向けアプリケーションソフトを開発する独立系ソフトウェア会社です。 お客さまが抱えていらっしゃる課題を抽出し、ご要望をお聞きし、 それらを解決するために「システム開発」を行うことが仕事です。",
+    "url": "https://www.spic.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | SPIC | SPIC — 会社概要 ... 株式会社 SPIC (スピック) ... 〒105-0004 東京都港区新橋四丁目 21 番 3 号 新橋東急ビル 8F ... 03-6721-5893 ... 03-6721-5897",
+    "url": "https://spic25.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スピック｜お問い合わせ — お問い合わせ お問合せフォームに必要事項をご記入の上、送信をお願いいたします。 内容確認後、担当よりご連絡させていただきます。 ※必須項目は必ず回答をお願いいたします。",
+    "url": "https://www.spic.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜スピック-SPIC- — 医療系の経営コンサルティング、美と癒しのサービスの指導育成、自然環境に優しい技術開発、SPIC Salonのフランチャイズ経営を行っている株式会社スピックのお問い合わせ。",
+    "url": "http://mail.spic.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社エスピック — 土曜・日曜・祝日、年末年始休暇は、翌営業日以降のご対応となる場合がございます。 なお、お急ぎの場合、電話でのお問い合わせも受け付けておりますので、ご利用ください。 ※印は入力必須項目です。",
+    "url": "https://www.spic.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社スピック - kk-spic.com — ※お急ぎの場合はお電話でご連絡ください。 お問い合わせフォームによるお問い合わせ 下記お問い合わせフォームに必要事項をご記入の上、「送信を確認」ボタンを押していただき、入力内容でよろしければ「送信する」ボタンをおしてください。",
+    "url": "http://kk-spic.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "総合お問い合せ｜スピック株式会社（CFRP CFRTPのプレス成形） — スピック 株式会社 〒257-0031 神奈川県秦野市曽屋125 0463-81-2145 FAX.0463-82-2126 所属団体 秦野商工会議所 先端材料技術協会 SAMPE Japan プライバシーポリシー Copyright ©SPIC CORPORATION, All rights reserved.",
+    "url": "https://www.e-spic.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【マッチデー協賛レポート】2026/5/24 第7節｜株式会社スピック May 28, 2026 · ホームで公式戦に勝利した場合、試合後に、鎌倉ウェルネスパートナーシップを締結する株式会社スピックの鉄分補給サプリ「MINERALion（ミネラリオン）」の4包トライアルセット（各回限定数）を来場者の皆様に配布いたします！",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "【文房具】続・『インスピック』使用感｜黒田きのと May 6, 2024 · Canon “iNSPiC PV-223” 通称「インスピック」を購入して、約一か月が経過しました。 そこで、インスピックの使用感を改めて振り返ってみたいと思います。主に使用している手帳なども一緒にご紹介します。購入直後の使用感などはこちらの記事から。 用紙の消費頻度 現在、私がインスピックを ...",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "インスピック｜ビーフタルタル - note（ノート） 1 day ago · 今日はいつメンで久々の定例会 2.3ヶ月に一度は集合してたのに 最近は定例会と言えるほど会えてなかった 5ヶ月ぶり！ 久々に会えて楽しいし思いっきり笑う 私より一回り下のえりちゃんが 文房具にハマっていると ロルバーンのノートの活用法、万年筆、 インスピックなどの話で盛り上がる ...",
+    "url": "https://note.com/large_minnow2787/n/nc71c1f76ded8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【マッチデー協賛レポート】2026/5/24 第7節｜株式会社スピック｜鎌倉インターナショナルFC｜Kamakura International FC",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "【マッチデー協賛レポート】2026/5/24 第7節｜株式会社スピック",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "鎌倉インターナショナルFC｜Kamakura International FC",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "5月24日（日）に行われました2026神奈川県社会人サッカーリーグ1部第7節では、マッチデースポンサーとして株式会社スピックにご協賛いただきました。",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "鎌倉インターナショナルFC 1 – 0 FIFTY CLUB",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.spic.com/",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スピック（SPIC）は、「未来の健康を、つくる。」を目指し、個々の「健康スタイル」の確立をサポートするため、提携クリニック、ジム、サロンを持ち、会員のためのパーソナルなサービスを提供。ホームケアも含めたトータルなヘルスケアを提案している鎌倉のウェルネスカンパニーです。",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "①Winning Gift powered by MINERALion（ミネラリオン）",
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "pass": 3
+   },
+   {
+    "quote": "【文房具】続・『インスピック』使用感｜黒田きのと",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "Canon “iNSPiC PV-223” 通称「インスピック」を購入して、約一か月が経過しました。",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、インスピックの使用感を改めて振り返ってみたいと思います。主に使用している手帳なども一緒にご紹介します。購入直後の使用感などはこちらの記事から。",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "現在、私がインスピックを使うにあたって主な用途は以下のとおり。",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "これは前回記事にも主な理由として書いたのですが、私はゲームをよくするので、プレイしたゲーム画面をスクショ→印刷して貼りたいという欲が一番のところであります。",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "実家から定期的に送られてくる愛犬たちの写真（たいてい美容室後に送られてくる笑）はLINE経由で来るんですが、それを手帳でも眺めたい……。送られてきた日のダイアリーに貼ったりしたい。",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "父が大病をして、絶賛リハビリ中なので、そちらも送られてくる様子を写真に残しておきたい。だいたい理由は犬と一緒。",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "最近、仕事で新しいことを覚える際にどうしても「絵図」として残しておきたものが出てきました。そんなときに、ちょっと手元のスマホで撮影……はいいんですが、やっぱり仕事用の手帳に書き込んだほうが、自分の覚えが良くて。そうした際の一助に使っています。",
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "pass": 3
+   },
+   {
+    "quote": "View this post on Instagram",
+    "url": "https://note.com/large_minnow2787/n/nc71c1f76ded8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "らびん on X: \"話題のキヴォトスピック。 オデュッセイアは知見がない... 話題のキヴォトスピック。 オデュッセイアは知見がないのでスキップ。",
+    "url": "https://x.com/lovin_HighTouch/status/2104568207239684563",
+    "pass": 3
+   },
+   {
+    "quote": "\\Spick & Span 別注LEVI’S®発売／ 今っぽさも、穿きやすさも妥協しな... \\Spick & Span 別注LEVI’S®発売／ 今っぽさも、穿きやすさも妥協しない。 毎日に頼れる最旬デニムをサイズガイド付きでご紹介。 #リーバイス #スピックアンドスパン",
+    "url": "https://x.com/BAYCREWS_JP/status/2019264446653460946",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "株式会社スピック | LinkedIn 株式会社スピック Health, Wellness & Fitness 鎌倉市, 神奈川県 29 followers 未来の健康を、つくる。 About us ~ Our Concept ~ 未来の健康を、つくる。",
+    "url": "https://www.linkedin.com/company/spiccorp",
+    "pass": 3
+   },
+   {
+    "quote": "川口 健太朗 - 株式会社スピック | LinkedIn西守 穣 - 株式会社スピック | LinkedInTakayuki SHIBATA - SPIC Corporation. | LinkedInDan Vykhopen - Massive | LinkedInAccolite | LinkedInAristide Andrea D. - Real Estate Private Equity | LinkedIn 株式会社スピック · 職歴: 株式会社スピック · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで川口 健太朗さんのプロフィールを閲覧しましょう。 ビタミンCサプリメント「Lypo-C」を開発、販売する株式会社スピックにて取締役。 BtoCWeb販売ルートを統括するコンシューマー本部本部長と、フルフィルメント、システム、CS",
+    "url": "https://jp.linkedin.com/in/健太朗-川口-aa42362b3",
+    "pass": 3
+   },
+   {
+    "quote": "西守 穣 - 株式会社スピック | LinkedInTakayuki SHIBATA - SPIC Corporation. | LinkedInDan Vykhopen - Massive | LinkedInAccolite | LinkedInAristide Andrea D. - Real Estate Private Equity | LinkedIn ビタミンCサプリメント「Lypo-C」を開発、販売する株式会社スピックにて取締役。 BtoCWeb販売ルートを統括するコンシューマー本部本部長と、フルフィルメント、システム、CS等を管掌する事業基盤本部長を兼任。 Experience: SPIC Corporation. · Education: 中央大学 · Location: Singapore · 38 connections on LinkedIn. View Taka",
+    "url": "https://jp.linkedin.com/in/yutakanishimori",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Spick and Span｜スピック＆スパン - Facebookスピックアウローラ | Mito-shi Ibaraki - FacebookFacebook - log in or sign upLog Into FacebookSPIC Salon スピックサロン | Koto-ku Tokyo - Facebook【9/11 (金)18:00 YouTube公開】 今回のYouTubeは、 8月にルミネ...Spick and Span｜スピック＆スパン - Facebook Nov 12, 2026 · ニットやアウターなど、これから着られる秋冬物も お得にご購入できる機会となります。 ぜひお立ち寄りくださいませ。 11.5 (木)より事前お取り置きも承っております。 ※お取り置きができかねる商品もございます。 __ #spickandspan #スピックアンドスパン Oct ",
+    "url": "https://www.facebook.com/SpickandSpan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "スピックアウローラ | Mito-shi Ibaraki - FacebookFacebook - log in or sign upLog Into FacebookSPIC Salon スピックサロン | Koto-ku Tokyo - Facebook【9/11 (金)18:00 YouTube公開】 今回のYouTubeは、 8月にルミネ...Spick and Span｜スピック＆スパン - Facebook Oct 1, 2026 · スピックアウローラ, Mito-shi. 143 followers · 3 talking about this · 168 were here. 美と健康をサポートするトータルビューティーサロン。 艶ヘアー ︎カット、パーマ、カラー エステ ︎ヘッドスパ、筋膜リカバリー、リンパマッサージ、オゾンバブル... Connect with frie",
+    "url": "https://www.facebook.com/SPICmitogei/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.e-spic.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-spic.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-spic.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-spic.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.e-spic.co.jp/assets/pdf/spic_calendar.pdf?1776814767",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dokko.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spic.com/outline",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.spic.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spic.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.spic.com/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://mail.spic.com/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spic.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/large_minnow2787/n/nc71c1f76ded8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/lovin_HighTouch/status/2104568207239684563",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BAYCREWS_JP/status/2019264446653460946",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/spiccorp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/健太朗-川口-aa42362b3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yutakanishimori",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SpickandSpan.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPICmitogei/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "スピック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://www.dokko.com/product.html",
+    "https://kiban-implementation.com/genre/small-lot-best3/",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "http://www.zen.co.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スピック 会社概要 事業内容",
+   "results": [
+    "https://www.spic.com/outline",
+    "https://www.spic.co.jp/company/outline/",
+    "https://www.spic.com/",
+    "https://www.spic.co.jp/",
+    "https://spic25.jp/company",
+    "https://www.e-spic.co.jp/",
+    "https://www.atengineer.com/pr/spic/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スピック お問い合わせ メール",
+   "results": [
+    "https://www.spic.com/contact/",
+    "http://mail.spic.com/contact/index.html",
+    "https://www.spic.co.jp/contact/",
+    "http://kk-spic.com/inquiry/",
+    "https://www.e-spic.co.jp/contact/",
+    "https://spik-hoken.com/toiawase/",
+    "https://www.atengineer.com/pr/spic/inquiry"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com スピック",
+   "results": [
+    "https://note.com/kamakura_inter/n/ncc808a5ebeff",
+    "https://note.com/kuroda_roman/n/na4cb57f1d4d8",
+    "https://note.com/large_minnow2787/n/nc71c1f76ded8",
+    "https://note.com/",
+    "https://note.com/skfoglrlsl/n/n317187af712a",
+    "https://note.com/slovar/n/n5be082eb5aab",
+    "https://note.com/pimocamera/n/n17dffb2aeec8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com スピック",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/lovin_HighTouch/status/2104568207239684563",
+    "https://x.com/",
+    "https://x.com/BAYCREWS_JP/status/2019264446653460946",
+    "https://x.com/InRed_tkj/status/2117091630025244767",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/inagi_sikasi/status/2104476677342732334"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com スピック",
+   "results": [
+    "https://www.linkedin.com/company/spiccorp",
+    "https://jp.linkedin.com/in/健太朗-川口-aa42362b3",
+    "https://jp.linkedin.com/in/yutakanishimori",
+    "https://sg.linkedin.com/in/takayuki-shibata-52867141",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://in.linkedin.com/company/bounteous-accolite",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com スピック",
+   "results": [
+    "https://www.facebook.com/SpickandSpan.jp/",
+    "https://www.facebook.com/SPICmitogei/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/SPIC-Salon-スピックサロン/100080670162995/",
+    "https://www.facebook.com/SpickandSpan.jp/posts/932092025615969/",
+    "https://www.facebook.com/SpickandSpan.jp/videos/911金1800-youtube公開-今回のyoutubeは-8月にルミネ有楽町店で開催した-2026年秋冬シーズンの受注会の様子をお届け-今シーズンおすすめの/1408971928017153/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スピック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://www.spic.com/recruit/ceomessage",
+    "https://www.wwdjapan.com/articles/2311212"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スピック X 投稿",
+   "results": [
+    "https://x.com/ainfobox",
+    "https://x.com/msxsm",
+    "https://help.x.com/ja/using-x/types-of-posts",
+    "https://x.com/Spicie_arsenal/status/2126670281758707852",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://jp.xhamster.com/search/japanese+素人+投稿",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部19頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部19頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部19頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部19頁・検索9回）"
+ }
+}

@@ -1,0 +1,1019 @@
+{
+ "name": "OTOPIQ Security",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜AI送信済み",
+ "researched_at": "2026-12-01T11:39:03.941790+00:00",
+ "official_url": "https://otopiqsecurity.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "4. Equity Crowdfunding",
+    "value": "01-Apr-2020    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "label": "2. Seed Round",
+    "value": "31-Mar-2017 $5M $5M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Tel Aviv",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2025",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Protect your industrial operations by securing the devices that run them — automatically and at scale",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent unauthorized changes with zero-trust access control and secured device credentials",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OTOPIQ prevents attacks from outside and inside",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How can OTOPIQ protect your assets?",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shift from reactive to proactive security by integrating prevention mechanisms and safety measures into operational processes, fortifying your operational resilience.",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Recover instantly from unauthorized or accidental changes — keep production running 24/7",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect, monitor, and manage all OT assets from one centralized platform",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Partnering to protect operational integrity",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Tap into zero-trust, Device level security and management to expand your business into the fast-growing device security market and protect the operational integrity of devices and machines against cyber events and human errors.",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Managed Security Service Providers (MSSP)",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain a competitive advantage and increase your managed security services revenue by providing zero-trust, Device-level protection and management.",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect the operational integrity of your devices through NanoLock’s ROI driven, Device-level protection and visibility.",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our partners Ecosystem that implements NanoLock’s Zero-trust, Device-level protection.",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting the Operational Integrity of Production Lines",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Unseen Threat to Production Lines",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "As organizations integrate Industrial Control Systems (ICS) with IT networks, previously isolated operational technology (OT) assets become exposed to cyberattacks. Network monitoring alone cannot sufficiently protect entire OT environments, leaving critical assets vulnerable to harm that could disrupt production and compromise operational integrity.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Shift from reactive to proactive security by integrating prevention mechanisms and safety measures into operational processes, fortifying your operational resilience.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Key Concepts for Protecting Industrial Manufacturing",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortify your industrial automation systems with a layered defense that prioritizes prevention",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure operational integrity by protecting critical assets:",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain complete visibility and control with a unified platform that efficiently tracks users, devices, and all configuration versions. This allows quick access to detailed audit logs for comprehensive security and compliance.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate the difficulties associated with managing multi-vendor environments, while extending the lifespan of legacy devices by enhancing their security capabilities, ensuring they remain relevant and well-protected.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Complying with global regulatory requirements by shifting from post-incident detection to device-level, zero-trust prevention and protection",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Zero Trust Proactive Prevention:",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect legacy and new machines to maintain operational integrity and safety",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent tampering and accidental modifications to preserve industrial manufacturing companies functionality, while",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "mitigating a host of insider and outsider cyberattacks. OTOPIQ’s cyber protection ensures ongoing",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "operational integrity, business continuity and revenue protection.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re on a mission to protect the operational",
+    "url": "https://otopiqsecurity.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to unify key operational and security capabilities into a single, scalable platform, OTOPIQ provides visibility, control, and traceability across all assets. It ensures configuration integrity, operational continuity, and alignment with global security standards — empowering organizations to secure what matters most: their operations.",
+    "url": "https://otopiqsecurity.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "OTOPIQ Security protects the integrity of industrial operations against cyber threats, insider risks, and human errors",
+    "url": "https://otopiqsecurity.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Mission. Protect the Future.",
+    "url": "https://otopiqsecurity.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Powering device-level protection through AI, automation, and zero-trust thinking — transforming how industries stay secure.",
+    "url": "https://otopiqsecurity.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate with world-class minds protecting the systems that keep the world moving — driven by curiosity, not hierarchy.",
+    "url": "https://otopiqsecurity.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate with exceptional engineers, analysts, and innovators dedicated to protecting industrial environments across the globe. A culture built on curiosity, accountability, and impact — not hierarchy.",
+    "url": "https://otopiqsecurity.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous process manufacturing: Why OT cybersecurity demands different approach when plants cannot stop",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Project Watershed 250 puts water utility cybersecurity under scrutiny, though long-term funding remains unresolved",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "For water utilities running aging SCADA networks with small security teams and tight budgets, finding a vulnerability is the easy part; fixing it is where the system breaks down. The federal move to introduce Project Watershed 250 is not an…",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing cybersecurity faces persistent governance gaps as accountability, funding, operational priorities diverge",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Upstream oil and gas production is often determined by distance, with wellheads, gathering systems and offshore platforms relying on satellite, cellular and radio links. These operations are usually run by a crew and sometimes by no one at all. The…",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Cyber-informed engineering shifts critical infrastructure security from protecting networks to engineering out consequences",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Peninsula Energy cyber incident disrupts Wyoming uranium operations as Osaki Electric prepares staged production restart",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Waterfall, Cloudcomputing and MSF join forces to protect European industrial and critical infrastructure",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTEX AI framework automates cyberattacks from reconnaissance to privileged access, Microsoft warns",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss, Italian agencies warn of escalating AI-driven attacks as autonomous agents compromise organizations, critical infrastructure",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Booba ransomware spreads from US water treatment plant to local government network, exposing IT/OT network security gap",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "BSI publishes first standards supporting EU Cyber Resilience Act, gives manufacturers product security risk framework",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "CISA flags critical vulnerabilities in Danfoss, Schneider Electric and AutomationDirect industrial products",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Get timely industrial cybersecurity news, in depth features, expert videos, virtual events, and access to the largest curated library of Industrial Cyber resources available.",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Other Commercial Products",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "01-Apr-2020",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Verve Industrial Protection",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "27-Apr-2023",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Operations",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "for Industrial & Critical Infrastructure",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your industrial operations by securing the devices that run them — automatically and at scale",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Technicians, engineers, employees",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial and Manufacturing",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner with us to introduce a joint, holistic solution for critical and industrial infrastructures.",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial and Manufacturing | OTOPIQ",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial and Manufacturing",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting the Operational Integrity of Production Lines",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Unseen Threat to Production Lines",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "As organizations integrate Industrial Control Systems (ICS) with IT networks, previously isolated operational technology (OT) assets become exposed to cyberattacks. Network monitoring alone cannot sufficiently protect entire OT environments, leaving critical assets vulnerable to harm that could disrupt production and compromise operational integrity.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Effectively managing these risks requires new mitigation strategies to defend against the unique threats facing modern OT environments. Failure to implement robust OT security opens the door to crippling downtime caused by either external attacks or insider incidents.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Key Concepts for Protecting Industrial Manufacturing",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortify your industrial automation systems with a layered defense that prioritizes prevention",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Attack Vectors in Industrial Manufacturing",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing Regulatory Requirements",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent tampering and accidental modifications to preserve industrial manufacturing companies functionality, while",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "OTOPIQ Security protects the integrity of industrial operations against cyber threats, insider risks, and human errors",
+    "url": "https://otopiqsecurity.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At OTOPIQ, every role drives real-world impact — keeping industries safe and systems resilient. We’re a team of curious minds and bold thinkers who believe security starts at the device level. Explore open roles and help shape the next era of industrial cybersecurity.",
+    "url": "https://otopiqsecurity.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Join a team shaping the future of industrial cybersecurity — where innovation meets real-world impact",
+    "url": "https://otopiqsecurity.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate with exceptional engineers, analysts, and innovators dedicated to protecting industrial environments across the globe. A culture built on curiosity, accountability, and impact — not hierarchy.",
+    "url": "https://otopiqsecurity.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "OTOPIQ Security - Industrial Cyber",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "From vulnerable assets to operational consequences: Shift in how industrial organizations define cyber risk",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial security teams have largely won the inventory war. Assets are counted, patches tracked, exposures logged. A Forescout Technologies and Takepoint Research report found that 44% of industrial organizations claim strong real-time cyber visibility, while nearly 60% have little or…",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Continuous process manufacturing: Why OT cybersecurity demands different approach when plants cannot stop",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial AI adoption outpaces security readiness, leaving OT environments exposed to emerging threats",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing cybersecurity faces persistent governance gaps as accountability, funding, operational priorities diverge",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Cyber Days Begins Tomorrow – An Invitation to the People Who Keep Critical Infrastructure Running",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "How decades of disconnected modernization created OT security debt manufacturers can’t escape",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "The OT security crisis facing manufacturers today is fundamentally a debt crisis, accumulated over decades as systems grew more connected. Technological enhancements and modernization efforts were increasingly carried out without redesigning organizational security architecture. New technology was simply built upon…",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Waterfall, Cloudcomputing and MSF join forces to protect European industrial and critical infrastructure",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Booba ransomware spreads from US water treatment plant to local government network, exposing IT/OT network security gap",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "BSI publishes first standards supporting EU Cyber Resilience Act, gives manufacturers product security risk framework",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "CISA flags critical vulnerabilities in Danfoss, Schneider Electric and AutomationDirect industrial products",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Join the Industrial Cyber Community",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Get timely industrial cybersecurity news, in depth features, expert videos, virtual events, and access to the largest curated library of Industrial Cyber resources available.",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an AI-based platform designed to manage and secure operational technology at the device layer across industrial environments.",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Verve Industrial Protection",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security is a cybersecurity company that provides an AI-driven platform for securing and managing operational technology at the device level for industrial and critical infrastructure.",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   },
+   {
+    "quote": "Cybersecurity, Frontier & Industrial Tech",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   },
+   {
+    "quote": "IoT Security, Zero Trust, Smart Manufacturing, Threat Intelligence, Endpoint Security",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Technicians, engineers, employees",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OTOPIQ partners with global system integrators, MSSPs and OT Cybersecurity partners to strengthen OT cybersecurity, operational efficiency and increase revenue",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain a competitive advantage and increase your managed security services revenue by providing zero-trust, Device-level protection and management.",
+    "url": "https://otopiqsecurity.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "operational integrity, business continuity and revenue protection.",
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The OT security crisis facing manufacturers today is fundamentally a debt crisis, accumulated over decades as systems grew more connected. Technological enhancements and modernization efforts were increasingly carried out without redesigning organizational security architecture. New technology was simply built upon…",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security has 10 total employees.",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "What is OTOPIQ Security’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for OTOPIQ Security is",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "Will OTOPIQ Security IPO soon?",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for OTOPIQ Security.",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OTOPIQ Security - Taking Zero Trust to the Device | OTOPIQ — How can OTOPIQ protect your assets? Shift from reactive to proactive security by integrating prevention mechanisms and safety measures into operational processes, fortifying your operational resilience.",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security - Taking Zero Trust to the Device | OTOPIQ — OTOPIQ Security protects the operational integrity of connected devices, machines and manufacturing lines against cyber events and even human errors to maintain business continuity and safety and safeguard revenues.",
+    "url": "https://otopiqsecurity.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact OTOPIQ Security | OTOPIQ — Contact OTOPIQ Security to learn more about zero-trust, device-level protection that prevents outsiders, insiders and supply chain cyber events and even human errors, without affecting functionality and performance.",
+    "url": "https://otopiqsecurity.com/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security - LinkedIn — OTOPIQ Security secures critical OT environments from the operational layer up. Rather than detecting threats from the network down, our platform protects devices and controllers directly, the ...",
+    "url": "https://www.linkedin.com/company/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security - Industrial Cyber — Discover more about OTOPIQ Security and their cybersecurity solutions at Industrial Cyber. Learn about their services, products, and expertise in securing industrial environments.",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding OTOPIQ Security | NHI Mgmt Group — OTOPIQ Security brings zero trust to OT devices, discovering industrial assets, securing device credentials, detecting unauthorised changes and restoring…",
+    "url": "https://nhimg.org/understanding-otopiq",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding OTOPIQ Security | NHI Mgmt Group — OTOPIQ aims to shift industrial security from reactive to proactive by building prevention into everyday operations. It gives visibility into every OT asset, including remote and isolated ones, and prevents unauthorised changes through zero trust access control and secured device credentials.",
+    "url": "https://nhimg.org/understanding-otopiq",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security 2026 Company Profile: Valuation, Funding ...OTOPIQ Security - Crunchbase Company Profile & FundingOTOPIQ Security Valuation & Funding History | CaplightKeeper Security Revenue 2026: $225M ARR, $60.3M Raised - LATKAOTOPIQ Security — Cyber Security | FinderOtopiq Security, Inc. Details - govtribe.comOTOPIQ Security company information, funding & investors ... — Information on valuati",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security - Crunchbase Company Profile & Funding — OTOPIQ Security is a network security company that protects the operational integrity of industrial environments. Its scope includes connected devices, machines, and manufacturing lines, against cyberattacks and human error.",
+    "url": "https://www.crunchbase.com/organization/otopiq-security",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security Valuation & Funding History | Caplight — OTOPIQ Security is a cybersecurity company that provides an AI-driven platform for securing and managing operational technology at the device level for industrial and critical infrastructure.",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security — Cyber Security | Finder — Jan 19, 2026 · Founded in September 2025 by Tamar Milstein and David Assayag, OTOPIQ Security operates with 11–50 employees. The company has successfully raised $2 million across one funding round from one investor.",
+    "url": "https://finder.startupnationcentral.org/company_page/otopiq-security",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "ThreatLocker secures FedRAMP Moderate certification for zero trust platform targeting federal agencies",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss, Italian agencies warn of escalating AI-driven attacks as autonomous agents compromise organizations, critical infrastructure",
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "pass": 3
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "OTOPIQ Security - LinkedIn OTOPIQ Security secures critical OT environments from the operational layer up. Rather than detecting threats from the network down, our platform protects devices and controllers directly, the...",
+    "url": "https://www.linkedin.com/company/otopiq-security/",
+    "pass": 3
+   },
+   {
+    "quote": "OTOPIQ Security - LinkedIn Device-Level Cybersecurity for Critical OT Environments | OTOPIQ Security secures critical OT environments from the operational layer up. Rather than detecting threats from the network down,...",
+    "url": "https://il.linkedin.com/company/otopiq-security",
+    "pass": 3
+   },
+   {
+    "quote": "NanoLock Security - LinkedIn About us NanoLock's technology is now part of OTOPIQ Security Website http://www.otopiqsecurity.com Industry Computer and Network Security Company size 11-50 employees",
+    "url": "https://www.linkedin.com/company/nanolock-security",
+    "pass": 3
+   },
+   {
+    "quote": "Tamar Milstein - CEO, Co-Founder of OTOPIQ Security ...Ottopia - LinkedInWe’re live! We are excited to introduce OTOPIQ Security — a ...Roy Bar Or - GTM @ OTOPIQ Security | LinkedIn OTOPIQ Security is a pioneer in AI-based, zero-trust, device-level OT cybersecurity and management, delivering a centralized platform that goes beyond traditional network-based tools. Headquarters Tel Aviv Type Private",
+    "url": "https://il.linkedin.com/in/tamar-milstein",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://otopiqsecurity.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otopiqsecurity.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otopiqsecurity.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otopiqsecurity.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://otopiqsecurity.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otopiqsecurity.com/wp-content/uploads/2025/11/3-1-Industrial.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://orca.security/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rubrik.com/ja/customers/all-customers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/otopiq-security/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://industrialcyber.co/vndrs/otopiq-security/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.absolute.com/customers/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://beaconsecurity.io/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/181616-95",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/otopiq-security",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/otopiqsecurity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/keepersecurity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/otopiq-security/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/otopiq-security",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanolock-security",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/tamar-milstein",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/otopiq-security/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "OTOPIQ Security 日本 導入",
+   "results": [
+    "https://otopiqsecurity.com/",
+    "https://orca.security/ja/",
+    "https://otopiqsecurity.com/platform-otopiq/",
+    "https://www.rubrik.com/ja/customers/all-customers",
+    "https://business.ntt-east.co.jp/case/oki-otsecurity.html",
+    "https://www.ctc-g.co.jp/keys/blog/detail/ot-security-guidelines-implementation-steps-ctc",
+    "https://www.fortinet.com/jp/promos/ot-security/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OTOPIQ Security 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://otopiqsecurity.com/",
+    "https://otopiqsecurity.com/contact-us/",
+    "https://www.linkedin.com/company/otopiq-security/",
+    "https://industrialcyber.co/vndrs/otopiq-security/",
+    "https://nhimg.org/understanding-otopiq",
+    "https://cetsandbox.com/startup-directory/otopiq-security/",
+    "https://www.cybersecurityintelligence.com/otopiq-security-12344.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OTOPIQ Security Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "OTOPIQ Security manufacturing customer case study",
+   "results": [
+    "https://otopiqsecurity.com/",
+    "https://otopiqsecurity.com/industrial-and-manufacturing/",
+    "https://www.absolute.com/customers/case-studies",
+    "https://beaconsecurity.io/resources/case-studies",
+    "https://nhimg.org/understanding-otopiq",
+    "https://meewco.com/blog/manufacturing-ot-security-transformation-case-study",
+    "https://industrialcyber.co/vndrs/otopiq-security/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OTOPIQ Security white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "OTOPIQ Security founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/181616-95",
+    "https://www.crunchbase.com/organization/otopiq-security",
+    "https://www.caplight.com/company/otopiqsecurity",
+    "https://getlatka.com/companies/keepersecurity",
+    "https://finder.startupnationcentral.org/company_page/otopiq-security",
+    "https://govtribe.com/vendors/otopiq-security-inc-dot-213b3",
+    "https://app.dealroom.co/companies/otopiq_security"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com OTOPIQ Security",
+   "results": [
+    "https://note.com/cutopia/n/nbda3ba27655f?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/optiens/n/n8fcea51e027c",
+    "https://note.com/optiens/n/n0abbabb3180a",
+    "https://note.com/hirotsuchida/n/na2f33030bd9f",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com OTOPIQ Security",
+   "results": [
+    "https://x.com/grok/status/2125986090506944765",
+    "https://x.com/grok/status/2111947965036138566",
+    "https://x.com/PhilosophyOnX/status/2127418048294404110",
+    "https://x.com/hobart_college/status/2119561650139258919",
+    "https://x.com/finsquawk_/status/2117591231001935986",
+    "https://x.com/sblngr/status/1684718408963678208",
+    "https://x.com/hiscoraline/status/2117883148188909857"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com OTOPIQ Security",
+   "results": [
+    "https://www.linkedin.com/company/otopiq-security/",
+    "https://il.linkedin.com/company/otopiq-security",
+    "https://www.linkedin.com/company/nanolock-security",
+    "https://il.linkedin.com/in/tamar-milstein",
+    "https://www.linkedin.com/company/ottopia",
+    "https://www.linkedin.com/posts/otopiq-security_were-live-we-are-excited-to-introduce-activity-7403793035979026432-ldjR",
+    "https://www.linkedin.com/in/roy-baror"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com OTOPIQ Security",
+   "results": [
+    "https://www.facebook.com/p/Utopia-Security-and-Safety-Solutions-Inc-100063953111367/",
+    "https://www.facebook.com/Utopia-Security-and-Safety-Solutions-Inc-284120468449894/",
+    "https://www.facebook.com/61591468516660/photos/122107909383382283/",
+    "https://www.facebook.com/61591468516660/photos/122107094499382283/",
+    "https://www.facebook.com/photo/?fbid=1209944474480645",
+    "https://www.facebook.com/61591468516660/",
+    "https://www.facebook.com/100063953111367/posts/750655077076256/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OTOPIQ Security note 社長",
+   "results": [
+    "https://otopiqsecurity.com/",
+    "https://rocketreach.co/otopiq-security-management_b69ab7b3c8c9ae93",
+    "https://www.linkedin.com/company/otopiq-security/",
+    "https://otopiqsecurity.com/about-us/",
+    "https://www.kycisrael.com/companies/515572642/otopiq-security-israel-ltd/",
+    "https://www.israel.com/companies/515572642",
+    "https://pitchbook.com/profiles/company/181616-95"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OTOPIQ Security X 投稿",
+   "results": [
+    "https://otopiqsecurity.com/",
+    "https://otopiqsecurity.com/about-us/",
+    "https://x.com/TheOctopusAI",
+    "https://x.com/i/communities/2021920127839527246",
+    "https://x.com/iadqpw/status/2127243775609356427",
+    "https://x.com/OCTOPinbs",
+    "https://x.com/pirosuk011/status/2120454181769326781"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部15頁・検索12回）"
+ }
+}

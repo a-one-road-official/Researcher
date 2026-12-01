@@ -1,0 +1,678 @@
+{
+ "name": "ROBBI",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T11:11:52.544186+00:00",
+ "official_url": "https://robbi.it",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "You are interested in sveltekit-prerender and want control of it, fast. We ensure that happens. Our average turnover time is only 24 hours. We work with the seller to get the necessary data we need to transfer the domain to you as quickly as possible.",
+    "url": "https://robbi.it/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our services are completely free for buyers. The seller pays for our commission. All you have to pay is the purchase price (buy now or agreed upon offer price) with no additional costs.",
+    "url": "https://robbi.it/en-us",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "VAT-invoice via email",
+    "url": "https://robbi.it/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our emails",
+    "url": "https://robbiglobal.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "The Story Behind ROBBi – From Chinese Legends to High ... — The Story Behind ROBBi – From Chinese Legends to High ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=u8yTCH88Vpg",
+    "pass": 3
+   },
+   {
+    "quote": "ROBBi (@robbiglobal) • Instagram photos and videos — ROBBi (@robbiglobal) • Instagram photos and videos Instagram https://www.instagram.com > robbigl...",
+    "url": "https://www.instagram.com/robbiglobal/",
+    "pass": 3
+   },
+   {
+    "quote": "ROBBi stands for the spirits of exploration,adventure ... — ROBBi stands for the spirits of exploration,adventure ... Facebook https://www.facebook.com > ... > ROBBi > Videos",
+    "url": "https://www.facebook.com/robbiglobal/videos/who-is-robbi/957298389199834/",
+    "pass": 3
+   },
+   {
+    "quote": "ROBBi — ROBBi ROBBi https://robbiglobal.com",
+    "url": "https://robbiglobal.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ROBBi (@ROBBiGlobal) / X — ROBBi (@ROBBiGlobal) / X X https://x.com > ROBBiGlobal",
+    "url": "https://x.com/ROBBiGlobal",
+    "pass": 3
+   },
+   {
+    "quote": "ROBBI モデル、販売、オークション、募集 - MachineTools.com — ROBBI モデル、販売、オークション、募集 - MachineTools.com MachineTools.com https://www.machinetools.com > brands > robbi",
+    "url": "https://www.machinetools.com/ja/brands/robbi",
+    "pass": 3
+   },
+   {
+    "quote": "ROBBi (@robbiglobal) - Facebook — ROBBi (@robbiglobal) - Facebook Facebook https://www.facebook.com > ... > Visual Arts",
+    "url": "https://www.facebook.com/robbiglobal/",
+    "pass": 3
+   },
+   {
+    "quote": "RobbiArt - 3DRetro — RobbiArt - 3DRetro 3DRetro https://3dretro.com > robbiart",
+    "url": "https://3dretro.com/collections/robbiart?srsltid=AY6E963oZ2Ky_Dtsv7D_82o65JwVTu_RdNbSgIhXpxQxnhpoH4nOQIeK",
+    "pass": 3
+   },
+   {
+    "quote": "Robbie AI - Crunchbase Company Profile & Funding — Robbie AI - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > robbie...",
+    "url": "https://www.crunchbase.com/organization/robbie-ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "robbi の記事一覧 - note robbi の記事一覧 - note note https://note.com > kh_robby > all",
+    "url": "https://note.com/kh_robby/all",
+    "pass": 3
+   },
+   {
+    "quote": "YMOとかAI音楽とかAIアート｜ robbi - note YMOとかAI音楽とかAIアート｜ robbi - note note https://note.com > アート・デザイン > イラスト",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "KH ROBBY（ケイ・エイチ・ロビー） 特にAI（SUNO）による音楽制作をメインに活動。MV・動画・イラスト もAIで作成。ジャンルは色々雑多にNOTEでも雑文、なんでも記していきます。",
+    "url": "https://note.com/kh_robby/all",
+    "pass": 3
+   },
+   {
+    "quote": "KH ROBBY（ケイ・エイチ・ロビー） 特にAI（SUNO）による音楽制作をメインに活動。MV・動…",
+    "url": "https://note.com/kh_robby/all",
+    "pass": 3
+   },
+   {
+    "quote": "YMOとかAI音楽とかAIアート｜robbi",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   },
+   {
+    "quote": "KH ROBBY(ケイエイチ ロビー)と読みます。",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   },
+   {
+    "quote": "AIの活用で音楽と映像、イラスト・アートなどを制作しています。",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   },
+   {
+    "quote": "とか書くと、またかAIアーティスト気取り野郎ごときがと思われる方もいらっしゃるのは承知しています。",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   },
+   {
+    "quote": "Aiの楽曲作成が身近になったのは主にSUNOやUdioがメジャーでしたが",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   },
+   {
+    "quote": "Udioは大手配給会社との著作権侵害の訴訟の・・・まあ調べてください。",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   },
+   {
+    "quote": "たかだか１年ほどなんですがAi音楽の進歩は凄まじく街の有線や家庭や会社のラジオから流れてきたAIで制作された曲と、そうでは無い曲の違いは普通はわかりません。",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   },
+   {
+    "quote": "もうそんな前提は、意味が無くなるので、ここではお終いにします。",
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Robbi Jade Lew (@RobbiJadeLew) / X Robbi Jade Lew (@RobbiJadeLew) / X X https://x.com > RobbiJadeLew",
+    "url": "https://x.com/RobbiJadeLew",
+    "pass": 3
+   },
+   {
+    "quote": "ROBBi (@ROBBiGlobal) / X ROBBi (@ROBBiGlobal) / X X https://x.com > ROBBiGlobal",
+    "url": "https://x.com/ROBBiGlobal",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Pickeral Evans (@robbipickeral) / X Robbi Pickeral Evans (@robbipickeral) / X X https://x.com > robbipickeral",
+    "url": "https://x.com/robbipickeral",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Racks (@TSRobbiRacks) / X Robbi Racks (@TSRobbiRacks) / X X https://x.com > TSRobbiRacks",
+    "url": "https://x.com/TSRobbiRacks",
+    "pass": 3
+   },
+   {
+    "quote": "Robbie X . (@Robbie_X_) / X Robbie X . (@Robbie_X_) / X X https://x.com > Robbie_X_",
+    "url": "https://x.com/Robbie_X_?lang=ja",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Robbi Johnston - Restaurant365 - LinkedIn Robbi Johnston - Restaurant365 - LinkedIn LinkedIn https://www.linkedin.com > robbijoh...",
+    "url": "https://www.linkedin.com/in/robbijohnston",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Wyatt - Vice President, Quality Assurance and Operations Robbi Wyatt - Vice President, Quality Assurance and Operations LinkedIn https://www.linkedin.com > robbi-wy...",
+    "url": "https://www.linkedin.com/in/robbi-wyatt-70619114",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Stiell - SodexoMagic - LinkedIn Robbi Stiell - SodexoMagic - LinkedIn LinkedIn https://www.linkedin.com > robbi-stie...",
+    "url": "https://www.linkedin.com/in/robbi-stiell-5b24a06",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Shamlian - Head of UX at C Space - LinkedIn Robbi Shamlian - Head of UX at C Space - LinkedIn LinkedIn https://www.linkedin.com > robbiribner",
+    "url": "https://www.linkedin.com/in/robbiribner",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ROBBi (@robbiglobal) - Facebook ROBBi (@robbiglobal) - Facebook Facebook https://www.facebook.com > ... > Visual Arts",
+    "url": "https://www.facebook.com/robbiglobal/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Renee (@lovenotesbyrobbirenee) - Facebook Robbi Renee (@lovenotesbyrobbirenee) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Author",
+    "url": "https://www.facebook.com/lovenotesbyrobbirenee/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi and Matthew (@robbiandmatthew) - Facebook Robbi and Matthew (@robbiandmatthew) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Author",
+    "url": "https://www.facebook.com/robbiandmatthew/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Morgan Walberg - Facebook Robbi Morgan Walberg - Facebook Facebook https://www.facebook.com > robbi.walberg",
+    "url": "https://www.facebook.com/robbi.walberg/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://robbi.it/en-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=u8yTCH88Vpg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/robbiglobal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbiglobal/videos/who-is-robbi/957298389199834/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://robbiglobal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/robbi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Gcr01pLRick",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fc-kamei.net/CT3/KW11",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/robbiglobal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=u8yTCH88Vpg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://robbiglobal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/robbiglobal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9639fT8MDsAhU9kTHfsHjzBESWS4o1Bw02eAaUHshT-Dw2amqGVh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roboticsfactory.org/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1162630-09",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/robby/__95lQj0vswhWI0j11KF8RbebVOsl65WEV66rC3C3Rtw4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/robbie-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://yctierlist.com/w26/robby/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kh_robby/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RobbiJadeLew",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ROBBiGlobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/robbipickeral",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TSRobbiRacks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/robbijohnston",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/robbi-wyatt-70619114",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/robbi-stiell-5b24a06",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/robbiribner",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbiglobal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lovenotesbyrobbirenee/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbiandmatthew/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbi.walberg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Robbie_X_?lang=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ROBBI 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=u8yTCH88Vpg",
+    "https://www.instagram.com/robbiglobal/",
+    "https://www.facebook.com/robbiglobal/videos/who-is-robbi/957298389199834/",
+    "https://robbiglobal.com/",
+    "https://x.com/ROBBiGlobal",
+    "https://robbi.art/",
+    "https://www.robot-digest.com/contents/?id=1636339434-597016",
+    "https://www.youtube.com/watch?v=69WhOMyda54",
+    "https://36kr.jp/502923/",
+    "https://jp.mercari.com/s/674400"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROBBI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.machinetools.com/ja/brands/robbi",
+    "https://dairitenboshu.com/",
+    "https://www.youtube.com/watch?v=Gcr01pLRick",
+    "https://fc-kamei.net/CT3/KW11",
+    "https://b-seeds.com/",
+    "https://www.gurobi.com/jp/company/partnership",
+    "https://www.bgent.net/",
+    "https://z-rabby.co.jp/agent/",
+    "https://www.hakubaphoto.co.jp/news/990",
+    "https://ja.wikipedia.org/wiki/フィデリティ投信"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI Japan",
+   "results": [
+    "https://www.instagram.com/robbiglobal/",
+    "https://www.youtube.com/watch?v=u8yTCH88Vpg",
+    "https://robbiglobal.com/",
+    "https://www.facebook.com/robbiglobal/",
+    "https://3dretro.com/collections/robbiart?srsltid=AY6E963oZ2Ky_Dtsv7D_82o65JwVTu_RdNbSgIhXpxQxnhpoH4nOQIeK",
+    "https://www.boltbolt.io/collections/robbi?srsltid=AY6E960q0hityrbUP_cuALuFbhwaxHSSomr6pIH1YAGuC94rZbEtUIiA",
+    "https://www.instagram.com/reel/C21YPkDJKYk/",
+    "https://www.complex.com/shop/brands/robbi",
+    "https://robbiglobal.com/products/robbi-x-fr2-smoking-rabbit-400",
+    "https://takase.com/d/b946367c"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ROBBI manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9639fT8MDsAhU9kTHfsHjzBESWS4o1Bw02eAaUHshT-Dw2amqGVh",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.roboticsfactory.org/case-studies",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10191138/",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://www.fictiv.com/case-studies/hebi-robotics",
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://www.therobotreport.com/category/case-study/",
+    "https://www.casestudies.com/company/creative336/case-study/robbie-bach-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/1162630-09",
+    "https://tracxn.com/d/companies/robby/__95lQj0vswhWI0j11KF8RbebVOsl65WEV66rC3C3Rtw4",
+    "https://www.crunchbase.com/organization/robbie-ai",
+    "https://yctierlist.com/w26/robby/",
+    "https://tracxn.com/d/companies/robby-technologies/__Cbt2Sx8HCO0UlbEcIZFLKnPTg07jVYOWcNz7-FSaLjo",
+    "https://www.ycombinator.com/companies/robby",
+    "https://www.wsj.com/tech/robotics-startup-robco-hits-1-billion-valuation-784bd6a5",
+    "https://leadiq.com/c/robbie/5a1d85c52400002400602cf7",
+    "https://thefinancialtechnologyreport.com/walmart-and-ribbit-capital-lead-300m-funding-round-for-fintech-startup-one/",
+    "https://compworth.com/company/robbie"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ROBBI",
+   "results": [
+    "https://note.com/kh_robby/all",
+    "https://note.com/quan_official/n/n38a761df6101",
+    "https://note.com/kh_robby/n/n91ec6efe78a7",
+    "https://note.com/chic_elk480/n/n58d26be204d3?hl=en",
+    "https://note.com/senamatsui/n/n6676f3f609ee",
+    "https://note.com/guy/n/nd9593cfb454a",
+    "https://note.com/bar_chlo_kujo/n/n4496bcec7b6f",
+    "https://note.com/awards_yamaneko/n/n62cb02718b42",
+    "https://note.com/boardwalk/n/nbba1cb54a23f",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ROBBI",
+   "results": [
+    "https://x.com/RobbiJadeLew",
+    "https://x.com/ROBBiGlobal",
+    "https://x.com/robbipickeral",
+    "https://x.com/TSRobbiRacks",
+    "https://x.com/vasrobbi",
+    "https://x.com/rbhoward17",
+    "https://x.com/rryan_44/reposts",
+    "https://x.com/robbipickeral/status/2127189257328443648",
+    "https://x.com/robbipounds",
+    "https://x.com/teradateras/status/1860133707212005720"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com ROBBI",
+   "results": [
+    "https://www.linkedin.com/in/robbijohnston",
+    "https://www.linkedin.com/in/robbi-wyatt-70619114",
+    "https://www.linkedin.com/in/robbi-stiell-5b24a06",
+    "https://www.linkedin.com/in/robbiribner",
+    "https://www.linkedin.com/in/robbi-montoya-66b192201",
+    "https://www.linkedin.com/in/robbi-rederick",
+    "https://www.linkedin.com/in/robbipickeralevans",
+    "https://www.linkedin.com/in/robbilwatson",
+    "https://www.linkedin.com/in/robbirichmond",
+    "https://www.linkedin.com/company/robbi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ROBBI",
+   "results": [
+    "https://www.facebook.com/robbiglobal/",
+    "https://www.facebook.com/lovenotesbyrobbirenee/",
+    "https://www.facebook.com/robbiandmatthew/",
+    "https://www.facebook.com/robbi.walberg/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.facebook.com/EuroLeagueWomen/videos/robbi-ryan-with-the-wild-dime-euroleaguewomen/2711781622489775/",
+    "https://www.facebook.com/robbi.moe/",
+    "https://www.facebook.com/Robbi.M.Gilpin/",
+    "https://www.facebook.com/robbikumalo/",
+    "https://www.facebook.com/OfficialDjRobbi/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROBBI note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/romy_o",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ROBBI X 投稿",
+   "results": [
+    "https://www.instagram.com/robbiglobal/",
+    "https://x.com/Robbie_X_?lang=ja",
+    "https://www.instagram.com/reel/DGavxbNRcGV/?hl=ja",
+    "https://en.wikipedia.org/wiki/Robbie_X",
+    "https://robbi.art/",
+    "https://www.instagram.com/reel/C4XEU44Jd4P/",
+    "https://www.instagram.com/robbiglobal/reels/",
+    "https://www.tiktok.com/@dubfreaks/video/7712150137321098527",
+    "https://ja.wikipedia.org/wiki/ロビー・エックス",
+    "https://x.com/ROBBiGlobal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）"
+ }
+}

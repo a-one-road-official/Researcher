@@ -1,0 +1,1159 @@
+{
+ "name": "SIGA",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜AI送信済み",
+ "researched_at": "2026-12-01T11:05:59.611441+00:00",
+ "official_url": "https://sigasec.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Process Oriented OT Cyber​",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting the Process Layer of Critical Infrastructure with an unhackable source of truth",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Oriented OT Cybersecurity for Decision Support",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SigaML2 protects the critical assets and industrial processes with Decision Support throughout Incident Response.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Threat detection and early alerts when it matters most: during the expression phases of an OT cyber attack.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Oriented Cybersecurity Guardian",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time detection of process anomalies and critical decision support for managing OT cyber-attacks",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Attack Simulator & Training Tool",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real time simulation for attack training and readiness",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "verifiable process data and event confirmation",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting the Process Layer of Critical Infrastructure",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure industrial operations by continuously monitoring the most reliable data source: direct equipment signals. Protection that network tools alone can’t deliver.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Strengthen grid reliability with Process-level monitoring that verifies true operational integrity in real time.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance visibility, detection, and response capabilities with Process-level cybersecurity across all operations.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure critical infrastructure through process-level monitoring that prevents cyber events from becoming outages.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect treatment and distribution systems through signal-based visibility that ensures safe, continuous operation.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve operational resilience with signal-based detection that protects machinery and process continuity.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA monitors raw electrical signals at Level 0 to provide an unfiltered view of the physical process.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Loss of process containment allowing hydrocarbon and/or contaminant release",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Immediate safety hazard for workforce and vessel; potential ongoing environmental, financial, and reputational damage:",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Altering the chemical dosing process, changing of disinfectants levels",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Excess or insufficient chemical dosing leads to unsafe water supply",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Public health is jeopardized, with potential widespread waterborne illnesses and environmental damage",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The solution suite provides the earliest alerts during the expression phase of an evolving OT cyber-attack.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It supports the entire Incident Response process by offering process attack simulation for team preparation, real-time threat detection",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA Partner Program: Deliver Level 0 OT Security | SIGA",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "– the only Process Oriented OT Cyber Solution for Critical Infrastructure.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "As sophisticated, AI-driven exploits make traditional “zero-breach” goals unrealistic, the market is pivoting toward Cyber Resilience – the ability to maintain operational continuity and recover quickly even when a network is compromised.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "When a control network is breached, the “Blind Operator” scenario emerges: attackers can spoof HMI data and compromise PLC logic. The reporting layer indicates “Business as Usual” while the physical process is compromised. And raditional monitoring that tools rely on data streams are potentially compromised.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "After a cyber alert, CISOs face a “source of truth” problem which can paralyze deasion making.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "This uncertainty creates a massive Remediation Lag. While 60% of incidents are contained within 48 hours, full operational recovery often takes weeks because there is no independent way to verify that the physical processes and assets are safe to restart.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "1. PREPARATION",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "SigaGuard captures the \"physical truth\" at Level 0, detecting the earliest expressions of an attack via raw electrical signals.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides the real-time assessment needed to safely decide whether to shut down, disconnect, or continue operations.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Identifies the exact attack vector and spread, enabling surgical eradication of the threat.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Use unfiltered Level 0 data to verify the process has safely returned to a stable state.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "verifiable process data and event confirmation",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "What are the different levels of partnership available in the program?",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "The entry level for organizations beginning their training and securing their first projects.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "What kind of training and support does SIGA provide to its partners?",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "All partners receive comprehensive Onboarding & Enablement training. This includes:",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Covers case studies, pricing structures, and go-to-market strategies.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "How does the program help partners drive revenue and business growth?",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "The program is structured to reward active participation and technical proficiency:",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA provides lead generation and co-marketing initiatives to help partners build an opportunity pipeline",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA Process Oriented OT Cybersecurity",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "PROTECTING THE PROCESS LAYER OF CRITICAL INFRASTRUCTURE WITH AN UNHACKABLE SOURCE OF TRUTH",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing operations depend on critical production assets that form the backbone of industrial output and supply chain continuity.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard network security lacks the visibility to detect the physical expression of an evolving cyberattack or guide the necessary response.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA provides an uncompromised source of truth and step-by-step playbooks to verify process integrity and accelerate incident recovery.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Assets lack fundamental controls to verify commands or protect operational data",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA monitors raw electrical signals at Level 0 to provide an unfiltered view of the physical process.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Product temperature drops below required threshold while SCADA displays normal operations.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Widespread distribution of contaminated product and massive inventory recalls.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "The solution suite provides the earliest alerts during the expression phase of an evolving OT cyber-attack.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "It supports the entire Incident Response process by offering process attack simulation for team preparation, real-time threat detection and classification, and critical decision support for containment and recovery.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Our comprehensive, multi-level OT cybersecurity suite, comprising three standalone cybersecurity solutions:",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "The physical foundation. An out-of-band hardware sensor that captures raw electrical signals to establish uncompromised \"Physical Truth\".",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Detects physical impact during the exploitation phase, before processes are compromised.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides the forensic evidence needed for NERC, NIS2, and CIRCIA reporting.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "SigaML2 protects the critical assets and industrial processes with Decision Support throughout Incident Response.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure industrial operations by continuously monitoring the most reliable data source: direct equipment signals. Protection that network tools alone can’t deliver.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The adoption of machinery and devices monitoring will drive cyber-security to become a crucial asset of Distribution System Operators.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Based on our experience and expertise, SigaGuard is easy to connect, is adaptable and protocol-agnostic, and offers critical infrastructure operators the reassurance that they can safely and reliably monitor the operation of their end devices, notably in the event of a cyber-attack that could compromise the full spectrum of their industrial control systems.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The industrial security landscape has moved beyond the “fortress mentality” of simple perimeter defense.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Sector Solution - SIGA",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Sector Solution",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing operations depend on critical production assets that form the backbone of industrial output and supply chain continuity.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Operational risks increased after connecting plant systems to external networks",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-Level Operational Resilience for the Manufacturing Sector",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "With the Final Rule expected in May 2026, covered entities in Critical Manufacturing must report \"significant cyber incidents\" to CISA within 72 hours and ransomware payments within 24 hours. SIGA’s playbooks provide the rapid forensic data needed to meet these aggressive windows.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Effective September 11, 2026, manufacturers must report any actively exploited vulnerability or severe incident within 24 hours. This requires a level of process-level visibility that traditional \"periodic\" security scans cannot provide.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "How does a \"process-oriented\" approach address the aging infrastructure of manufacturing plants?",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "In complex manufacturing environments, distinguishing between a mechanical failure and a targeted cyberattack is essential for maintaining production quality and safety. SIGA utilizes unsupervised machine learning to learn the expected behavior of physical assets and identify deviations from normal data patterns.",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Is it necessary to monitor every sensor and actuator across an entire production line?",
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA protects critical assets and industrial processes with clear Decision Support when an incident occurs.",
+    "url": "https://sigasec.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Property, plant and equipment, net",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Global Integration and Channel Partner Ecosystem",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SIGA Partner Program: Deliver Level 0 OT Security | SIGA",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "With our help, connect with the right influencers who align with your brand and reach new audiences who are ready to engage and explore what your store has to offer.",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "Turn your loyal customers into ambassadors. We design and implement referral programs that reward customers for bringing their friends, helping you grow your customer base organically while rewarding your existing customers.",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "Our in-house design and print studio brings your brand to life with custom",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "that captivate and convert. From eye-catching posters and banners to strategically designed checkout displays, we craft materials that grab attention and inspire action right where it counts—in-store. Every piece is tailored to reflect your brand’s personality and draw customers to explore, browse, and buy.",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how our Retail Growth Engine can boost your sales, build loyalty, and grow your brand—all without the hefty price tag.",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Installed on a selected array of electrical I/Os",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "has become a key part of our organizational OT infrastructure.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "hardware and software platform into their service offerings. There is opportunity from revenue share, solution deployment and ongoing Incident Response sevrice support opportunities.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "How does the program help partners drive revenue and business growth?",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Assembly partners can generate additional revenue through hardware integration and high-scale customer support services.",
+    "url": "https://sigasec.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your customers coming back. Our team helps you implement loyalty programs, create exclusive offers, and establish incentives that turn first-time buyers into lifelong fans—boosting long-term revenue.",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "NEW YORK, May 07, 2026 (GLOBE NEWSWIRE) -- SIGA Technologies, Inc. (SIGA) (Nasdaq: SIGA), a commercial-stage pharmaceutical company, today reported financial results for the three months ended March 31, 2026.",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "(2) Includes research and development revenues.",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "treatment courses to a customer in the Asia Pacific region in the second quarter of 2026. This delivery is part of a multi-year contract that was signed earlier in 2026, and includes options for the potential purchase of additional courses.",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Technologies Inc (SIGA) (Q2 2026) Earnings Call Highlights: Strong Revenue and Strategic ...",
+    "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q2-051039557.html",
+    "pass": 3
+   },
+   {
+    "quote": ") reported strong second-quarter product-related revenues of $38 million, driven by $24 million in IV TPOXX deliveries to the US Strategic National Stockpile and $13 million in international sales.",
+    "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q2-051039557.html",
+    "pass": 3
+   },
+   {
+    "quote": ") experienced minimal product revenues in the first quarter of 2026, highlighting the inherent quarter-to-quarter variability of its business model.",
+    "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q2-051039557.html",
+    "pass": 3
+   },
+   {
+    "quote": "The company's reliance on government customers, particularly the US government, exposes it to political and bureaucratic delays that can affect revenue timing and predictability.",
+    "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q2-051039557.html",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Technologies, Inc. Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 42 employees in 2023 to 49 in 2026",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "and trades on the NASDAQ.",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by Sub-Saharan Africa and Arab States.",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Technologies, Inc. employees by region",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Technologies, Inc. employees by department",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in North America receive the highest compensation.",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, up from",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are SIGA Technologies, Inc. employees located?",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most SIGA Technologies, Inc. employees are based in North America (",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "In accordance with our requirements, the system reports daily on the normal status of the processes via a specific email report, as well as on a regular basis to the company relevant entities. Any anomaly is alerted by SMS and indication in the control room.",
+    "url": "https://sigasec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Marketing That Builds Relationships",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "We help you create personalized email flows and campaigns that go beyond sales pitches. Build relationships, keep customers engaged, and send the right messages at the right times with our expertly crafted email strategies.",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "Investor Email Alerts",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Error: Email Address is required.",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Error: Email Address is invalid.",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "By providing your email address and submitting this form, you consent to receiving information related to SIGA according to your choice. If you want to unsubscribe at any point in time, click on the Unsubscribe link at the bottom of the emails that you receive.",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SIGA MACHINE TOOL Co., LTD — SIGA MACHINE TOOL Co., LTD 志賀機械工業 https://siga-mt.jp > ...",
+    "url": "https://siga-mt.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "OT Cyber Case Studies : Critical Infrastructure | SIGA — OT Cyber Case Studies : Critical Infrastructure | SIGA sigasec.com https://sigasec.com > use-case",
+    "url": "https://sigasec.com/use-case/",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Case study - ecosio — SIGA Case study - ecosio ecosio https://ecosio.com > reference > siga-...",
+    "url": "https://ecosio.com/en/reference/siga-e-invoicing-edi/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner - SIGA - Level Zero OT Resilience — Partner - SIGA - Level Zero OT Resilience sigasec.com https://sigasec.com > partner",
+    "url": "https://sigasec.com/partner/",
+    "pass": 3
+   },
+   {
+    "quote": "The Retail Marketing Engine – Siga Style — The Retail Marketing Engine – Siga Style Siga Style https://sigastyle.com > pages > the-ret...",
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Reports Financial Results for Three Months Ended ... — SIGA Reports Financial Results for Three Months Ended ... SIGA Technologies, Inc. - Investor Relations https://investor.siga.com > news-details",
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Technologies Inc ( SIGA ) (Q2 2026) Earnings Call Highlights — Technologies Inc ( SIGA ) (Q2 2026) Earnings Call Highlights Yahoo Finance https://finance.yahoo.com > articles",
+    "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q2-051039557.html",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Technologies, Inc. Number of Employees 2026 — SIGA Technologies, Inc. Number of Employees 2026 Revelio Labs https://www.reveliolabs.com > emplo...",
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Siga Technologies Revenue 2012-2026 - Macrotrends — Siga Technologies Revenue 2012-2026 - Macrotrends Macrotrends https://www.macrotrends.net > revenue",
+    "url": "https://www.macrotrends.net/stocks/charts/SIGA/siga-technologies/revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Technologies ( SIGA ) Revenue 2005-2026 - Stock Analysis — SIGA Technologies ( SIGA ) Revenue 2005-2026 - Stock Analysis StockAnalysis.com https://stockanalysis.com > ... > SIGA",
+    "url": "https://stockanalysis.com/stocks/siga/revenue/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SIGA (@SIGAlliance) / X SIGA (@SIGAlliance) / X X https://x.com > SIGAlliance",
+    "url": "https://x.com/SIGAlliance",
+    "pass": 3
+   },
+   {
+    "quote": "# SIGA - Search / X # SIGA - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/SIGA",
+    "pass": 3
+   },
+   {
+    "quote": "Toty on X: \" Siga , siga ...\" / X Toty on X: \" Siga , siga ...\" / X X https://x.com > @Totypintosok",
+    "url": "https://x.com/Totypintosok/status/2125761406687486134",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SIGA Technologies - LinkedIn SIGA Technologies - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/siga-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA - Multi Level OT Resilience - LinkedIn SIGA - Multi Level OT Resilience - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/sigaotsolutions",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA North America - LinkedIn SIGA North America - LinkedIn LinkedIn https://www.linkedin.com > sigaamerica",
+    "url": "https://www.linkedin.com/company/sigaamerica",
+    "pass": 3
+   },
+   {
+    "quote": "Siga Kisielius - M&A Advisor | Lead, Cook Connect - LinkedIn Siga Kisielius - M&A Advisor | Lead, Cook Connect - LinkedIn LinkedIn https://www.linkedin.com > sigakisieli...",
+    "url": "https://www.linkedin.com/in/sigakisielius",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SIGA North America (@SIGAnorthamerica) - Facebook SIGA North America (@SIGAnorthamerica) - Facebook Facebook https://www.facebook.com > ... > Building Materials",
+    "url": "https://www.facebook.com/SIGAnorthamerica/",
+    "pass": 3
+   },
+   {
+    "quote": "State Interests and Governance Authority- SIGA - Facebook State Interests and Governance Authority- SIGA - Facebook Facebook https://www.facebook.com > siga",
+    "url": "https://www.facebook.com/siga.gov/",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA Rewards (@SIGARewards) - Facebook SIGA Rewards (@SIGARewards) - Facebook Facebook https://www.facebook.com > ... > Casino",
+    "url": "https://www.facebook.com/SIGARewards/",
+    "pass": 3
+   },
+   {
+    "quote": "SIGA New Zealand | Ruswil - Facebook SIGA New Zealand | Ruswil - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/SIGAnewzealand/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sigasec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sigasec.com/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sigasec.com/manufacturing-sector-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sigasec.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sigasec.com/were-hiring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sigasec.com/find-a-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sigasec.com/request-a-demo/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sigasec.com/wp-content/uploads/2026/06/manufacturing-img.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.nihonsoft.co.jp/winactor/casestudy/case02-04.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.microsoft.com/ja-jp/2012/06/27/120627-shigagin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.shiga.lg.jp/cb00/8916.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUF209CR0Q4A221C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigadaikyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lake-syoji.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/762/distributors/shiga/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1345&prefcd=25&rgcd=5",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shiga_Prefecture",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gohshukeiki.co.jp/business/supplies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.travel/en/destinations/kansai/shiga/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-guide.com/list/e1224.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961AtIcz622voOPJDmoMhnifL57kuATB-Av-xDvXpqcQ2CDCKJiF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecosio.com/en/reference/siga-e-invoicing-edi/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q2-051039557.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macrotrends.net/stocks/charts/SIGA/siga-technologies/revenue",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SIGAlliance",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/SIGA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Totypintosok/status/2125761406687486134",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/siga-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sigaotsolutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sigaamerica",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sigakisielius",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SIGAnorthamerica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/siga.gov/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SIGARewards/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SIGAnewzealand/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SIGA 日本 導入",
+   "results": [
+    "https://www.nihonsoft.co.jp/winactor/casestudy/case02-04.html",
+    "https://news.microsoft.com/ja-jp/2012/06/27/120627-shigagin/",
+    "https://www.pref.shiga.lg.jp/cb00/8916.html",
+    "https://www.nikkei.com/article/DGXZQOUF209CR0Q4A221C2000000/",
+    "https://www.shiga-u.ac.jp/",
+    "https://www.nikkan.co.jp/releases/view/205455",
+    "https://online.logi-biz.com/137883/",
+    "https://www.eps-holdings.co.jp/rd/detail/20240918181115.html",
+    "https://www.siemens-healthineers.com/jp/mammography/customer-voice/ja-shiga-kosei"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SIGA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.shigadaikyo.jp/",
+    "https://www.lake-syoji.co.jp/",
+    "https://metoree.com/companies/762/distributors/shiga/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1345&prefcd=25&rgcd=5",
+    "https://www.s-tc.jp/",
+    "https://dairitenboshu.com/search/area_shiga",
+    "https://sasp.mapion.co.jp/b/shigagin/info/242/",
+    "https://shiga-takken.or.jp/news1/%E5%AE%85%E5%BB%BA%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97%E5%88%B6%E5%BA%A6%E3%81%AE%E6%A6%82%E8%A6%81/",
+    "https://compalyze.co.jp/company/2160001003851"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SIGA Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Shiga_Prefecture",
+    "https://www.gohshukeiki.co.jp/business/supplies",
+    "https://www.japan.travel/en/destinations/kansai/shiga/",
+    "https://www.japan-guide.com/list/e1224.html",
+    "https://siga-mt.jp/en/",
+    "https://www.s-i-a.or.jp/en",
+    "https://en.japantravel.com/shiga",
+    "https://www.youtube.com/watch?v=AdxHfpKhlx0",
+    "https://ja.wikipedia.org/wiki/SIN_JAPAN"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SIGA manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961AtIcz622voOPJDmoMhnifL57kuATB-Av-xDvXpqcQ2CDCKJiF",
+    "https://sigasec.com/use-case/",
+    "https://ecosio.com/en/reference/siga-e-invoicing-edi/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.insight.com/en_US/content-and-resources.html?tags=stream-type%3Acase-studies&tags=stream-partner%3Agoogle-cloud&offset=0&limit=10&year=&q=&language=en&pagePath=%2Fcontent%2Finsight-web%2Fen_US%2Fcontent-and-resources&searchPath=%2Fcontent%2Finsight-web%2Fen_US%2Fcontent-and-resources&srsltid=AY6E962QPQhiA-8R0GKDEFRgtKkyxd2LdSWbZab_wwMYDizrgkQWIwjf",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.insightsoftware.com/customer-stories/sika-ag-case-study/",
+    "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SIGA white label OR reseller OR partner program",
+   "results": [
+    "https://sigasec.com/partner/",
+    "https://sigastyle.com/pages/the-retail-marketing-engine",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://legiit.com/blog/top-12-white-label-seo-reseller-programs-agencies",
+    "https://trillet.ai/blogs/white-label-partnerships-guide",
+    "https://sales-label.com/blog/how-to-become-a-white-label-reseller"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SIGA founded funding employees revenue",
+   "results": [
+    "https://investor.siga.com/investors/news/news-details/2026/SIGA-Reports-Financial-Results-for-Three-Months-Ended-March-31-2026-and-Provides-Business-Update/default.aspx",
+    "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q2-051039557.html",
+    "https://www.reveliolabs.com/companies/siga-technologies-inc/employees",
+    "https://www.macrotrends.net/stocks/charts/SIGA/siga-technologies/revenue",
+    "https://stockanalysis.com/stocks/siga/revenue/",
+    "https://www.zoominfo.com/c/siga-technologies/106644109",
+    "https://www.wsj.com/market-data/quotes/SIGA/financials",
+    "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-siga/siga-technologies/news/siga-technologies-siga-stock-slips-as-contract-uncertainty-t",
+    "https://www.moomoo.com/stock/SIGA-US/company"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com SIGA",
+   "results": [
+    "https://note.com/shigalakes",
+    "https://note.com/su_ec",
+    "https://note.com/monozukurism",
+    "https://note.com/kenko_kusatsu",
+    "https://note.com/tag/%E6%BB%8B%E8%B3%80%E7%9C%8C",
+    "https://note.com/imaplus/n/n15ac011dccb9",
+    "https://note.com/shigaplachalle",
+    "https://note.com/shiga_being",
+    "https://note.com/shigalakes/p/recruit",
+    "https://note.com/shigalakes/n/nf8b44d635612"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com SIGA",
+   "results": [
+    "https://x.com/SIGAlliance",
+    "https://x.com/hashtag/SIGA",
+    "https://x.com/GEC_org",
+    "https://x.com/Totypintosok/status/2125761406687486134",
+    "https://x.com/StateSiga/status/2059697279095742881",
+    "https://x.com/UNFPA",
+    "https://x.com/StateSiga/status/2047394850438332670",
+    "https://x.com/WHO",
+    "https://x.com/StateSiga/reposts",
+    "https://x.com/theGEF/status/2122555077227647270"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com SIGA",
+   "results": [
+    "https://www.linkedin.com/company/siga-technologies",
+    "https://www.linkedin.com/company/sigaotsolutions",
+    "https://www.linkedin.com/company/sigaamerica",
+    "https://www.linkedin.com/in/sigakisielius",
+    "https://www.linkedin.com/pulse/meet-faces-siga-dennis-hruby-chief-scientific-officer-cmpte",
+    "https://fj.linkedin.com/jobs/view/rfp-siga-damu-inc-pte-ltd-remote-technical-assistance-for-hatchery-feasibility-regulatory-pathways-and-compliance-support-at-matanataki-pte-ltd-4431197428",
+    "https://www.linkedin.com/company/sigalliance",
+    "https://www.linkedin.com/in/diem-nguyen-11a3702",
+    "https://in.linkedin.com/company/sigasystems",
+    "https://www.linkedin.com/in/amirsiga"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com SIGA",
+   "results": [
+    "https://www.facebook.com/SIGAnorthamerica/",
+    "https://www.facebook.com/siga.gov/",
+    "https://www.facebook.com/SIGARewards/",
+    "https://www.facebook.com/SIGAnewzealand/",
+    "https://www.facebook.com/help/279614732052951",
+    "https://www.facebook.com/sigalavacarestaurant/",
+    "https://www.facebook.com/SigaCulinary/",
+    "https://www.facebook.com/HomeSIGA/",
+    "https://www.facebook.com/moncastsiga/",
+    "https://www.facebook.com/p/Siga-Funmaker-Community-Center-100064470141384/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SIGA note 社長",
+   "results": [
+    "https://note.com/ninjashacho",
+    "https://x.com/sadaaki",
+    "https://note.com/ashiikupresident",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://plus-note.jp/",
+    "https://diamond.jp/articles/-/388572",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SIGA X 投稿",
+   "results": [
+    "https://x.com/shigatoco",
+    "https://www.kyoto-np.co.jp/articles/-/1567069",
+    "https://www.nikkei.com/article/DGXZQOGN207K50Q6A120C2000000/",
+    "https://musubi-sns.jp/x%E3%81%A7%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E6%8A%95%E7%A8%BF%E3%82%92%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%80%81%E4%BC%81%E6%A5%AD%E3%81%8C%E6%B0%97%E3%82%92%E3%81%A4%E3%81%91%E3%81%9F%E3%81%84/",
+    "https://www.chunichi.co.jp/article/1137248",
+    "https://dp-guild.com/blog/snsfrequency01",
+    "https://zenn.dev/spacemarket/articles/9fbff59b801631",
+    "https://sawada-cpta.com/blog/x-web-scheduled-post-howto/",
+    "https://writers-hub.co.jp/blog/twitter-seo"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部33頁・検索12回）"
+ }
+}

@@ -1,0 +1,1080 @@
+{
+ "name": "台和",
+ "aliases": [],
+ "context": "東京都・資本金10000万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T11:05:47.285299+00:00",
+ "official_url": "https://www.daiwa-grp.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1935年（昭和10年）　4月20日",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "創業/設立",
+    "value": "創業/設立：2009年8月",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　　秋本 真二",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　秋本真二",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "１億円",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "資本金",
+    "value": "1億円",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック成形材料・日用品・業務用食器 産業資材・漆器・ＩＣトレイ・導光板など プラスチックに関する一連製品の製造販売",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "〇事業概要",
+    "value": "樹脂原材料・環境配慮容器 ・",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "熱硬化性成形材料（メラミン樹脂・ユリア樹脂）及び、業務用食器（社員食堂・病院・飲食店等）・食品容器（ヨーグルトカップ・デザートカップ等）・航空機内用品・ワンウエイカップ・漆器・卓上用品・産業資材・ICトレイ等のプラスチック製成形品の製造販売（自社ブランド・OEM)",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "東京都台東区上野5丁目6番10号",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "営業拠点 （所在地）",
+    "value": "東京都台東区上野(本社)・茨城県古河市・大阪府大阪市 ・ 愛知県名古屋市・福島県会津若松市 ・ 石川県加賀市・千葉県八千代市",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "工場 （所在地）",
+    "value": "茨城県古河市・新潟県新潟市・和歌山県紀の川市 ・ 福島県棚倉町・福島県会津若松市・千葉県八千代市",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "〇本社所在地",
+    "value": "東京都台東区上野",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地1",
+    "value": "東京都台東区上野５-６-１０",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都台東区",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "男性：231名／女性：155名（合計386名）　2026年7月現在",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "label": "〇常時使用する従業員",
+    "value": "345名",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "383名（2026年3月現在）（正社員・契約社員・派遣社員・パート・アルバイト含む）",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "〇現在の売上高",
+    "value": "75億円",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "75億円（2025年10月期）",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "Daiwa School Ware 学校・幼稚園・保育園向け食器",
+    "url": "https://www.daiwa-grp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "漆器の産地、会津若松市に成形工場を建設",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "石川県加賀市に大聖寺営業所開設（工場併設）",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "食品、医薬品容器部門に進出のため、新潟工場に高速射出成形機及び印刷機を設置",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "会津若松工場 ISO9001 認証取得",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "会津若松工場 ISO14001 認証取得",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "新潟工場 ISO9001 認証取得",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "古河成形工場 ISO9001 認証取得",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "和歌山工場 ISO9001 認証取得",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "古河成形工場 ISO14001 認証取得",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社台和新潟工場は、豊かな地球環境の恩恵を次世代に引き継いでいくことが我々に課せられた重要な責務と考え地球環境の保護に貢献します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "当工場は、新潟市にあり、水田や果樹畑、信濃川と中之口川に囲まれた自然環境の中で合成樹脂製食品容器を中心とした製造業務を通じて地球環境の保護に向け行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社台和 会津若松工場は、「かけがえのない地球環境を守り次世代に引き継ぐ」ために地球環境の 保全、並びに地域との共存の実現に貢献します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "当工場は、会津若松市にあり、東には磐梯山と猪苗代 湖、西には只見川の豊かな 水資源と美しい自然に囲まれた環境の中で自然と共生し、合成樹脂製ＩＣデ バイス搬送用トレイの開発・製造を事業内容とする事を踏まえ、次の環境方針を基本として行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "環境影響評価の結果を考慮し環境目的及び目標を定め、環境マネージメントシステムの継続的な改善・向上及び汚染防止に当工場で働く又は当工場の為に働くすべての人で取り組み、必要な見直しを行います",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "環境保全に関する法令、条例等及び当工場が同意した顧客要求事項等の順守はもとより、必要に応じて自主基準を設け、環境保全の維持・向上を図ります",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "文書化した当方針を当工場で働く又は当工場の為に働くすべての人に環境方針等の周知を行い、意識の向上に努めます",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社台和棚倉工場は、「かけがえのない地球環境を守り次世代に引き継ぐ」ために、地球環境の保全、並びに地球との共存の実現に貢献します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "当工場は、福島県東白川郡棚倉町に有り、恵まれた自然環境の中で事業を営み自然と共生し、全従業員の参画による環境の継続的な改善を推進し、地球に優しい企業を目指します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社台和古河成形工場は、「かけがえのない地球環境を守り次世代に引き継ぐ」ために地球環境の保全、並びに地域との共存の実現に貢献します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "古河成形工場は、関東平野のほぼ中央に位置する古河市にあり、渡良瀬川をはじめとした良好な利根川水系河川に囲まれ、合成樹脂製ICデバイス搬送用トレイ及びその他の成形品の開発・製造を踏まえ、次の環境方針を基本として行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "著しい環境側面，順守義務を考慮し環境目標を定め、環境マネジメントシステムの継続的な改善，向上及び環境汚染防止に、当工場及び当工場のために働くすべての人で取り組み、必要な見直しを行ないます",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "文書化した当方針を当工場及び当工場のために働くすべての人に環境方針等の周知を行い、意識の向上に努めます",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社台和 古河硬化性工場は、「かけがえのない地球環境を守り次世代に引き継ぐ」ために地球環境の保全、並びに地域との共存の実現に貢献します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "古河硬化性工場は関東平野のほぼ中央に位置する古河市にあり、渡良瀬川をはじめとした良好な利根川水系河川に囲まれ、熱硬化性成形材料の開発・製造を踏まえ、次の環境方針を基本とし行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社台和 和歌山工場は、地球環境の保全が次世代に引き継ぐ重要課題のひとつとしてとらえ、限りある資源を有効活用するとともに、住みよい地球と豊かな社会の発展に貢献します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "当工場は、和歌山県紀の川市にあります",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "３．環境保全に貢献するために、省エネルギー・省資源・廃棄物の削減・リユース・リサイクル等に取り組みます",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "４．当工場で働く又は当工場の為に働くすべての人に環境方針等の周知を行い、意識の向上に努めます",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックメーカーとしては数少ない、自社製品と受注製品の両方を取り扱っています",
+    "url": "https://www.daiwa-grp.co.jp/about/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック原材料をはじめ、業務用食器や日用品、飲食カップ、漆器、工業製品など、さまざまなアイテムを取り扱っています",
+    "url": "https://www.daiwa-grp.co.jp/about/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "総合プラスチックメーカーとして、",
+    "url": "https://www.daiwa-grp.co.jp/about/president",
+    "pass": 1
+   },
+   {
+    "quote": "廃棄物等を原材料やエネルギー源として有効利用すること",
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "pass": 1
+   },
+   {
+    "quote": "バイオマスは石油などの化石燃料と違い、太陽エネルギーを使って水と二酸化炭素から生物が生成するものなので持続的に再生可能な資源であることが大きな特徴です",
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "pass": 1
+   },
+   {
+    "quote": "このプロジェクトでは、漁網メーカーや樹脂加工会社と協力して、回収した漁網をトレーなどの製品に再生しています",
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "pass": 1
+   },
+   {
+    "quote": "刷毛・ローラーの専門メーカー、及び塗装用機器工具・塗装設備・住宅器材・建築用具卸",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "連及び周辺用品までを幅広く取り扱う専門メーカーベンダー",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "原材料調達・塗装用品輸出入・他国取引を推進する貿易商社",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "当社は樹脂一貫メーカーとして、環境配慮型素材や半導体などの成長分野において",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "革新を続け 、日本の製造業を支える強靭なパートナーを目指します",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "国内製造業のサプライチェーンの安定化を図る",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "国内製造業の『サプライチェーンの強化』 樹脂メーカー",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ICチップをしっかり守る 半導体関連メーカー",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2025年工場新設",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "環境も想いもプラスしていく 環境配慮品メーカー",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "熱硬化性成形材料（メラミン樹脂・ユリア樹脂）及び、業務用食器（社員食堂・病院・飲食店等）・食品容器（ヨーグルトカップ・デザートカップ等）・航空機内用品・ワンウエイカップ・漆器・卓上用品・産業資材・ICトレイ等のプラスチック製成形品の製造販売（自社ブランド・OEM)",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   },
+   {
+    "quote": "工場：福島県会津若松市・福島県東白川郡棚倉町・茨城県古河市・千葉県八千代市・新潟県新潟市",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   },
+   {
+    "quote": "みずほフィナンシャルグループ（株式会社みずほフィナンシャルグループ、株式会社みずほ銀行、みずほ信託銀行株式会社、みずほ証券株式会社）",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "ボタン、服飾雑貨の販売のため㈲台和商店、後に㈱台和総業を設立",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックの将来性に着目、ユリア樹脂成形材料の製造を目的として台和工業㈱を設立",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂成形材料製造設備、",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "当工場は、新潟市にあり、水田や果樹畑、信濃川と中之口川に囲まれた自然環境の中で合成樹脂製食品容器を中心とした製造業務を通じて地球環境の保護に向け行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "当工場は、会津若松市にあり、東には磐梯山と猪苗代 湖、西には只見川の豊かな 水資源と美しい自然に囲まれた環境の中で自然と共生し、合成樹脂製ＩＣデ バイス搬送用トレイの開発・製造を事業内容とする事を踏まえ、次の環境方針を基本として行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "古河成形工場は、関東平野のほぼ中央に位置する古河市にあり、渡良瀬川をはじめとした良好な利根川水系河川に囲まれ、合成樹脂製ICデバイス搬送用トレイ及びその他の成形品の開発・製造を踏まえ、次の環境方針を基本として行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "古河硬化性工場は関東平野のほぼ中央に位置する古河市にあり、渡良瀬川をはじめとした良好な利根川水系河川に囲まれ、熱硬化性成形材料の開発・製造を踏まえ、次の環境方針を基本とし行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "「木の国」と表される豊かな自然環境の中で使い捨て飲料カップを中心とした合成樹脂製品の製造を事業内容とすること踏まえ、次の環境方針を基本として行動します",
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、製造プロセスの効率化や",
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "pass": 1
+   },
+   {
+    "quote": "製造時に使う資源量や廃棄物の発生を少なくすること",
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "pass": 1
+   },
+   {
+    "quote": "消費者が使用した後に回収された製品からなる材料や、製造工程における廃棄物の中から取り出された材料を使用しています",
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "pass": 1
+   },
+   {
+    "quote": "製造時の端材等を再利用した材料を100％使用",
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "pass": 1
+   },
+   {
+    "quote": "業界向けコンピューターソフト開発及びOA機器の販売",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "養生用紙製品の製造・加工及び販売、養生用プラスチックフィルムの製造・加工及び販売",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "精密小物射出成形品の製造及び販売、精密金型の設計・",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "製作及び販売、成形品の二次加工品製作及び販売",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "自動車整備機械工具の製造・輸入及び販売、自動車整備用設備の設置工事及びアフターメンテナンス、自動車整備業管理システム・事故車修理費見積りシステムの販売及びアフターフォロー",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "パッケージソフトの開発・販売、情報システムの企画・立案、PC及び周辺機器の販売",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成形(受託製造) | 株式会社 台和 ～Daiwa～",
+    "url": "https://www.daiwa-grp.co.jp/biz/entrustment",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成形品を製造することが可能です",
+    "url": "https://www.daiwa-grp.co.jp/biz/entrustment",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品開発や受託製造で培ったノウハウを活かし樹脂材料の特性や製造プロセスに最適な製品をご提案します",
+    "url": "https://www.daiwa-grp.co.jp/biz/entrustment",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成形は、ガラス瓶の製造工程を応用した技術で、中空の樹脂成形品の製造に適します",
+    "url": "https://www.daiwa-grp.co.jp/biz/entrustment",
+    "pass": 1
+   },
+   {
+    "quote": "最新の設備、製造技術によりスピーディーで",
+    "url": "https://www.daiwa-grp.co.jp/biz/entrustment",
+    "pass": 1
+   },
+   {
+    "quote": "売上高100億円実現の目標と課題",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現に向けた具体的措置",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※本宣言は企業自身がその責任において売上高１００億円を目指して、自社の取組を進める旨を宣言するものです",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "革新を続け 、日本の製造業を支える強靭なパートナーを目指します",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "創業100周年に向けて、2031年に100億円超えを目指します 製造部門",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〇現在の売上高 ：75億円",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "成長事業紹介 １ 硬化性樹脂 の製造販売",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "国内製造業のサプライチェーンの安定化を図る",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "国内製造業の『サプライチェーンの強化』 樹脂メーカー",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "成長事業紹介 ２ 半導体関連品の製造販売",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "成長事業紹介 ３ 環境配慮商品の製造販売",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "熱硬化性成形材料（メラミン樹脂・ユリア樹脂）及び、業務用食器（社員食堂・病院・飲食店等）・食品容器（ヨーグルトカップ・デザートカップ等）・航空機内用品・ワンウエイカップ・漆器・卓上用品・産業資材・ICトレイ等のプラスチック製成形品の製造販売（自社ブランド・OEM)",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   },
+   {
+    "quote": "383名（2026年3月現在）（正社員・契約社員・派遣社員・パート・アルバイト含む）",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   },
+   {
+    "quote": "運営会社 株式会社キャリタス 協力 日本経済新聞社 ・日経HR",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "業界向けコンピューターソフト開発及びOA機器の販売",
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "pass": 1
+   },
+   {
+    "quote": "大手企業からベンチャーまで、掲載社数25,000社以上！",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 ・沿革 | 株式会社 台和 ～Daiwa～ — 会社概要 ・沿革 | 株式会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp > about > outline",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 台和 （東京都）の 会社概要 ・役員 - Compalyze — 株式会社 台和 （東京都）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/2010501029873",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 台和 (製造業) - 100億企業成長ポータル — 株式会社 台和 (製造業) - 100億企業成長ポータル １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 台和 の企業情報 | インターンシップ・新卒採用情報 ... — 株式会社 台和 の企業情報 | インターンシップ・新卒採用情報 ... キャリタス就活 https://job.career-tasu.jp > corp > detail-uc",
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 台和 の企業情報 - バフェット・コード — 株式会社 台和 の企業情報 - バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/72x3v2alz4/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 台和 - 東京都・樹脂製品(プラスチック製品など)製造 ... — 株式会社 台和 - 東京都・樹脂製品(プラスチック製品など)製造 ... Baseconnect https://baseconnect.in > companies",
+    "url": "https://baseconnect.in/companies/b43ddaba-0022-4935-b3b6-33540f21786f",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 台和 - BIZMAPS（ビズマップ） — 株式会社 台和 - BIZMAPS（ビズマップ） BIZMAPS（ビズマップ） https://biz-maps.com > item",
+    "url": "https://biz-maps.com/item/0W1w85zklB",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 台和 ～Daiwa～ — 株式 会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp",
+    "url": "https://www.daiwa-grp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 台和 ～Daiwa～ — 株式会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp",
+    "url": "https://www.daiwa-grp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 | 株式会社 台和 ～Daiwa～ — 会社概要・沿革 | 株式会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp > about > outline",
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "pass": 3
+   },
+   {
+    "quote": "台和 商品企画室｜総合プラスチックメーカー (@daiwa.kikaku) — 台和 商品企画室｜総合プラスチックメーカー (@daiwa.kikaku) Instagram https://www.instagram.com > daiwa.kikaku",
+    "url": "https://www.instagram.com/daiwa.kikaku/",
+    "pass": 3
+   },
+   {
+    "quote": "台和 （Daiwa） | 半導体材料メーカー - Semirai — 台和 （Daiwa） | 半導体材料メーカー - Semirai semirai.com https://semirai.com > 企業一覧",
+    "url": "https://semirai.com/companies/daiwa-grp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "台和 商品企画室 (@DaiwaKikaku) / X 台和 商品企画室 (@DaiwaKikaku) / X X https://x.com > DaiwaKikaku",
+    "url": "https://x.com/DaiwaKikaku",
+    "pass": 3
+   },
+   {
+    "quote": "台和 大阪【公式】 (@daiwawest) / X 台和 大阪【公式】 (@daiwawest) / X X https://x.com > daiwawest",
+    "url": "https://x.com/daiwawest",
+    "pass": 3
+   },
+   {
+    "quote": "DaiwaKikaku - 台和 商品企画室 on X DaiwaKikaku - 台和 商品企画室 on X X https://x.com > @DaiwaKikaku",
+    "url": "https://x.com/DaiwaKikaku/status/2127233069023461854",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "台和 漁具株式会社 - Facebook 台和 漁具株式会社 - Facebook Facebook https://www.facebook.com > 台和漁具株式会社-1000631...",
+    "url": "https://www.facebook.com/p/%E5%8F%B0%E5%92%8C%E6%BC%81%E5%85%B7%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100063155952399/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome! FORTUNE 台 台和 和 نن PAVILION 飯 飯店 店 1 ... Welcome! FORTUNE 台 台和 和 نن PAVILION 飯 飯店 店 1 ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/520996831858203/posts/1921519055139300/",
+    "pass": 3
+   },
+   {
+    "quote": "台和 橋藤棚公園 - Facebook 台和 橋藤棚公園 - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/338671930156940/posts/1865909620766489/",
+    "pass": 3
+   },
+   {
+    "quote": "Alderwood Manor 附近的厨房岛 台和 手推车- Marketplace Alderwood Manor 附近的厨房岛 台和 手推车- Marketplace Facebook https://www.facebook.com > ... > 家具 > 饭厅家具",
+    "url": "https://www.facebook.com/marketplace/alderwood-manor-wa/kitchen-island-carts/?locale=zh_CN",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.daiwa-grp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/biz/tableware/search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/strengths",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/president",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/watching",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/environment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/showroom",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/biz/entrustment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-grp.co.jp/about/strengths",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.daiwa-grp.co.jp/wp-content/themes/daiwa/images/menu03.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.daiwat.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drk.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/72x3v2alz4/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.daiwa.jp/houjin/loan/finance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiwablue.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drk.co.jp/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kintone-sol.cybozu.co.jp/cases/daiwa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/daiwa.kikaku/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.daiwa.jp/products/equity/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DaiwaKikaku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/daiwawest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DaiwaKikaku/status/2127233069023461854",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E5%8F%B0%E5%92%8C%E6%BC%81%E5%85%B7%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100063155952399/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/520996831858203/posts/1921519055139300/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/338671930156940/posts/1865909620766489/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/marketplace/alderwood-manor-wa/kitchen-island-carts/?locale=zh_CN",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "台和 会社概要 資本金 設立",
+   "results": [
+    "https://www.daiwa-grp.co.jp/about/outline",
+    "https://www.daiwat.co.jp/company/",
+    "https://www.drk.co.jp/company/outline.html",
+    "https://compalyze.co.jp/company/2010501029873",
+    "https://www.globeride.co.jp/about/",
+    "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%8F%B0%E5%92%8C-%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B7%A5%E5%A0%B4/",
+    "https://www.daiwa-hi.co.jp/company/outline/",
+    "https://www.daiwa-pc.co.jp/company.php",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "https://www.daiwakinzoku.com/会社概要/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "台和 事業内容 売上",
+   "results": [
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf",
+    "https://job.career-tasu.jp/corp/00005039/detail-uc/",
+    "https://www.buffett-code.com/company/72x3v2alz4/",
+    "https://baseconnect.in/companies/b43ddaba-0022-4935-b3b6-33540f21786f",
+    "https://biz-maps.com/item/0W1w85zklB",
+    "https://www.drk.co.jp/company/outline.html",
+    "https://www.daiwa-grp.co.jp/about/outline",
+    "https://compalyze.co.jp/company/2010501029873",
+    "https://zukaikeizai.com/kaisha/6315/",
+    "https://jobcatalog.yahoo.co.jp/company/1100020608/information/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "台和 資金調達 株主",
+   "results": [
+    "https://www.daiwa.jp/houjin/loan/finance.html",
+    "https://www.daiwa-grp.co.jp/",
+    "https://daiwablue.jp/",
+    "https://initial.inc/articles/crowdcredit-funding",
+    "https://andpad.co.jp/news/1380/",
+    "https://www.daiwahouse.co.jp/ir/houkoku/pdf/houkoku_78.pdf",
+    "https://taxnap.co.jp/news/djkegJWe",
+    "https://www.dir.co.jp/report/research/capital-mkt/securities/20241224_024822.html",
+    "https://wota.co.jp/news-230619/",
+    "https://www.tdk.com/ja/ir/50th/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "台和 導入事例",
+   "results": [
+    "https://www.drk.co.jp/case-study/",
+    "https://www.daiwa-grp.co.jp/",
+    "https://kintone-sol.cybozu.co.jp/cases/daiwa.html",
+    "https://www.dcot.co.jp/work/",
+    "https://daiwa-elecs.co.jp/archives/case",
+    "https://www.daiwa-industry.co.jp/install.html",
+    "https://www.iodata.jp/biz/case/2014/004325/index.htm",
+    "https://www.ec-zaiko.net/achievements/daiwa-cp.html",
+    "https://aspit.jp/1001/",
+    "https://www.towa-company.co.jp/introduction-example/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "台和 主要取引先",
+   "results": [
+    "https://www.daiwa-grp.co.jp/about/outline",
+    "https://www.instagram.com/daiwa.kikaku/",
+    "https://www.daiwa.jp/products/equity/",
+    "https://semirai.com/companies/daiwa-grp",
+    "https://kabutan.jp/stock/holder?code=6459",
+    "https://www.atengineer.com/pr/daiwa-grp/company",
+    "https://cheercareer.jp/companies/4550/detail",
+    "https://www.daiwa-grp.co.jp/",
+    "https://compalyze.co.jp/company/2010501029873",
+    "https://thing-tech.com/client/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 台和",
+   "results": [
+    "https://note.com/amix_choco/n/n6a641ae4cc3e",
+    "https://note.com/kanuma_chikunavi/n/n2b53b875d74d",
+    "https://note.com/keiwacampus/n/n83dab53b2cb9",
+    "https://note.com/keiwacampus/n/n91b744eecf95",
+    "https://note.com/vitamin_car/n/n82d5a6467cdb",
+    "https://note.com/goodday6637/n/ne387cf9a8702",
+    "https://note.com/horahoora_mjs/n/n08e8a50f3a33",
+    "https://note.com/shinsprinter/n/n63cc08cbc4ad",
+    "https://note.com/hama_ryo/n/n2bbee2ea5a03",
+    "https://note.com/fishing_extra/n/n01335d1d5af4"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 台和",
+   "results": [
+    "https://x.com/DaiwaKikaku",
+    "https://x.com/daiwawest",
+    "https://x.com/DaiwaKikaku/status/2127233069023461854",
+    "https://x.com/DaiwaKikaku/status/2126165689212059717",
+    "https://x.com/DaiwaKikaku/status/2125080250883387417",
+    "https://x.com/DaiwaKikaku/status/2117830266341519410",
+    "https://x.com/DaiwaKikaku/status/2127247496992928236/photo/1",
+    "https://x.com/DaiwaKikaku/status/2118206675983495350",
+    "https://x.com/minnakonnichiwa",
+    "https://x.com/explore"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com 台和",
+   "results": [
+    "https://hk.linkedin.com/in/jdgong",
+    "https://www.linkedin.com/pub/dir/Yuen/Chung",
+    "https://my.linkedin.com/in/ingrid-foo-88326611",
+    "https://www.linkedin.com/in/raymondchutw",
+    "https://www.linkedin.com/in/bryan-cai-808217190",
+    "https://cn.linkedin.com/in/%E4%BF%A1%E6%AD%A6-%E8%82%96-b847aa161",
+    "https://uk.linkedin.com/jobs/gbase%20database%20%E6%95%B0%E6%8D%AE%E5%BA%93%20%E7%94%9F%E4%BA%A7%E7%8E%AF%E5%A2%83%E6%95%B0%E6%8D%AE%E5%BA%93%E5%8F%AF%E4%BB%A5%E5%92%8C%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%9C%A8%E5%90%8C%E4%B8%80%E5%8F%B0%E6%9C%BA%E5%99%A8%E5%90%97-jobs?position=1&pageNum=0",
+    "https://ie.linkedin.com/jobs/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E8%BD%AF%E4%BB%B6%E6%B8%AF%E6%BE%B3%E5%8F%B0%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8Bapp%E5%85%8D%E8%B4%B9%E5%92%8C%E4%BB%98%E8%B4%B9%E5%8C%BA%E5%88%AB%E5%9B%BD%E9%99%85%E8%B5%9B%E4%BA%8B%E6%AC%BE%E8%8A%B1%E7%90%83%E6%9E%81%E9%80%9F%E8%B5%9B%E8%BD%A6%E8%AE%A1%E5%88%92%E4%BA%BA%E5%B7%A5%E5%9C%A8%E7%BA%BF%E8%AE%A1%E5%88%92%E5%85%8D%E8%B4%B9%E7%89%88%E5%B9%BF%E5%85%83%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%AD%A6%E7%94%9F%E5%A6%B9%E5%AD%90%E8%B6%B3%E6%B5%B4%E6%8E%A8%E6%B2%B9%E6%8B%BF%E6%96%B0%E7%9B%9B%E5%AE%A2%E6%9C%8D%E5%BC%80%E6%88%B7%E8%A6%81%E5%A4%9A%E4%B9%85%E5%AE%8C%E6%88%90%E5%AE%A1%E6%A0%B8%E5%B7%A5%E4%BD%9C-jobs",
+    "https://cn.linkedin.com/posts/issihkcom_%E4%B8%89%E9%9D%A2%E5%8F%B0%E5%92%8C%E5%9B%9B%E9%9D%A2%E5%8F%B0%E7%9C%8B%E8%B5%B7%E4%BE%86%E5%8F%AA%E6%98%AF%E8%88%9E%E5%8F%B0%E6%93%BA%E4%BD%8D%E4%B8%8D%E5%90%8C%E5%9C%A8%E7%B4%85%E9%A4%A8%E7%9A%84%E7%94%9F%E6%84%8F%E5%B8%B3%E4%B8%8A%E5%8D%BB%E6%98%AF%E5%85%A9%E7%A8%AE%E5%AE%8C%E5%85%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E8%B2%A1%E5%8B%99%E6%A8%A1%E5%9E%8B-activity-7514975624520749056-Ogg9",
+    "https://jp.linkedin.com/in/hiroaki-masutani-9678b986"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 台和",
+   "results": [
+    "https://www.facebook.com/p/%E5%8F%B0%E5%92%8C%E6%BC%81%E5%85%B7%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100063155952399/",
+    "https://www.facebook.com/groups/520996831858203/posts/1921519055139300/",
+    "https://www.facebook.com/groups/338671930156940/posts/1865909620766489/",
+    "https://www.facebook.com/marketplace/alderwood-manor-wa/kitchen-island-carts/?locale=zh_CN",
+    "https://www.facebook.com/241327416546661",
+    "https://www.facebook.com/p/2025%E5%B9%B4%E5%A4%A7%E9%98%AA%E4%B8%87%E5%8D%9A%E3%82%81%E3%81%96%E3%81%9B1000%E5%8F%B0%E5%92%8C%E5%A4%AA%E9%BC%93%E6%BC%94%E5%A5%8F%EF%B8%8F-100057302177468/",
+    "https://www.facebook.com/pages/%E5%A4%A7%E7%88%B1%E5%8F%B0%E7%94%9F%E5%91%BD%E5%8F%B0%E5%92%8C%E8%AE%B0%E5%BD%95%E7%89%87/155826224434390?locale=ja_JP",
+    "https://www.facebook.com/marketplace/frost-tx/kitchen-island-carts/?locale=zh_CN",
+    "https://www.facebook.com/103hirofumiryu/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E4%BB%8A%E6%9C%9D%E3%81%AF%E7%99%BB%E6%88%B8%E5%8F%B0%E5%92%8C%E7%94%BA%E4%BC%9A%E9%9D%92%E5%B9%B4%E9%83%A8%E3%81%AE%E6%AD%B3%E3%81%AE%E7%A5%9E%E3%81%8A%E7%84%9A%E3%81%8D%E4%B8%8A%E3%81%92%E3%81%8B%E3%82%89%E3%81%A7%E3%81%99%EF%BC%92%EF%BC%95%E5%B9%B4%E3%81%B6%E3%82%8A%E3%81%AE%E9%96%8B%E5%82%AC%E3%81%AB%E5%A4%9A%E3%81%8F%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%8C%E9%A7%86%E3%81%91%E3%81%A4%E3%81%91%E8%B3%91%E3%82%8F%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%97%E3%81%9F%E7%A7%81%E3%81%AE%E3%81%A0%E3%82%8B%E3%81%BE%E3%82%82%E9%A3%BE%E3%82%8A%E4%BB%98%E3%81%91%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%AF%92%E3%81%84%E4%B8%AD/1008123324468103/",
+    "https://www.facebook.com/motogo2006/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "台和 note 社長",
+   "results": [
+    "https://www.daiwa-grp.co.jp/about/president",
+    "https://syukatsu-kaigi.jp/companies/124204/post_items/6/word_mouths",
+    "https://note.com/shinojapan",
+    "https://note.com/tag/2%E4%BB%A3%E7%9B%AE%E7%A4%BE%E9%95%B7",
+    "https://note.com/soldout_official/n/n54fcf8891a4d",
+    "https://bunshun.jp/articles/-/39385",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/gacchiri/n/n724a221cf2dd",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "台和 X 投稿",
+   "results": [
+    "https://www.videor.co.jp/digestplus/article/76087.html",
+    "https://www.watch.impress.co.jp/docs/news/2156511.html",
+    "https://x.com/hashtag/%E5%8F%B0%E7%81%A3",
+    "https://www.1st-net.jp/blog/twitter-toukou-zikan/",
+    "https://www.tetsu7017.com/blog/x-optimum-posting-time/",
+    "https://www.canva.com/ja_jp/twitter/",
+    "https://note.fuller-inc.com/n/ne35c0cdba519",
+    "https://evolvingvillage.com/personal-brand-submit/",
+    "https://www.asahi.com/articles/DA3S16582321.html",
+    "https://x.com/DaiwaKikaku"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）",
+  "資本金・株主": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）",
+  "表彰・認定の記録": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）"
+ }
+}

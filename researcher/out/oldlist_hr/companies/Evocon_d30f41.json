@@ -1,0 +1,1515 @@
+{
+ "name": "Evocon",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T11:47:38.022805+00:00",
+ "official_url": "https://evocon.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Evocon | Digitalize production. Elevate efficiency.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon gives your team all the OEE (Overall Equipment Effectiveness) software tools they need to understand and improve the production process.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor production shifts in real-time",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shift View helps you, in real-time, track and analyze the performance of all your production shifts across different dates, stations, factories, and countries.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon’s OEE dashboard transforms complex data into clear, actionable insights, letting you track OEE and production performance in real-time—anytime, anywhere.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze production data",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon’s production reports give manufacturers the clarity they need to take action, reach goals, and improve efficiency.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve quality and reliability",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Checklists digitize and automate your recurring production checks. By using real-time machine data, operators can perform the right tasks at the right time—boosting efficiency and quality across the board.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You should not tackle inefficiency alone. We help bring transparency into your production process so you can make the right decisions.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly understand how much downtime you have and why and what are the improvement areas.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get insight into production performance in real-time",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand how your production process is performing against expectations and how much potential is unused.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon provides you with the tools you need to initiate and sustain cultural change.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By giving visual feedback to your operators, you increase productivity and enhance communication.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Using different sensors and inputs from your production, Evocon automates the data collection from your machines.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your production data is digitized and visualized so that everyone has access to it in real-time.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Analysis is made simple with our intuitive user interface that helps discover opportunities for improvement.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Start your improvement journey by trying out Evocon for free in your factory.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OEE & Production Monitoring Case Studies | Evocon",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Equatorial Coca-Cola Bottling Company (ECCBC), the bottling partner of The Coca-Cola Company across North and West Africa, is at the forefront of producing, commercializing, and distributing a portfolio of cherished…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Across Borders: How AIP Unified Production Insights Across 5 Countries",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AIP (Advanced Industries Packaging), a major producer of paper packaging, needed a way to track production and get accurate data across its factories in Europe. Implementing a system that enabled…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrating Evocon with Business Central and Power BI: How Intertrade Achieved Full Production Visibility",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Intertrade Hellas SA is a Greek company specializing in the production of high-quality paper products. They operate two complementary business units: a paper mill producing large jumbo rolls, and a…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Super Cerame has produced stunning ceramic tiles in Morocco for over 50 years. This family-owned company had the experience, knowledge, and expertise to become the leader in their field, with…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning Hidden Losses Into Results: How Melissa Kikizas Transformed Over 20 Production Lines",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study explores the digital transformation of Melissa Kikizas, one of Greece’s leading pasta producers, as they moved from manual, handwritten production tracking to real-time, data-driven manufacturing. Facing challenges…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Implementation in Less Than 7 Days: How ThaiNamthip Optimized Production With Evocon",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "ThaiNamthip Corporation Public Company Limited is the leading Coca-Cola bottler in Thailand and Laos, producing 400 million unit cases annually. It operates five manufacturing facilities in Thailand and one in…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing Content Developer",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The Real Window into Production: Nova Packaging’s Journey to Excellence",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Nova Packaging is a paper packaging producer based in Thessaloniki, Greece. It is part of Eren Holding, an organization with over 50 years of experience and operations spanning energy, paper,…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "IMMA Holding SA, a Moroccan company, oversees three key subsidiaries: Tecpap, a company specializing in paper bag production; Ajdir, a producer of pharmaceutical packaging; and Dimyal, which produces high-quality notebooks…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How H+H Improved OEE by Implementing Evocon Across Borders",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "H+H is a leading provider of solutions and materials for wall building. In recent years, they have expanded and leaned into technology to digitalize their work streams. With the introduction…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Megalabs provides a world-class standard in pharmaceutical production. Present in 20+ countries, they partner with valued brands, offering over 1,800 products to improve the health of millions across Latin America….",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Empowering People and Production: A Transformation Journey at Bohn de Mexico",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Papoutsanis Digitizes Production With Evocon and Increases OEE by 30%",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon Partner in Greece & Cyprus",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Chala Improves Quality Through Digitalization",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Chala SAS is one of the leading producers of fasteners and straps for bras, girdles, and other garments in the Latin-American region. In its home country of Columbia, Chala is…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The answer is yes! All you need is management that is willing to think outside the box and a service provider who can help apply modern technology in smart ways….",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon Authorized Partner in Greece & Cyprus",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Evocon monitor your production process?",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Get step-by-step instructions on how to start monitoring your production machines.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize production with real-time and actionable OEE insights.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify root causes, reduce interruptions, and significantly improve OEE.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate the capture of production data to drive efficiency and continuous improvement.​",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Monitoring",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance processes, reduce waste, and drive efficiency.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "In-depth stories of our users and how Evocon has helped their production.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Increasing Productivity",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Tips and guides on how to increase productivity and efficiency.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrating Evocon with Business Central and Power BI: How Intertrade Achieved Full Production Visibility",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning Hidden Losses Into Results: How Melissa Kikizas Transformed Over 20 Production Lines",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon, your ERP system and other manufacturing software, united. Evocon integrations help make your production monitoring more efficient and productive.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "With the increasing volume of data collected throughout the production process, it is quickly becoming manufacturers’ most valuable asset. However, the true value of this information can only be realized…",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "The importance of maintenance activities in a manufacturing company cannot be understated. Thus, anything that can improve the efficiency and the quality of your maintenance helps you run your business…",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted choice by manufacturers worldwide",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shift View helps you, in real-time, track and analyze the performance of all your production shifts across different dates, stations, factories, and countries.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visualize factory performance",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon’s Factory Overview puts your entire operation in clear view, making machine and factory status accessible to every team member.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon’s production reports give manufacturers the clarity they need to take action, reach goals, and improve efficiency.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Checklists digitize and automate your recurring production checks. By using real-time machine data, operators can perform the right tasks at the right time—boosting efficiency and quality across the board.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engage operators with their work",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By giving visual feedback to your operators, you increase productivity and enhance communication.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Start your improvement journey by trying out Evocon for free in your factory.",
+    "url": "https://evocon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AIP (Advanced Industries Packaging), a major producer of paper packaging, needed a way to track production and get accurate data across its factories in Europe. Implementing a system that enabled…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Researcher",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning Hidden Losses Into Results: How Melissa Kikizas Transformed Over 20 Production Lines",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study explores the digital transformation of Melissa Kikizas, one of Greece’s leading pasta producers, as they moved from manual, handwritten production tracking to real-time, data-driven manufacturing. Facing challenges…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "ThaiNamthip Corporation Public Company Limited is the leading Coca-Cola bottler in Thailand and Laos, producing 400 million unit cases annually. It operates five manufacturing facilities in Thailand and one in…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximizing Factory Potential: The Transformational Journey of Tecpap, Ajdir, and Dimyal",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How Mars Achieved Full Transparency on the Shop Floor",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Full transparency on the shop floor is two-sided: it requires addressing both the technical and human aspects of operations. The technical aspect means understanding and optimizing the performance of equipment….",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "In this brief case study, we feature a company from Greece that is not just a leader in their industry and in their country, but a leader in Europe. Like…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Sergio Lewis joined Integraciones Generales, SA (INTEGSA) when the company decided to open a new line of business offering Digital Manufacturing solutions for the Mexican market. Before that, Lewis worked…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Jeld-Wen France is using Evocon on 26 production lines at their plants in the country. We recently talked to Aurelie Delaye, Project Manager at Jeld-Wen France, who has been in…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "In this case study we will walk you through the challenges often seen in large multinational companies with a high headcount and multiple systems in place: adopting new software across…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study will walk you through a story of a well-performed adoption of Evocon’s automated production monitoring system at Kalnapilis brewery. We also zoom in on its benefits during…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "TMI Automotive Products Uses Evocon to Visualize Production",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "TMI has made a business of quick response, fast-to-market, prototype to production, and low volume / high mix offerings. As anyone in manufacturing will tell you, this is difficult terrain…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Thermory is an Estonian-based chemical-free wood processing company. With facilities in Estonia, Finland, and the USA, it is the world’s largest manufacturer and exporter of thermally modified wood and sauna…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Torm Metall, a manufacturer with 130 employees in Estonia, specializes in creating parts and assemblies from aluminum and stainless steel. More than 90% of their sales are custom-made according to…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2017 Evocon started working with one of the biggest manufacturers of meat and food products in Scandinavia – HKScan – to help maximize machine utilization. The company has more…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How Evocon integrations with your ERP and other manufacturing systems work.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Data Collection",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Track performance, analyze manufacturing lines, and optimize operations.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon supports manufacturers across 15+ industries worldwide. Here are some of the most popular:",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainability in Manufacturing",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning Hidden Losses Into Results: How Melissa Kikizas Transformed Over 20 Production Lines",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern Manufacturer’s OEE Implementation Guide",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "What is a Visual Factory and How to Achieve It?",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "How Mars Achieved Full Transparency on the Shop Floor",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Full transparency on the shop floor is two-sided: it requires addressing both the technical and human aspects of operations.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon, your ERP system and other manufacturing software, united. Evocon integrations help make your production monitoring more efficient and productive.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "With the increasing volume of data collected throughout the production process, it is quickly becoming manufacturers’ most valuable asset. However, the true value of this information can only be realized…",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "In this article, we look at the integration of Evocon’s OEE software and Alldevice. Alldevice is a browser-based CMMS system created for managing all kinds of assets in a manufacturing…",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "The importance of maintenance activities in a manufacturing company cannot be understated. Thus, anything that can improve the efficiency and the quality of your maintenance helps you run your business…",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "Estimate your OEE and hidden factory using our OEE calculator.",
+    "url": "https://evocon.com/learn/integrations/",
+    "pass": 1
+   },
+   {
+    "quote": "How Evocon integrations with your ERP and other manufacturing systems work.",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Data Collection",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Track performance, analyze manufacturing lines, and optimize operations.",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon supports manufacturers across 15+ industries worldwide. Here are some of the most popular:",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainability in Manufacturing",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning Hidden Losses Into Results: How Melissa Kikizas Transformed Over 20 Production Lines",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern Manufacturer’s OEE Implementation Guide",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "What is a Visual Factory and How to Achieve It?",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "How Mars Achieved Full Transparency on the Shop Floor",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Full transparency on the shop floor is two-sided: it requires addressing both the technical and human aspects of operations.",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Information security isn’t just a policy at Evocon; it’s part of how we build trust with our clients. We work with some of the world’s most data-sensitive manufacturers, which is…",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "In the current digital era, safeguarding data has become increasingly vital. Whether it’s small or medium-sized enterprises or large corporations with intricate manufacturing processes, a reliable and secure partner for…",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Estimate your OEE and hidden factory using our OEE calculator.",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Data Collection | Evocon",
+    "url": "https://evocon.com/manufacturing-data-collection/",
+    "pass": 1
+   },
+   {
+    "quote": "How Evocon integrations with your ERP and other manufacturing systems work.",
+    "url": "https://evocon.com/manufacturing-data-collection/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Data Collection",
+    "url": "https://evocon.com/manufacturing-data-collection/",
+    "pass": 1
+   },
+   {
+    "quote": "Track performance, analyze manufacturing lines, and optimize operations.",
+    "url": "https://evocon.com/manufacturing-data-collection/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon supports manufacturers across 15+ industries worldwide. Here are some of the most popular:",
+    "url": "https://evocon.com/manufacturing-data-collection/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Nova Packaging is a paper packaging producer based in Thessaloniki, Greece. It is part of Eren Holding, an organization with over 50 years of experience and operations spanning energy, paper,…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Torm Metall, a manufacturer with 130 employees in Estonia, specializes in creating parts and assemblies from aluminum and stainless steel. More than 90% of their sales are custom-made according to…",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "To support the delivery of our Services, Evocon may engage the subprocessors with access to certain Customer Data listed in the tables below. The following list provides an overview of…",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Information security isn’t just a policy at Evocon; it’s part of how we build trust with our clients. We work with some of the world’s most data-sensitive manufacturers, which is…",
+    "url": "https://evocon.com/learn/security/",
+    "pass": 1
+   },
+   {
+    "quote": "in Marrakech could have saved time during implementation. Involving key users would have also helped align the structure of stop reasons from the beginning, preventing having to revisit it later.",
+    "url": "https://evocon.com/articles/case_study/the-recipe-for-success-operational-excellence-at-equatorial-coca-cola-bottling-company/",
+    "pass": 1
+   },
+   {
+    "quote": "At the heart of our company is a supportive, engaged team, evidenced by our 92% e-NPS score. Together, we build software that manufacturers love and trust, driving success and satisfaction for both our employees and customers.",
+    "url": "https://evocon.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "However, if none of these roles seem right for you but you’re passionate about what we do and want to be part of our team, please",
+    "url": "https://evocon.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "For details on how we handle applicant data, please refer to our Privacy Notice for Prospective Employees",
+    "url": "https://evocon.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue for the customer’s lifetime",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue share available",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Long-term revenue stream",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon offers revenue-share from all the license fees for the customer's lifetime. You will get access to an exponentially growing revenue stream that stacks up as you onboard new clients.",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "The business model that we offer to our partners is based on the revenue-sharing principle. But since each program varies in its nature and extent (roles and responsibilities), the exact details are agreed upon during the onboarding process.",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Evocon's price adapts to your size. Whether you're a Fortune 500 company or a small manufacturer, we can help you.",
+    "url": "https://evocon.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "What’s included in the license price depends on the package you select. Along with the features listed for each package, you can also expect the following to be included:",
+    "url": "https://evocon.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "The ISO-50001 standard is an energy management system used by manufacturers globally. Part of the ISO-50001 process is to use data to understand energy consumption better.",
+    "url": "https://evocon.com/green-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/evocon/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Revenue 2025: $5.3M Est.",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon has not published its revenue. GetLatka estimates it at about $5.3M a year (September 2025).",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon has 48 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Evocon's revenue?",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Evocon's revenue at about",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Evocon have?",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/evocon/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/evocon/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Acquired funding round",
+    "url": "https://www.cbinsights.com/company/evocon/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon has 48 total employees.",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "What is Evocon’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Evocon is",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "When was Evocon acquired?",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon was acquired on 12-Jan-2026.",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon was acquired by",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "What is Evocon Engineering’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/456011-47",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Evocon Engineering is",
+    "url": "https://pitchbook.com/profiles/company/456011-47",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Evocon Partner Program Overview | Evocon",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Value Added Resellers",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Value Added Resellers are",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "What to expect as a value added reseller:",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "We're interested in hearing from you and providing more details into our Partner Program. Send us an email and we will be in touch.",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "How long is the onboarding process to become a partner?",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "What do I need to get started with the partner program?",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We're interested in hearing from you and providing more details into our Partner Program. Send us an email and we will be in touch.",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "info@sistemas2002.com",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "info@fasttechnologies.com",
+    "url": "https://evocon.com/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/evocon/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/evocon/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/456011-47",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Evocon | Digitalize production. Elevate efficiency. — Kickstart your digital transformation with Evocon With our plug'n'play system it takes only a few days to implement Evocon and start your Industry 4.0 journey.",
+    "url": "https://evocon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "EWIKON ホットランナシステム｜日本総代理店Evocon Integrations OverviewEvocon- AI ツールのレビューと分析 | TopAICollectionEVOCONS | Robotic Construction, AI & 3D Concrete PrintingEvocon - LinkedIn 日本 — ホットランナ先進のドイツ最大手EWIKON社の日本法人、エビコン株式会社のホームページです。 Feb 18, 2020 · Integrating Evocon with other systems used in your company is one of the critical steps to achieve this. This article gives you the basic information you need to know",
+    "url": "http://www.ewikon.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Integrations Overview — Feb 18, 2020 · Integrating Evocon with other systems used in your company is one of the critical steps to achieve this. This article gives you the basic information you need to know about Evocon integrations.",
+    "url": "https://evocon.com/articles/evocon-integrations-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon- AI ツールのレビューと分析 | TopAICollection — As a cloud-based SaaS, Evocon operates on a subscription model. While it may seem like an additional overhead cost at first glance, the true value isn't just in the license—it's in the reclaiming of lost capacity.",
+    "url": "https://www.topaicollection.com/ja/tool/evocon",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon - LinkedIn 日本 — Evocon is a privately owned and funded Estonian IT service company. It was launched at the end of 2010 to solve the problem of automated production monitoring that manufacturing companies across...",
+    "url": "https://jp.linkedin.com/company/evocon-o-",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon | Digitalize production. Elevate efficiency. — Overview of all the features available in Evocon’s OEE software and how to use them.",
+    "url": "https://evocon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We help manufacturers unlock their true potential | Evocon — We built Evocon to inspire teams to unlock their true potential, through transparency and understanding. Back in the early 2000s, one of the founders of Evocon was working as a process engineer in a car windshield factory.",
+    "url": "https://evocon.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "EVOCONS | Robotic Construction, AI & 3D Concrete Printing — EVOCONS develops advanced robotic construction technology powered by a multifunctional robotic system integrating AI, automation and 3D concrete printing, transforming digital designs into real buildings with greater precision, productivity and sustainability.",
+    "url": "https://evocons.com/en/home-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon (@evoconofficial) • Instagram photos and videos — 253 Followers, 12 Following, 33 Posts - Evocon (@evoconofficial) on Instagram: \"We Construct Dreams Into Reality Take a Back Seat & LET EVOCON DO THE REST!\"",
+    "url": "https://www.instagram.com/evoconofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "OEE & Production Monitoring Case Studies | Evocon — Mar 30, 2026 · Case studies on how manufacturers in various different industries use Evocon to monitor and improve their production efficiency.",
+    "url": "https://evocon.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrating Evocon with Business Central and Power BI: How ... — Feb 25, 2026 · Learn how Intertrade Hellas SA integrated Evocon with Business Central and Power BI to build a super data set, bringing full visibility into their operations.",
+    "url": "https://evocon.com/articles/case_study/integrating-evocon-with-business-central-and-power-bi-intertrade/",
+    "pass": 3
+   },
+   {
+    "quote": "22 Evocon Case Studies, Success Stories, & Customer Stories — Evocon has a 4.8/5 star rating. Learn what their customers think, get 15 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/evocon/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Torm Metall doubles production output with Evocon ... — As a result, uptime rose from 35% to 70%, effectively doubling output, and Torm Metall now uses Evocon across 12 stations to continuously track and improve production efficiency. View this case study…",
+    "url": "https://www.casestudies.com/company/evocon/case-study/torm-turns-to-production-digitalization-to-stay-competitive",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon B2B Case Studies & Customer Successes — See how Evocon solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/evocon",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Revenue 2025: $5.3M Est. - getlatka.com — Oct 30, 2026 · Evocon is a privately owned and funded Estonian IT service company. It was launched at the end of 2010 to solve the problem of automated production monitoring that manufacturing companies across different industries experience.",
+    "url": "https://getlatka.com/companies/evocon.com",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Stock Price, Funding, Valuation, Revenue & Financial ... — Jan 12, 2026 · Its services are primarily used in various manufacturing industries, including automotive, chemical, food manufacturing, electronics, machinery, and mining. It was founded in 2022 and is based in Sofia, Bulgaria.",
+    "url": "https://www.cbinsights.com/company/evocon/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon 2026 Company Profile: Valuation, Investors ... - PitchBook — Jan 12, 2026 · Information on acquisition, funding, investors, and executives for Evocon. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Engineering 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Evocon Engineering. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/456011-47",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Funding: How Much Did They Raise & Key Investors — Discover Evocon's funding history, total raised, key investors, and what's next for growth.",
+    "url": "https://www.zoominfo.com/financial/evocon/463273494",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Evocon (@Evocon2) / Posts / X Evocon gives you all the tools you need to get real-time data from your machines and improve OEE.",
+    "url": "https://x.com/evocon2",
+    "pass": 3
+   },
+   {
+    "quote": "Evolution Business (@evocon1) / Posts / X Location: Rawalpindi Website: http://www.evocon.org Joined: Feb 18, 2012 209 Posts 741 Following",
+    "url": "https://x.com/evocon1",
+    "pass": 3
+   },
+   {
+    "quote": "Roseliano Rodriguez (@evocon) / X 270 followers · 1135 following. Joined Apr 2010. See the latest conversations with @evocon",
+    "url": "https://x.com/evocon",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon (@EvoconSrbija) / Posts / X EVOCON d.o.o. je uvoznik i distributer poznatih svetskih marki u oblasti građevinarstva i to: VOLVO, MANITOU, GEHL, FRD FURUKAWA, HYCON, GOLZ i drugi.",
+    "url": "https://x.com/EvoconSrbija",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon (@Evocon2) / Posts / X Feb 1, 2019 · \"Evocon is the 'heart' of our daily follow-ups regarding production and we also use it on a daily basis to cover the needs of maintenance and activity planning.\"",
+    "url": "https://x.com/evocon2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Evocon - LinkedIn Evocon | Evocon is a simple and easy-to-use production monitoring and OEE software that helps visualize and understand your production data.",
+    "url": "https://www.linkedin.com/products/evocon-o--evocon/",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon - LinkedIn Evocon is a privately owned and funded Estonian IT service company. It was launched at the end of 2010 to solve the problem of automated production monitoring that manufacturing companies across...",
+    "url": "https://ee.linkedin.com/company/evocon-o-",
+    "pass": 3
+   },
+   {
+    "quote": "EvoCon - LinkedIn EvoCon | 17 followers on LinkedIn. EvoCon unterstützt Unternehmen bei ihrer Entwicklung und in Veränderungsprozessen.",
+    "url": "https://www.linkedin.com/company/evocon",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon - LinkedIn Evocon is a privately owned and funded Estonian IT service company. It was launched at the end of 2010 to solve the problem of automated production monitoring that manufacturing companies across...",
+    "url": "https://uk.linkedin.com/company/evocon-o-",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Evocon - FacebookEvocon - FacebookEvocon | Belgrade - FacebookEvocon Evocon - FacebookEvocon Private Limited - FacebookEvocon | FacebookEvo Con - Facebook Jan 13, 2026 · This article explains how real-time production visibility with tools like Evocon helps manufacturers uncover hidden inefficiencies, improve OEE, and shift from reactive firefighting to proactive, data-driven operations. Evocon. 28",
+    "url": "https://www.facebook.com/evoconoee/",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon - Facebook Evocon. 28 likes · 3 talking about this. We don't build houses or offices - we construct DREAMS INTO REALITY! Take a back seat - let the EVOCON do the Rest.",
+    "url": "https://www.facebook.com/evoconofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon | Belgrade - FacebookEvocon Evocon - FacebookEvocon Private Limited - FacebookEvocon | FacebookEvo Con - Facebook Posebno hvala našem timu - ljudima koji svojim znanjem, energijom, idejama i posvećenošću svakog dana grade Evocon. Hvala svima koji su bili deo ove proslave i učinili je posebnom. 🥂 15 godina iza nas. Evocon Evocon is on Facebook. Join Facebook to connect with Evocon Evocon and",
+    "url": "https://www.facebook.com/evocon.srbija/",
+    "pass": 3
+   },
+   {
+    "quote": "Evocon Evocon - Facebook Evocon Evocon is on Facebook. Join Facebook to connect with Evocon Evocon and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/evocon.evocon/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://evocon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/learn/integrations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/learn/security/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/manufacturing-data-collection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/production-monitoring-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/manufacturing-quality-control-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/learn/sustainability-green-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/articles/case_study/the-recipe-for-success-operational-excellence-at-equatorial-coca-cola-bottling-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/green-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evocon.com/learn/service-overview/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABz8AAAQ3AQAAAABOA56PAAAAAnRSTlMAAHaTzTgAAAEKSURBVHja7cExAQAAAMKg9U9tCy+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4G7WPAABsdvz5QAAAABJRU5ErkJggg==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ewikon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.topaicollection.com/ja/tool/evocon",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.evonik.jp/ja/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techno-controls.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://evocons.com/en/home-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/evoconofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/evocon/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/evocon/case-study/torm-turns-to-production-digitalization-to-stay-competitive",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/evocon.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/evocon/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/437580-82",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/456011-47",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/evocon2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/evocon1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/evocon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EvoconSrbija",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/evocon-o--evocon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ee.linkedin.com/company/evocon-o-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/evocon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/evocon-o-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/evoconoee/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/evoconofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/evocon.srbija/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/evocon.evocon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/evocon2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/evocon",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Evocon 日本 導入",
+   "results": [
+    "https://evocon.com/",
+    "http://www.ewikon.co.jp/",
+    "https://evocon.com/articles/evocon-integrations-overview/",
+    "https://www.topaicollection.com/ja/tool/evocon",
+    "https://jp.linkedin.com/company/evocon-o-",
+    "https://mes-dx.com/vendors/evocon",
+    "https://evocons.com/en/home-en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Evocon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://corporate.evonik.jp/ja/company",
+    "https://www.aon.com/japan/company-overview",
+    "https://techno-controls.com/",
+    "https://www.viconjapan.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Evocon Japan",
+   "results": [
+    "https://evocon.com/",
+    "https://evocon.com/about-us/",
+    "https://evocons.com/en/home-en/",
+    "https://www.instagram.com/evoconofficial/",
+    "https://www.evojapan.gg/",
+    "https://app.evocon.com/",
+    "https://evoconlp.accesscontrolsales.com/evocon/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Evocon manufacturing customer case study",
+   "results": [
+    "https://evocon.com/case-studies/",
+    "https://evocon.com/articles/case_study/integrating-evocon-with-business-central-and-power-bi-intertrade/",
+    "https://www.featuredcustomers.com/vendor/evocon/case-studies",
+    "https://www.casestudies.com/company/evocon/case-study/torm-turns-to-production-digitalization-to-stay-competitive",
+    "https://www.casestudies.com/company/evocon",
+    "https://www.yourimpacthouse.com/case-studies/evocon",
+    "https://beyondx0.com/casestudies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Evocon white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Evocon founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/evocon.com",
+    "https://www.cbinsights.com/company/evocon/financials",
+    "https://pitchbook.com/profiles/company/437580-82",
+    "https://pitchbook.com/profiles/company/456011-47",
+    "https://www.zoominfo.com/financial/evocon/463273494",
+    "https://incfact.com/company/evocon-glendale-ca/",
+    "https://www.cbinsights.com/company/evocon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Evocon",
+   "results": [
+    "https://note.com/tag/Intelligent+UI",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Evocon",
+   "results": [
+    "https://x.com/evocon2",
+    "https://x.com/evocon1",
+    "https://x.com/evocon",
+    "https://x.com/EvoconSrbija",
+    "https://x.com/DailyDarkWeb/status/2055809963038023869",
+    "https://x.com/",
+    "https://x.com/lubyllule/status/1785360802708377705"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Evocon",
+   "results": [
+    "https://www.linkedin.com/products/evocon-o--evocon/",
+    "https://ee.linkedin.com/company/evocon-o-",
+    "https://www.linkedin.com/company/evocon",
+    "https://uk.linkedin.com/company/evocon-o-",
+    "https://in.linkedin.com/company/evocon-technologies",
+    "https://za.linkedin.com/company/evocon-consulting",
+    "https://in.linkedin.com/company/evoconforums"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Evocon",
+   "results": [
+    "https://www.facebook.com/evoconoee/",
+    "https://www.facebook.com/evoconofficial/",
+    "https://www.facebook.com/evocon.srbija/",
+    "https://www.facebook.com/evocon.evocon/",
+    "https://www.facebook.com/evoconliveglobal/",
+    "https://www.facebook.com/evoconoee/posts/1206567521570684/",
+    "https://www.facebook.com/evo.con/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Evocon note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Evocon X 投稿",
+   "results": [
+    "https://x.com/evocon2",
+    "https://x.com/evocon",
+    "https://evocon.com/",
+    "https://www.instagram.com/evoconofficial/",
+    "https://www.youtube.com/@Evocon",
+    "https://www.instagram.com/evocon/",
+    "https://app.evocon.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

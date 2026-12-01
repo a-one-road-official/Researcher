@@ -1,0 +1,845 @@
+{
+ "name": "TMCシステム株式会社 本社ビル",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:15:10.710551+00:00",
+ "official_url": "https://www.tmcsystem.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "130名",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自社製品開発（定量加振機など） 精密試験機・実験観察機などの装置・試作機開発 機械設計 ソフトウェア開発 ハードウェア設計 Webサイト制作 製品の詳細を見る サービスの詳細を見る",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 〒210-0001 神奈川県川崎市川崎区本町1-6-1 TEL：044-211-6551　/FAX：044-211-4200 第一ビル 〒212-0012 神奈川県川崎市幸区中幸町3-28-2 TEL：044-555-6171　/FAX：044-211-4200",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社エム・イー",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "装置・ロボット・システム・デジタルマーケティングのオーダーメイドサービス",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "品種追加、検出設定がかんたん！多品種少量生産に適したAI外観検査装置！",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密試験機・実験観察機などの装置・試作機開発",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "川崎市産業振興財団 試作開発促進プロジェクト",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産に適した次世代の外観検査システムです",
+    "url": "https://www.tmcsystem.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産に適した外観検査装置が誕生！",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来の外観検査装置とは異なり、少量の画像データがあればNG判定を開始できます",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産に最適！1台で複数の検査項目に対応",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "既製品では解決が難しい場合は、外観検査装置のオーダーメイドをご提案しております",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種メーカー様のご要望に合わせて、生産設備や検査装置、試作開発機の装置開発を行います",
+    "url": "https://www.tmcsystem.co.jp/service/system.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作機の設計だけでなく、ものづくりや組み立てまで、まるごと対応可能！",
+    "url": "https://www.tmcsystem.co.jp/service/system.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望にお応えするシステムをオーダーメイド開発！",
+    "url": "https://www.tmcsystem.co.jp/service/software.html",
+    "pass": 1
+   },
+   {
+    "quote": "川崎市産業振興財団 試作開発促進プロジェクト",
+    "url": "https://www.tmcsystem.co.jp/research.html",
+    "pass": 1
+   },
+   {
+    "quote": "TMCシステムは、川崎市産業振興財団の試作開発促進プロジェクトに参加し、技術力の向上、産学共同研究開発の促進に貢献しています",
+    "url": "https://www.tmcsystem.co.jp/research.html",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの形状や検査内容、生産工程に合わせて、ロボット外観検査システムをオーダーメイドで設計・構築します",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "少量の良品画像で学習でき、データ準備の負担を抑えられます",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "既製品では解決が難しい場合は、外観検査装置のオーダーメイドをご提案しております",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "装置・ロボット・システム・デジタルマーケティングのオーダーメイドサービス",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多面・複雑形状の検査を自動化！ロボット外観検査ソリューション！",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "モバイルマニピュレータとは？AMRとロボットアームによる作業自動化の仕組みと導入ポイント",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製造現場では、人手不足への対応や生産性の向上を目的として、AMR（自律走行搬送ロボット）や産業用ロボ...",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "協働ロボットの活用シーン10選を工程別に解説｜産業用ロボットとの違いや導入のメリットも紹介",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製造現場の人手不足や品質の安定化、省人化への対応を進めるうえで、協働ロボットは有力な選択肢です",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型設計に精通したエンジニアならではの視点で、鋳造現場が抱える様々な課題に対してセンサーを用いた最適なソリューションをワンストップでご提供いたします",
+    "url": "https://www.tmcsystem.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "固定カメラを用いたAI外観検査から、ロボットアームによる多面・複雑形状の検査まで、ワークや生産工程に合わせた外観検査ソリューションをご提案します",
+    "url": "https://www.tmcsystem.co.jp/service/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "TMCシステムの金型設計・センサーソリューションとは",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型設計に精通したエンジニアならではの視点で、鋳造現場が抱える様々な課題に対して",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の金型設計部門は、自動車部品を中心とした設計サービスを提供しています",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "40年以上にわたる大手自動車メーカーでの設計業務で得た豊富な経験と高い技術で",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造現場が抱える様々な課題に対して、金型設計に精通したエンジニアが",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産中の金型及び周辺設備にセンサーを使用することで金型内部や設備の稼働状況を",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型内部を見える化することで金型故障の予兆を察知する",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型主要部のボルトにセンサーを取り付けることで、ボルト破断の予兆を検知する",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産中の金型表面温度をモニタリングすることで、金型温度起因による不良品の流出を防ぐ",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の最適温度管理／冷却の効果を監視できる",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "原因が特定できない金型不具合をセンサーで調査～特定する",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "押出し不良の原因を特定するために金型内部の応力状態を見える化する",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADを用いた金型設計を導入したい！",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD設計に必要な基準の作成から金型一式のモデル作成までサポートいたします",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型経験の豊富な技術者が、センサーシステムの導入提案から構築・設置までワンストップで対応いたします",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアームで多面・曲面・凹部を複数方向から撮像・AI判定",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内航空便の管制システムに関するプロジェクトに参画",
+    "url": "https://www.tmcsystem.co.jp/service/software.html",
+    "pass": 1
+   },
+   {
+    "quote": "多軸ロボット、光学スキャナ評価機、デジタルカメラ評価機などの組み込み系ソフトウェアの開発",
+    "url": "https://www.tmcsystem.co.jp/service/software.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載機器向けのコネクタや、医療機器の電源系コネクタの振動試験などで活用が可能となります",
+    "url": "https://www.tmcsystem.co.jp/research.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京医科歯科大学と連携開発の空気圧縮装置（エア・コンプレッサ）です",
+    "url": "https://www.tmcsystem.co.jp/research.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京医科歯科大学・川嶋研究室と共に、エネルギー関連機器、福祉機器など、様々な装置・機器の研究開発を行っています",
+    "url": "https://www.tmcsystem.co.jp/research.html",
+    "pass": 1
+   },
+   {
+    "quote": "本制度では、規模の大きい企業や医療法人等を対象とした「大規模法人部門」と、中小規模の企業や医療法人等を対象とした「中小規模法人部門」の2つの部門により、それぞれ「健康経営優良法人」を認定しています",
+    "url": "https://www.tmcsystem.co.jp/company/health.html",
+    "pass": 1
+   },
+   {
+    "quote": "アップサイクルは、輪ゴムピストルの改良型、モビールは宇宙や猫・ウサギなどをテーマにした飾りを加えて子供たちが選べるようにしました",
+    "url": "https://www.tmcsystem.co.jp/company/sdgs.html",
+    "pass": 1
+   },
+   {
+    "quote": "TMCシステムのロボット外観検査ソリューションとは",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアームの先端に搭載したカメラと照明を動かし、多面・曲面・凹部のあるワークを複数方向から撮像して、AIで欠陥の有無を判定します",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "TMCシステムのロボット外観検査ソリューションは、多方向撮像とAI判定により、こうした外観検査の課題解決を支援します",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの形状や検査内容、生産工程に合わせて、ロボット外観検査システムをオーダーメイドで設計・構築します",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの形状や検査箇所、要求タクトに応じて、ロボット、カメラ・照明、回転台、治具、搬送などを組み合わせ、最適な検査構成を設計します",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "3社連携によるロボット外観検査ソリューション",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット、カメラ、照明、治具、制御を一体設計し、各機器の連携や設備の立ち上げをスムーズに進めます",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "モバイルマニピュレータとは？AMRとロボットアームによる作業自動化の仕組みと導入ポイント",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製造現場では、人手不足への対応や生産性の向上を目的として、AMR（自律走行搬送ロボット）や産業用ロボ...",
+    "url": "https://www.tmcsystem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Struts/.NET Framework",
+    "url": "https://www.tmcsystem.co.jp/service/software.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/product/excitation.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/product/excitation.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/product/excitation_impulse.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/product/excitation_impulse.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/system.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/system.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/kyoutaisekkei.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/kyoutaisekkei.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/sketch.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/sketch.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/software.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/software.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/document.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/document.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/company/security.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/company/security.html",
+    "pass": 1
+   },
+   {
+    "quote": "資料請求・お問い合わせは、",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールフォームまたはお電話からお寄せください",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品の外観検査工程を自動化！小型設計なので既存ラインへの導入が可能です",
+    "url": "https://www.tmcsystem.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品を整列することなく、製品ロット番号の読取り、印字されている製造日付やシリアル番号、刻印の文字欠け、印字不良を自動検出できます",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "既製品では解決が難しい場合は、外観検査装置のオーダーメイドをご提案しております",
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンやウェアラブルデバイスなどをはじめ、様々な製品で使用されるモールド筐体",
+    "url": "https://www.tmcsystem.co.jp/service/kyoutaisekkei.html",
+    "pass": 1
+   },
+   {
+    "quote": "コネクタをはじめとした電気接点の劣化現象（ハンマリング微加振装置などの自社製品を用いた実験・研究成果）や",
+    "url": "https://www.tmcsystem.co.jp/research.html",
+    "pass": 1
+   },
+   {
+    "quote": "グリーン調達の推進、環境負荷の少ない製品の購入",
+    "url": "https://www.tmcsystem.co.jp/company/environment.html",
+    "pass": 1
+   },
+   {
+    "quote": "AI外観検査装置は、オリジナル製品としても取り扱っております",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   },
+   {
+    "quote": "既製品では解決が難しい場合は、外観検査装置のオーダーメイドをご提案しております",
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また樹脂成形筺体は型打合せを含めての対応も可能です",
+    "url": "https://www.tmcsystem.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "インパルスハンマの振り上げ角度の設定と先端チップ（材質）の組み合わせ等で、10Ｎ～数百Ｎと広範囲の加振力で試験が可能です",
+    "url": "https://www.tmcsystem.co.jp/product/excitation_impulse.html",
+    "pass": 1
+   },
+   {
+    "quote": "また樹脂成形筺体は型打合せを含めての対応も可能です",
+    "url": "https://www.tmcsystem.co.jp/service/kyoutaisekkei.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tmcsystem.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/automation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/plan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/product/appearance-inspection.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/product/excitation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/product/excitation_impulse.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/system.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/kyoutaisekkei.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/sketch.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/software.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/document.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/research.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/environment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/health.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/eruboshi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/security.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/company/sdgs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/service/automation/robot-appearance-inspection.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tmcsystem.co.jp/dcms_media/image/icon_excitation_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/dcms_media/image/icon_excitation_03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tmcsystem.co.jp/dcms_media/image/img_youtube_310.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2008300/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmc.co.jp/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tmc.ne.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmc.co.jp/contact2",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TMCシステム 本社ビル 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tmcsystem.co.jp/",
+    "https://www.tmcsystem.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2008300/",
+    "https://metoree.com/companies/18408/",
+    "http://tmcsystem.sakura.ne.jp/solution/system/index.html",
+    "https://mono.ipros.com/company/detail/2008300/category/74162/",
+    "https://en.tmcsystem.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMCシステム 本社ビル 会社概要 事業内容",
+   "results": [
+    "https://www.tmcsystem.co.jp/company/profile.html",
+    "https://www.tmcsystem.co.jp/",
+    "https://www.tmc.co.jp/corporate",
+    "https://kk-tmc.com/company",
+    "https://www.tmc-network.co.jp/enterprise.html",
+    "https://www.tmc.co.jp/business",
+    "https://www.tmc-network.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMCシステム 本社ビル お問い合わせ メール",
+   "results": [
+    "https://www.tmcsystem.co.jp/",
+    "https://tmc.ne.jp/contact/",
+    "https://www.tmc.co.jp/contact2",
+    "https://www.tmcsystem.co.jp/contact.html",
+    "https://tmc-tmc.co.jp/お問い合わせ/",
+    "https://www.tmc-network.co.jp/contact.html",
+    "https://www.tmc-st.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TMCシステム 本社ビル",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com TMCシステム 本社ビル",
+   "results": [
+    "https://x.com/magc2681927/status/1434427144378011653",
+    "https://x.com/TMCdigital_jp",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/tatatata1028/status/2127411591616618857",
+    "https://x.com/FLIGHTNZ/status/1608061573058428934",
+    "https://x.com/liquor_tmc/status/2084055190379053154",
+    "https://x.com/tatatata1028/status/2121801589975666721"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TMCシステム 本社ビル",
+   "results": [
+    "https://www.linkedin.com/company/tmc/",
+    "https://www.linkedin.com/company/tmc_60911/",
+    "https://jp.linkedin.com/company/tmc-marine",
+    "https://jp.linkedin.com/in/yusuke-matsumoto-72440536",
+    "https://sg.linkedin.com/company/tmc-marine",
+    "https://ca.linkedin.com/company/tmc-group-canada",
+    "https://pk.linkedin.com/company/tallymarks-consulting"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TMCシステム 本社ビル",
+   "results": [
+    "https://www.facebook.com/TMCシステム株式会社-606610796044803/",
+    "https://www.facebook.com/TMCシステム株式会社-256135681100700/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/ＴＭＣシステム-140381862665927/",
+    "https://www.facebook.com/tmcdigitaljp/",
+    "https://www.facebook.com/pages/東洋システム本社/119404818158469/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMCシステム 本社ビル note 社長",
+   "results": [
+    "https://www.tmcsystem.co.jp/company/",
+    "https://www.tmcsystem.co.jp/company/profile.html",
+    "https://www.tmc.co.jp/corporate/profile",
+    "https://tmsys.jp/company/",
+    "https://tmc-brains.co.jp/company/",
+    "https://www.tmc-network.co.jp/company.html",
+    "https://www.sysmex-tmc.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMCシステム 本社ビル X 投稿",
+   "results": [
+    "https://www.tmcsystem.co.jp/",
+    "https://www.tmcsystem.co.jp/company/",
+    "https://ja.nc-net.or.jp/company/87578/map/",
+    "https://x.com/kyodo_official/status/2127680994706944491",
+    "https://www.tmc-network.co.jp/home.html",
+    "https://ja.cybo.com/JP-biz/tmc-system-co",
+    "https://www.tmc-network.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式26頁／PDF・画像3件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式26頁／PDF・画像3件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式26頁／PDF・画像3件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,1049 @@
+{
+ "name": "IdentPro",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T11:14:13.196679+00:00",
+ "official_url": "https://identpro.de/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "identpro - Digital & Autonomous Intralogistics",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with you to optimize intralogistics through process automation!",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent delivery delays, wrong deliveries, production downtime due to inventory discrepancies. We make a significant contribution to increasing productivity through Industry 4.0. With the digital twin, our customers know the exact location of all goods in real time.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase Productivity:",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "identpro – is trusted by the best",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "solution we manage all processes in our production faster and better. We have all the information in real-time and the right information about all the goods in the warehouse at all times.”",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "At Hagemeister, it has improved that the whole process is more transparent. We have a record of every pallet. So immediately when it comes out of production, it is booked into the warehouse system. We have verified the loading, and we now have a better inventory. The Warehouse Execution System from identpro",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "has not only helped us manage our warehouse more efficiently but also optimized our processes and supported our company’s growth.”",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "by identpro creates a virtual image of your entire warehouse, accurate to the second and centimeter. In this way, all of the goods movements are tracked, controlled and optimized.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "You are currently viewing a placeholder content from",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": ". To access the actual content, click the button below. Please note that doing so will share data with third-party providers.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Accept required service and unblock content",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With full transparency to increase profits!",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete transparency of your warehouse: Precise real-time localization in your indoor & outdoor warehouse.​",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": ", we create complete real-time transparency in the warehouse. As a result, we increase the productivity of the entire warehouse fleet by 20-30%, ensuring faster turnaround times and 100% planning reliability.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Execution System: Your benefits, your prospects",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With WES, you’re making an investment decision that will pay for itself in less than a year. No downtime, no major project.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "no production stoppages, no multi-million-pound project",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Future-proof and scalable to additional locations:",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "20–30% increase in fleet productivity:",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud or on-premises:",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "maximum investment security, no proprietary systems (including omlox and VDA5050)",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "proven implementations at companies such as thyssenkrupp and Warsteiner",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "WES provides you with a comprehensive, real-time database of all goods movements. It is fed directly into the ERP system without any manual intermediate steps.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "before they spread throughout the supply chain",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "同社はこれらの脆弱性を排除することをIdentPro社に依頼します",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "それによりセンサは正確な位置データをリアルタイムで提供し、そのデータはIdentProソフトウェアで環境のデジタルツインへと統合されます",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro社キーアカウントマネージャーであるベネディクト・ハイネン氏はこう語ります",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "「IdentPro社のソフトウェアとSICKセンサを組み合わせることで、私たちはマイルストーンに到達しました",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "左から：ダニエル・ザラス（SICK社モバイルプラットフォーム部門キーアカウントマネージャー）、ベネディクト・ハイネン（Ident Pro社キーアカウントマネージャー）、ミヒャエル・ヴィルト（ティッセンクルップ・ラッセルシュタイン社テクニカルサービス&ロジスティクス担当副社長）",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro社とSICKの協力関係は、技術的な相乗効果がいかにプロセスに革命をもたらすかを示しています",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "「IdentPro社とは、互いに手を取り合いながら最適なソリューションを見つます",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Warsteiner & IdentPro",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "The Warsteiner Group is a successful family business with beer exports to over 60 countries, the leading position among German private breweries. The Warehouse Execution System, connected to SAP EWM, ensured complete transparency of full all stocks as well as deliveries. At the same time, empty runs were to be reduced and the handling of empties simplified for the forklift drivers.",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "Integration with SAP EWM, Partner: prismat",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "Outstanding product quality and constant process optimisation are central to the Warsteiner Group’s day-to-day business. As a result, they hold the top position in beer exports among German private breweries. In order to meet current and future requirements, a new control system for internal material flows was neccessary.",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "https://identpro.de/en/warsteiner-case/",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro Revenue 2024: $9M Est.",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro was founded in 2007 with the aim of eliminating the manual scanning of barcodes for the identification and localization of products in intralogistics",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro has not published its revenue. GetLatka estimates it at about $9M a year (October 2024).",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro CEO, founders & employees",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Wack founded IdentPro in 2007 and runs it as CEO. IdentPro had 23 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "What is IdentPro's revenue?",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates IdentPro's revenue at about",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does IdentPro have?",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Who is the CEO of IdentPro?",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "is the CEO of IdentPro and founded the company in 2007.",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Who founded IdentPro?",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "founded IdentPro in 2007.",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro Revenue 2024: $9M Est.",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro was founded in 2007 with the aim of eliminating the manual scanning of barcodes for the identification and localization of products in intralogistics",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro has not published its revenue. GetLatka estimates it at about $9M a year (October 2024).",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro CEO, founders & employees",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Wack founded IdentPro in 2007 and runs it as CEO. IdentPro had 23 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "What is IdentPro's revenue?",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates IdentPro's revenue at about",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does IdentPro have?",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "Who is the CEO of IdentPro?",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "is the CEO of IdentPro and founded the company in 2007.",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Warehouse Execution System",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "MCP: AI access to warehouse data",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Trend-setting software solution for unrivalled efficiency and transparency: from warehouse to management.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "identpro – is trusted by the best",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "solution we manage all processes in our production faster and better. We have all the information in real-time and the right information about all the goods in the warehouse at all times.”",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "At Hagemeister, it has improved that the whole process is more transparent. We have a record of every pallet. So immediately when it comes out of production, it is booked into the warehouse system. We have verified the loading, and we now have a better inventory. The Warehouse Execution System from identpro",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Manager,",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "has not only helped us manage our warehouse more efficiently but also optimized our processes and supported our company’s growth.”",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions for more efficiency in your warehouse",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We create full transparency in your warehouse",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "by identpro creates a virtual image of your entire warehouse, accurate to the second and centimeter. In this way, all of the goods movements are tracked, controlled and optimized.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We digitize directly in your warehouse",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Offering 100% real-time transparency, our solution enables AI-driven order distribution across your entire warehouse fleet. With our solution, you can control both forklift trucks and automated guided vehicles (AGVs)/autonomous mobile robots (AMR) in a route- and time-optimized manner. Thanks to open interfaces such as VDA 5050, it is possible to do this with any vehicle manufacturer.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Using our IoT sensor technology and the digital twin: 100% traceability of your warehouse movements is guaranteed.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Transparent Warehouse",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete transparency of your warehouse: Precise real-time localization in your indoor & outdoor warehouse.​",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": ", we create complete real-time transparency in the warehouse. As a result, we increase the productivity of the entire warehouse fleet by 20-30%, ensuring faster turnaround times and 100% planning reliability.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Execution System: Your benefits, your prospects",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "with technology already used by industry leaders",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "For the first time, WES gives you full control over your warehouse in real time. Your drivers can work more efficiently without having to learn new equipment or complicated processes.",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "identpro WAREHOUSE EXECUTION SYSTEM",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Your AI Now Knows Your Warehouse, Too",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you want to digitize your warehouse, gain more transparency and exploit the full potential of your resources?",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Warsteiner & IdentPro",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "The Warsteiner Group is a successful family business with beer exports to over 60 countries, the leading position among German private breweries. The Warehouse Execution System, connected to SAP EWM, ensured complete transparency of full all stocks as well as deliveries. At the same time, empty runs were to be reduced and the handling of empties simplified for the forklift drivers.",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "Tracking of pallets without scanning, empties handling, scan-free factory traffic",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "SAP WM® to SAP EWM® or a Fresh Start? Without Valid Warehouse Data, Nothing Works!",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ELA Container mobile room and building solutions",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse Management Software",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse Management Software",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ", we didn’t know exactly how many containers would actually be moved, where they would be located and when they could actually be loaded. The search was a big time consuming task for us. Now our specialised employees can concentrate on the essentials and no longer waste time by searching!”",
+    "url": "https://identpro.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "IdentPro Revenue 2024: $9M Est.",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro has not published its revenue. GetLatka estimates it at about $9M a year (October 2024).",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "All 5 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro CEO, founders & employees",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Wack founded IdentPro in 2007 and runs it as CEO. IdentPro had 23 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "What is IdentPro's revenue?",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates IdentPro's revenue at about",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does IdentPro have?",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro Revenue 2024: $9M Est.",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro has not published its revenue. GetLatka estimates it at about $9M a year (October 2024).",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "All 5 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro CEO, founders & employees",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Wack founded IdentPro in 2007 and runs it as CEO. IdentPro had 23 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "What is IdentPro's revenue?",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates IdentPro's revenue at about",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does IdentPro have?",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "identpro - Digital & Autonomous Intralogistics — Do you want to digitize your warehouse, gain more transparency and exploit the full potential of your resources? We at IdentPro support you in this endeavor and would like to shape with you the future of intralogistics. Schedule a personal consultation now!",
+    "url": "https://identpro.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "identpro Warehouse Execution System — Do you want to digitize your warehouse, gain more transparency and exploit the full potential of your resources? We at IdentPro support you in this endeavor and would like to shape with you the future of intralogistics. Schedule a personal consultation now!",
+    "url": "https://identpro.de/en/warehouse-execution-system/",
+    "pass": 3
+   },
+   {
+    "quote": "identpro - Join the digital intralogistics - LinkedIn 日本 — The company's innovative software ensures complete transparency in real time, optimizes warehouse processes and increases the efficiency of existing forklift trucks in the long term....",
+    "url": "https://jp.linkedin.com/company/identpro-joint-the-digital-intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "2D-LiDARセンサ技術によるティッセンクルップ・ラッセルシュタイン社... — そのスムーズなイントラロジスティクスは、ティッセンクルップ・ラッセルシュタイン社が80ヶ国以上に有する約400社の顧客への供給に重要な役割を果たしています。 同社はこれらの脆弱性を排除することをIdentPro社に依頼します。",
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "pass": 3
+   },
+   {
+    "quote": "We optimize intralogistics - identpro.de — Do you want to digitize your warehouse, gain more transparency and exploit the full potential of your resources? We at IdentPro support you in this endeavor and would like to shape with you the future of intralogistics. Schedule a personal consultation now!",
+    "url": "https://identpro.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "WES, RTLS, AMR & MCP: Technologies for Your Warehouse – identpro — Do you want to digitize your warehouse, gain more transparency and exploit the full potential of your resources? We at IdentPro support you in this endeavor and would like to shape with you the future of intralogistics. Schedule a personal consultation now!",
+    "url": "https://identpro.de/en/technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "References – identpro — Do you want to digitize your warehouse, gain more transparency and exploit the full potential of your resources? We at IdentPro support you in this endeavor and would like to shape with you the future of intralogistics. Schedule a personal consultation now!",
+    "url": "https://identpro.de/en/digital-solutions-intralogistics/",
+    "pass": 3
+   },
+   {
+    "quote": "Smart tracking of goods of any kind - identpro.de — Specially developed for the automotive, food, chemical and construction industries (and many more), identpro ensures seamless integration of forklift trucks and first-class transparency in your intralogistics.",
+    "url": "https://identpro.de/en/solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "identpro - Digital & Autonomous Intralogistics — Offering 100% real-time transparency, our solution enables AI-driven order distribution across your entire warehouse fleet. With our solution, you can control both forklift trucks and automated guided vehicles (AGVs)/autonomous mobile robots (AMR) in a route- and time-optimized manner.",
+    "url": "https://identpro.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A+C Plastic Case Study - identpro.de — A+C Plastic relies on the Warehouse Execution System (WES) from identpro with the integrated 3D forklift guidance system for the continuous and automatic tracking of finished and semi-finished products.",
+    "url": "https://identpro.de/en/ac-plastic-case/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Warsteiner & IdentPro — Using an application specially developed by IdentPro to meet the requirements of the beverage industry, four clicks on the forklift terminal are all it takes to collect empties.",
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro | Top Robotics Company-2021 — A case study from a BMW distribution center for the IdentPro WES solution show two-step transport orders for pallets from a 14-meter high rack to a tugger train area.",
+    "url": "https://www.cioapplicationseurope.com/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro Revenue 2024: $9M Est. ARR (Bootstrapped) - LATKA — Dec 23, 2024 · IdentPro 2024 estimated revenue: $9M ARR (up from $5.4M in 2023). Bootstrapped (no outside funding). 23 employees. Founded 2007 Updated Dec 23, 2024.",
+    "url": "https://getlatka.com/companies/identpro",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, acquisitions, investors, and executives for IdentPro. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/442380-34",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro — Company Profile | The Company Check — IdentPro develops advanced software for warehouse execution systems, utilizing digital twins and IoT sensors to track and optimize inventory movements in real time.",
+    "url": "https://www.thecompanycheck.com/company/b/identpro/247631ea5e034fda8",
+    "pass": 3
+   },
+   {
+    "quote": "How IdentPro hit $9M revenue with a 23 person team in 2024. — IdentPro CEO Michael Wack shares how IdentPro grew to $9M over the past 18 years. IdentPro has bootstrapped. See IdentPro growth here.",
+    "url": "https://getlatka.com/companies/identpro/vs/bankerslab",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro - 2025 Company Profile, Team & Competitors - Tracxn — Sep 17, 2026 · IdentPro is an unfunded company based in Troisdorf (Germany), founded in 2007 by Michael Wack. It operates as a Provider of AGVs and forklift management systems. IdentPro has not raised any funding yet. The company has 741 active competitors, including 158 funded and 65 that have exited.",
+    "url": "https://tracxn.com/d/companies/identpro/__oPJAos5wf7UO6yFylXwGZ0Qbg4vN67EYmaiDhUEvF8g",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "IdentPro (@IdentPro_) / Posts / X IdentPro entwickelt und implementiert digitale Lösungen für eine scan-freie Intralogistik mit Staplern und autonomen Fahrzeugen. Mehr auf identpro.de.",
+    "url": "https://x.com/IdentPro_",
+    "pass": 3
+   },
+   {
+    "quote": "#Weihnachten2020 #GutenRutsch #BleibenSieGesund IdentPro (@IdentPro_). #Weihnachten2020 #GutenRutsch #BleibenSieGesund IdentProIdentPro_ Dec 14 #Weihnachten2020 #GutenRutsch #BleibenSieGesund 💬0 🔄0 🤍0 0 📎",
+    "url": "https://x.com/IdentPro_/status/1338743390456995841",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "identpro - Join the digital intralogistics | LinkedIn About us identpro was founded with the mission of sustainably automatizing the intralogistics of every company with digital solutions.",
+    "url": "https://www.linkedin.com/company/identpro-joint-the-digital-intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Wack – Geschäftsführer identpro | LinkedInDr. Martin Welp – Troisdorf, Nordrhein-Westfalen, Deutschland ...Proud to be part of the expansion of IdentPro | Erik Van Rikxoort++ NEWS: IdentPro eröffnet Tochtergesellschaft in den USA ...Manual checks ≠ accurate data! How often does your team ... Geschäftsführer identpro · Berufserfahrung: identpro Systems GmbH · Ausbildung: Rheinische Friedric",
+    "url": "https://de.linkedin.com/in/michael-wack-17631a3a",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Martin Welp – Troisdorf, Nordrhein-Westfalen, Deutschland ...Proud to be part of the expansion of IdentPro | Erik Van Rikxoort++ NEWS: IdentPro eröffnet Tochtergesellschaft in den USA ...Manual checks ≠ accurate data! How often does your team ... Identpro delivers the digital twin of any industrial warehouse just by following the… · Ort: Troisdorf · 500+ Kontakte auf LinkedIn. Sehen Sie sich d",
+    "url": "https://de.linkedin.com/in/martinwelp",
+    "pass": 3
+   },
+   {
+    "quote": "Proud to be part of the expansion of IdentPro | Erik Van Rikxoort Erik van Rikxoort (President CEO, IdentPro-USA): \"With the opening of our office in the US we will have a stable base in the USA, this will enable IdentPro to support our customers in the US.",
+    "url": "https://cr.linkedin.com/posts/erik-van-rikxoort-a3b8512_proud-to-be-part-of-the-expansion-of-identpro-activity-7001893568831180802-tj35",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "IdentPro GmbH | Troisdorf - Facebook May 15, 2022 · IdentPro GmbH, Troisdorf. 3 followers. IdentPro wurde 2007 mit dem Ziel gegründet, das manuelle Scannen von Barcodes zur Identifikation und Lokalisierung...",
+    "url": "https://www.facebook.com/p/IdentPro-GmbH-100083451008156/",
+    "pass": 3
+   },
+   {
+    "quote": "IdentPro | Troisdorf - Facebook Apr 11, 2023 · IdentPro, Troisdorf. 3 likes. Wir optimieren gemeinsam mit Ihnen die Intralogistik und bringen volle Transparenz in Ihre Prozesse!",
+    "url": "https://www.facebook.com/identprogmbh/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://identpro.de/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/identpro-joint-the-digital-intralogistics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-trend.jp/ids-ips/article/257-0027",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technopro.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiden-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syspro.com/customer-success/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cioapplicationseurope.com/identpro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/identpro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/442380-34",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/identpro/247631ea5e034fda8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/identpro#competitors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/IdentPro_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IdentPro_/status/1338743390456995841",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/identpro-joint-the-digital-intralogistics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/michael-wack-17631a3a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/martinwelp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cr.linkedin.com/posts/erik-van-rikxoort-a3b8512_proud-to-be-part-of-the-expansion-of-identpro-activity-7001893568831180802-tj35",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/IdentPro-GmbH-100083451008156/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/identprogmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IdentPro 日本 導入",
+   "results": [
+    "https://identpro.de/en/",
+    "https://identpro.de/en/warehouse-execution-system/",
+    "https://jp.linkedin.com/company/identpro-joint-the-digital-intralogistics",
+    "https://www.sick.com/jp/ja/blog/sick-sensor-blog/2d-lidar/w/blog-warehouse-management-thyssenkrupp",
+    "https://www.dnp.co.jp/biz/case/detail/20176662_4968.html",
+    "https://www.idnet.co.jp/case/",
+    "https://www.indexpro.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IdentPro 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://it-trend.jp/ids-ips/article/257-0027",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.technopro.com/en/",
+    "https://www.aiden-jp.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.technoproholdings.com/",
+    "https://www.idnet.co.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IdentPro Japan",
+   "results": [
+    "https://identpro.de/en/company/",
+    "https://identpro.de/en/technologies/",
+    "https://identpro.de/en/digital-solutions-intralogistics/",
+    "https://identpro.de/en/solutions/",
+    "https://identpro.de/en/",
+    "https://jp.linkedin.com/company/identpro-joint-the-digital-intralogistics",
+    "https://www.technopro.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IdentPro manufacturing customer case study",
+   "results": [
+    "https://identpro.de/en/ac-plastic-case/",
+    "https://www.syspro.com/customer-success/",
+    "https://www.dortmund.empack-messen.de/en/news/case-study-warsteiner-identpro-74578/",
+    "https://www.cioapplicationseurope.com/identpro",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://humanoidrobotinnovationhub.com/en/company/identpro",
+    "https://identpro.de/en/jaco-case/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IdentPro white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IdentPro founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/identpro",
+    "https://pitchbook.com/profiles/company/442380-34",
+    "https://www.thecompanycheck.com/company/b/identpro/247631ea5e034fda8",
+    "https://getlatka.com/companies/identpro/vs/bankerslab",
+    "https://tracxn.com/d/companies/identpro/__oPJAos5wf7UO6yFylXwGZ0Qbg4vN67EYmaiDhUEvF8g",
+    "https://www.cbinsights.com/company/identpro",
+    "https://www.crunchbase.com/organization/identpro-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com IdentPro",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com IdentPro",
+   "results": [
+    "https://x.com/IdentPro_",
+    "https://about.x.com/en",
+    "https://x.com/",
+    "https://x.com/IdentPro_/status/1338743390456995841",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/mayputellas_11/status/2114900078074970266",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com IdentPro",
+   "results": [
+    "https://www.linkedin.com/company/identpro-joint-the-digital-intralogistics",
+    "https://de.linkedin.com/in/michael-wack-17631a3a",
+    "https://de.linkedin.com/in/martinwelp",
+    "https://cr.linkedin.com/posts/erik-van-rikxoort-a3b8512_proud-to-be-part-of-the-expansion-of-identpro-activity-7001893568831180802-tj35",
+    "https://nl.linkedin.com/posts/identpro-joint-the-digital-intralogistics_warehouse-europe-ceo-activity-7001186894269005824-_Wbf",
+    "https://www.linkedin.com/posts/identpro-joint-the-digital-intralogistics_whats-the-difference-in-lidar-technology-activity-7314929056607555585-jVie",
+    "https://www.linkedin.com/posts/identpro-joint-the-digital-intralogistics_manual-checks-accurate-data-how-often-activity-7391088725558132736-RpjT"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com IdentPro",
+   "results": [
+    "https://www.facebook.com/p/IdentPro-GmbH-100083451008156/",
+    "https://www.facebook.com/identprogmbh/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/FilmetricsCorporation/videos/identpro-lilo-secures-employee-log-ins-and-log-outs-using-facial-recognition-tec/217851259530100/",
+    "https://www.facebook.com/FilmetricsCorporation/posts/identpro-lilo-secures-employee-log-ins-and-log-outs-using-facial-recognition-tec/2623554984634918/",
+    "https://www.facebook.com/FilmetricsCorporation/posts/identpro-lilo-secures-employee-log-ins-and-log-outs-using-facial-recognition-tec/2629162517407498/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IdentPro note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.cbinsights.com/company/identpro/people",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IdentPro X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "name": "CSM MACHINERY",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T11:44:46.145259+00:00",
+ "official_url": "https://csm-machinery.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AS WELDED TUBE PRODUCTION",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "HEAT TREATED TUBE PRODUCTION",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Innovative and Efficient Solutions to Meet Every Production Requirement",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "At CSM MACHINERY, we specialise in designing and manufacturing industrial machinery for the production of stainless steel tubes, electric heating elements, and tube cutting systems. Choose the best solutions for your business.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The latest on the CSM coiling machine: video, datasheet and in-depth insights.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "THE PRODUCTION PROCESS",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Every stage of production and the machines behind it, from a single range.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our team works closely with customers to select the right machinery, guiding each project step by step and providing the most suitable solutions.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our specialised technicians are ready to support your machinery fleet with performance upgrades and comprehensive overhauls.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Ongoing training and specialised courses ensure immediate machine usability and thorough preparation of professional operators.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Perfect cutting and continuous winding: precision you can see from the very first coil",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "In the production of electric heating elements, the quality of a coil is determined at two moments: when it is wound and …",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Real-Time Wire Resistance Measurement: The Precision Advantage Behind Every CSM Coil",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Every coil on target: fewer rejects, less wasted wire, zero manual measurement. When it comes to producing resistive coils, whether for heating …",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Innovation is the engine that drives progress. Research is the fuel that keeps it running. And collaboration is the spark that ignites …",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM MACHINERY is a company of CSM GROUP specialized in the manufacturing of machines for the production of stainless steel tubes, electric heating elements, and tube cutting, for over 40 years.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "As welded tube production",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Heat treated tube production",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "I consent to the processing of personal data as described in the",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Macchine per produrre resistenze elettriche",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MACCHINE PER PRODURRE TUBO INOX",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRODUZIONE DI TUBO CRUDO",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRODUZIONE DI TUBO RICOTTO",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Macchine per produrre tubo in acciaio inossidabile",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Soluzioni innovative ed efficienti per soddisfare ogni tipo di esigenza produttiva",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In CSM MACHINERY ci distinguiamo per la progettazione e la fabbricazione di macchinari industriali per la produzione di tubi in acciaio inox, di resistenze elettriche e per tagliare tubo. Scegli le soluzioni migliori per il tuo business.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Le ultime novità della spiralatrice CSM: video, scheda tecnica e approfondimenti.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "IL PROCESSO PRODUTTIVO",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tutte le fasi di produzione e le macchine per realizzarle, in un’unica gamma.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Il nostro staff esamina con i clienti la scelta del macchinario, guida passo passo il progetto e propone le soluzioni più opportune.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Offriamo servizi di manutenzione e riparazione programmando piani personalizzati per assicurare che i tuoi macchinari lavorino sempre al massimo delle loro potenzialità.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "I nostri tecnici specializzati sono al tuo fianco per intervenire sulla produttività del tuo parco macchine.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Formazione continua e training specializzato per l’uso immediato delle macchine e la professionalità degli operatori.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Taglio perfetto e avvolgimento continuo: la precisione che si vede già dalla prima spirale",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nella produzione di resistenze elettriche, la qualità di una spirale si misura in due momenti: quando viene avvolta e quando viene tagliata. …",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Misurazione in tempo reale della resistenza del filo: il vantaggio di precisione dietro ogni spirale CSM",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ogni spirale nel valore ohmico giusto: meno scarti, meno filo sprecato, zero misurazioni manuali. Quando si producono spirali resistive, che siano destinate …",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "L’innovazione è il motore che alimenta il progresso. La ricerca è il carburante che lo fa funzionare. E la collaborazione è l’innesco …",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM MACHINERY è un’azienda di CSM GROUP specializzata nella realizzazione di macchinari per la produzione di tubo in acciaio inox, di resistenze elettriche e per tagliare tubo, da oltre 40 anni.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "macchine per produrre resistenze elettriche",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Produzione di tubo crudo",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Produzione di tubo ricotto",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "I consent to the processing of personal data as described in the",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AS WELDED TUBE PRODUCTION",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "HEAT TREATED TUBE PRODUCTION",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": ". The intuitive process involves manual loading and the delivery of low-voltage current via electrodes connected to a transformer.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "allows for processing heating elements of varying lengths.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "Although it does not remove residual moisture from the elements, which requires a de-hydration or moisture removal cycle, the electrical annealing machines from CSM represent an",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "optimal low cost solution for small-scale production.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "when the appropriate temperature is reached.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "TWO ELECTRODE HOLDERS DESIGNED FOR COOLING THE RESISTORS BY WATER SPRAYING",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "Prometer with temperature sensor and control and visualization unit. This system for the control of the temperature is not affected by variations in tube materials or tube wall thickness. The preset temperature can be changed quickly using the operator interface, and the machine allows the operator to program the preset temperature in Celsius or Fahrenheit.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "by water jets when the flow of current cycle is over. The water used to cool the elements is the same used for cooling the cables and transformers. After being sprayed on the element (to cool it) the water is collected and drained out.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "The transformer is made of first quality, insulated and magnetic steel sheet, completely impregnated in epoxy resins and it is water cooled.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover the other products in our range",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM MACHINERY is a company of CSM GROUP specialized in the manufacturing of machines for the production of stainless steel tubes, electric heating elements, and tube cutting, for over 40 years.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "As welded tube production",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "Heat treated tube production",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "I consent to the processing of personal data as described in the",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "HEATING ELEMENTS MANUFACTURING MACHINES",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "STAINLESS STEEL TUBE MANUFACTURING MACHINES",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Stainless Steel Tube Manufacturing Machines",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Heating Element Manufacturing Machines",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "At CSM MACHINERY, we specialise in designing and manufacturing industrial machinery for the production of stainless steel tubes, electric heating elements, and tube cutting systems. Choose the best solutions for your business.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing facilities",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our specialised technicians are ready to support your machinery fleet with performance upgrades and comprehensive overhauls.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Ongoing training and specialised courses ensure immediate machine usability and thorough preparation of professional operators.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "OAKLEY INDUSTRIAL MACHINERY INC.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM MACHINERY is a company of CSM GROUP specialized in the manufacturing of machines for the production of stainless steel tubes, electric heating elements, and tube cutting, for over 40 years.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "In CSM MACHINERY ci distinguiamo per la progettazione e la fabbricazione di macchinari industriali per la produzione di tubi in acciaio inox, di resistenze elettriche e per tagliare tubo. Scegli le soluzioni migliori per il tuo business.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OAKLEY INDUSTRIAL MACHINERY INC.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HEATING ELEMENTS MANUFACTURING MACHINES",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "STAINLESS STEEL TUBE MANUFACTURING MACHINES",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "OAKLEY INDUSTRIAL MACHINERY INC.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM MACHINERY is a company of CSM GROUP specialized in the manufacturing of machines for the production of stainless steel tubes, electric heating elements, and tube cutting, for over 40 years.",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@csmmachinery.com",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "info@csmmachinery.com",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "info@csmmachinery.com",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Soluzioni innovative ed efficienti per soddisfare ogni tipo di esigenza produttiva",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CSM MACHINERY - Solutions for Heating Elements and Tube Cutting — At CSM MACHINERY, we specialise in designing and manufacturing industrial machinery for the production of stainless steel tubes, electric heating elements, and tube cutting systems.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM MACHINERY - Soluzioni per Resistenze Elettriche e Taglio Tubo — In CSM MACHINERY ci distinguiamo per la progettazione e la fabbricazione di macchinari industriali per la produzione di tubi in acciaio inox, di resistenze elettriche e per tagliare tubo.",
+    "url": "https://www.csmmachinery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Electrical spot annealing - CSM MACHINERY — CSM MACHINERY’s annealing system is the ideal solution for the heat treatment of heating elements. The intuitive process involves manual loading and the delivery of low-voltage current via electrodes connected to a transformer. Clamping electrodes facilitate quick diameter changes, while the manual movement of the component allows for processing heating ",
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM MACHINERY - Solutions for Heating Elements and Tube Cutting — Over 45 years of experience in the manufacture of machinery for the production of heating elements, stainless steel tubes and tube cutting.",
+    "url": "https://www.csmmachinery.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM Machinery - Crunchbase Company Profile & FundingCSM – Industry Ranking & Company Valuation – 2026CSM America Revenue, Funding & ValuationCSM Manufacturing Inc Revenue, Funding & ValuationCSM Fastener Products Company – Funding, Acquisitions & Key Ri…CSM Industry - Crunchbase Company Profile & FundingCSM Manufacturing Corp. Information - RocketReach — CSM Machinery is a manufacturer of machiner",
+    "url": "https://www.crunchbase.com/organization/csm-machinery",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CSM MACHINERY - LinkedIn Part of CSM GROUP, CSM MACHINERY has been developing and manufacturing machinery to produce heating elements and stainless steel tubes for almost 40 years. Expertise, qualified personnel ...",
+    "url": "https://www.linkedin.com/company/csmmachinery",
+    "pass": 3
+   },
+   {
+    "quote": "CSM - Máquinas e Equipamentos para Construção Civil e ... Founded in 1979, CSM stands out in the manufacturing of machinery and equipment for civil construction, material handling and power generation plants in general.",
+    "url": "https://www.linkedin.com/company/csmequipamentos",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CS Machinery Sales Ltd | Inverness - FacebookCSM Machineries - FacebookCSM Machineries - FacebookCSM Services - Crane, Skips & Machinery - FacebookCSM Machinery - Facebook喬陞機器股份有限公司 CSM, Chiao Sheng Machinery Co., Ltd.Cs Services & Machinery Sdn Bhd - Facebook 4 days ago · CS Machinery Sales Ltd, Inverness. 3,392 followers · 41 talking about this · 4 were here. New and Used Volvo Excavators, Avant",
+    "url": "https://www.facebook.com/CSMSalesLtd/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM Machineries - Facebook CSM Machinery is your one-stop destination for complete commercial kitchen solutions. From Momo Business Setup to Ice Cream Parlour Setup, we offer a wide range of premium commercial kitchen equipment under one roof. Whether you're a new entrepreneur or expanding your existing business, CSM has everything you need to succeed. 🌟 Products ...",
+    "url": "https://www.facebook.com/p/CSM-Machineries-61584732668955/",
+    "pass": 3
+   },
+   {
+    "quote": "CSM Services - Crane, Skips & Machinery - Facebook Mar 19, 2026 · CSM Services - Crane, Skips & Machinery. 134 followers. We offer Crane and skips Services. We also hire Generators and many other power tools.",
+    "url": "https://www.facebook.com/people/CSM-Services-Crane-Skips-Machinery/100063510193510/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://csm-machinery.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.csmmachinery.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ad-hzm.co.jp/solution/bridge/detail_04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tubebender.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.csmmachinery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sunmachinery.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chori-machinery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://csm1.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.csmmachinery.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.csmmachinery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/50072-chiao-sheng-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/brands/csm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/csm/case-study/jcb-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.csmmachinery.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/csm/case-study/land-rover-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.csm.tech/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/csm-machinery",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/csm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/csm-america-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/csm-manufacturing-inc-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/csmmachinery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/csmequipamentos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CSMSalesLtd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/CSM-Machineries-61584732668955/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/CSM-Services-Crane-Skips-Machinery/100063510193510/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CSM MACHINERY 日本 導入",
+   "results": [
+    "https://www.csmmachinery.com/en/",
+    "https://www.ad-hzm.co.jp/solution/bridge/detail_04/",
+    "http://www.tubebender.com.tw/",
+    "https://www.csmmachinery.com/",
+    "https://www.nice-design.co.jp/portfolio/csmj-1/",
+    "https://csm1.co.jp/",
+    "https://j-csm.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CSM MACHINERY 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.sunmachinery.co.jp/",
+    "https://www.csmmachinery.com/en/p/electrical-spot-annealing/",
+    "https://www.chori-machinery.com/",
+    "https://csm1.co.jp/",
+    "https://cmscorp.com/japan/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://wsmtechnology.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CSM MACHINERY Japan",
+   "results": [
+    "https://www.csmmachinery.com/en/",
+    "https://www.csmmachinery.com/",
+    "https://www.machinetools.com/en/companies/50072-chiao-sheng-machinery-co-ltd",
+    "https://www.machinetools.com/en/brands/csm",
+    "http://www.csm.co.kr/EN/products/heavy.php",
+    "https://tubebender.com.tw/",
+    "https://j-csm.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CSM MACHINERY manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/csm/case-study/jcb-customer-case-study",
+    "https://www.csmmachinery.com/en/",
+    "https://www.casestudies.com/company/csm/case-study/land-rover-customer-case-study",
+    "https://www.csm.tech/casestudies",
+    "http://csmmfg.net/",
+    "https://csmpractice.com/success-cases/",
+    "https://csmindustrial.com/case-studies/",
+    "https://zenoot.com/articles/case-study-csm-at-the-forefront-of-using-automation-with-its-laser-cutting-machines/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CSM MACHINERY white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CSM MACHINERY founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/csm-machinery",
+    "https://compworth.com/company/csm",
+    "https://prospeo.io/c/csm-america-revenue",
+    "https://prospeo.io/c/csm-manufacturing-inc-revenue",
+    "https://compworth.com/company/csm-fastener-products-company",
+    "https://www.crunchbase.com/organization/csm-industry",
+    "https://rocketreach.co/csm-manufacturing-corp-profile_b46a21f5fc5c8e58"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CSM MACHINERY",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/suke_maru/n/n411b1fd5d807",
+    "https://note.com/contest/創作大賞2026",
+    "https://note.com/hirokimiyano",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/coreinsight/n/n35f50511abd3",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CSM MACHINERY",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com CSM MACHINERY",
+   "results": [
+    "https://www.linkedin.com/company/csmmachinery",
+    "https://www.linkedin.com/company/csmequipamentos",
+    "https://cm.linkedin.com/company/csm-industry",
+    "https://br.linkedin.com/company/csmtube",
+    "https://tw.linkedin.com/company/csmtubebender",
+    "https://br.linkedin.com/company/csmgroup-stainlessbonds",
+    "https://it.linkedin.com/in/emiliano-marcon-01173122b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CSM MACHINERY",
+   "results": [
+    "https://www.facebook.com/CSMSalesLtd/",
+    "https://www.facebook.com/p/CSM-Machineries-61584732668955/",
+    "https://www.facebook.com/profile.php/?id=61584732668955",
+    "https://www.facebook.com/people/CSM-Services-Crane-Skips-Machinery/100063510193510/",
+    "https://www.facebook.com/CSM-Machinery-304567506066745/",
+    "https://www.facebook.com/CSMTubeBender/",
+    "https://www.facebook.com/Csservicesmachinery/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CSM MACHINERY note 社長",
+   "results": [
+    "https://www.csmmachinery.com/en/",
+    "https://www.csmmachinery.com/",
+    "https://www.cosmo.co.jp/company/president/",
+    "https://note.com/wise_bobcat3694",
+    "https://csm-it.co.jp/company/greeting/",
+    "https://cmj.citizen.co.jp/company/",
+    "https://www.mcmachinery.co.jp/about/top/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CSM MACHINERY X 投稿",
+   "results": [
+    "https://www.csmmachinery.com/en/",
+    "https://x.com/CSM_ai",
+    "https://www.csmmachinery.com/",
+    "http://csm.co.kr/EN/",
+    "https://x.com/hapimashi0131",
+    "https://www.csmne.com/",
+    "http://www.csm.co.kr/index.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

@@ -1,0 +1,419 @@
+{
+ "name": "東摩工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T11:06:09.171821+00:00",
+ "official_url": "http://www.to-ma.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "千葉県船橋市南海神1-5-4",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "お客様からの図面に基づき多種多様な部品の製造や寸法、材料との品質要求の高い部品製造を行っています。 手のひらサイズの部品から　10ton程度の部品まで対応する生産設備を有し鍛鋼品、鋳造品，製缶品の手配から機械試験・非破壊試験品の対応も行っております。",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　中村 聰",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "ＮＣターニングセンターをロボットとともに導入",
+    "url": "https://www.to-ma.jp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "→プレス金型一式、インペラ、各種ステンレス製品",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造装置を安心して長期利用していただくために",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "東摩工業 株式会社 - TO-MA — 東摩工業 株式会社 - TO-MA 東摩工業株式会社 https://www.to-ma.jp",
+    "url": "https://www.to-ma.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業 | 企業 情報 | イプロスものづくり — 東摩工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業 株式 会社 | 加工 会社 ナビ - 営業製作所 — 東摩工業 株式 会社 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 東京都の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/tGRkPojmXXJH",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業 株式 会社 様 | EOSL製品の引き継ぎ保守 — 東摩工業 株式 会社 様 | EOSL製品の引き継ぎ保守 シェアード・ソリューション・サービス https://www.3scom.jp > voice > to-makogyo",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業 株式 会社 の採用・求人 情報 -engage - エンゲージ — 東摩工業 株式 会社 の採用・求人 情報 -engage - エンゲージ エンゲージ https://en-gage.net > to-ma_saiyo",
+    "url": "https://en-gage.net/to-ma_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "採用 情報 - 東摩工業 株式 会社 — 採用 情報 - 東摩工業 株式 会社 東摩工業株式会社 https://to-ma.jp > recruit",
+    "url": "https://to-ma.jp/recruit.html",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー - 東摩工業 株式会社 — プライバシーポリシー - 東摩工業 株式会社 東摩工業株式会社 https://www.to-ma.jp > privacy",
+    "url": "https://www.to-ma.jp/privacy.html",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業 株式会社様 | EOSL製品の引き継ぎ保守 — 東摩工業 株式会社様 | EOSL製品の引き継ぎ保守 シェアード・ソリューション・サービス https://www.3scom.jp > voice > to-makogyo",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業 | 企業情報 | イプロスものづくり — 東摩工業 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業 株式会社 | 加工会社ナビ - 営業製作所 — 東摩工業 株式会社 | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 東京都の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/tGRkPojmXXJH",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   },
+   {
+    "quote": "→プレス金型一式、インペラ、各種ステンレス製品",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   },
+   {
+    "quote": "東摩工業株式会社様 | EOSL製品の引き継ぎ保守、パーツ システム販売、修理",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "｢PCの寿命｣～有寿命製品の延命対策について～",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "EOSL製品の引き継ぎ保守、",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "→非鉄：銅、チタン、アルミニウム合金、銅合金、その他各種",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "素材選定から加工方法、多品種少量など、さまざまなご要望に対応、ご提案することにより、一貫したサポートを行います",
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量・単品製造を得意としており、素材選定や加工方法の提案にも応じています",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "具体的なやりとりはシステム構成書を送り、電話・メールでの詳細を詰めお見積りを出していただきました",
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.to-ma.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.to-ma.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.to-ma.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.to-ma.jp/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.to-ma.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://shinko56.com/trial.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kishimotokogyo.co.jp/archives/prototyping-massproduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/tGRkPojmXXJH",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3scom.jp/voice/to-makogyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2032975/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東摩工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://shinko56.com/trial.html",
+    "https://kishimotokogyo.co.jp/archives/prototyping-massproduction/",
+    "https://www.to-ma.jp/",
+    "https://shinko56.com/rubber.html",
+    "https://www.onogomu.co.jp/cutting/",
+    "https://tsutsumi-seisaku.com/product-prastic",
+    "https://www.zen.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/technology/64-2.html",
+    "http://www.to-ma.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "東摩工業 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2032975/",
+    "https://eigyo-mfg.com/service/navi/company/tGRkPojmXXJH",
+    "https://www.3scom.jp/voice/to-makogyo.html",
+    "https://en-gage.net/to-ma_saiyo/",
+    "https://to-ma.jp/recruit.html",
+    "https://salesnow.jp/db/companies/jcbvnb56sjfjj46xd",
+    "https://www.fkbm.jp/companyD.php?CD=20183160",
+    "https://www.buffett-code.com/company/arae80xbeh/",
+    "https://edogawanavi.jp/shop/601636/",
+    "http://www.to-ma.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東摩工業 お問い合わせ メール",
+   "results": [
+    "https://www.to-ma.jp/privacy.html",
+    "https://www.3scom.jp/voice/to-makogyo.html",
+    "https://mono.ipros.com/company/detail/2032975/",
+    "https://eigyo-mfg.com/service/navi/company/tGRkPojmXXJH",
+    "https://www.azuma-glass.com/contact/",
+    "https://www.fkbm.jp/companyD.php?CD=20183160",
+    "https://www.to-ma.jp/",
+    "https://www.higashi-kogyo.jp/contact/",
+    "https://azuma-indy.com/contact/",
+    "https://www.to-ma.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 東摩工業",
+   "results": [
+    "https://note.com/magical_logic/n/n20ce045d92b0",
+    "https://note.com/shira_kami_nikoa/n/nbb33bfdfbdbd",
+    "https://note.com/clipcorporation/n/n7e6c861e4299",
+    "https://note.com/tahid_rugby/n/n5bedcaa4b4a8",
+    "https://note.com/oginoyasuo/n/ne0e6c1258da5",
+    "https://note.com/marketriver/n/n0c895650b329",
+    "https://note.com/jsce/n/na4323442d8e1",
+    "https://note.com/singaku_1785/n/n423870e5199c",
+    "https://note.com/naraclub/n/n65c9ed128e96",
+    "https://note.com/cotocotocotocoto/n/n1872fe72fa06"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 東摩工業",
+   "results": [
+    "https://x.com/tmkhnm1986/status/1530176354573897729",
+    "https://x.com/TH_Reuse",
+    "https://x.com/Yomo_Kodan",
+    "https://x.com/sadmachine730",
+    "https://x.com/1103pushforward",
+    "https://x.com/tsumiki_volley",
+    "https://x.com/eva_imgmap",
+    "https://x.com/nun3go/all",
+    "https://x.com/kanashinnaka",
+    "https://x.com/RO_Emb_Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 東摩工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Phoebe/Wang/tw-0-%E5%8F%B0%E7%81%A3",
+    "https://jp.linkedin.com/in/mayumi-hirano-411518100",
+    "https://www.linkedin.com/pub/dir/%E5%89%8D%E7%94%B0/%E5%89%8D%E7%94%B0",
+    "https://jp.linkedin.com/in/ikuomisao",
+    "https://hk.linkedin.com/in/ivan-cheng-78a3792b1",
+    "https://jp.linkedin.com/in/yukariminai371/zh-cn",
+    "https://jp.linkedin.com/pub/dir/+/%E3%81%BB%E3%82%93%E3%81%A0/jp-7645-%E7%A6%8F%E5%B2%A1%E9%83%BD%E5%B8%82%E5%9C%8F",
+    "https://hk.linkedin.com/company/momaxofficial",
+    "https://jp.linkedin.com/in/tsubasa-yasui",
+    "https://jp.linkedin.com/pub/dir/%E8%BC%9D/%E5%B1%B1%E6%9C%AC/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 東摩工業",
+   "results": [
+    "https://www.facebook.com/seiwa.nishio/videos/%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%A5%BF%E5%B0%BE%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B-%E7%A4%BE%E5%93%A1%E7%B4%8470%E4%BA%BA%E3%81%AE%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%99-%E4%B8%BB%E3%81%AB%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%AF-%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81-%E7%94%A3%E6%A5%AD%E7%94%A8%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E9%83%A8%E5%93%81-%E8%A9%A6%E4%BD%9C%E5%93%81%E3%81%AE%E9%87%91%E5%B1%9E%E9%83%A8%E5%93%81-%E3%81%AA%E3%81%A9-%E9%87%8F%E7%94%A3%E5%B7%A5%E5%A0%B4%E3%81%A8%E3%81%AF%E5%B0%91%E3%81%97%E9%81%95%E3%81%84-%E8%A9%A6%E4%BD%9C%E5%93%81%E3%82%92/2526496861156531/",
+    "https://www.facebook.com/ksptnews/videos/%E5%B1%8F%E6%9D%B1%E9%9D%92%E5%89%B5%E8%81%9A%E8%90%BD%E6%88%90%E7%82%BA%E8%A8%B1%E5%A4%9A%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%9A%84%E5%AD%B5%E5%A4%A2%E5%9F%BA%E5%9C%B0%E5%85%B6%E4%B8%AD%E4%B8%80%E9%96%93%E9%96%8B%E5%B9%95%E4%B8%8D%E4%B9%85%E7%9A%84%E7%94%B7%E5%A3%AB%E7%90%86%E9%AB%AE%E5%BB%B3%E5%B0%8F%E5%B0%8F%E7%9A%84%E5%BA%97%E9%9D%A2%E8%B5%B0%E7%9A%84%E6%98%AF%E7%B2%97%E6%9B%A0%E5%B7%A5%E6%A5%AD%E9%A2%A8%E8%A3%A1%E9%A0%AD%E5%B1%95%E7%A4%BA%E4%BA%86%E6%91%A9%E6%89%98%E8%BB%8A%E7%9B%B8%E7%95%B6%E5%90%B8%E7%9D%9B%E5%B8%B8%E8%AE%93%E4%BA%BA%E6%91%B8%E4%B8%8D%E8%91%97%E9%A0%AD%E7%B7%92%E9%80%99%E5%88%B0%E5%BA%95%E6%98%AF%E9%96%93%E6%91%A9%E6%89%98%E8%BB%8A%E8%A1%8C%E9%82%84%E6%98%AF%E7%90%86%E9%AB%AE%E5%BA%97%E5%8E%9F/1375821989141892/",
+    "https://m.facebook.com/caronehk/photos/%E4%B8%80%E5%A0%B4%E6%B0%B8%E4%B8%8D%E8%A2%AB%E6%89%93%E7%A0%B4%E7%9A%84%E5%82%B3%E5%A5%87mercedes-benz-300-slr-%E7%9A%84-722-%E5%82%B3%E8%AA%AA1955-%E5%B9%B4-5-%E6%9C%88-1-%E6%97%A5%E6%B8%85%E6%99%A8-722%E4%B8%80%E8%81%B2%E5%BC%95%E6%93%8E%E6%80%92%E5%90%BC%E6%A8%99%E8%A8%98%E8%91%97%E8%B3%BD%E8%BB%8A%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%81%89%E5%A4%A7%E7%9A%84%E8%B5%B7%E9%BB%9E-/1191923749614923/",
+    "https://www.facebook.com/FormosaYachtResort/posts/%E5%AE%89%E5%B9%B3%E7%94%A2%E6%A5%AD%E5%9C%92%E5%8D%80%E5%95%9F%E7%94%A850%E9%80%B1%E5%B9%B4%E5%AE%89%E5%B9%B3%E5%B7%A5%E6%A5%AD%E5%8D%80%E8%87%AA%E6%B0%91%E5%9C%8B64%E5%B9%B4%E9%96%8B%E7%99%BC%E5%AE%8C%E6%88%90%E4%BB%A5%E4%BE%86%E5%8D%8A%E4%B8%96%E7%B4%80%E9%96%93%E8%A6%8B%E8%AD%89%E4%BA%86%E5%8F%B0%E5%8D%97%E7%94%A2%E6%A5%AD%E7%9A%84%E8%BA%8D%E5%8D%87%E4%B8%8D%E5%83%85%E5%B8%B6%E5%8B%95%E5%91%A8%E9%82%8A%E8%81%9A%E8%90%BD%E8%BF%85%E9%80%9F%E7%99%BC%E5%B1%95%E6%9B%B4%E4%BF%83%E9%80%B2%E5%9C%A8%E5%9C%B0%E7%B6%93%E6%BF%9F%E8%93%AC%E5%8B%83%E6%88%90%E9%95%B7%E5%A5%A0%E5%AE%9A%E5%85%B6%E4%BD%9C%E7%82%BA%E5%8D%97%E8%87%BA%E7%81%A3%E9%87%8D%E8%A6%81%E7%94%A2%E6%A5%AD%E5%9F%BA%E5%9C%B0/1299211562232606/",
+    "https://www.facebook.com/3c.info/posts/%E6%AD%90%E7%9B%9F%E6%89%8D%E5%89%9B%E8%88%89%E8%B5%B7%E9%97%9C%E7%A8%85%E5%A4%A7%E5%88%80%E8%A6%81%E9%98%B2%E5%A0%B5%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%8B%95%E8%BB%8A%E6%AF%94%E4%BA%9E%E8%BF%AA%E8%BD%89%E9%A0%AD%E5%B1%85%E7%84%B6%E7%9B%B4%E6%8E%A5%E5%8C%85%E4%B8%8B%E6%B3%95%E5%9C%8B%E4%B8%80%E5%BA%A7%E6%9C%8926%E5%B9%B4%E6%AD%B7%E5%8F%B2%E7%9A%84%E6%B1%BD%E8%BB%8A%E8%80%81%E5%BB%A0%E7%95%B6%E5%9F%BA%E5%9C%B0%E9%80%99%E5%BA%A7%E4%BD%8D%E6%96%BC%E6%B3%95%E5%9C%8B%E6%91%A9%E6%BE%A4%E7%88%BE%E7%9C%81%E7%9A%84%E6%BC%A2%E5%B7%B4%E8%B5%AB%E5%B7%A5%E5%BB%A0%E5%BE%9E1998%E5%B9%B4%E5%B0%B1%E9%96%8B%E5%A7%8B%E7%94%9F%E7%94%A2%E8%B3%93%E5%A3%AB%E8%88%87swa/1667113721880555/",
+    "https://www.facebook.com/ahui3c/videos/%E9%80%99%E6%AC%A1%E9%96%8B%E7%AE%B1%E5%AF%A6%E6%B8%AC-tcl-note-a1-nxtpaper-%E6%99%BA%E6%85%A7%E7%AD%86%E8%A8%98%E6%9C%AC%E5%AE%83%E4%B8%8D%E6%98%AF%E5%82%B3%E7%B5%B1%E5%B9%B3%E6%9D%BF%E4%B9%9F%E4%B8%8D%E5%8F%AA%E6%98%AF%E9%9B%BB%E5%AD%90%E7%B4%99%E9%96%B1%E8%AE%80%E5%99%A8%E8%80%8C%E6%98%AF%E4%B8%80%E5%8F%B0%E4%B8%BB%E6%89%93-%E8%AD%B7%E7%9C%BC%E9%96%B1%E8%AE%80%E5%B0%88%E6%A5%AD%E6%89%8B%E5%AF%ABai-%E7%94%9F%E7%94%A2%E5%8A%9B%E6%95%B4%E5%90%88-%E7%9A%84%E6%96%B0%E5%9E%8B%E6%95%B8%E4%BD%8D%E7%AD%86/1312829094096554/",
+    "https://www.facebook.com/groups/752701278976658/posts/2245617429685028/",
+    "https://m.facebook.com/xinyehyida/photos/%E5%90%84%E4%BD%8D%E6%9C%8B%E5%8F%8B%E5%80%91%E5%A5%BDyida%E9%80%B8%E5%A4%A7%E4%BA%8C%E8%BC%AA%E9%83%A8%E5%93%81%E6%AD%A3%E5%BC%8F%E6%AD%A3%E5%90%8D%E7%82%BA%E5%A5%95%E9%99%BD%E5%9C%8B%E9%9A%9B%E5%8B%95%E5%8A%9B%E5%B7%A5%E6%A5%AD%E4%B9%9F%E6%84%9F%E8%AC%9D%E5%A4%9A%E5%B9%B4%E4%BE%86%E4%B8%80%E7%9B%B4%E6%94%AF%E6%8C%81%E6%88%91%E5%80%91%E7%9A%84%E6%9C%8B%E5%8F%8B%E5%80%91%E4%BB%8A%E5%BE%8C%E5%A5%95%E9%99%BD%E5%9C%8B%E9%9A%9B%E5%8B%95%E5%8A%9B%E4%B9%9F%E5%B0%87%E9%99%AA%E4%BC%B4%E5%90%84%E4%BD%8D%E6%9C%9D%E6%9C%AA%E4%BE%86%E5%89%8D%E9%80%B2%E6%89%93%E9%80%A0%E5%84%AA%E8%89%AF%E5%AE%89%E5%85%A8%E8%80%90%E7%94%A8%E5%8F%8A%E5%89%B5%E6%96%B0%E7%9A%84%E7%94%A2%E5%93%81%E5%88%86%E4%BA%AB/913653077449176/",
+    "https://www.facebook.com/hsk0729626021/videos/%E7%AC%AC%E5%85%AD%E5%B7%A5%E5%A0%B4%E5%BB%BA%E8%A8%AD%E5%B7%A5%E4%BA%8B%E3%81%AE%E9%80%B2%E6%8D%97%E7%8A%B6%E6%B3%81%E3%81%A7%E3%81%99%E5%BB%BA%E5%B1%8B%E5%86%85%E8%A8%AD%E5%82%99%E8%A7%A3%E4%BD%93%E6%BA%96%E5%82%99%E3%81%A8%E3%81%97%E3%81%A6%E3%83%80%E3%82%A4%E3%82%AA%E3%82%AD%E3%82%B7%E3%83%B3%E9%A1%9E%E7%AD%89%E3%82%92%E9%99%A4%E5%8E%BB%E3%81%99%E3%82%8B%E6%96%BD%E5%B7%A5%E3%82%92%E8%A1%8C%E3%81%84%E6%B1%9A%E6%9F%93%E7%89%A9%E3%81%AB%E3%82%88%E3%82%8B%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF%E3%82%92%E5%8F%96%E3%82%8A%E9%99%A4%E3%81%84%E3%81%9F%E5%BE%8C%E3%81%A7%E5%AE%89%E5%85%A8%E3%81%AB%E8%A7%A3%E4%BD%93%E5%B7%A5%E4%BA%8B%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%99%E4%BD%9C%E6%A5%AD%E4%B8%AD/963521759281309/",
+    "https://www.facebook.com/CTSFeatured/videos/%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B%E9%9C%80%E6%B1%82%E6%8C%81%E7%BA%8C%E5%8D%87%E6%BA%AB%E7%82%BA%E4%BD%95%E7%94%A2%E8%83%BD%E7%9F%AD%E7%BC%BA%E8%88%87%E9%9B%BB%E6%BA%90%E7%AE%A1%E7%90%86%E5%95%86%E6%A9%9F%E6%98%AF%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD%E9%80%99%E9%9B%86%E5%B9%AB%E5%A4%A7%E5%AE%B6%E8%A3%9C%E5%85%85%E7%94%A2%E6%A5%AD%E8%83%8C%E6%99%AF2026061%E9%8C%84%E5%BD%B1-20260604%E6%92%AD%E5%87%BA%E6%AF%8F%E9%80%B1%E4%BA%8C%E5%9B%9B%E6%99%9A%E4%B8%8A%E5%85%AB%E9%BB%9E-%E9%A6%96%E6%92%AD%E4%BE%86%E7%B0%BD%E5%88%B0%E6%9C%AC%E7%AF%80%E7%9B%AE%E5%85%A7%E5%AE%B9%E5%83%85%E4%BE%9B/1972087037072185/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "東摩工業 note 社長",
+   "results": [
+    "https://www.3scom.jp/voice/to-makogyo.html",
+    "https://note.toray/",
+    "https://note.com/sj_takaaki",
+    "https://note.com/takumigiken/n/n6e5050022e07",
+    "https://note.com/cyber_records_/n/nadd4873ae0d4",
+    "https://note.com/treng657/n/n4601573985ae",
+    "https://kanto-meti-gov.note.jp/n/na4a0b7bba364",
+    "https://note.com/totyu/n/n42387956505b",
+    "https://note.com/techocean_corp/n/nb03eb33df83b",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "東摩工業 X 投稿",
+   "results": [
+    "https://www.to-ma.jp/",
+    "https://www.3scom.jp/voice/to-makogyo.html",
+    "https://mono.ipros.com/company/detail/2032975/",
+    "https://eigyo-mfg.com/service/navi/company/tGRkPojmXXJH",
+    "https://to-ma.jp/recruit.html",
+    "https://x.com/azuma_indy",
+    "https://www.hakusan.or.jp/company/azumakougyo",
+    "https://www.toshinkogyo.jp/",
+    "https://toshin-ind.co.jp/",
+    "https://www.to-ma.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

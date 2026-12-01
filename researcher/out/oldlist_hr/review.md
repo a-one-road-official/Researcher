@@ -2442,6 +2442,11 @@
 - 「Also, the Interlogic Group's 2025 revenue was 154.2 million dollars. Converted to Japanese yen, this is equivalent to approximately 23.9 billion yen (calculated at 155 yen to the dollar).」（https://note.com/thomasfa/n/n7f59db38b7af?hl=en）
 - 「This article is based on primary Japanese and English sources published as of October 13, 2026. Corporate facts and the author's analysis and future outlook are presented separately.」（https://note.com/thomasfa/n/n7f59db38b7af?hl=en）
 
+## Dropzone（https://www.dropzone.ai）
+- 「Skydiving Locations in Japan」（https://skydivingsource.com/dropzones/asia/japan/）
+- 「.Ai Agent provider Customer Cloud has proposed the concept of 'LBAI' (Japan's first corporate AI brain) and 'AI2AI' (where AI evolves AI), and has successfully led the DX and AI implementation for hundreds of legacy industry companies. We will work closely with your company's real-world challenges t」（https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en）
+- 「✅ Innovating PR with Japan's first LLMO-specialized service '.Ai SEO'」（https://note.com/hiroshikinoshita/n/nbc7e61e2aefc?hl=en）
+
 ## Doppler（https://doppler.com）
 - 「Japan Meteorological Agency | Weather Radar」（https://www.jma.go.jp/jma/en/Activities/radar/radar.html）
 - 「The Japan Meteorological Agency (JMA) started updating its weather radars」（https://www.jma.go.jp/jma/en/Activities/radar/radar.html）
@@ -2498,6 +2503,12 @@
 - 「本記事の収集・日本語化・構成にはAIを使用しています」（https://physicalainews.jp/news/cyngn-ken-insha-no-getsugaku-seidounyuu-puroguramu-drivemod-eead31）
 - 「As a public company listed on the NASDAQ (」（https://www.cyngn.com/about）
 
+## Culdesac（https://culdesac.com）
+- 「AMEICO - Official US Distributor of Cal de Sac Japan」（https://ameico.com/collections/cul-de-sac-japan）
+- 「青森ヒバとは日本固有の樹木で、木曽ヒノキ・秋田スギと共に日本三大美林に数えられています」（https://culdesac.jp/products/）
+- 「この成分を持った木は世界中を見渡してもでも稀で、日本では青森ヒバだけの特徴です」（https://culdesac.jp/products/）
+- 「listed on its website starting in August 2024, which it」（https://research.contrary.com/company/culdesac）
+
 ## Crossmint（https://www.crossmint.com）
 - 「「日本円を払ったら、クレカ（stripe）から日本円を引き出してDefiでSOLに変換して、変換したSOLを使ってNFTを購入してくれて、さらにCrossmintが財布を用意してくれてNFTをそこに突っ込んでくれる」」（https://penpen-dev.com/blog/corssmint-candy-solana/）
 - 「実証1と実証2は、Japan Inflation Nowcall（JIN）を販売する仕組みの実証である」（https://note.com/x402inc/n/n832fe623f599?hl=en）
@@ -2527,6 +2538,9 @@
 - 「There are no unified rules in Japan, but the industry is beginning to move」（https://note.com/makino777/n/n707467a5b016?hl=en）
 - 「In Japan, there are currently no official rules or laws requiring books or Kindle books to explicitly state」（https://note.com/makino777/n/n707467a5b016?hl=en）
 - 「For example, the Japan Electronic Publishing Association (JEPA) announced its 'Thoughts on the Use of Generative AI' in July 2023, in which it states the following:」（https://note.com/makino777/n/n707467a5b016?hl=en）
+
+## Cleanly（https://www.bynext.com）
+- 「日本語WordNet(英和)での「cleanly」の意味」（https://ejje.weblio.jp/content/cleanly）
 
 ## Chargerhelp（https://chargerhelp.com）
 - 「EV充電ステーションの稼働を支援するChargerHelp!が約3億円を調達 | TechCrunch Japan Archive」（https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/）
@@ -2708,9 +2722,21 @@
 - 「日本の衆議院、比例代表の31議席削減法案を可決」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/）
 - 「Citizenがオープンハート機械式腕時計4機種を日本で発表」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/）
 
+## Our Next Energy (ONE)（https://one.ai）
+- 「HUDメーカーに液晶ディスプレイを売り込みたく、日本国内のコンタクト先の会社名、組織名、責任者名をリスト化して」（https://www.marklines.com/ja/news/283965）
+- 「After completing his graduate studies at Waseda University's Graduate School of Science and Engineering, he joined Japan Research Institute, Ltd, where he engaged in business development within the energy sector.」（https://www.nextes.jp/en/company/）
+- 「Japan Investment Advisor Co., Ltd.」（https://www.nextes.jp/en/company/）
+- 「ONE is proud to announce that we have entered into a definitive business combination agreement to list on the Nasdaq Stock Market.」（https://one.ai/）
+
 ## Lyten（https://lyten.com）
 - 「中国、韓国、日本」（https://note.com/coreinsights_75/n/naea742912f65）
 - 「3,000の子会社」（https://note.com/coreinsights_75/n/naea742912f65）
+
+## United Machining Solutions（https://ums.swiss）
+- 「JIMTOF2026では、UNITED MACHINING SOLUTIONSとして日本で初めて統合出展を行い、各ブランドの専門技術を結集した総合加工ソリューションをご紹介します」（https://www.ums.swiss/jp/united-machining-solutions/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/jimtof/）
+- 「日本市場初披露となる４つのイノベーション」（https://www.ums.swiss/jp/united-machining-solutions/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/jimtof/）
+- 「日本初披露の新技術から実加工・デモ、自動化ソリューションまで、UMSの幅広い技術をご紹介します」（https://www.ums.swiss/jp/united-machining-solutions/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/jimtof/）
+- 「With total sales of over USD 1.5 billion, UNITED MACHINING SOLUTIONS is one of the largest machine tool manufacturers in the world. With around 5,000 employees at over 50 global production, service and sales locations, UNITED MACHINING SOLUTIONS is close to its customers and highly efficient.」（https://www.ums.swiss/en/united-machining-solutions/）
 
 ## AB MACH（https://abmach.it）
 - 「AB Mach has been in the field of numerically controlled work centers for more than 20 years, and is specialized in the servicing, revision, maintenance and re-building of all types of CNCs, with particular regard to the Japanese ones.」（https://www.machinetools.com/en/companies/8418-ab-mach-srl）
@@ -2732,6 +2758,15 @@
 - 「もちろん有効利用のためだけではなく、アルゼンチン産の馬革には独特な表情があり、その良さを日本に広めたいという思いもあった」（https://www.bagzn.com/breton/）
 - 「作りはすべて日本のハンドメイドで、馬の手綱をイメージしたハンドルとショルダーは、国産の馬革を使用したレインズ・ノットという独自の編み方で作り込まれたもの」（https://www.bagzn.com/breton/）
 
+## BRUNO BALDUCCI（https://brunobalducci.com）
+- 「Japan Address: 5F Ginza Wall Building, 6-13-16 Ginza, Chuo-ku, Tokyo 104-0061, Japan」（https://note.com/qy_research/n/n9945ca6e8130?hl=en）
+- 「TEL: 050-5893-6232 (Japan); 0081-5058936232 (Global)」（https://note.com/qy_research/n/n9945ca6e8130?hl=en）
+
+## CAMU（https://camu.it）
+- 「Peruvian Camu Camu fruit conquers Japan」（https://en.wikipedia.org/wiki/Myrciaria_dubia）
+- 「camu camu Japan – ビタミンC含有量世界一のカムカムならcamu camu Japan」（http://ccj-ltd.com/）
+- 「ショップ – camu camu Japan」（https://ccj-ltd.com/shop/）
+
 ## CERIN（https://cerin.it）
 - 「Cerin – Sagae City, Yamagata｜Yuru Character — Japanese Mascot Guide」（https://yuru-character.com/en/character/204）
 - 「Cerin is a mascot listed in our Japanese character catalog for Sagae City, Yamagata.」（https://yuru-character.com/en/character/204）
@@ -2746,11 +2781,37 @@
 - 「Free manga in Japanese from official services」（https://cominavi.com/en/）
 - 「Every title here is the official Japanese edition, free to read on Japanese services. Names are shown in romaji to help you find them.」（https://cominavi.com/en/）
 
+## REMA CONTROL（https://remacontrol.com）
+- 「Pillrema is currently available on the App Store and Google Play (Japan only). You can try all features for free for the first 7 days.」（https://note.com/pillrema/n/n3d9fce04d6b5?hl=en）
+
+## IDENTEC SOLUTIONS（https://www.identecsolutions.com/）
+- 「A Gemba Walk is a Japanese Lean management tool used to improve processes by observing them on the ‘gemba’, or the place where the work actually happens. It is widely used in the manufacturing industry, but its advantages are widely applicable in different sectors, including healthcare, hospitality 」（https://www.identecsolutions.com/real-time-location-systems-manufacturing-indoor-logistics）
+- 「Originating from Japanese management practices, Kaizen revolves around continuous improvement and small, incremental changes that collectively lead to significant enhancements. In the context of digital transformation, the micro-Kaizen approach entails breaking down the transformation process into m」（https://www.identecsolutions.com/news/digital-transformation-for-manufacturing-the-micro-kaizen-approach）
+- 「According to Identec, the acquisition will help it expand its presence in Japan, Korea and other Asian markets. Baumer has already established operations in Korea and Japan, and counts automotive manufacturers among its customers.」（https://www.rfidjournal.com/news/identec-solutions-acquires-baumer-ident/79337/）
+- 「According to Schedler, Identec had “double-digit millions” of dollars in revenue last year. Baumer, he added, is a similar-sized company. Located in Weinheim, Germany, Baumer Ident was previously a full subsidiary of」（https://www.rfidjournal.com/news/identec-solutions-acquires-baumer-ident/79337/）
+
 ## Zozio（https://zozio.tech/en/services/track-and-trace/）
 - 「ので（zozioの代表の方が是非日本企業に宣伝してくれ！と言っていました）、ソリューションの導入のみならず、投資先や協業先を考えている方も是非ご覧ください」（https://eu-startup.ashita-dl.com/zozio/）
 - 「冒頭でも述べましたが、日本の企業とも相性が良いように思えますし、本記事の筆者がzozioの方にコンタクトしたところ、日本進出に関してかなり積極的な印象を受けたので、この技術に興味のある方、投資先を探している方は是非コンタクトしてみてください」（https://eu-startup.ashita-dl.com/zozio/）
 - 「私たちはAshita Data Labといって、欧州在住者と日本在住者の両方で編成されたチームで、ヨーロッパと日本のSDGsやAIスタートアップ情報を発信しています」（https://eu-startup.ashita-dl.com/zozio/）
 - 「【SDGs】日本の上場企業における女性役員割合は7.5%・・欧米諸国に周回遅れ」（https://eu-startup.ashita-dl.com/zozio/）
+
+## Groundup.ai（https://groundup.ai/）
+- 「"あなたは日本語を話すAIアシスタントです」（https://note.com/lush_macaw9968/n/n38b01c73a26e）
+- 「- 重要事項として出力は日本語であることは必須としてください」（https://note.com/lush_macaw9968/n/n38b01c73a26e）
+
+## Movu Robotics（https://www.movu-robotics.com/en）
+- 「Movu Robotics導入事例：物流フローを止めない安全を実現 | Axelent Japan」（https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics）
+
+## Factry（https://www.factry.io/）
+- 「AGC Glass Europe is a leading manufacturer of flat glass, laminated glass, and other high-performance materials. With over a century of knowhow, it offers a wide range of glass products for various industries, going from Building glass to Automotive glass. It is part of the global enterprise AGC Gla」（https://www.factry.io/customer-stories/agc-glass-europe-multi-site-digitisation）
+- 「Lesaffre is a family group operating since 1853, with a turnover of €3.2 billion, around 11,700 employees, and people in 100 countries. Its pilot plant in Lille is where new strains and processes are proven before they reach industrial plants around the world.」（https://www.factry.io/customer-stories/lesaffre）
+
+## Treon（https://treon.fi/）
+- 「「書道」がユネスコ無形文化遺産に登録決定 日本の無形文化遺産は24件に」（https://kyodonewsprwire.jp/release/202608204458）
+- 「Bing Center for Waldenstrom's Macroglobulinemia - Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia」（https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia）
+- 「Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia」（https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia）
+- 「Cision Ltd.の子会社として、Cisionクラウドベースコミュニケーション製品、世界最大のマルチチャネル、多文化コンテンツ普及ネットワークと包括的なワークフローツールおよびプラットフォームを組み合わせることで、様々な組織のストーリーを支えています」（https://kyodonewsprwire.jp/release/202608204458）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

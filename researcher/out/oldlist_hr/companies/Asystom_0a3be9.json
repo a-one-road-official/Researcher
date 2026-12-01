@@ -1,0 +1,932 @@
+{
+ "name": "Asystom",
+ "aliases": [],
+ "context": "旧営業リスト｜品質検査・予知保全｜未接触",
+ "researched_at": "2026-12-01T11:35:33.698796+00:00",
+ "official_url": "https://www.asystom.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "predictive maintenance solution",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom provides a complete solution for predictive maintenance, from measurement to visualization, analysis and secure data transmission.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "On cloud or on premise services",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Each breakdown can lead to the loss of your production. Fermented products, short shelf life, cold chain, we are here to help you.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Anticipate your repair needs to optimize your output. We help you choose when to replace a belt or oil a motor throughout your production line.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep a close eye on what matters most to you: melting temperature, cooling… Even in difficult conditions, AsystomPredict supports you.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AsystomPredict is certified to be deployed in ATEX conditions (offshore, refineries). Do not move on site anymore, we give you the means to monitor remotely even in ultra-difficult conditions.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Already a shareholder since 2024, WIKA’s increased stake reflects strong confidence in Asystom’s technology and long-term vision in industrial predictive maintenance and smart monitoring. This step marks a strategic acceleration for Asystom as it continues to scale its IIoT-based machine health monitoring solutions worldwide.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom x WIKA: Predictive Maintenance and Industrial IoT in Real-World Applications",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom and WIKA demonstrate the real value of AI-driven predictive maintenance through direct exchanges with leading industrial players.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "predictive maintenance ecosystem",
+    "url": "https://www.asystom.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom provides a complete solution for predictive maintenance, from measurement to visualization, analysis and secure data transmission.",
+    "url": "https://www.asystom.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "On cloud or on premise services",
+    "url": "https://www.asystom.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "specialized in developing solutions to prevent industrial equipment breakdowns.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Predict failures and breakdowns on machines of all ages and models worldwide.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to provide a complete suite of sensors coupled with a data visualization platform for maintenance monitoring, service optimization, and failure prediction. Our tight control over every step of the process enables us to provide sustainable solutions and adapt to new technologies in the most efficient way possible.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Working closely with our customers and partners, we build transparent, dialogue-based relationships... We create practical, safe, adaptable and sustainable solutions to meet 100% of your expectations.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to making our solution intuitive and open. We take pride in sharing every detail of how it works with you.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom provides a complete solution for predictive maintenance, from measurement to visualization, analysis and secure data transmission.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "On cloud or on premise services",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "To best meet the predictive maintenance needs of the various industry players, and thus help them maximize the use of their equipments, Asystom has brought in new innovation and extended their range of multi-sensor devices. Now, the range offers three models of multi-sensor devices.",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Miniaturized remote probe allows installation even on a small area, for more precise monitoring.",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Probe enables installation in tight spaces and wakes up on an event trigger.",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom beacons have been specially designed to meet the predictive maintenance needs of production lines. They allow :",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring of a machine drift from an initial learning phase (digital fingerprint). The drift detection happens far earlier than on other technologies making our solution UNIQUE!",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Unlimited on cloud and server data storage. On-cloud, or on-premise giving it maximum FLEXIBILITY, SECURITY & FUTURE PROOFING for your clients.",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to algorithmic innovations, Asystom beacons are able to process large amounts of complex data and transfer them in real time.",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "The beacon integrates a multitude of physical parameters (up to 9) to predict industrial equipment failures and determine their causes.",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom has a secure end-to-end data storage and transfer service. This dedicated space enables you to collect data already processed by the boxes. Linked to our visualization platform, this tool enables you to view data in real time from our web application.",
+    "url": "https://www.asystom.com/solutions/asystominfra",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom beacons have been specially designed to meet the predictive maintenance needs of production lines. They enable :",
+    "url": "https://www.asystom.com/solutions/asystominfra",
+    "pass": 1
+   },
+   {
+    "quote": "Our infrastructure guarantees complete isolation of customer data thanks to a \"one client / one server\" approach.",
+    "url": "https://www.asystom.com/solutions/asystominfra",
+    "pass": 1
+   },
+   {
+    "quote": "AsystomAdvisor provides a clear, readable diagnosis of the probable causes of a failure. This visualization platform also gives you access to the management of your fleet of beacons and to the data collected by each of them.",
+    "url": "https://www.asystom.com/solutions/asystomadvisor",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom beacons have been specially designed to meet the predictive maintenance needs of production lines. They enable :",
+    "url": "https://www.asystom.com/solutions/asystomadvisor",
+    "pass": 1
+   },
+   {
+    "quote": "The \"fault level\" function simplifies the monitoring of your machine by providing the probability of a fault and its evolution. It also defines the possible causes of future breakdowns, to facilitate intervention.",
+    "url": "https://www.asystom.com/solutions/asystomadvisor",
+    "pass": 1
+   },
+   {
+    "quote": "The beacon integrates a multitude of physical parameters (up to 9) to predict industrial equipment failures and determine their causes.",
+    "url": "https://www.asystom.com/solutions/asystomadvisor",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Maintenance Use",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Predictive Maintenance",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "AsystomPredictsolution has been installed",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "solution provides timely alerts and accurate",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Full Remote Predictive Maintenance",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "unparalleled failure prediction that’s easily monitor remotely from any web-enabled device",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "committed to the project",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "AsystomPredictis installed in various equipment including crusher, conveyor belts, lift and fan in June 2018",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Timely Alert Ensure Smooth Production",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "fermentation process is critical in",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "raw material wastage and production",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "AsystomPredictwas selected due to its versatile set of",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sensors in predicting various type of failures in rotating",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "parameters. The approach is different from traditional",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "AsystomPredictis the perfect fit to",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Steels production process",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "prevent possible failure",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Primary and Secondary Pumps",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Gains from Predictive Maintenance",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“Prevention is better than cure as all mechanical or hydraulic",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "criticality of their proper functioning make Asystom",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Facilitate Production Management",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The factory produces engines",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "produced in the plant",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "process to verify the durability and reliability",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Anticipate your repair needs to optimize your output. We help you choose when to replace a belt or oil a motor throughout your production line.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom announces a key milestone in its development: WIKA, the global German leader in measurement technology and industrial solutions, is now the majority shareholder of Asystom.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Already a shareholder since 2024, WIKA’s increased stake reflects strong confidence in Asystom’s technology and long-term vision in industrial predictive maintenance and smart monitoring. This step marks a strategic acceleration for Asystom as it continues to scale its IIoT-based machine health monitoring solutions worldwide.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom x WIKA: Predictive Maintenance and Industrial IoT in Real-World Applications",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom and WIKA demonstrate the real value of AI-driven predictive maintenance through direct exchanges with leading industrial players.",
+    "url": "https://www.asystom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "specialized in developing solutions to prevent industrial equipment breakdowns.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Leader for Manufacturers",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "In almost every industry in the world, actual maintenance costs are more than 10 times higher than planned maintenance costs! Based on this observation, and thanks to the expertise of its team, Asystom has developed a solution that truly addresses the immediate needs of industrial maintenance players.",
+    "url": "https://www.asystom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom beacons have been specially designed to meet the predictive maintenance needs of production lines. They allow :",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "The beacon integrates a multitude of physical parameters (up to 9) to predict industrial equipment failures and determine their causes.",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom beacons have been specially designed to meet the predictive maintenance needs of production lines. They enable :",
+    "url": "https://www.asystom.com/solutions/asystominfra",
+    "pass": 1
+   },
+   {
+    "quote": "Asystom beacons have been specially designed to meet the predictive maintenance needs of production lines. They enable :",
+    "url": "https://www.asystom.com/solutions/asystomadvisor",
+    "pass": 1
+   },
+   {
+    "quote": "The beacon integrates a multitude of physical parameters (up to 9) to predict industrial equipment failures and determine their causes.",
+    "url": "https://www.asystom.com/solutions/asystomadvisor",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Mobile Vehicles",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "or alert via smartphone.No more monthly plant walkabout to collect data!",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "plant remotely without any human intervention. The system",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "vital for steel manufacturing",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of these devices in the industrial environment and the",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Industry : Renault 04",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The factory produces engines",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "produced in the plant",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "benches in the Cleon plant",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "USE CASE: IndustrialMobile Vehicles",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Monitoring on Industrial Engines",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "See why customers chose Asystom's products and services. Asystom's customers include",
+    "url": "https://www.cbinsights.com/company/asystom/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Progesys provides project management and transition to operations within various industrial sectors. The company offers services including project man…",
+    "url": "https://www.cbinsights.com/company/asystom/customers",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home | Asystom — Increase your equipment uptime and improve your maintenance efficiency with Asystom. ... A universal solution to increase equipment availability and reduce maintenance costs.",
+    "url": "https://www.asystom.com/",
+    "pass": 3
+   },
+   {
+    "quote": "asystomsentinel | Asystom — All about Asystom: Stay informed about Industry 4.0 news, our new solutions and other news. Follow our latest articles!",
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom Use Case Presentation ENG V2.3 — “The online Asystom solution allows us to monitor our entire plant remotely without any human intervention. The system together with its alert setup is easy to use with its modular, ergonomic design and allows us to track a wide range of parameters.",
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Asystom — AsystomPredict is a turnkey predictive maintenance solution for industrial equipment, allowing you to detect, diagnose, predict, and prevent failures much earlier.",
+    "url": "https://www.asystom.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom: IoT Project & Use Case — Sep 5, 2024 · 1 verified project featuring Asystom: Condition Monitoring. Including users, technology and real-world results.",
+    "url": "https://www.iotusecase.com/en/companies/asystom",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom Customers - CB Insights — How Asystom benefits their customers Customers evaluate the quality of Asystom’s products using the following success metrics.",
+    "url": "https://www.cbinsights.com/company/asystom/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom Presentation V4 - dp-flow.co.uk — • Additionally, our cloud infrastructure guarantees a complete isolation between customer data through a “one customer / one server” approach. • If required, we offer the deployment of our entire solution on premise including the server.",
+    "url": "https://www.dp-flow.co.uk/images/data_sheets/Asystom/Asystom_Presentation_V4.1.1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom – Business Snapshot & Rival Analysis – 2026 — Discover Asystom's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/asystom",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom — Company Profile | The Company Check — Oct 17, 2026 · Asystom is a company based in Castelnaudary (France) founded in 2016 by Sebastien Lopez, Bernard Feurer, Pierre Naccache, and Stephane Lhuisset.. Asystom has raised $1.69 million across 2 funding rounds from investors including Bpifrance, WIKA and Holnest.",
+    "url": "https://www.thecompanycheck.com/company/b/asystom/q6cx1mq4c5epjqfs4",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom 2026 Company Profile: Valuation, Investors ...Asystom Stock Price, Funding, Valuation, Revenue & Financial ...Asystom - 2025 Company Profile, Team, Funding & Competitors ...Société ASYSTOM (820560654) : Chiffre d'affaires, statuts ...Asystom - Products, Competitors, Financials, Employees ... — Information on acquisition, funding, cap tables, investors, and executives for Asystom. Use the P",
+    "url": "https://pitchbook.com/profiles/company/432752-23",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom Stock Price, Funding, Valuation, Revenue & Financial ... — Dec 1, 2025 · The company offers a cloud-based platform that enables data aggregation, benchmarking, retrofit analysis, and customizable reporting. The services are intended for utilities, cities, implementers, and building owners. It was founded in 2016 and is based in Boulder, Colorado.",
+    "url": "https://www.cbinsights.com/company/asystom/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom - 2025 Company Profile, Team, Funding & Competitors ... — Sep 6, 2025 · Asystom is a seed company based in Castelnaudary (France), founded in 2016 by Sebastien Lopez, Bernard Feurer, Stephane Lhuisset and Pierre Naccache. It operates as a Predictive maintenance for industrial equipment. Asystom has raised $1.69M in funding from investors like WIKA, Bpifrance and Holnest.",
+    "url": "https://tracxn.com/d/companies/asystom/__mCxh6cBrFM3yGamuvN5EacSFW6HfiFBa2fmiSM2s3HY",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Asystom Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/asystom/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/asystom/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Asystom (@asystom) / Posts / X Asystom (@asystom) - Posts - Universal machines Monitoring and Maintenance solution ! 🏭🔧 #SmartMaintenance #Innovation #Pr... | X (formerly Twitter)",
+    "url": "https://x.com/asystom",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom on X: \"Delighted to announce Coombs-Hopkins as a ... Asystom on X: \"Delighted to announce Coombs-Hopkins as a specialist reseller for the SW, USA They will supply @asystom's #IIOT #predictivemaintenance technology in the #water and #wastemanagement industry in CA, AZ, CO et al #industry40 #digitaltranformation #waterindustry #waterinfrastructure\"",
+    "url": "https://x.com/asystom/status/1436010746144493573",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom on X: \"Asystom est nominé aux Global Industrie Awards ... Asystom on X: \"Asystom est nominé aux Global Industrie Awards 2018 dans la catégorie Nouvelles Technologies ! 🏆 Découvrez notre innovation au salon @Smart_Industrie du 27 au 30 mars 2018 ! 🏭🚀 #SmartIndustries2018 #GlobalIndustrieAwards2018 #SmartMaintenance #Innovation #IIOT #industrie40\"",
+    "url": "https://x.com/asystom/status/968476542136389632",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom (@asystom) / Posts / X Mar 9, 2017 · Asystom (@asystom) - Posts - Universal machines Monitoring and Maintenance solution ! 🏭🔧 #SmartMaintenance #Innovation #Pr... | X (formerly Twitter)",
+    "url": "https://x.com/asystom",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ASYSTOM - LinkedIn Increase your equipment uptime and improve your maintenance efficiency with our universal predictive solution | ASYSTOM is a company specialized in the design and manufacturing of intelligent ...",
+    "url": "https://www.linkedin.com/company/asystom",
+    "pass": 3
+   },
+   {
+    "quote": "Ready to discover how AsystomSentinel is revolutionizing ... Ready to discover how AsystomSentinel is revolutionizing predictive maintenance? 🧐 ASYSTOM offers a complete solution, from measurement to secure data visualization.",
+    "url": "https://www.linkedin.com/posts/asystom_ready-to-discover-how-asystomsentinel-is-activity-7245046477620752385-khT_",
+    "pass": 3
+   },
+   {
+    "quote": "Adolfo Zuniga - Asystom | LinkedInPierre Naccache - Experienced Founding President @ ASYSTOM ...Marc AVONDO-BEDONE - Chief Commercial Officer at Asystom ...Adrian McLellan - Managing Consultant at Asystom | LinkedInNicolas WNUK - Head of Strategic Partnerships - North America ... Experiencia: Asystom · Educación: OpenClassrooms · Ubicación: Ciudad de México · Más de 500 contactos en LinkedIn. Ver ",
+    "url": "https://mx.linkedin.com/in/adzuniga",
+    "pass": 3
+   },
+   {
+    "quote": "Pierre Naccache - Experienced Founding President @ ASYSTOM ...Marc AVONDO-BEDONE - Chief Commercial Officer at Asystom ...Adrian McLellan - Managing Consultant at Asystom | LinkedInNicolas WNUK - Head of Strategic Partnerships - North America ... Experienced Founding President @ ASYSTOM - AI Driven Condition Monitoring for Predictive Maintenance · Founder and President of Asystom, I lead a pioneer",
+    "url": "https://fr.linkedin.com/in/pierrenaccache",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Asystom | Castelnaudary - FacebookAsystom - Asystom is proud to announce that the company ...Asystom Boy - FacebookMeet the Team Asystom at SEPEM Industries - FacebookAsystom - Meet the Team Asystom at Achema 2022 online ...Asystom Boy Boy Asystom - FacebookLARQUIN SAS - En ASYSTOM transformamos el ... - Facebook Jun 9, 2021 · Asystom is specialized in developing smart, autonomous solutions for Pr",
+    "url": "https://www.facebook.com/asystom/",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom - Asystom is proud to announce that the company ... Apr 9, 2021 · Asystom is proud to announce that the company joined the LoRa Alliance®. Asystom is specialized in developing smart, autonomous solutions for Predictive...",
+    "url": "https://www.facebook.com/asystom/posts/asystom-is-proud-to-announce-that-the-company-joined-the-lora-allianceasystom-is/103422148533104/",
+    "pass": 3
+   },
+   {
+    "quote": "Asystom Boy - Facebook Asystom Boy is on Facebook. Join Facebook to connect with Asystom Boy and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/asystom.boy.3/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet the Team Asystom at SEPEM Industries - Facebook Jun 7, 2021 · Innovation. Depuis Toulouse, Asystom surveille les équipements industriels – ToulÉco",
+    "url": "https://www.facebook.com/asystom/photos/meet-the-team-asystom-at-sepem-industries-tuesday-15-wednesday-16-and-thursday-1/119407680267884/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.asystom.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asystom.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asystom.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asystom.com/solutions/asystomsentinel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asystom.com/solutions/asystominfra",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asystom.com/solutions/asystomadvisor",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000029.000136129.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astom-corp.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tostem.lixil.co.jp/corporate/gaiyo.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tostem.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iotusecase.com/en/companies/asystom",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/asystom/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/asystom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/asystom/q6cx1mq4c5epjqfs4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/432752-23",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/asystom/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/asystom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/asystom/status/1436010746144493573",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/asystom/status/968476542136389632",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/asystom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/asystom_ready-to-discover-how-asystomsentinel-is-activity-7245046477620752385-khT_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/in/adzuniga",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/pierrenaccache",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/asystom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/asystom/posts/asystom-is-proud-to-announce-that-the-company-joined-the-lora-allianceasystom-is/103422148533104/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/asystom.boy.3/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/asystom/photos/meet-the-team-asystom-at-sepem-industries-tuesday-15-wednesday-16-and-thursday-1/119407680267884/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/asystom",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Asystom 日本 導入",
+   "results": [
+    "https://www.asystom.com/",
+    "https://www.asystom.com/solutions/asystomsentinel",
+    "https://prtimes.jp/main/html/rd/p/000000029.000136129.html",
+    "https://www.astom-corp.jp/",
+    "https://response.jp/article/2026/11/11/418883.html",
+    "https://www.autostoresystem.com/ja/cases",
+    "https://prtimes.jp/main/html/rd/p/000000022.000136129.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Asystom 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.toshin-dental.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://tostem.lixil.co.jp/corporate/gaiyo.htm",
+    "https://www.tostem.com/",
+    "https://www.assipie.jp/",
+    "https://www.asm.com/japan",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Asystom Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Asystom manufacturing customer case study",
+   "results": [
+    "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Asystom_Use_Case_Presentation_ENG_V2.3.pdf",
+    "https://www.asystom.com/",
+    "https://www.iotusecase.com/en/companies/asystom",
+    "https://www.cbinsights.com/company/asystom/customers",
+    "https://www.dp-flow.co.uk/images/data_sheets/Asystom/Asystom_Presentation_V4.1.1.pdf",
+    "https://d38005r3ny6olb.cloudfront.net/images/data_sheets/Asystom/Ajinomoto_use_case.pdf",
+    "https://www.asystom.com/solutions/asystomsentinel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Asystom white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Asystom founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/asystom",
+    "https://www.thecompanycheck.com/company/b/asystom/q6cx1mq4c5epjqfs4",
+    "https://pitchbook.com/profiles/company/432752-23",
+    "https://www.cbinsights.com/company/asystom/financials",
+    "https://tracxn.com/d/companies/asystom/__mCxh6cBrFM3yGamuvN5EacSFW6HfiFBa2fmiSM2s3HY",
+    "https://www.cbinsights.com/company/asystom",
+    "https://www.pappers.fr/entreprise/asystom-820560654"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Asystom",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Asystom",
+   "results": [
+    "https://x.com/asystom",
+    "https://x.com/asystom/status/1436010746144493573",
+    "https://x.com/asystom/status/968476542136389632",
+    "https://x.com/",
+    "https://x.com/asystom/status/1530206703144296449",
+    "https://x.com/asystom/status/1441328373301538816",
+    "https://x.com/MC18V/status/2099719404309127233"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Asystom",
+   "results": [
+    "https://www.linkedin.com/company/asystom",
+    "https://www.linkedin.com/posts/asystom_ready-to-discover-how-asystomsentinel-is-activity-7245046477620752385-khT_",
+    "https://mx.linkedin.com/in/adzuniga",
+    "https://fr.linkedin.com/in/pierrenaccache",
+    "https://fr.linkedin.com/in/marc-avondo-bedone-18737138",
+    "https://uk.linkedin.com/in/adrian-mclellan-374544",
+    "https://ca.linkedin.com/in/nicolas-wnuk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Asystom",
+   "results": [
+    "https://www.facebook.com/asystom/",
+    "https://www.facebook.com/asystom/posts/asystom-is-proud-to-announce-that-the-company-joined-the-lora-allianceasystom-is/103422148533104/",
+    "https://www.facebook.com/asystom.boy.3/",
+    "https://www.facebook.com/asystom/photos/meet-the-team-asystom-at-sepem-industries-tuesday-15-wednesday-16-and-thursday-1/119407680267884/",
+    "https://www.facebook.com/asystom/photos/meet-the-team-asystom-at-achema-2022-online-tuesday-15-and-wednesday-16-june-202/120791440129508/",
+    "https://www.facebook.com/asystomboy.boyasystom/",
+    "https://www.facebook.com/larquinsas/posts/-en-asystom-transformamos-el-mantenimiento-industrial-con-soluciones-inteligente/1265904685570013/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Asystom note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.asystom.com/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Asystom X 投稿",
+   "results": [
+    "https://x.com/asystom",
+    "https://www.asystom.com/",
+    "https://www.asystom.com/solutions/asystomsentinel",
+    "https://www.asystom.com/blog",
+    "https://x.com/isotomasan/status/2126576330716369169",
+    "https://x.com/i/trending/2126113261997510863",
+    "https://x.com/ishida_chatgpt/article/2066323646180954330"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

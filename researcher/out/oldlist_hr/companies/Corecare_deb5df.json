@@ -1,0 +1,1397 @@
+{
+ "name": "Corecare",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T11:32:45.588277+00:00",
+ "official_url": "https://corecare.ai",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$3,000,000",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1133 Broadway, Suite 908, New York, NY 10010, US",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2019",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CoreCare - The AI Platform for Proactive Revenue Integrity for LTC",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The proactive revenue integrity platform",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "State forms, census integrity, and eligibility workflows united on a single AI-powered platform for unprecedented financial performance.",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Revenue Management",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“With CoreCare we finally have everything in one place: eligibility alerts, program changes, patient liability, even demographic discrepancies. It’s been an incredibly helpful tool, especially for facilities with large Medicaid populations. The return on investment is clear.”",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“We used to wait 30 days only to learn a claim had been denied due to a payer mismatch. Now, CoreCare flags that up front, so we can bill the right payer the first time. CoreCare gives us time back, improves accuracy, and protects us from costly errors. I tell everyone I meet in long-term care—you need to take a serious look at this solution.”",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive Census Integrity",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure required state forms are submitted accurately and on time, eliminating compliance risk and preventing recoupments or underpayments caused by paperwork errors.",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliza Jennings saved 8+ hours/month/biller and prevented write-offs with real-time eligibility alerts",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"CoreCare tells you before the problem hits billing. That’s huge. You see the risk, tag the right person, and fix it before it costs you money.\"",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Regency Integrated Health Services reduced its Medicaid Pending AR by 17% and billing prep time by 75% across their team of 8",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "SLP Operations reduced held claims by 50% in less than one year and saved 32 hours per month in billing preparation",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"It’s so worth it. CoreCare gives us time back, improves accuracy, and protects us from costly errors. I tell everyone I meet in long-term care—you need to take a serious look at this solution.”",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We display all your data in one place - no more need for multiple spreadsheets, portals, or printouts.",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI provides you with guidance and automation to ensure revenue integrity.",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us on LinkedIn and subscribe to receive the latest AI content right to your inbox",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We earn trust with honesty, execution and following through on promises.",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We deliver products that provide exceptional technology and experiences to our customers.",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "28 April 2025",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare and Creative Solutions in Healthcare Launch Pre-Admit, the First AI-Powered Solution to Evaluate SNF Referrals in Under a Minute",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare Selected by Senior Living Properties Operations to Power AI-Driven Central Intake Across 42 Skilled Nursing Facilities",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Focused Post Acute Care Partners Adopts CoreCare Pre-Admit to Accelerate Skilled Nursing Admissions",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare Achieves SOC 2 Compliance, Reinforcing Commitment to Deliver Secure, Trustworthy AI for Post-Acute and Long-Term Care Providers",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare launches CoreCare Admit, the first workflow solution for Preadmission Screening and Resident Review (PASRR) tracking in skilled nursing facilities",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced billing preparation time from four days per month to just one day.",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "Before CoreCare, documentation for Focused’s Medicaid applications lived across emails, physical files, and spreadsheets, making it difficult to track the status of each application, especially when staff turnover occurred. “When someone left a building, all their knowledge went with them. There was no easy way to pick up where they left off,” said Jeannie Carlson, VP of Revenue Cycle at Focused.",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, their Medicaid billing process was highly manual. Billers and business office staff had to compare each patient’s TMHP (Texas Medicaid & Healthcare Partnership) or SimpleLTC Medicaid eligibility record, often printed out in bulk, with PointClickCare (PCC). Any discrepancy in RUG levels, patient",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "liability, or personal data could delay billing or result in claims denials. Their team was often spending more than four full days preparing for each billing cycle and working overtime on billing days.",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to the product itself, Carlson attributes CoreCare’s customer support to the success of the implementation. “The help button is like a genie. Someone always responds immediately. Out of all the systems I’ve worked with in 26 years, CoreCare has the best customer service I’ve ever experienced.”",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare enabled Focused Post Acute Care to achieve measurable improvements across its Medicaid workflows. With over 100 staff using the platform daily, CoreCare has become an indispensable tool for Focused with measurable return on investment.",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare unites fragmented and manual processes — eligibility verification, census integrity, and state form management — into a single platform so teams can identify and resolve issues before they impact revenue.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“We used to wait 30 days only to learn a claim had been denied due to a payer mismatch. Now, CoreCare flags that up front, so we can bill the right payer the first time. CoreCare gives us time back, improves accuracy, and protects us from costly errors. I tell everyone I meet in long-term care—you need to take a serious look at this solution.”",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“The efficiencies of using CoreCare are incredible: Instead of manually re-verifying Medicaid eligibility and program details each month, we use CoreCare. The system alerts us to variances between our EHR and what is on file with Medicaid so we can ensure that all of our billing is correct. Our associates love this platform and are so happy with the time savings!”",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Marketing",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“Every SNF operator knows the importance of accurate and timely state forms compliance, but gaining insight into the process at each individual facility is extremely challenging. CoreCare improves transparency, so we can rapidly identify non-compliance, provide training, and mitigate costly errors that lead to revenue collection risk.”",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“We at Lionstone are excited to use CoreCare to help streamline our Medicaid verification process. The alerts within CoreCare help make sure we don’t miss anything important.”",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“Not having to transition to the separate facility in PNM as well as having everything easily readable and reviewable made my refund review process much more efficient. I’m very happy with what we’ve seen so far.”",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "A single revenue integrity platform where skilled nursing teams collaborate to protect and accelerate every dollar earned",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive Census Integrity",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactively keep census data accurate and always billable",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare continuously validates resident census data in your EHR against PNM to identify mismatches, changes, and eligibility issues before claims are submitted. By detecting discrepancies early — including payer assignments and patient liability — teams can prevent denied claims, discover retroactive changes that might otherwise be missed, and ensure every resident is billed correctly.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Receive real-time alerts when a resident’s payer eligibility status changes — whether coverage is active, lapsed, or invalid. Track eligibility problems so your team can act early to prevent collections issues.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time notifications when Medicaid Pending residents obtain eligibility so billing can begin immediately. Alerts also surface Medicaid eligibility for residents currently listed under Skilled or Private Pay, helping teams capture co-insurance opportunities and identify potential census or payer classification errors.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Access weekly snapshots of PNM data for compliance, with copies sent to your EHR to preserve proof of eligibility. Maintain a historical record to resolve claim disputes, track retroactive changes, and avoid devastating recoupments due to missing documentation.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare never makes our customers pay for support. You're never alone in implementation or training. We do all the heavy lifting and are always available to your team.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "We safeguard your data with industry-leading security measures. Our platform is fully compliant with HIPAA regulations and certified for SOC 2, ensuring your information is protected at all times.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "With intelligent alerts, guided prompts, and clear next steps built into the workflow, even the most junior staff can navigate complex Medicaid and payer requirements with confidence.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve team collaboration",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of relying on disconnected spreadsheets, phone calls, and emails, teams can access the same real-time data and alerts—reducing miscommunication and silos.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "How Eliza Jennings Used CoreCare to Save Time, Prevent Write-Offs, and Improve Billing Accuracy",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare unites fragmented and manual processes — eligibility verification, census integrity, and state form management — into a single platform so teams can identify and resolve issues before they impact revenue.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“Thanks to CoreCare, we were able to achieve a Medicaid DSO of 19 days — a milestone we’re truly proud of. Even more impressively, the product helped us identify additional billable balances by flagging residents who may have Medicaid coverage. This allowed us to bill copays from Medicare and Managed Care stays that might have otherwise been missed.”",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“Instead of going building by building, billers now use the dashboard and can prep billing in half a day. Twice a month, every billing cycle, we’re saving an entire month’s worth of time across our team. That’s a huge return in workforce efficiency.”",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Revenue Management",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "A single revenue integrity platform where skilled nursing teams collaborate to protect and accelerate every dollar earned",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive Census Integrity",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactively keep census data accurate and MESAVs billable",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Receive alerts when critical issues arise, including missing or expired service authorizations, eligibility problems, or medical necessity concerns.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Receive real-time alerts when a resident’s payer eligibility status changes —whether coverage is ending soon, has lapsed, or is invalid. Track upcoming coverage end dates so your team can act early to prevent collections issues.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time notifications when Medicaid Pending residents obtain eligibility so billing can begin immediately. Alerts also surface Medicaid eligibility for residents currently listed under Skilled or Private Pay, helping teams capture co-insurance opportunities and identify potential census or payer classification errors.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by SNF operators nationwide",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure required state forms are submitted accurately and on time, eliminating compliance risk and preventing recoupments or underpayments caused by paperwork errors.",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "At CoreCare, we're working to transform how long-term care operators manage and perform their most important work. We believe in a simple formula - excellent operations lead to excellent care. And with excellent care should come fast, equitable payments.",
+    "url": "https://corecare.ai/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "United Church Homes Case Study",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliza Jennings Case Study",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Focused Post Acute Care Case Study",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Regency Integrated Health Services",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Regency Integrated Health Services - corecare.ai",
+    "url": "https://corecare.ai/resources/case-study-how-regency-integrated-health-services-improved-billing-efficiency-and-proactive-medicaid-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Focused joins a growing network of operators modernizing their intake workflows to better serve patients, strengthen hospital partnerships, and equip teams with the tools they need to respond with confidence – especially in competitive metro markets like Houston and Dallas-Fort Worth.",
+    "url": "https://corecare.ai/press-releases/test-placeholder-excerpt/",
+    "pass": 1
+   },
+   {
+    "quote": "“Focused saw what more and more operators are realizing – intake is strategic and where both resident experience and revenue cycle begin,” said Dennis Antonelos, Co-Founder and CEO of CoreCare. “With Pre-Admit, they’re investing in faster answers, smarter decisions, and infrastructure that supports clinical and financial clarity from the first minute.”",
+    "url": "https://corecare.ai/press-releases/test-placeholder-excerpt/",
+    "pass": 1
+   },
+   {
+    "quote": "United Church Homes Case Study - corecare.ai",
+    "url": "https://corecare.ai/resources/united-church-homes-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Engaged manufacturing employees are",
+    "url": "https://www.corecarepartners.org/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Engaged manufacturing employees are",
+    "url": "https://www.corecarepartners.org/case-studies-1",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose-built for post-acute and long-term care providers, CoreCare has been featured in Skilled Nursing News, McKnight’s Long-Term Care News, and other leading publications. Backed by enterprise-grade security, our platform is trusted by some of the nation’s largest operators to bring scalable, intelligent automation to the heart of SNF operations.",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "CoreCare - The AI Platform for Proactive Revenue Integrity for LTC",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The proactive revenue integrity platform",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "$6B+ in Revenue",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Revenue Management",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Cycle Management",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Cycle",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Fix census, eligibility, and forms issues before they become lost revenue",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Cycle, United Church Homes",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI provides you with guidance and automation to ensure revenue integrity.",
+    "url": "https://corecare.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Revenue Management",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamlined the billing team from four to three employees, opting not to replace a biller who left the organization",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "Before CoreCare, documentation for Focused’s Medicaid applications lived across emails, physical files, and spreadsheets, making it difficult to track the status of each application, especially when staff turnover occurred. “When someone left a building, all their knowledge went with them. There was no easy way to pick up where they left off,” said Jeannie Carlson, VP of Revenue Cycle at Focused.",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "Focused Post Acute Care Partners implemented CoreCare to automate revenue cycle and business office operations, streamline Medicaid billing and 3618 tracking, and ensure accurate calculation of patient-applied income.",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare unites fragmented and manual processes — eligibility verification, census integrity, and state form management — into a single platform so teams can identify and resolve issues before they impact revenue.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Cycle",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Cycle Management",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "“Every SNF operator knows the importance of accurate and timely state forms compliance, but gaining insight into the process at each individual facility is extremely challenging. CoreCare improves transparency, so we can rapidly identify non-compliance, provide training, and mitigate costly errors that lead to revenue collection risk.”",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "A single revenue integrity platform where skilled nursing teams collaborate to protect and accelerate every dollar earned",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time notifications when Medicaid Pending residents obtain eligibility so billing can begin immediately. Alerts also surface Medicaid eligibility for residents currently listed under Skilled or Private Pay, helping teams capture co-insurance opportunities and identify potential census or payer classification errors.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify census, eligibility, and billing data into a single source of truth for revenue integrity. By bringing every critical data source into one platform, teams gain clear visibility into resident status, payer information, and billing readiness.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "CoreCare unites fragmented and manual processes — eligibility verification, census integrity, and state form management — into a single platform so teams can identify and resolve issues before they impact revenue.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Revenue Management",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Revenue Management",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "A single revenue integrity platform where skilled nursing teams collaborate to protect and accelerate every dollar earned",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time notifications when Medicaid Pending residents obtain eligibility so billing can begin immediately. Alerts also surface Medicaid eligibility for residents currently listed under Skilled or Private Pay, helping teams capture co-insurance opportunities and identify potential census or payer classification errors.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify census, eligibility, billing, and reimbursement data into a single source of truth for revenue integrity. By bringing every critical data source into one platform, teams gain clear visibility into resident status, payer information, and billing readiness.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Staff now catch Medicaid approvals in real time, preventing revenue from sitting unrecognized and ensuring residents receive proper care",
+    "url": "https://corecare.ai/resources/case-study-how-regency-integrated-health-services-improved-billing-efficiency-and-proactive-medicaid-management/",
+    "pass": 1
+   },
+   {
+    "quote": "“Focused saw what more and more operators are realizing – intake is strategic and where both resident experience and revenue cycle begin,” said Dennis Antonelos, Co-Founder and CEO of CoreCare. “With Pre-Admit, they’re investing in faster answers, smarter decisions, and infrastructure that supports clinical and financial clarity from the first minute.”",
+    "url": "https://corecare.ai/press-releases/test-placeholder-excerpt/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-Admit is the newest addition to CoreCare’s Collaborative Revenue Management platform, which now supports intake, admissions, reimbursement, Medicaid workflows, and more from one portal.",
+    "url": "https://corecare.ai/press-releases/test-placeholder-excerpt/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Cycle",
+    "url": "https://corecare.ai/resources/united-church-homes-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "United Church Homes (UCH) is a non-profit organization providing skilled nursing services across 11 facilities in Ohio. When Tammy Brubaker, Director of Revenue Cycle at UCH, began exploring CoreCare, her team was juggling a growing number of Medicaid residents and increasing regulatory complexity.",
+    "url": "https://corecare.ai/resources/united-church-homes-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees struggling with mental health take nearly",
+    "url": "https://www.corecarepartners.org/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "When care becomes part of the culture, performance becomes sustainable.",
+    "url": "https://www.corecarepartners.org/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": ", and employees",
+    "url": "https://www.corecarepartners.org/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Engaged manufacturing employees are",
+    "url": "https://www.corecarepartners.org/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Employees struggling with mental health take nearly",
+    "url": "https://www.corecarepartners.org/case-studies-1",
+    "pass": 3
+   },
+   {
+    "quote": "When care becomes part of the culture, performance becomes sustainable.",
+    "url": "https://www.corecarepartners.org/case-studies-1",
+    "pass": 3
+   },
+   {
+    "quote": ", and employees",
+    "url": "https://www.corecarepartners.org/case-studies-1",
+    "pass": 3
+   },
+   {
+    "quote": "Engaged manufacturing employees are",
+    "url": "https://www.corecarepartners.org/case-studies-1",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At CoreCare",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of CoreCare?",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does CoreCare have?",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Revenue 2024: $1.3M Est.",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare has not published its revenue. GetLatka estimates it at about $1.3M a year (June 2024).",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare CEO, founders & employees",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "Mehrdad Shafaie founded CoreCare in 2020 and runs it as CEO. CoreCare had 20 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "What is CoreCare's revenue?",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates CoreCare's revenue at about",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does CoreCare have?",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Before CoreCare, documentation for Focused’s Medicaid applications lived across emails, physical files, and spreadsheets, making it difficult to track the status of each application, especially when staff turnover occurred. “When someone left a building, all their knowledge went with them. There was no easy way to pick up where they left off,” said Jeannie Carlson, VP of Revenue Cycle at Focused.",
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of relying on disconnected spreadsheets, phone calls, and emails, teams can access the same real-time data and alerts—reducing miscommunication and silos.",
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of relying on disconnected spreadsheets, phone calls, and emails, teams can access the same real-time data and alerts—reducing miscommunication and silos.",
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "UCH also adopted CoreCare’s Medicaid Pending and Renewals solutions, which replaced outdated spreadsheets and enabled better coordination across departments. Leadership gained instant visibility into which cases were moving forward and which were stalled—without having to chase down updates via email. Brubaker and her team can now log into CoreCare and instantly see:",
+    "url": "https://corecare.ai/resources/united-church-homes-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Want to know more, or discuss something with us? Contact us here.",
+    "url": "https://corecareglobal.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CoreCareの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Y Combinatorのポートフォリオに掲載される海外スタートアップCoreCareの企業プロフィール。 CoreCareは、米国の急性期後ケアおよび長期療養ケア（PALTC）事業者や専門看護施設（SNF）向けに、AIを活用した協調型レベニューインテグリティ（収益健全性）・収益 ...",
+    "url": "https://www.firstcvc.jp/global/corecare.ai",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare - LinkedIn 日本 — By providing business office, billing, and clinical reimbursement teams with shared visibility and AI-driven guidance, CoreCare transforms revenue cycle management from a reactive, manual process...",
+    "url": "https://jp.linkedin.com/company/corecare",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare - The AI Platform for Proactive Revenue Integrity ... — CoreCare helps skilled nursing facilities collect every dollar with AI, proactively identifying and fixing eligibility, census, and compliance issues before they impact revenue.",
+    "url": "https://corecare.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCareアプリ - App Store — Coremovementの「CoreCare」をApp Storeでダウンロードしてください。 スクリーンショット、評価とレビュー、ユーザのヒント、「CoreCare」に似たゲームを見ることなどができます。",
+    "url": "https://apps.apple.com/jp/app/corecare/id6745647085",
+    "pass": 3
+   },
+   {
+    "quote": "corecare.jp — We would like to show you a description here but the site won’t allow us.",
+    "url": "http://corecare.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare | LinkedIn — CoreCare unites fragmented and manual workflows— eligibility monitoring, census integrity, and state form management — into a single platform so teams can identify and resolve issues before they...",
+    "url": "https://jp.linkedin.com/company/corecare",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare — CoreCare Medical Management Services @ 2023 CoreCare Mamagement, LLC",
+    "url": "https://www.corecare.us/",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Global Ltd — At CoreCare Global, we Care. In fact, Care is at the Core of what we do – we truly care for each patient, and our mission statement is ‘to enhance quality of life’.",
+    "url": "https://corecareglobal.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Inc. • CoreCare Inc. — Access your CoreCare profile using your email address. Enter your email to continue logging in.",
+    "url": "https://dashboard.corecare.ai/login",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Enhance Engagement Today — CoreCare Partners — Explore case studies on how genuine workplace care boosts employee engagement, reduces turnover, and improves organizational performance. Learn more about our proven strategies.",
+    "url": "https://www.corecarepartners.org/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How SLP Operations Reduced Held Claims by 50% with CoreCare ... — Sep 2, 2025 · CoreCare helps skilled nursing facilities collect every dollar with AI, proactively identifying and fixing eligibility, census, and compliance issues before they impact revenue.",
+    "url": "https://corecare.ai/resources/how-slp-operations-reduced-held-claims-by-50-with-corecare/",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare - Whiteford Research Biobase — CoreCare lists customers and testimonials from skilled nursing operators including Creative Solutions in Healthcare, Touchstone Communities, Eliza Jennings, United Church Homes, and Focused Post Acute Care Partners [2].",
+    "url": "https://biobase.whitefordresearch.com/companies/corecare",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Revenue, Funding & Valuation - prospeo.io — CoreCare has revenue of $2,908,870, estimated valuation of $9,400,000, $3,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare 2026 Company Profile: Valuation, Funding & Investors ...CoreCare – Performance Metrics & Competitor Intelligence – 2026CoreCare Revenue 2024: $1.3M Est. - getlatka.comCorecare Behavioral Health Revenue, Funding & ValuationCoreCare - Crunchbase Company Profile & FundingCoreCare: Funding, Team & Investors | Startup Intros — Information on valuation, funding, cap tables, investors, and execu",
+    "url": "https://pitchbook.com/profiles/company/437096-71",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare – Performance Metrics & Competitor Intelligence – 2026 — Discover CoreCare's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/corecare",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Revenue 2024: $1.3M Est. - getlatka.com — Sep 2, 2026 · Who is the CEO of CoreCare? Mehrdad Shafaie is the CEO of CoreCare and founded the company in 2020.",
+    "url": "https://getlatka.com/companies/corecare.io",
+    "pass": 3
+   },
+   {
+    "quote": "Corecare Behavioral Health Revenue, Funding & Valuation — Corecare Behavioral Health has revenue of $342,220, estimated valuation of $1,100,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/corecare-behavioral-health-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "児童発達支援事業事業所CORECARE｜地元民から高い支持を集める実力派... Jan 14, 2026 · 【さいたま市・発達障害・療育・人気・おすすめ】の児童発達支援事業事業所CORECARE 児童発達支援事業事業所CORECAREは、さいたま市見沼区にある児童発達支援事業所です。発達に特性のあるお子さま一人ひとりに寄り添い、安心して成長できる療育環境を提供しています。日常生活や集団活動の ...",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "児童発達支援事業事業所CORECARE｜地元民から高い支持を集める実力派店舗",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   },
+   {
+    "quote": "【さいたま市・発達障害・療育・人気・おすすめ】",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   },
+   {
+    "quote": "児童発達支援事業事業所CORECAREは、さいたま市見沼区にある児童発達支援事業所です。発達に特性のあるお子さま一人ひとりに寄り添い、安心して成長できる療育環境を提供しています。日常生活や集団活動の中で感じる困りごとに丁寧に向き合い、個々の発達段階や特性に応じた支援を行うことを大切にしています。",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   },
+   {
+    "quote": "CORECAREでは、遊びや学びを通じて「できた」「わかった」という成功体験を積み重ね、自信や意欲につなげる療育を実施。お子さまの得意なことや興味を伸ばしながら、コミュニケーション力や社会性、生活に必要な基礎的スキルの向上をサポートします。また、保護者との連携も重視し、日々の様子や成長を共有しながら、家庭と一体となった支援を心がけています。",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   },
+   {
+    "quote": "さいたま市で発達障害に関する療育や児童発達支援をお探しの方は、ぜひCORECAREへご相談ください。お子さまの可能性を大切に育み、将来へとつながる支援を行っています。",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   },
+   {
+    "quote": "〒337-0016 埼玉県さいたま市見沼区東門前６３−１ 第一レジデンス 101",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   },
+   {
+    "quote": "https://happytry.net/detail/3673",
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Core Care Health Insurance Services LLC (@CoreCareHealthy) / X Supporting Medicare beneficiaries, agents, and provider partners across Southern California. Call (877) 705‑7704 for assistance. #corecarehealthy",
+    "url": "https://x.com/CoreCareHealthy",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare (@corecareai) / Posts / X Dec 21, 2024 · CoreCare (@corecareai) - Posts - | X (formerly Twitter) CoreCare corecareai Joined: Dec 21, 2024 0 0 0",
+    "url": "https://x.com/corecareai",
+    "pass": 3
+   },
+   {
+    "quote": "Core Care (@corecare4070) / Posts / X Mar 27, 2018 · Core Care (@corecare4070) - Posts - | X (formerly Twitter) We are hosting a FREE Back Pain talk! If you have back pain, you are going to want to attend this event to learn about why you have low back pain and how to improve the pain! When: July 26 & August 9 at 5:15pm Where: Core Care (4070 West st, Cambria, CA93428)",
+    "url": "https://x.com/corecare4070",
+    "pass": 3
+   },
+   {
+    "quote": "Casey Zacharias (@CoreCare) / Posts / X Oct 4, 2009 · Casey Zacharias (@CoreCare) - Posts - | X (formerly Twitter) Casey Zacharias CoreCare Joined: Oct 4, 2009 0Posts 0Following 0Followers",
+    "url": "https://x.com/CoreCare",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Back Inst. (@CoreCareBack) / Posts / X Sep 16, 2013 · Both clinics are open. The Rocky Mount Clinic lot and walks are clear!! 💬0 🔄0 🤍0 0 📎 CoreCare Back Inst.CoreCareBack 0 Feb 26 The snow has delayed opening of both clincs, Danville and Rocky Mount plan to open at 2:00 PM. #snow #2ndopinionclinic 💬0 🔄0 🤍0 0 📎 CoreCare Back Inst.CoreCareBack 0 Feb 24",
+    "url": "https://x.com/CoreCareBack",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CoreCare - LinkedIn CoreCare | 2,320 followers on LinkedIn. The AI platform for Proactive Revenue Integrity | At CoreCare, we help skilled nursing facilities collect every dollar they earn with our AI platform for ...",
+    "url": "https://www.linkedin.com/company/corecare",
+    "pass": 3
+   },
+   {
+    "quote": "Core Care Medical, LLC - LinkedIn Core Care Medical was founded in 2013 with the mission to simplify workflow in medical practices. With ingenuity for the core of health care, Core Care Medical is a technology company providing ...",
+    "url": "https://www.linkedin.com/company/core-care-medical",
+    "pass": 3
+   },
+   {
+    "quote": "CoreCare Consultants - LinkedIn CoreCare Consultants Services for the Elderly and Disabled Melbourne, VIC 316 followers Specialist Support Coordination",
+    "url": "https://au.linkedin.com/company/corecare-consultants",
+    "pass": 3
+   },
+   {
+    "quote": "Core Care and Support Services - LinkedIn Core Care and Support Services | 9 followers on LinkedIn. Registered NDIS Provider | We are a Registered NDIS provider specialising in community disability and nursing care. We are committed to providing quality care, supporting you with the services you need, when and how you need them.",
+    "url": "https://au.linkedin.com/company/core-care-and-support-services",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CORE Care | Cambria CA - FacebookCorecare - FacebookLog Into FacebookFacebook - log in or sign upCoreCare Management - FacebookCoreCare Consultants | Melbourne VIC - FacebookCorecare - Facebook Sep 6, 2018 · CORE Care, Cambria. 155 followers · 25 were here. We exist to provide compassionate, caring, individualized treatment involving natural pain relief, injury rehabilitation, and optimum performa",
+    "url": "https://www.facebook.com/corecarehealth/",
+    "pass": 3
+   },
+   {
+    "quote": "Corecare - Facebook Nov 6, 2024 · Corecare. 4,247 followers. Home Goods Store From weary to cheery in minutes! Our Corecare Massager melts away stress and brings smiles to your day. Your satisfaction fuels our passion! 💆♂️",
+    "url": "https://www.facebook.com/corecaree/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://corecare.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/resources/how-focused-post-acute-care-partners-reduced-medicaid-write-offs-by-2m/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/products/ohio-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/products/texas-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/resources/?type=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/resources/case-study-how-regency-integrated-health-services-improved-billing-efficiency-and-proactive-medicaid-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/press-releases/test-placeholder-excerpt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/press-releases/corecare-raises-3-million-for-managing-billing-and-payments-from-public-health-benefit-providers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecare.ai/resources/united-church-homes-case-study/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://corecare.ai/wp-content/uploads/2025/09/primetime-partners.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corecare.ai/wp-content/uploads/2025/09/Focused-Care-Corporate-Dark-Green.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corecare.ai/wp-content/uploads/2026/03/gulf_coast_logo_transparent_cropped-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corecare.ai/wp-content/uploads/2025/10/Untitled-design-40.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/corecare.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/corecare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/corecare/id6745647085",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corestaff.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coreca.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.core.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cokey.co.jp/service/sourcing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/corecare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.corecare.us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corecareglobal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corecarepartners.org/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corecarepartners.org/case-studies-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corecare.us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/corecare-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/437096-71",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/corecare",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/corecare.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CoreCareHealthy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/corecareai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/corecare4070",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CoreCare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/corecare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/core-care-medical",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/corecare-consultants",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/core-care-and-support-services",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corecarehealth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corecaree/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/corecare4070",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/corecareai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CoreCareBack",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Corecare 日本 導入",
+   "results": [
+    "https://www.firstcvc.jp/global/corecare.ai",
+    "https://jp.linkedin.com/company/corecare",
+    "https://corecare.ai/",
+    "https://apps.apple.com/jp/app/corecare/id6745647085",
+    "http://corecare.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000170.000124841.html",
+    "https://prtimes.jp/main/html/rd/p/000000001.000194140.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corecare 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://corestaff.co.jp/",
+    "https://www.coreca.co.jp/",
+    "https://www.core.co.jp/",
+    "https://cokey.co.jp/service/sourcing/",
+    "https://www.zaikostore.com/zaikostore/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.ipsen.com/japan/会社/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corecare Japan",
+   "results": [
+    "https://corecare.ai/",
+    "https://jp.linkedin.com/company/corecare",
+    "https://www.corecare.us/",
+    "https://corecareglobal.com/",
+    "https://dashboard.corecare.ai/login",
+    "https://corecareshop.com/",
+    "https://www.corecare.studio/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corecare manufacturing customer case study",
+   "results": [
+    "https://www.corecarepartners.org/case-studies",
+    "https://www.corecarepartners.org/case-studies-1",
+    "https://corecare.ai/resources/how-slp-operations-reduced-held-claims-by-50-with-corecare/",
+    "https://www.corecare.us/",
+    "https://biobase.whitefordresearch.com/companies/corecare",
+    "https://www.youtube.com/watch?v=BtqKRLDAhps",
+    "https://corecare.ai/resources/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corecare white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://1min.ai/how-does-an-ai-reseller-program-work"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corecare founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/corecare-revenue",
+    "https://pitchbook.com/profiles/company/437096-71",
+    "https://compworth.com/company/corecare",
+    "https://getlatka.com/companies/corecare.io",
+    "https://prospeo.io/c/corecare-behavioral-health-revenue",
+    "https://www.crunchbase.com/organization/corecare",
+    "https://startupintros.com/orgs/corecare"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Corecare",
+   "results": [
+    "https://note.com/bold_knot8312/n/nbc929fbf392e",
+    "https://note.com/fab_kanano",
+    "https://note.com/seodoa_academy/n/n243ccab4d847?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/workhack20/n/n8d9d2028377b",
+    "https://note.com/satsumaimo_oimo/n/n4dd93161ea9a",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Corecare",
+   "results": [
+    "https://x.com/CoreCareHealthy",
+    "https://x.com/corecareai",
+    "https://x.com/corecare4070",
+    "https://x.com/CoreCare",
+    "https://x.com/CoreCareBack",
+    "https://x.com/CoreCareChiro",
+    "https://x.com/Core_Care"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Corecare",
+   "results": [
+    "https://www.linkedin.com/company/corecare",
+    "https://www.linkedin.com/company/core-care-medical",
+    "https://au.linkedin.com/company/corecare-consultants",
+    "https://au.linkedin.com/company/core-care-and-support-services",
+    "https://www.linkedin.com/company/core-care",
+    "https://www.linkedin.com/company/core-care-communications",
+    "https://www.linkedin.com/in/ivancortes-medicare"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Corecare",
+   "results": [
+    "https://www.facebook.com/corecarehealth/",
+    "https://www.facebook.com/corecaree/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/CoreCareManagement/",
+    "https://www.facebook.com/corecareconsultants/",
+    "https://www.facebook.com/p/Corecare-61569797376203/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corecare note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/koala_president",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/koala_president/all",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://jp.linkedin.com/company/corecare"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corecare X 投稿",
+   "results": [
+    "https://x.com/corecare4070",
+    "https://x.com/corecareai",
+    "https://x.com/CoreCareBack",
+    "https://dashboard.corecare.ai/login",
+    "https://www.instagram.com/corecaregh/",
+    "https://wc.corecare.us/CC/",
+    "https://x.com/CoreKeeperJP/status/1778725350685438043"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部35頁・検索12回）"
+ }
+}

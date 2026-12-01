@@ -1,0 +1,1195 @@
+{
+ "name": "Cogniac",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T11:38:32.804886+00:00",
+ "official_url": "https://cogniac.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "2023 Computer Vision AI for the Enterprise",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We help automotive suppliers save money and increase safety by improving defect detection and part integrity.",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We help monitor and deliver classified projects in the government security and defense spaces.",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s speed, accuracy, and agility are enabling enterprises to deliver outstanding customer service.",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Check out the most recent press coverage, news, and views across Cogniac",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cisco invites Cogniac to join its Global Price List",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s AI powers machine vision that enable enterprises to deliver superhuman levels of accuracy and efficiency in even the most complex manufacturing and industrial environments.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Industrial environments are often hazardous and complex, meaning that organizations have serious risks associated with carrying out their business. As human subject matter experts are incorporated into the process, discrepancies between skill level, training and speed of work all come into play.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s AI platform can run in the cloud, on-prem or on the edge (using Cogniac’s own EdgeFlow system) so organizations can take advantage of the most advanced AI machine vision solution wherever it is required – even in hard-to-reach locations.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac works with one of the largest logging and milling companies in North America who, across their facilities, accepts thousands of truckloads of logs every single day. The logging company turns these logs into plywood, lumber, and oriented strand board for home improvement retailers and home builders.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Get value from 100% of your Meraki MV video feed with Cogniac",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re proud to partner with some of the world’s leading GSIs. These multinational firms offer Cogniac to their customers to deliver the latest no-code AI that drives the maximum value in visual tasks.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "As the world works towards Industry 4.0, Cogniac is working with industrial OEMs to deliver AI-powered computer vision at the point of detection. From robots to 3D printing, Cogniac is partnering with leaders across multiple industries.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI platform can ingest any form of photo or video input, so we are partnered with some of the world’s leading camera hardware manufacturers and HPC companies to support our growing need for high-quality GPU and processing hardware.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "As consulting companies look to deepen and strengthen their relationships with their customers, Cogniac provides an agile and scalable solution ready to integrate with existing systems and technologies.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s AI Computer Vision platform, combined with SAP’s Asset Performance Management application enhances the visibility of an asset’s condition, driving higher productivity and increased workforce safety. Watch the video to see how.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Detecting a product defect, identifying a safety issue or classifying a part is all dependent upon being able to translate what can be seen into actionable data.",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven results across countless use cases",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive Maintenance",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Get value from 100% of your Meraki MV video feed with Cogniac",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s highly scalable AI engine processes over 50 million images every month in multiple industries, and together with MV cameras can enable more precise inspection and faster decision making.",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "“Cogniac’s UI/UX and low-code/no-code development approach reduce the technical AI expertise needed for CV model development and deployment and it should be considered by customers with a diverse combination of nontechnical, use case–specific domain experts and IT resources.”",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy security that frustrates attackers, not users. Meraki delivers on zero trust by eliminating the trade-off between strong security and productivity.",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "I'd like a sales representative to contact me",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "I’d like a sales representative to contact me",
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Accuracy of kitting process results",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A renowned manufacturer of heavy machinery was already achieving 99% accuracy. Despite this impressive rate, nearly 50% of the kits dispatched to the production lines were still incorrect.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In an industry that is rapidly adopting new advancements in technology, ever-higher levels of efficiency and safety are necessary. While the manufacturer already had an existing vision solution in place using pick-to-light technology in their warehouse kitting process. they recognized the need to supplement it with a more advanced platform.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s Hyper Parameter Optimization (HPO) was chosen for this purpose, as it has a proven track record of significantly improving accuracy rates. The HPO technology employs a machine learning approach that optimizes the performance of an algorithm by adjusting its parameters automatically.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac helps manage facilities that produce hundreds of kits per day, each containing over 100 parts.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With the computer vision solution in place, each image can be processed the second it is taken, allowing for rapid and efficient analysis of the contents of hundreds of kits per day.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With this new solution, the manufacturer realized improved efficiencies and optimized quality control.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac AI helped achieve an unprecedented level of accuracy, saving time and money while improving overall productivity.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "This level of accuracy enables our manufacturing client to be more competitive in an industry that demands ever-higher levels of efficiency. This partnership serves as a prime example of how advanced technology can be used to overcome even the most challenging manufacturing hurdles.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Logging company saves millions optimizing inventory quality control process",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with automotive OEMs and Tier-1 suppliers to save money and increase safety by improving defect detection and part integrity, including metalwork, paint inspection, and seat cover quality.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "We monitor, in real-time, 22 million train wheels and over 30,000 miles of track every month to keep critical freight railroads on the move, serving consumers around North America.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI powers computer vision that enables enterprises to deliver outstanding levels of accuracy and efficiency in even the most complex manufacturing and industrial environments.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Through various computer vision capabilities, we’re monitoring enterprise-level procedures and processes that enhance operations and compliance.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re proud to have former military personnel working with us. This experience allows us to deliver classified projects in the defense industry.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "With packaging and kitting becoming ever-more demanding across multiple industries, Cogniac’s speed, accuracy, and agility enable enterprises to deliver outstanding customer service.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac works with automotive OEMs and Tier-1 suppliers to save money and increase safety by improving defect detection and part integrity, including metalwork, paint inspection and seat cover quality.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s AI delivers superhuman levels of accuracy and performance in the automotive industry, where the rate of production can make it physically impossible for human subject matter experts to maintain high levels of quality.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive industry is one of the most complex manufacturing environments in the world. With incredible pressure on margins, quality and speed of production OEMs and Tier-1s are often facing challenging conditions.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s range of solutions includes metal stamping defect detection, product configuration assembly and VIN number recognition, among others. The diverse applications resonate with our automotive customers and enable them to develop their own solutions on the Cogniac platform – placing the power of AI in the hands of the subject matter experts.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "An automotive manufacturing line stamps an aluminium bodywork panel measuring 10”x7” every 4 seconds. Tiny defects can occur to the newly stamped blank and these splits or tears can, if unidentified, result in huge extra costs further down the production line. Even the best human subject matter experts can’t keep pace with the speed of production and maintain the level of quality required.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Working with a setup of 28 high resolution cameras, Cogniac quickly detects splits, tears and other defects on each panel. Each defective part is flagged to the human supervisor, who then double checks the query. This part is then removed from the production line and recycled.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac monitors, in real-time, 22 million train wheels and over 30,000 miles of track every month to keep critical freight railroads on the move, serving consumers around North America.",
+    "url": "https://cogniac.ai/industries/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac deploys its AI machine vision platform on the edge to enable railway companies to process the images they capture on-location and within a minute, providing near instant evaluation of critical assets on the move.",
+    "url": "https://cogniac.ai/industries/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac is working with one of the largest freight railroads in North America and, on a monthly basis, monitors 22 million wheels and 32,500 miles of track. The solution deployed for the railway operator enables them to evaluate these hugely important assets in real-time and at speeds of up to 60mph.",
+    "url": "https://cogniac.ai/industries/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, Cogniac has worked with the railway operator to install trackside gantries that take high resolution images of the wheels as they pass at 60mph. The images are processed and cracks or other issues are sent to a human inspector for secondary review.",
+    "url": "https://cogniac.ai/industries/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Through a range of machine vision capabilities, Cogniac is monitoring enterprise-level procedures and processes that ensure enhanced operations and compliance for customers.",
+    "url": "https://cogniac.ai/industries/safety-and-security/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac is proud to have former military personnel working for the company. This experience underpins Cogniac’s ability to deliver classified projects in the Defense industry.",
+    "url": "https://cogniac.ai/industries/government/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s single platform underpins diverse visual applications across the multiple departments within the government and defense industries. As the demands on the government become more severe, Cogniac is enabling better interpretation of visual data than ever before.",
+    "url": "https://cogniac.ai/industries/government/",
+    "pass": 1
+   },
+   {
+    "quote": "The government and defense sectors are constantly striving to improve their performance across many different and diverse challenges. From highly classified operations to everyday security, Cogniac’s AI creates a platform to enhance everyone’s safety.",
+    "url": "https://cogniac.ai/industries/government/",
+    "pass": 1
+   },
+   {
+    "quote": "With limited training the Cogniac platform can learn to recognize invisible borders along National, State or County lines. By recognizing this detail, the law enforcement operatives have a better understanding of the safety of their environment.",
+    "url": "https://cogniac.ai/industries/government/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac is also able to support the government by improving the speed and accuracy of traditionally human-centric roles, such as document approvals and identification. Cogniac’s incredible Optical Character Recognition (OCR) models allow border control and immigration to consistently enhance the efficiency of the department.",
+    "url": "https://cogniac.ai/industries/government/",
+    "pass": 1
+   },
+   {
+    "quote": "In today’s world where e-commerce dominates and deliveries are predicted (and expected) to within minutes of their planned arrival, logistics companies are having to operate within the finest of margins.",
+    "url": "https://cogniac.ai/industries/logistics/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s AI delivers the most advanced Optical Character Recognition (OCR) models in the industry. With incredible accuracy, Cogniac can identify handwritten or typed letters at even the most acute angles. This enables companies to capitalize on the power of AI machine vision in more environments than previously thought possible.",
+    "url": "https://cogniac.ai/industries/logistics/",
+    "pass": 1
+   },
+   {
+    "quote": "From shipping containers where ID numbers are written across corrugated panels to parcels moving at high speed within a sorting facility, Cogniac can identify, interpret and analyze the codes within the logistics industry, creating a global ground truth of visual data.",
+    "url": "https://cogniac.ai/industries/logistics/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Cogniac’s HPO boosts accuracy and efficiency in manufacturing",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We help automotive suppliers save money and increase safety by improving defect detection and part integrity.",
+    "url": "https://cogniac.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Industrial – Cogniac",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s AI powers machine vision that enable enterprises to deliver superhuman levels of accuracy and efficiency in even the most complex manufacturing and industrial environments.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "No two issues are the same across the diverse manufacturing & industrial sector. Cogniac’s AI Visual Intelligence Platform is perfectly suited for this industry, harnessing the breadth of Cogniac’s capabilities.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "As the manufacturing & industrial sector becomes ever more diverse and complex, human subject matter experts can often struggle to deliver the quality standards expected. From aerospace to EV technology and logging to heavy industry, Cogniac is set up to deliver superhuman levels of operational performance.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Industrial environments are often hazardous and complex, meaning that organizations have serious risks associated with carrying out their business. As human subject matter experts are incorporated into the process, discrepancies between skill level, training and speed of work all come into play.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study – Wood Mills",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Across the manufacturing and industrial sectors, software vendors are intrinsically linked to the success of their customers. Cogniac is embedded into existing solutions to enable software vendors to bring the most advanced visual AI to their clients.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "As the world works towards Industry 4.0, Cogniac is working with industrial OEMs to deliver AI-powered computer vision at the point of detection. From robots to 3D printing, Cogniac is partnering with leaders across multiple industries.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Hardware Manufacturers",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI platform can ingest any form of photo or video input, so we are partnered with some of the world’s leading camera hardware manufacturers and HPC companies to support our growing need for high-quality GPU and processing hardware.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s HPO boosts accuracy and efficiency in manufacturing – Cogniac",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s HPO boosts accuracy and efficiency in manufacturing",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In the manufacturing industry, the demand for accuracy has outpaced human capability.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A renowned manufacturer of heavy machinery was already achieving 99% accuracy. Despite this impressive rate, nearly 50% of the kits dispatched to the production lines were still incorrect.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In an industry that is rapidly adopting new advancements in technology, ever-higher levels of efficiency and safety are necessary. While the manufacturer already had an existing vision solution in place using pick-to-light technology in their warehouse kitting process. they recognized the need to supplement it with a more advanced platform.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s platform lifted the top manufacturer’s accuracy rates from 99% to 99.9%.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With this new solution, the manufacturer realized improved efficiencies and optimized quality control.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "This level of accuracy enables our manufacturing client to be more competitive in an industry that demands ever-higher levels of efficiency. This partnership serves as a prime example of how advanced technology can be used to overcome even the most challenging manufacturing hurdles.",
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with automotive OEMs and Tier-1 suppliers to save money and increase safety by improving defect detection and part integrity, including metalwork, paint inspection, and seat cover quality.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI powers computer vision that enables enterprises to deliver outstanding levels of accuracy and efficiency in even the most complex manufacturing and industrial environments.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Manufacturing",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac works with automotive OEMs and Tier-1 suppliers to save money and increase safety by improving defect detection and part integrity, including metalwork, paint inspection and seat cover quality.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s AI delivers superhuman levels of accuracy and performance in the automotive industry, where the rate of production can make it physically impossible for human subject matter experts to maintain high levels of quality.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive industry is one of the most complex manufacturing environments in the world. With incredible pressure on margins, quality and speed of production OEMs and Tier-1s are often facing challenging conditions.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac has a long history in the automotive industry and deploys a number of solutions across the entire manufacturing supply chain, working for OEMs and Tier-1 suppliers in the USA and abroad.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s range of solutions includes metal stamping defect detection, product configuration assembly and VIN number recognition, among others. The diverse applications resonate with our automotive customers and enable them to develop their own solutions on the Cogniac platform – placing the power of AI in the hands of the subject matter experts.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study – Automotive OEM",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "An automotive manufacturing line stamps an aluminium bodywork panel measuring 10”x7” every 4 seconds. Tiny defects can occur to the newly stamped blank and these splits or tears can, if unidentified, result in huge extra costs further down the production line. Even the best human subject matter experts can’t keep pace with the speed of production and maintain the level of quality required.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Working with a setup of 28 high resolution cameras, Cogniac quickly detects splits, tears and other defects on each panel. Each defective part is flagged to the human supervisor, who then double checks the query. This part is then removed from the production line and recycled.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Human subject matter experts are expected to monitor and inspect tens of thousands of wheels every day on an average size railroad, in addition to tens of thousands of miles of track. Even using traditional machine vision, operators would have to spend hours evaluating images and often the software wouldn’t pick up an error due to the variability in the defect.",
+    "url": "https://cogniac.ai/industries/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study – Freight Railroad",
+    "url": "https://cogniac.ai/industries/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac has a track record of working with complex manufacturing organizations to ensure quality standards are maintained at incredibly high levels. Errors at this critical phase of the value chain lead to material and product wastage.",
+    "url": "https://cogniac.ai/industries/packaging-and-kitting/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study – Industrial Kitting",
+    "url": "https://cogniac.ai/industries/packaging-and-kitting/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac has worked with a leading heavy industry manufacturer since early 2020. The kits monitored by Cogniac contain hundreds of parts that are sent to the production lines where even the smallest errors have major consequences.",
+    "url": "https://cogniac.ai/industries/packaging-and-kitting/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s HPO boosts accuracy and efficiency in manufacturing",
+    "url": "https://cogniac.ai/resources/?pt=success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac’s HPO boosts accuracy and efficiency in manufacturing 99.9% Accuracy of kitting process results >1 sec. Time for Cogniac AI to analyze each image $2.2M…",
+    "url": "https://cogniac.ai/resources/?pt=success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "1 Cogniac Case Study, Success Story, & Customer Story | FeaturedCustomers",
+    "url": "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Manufacturing & Industrial environments are often hazardous and complex, meaning that organizations have serious risks associated with carrying out their business. As human subject matter experts are incorporated into the process, discrepancies between skill level, training and speed of work all come into play.",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "Partnering with us offers benefits such as; building end-to-end scalable AI solutions for customers, creating value from visual data to enhance Industry 4.0 ambitions, building innovative brand perception, and driving increased revenue and loyalty from your existing customer base.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Don’t see your industry listed here? Feel free to request a demo and understand how we might be able to help solve your biggest challenges.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "In today’s world where e-commerce dominates and deliveries are predicted (and expected) to within minutes of their planned arrival, logistics companies are having to operate within the finest of margins.",
+    "url": "https://cogniac.ai/industries/logistics/",
+    "pass": 1
+   },
+   {
+    "quote": "Pradeep manages National Grid’s (NYSE: NGG) Corporate Venture Capital fund to invest in startups targeting the energy transition space. He has an extensive career in venture capital in both the US and India, and is a member of the Kauffman Fellows Program.",
+    "url": "https://cogniac.ai/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We strive to lead the future together by delivering an extraordinary product, and prioritize creating an environment where our team members are supported and enabled to do their best work. In addition to providing flexible PTO and great benefits, Cogniac empowers employees with all of the tools they need to shape the future of AI.",
+    "url": "https://cogniac.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "By detecting potential issues in real time, the platform has helped prevent failures and derailments, resulting in significant cost savings and improved safety for both its employees and the general public.",
+    "url": "https://cogniac.ai/success-stories/innovation-and-safety-in-the-rail-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "As the world works towards Industry 4.0, Cogniac is working with industrial OEMs to deliver AI-powered computer vision at the point of detection. From robots to 3D printing, Cogniac is partnering with leaders across multiple industries.",
+    "url": "https://cogniac.ai/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with automotive OEMs and Tier-1 suppliers to save money and increase safety by improving defect detection and part integrity, including metalwork, paint inspection, and seat cover quality.",
+    "url": "https://cogniac.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac works with automotive OEMs and Tier-1 suppliers to save money and increase safety by improving defect detection and part integrity, including metalwork, paint inspection and seat cover quality.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive industry is one of the most complex manufacturing environments in the world. With incredible pressure on margins, quality and speed of production OEMs and Tier-1s are often facing challenging conditions.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniac has a long history in the automotive industry and deploys a number of solutions across the entire manufacturing supply chain, working for OEMs and Tier-1 suppliers in the USA and abroad.",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study – Automotive OEM",
+    "url": "https://cogniac.ai/industries/automotive/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cogniac — Success Stories From highly classified operations to everyday security, Cogniac’s AI creates a platform to enhance everyone’s safety.",
+    "url": "https://cogniac.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Cogniac社製外観検査装置におけるBasler製品の活用 | Basler AG — Baslerのパートナー企業であるCogniac社がBaslerのカメラとレンズを活用し、安全キャビネットの品質管理をサポートする外観検査装置を開発しました。 その詳細について、ぜひご覧ください。",
+    "url": "https://www.baslerweb.com/ja-jp/use-cases/cogniac-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Cognac in Japan: History, Trends & Mizunara InsightsCompany – CogniacCogniac Corporation | Cogniac Visual Operations IntelligenceCogniacCognac – Bottle Of Japan — Referred to as, “the lost decade”, Japan suffered an explosive crisis in the early 1990s, where economic expansion was halted for more than 10 years. The Cognac industry suffered greatly, mainly because of the short-sightedness of some b",
+    "url": "https://blog.cognac-expert.com/cognac-in-japan-bar-yen-rich-business-men/",
+    "pass": 3
+   },
+   {
+    "quote": "Company – Cogniac — At Cogniac we are a group of engineers, client executives, and operations specialists who thrive on problem-solving under pressure. With new client challenges every day we are constantly developing our computer vision platform to solve real-world problems.",
+    "url": "https://cogniac.ai/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Cogniac Corporation | Cogniac Visual Operations Intelligence — Cogniac works with any 3rd party camera front-end and any cloud back-end. The cloud-based platform means customers can deploy and monitor applications around the world, creating a secure hub that enables organisations to build a global system of record for all of their visual data.",
+    "url": "https://www.sap.com/japan/products/scm/partners/cogniac-corporation-cogniac-visual-operations-intelligence.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cogniac — 🚀 Switch to New App Log in to Cogniac",
+    "url": "https://www.cogniac.io/app/",
+    "pass": 3
+   },
+   {
+    "quote": "Cogniac B2B Case Studies & Customer Successes — See how Cogniac solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/cogniac",
+    "pass": 3
+   },
+   {
+    "quote": "1 Cogniac Case Study, Success Story, & Customer Story — Narrow down 1 case study by company size & industry to find out how Cogniac works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: a large North American logging and milling ... — Largest logging and milling company in North America partnered with Cogniac to solve key challenges. \"Logging company saves millions optimizing inventory quality control process\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/cogniac/case-study/logging-company-saves-millions-optimizing-inventory-quality-control-process",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial – CogniacPackaging & Kitting – CogniacCase Studies—Digital Technology Solutions | CognizantCustomer Success Stories - Cognex — All of these variables play a role and the mills using Cogniac have realized increased yield and better value from the wood they receive. This client estimated savings of over $20m per year thanks to more consistent quality, time savings and frau",
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "pass": 3
+   },
+   {
+    "quote": "Packaging & Kitting – CogniacCase Studies—Digital Technology Solutions | CognizantCustomer Success Stories - Cognex — With packaging and kitting becoming ever-more demanding across multiple industries, Cogniac’s speed, accuracy and agility is enabling enterprises to deliver outstanding customer service. See how we are helping businesses win with the power of intuition in these case studies. Learn ",
+    "url": "https://cogniac.ai/industries/packaging-and-kitting/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "cogniac (@cogniac1) / Posts / X cogniac (@cogniac1) - Posts - | X (formerly Twitter) cogniac1 Joined: Jul 19, 2016 10Posts 0Following 0Followers cogniaccogniac1 0 0 Aug 4 test 6 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test 5 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test 4 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test 3 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test tweet 2 💬0 🔄0 ...",
+    "url": "https://x.com/cogniac1",
+    "pass": 3
+   },
+   {
+    "quote": "Cogniac (@cogniacHQ) / Posts / X cogniacHQ Website: http://cogniac.co Joined: Apr 25, 2016 2Posts 15Following 26Followers CogniaccogniacHQ Jul 11",
+    "url": "https://x.com/cogniacHQ",
+    "pass": 3
+   },
+   {
+    "quote": "Henny Cogniac (@HennyCorbin) / X Henny Cogniac @HennyCorbin Jul 11, 2012 DIRECTV defends me when they believe programmers are trying to take advantage directvpromise.com #DIRECTVHasMyBack",
+    "url": "https://x.com/HennyCorbin",
+    "pass": 3
+   },
+   {
+    "quote": "Robert Sommers, PhD (@RDSommers) / Posts / X Robert Sommers, PhD (@RDSommers) - Posts - MindPlay advocate Cogniac Consultants, founder | X (formerly Twitter)",
+    "url": "https://x.com/RDSommers",
+    "pass": 3
+   },
+   {
+    "quote": "cogniac (@cogniac1) / Posts / X Jul 19, 2016 · cogniac (@cogniac1) - Posts - | X (formerly Twitter) cogniac1 Joined: Jul 19, 2016 10Posts 0Following 0Followers cogniaccogniac1 0 0 Aug 4 test 6 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test 5 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test 4 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test 3 💬0 🔄0 🤍0 0 📎 cogniaccogniac1 0 0 Aug 2 test tweet 2 💬0 🔄0 ...",
+    "url": "https://x.com/cogniac1",
+    "pass": 3
+   },
+   {
+    "quote": "Cogniac (@cogniacHQ) / Posts / X Apr 25, 2016 · cogniacHQ Website: http://cogniac.co Joined: Apr 25, 2016 2Posts 15Following 26Followers CogniaccogniacHQ Jul 11",
+    "url": "https://x.com/cogniacHQ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cogniac Corporation - LinkedIn About us A global leader in AI-powered computer vision, Cogniac enables extraction of specific and actionable intelligence from visual data.",
+    "url": "https://www.linkedin.com/company/cogniac-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Bill Kish - Cogniac Corporation | LinkedInSean Sullivan - Senior System Engineer at Cogniac Corporation ...Ran Erez - Cogniac AI | LinkedInY. Ming Tsang - San Francisco Bay Area - LinkedInHelen Kovac - VP of Product Marketing at Cogniac Corporation ...Cogniac Jobs in United States | LinkedIn · Experience: Cogniac Corporation · Education: Carnegie Mellon University · Location: San Francisco Bay Are",
+    "url": "https://www.linkedin.com/in/billkish",
+    "pass": 3
+   },
+   {
+    "quote": "Sean Sullivan - Senior System Engineer at Cogniac Corporation ... Senior System Engineer at Cogniac Corporation · I'm an industrial automation expert focused on advancing the industry and technology with a goal of becoming a leader in using automation to...",
+    "url": "https://ca.linkedin.com/in/sean-sullivan-52ba5825",
+    "pass": 3
+   },
+   {
+    "quote": "Ran Erez - Cogniac AI | LinkedInY. Ming Tsang - San Francisco Bay Area - LinkedInHelen Kovac - VP of Product Marketing at Cogniac Corporation ...Cogniac Jobs in United States | LinkedIn Experience: Cogniac AI · Location: Sunnyvale · 341 connections on LinkedIn. View Ran Erez’s profile on LinkedIn, a professional community of 1 billion members. Experience: Cogniac Corporation · Location: San Franci",
+    "url": "https://www.linkedin.com/in/ranerez",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cogniac Queen - Facebook Jul 24, 2026 · Cogniac Queen. 2,568 followers. Digital creator A MAN who CAN'T admit when HE wrong.. will DRAIN the LIFE outta YOU. Every ARGUMENT turn into a DEFENSE case. Every TIME he MESS up, it's an EXCUSE. Every TIME you CALL him out, some how YOU the PROBLEM. He'll FLIP the WHOLE story before he EVER say, \"Yeah... I was WRONG.\" After a while, you STOP trying to FIX ",
+    "url": "https://www.facebook.com/cogniac.queen/",
+    "pass": 3
+   },
+   {
+    "quote": "Cognac, Cars & Cigars - FacebookCogniac La Rage - FacebookJulius Cogniac (@julius.cogniac) • Facebook, Connect with friendsCognac Cigars | Houston TX - FacebookCogniac Stone - FacebookAshley Cogniac - Facebook Mar 16, 2026 · Cognac, Cars & Cigars is coming, and the city is gearing up for a night of smooth pours, premium cigars, luxury cars, and beautiful people stepping out to party the right way.",
+    "url": "https://www.facebook.com/cognaccarsandcigars/",
+    "pass": 3
+   },
+   {
+    "quote": "Cogniac La Rage - Facebook Cogniac La Rage is on Facebook. Join Facebook to connect with Cogniac La Rage and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/p/Cogniac-La-Rage-61566837753292/",
+    "pass": 3
+   },
+   {
+    "quote": "Julius Cogniac (@julius.cogniac) • Facebook, Connect with friends Julius Cogniac is on Facebook. Join Facebook to connect with Julius Cogniac and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/julius.cogniac/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cogniac.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/partnerships/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/meraki-partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/success-stories/accuracy-and-efficiency-in-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/railway/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/safety-and-security/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/government/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/logistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/industries/packaging-and-kitting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/success-stories/innovation-and-safety-in-the-rail-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cogniac.ai/resources/?pt=success-stories",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cogniac.ai/wp-content/uploads/2022/08/Cogniac_industry_manufacturing-and-industrial-2-740x1024.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cogniac.ai/wp-content/uploads/2022/08/Partnerships_Hand_Shake-1024x1024.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cogniac.ai/wp-content/uploads/2023/01/Manufacturing-Client-Story-img-14.51.04-1024x681.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201000%20750%22%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.baslerweb.com/ja-jp/use-cases/cogniac-quality-control/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000019.000181315.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.cognac-expert.com/cognac-in-japan-bar-yen-rich-business-men/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/japan/products/scm/partners/cogniac-corporation-cogniac-visual-operations-intelligence.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/cogniac",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/cogniac/case-study/logging-company-saves-millions-optimizing-inventory-quality-control-process",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.logicmonitor.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cogniac1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cogniacHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HennyCorbin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RDSommers",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cogniac-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/billkish",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/sean-sullivan-52ba5825",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ranerez",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cogniac.queen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cognaccarsandcigars/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Cogniac-La-Rage-61566837753292/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/julius.cogniac/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cogniac1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cogniacHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cogniac 日本 導入",
+   "results": [
+    "https://cogniac.ai/",
+    "https://www.baslerweb.com/ja-jp/use-cases/cogniac-quality-control/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://prtimes.jp/main/html/rd/p/000000019.000181315.html",
+    "https://www.cognizant.com/jp/ja/about-cognizant",
+    "https://it.impress.co.jp/articles/-/29518",
+    "https://prtimes.jp/main/html/rd/p/000000018.000181315.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cogniac 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cogniac Japan",
+   "results": [
+    "https://cogniac.ai/",
+    "https://blog.cognac-expert.com/cognac-in-japan-bar-yen-rich-business-men/",
+    "https://cogniac.ai/company/",
+    "https://www.sap.com/japan/products/scm/partners/cogniac-corporation-cogniac-visual-operations-intelligence.html",
+    "https://www.cogniac.io/app/",
+    "https://bottleofjapan.com/collections/cognac",
+    "https://www.nozomi-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cogniac manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/cogniac",
+    "https://www.featuredcustomers.com/vendor/cogniac/case-studies",
+    "https://www.casestudies.com/company/cogniac/case-study/logging-company-saves-millions-optimizing-inventory-quality-control-process",
+    "https://cogniac.ai/industries/manufacturing-and-industrial/",
+    "https://cogniac.ai/industries/packaging-and-kitting/",
+    "https://www.cognizant.com/us/en/case-studies",
+    "https://www.cognex.com/en/why-cognex/customer-success-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cogniac white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.logicmonitor.com/partners",
+    "https://partners.spectrum.com/",
+    "https://partners.wiz.io/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cogniac founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Cogniac",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/history_repeats/n/nbde6f443db09?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/caras/n/n5973417596e8?hl=en",
+    "https://note.com/sciencefulviti/n/nc857563d0906?hl=en",
+    "https://note.com/raimu_cocktail/n/nfe8c71d13abd?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cogniac",
+   "results": [
+    "https://x.com/cogniac1",
+    "https://x.com/cogniacHQ",
+    "https://x.com/HennyCorbin",
+    "https://x.com/RDSommers",
+    "https://x.com/Cognacium",
+    "https://x.com/Postecogniac/status/2127112498897961185",
+    "https://x.com/Postecogniac/status/2126917658893562304"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cogniac",
+   "results": [
+    "https://www.linkedin.com/company/cogniac-corporation",
+    "https://www.linkedin.com/in/billkish",
+    "https://ca.linkedin.com/in/sean-sullivan-52ba5825",
+    "https://www.linkedin.com/in/ranerez",
+    "https://www.linkedin.com/in/ymingt-22a56b32",
+    "https://www.linkedin.com/in/helenjen",
+    "https://www.linkedin.com/jobs/cogniac-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cogniac",
+   "results": [
+    "https://www.facebook.com/cogniac.queen/",
+    "https://www.facebook.com/cognaccarsandcigars/",
+    "https://www.facebook.com/p/Cogniac-La-Rage-61566837753292/",
+    "https://www.facebook.com/julius.cogniac/",
+    "https://www.facebook.com/cognaccigars/",
+    "https://www.facebook.com/cogniac.stone/",
+    "https://www.facebook.com/ashley.cogniac/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cogniac note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cogniac X 投稿",
+   "results": [
+    "https://x.com/cogniac1",
+    "https://x.com/cogniacHQ",
+    "https://cogniac.ai/",
+    "https://www.cogniac.io/",
+    "https://cogniac.ai/login/",
+    "https://www.instagram.com/cog.niac/",
+    "https://x.com/cognacbear"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部30頁・検索12回）"
+ }
+}

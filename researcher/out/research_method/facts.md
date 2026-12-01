@@ -2304,6 +2304,7 @@
 ## 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）（how to find private company revenue Japan consulting knowledge base）
 - 文脈：探し先
 - 手順・やり方：
+  - 「売上に対する比率を見る場合は同じ範囲の売上を分母にし、他社と集計方法が違う項目を同じ費用として並べないようにします」（https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/）
   - 「非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレッジ｜イノベーション総合研究所」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「TeamPro Leaders｜判断の型・実践・1on1伴走で育てる」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「新規事業の進め方、事業テーマの探し方、企業の最新動向を紹介」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
@@ -2318,7 +2319,6 @@
   - 「03 実行体制：情報を集める担当と手順が曖昧」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「無料の5ステップを見る →」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「次は、計算方法を説明するための架空例です」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「従業員数に業界平均の1人あたり売上を掛ける方法もありますが、実際には、外注の多さ、卸売かサービス業か、兼業の有無で結果は大きく変わります」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
 - 突き合わせ・推定：
   - 「Plan｜会議の指摘を具体的な仕事に変え、AIとプロ人材で調査・検証へつなぐ」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「TeamPro Pilots｜新規事業の検証と実行を、経験者と進める」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
@@ -9320,6 +9320,7 @@
   - 「法人番号をキーにして一発で同一法人を突き合わせられる」（https://note.com/sr_mako/n/n611995af6f74）
   - 「Define what is known about the target: full name in all scripts/romanizations, known aliases, date of birth (or estimated age range), nationality, known locations (current and historical), known accounts, known associates, distinguishing biographical anchors (employer, alma mater, military service). Document the」（https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Entity-Resolution-Methodology）
 - 一次情報の探し方：
+  - 「Case study: How DataLab finds new US businesses twice a week, straight from state registry filings」（https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/）
   - 「Filing history and incorporation date」（https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/）
   - 「Zephira sources company data directly from government registries worldwide. Not scraped. Not aggregated from third-party datasets. Every data point links back to its official filing.」（https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/）
   - 「: 設立登記法人(株式会社・合同会社・NPO等)、国・地方公共団体、一定の人格なき社団等」（https://note.com/sr_mako/n/n611995af6f74）
@@ -9337,6 +9338,7 @@
   - 「唯一の注意点は、個人事業主と外資系の一部には付与されていないことだ」（https://note.com/sr_mako/n/n611995af6f74）
   - 「Dates can change in format or have mistakes, but they typically reflect a consistent historical fact about the entity.」（https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/）
 - 実例：
+  - 「Case study: How DataLab finds new US businesses twice a week, straight from state registry filings」（https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/）
   - 「If the API can’t return beneficial ownership structures where published, it’s incomplete for compliance use cases.」（https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/）
   - 「. Bring the jurisdictions, identifier types, approximate record count and a description of the ambiguous cases your team needs to resolve. Check」（https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/）
   - 「Registry identifiers are unique codes assigned to companies by government authorities at the time of incorporation. Examples include Company Registration Numbers (UK), EINs (US), Handelsregisternummer (Germany), and CNPJ (Brazil). They don’t change when a company rebrands and are unique within their jurisdiction.」（https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/）
@@ -9352,85 +9354,85 @@
 ## 統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法（national statistics revisions analysis vintages methodological change period uncertainty）
 - 文脈：推定
 - 手順・やり方：
-  - 「したがって、先行系列を見る際のコツは、単に一つの指標の上下だけを見るのではなく、「在庫」「受注」「雇用の入口」「家計心理」「金融市場」の複数の分野で同じ方向の変化が出ているか、つまり、「先行きシグナルの重なり」を確認することです」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「一致系列の読み方のコツは、単に指数の水準だけでなく、「前月比で増えているか」「増え方が加速しているか」「減っているが下げ止まっているか」といった「勢い」まで見ることです」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「遅行系列の読み方のコツは、「一致系列が改善しているのに遅行が弱い」状態を異常と決めつけないことです」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「調査方法はアンケート方式で、「現在の景気をはどう感じるか」「数カ月先の景気はどうなると思うか」といった定性的な質問に対し、その判断理由を自由記述で回答してもらいます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「景気動向指数との関係で整理すると、景気ウォッチャー調査は「人の実感」集めたアンケート型の景気指標であり、CIやDIといった統計処理された客観指標とは性格が異なります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「製造業には、素材型産業から加工型産業まで幅広い業種が含まれ、非製造業には、卸売・小売、運輸、建設、不動産、サービス業など、内需に密接に関わる分野が含まれます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「We also introduce major methodological improvements during the annual Blue Book process to ensure that changes are implemented in a consistent and coordinated way. These changes can take place beyond the three-year production cycle. Our」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「This looks at the revisions in each Blue Book and relates to the period from Quarter 1 (Jan to Mar) 1997 to the latest quarter available in that publication that was open to revision. It is one indicator of the trade-off between timeliness and accuracy, and also captures methodological improvements that come through our annual Blue Books.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「The main methodological and data improvements in Blue Book 2026 are the incorporation of the Annual Survey of Goods and Services (ASGS), which gives us more information on products that are produced by the services industries, and changes to our estimates of actual and imputed rentals. For quarterly changes in volume GDP, the MAR for Blue Book 2026 was 0.04 percentage points.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「There will be some periods where revisions are larger, where this likely reflects higher levels of uncertainty in early estimates (for example, the coronavirus (COVID-19) pandemic) and/or where methodological and data changes have had more pronounced impacts in specific years. This can help to show what drives larger revisions to gross domestic product (GDP).」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「Two examples of years that have seen larger annual GDP revisions over a number of subsequent Blue Books are 2012 and 2017. In this section, we explore how the level of GDP has been revised up in these years because of methodological and data improvements across subsequent Blue Books.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「, specifically the Annual Survey of Goods and Services, led to a revision to this historical data and now reflects a latest estimate of 1.7% for annual GDP in 2012. This is a consequence of a change in methods to bring in an entirely new data source that shed greater light on goods production in the service sector.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「However, there have been a series of methodological revisions over the last six years, which have had a particular impact for the change in 2017. For instance,」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「the enhancement in the quality of price deflators, including new methods to account for changes in the quality of computer hardware」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「introducing new weighting methods for market output deflators」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「後半はゼロアップクロス法の定義と、有義波の求め方の手順です」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「プロジェクトの最初に必ず行う自然条件調査（波浪、気象、潮位、流況、漂砂、深浅測量、地盤調査、水理模型実験）について、次の4点を項目ごとに整理しておくと、技術者として長く役立ちます」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：たとえば波浪観測は、港湾計画（港内静穏度の評価）、構造物の設計（波力の評価）、施工計画（施工方法と稼働率の算定）、供用時の管理（船舶の安全）に使う」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「港湾部門でも令和2年度に「波浪の観測機器2種類の概要と、データの利活用方法」が出題されています」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「（2）業務を進める手順について述べよ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「手順は箇条書きで明確に示すと伝わりやすくなります」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「「海岸管理者は、その管理する海岸保全施設を良好な状態に保つように維持し、修繕し、もって海岸の防護に支障を及ぼさないように努めなければならない」と規定され、技術上の基準の省令で点検の方法・頻度が定められた」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「長寿命化計画（個別施設計画）の策定手順を提示」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「2. 予防保全型の維持管理」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「従来の「事後保全型」は、壊れてから修繕・更新するため、ライフサイクルで見ると費用が大きくなります」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「「予防保全型」は、健全度が大きく下がる前に小規模な補修を重ねて施設を長く使い、安全・安心の水準を下げずにライフサイクルコスト（LCC）を縮減する考え方です」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「（図：予防保全型維持管理のイメージと累積費用の比較〔」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：修繕・更新の方法の案ごとに、50年程度の期間のライフサイクルコストを算定して比べる」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
 - 突き合わせ・推定：
-  - 「したがって、先行系列は「当たる／外れる」を単独で決め打ちするのではなく、一致系列の動きと照合しながら、先行系列の変化が実体に波及していくかを確認する姿勢が重要になります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「GDPや鉱工業生産指数などのマクロ統計は、集計や推計に時間がかかるため、景気の変化を確認できるまでにタイムラグがあります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「We maintain a transparent approach in showing revisions to UK gross domestic product (GDP) estimates by publishing real-time estimates of GDP, alongside our data vintages, and by providing a timely assessment of these revisions.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「There is a mean revision between the first estimate and the final estimate of positive 0.1 percentage points over the period Quarter 1 (Jan to Mar) 1961 to Quarter 4 (Oct to Dec) 2023; for the period Quarter 1 2020 to Quarter 4 2023, there is a mean revision of positive 0.3 percentage points, which includes the impact of the uncertainty around the coronavirus (COVID-19) pandemic.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「When we look at the sign of quarterly GDP growth, of the 175 times where the growth in the first estimate was positive, 168 of these (96%) have remained positive in the final estimate, while 42 of the 64 (66%) instances where the growth in the first estimate was negative have remained negative.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「For the period between May 2018 and December 2023, the mean revision to the first estimate of the three-month change in GDP is positive 0.26 percentage points.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「In the UK, the value of the economy in 2025 is estimated to be £3.0 trillion; this estimate is compiled from over」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「in the annual production round, with a time series that goes back to 1948 annually and 1955 quarterly. In the UK, we produce a first estimate of quarterly GDP six weeks after that quarter ends, alongside our higher-frequency monthly GDP estimates, which are also available around 40 days after the month ends.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「There is a trade-off between the timeliness and accuracy of estimates of GDP. As additional information becomes available, we have a more complete picture of economic activity in that period. This compilation cycle for the national accounts estimates, which includes these data revisions and is explained in the」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「, can take up to three years and naturally leads to revisions in our estimates of GDP.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「Managing the trade-off between timeliness and accuracy in producing our best estimates of GDP blog」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「We can analyse revisions to our GDP estimates using three internationally recognised approaches, as outlined in the Organisation for Economic Co-operation and Development's (OECD's)」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「the mean revision (MR), which shows whether there is a systematic tendency for initial estimates to be revised upwards or downwards – the MRs for quarterly GDP are in Table 1」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「the relative mean absolute revision (RMAR), which incorporates the size of the initial estimate in relation to the revision, as a large revision on a very large initial growth rate can have less of an impact than a large revision to a very small initial growth rate」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
-  - 「This article analyses the revisions to our quarterly GDP estimates that were published in our」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
+  - 「設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：砕波帯の内側では波高が砕波で減衰し、沖波の推定に使いにくい」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：①既往台風の記録（中心気圧・経路）と潮位・波浪の観測記録（想定台風の設定と計算の検証）、②陸域・海域の地形と建物のデータ（計算モデルの作成）、③海岸堤防・水門・河川堤防の諸元と構造（決壊条件の設定）、④河川の流量と異常潮位の記録（外力の重なりの評価）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：想定台風と経路の設定 → 地形・施設モデルの作成 → 再現計算による検証 → 複数経路での計算と最大包絡 → 浸水区域・浸水深・浸水継続時間の図化 → 公表と周知」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「Ⅲ-2 巨大地震時の被災状況把握（事前想定・即時推定・センシング）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「地震発生 → 津波の発生予測 → 事前想定と即時推定で被災を想定 → 施設のリアルタイム監視（カメラ・センサー）とSNSの情報で状況を把握 → 重点地域にTEC-FORCEを派遣 → 昼間・天候を見て航空機・UAVで上空から把握 → 人工衛星の精度の高い情報で広い範囲を把握」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「プレート境界の震源域直上の観測波形から、地震の震源過程や波源を推定せずに、直接津波の数値計算を行う手法が開発されています」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：揺れの分布を即時に把握（推計震度分布）／被害そのものは分からない」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：観測波形から数分で浸水範囲を推定／計算の不確実性の扱い」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：①事前想定の観点（施設の地震被災を組み込んだ最悪想定が不十分）、②即時推定の観点（沖合の観測網と即時予測の活用手法が発展途上）、③情報統合の観点（衛星・航空・CCTV・SNSの情報が別々に扱われ、組み合わせて判断する仕組みが不十分）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
 - 一次情報の探し方：
-  - 「単一の統計だけでは景気の全体像を把握しにくいため、複数の指標を組み合わせて「景気の方向感」をとらえる目的で作成されています」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「例えば、新規求人数や機械受注、消費者態度指数などが含まれます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「生産指数や有効求人倍率、商業販売額などが代表例で、政府の公式な景気判断では、この一致指数が最も重視されます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「■景気動向指数 採用系列一覧（2021年3月 第13次改定）」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「景気は、需要が増えてから生産が増え、雇用が改善し、所得や物価に波及するという順番で動くことが多いため、企業や家計が「これから先」を見て意思決定する領域の指標は、実体経済の結果が統計に表れる前に動きやすくなります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「具体的には、企業が先行き需要を見込んで設備投資を検討する段階、採用計画を立てる段階、家計が将来不安を強めたり弱めたりする段階、そして金融市場が将来の業績や金利環境を織り込む段階で、先行的な変化が生じます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「たとえば、企業が需要減を感じ始めると、まず受注が鈍り、在庫が積み上がり、投資計画が慎重になり、採用が抑えられます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「● 新規求人者数（除く学卒）・・・採用の入口で企業の雇用意欲を反映しやすい」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「● 有効求人倍率（除く学卒）・・・雇用需給の現状（人手不足・余剰）」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「これらの人々は、統計数字が表れる前段階で、来店客数の変化、注文内容の変化、客層の変化などを肌感覚で捉えやすい立場にあります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「GDPや鉱工業生産指数などのマクロ統計は、集計や推計に時間がかかるため、景気の変化を確認できるまでにタイムラグがあります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「そのため、金融市場や政策当局では、統計が出揃う前の「先行的な景気の温度感」を測る材料として重視されています」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「このため、単月のDIだけで景気判断を断定するのではなく、数カ月のトレンドや、景気の動向指数・GDP・生産統計などの定量的指標と合わせて読むことが重要です」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「景気動向指数との関係で整理すると、景気ウォッチャー調査は「人の実感」集めたアンケート型の景気指標であり、CIやDIといった統計処理された客観指標とは性格が異なります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「数値統計では捉えきれない「空気感」を補完する指標として、景気分析において重要な位置づけを持っています」（https://note.com/hirokimiyano/n/nd59c76298f07）
+  - 「統計的にはおおむね有義波高の1.6〜2.0倍）、1/10最大波高 $H_{1/10}$（上位1/10の平均、有義波高の約1.27倍）、平均波高（有義波高の約0.63倍）です」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「開発は進んでいるが適用例が少なく、公共工事で積極的に採用する仕組みが必要」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：①点検・維持管理の観点（水中・沖合の施設は目視できず、変状を遠隔で把握する技術の精度と操作性が不十分）、②施工の観点（水中の無人化施工の適用例が少なく、採用を促す仕組みがない）、③基盤の観点（災害時に通信が途絶え、遠隔化が機能しない）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「ベイズ統計の考え方と使い方、MCMCから階層ベイズまで ｜ コラム ｜ Anagraft合同会社」（https://anagraft.com/column/articleID=964/）
+  - 「本コラムは、ベイズ統計を仕事で使えるようになるための入門記事としてまとめました」（https://anagraft.com/column/articleID=964/）
+  - 「ベイズ統計は、名前を聞く機会のわりに、実務の道具として使っている企業がまだ少ない分野だと感じています」（https://anagraft.com/column/articleID=964/）
+  - 「数式が難しそうに見えること、MCMCという計算の仕組みがブラックボックスに感じられること、そして「普通の統計や機械学習と何が違うのか」が一言で伝わりにくいことです」（https://anagraft.com/column/articleID=964/）
+  - 「ベイズ統計の本質は、答えを1つの数字ではなく分布で持つことにあります」（https://anagraft.com/column/articleID=964/）
+  - 「また、ベイズ統計はデータが少ない場面に強い、という実務上の大きな利点があります」（https://anagraft.com/column/articleID=964/）
+  - 「統計や機械学習の基礎は知っているが、ベイズは避けてきた方」（https://anagraft.com/column/articleID=964/）
+  - 「e-Stat APIによる政府統計データの取得」（https://anagraft.com/column/articleID=964/）
+  - 「ベイズ統計の歴史は古く、その中核であるベイズの定理は18世紀に生まれています」（https://anagraft.com/column/articleID=964/）
+  - 「ベイズ統計は長らく「理屈は美しいが計算できない」統計学でした」（https://anagraft.com/column/articleID=964/）
+  - 「深層学習を含む多くの機械学習手法は大量のデータを前提としますが、ベイズ統計は少ないデータと事前知識を組み合わせて、その時点で言える最善の推定を出す枠組みです」（https://anagraft.com/column/articleID=964/）
 - 失敗・落とし穴：
-  - 「機械受注統計は、「設備投資の先行指標」として非常に重要ですが、必ずしも実際の設備投資額と一対一で一致するわけではない点には注意が必要です」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「Over the entire available time span of the household saving ratio, from Quarter 2 2017 to the latest period, the average revisions have been unbiased.」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025）
-  - 「Some revisions correct mistakes. Many do not.」（https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/）
-  - 「Examples include a coding mistake, duplicate source records, a corrupted transformation, incorrect seasonal factors or an error reported by a data provider.」（https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/）
-  - 「Bias in revisions can reveal a systematic early-estimate problem」（https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/）
-  - 「A fictional worked example of revision bias」（https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/）
-  - 「scale changes are mistaken for economic change.」（https://edukatesingapore.com/2026/09/05/how-statistical-revisions-data-vintages-and-benchmark-updates-work/）
-  - 「revisions and to limit them to the case of importan t errors. When significant mistakes occur, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
-  - 「communication of the mistake should be frank and th e revised data should be published at the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
-  - 「Bias or unusual behaviour in the revision process of preliminary data might reveal some problems」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
-  - 「revisions are more in one direction than another, suggesting possible bias in the earlier」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「the average size of the revisions, but it cannot provide an indication of directional bias」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「be of limited use (also called “average bias”).」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「revision is statistically different from zero which may give an insight of whether a bias 7」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「7 One should be wary of concluding a bias exists for the earlier published estimate if the mean revision is」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
+  - 「遠方で発生したうねりが到達する海域もあるので、波向の季節変化に注意する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「設置と運用の面では、海底面の平坦性（岩礁を避ける）、砂地盤の洗掘・埋没や軟弱地盤への沈下、記録容量と回収頻度、航路・漁場との調整、観測期間中の構造物建設による反射波の影響などにも注意します」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「南海トラフでは、震源域の一部で大きな地震が起きた後に残りの領域でも起きる可能性があるとして、「南海トラフ地震臨時情報（巨大地震警戒・巨大地震注意）」の運用が令和元年から始まり、令和6年8月に初めて巨大地震注意が出されました」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「もっとも多い誤りは、\(P(B \mid A)\)と\(P(A \mid B)\)を同じものとして扱ってしまうことです」（https://anagraft.com/column/articleID=964/）
+  - 「誤りが独立に起きると仮定すれば、2回連続で陽性だった場合の確率はおよそ90.8%になります」（https://anagraft.com/column/articleID=964/）
+  - 「注意したいのは、尤度は\(\theta\)についての確率ではないという点です」（https://anagraft.com/column/articleID=964/）
+  - 「この数値をモデルの失敗と読むかどうかは、目的によります」（https://anagraft.com/column/articleID=964/）
+  - 「一方で、注意すべき点もあります」（https://anagraft.com/column/articleID=964/）
+  - 「成功か失敗かの2値」（https://anagraft.com/column/articleID=964/）
+  - 「直感的には、\( a \) が成功の回数、\( b \) が失敗の回数に対応し、\( a+b \) が「事前にどれくらいの観測を経験したことにするか」を表す量になります」（https://anagraft.com/column/articleID=964/）
+  - 「成功した数を \( a \) に足し、失敗した数を \( b \) に足す」（https://anagraft.com/column/articleID=964/）
+  - 「無情報という言葉を「中立で安全」と読むと、判断を誤ります」（https://anagraft.com/column/articleID=964/）
+  - 「頻度論の枠組みでは、有意差が出るまで毎日結果を覗いて、出た時点で打ち切る運用は誤りを増やします」（https://anagraft.com/column/articleID=964/）
+  - 「棄却を「失敗だから記録しない」と扱うと、密度の高い場所に長く留まるという性質が失われ、分布の形が歪みます」（https://anagraft.com/column/articleID=964/）
+  - 「ここで注意すべきなのは、事前分布の広さが変数の単位に依存する点です」（https://anagraft.com/column/articleID=964/）
 - 実例：
-  - 「例えば、新規求人数や機械受注、消費者態度指数などが含まれます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「景気は、需要が増えてから生産が増え、雇用が改善し、所得や物価に波及するという順番で動くことが多いため、企業や家計が「これから先」を見て意思決定する領域の指標は、実体経済の結果が統計に表れる前に動きやすくなります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「このように、制度的・契約的・行動的な「遅れ」が構造的に存在する指標は、景気の結果として後から変化します」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「逆に景気悪化の初期には一致系列が先に落ち、遅行系列は「遅いから役に立たない」のではなく、「景気の結果がどこまで広がったか」を確認するために重要なのです」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「● 第3次産業活動指数（対事業所サービス業）・・・景気の結果としてサービス活動が後から反映されやすい」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「● 最終需要財在庫指数・・・需要の結果として在庫が後から動きやすい」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「景気ウォッチャー調査の結果は、DI（ディフュージョン・インデックス）として集計されます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「一方、景気ウォッチャー調査は月次で実施され、翌月上旬には結果が公表されるため、景気の変化を非常に早い段階で捉えることができます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「売上や生産量といった結果ではなく、「良いと感じているか」「悪いと感じているか」「先行きはどう見ているか」という意思決定の前段階の情報を集めているため、実体経済の変化を先取りしやすいという性格を持っています」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「その為、実際の生産や売上の結果を示すものではありませんが、企業の意識決定や行動の方向性を把握する点で補完的な役割を果たします」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「実務や試験では、「日銀短観=企業側から見た景気判断」「景気ウォッチャー調査=地域・消費現場の実感」「GDP・生産指数=結果としての数量データ」と整理すると理解しやすくなります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「その結果、「意図して在庫を増やしたのか」「意図せずに在庫が増えたのか」といった違いが生じ、これが在庫循環の局面を分ける基準となります」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「その結果、出荷が生産を上回り、在庫が想定以上に減少します」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「この段階で在庫が減るのは、企業が「在庫を減らそう」と意図した結果ではなく、需要の回復が予想を上回った結果として起こるため、「意図せざる在庫の減少」呼ばれます」（https://note.com/hirokimiyano/n/nd59c76298f07）
-  - 「その結果、需要が落ちているにもかかわらず生産が高水準のままとなり、在庫が予想外に増加します」（https://note.com/hirokimiyano/n/nd59c76298f07）
+  - 「また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「観測結果は波浪変形計算で対象地点の波に変換する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：健全度の将来の推移を予測する（マニュアルの劣化曲線、過去の点検結果の比較）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：点検結果を反映し、PDCAサイクルで計画を更新する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：点検結果には、点検者による判断のばらつきや誤認の可能性がある」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「経路は対象地点ごとに複数設定し、最悪となる経路を通る条件の結果から区域図を作ります」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：海岸堤防・水門・河川堤防の決壊条件は浸水結果を大きく左右するため適切に設定する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「気象庁の津波予報は、事前に計算しておいた多数の結果から地震の規模と位置に合うものを選ぶ方式が基本で、さらに沖合の観測網のデータで精度を上げる技術が進んでいる」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「階層ベイズ、対戦データからの強さ推定、感染症モデル、状態空間モデル、ベイズ深層学習という実例を通し、最後に「いつベイズを使い、いつ使わないか」という実務判断で締めます」（https://anagraft.com/column/articleID=964/）
 - 検索結果の抜粋：
   - 「GDP revisions in Blue Book: 2026 - Office for National Statistics — GDP revisions in Blue Book: 2026 - Office for National Statistics Office for National Statistics https://www.ons.gov.uk > articles > g...」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
   - 「GDP revisions in Blue Book - Office for National Statistics — Oct 31, 2025 · We maintain a transparent approach in showing revisions to UK gross domestic product (GDP) estimates by publishing real-time estimates of GDP, alongside our data vintages, and by providing a...」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025）
@@ -11380,85 +11382,85 @@
 ## スキャンした画像のPDFの表をOCRで読むときの数字の確かめ方（桁・小数点・カンマの取り違え・合計との突き合わせ・行数の照合）を書く書き手と媒体（IJNet・Tabula の使い方の事例の続き）（verify numbers OCR scanned PDF tables journalism totals check digits errors）
 - 文脈：統計
 - 手順・やり方：
-  - 「スキャンしたPDFを編集できない？OCRで一瞬で文字化する方法【2026年最新版】｜株式会社Tenorshare」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンしたPDFを編集できない？OCRで一瞬で文字化する方法【2026年最新版】」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンPDFが編集できない理由から、OCRを使った文字化の方法、おすすめのOCRソフト」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンPDFを編集する方法① PDNob【AI OCRで簡単・高精度】」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「Step1：」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「Step2：」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「Step3：」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「Step4：」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンPDFを編集する方法② Adobe Acrobatを利用する」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「Adobe AcrobatでOCRを実行する手順」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンPDFを編集する方法③ Googleドライブを利用する【無料】」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「「まずは無料でOCRを試してみたい」という方には、Googleドライブを利用する方法もあります」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「非常に手軽な方法ですが、画像品質やレイアウトによっては認識精度が低くなることがあります」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンPDFを編集する方法④ Microsoft OneNoteを利用する」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「ここまで4つの方法を紹介しましたが、それぞれ特徴が異なります」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
+  - 「OCRの精度を上げる7つのコツ｜認識率が下がる原因・測り方・AI-OCRとの違いを解説 - BUSINESS HACK」（https://rpahack.com/ocr-accuracy）
+  - 「本記事では、OCRの文字認識精度に影響する要素と、精度を上げる7つのコツを解説します」（https://rpahack.com/ocr-accuracy）
+  - 「OCRの精度を測る方法や、従来型OCRで改善しない場合にAI-OCRを検討するポイントも紹介します」（https://rpahack.com/ocr-accuracy）
+  - 「OCRにはどんな機能がある？AI-OCRとの違いや導入手順について解説」（https://rpahack.com/ocr-accuracy）
+  - 「OCRの精度を上げる7つのコツ」（https://rpahack.com/ocr-accuracy）
+  - 「OCR・AI-OCRを導入するときの精度チェック方法」（https://rpahack.com/ocr-accuracy）
+  - 「OCRを評価する際には、文字や単語単位のエラー率を確認する方法があります」（https://rpahack.com/ocr-accuracy）
+  - 「対象言語・手書き・非定型帳票に対応していない」（https://rpahack.com/ocr-accuracy）
+  - 「読み取り対象が非定型帳票の場合は、単純なOCRではなく、帳票解析に対応したAI-OCRを検討する方法もあります」（https://rpahack.com/ocr-accuracy）
+  - 「読み取り対象以外の画像や装飾、罫線などが多い場合は、必要な領域だけに絞ってOCRを実行する方法があります」（https://rpahack.com/ocr-accuracy）
+  - 「画像の補正や読み取り範囲の調整を行っても認識精度が改善しない場合は、AI-OCRを検討する方法があります」（https://rpahack.com/ocr-accuracy）
+  - 「製品によって異なりますが、従来型OCRでは対応しにくかった手書き文字や、レイアウトの異なる帳票などに対応できる製品があります」（https://rpahack.com/ocr-accuracy）
+  - 「画像品質やスキャン方法を改善してもOCR精度が安定しない場合は、対象帳票に合ったAI-OCRを比較してみましょう」（https://rpahack.com/ocr-accuracy）
+  - 「従来のOCRでは手書き文字や非定型帳票の読み取り精度が安定しない場合は、AI-OCRも選択肢に入れましょう」（https://rpahack.com/ocr-accuracy）
+  - 「手書きOCRとは？認識精度を高める方法とAI-OCRの選び方」（https://ekyc.showcase-tv.com/handwriting-ocr/）
 - 突き合わせ・推定：
-  - 「入庫時に消費期限と商品データを紐づけたり、現品と在庫データを照合したりといった作業が目視チェックと手入力の場合、日々の業務において大きな負担となります」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「現品票の2次元コードと現品のコンテナなどに表示された文字列を素早く照合できます」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「指示書との照合や、工程の記録を素早く正確に実行することができます」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「AIでPDFの表が読めない・数字が違う？OCRと照合の手順」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「抽出と計算を一度に任せず、出典ページ付きの表を作り、原本と照合してから集計に進むのが基本です」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「小さい表から読み取りを試し、行・列を照合」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「原本の確認、抽出結果の照合、集計を分ける編集部の確認手順」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「スキャンPDFは、OCRの結果も原本と照合する」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「小数点が抜ける、マイナスが消える、数字と英字を取り違える、注記の番号が金額へ混ざる、といった箇所を原本と一対一で照合します」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「AIには、抽出・照合・計算を分けて依頼する」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「原本と照合し、読めない箇所や不一致を解消する」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「変更箇所をAIで抽出しても、その一覧を原本の新旧両方と照合し、確認した版を記録し直してください」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「例えば「採用した12行の値と単位を原本で照合済み」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「この文章は記録方法の例で、実際に検証した資料を示すものではありません」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「画像だけにすると原本の注記や別ページの条件を失う場合もあるため、表全体と必要な条件を含めて照合します」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
+  - 「OCRの精度を高めるには、「読み取り画像を整える」「帳票に合ったOCRを選ぶ」「読み取り結果を検証する」という3つの視点が重要です」（https://rpahack.com/ocr-accuracy）
+  - 「7．実際の帳票で精度を検証し、人による確認基準を決める」（https://rpahack.com/ocr-accuracy）
+  - 「OCRの精度を上げるうえで重要なのが、実際に業務で使用する帳票による検証です」（https://rpahack.com/ocr-accuracy）
+  - 「BUSINESS HACKでは、生成AIをOCRとして使用し、活字や手書き文字の読み取り精度を検証しています」（https://rpahack.com/ocr-accuracy）
+  - 「この検証からも、」（https://rpahack.com/ocr-accuracy）
+  - 「【GPT-4o】RPAと連携して業務に活用しよう！【OCR精度検証：手書きの日本語も読める？】」（https://rpahack.com/ocr-accuracy）
+  - 「OCRの製品選定では、機能一覧やベンダーが公表する認識率だけでなく、実際の業務を想定して検証することが重要です」（https://rpahack.com/ocr-accuracy）
+  - 「実際の帳票で精度を検証し、人による確認基準を決める」（https://rpahack.com/ocr-accuracy）
+  - 「実際の記入者と帳票を使って認識精度を検証する」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「従来型OCRは、人が設計した文字の特徴やルールと照合して文字を判別します」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「サービス名や公表精度だけで判断せず、実際に扱う帳票で検証することが重要です」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「通常の帳票だけでなく、くせ字、訂正、かすれなどがある帳票も含めて認識精度を検証しましょう」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「全角・半角、ハイフンの有無、年月日の形式などを統一し、必要に応じてマスターデータとの照合や補正を行います」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「ただし、文字の省略、続け字、枠への接触、かすれなどによって精度は変わるため、実際の帳票で検証してください」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「GoogleドキュメントのOCRの精度がスゴい！無料のおすすめ文字読み取り機能［画像・PDF・手書き文字で検証］ | 校正視点｜校正・校閲の専門サイト」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
 - 一次情報の探し方：
-  - 「スキャンしたPDFを編集できない？OCRで一瞬で文字化する方法【2026年最新版】｜株式会社Tenorshare」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンしたPDFを編集できない？OCRで一瞬で文字化する方法【2026年最新版】」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「紙の契約書や請求書、申請書などをスキャンしてPDF化したものの、」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「実は、スキャンしたPDFは文字ではなく「画像」として保存されているため、そのままでは編集や検索ができません」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「OCRを利用すれば、画像内の文字をテキストデータに変換し、通常のPDFのように編集・検索したり、WordやExcelへ変換したりできます」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンPDFが編集できない理由から、OCRを使った文字化の方法、おすすめのOCRソフト」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンしたPDFが編集できないのは、」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「通常のPDFには文字データが含まれているため、検索やコピー、編集ができます」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「一方、スキャナーで取り込んだPDFは紙を画像として保存しているだけなので、パソコンは文字を認識できません」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「このようなスキャンPDFを編集可能にするには、画像内の文字をテキストデータへ変換するOCR（光学文字認識）を利用する必要があります」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「OCRとは？スキャンPDFが編集できるようになる仕組み」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「例えば、紙の請求書や契約書をスキャンしたPDFにOCRを実行すると、会社名や住所、金額、日付などの文字を自動で認識し、画像だった情報をテキストデータとして保存します」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「これにより、これまで編集できなかったPDFでも、通常の文書のように扱えるようになります」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンPDFを編集する方法① PDNob【AI OCRで簡単・高精度】」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「スキャンしたPDFを頻繁に編集するのであれば、OCR機能を搭載したPDF編集ソフトを利用するのが最も効率的です」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
+  - 「PDFやJPEG、PNGなど、対応するファイル形式はOCRツールによって異なります」（https://rpahack.com/ocr-accuracy）
+  - 「手書きOCRを利用すると、紙をスキャンした画像やPDFから手書き文字を読み取り、編集・検索・集計できるデータへ変換できます」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「手書きOCRとは、画像やPDFに含まれる手書き文字を認識し、コンピューターで扱える文字データへ変換する技術です」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「紙の申込書やアンケートをまとめてデータ化したい場合は、手書き入力機能ではなく、画像やPDFに対応したOCRが必要です」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「大量のPDFをまとめて処理する場合は、ファイル数やページ数の上限、一括投入、エラー時の再処理方法も確認が必要です」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「「大量のPDFを高精度にOCR処理するには？CSV出力・システム連携まで解説」」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「」は、画像やPDFに含まれる文字を読み取り、必要な項目を業務で利用できるデータとして返却するAI-OCRです」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「GoogleドキュメントのOCRの精度がスゴい！無料のおすすめ文字読み取り機能［画像・PDF・手書き文字で検証］ | 校正視点｜校正・校閲の専門サイト」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「GoogleドキュメントのOCRの精度がスゴい！無料のおすすめ文字読み取り機能［画像・PDF・手書き文字で検証］」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「GoogleドキュメントのOCRの精度がスゴい［画像・PDF・手書きで検証］」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「5. PDF① 文字情報がメインのページで検証」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「6. PDF② イラスト・表組みありのページで検証」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「Googleドキュメントは、本来文書作成に使用するツールですが、使い方によっては画像やPDFの文字情報の読み取りが可能となります」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「この記事では、文字の読み取り方法をはじめ、画像やPDF、手書き文字などでの読み取り精度の検証を紹介しています」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「ここでは、「テスト1」というPDFファイルをドラッグしています」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
 - 失敗・落とし穴：
-  - 「OCRソフトを選ぶ際は、以下の点を確認すると失敗しにくくなります」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「文字や数字の読み違い、入力時の書き間違いやタイピング入力時のミスといったポカミスを100％防止することは困難です」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「原本と加工後を同じ名前で保存すると、誤りが見つかった際にどの段階で変わったか追えません」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「数字の誤りを探すときは、合計だけでなく桁と記号を見ます」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「OCRを使えばAIの読み間違いはなくなりますか？」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「文字認識の誤りと、行列・単位・注記の取り違えを別に確認します」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「この記事では、AI-OCRを使い始める担当者に向けて、準備から設定、確認、データ連携までの手順と注意点を解説します」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「読み取りの誤りが多いと確認・修正の手間が増えるため、スキャンや撮影の設定、帳票そのものの状態を事前に整えておくことが大切です」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「帳票が傾いた状態で取り込まれたり、汚れや折り目、ホチキスの跡が文字に重なったりすると、読み取りの誤りにつながる場合があります」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「取り込む前に、ホチキスを外して帳票の向きをそろえておくと、こうした誤りを減らせます」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「自動で補正できる範囲と、取り込み時に人が注意すべき点を分けて把握しておきましょう」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「【最新版】無料で使えるAI-OCR12選！制限や注意点も解説」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「設定を終えたら、実際の帳票を数十枚ほど読み取って結果を確かめ、誤りの多い項目があれば範囲や文字の種類の指定を見直しましょう」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「AI-OCRの読み取り結果には、誤りが含まれる可能性があります」（https://it-trend.jp/ai_ocr/article/813-10534）
-  - 「金額や口座番号など、誤りの影響が大きい項目は、自信度にかかわらず元の画像と見比べて確認するルールにしておくと安心です」（https://it-trend.jp/ai_ocr/article/813-10534）
+  - 「文字の置換・欠落・追加などの誤りを文字単位で評価する」（https://rpahack.com/ocr-accuracy）
+  - 「スマートフォンで撮影した画像では、台形状に歪むこともあるため注意が必要です」（https://rpahack.com/ocr-accuracy）
+  - 「特に金額や顧客番号など、1文字の誤りでも後続業務へ大きな影響を与える項目は重点的に確認します」（https://rpahack.com/ocr-accuracy）
+  - 「活字データでは全体として多くの文字を読み取れた一方、郵便番号など一部の数字で誤りが確認されました」（https://rpahack.com/ocr-accuracy）
+  - 「見た目として高精度に読み取れていても、数字や項目位置など業務上重要な部分で誤りが生じる可能性がある」（https://rpahack.com/ocr-accuracy）
+  - 「【2026年最新】無料で使えるAI-OCR10選｜無料範囲・選び方・注意点を比較」（https://rpahack.com/ocr-accuracy）
+  - 「処理件数が増えるほど、入力時間だけでなく、読み間違いや転記ミス、確認作業も負担になります」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「金額、口座番号、氏名など誤りの影響が大きい項目や、読み取り結果の確信度が低い項目を優先します」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「は、体裁的な間違いです」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「以上のことから、記号・符号類は、特に注意すべき点ということがわかります」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「改行の校正記号（横書き・縦書き・改行をやめる）：使い方とよくある間違い」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「意外と気づかない？校正で見落としやすい小さなミス［一度知ると気になる誤り］」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「すぐに役立つ！校正で失敗しない3つの視点「鳥の目・虫の目・魚の目」」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「罫線（ケイ線）の種類・注意点・赤字の入れ方［校正記号の使い方］」（https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/）
+  - 「この流れのどこで読み取りを誤りやすいかを知っておくと、手元の書類がOCRに向いているかを判断しやすくなります」（https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/）
 - 実例：
-  - 「例えば、紙の請求書や契約書をスキャンしたPDFにOCRを実行すると、会社名や住所、金額、日付などの文字を自動で認識し、画像だった情報をテキストデータとして保存します」（https://note.com/tenorsharejp/n/n4c89a16b2bf5）
-  - 「多くの従来型OCRはテキストのみ抽出し、他アプリケーションへの連携が難しいケースがあります」（https://parseur.com/ja/burogu/pdf-ocr）
-  - 「で、注文処理速度・効率が高まり、結果として注文処理の迅速化・顧客満足度の向上につながります」（https://parseur.com/ja/burogu/pdf-ocr）
-  - 「OCR機能を活用した業務改善＆ポカよけ事例」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「ここでは、OCR機能を活用した具体的な業務改善事例を紹介します」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「ここまで説明した文字認識（OCR）機能の導入事例の詳細や、業務改善の方法をわかりやすくまとめた資料を以下のボタンよりダウンロードいただけます」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「文字認識（OCR）の詳しい説明やハンディターミナルの基礎、業界ごとの導入事例を多数掲載！」（https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp）
-  - 「対象は、送信が認められた資料を使い、料金表、調査表、社内資料などの読み取り結果を確認したい人です」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「文字は選べるが、選択結果が違う」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「OCRの認識結果、文字化け、コピー順を確認」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「この結果が良好でも、別ページの表まで同じ品質とは限りません」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「原本の確認、抽出結果の照合、集計を分ける編集部の確認手順」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「スキャンPDFは、OCRの結果も原本と照合する」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「例えば「採用した12行の値と単位を原本で照合済み」（https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/）
-  - 「AI-OCRの使い方は、帳票を画像として取り込み、読み取る項目を設定し、読み取り結果を人が確認・修正してから、データを業務システムへ出力するという流れが基本です」（https://it-trend.jp/ai_ocr/article/813-10534）
+  - 「OCRの精度を高めるには、「読み取り画像を整える」「帳票に合ったOCRを選ぶ」「読み取り結果を検証する」という3つの視点が重要です」（https://rpahack.com/ocr-accuracy）
+  - 「文字が別の文字へ置き換わっただけでなく、本来ある文字が抜けたり、本来ない文字が追加されたりするケースもあるためです」（https://rpahack.com/ocr-accuracy）
+  - 「たとえば請求書の場合、会社住所の1文字を誤認識するケースと、請求金額を1桁間違えるケースでは、業務への影響が大きく異なります」（https://rpahack.com/ocr-accuracy）
+  - 「OCRツールによっては、辞書や前後の文字などを利用して認識結果を補正します」（https://rpahack.com/ocr-accuracy）
+  - 「ただし、強く加工しすぎると細い文字まで消してしまう可能性があるため、加工前後で読み取り結果を比較しましょう」（https://rpahack.com/ocr-accuracy）
+  - 「たとえば、請求書から「請求金額」だけを取得したい場合、帳票全体を読み込ませるよりも、対象領域を指定できるOCRの方が安定するケースがあります」（https://rpahack.com/ocr-accuracy）
+  - 「サンプル文書だけで高い精度が出ても、自社の帳票で同じ結果になるとは限りません」（https://rpahack.com/ocr-accuracy）
+  - 「また、OCR製品によっては認識結果に対する信頼度スコアを取得できる場合があります」（https://rpahack.com/ocr-accuracy）
+  - 「OCRの導入テストでは、文書全体の文字認識率だけでなく、業務上重要な項目ごとに結果を確認しましょう」（https://rpahack.com/ocr-accuracy）
+  - 「また、手書きのアンケートや行動予定表では文字を読み取れるケースがあったものの、読み取った内容の位置がずれるなどの問題も確認されています」（https://rpahack.com/ocr-accuracy）
+  - 「対象となる帳票や手書き文字、画像品質などによって結果は変わるため、AI-OCRでも事前テストは必要です」（https://rpahack.com/ocr-accuracy）
+  - 「OCRの読み取り結果と比較できるよう、正しい文字・項目をあらかじめ用意します」（https://rpahack.com/ocr-accuracy）
+  - 「認識結果の確認・修正に手作業が多く必要であれば、OCRを導入しても十分な業務効率化につながらない可能性があります」（https://rpahack.com/ocr-accuracy）
+  - 「ただし、手書き文字は書く人によって形が異なるため、活字よりも認識が難しく、読み取り結果の確認を前提とした運用が必要です」（https://ekyc.showcase-tv.com/handwriting-ocr/）
+  - 「株式会社ショーケース ProTech事業部 マーケティンググループ」（https://ekyc.showcase-tv.com/handwriting-ocr/）
 
 ## 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）（private company revenue estimate lower bound payroll upper bound proxy Japan SME labor cost ratio）
 - 文脈：推定
@@ -12945,6 +12947,12 @@
   - 「the key survey items. Figure 3 presents the modified p-chart with stairstep limits of the」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「increasingly wider stairstep limits.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
 - 突き合わせ・推定：
+  - 「The total quantity response rate (TQRR) is defined as the percentage of the estimated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「item-level indicator of the “quality” of each estimate. In contrast to the URR, these weighted」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「the TQRR for a particular estimate, it is necessary to determine the source of the final tabulated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「An estimate with a coefficient of variation (CV) greater than 30 percent, with a total quantity」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「suppressed from publication, unless the estimate has consistently been published for prior」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「years and the CV and TQRR are acceptably close to the thresholds. A suppressed estimate and」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
   - 「proportions of estimates obtained from reported or equivalent quality data . Surveys may」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「quantity response rate (TQRR), defined as the weighted proportion of a key estimate that」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「program-level URR and one or more program -level TQRRs (one per key estimate) are」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
@@ -12954,12 +12962,6 @@
   - 「estimate but tracking the TQRR over time using a p-chart presents unique challenges」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「contribute more to the estimates of total for the characteristic(s) of interest than others do.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「and the denominator. The WVRR estimates t he proportion of the population that」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「Where RNˆ is the unbiased estimate of the frame population obtained from R respondents」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「used in the URR and Nˆ is an unbiased estimate of the frame population siz e during the」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「assessing quality with respect to amount of non -imputed data in the tabulated estimates.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「the weighted estimate obtained by reported or equivalent quality data. For an item x , the」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「where RXˆ is the unbiased estimate obtained from units that responded to the survey with」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「NXˆ is the estimate of characteristic for the survey obtained by using the final (pos sibly」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
 - 一次情報の探し方：
   - 「times of the year , which makes them less likely to respond . Other factors such as filing」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「requirements (e.g., tax filings) may also contribute to the lower response. Although this」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
@@ -12983,6 +12985,11 @@
   - 「selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
   - 「Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
 - 実例：
+  - 「constructed units. Examples of survey units for different economic programs include」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「or other entity type. For example, a large, diverse company in a company-based collection may」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「A tabulation unit houses the data used for estimation (or tabulation, in the case of a census).」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「reporting unit operates. In this case, the tabulation unit represents a portion of a survey unit.」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
+  - 「For example, an annual program might collect data on the prior year’s business activity; the」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
   - 「importance of the certainty or larger sampled cases, making the URR an inconsistent」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「and variation that is unusual , and in many cases unexpected. Control charts are also」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「Section 4 presents two case studies that demonstrate how to analyze the different」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
@@ -12993,11 +13000,6 @@
   - 「from one statistical period to the next. We found this to be the case with the TQRRs and」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「4. Case Studies」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「response measures; however, for our case study, we did not have access to these revised files.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「For this case study, we had t hree years of historic data to produce URRs, WVRRs, and」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「Confining ourselves to the most recent data from 2012 -- the last six months for example,」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「since the small cases contribute relatively little to the numerator and denominator.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「deviations to five. With the first of our case studies (MRTS), this proved to be quite」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「valuable insights. In one case study, we demonstrated detrimental effects on quality of」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
 
 ## 統計の速報から確報への直しを最初の値の大きさと並べて読む（相対の平均絶対改訂・時点ごとの版の比較・調査報道の書き手）（relative mean absolute revision first estimate vintage comparison statistics journalism）
 - 文脈：失敗・落とし穴
@@ -13075,21 +13077,21 @@
 ## 調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方）（language bias search limits grey literature government websites search reporting PRISMA-S）
 - 文脈：失敗・落とし穴
 - 手順・やり方：
-  - 「: Here, an overall term for the entire information retrieval process as part of a systematic review. This includes the full range of searching methods and information sources, including databases, study registries, regulatory datasets, web searches, government documents, unpublished data, and much more.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「: Additional content for a study that does not fit in the main manuscript text. For a systematic review, supplementary materials should include full search strategies for all information sources and more complete search methods description. Supplementary materials are generally submitted with the manuscript for peer review.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「: For the purposes of PRISMA-S, systematic review is used for the entire family of methods-based reviews. This includes rapid reviews, scoping reviews, meta-narrative reviews, realist reviews, meta-ethnography, and more.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「A larger issue may be that, even amongst librarians and information specialists, debate exists as to what constitutes a reproducible search and how best to report the details of the search. Researchers assessing the reproducibility of the search have used varying methods to determine what constitutes a reproducible search [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. Post-publication peer review of search methods, even amongst Cochrane reviews, which generally have superior reporting compared to non-Cochrane reviews [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. Furthermore, little guidance on how to report searches using information sources or methods other than literature databases, such as searching web sites or study registries, exists [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「To develop an interdisciplinary checklist applicable to all method-driven literature searches for evidence synthesis.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. This includes, but is not limited to, scoping reviews, rapid reviews, realist reviews, metanarrative reviews, mixed methods reviews, umbrella reviews, and evidence maps [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. We use the term “literature search” or “search” throughout to encompass the full range of possible search methods and information sources.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「] according to the steps outlined in the “Guidance for Developers of Health Research Reporting Guidelines [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「To narrow the list into a usable checklist, we then used a three-step Delphi survey process [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. All participants in the Delphi process and/or consensus conference were contacted via email with instructions on how to provide feedback on the draft checklist items and/or elaboration and explanation document by commenting directly on the explanation and elaboration draft using a private commenting system, Hypothesis [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「) and the other, guidance on depositing search data and method descriptions in online repositories (see Table」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「Open Science Framework」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「): The Open Science Framework (OSF) platform enables the storage of any documentation associated with a research study. It is possible to create DOIs for individual files or groups of files. OSF is openly and freely available.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
+  - 「Step 1: Decide whether grey literature is needed」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Step 2: Choose sources by review question type」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Step 3: Run and log every grey literature search」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Step 4: Screen and appraise grey sources」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Step 5: Report it so PRISMA 2020 and PRISMA-S are satisfied」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Appraise grey items, link duplicate reports, and report them in the flow diagram's other-methods column.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「A Cochrane methodology review of five studies found that published trials showed on average a 9% greater treatment effect than trials in the grey literature (ratio of odds ratios 1.09, 95% CI 1.03 to 1.16). The most common grey types were abstracts (55%) and unpublished data (30%)」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Pubrica’s systematic review team supports methodology, searching, screening, synthesis and editing. Authors remain accountable for the content and conclusions of their review, writing assistance is acknowledged in line with the ICMJE recommendations and GPP 2022, and Pubrica does not guarantee acceptance by any journal.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「PRISMA 2020 does not make grey literature searching compulsory. It asks you to report every information source and the search strategy (items 6 and 7) and to show records from databases and registers separately from those found by other methods in the」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Other methods (item 7), full strategies (item 8), dates of searches (item 13) and total records (item 15)」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Search methods, sources to search and documentation expectations」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「IQWiG General Methods」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「How to cite this article」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Dr. Charlie. (2026, November 3). Grey Literature in Systematic Reviews: What Counts, Where to Search and How to Report It (PRISMA 2020 / PRISMA-S). Pubrica. https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「PRISMA 2020 Flow Diagram Explained Box by Box: How to Report Study Selection in Your Systematic Review」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
 - 突き合わせ・推定：
   - 「McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses? Lancet. 2000;356(9237):1228–1231. doi: 10.1016/S0140-6736(00)02786-0.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「ファベット学習 ABC の A」に相当し，ここで仮説」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
@@ -13099,6 +13101,8 @@
   - 「of grey literature influence estimates of intervention」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「]. For reviews of intervention studies, failure to include grey literature may artificially amplify estimates of treatment effects, given the effects of publication bias [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/）
 - 一次情報の探し方：
+  - 「IQWiG and G-BA documents; other national HTA agencies; domain-limited web searching such as site:.gov and filetype:pdf」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Web pages change, so keep a dated copy or PDF.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
   - 「The PRISMA-S checklist is available for download in Word and PDF formats from the PRISMA Statement web site [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「(142.2KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「https://www.york.ac.uk/media/crd/Systematic_Reviews.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
@@ -13112,9 +13116,13 @@
   - 「を採用しているため，研究レジストリはますます重」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「発表された研究の大部分は，とくに研究結果が統計」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「Cochrane Reviews 119, 120）で採用された介入（実施戦」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「を採用する 135-138）」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「crd/Systematic_Reviews.pdf. Accessed 31 Jan, 2020.」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
 - 失敗・落とし穴：
+  - 「What the evidence says about publication bias」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「, so it needs appraisal. Cochrane states that a search of MEDLINE alone is not adequate and warns that restricted searches introduce publication and language bias」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「“Publication bias has not been addressed.”」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Use German search terms as well as English ones, because restricting by language can introduce bias.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Grey literature protects an evidence synthesis from publication bias only if it is planned in the protocol, logged to PRISMA-S and appraised like any other source.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Song F, Parekh S, Hooper L, et al. Dissemination and publication of research findings: an updated review of related biases. Health Technol Assess. 2010;14(8):1-193.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
   - 「Systematic reviews were developed to remove as much bias as possible from the literature review process. One of the most important ways they achieve this reduction in bias is by searching beyond literature databases, which are skewed towards English-language publications with positive results [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「]. Though searching a general search engine like Google or using a general search engine to search a specific website may introduce some bias into the search methodology through the personalization algorithms inherent in many of these tools [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「]. Conference proceedings are often the only way to locate these studies. Including conference proceedings in a systematic review search helps minimize bias [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
@@ -13124,13 +13132,9 @@
   - 「Kirkham JJ, Dwan KM, Altman DG, et al. The impact of outcome reporting bias in randomised controlled trials on a cohort of systematic reviews. BMJ. 2010;340:c365. doi: 10.1136/bmj.c365.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「バイアスを最小限に抑えるよう，頑健かつ再現性が」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「いことを理由として，そのレビューにはバイアスが」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「使用した場合，著者特有の検索状況によるバイアス」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「SR 検索に学会抄録を含めると，バイアスを最小限に」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「な限り多くのバイアスを取り除くために開発された」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「が偏って収録されており，バイアスの削減を達成す」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「索方法にバイアスがかかる可能性がある 67, 68） が，」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「DB の絞り込み機能の使用で検索にバイアスがか」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
 - 実例：
+  - 「Table 1. Worked example: choosing grey literature sources by question type」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「Example row: DRKS; registry search page; date; German and English condition and intervention terms; no limits; hits screened; searcher’s initials. One row per source documents a systematic literature search.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
   - 「: A type of database or database function that enables searchers to analyze relationships between publications through citations, including what publications have cited, and which publications are citing the publication(s) you are interested in. Common examples include Science Citation Index, Scopus, and Google Scholar.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「: Within PRISMA-S, this refers to a literature database designed to search journal literature. Databases may be multidisciplinary or specialized. Many include specialized search features, subject headings, and structured data designed to facilitate easy and comprehensive searching. Examples include MEDLINE, EconLit, and PsycINFO.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「: Many database platforms offer more than one database on the same platform. Some platforms allow users to search these multiple databases at one time, for example using the Ovid platform to simultaneously search MEDLINE, Embase, and the Cochrane Database of Systematic Reviews.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
@@ -13144,8 +13148,6 @@
   - 「)), by citing the websites in the bibliography, or by listing the website with corresponding web address in supplementary material, as shown in the examples above.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「). If the same database is used for both a topical search as well as citation searching, describe each use separately. For manually checking the reference lists for included articles, a simple statement as in the first example is sufficient.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「A thorough systematic review may utilize many additional methods of locating studies beyond database searching, many of which may not be reproducible methods. A key example is searching personal files. Another is using databases’ built in tools, such as PubMed’s Related Articles feature [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「. “Excluded publication types were comments, editorials, patient education handouts, newspaper articles, biographies, autobiographies, and case reports. All languages were included in the search result; non-English results were removed during the review process…. To improve specificity, the updated search was limited to human participants.” [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「) or inclusion criteria for the systematic review. For example, systematic review teams may choose to only include English-language randomized controlled trials. This can be done using limits, a combination of a filter (see Item 10) and screening, or screening alone. It should be clear to the reader which approach is used. For instance, in the “」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
 
 ## 統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ）（charts copyright citing statistics redraw figure data journalism）
 - 文脈：失敗・落とし穴
@@ -14664,15 +14666,28 @@
   - 「Estimated manual review workload」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Check whether your quote includes the required attempts, endpoints and consumption. This model does not predict that manual review will resolve every exception, and it does not estimate one-time integration cost.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
 - 一次情報の探し方：
+  - 「We extract company profiles, officer networks, filing histories, and jurisdictional metadata from OpenCorporates. Delivered as clean JSON, CSV, or Parquet to S3 or BigQuery.」（https://dataflirt.com/scraper/opencorporates/）
+  - 「"https://find-and-update.company-information.service.gov.uk/company/08209948/filing-history"」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Extracting registry data requires navigating 140+ jurisdictional formats. We standardise company profiles, officer networks, and filing histories into clean, queryable records.」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Filing History Retrieval」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Scrape document metadata, filing dates, and PDF URLs for annual returns, accounts, and incorporation certificates.」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Underwriters monitor filing histories and company statuses to detect early warning signs of insolvency.」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Filing history metadata」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Dates, titles, and document URLs for corporate filings」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Yes. We can configure pipelines to poll specific company URLs or jurisdiction feeds at defined intervals, extracting new filings, status changes, or officer appointments as they occur.」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Do you extract actual PDF filings?」（https://dataflirt.com/scraper/opencorporates/）
+  - 「We extract the metadata and the source URLs for the filings. If the source registry provides public PDFs without authentication, we can configure secondary pipelines to download and store those documents in your S3 bucket.」（https://dataflirt.com/scraper/opencorporates/）
+  - 「Aggregates official company registry data from jurisdictions worldwide, letting you look up entities, officers and links between companies from primary sources.」（https://vantageosint.com/tools/opencorporates）
+  - 「Search filings from US public companies and funds.」（https://vantageosint.com/tools/opencorporates）
   - 「Prepare a representative sample, ideally 50–100 companies across your actual countries and entity types. This is a practical starting point, not a statistically conclusive benchmark. Include difficult cases as well as easy ones: similar names, branches, inactive companies, holding structures and businesses with limited public filings.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Capture source, retrieval date, filing date and financial period separately. A recently fetched record can contain an older filing. Measure complete records against your own mandatory-field list.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
-  - 「Several listed products offer financial information, but countries, entity types, filing obligations and financial periods differ. Verify whether you receive structured filed statements, derived measures or a credit report, and check currency, units and source dates.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
 - 実例：
+  - 「While OpenCorporates standardises much of the data, edge cases exist. Our extraction schema normalises fields across all 140+ jurisdictions, ensuring a consistent output format for your warehouse.」（https://dataflirt.com/scraper/opencorporates/）
   - 「Provider shortlist by use case」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「The defaults below are editable examples, not vendor prices or measured performance. “Usable” means a company was matched and all fields required by your workflow were present. No input is sent to a server by this calculator.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Example monthly model:」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Prepare a representative sample, ideally 50–100 companies across your actual countries and entity types. This is a practical starting point, not a statistically conclusive benchmark. Include difficult cases as well as easy ones: similar names, branches, inactive companies, holding structures and businesses with limited public filings.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
-- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ12頁・検索12回）
 
 ## 統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目）（Statistics Commission Japan consultation report survey change discontinuation sampling frame）
 - 文脈：統計の読み方
@@ -15091,11 +15106,11 @@
 - 文脈：推定
 - 検索結果の抜粋：
   - 「従業員の範囲 - 国税庁会社規模判定要素 従業員数 - 輸出入・越境EC・消費税還付に強い税理...【新設】（従業者の範囲）｜国税庁労務・社会保険、従業員数の数え方にご注意を！｜アセント社労士事務...会社規模の判定基準・非上場株式の評価とは？従業員数や業種・総資産...事業所・企業統計調査及び経済センサスにおける従業者区分 — 財産評価基本通達178（取引相場のない株式の評価上の区分）による会社規模区分の判定において、次の者については、いずれの会社の従業員としてカウントするのでしょうか。 出向中の者 人材派遣会社より派遣されている者 See full list on nta.go.jp 雇用関係や勤務実態を確認して判定します。 (理由) 1 出向中の者 従業員数基準における従業員とは、原則として、評価会社との雇用契約に基づき使用される個人で賃金が支払われる者をいいますから、例えば、出向元」（https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm）
-- 手順・やり方：記載なし（読んだ20頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
-- 実例：記載なし（読んだ20頁・検索12回）
+- 手順・やり方：記載なし（読んだ26頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ26頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ26頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ26頁・検索12回）
+- 実例：記載なし（読んだ26頁・検索12回）
 
 ## 基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112）（Mauboussin base rate book PDF sales growth distribution reference class forecasting Flyvbjerg shrinkage）
 - 文脈：推定
@@ -15220,55 +15235,58 @@
 ## 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）（industry statistics vs product statistics specialization ratio coverage ratio census manufacturing methodology reclassification）
 - 文脈：探し先
 - 手順・やり方：
-  - 「users can only speculate as to how to construct the」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「successive steps. Because the LRD contains a lot of」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「that some methods are likely to be more reliable」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「reliable method; any establishment that can’t be」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「attempt to match it in a subsequent step.」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「matching procedures include a “product method”」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「plant, an “industry method” where we classify a」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「an “establishment method” where we identify the」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「plants that we cannot assign by one of the methods」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「Step 1: Product Method」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「The first step in reclassifying an」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「Step 3: Establishment Method」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「The n ext method of ass igning N AICS」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「method as sumes t hat t here is n o ch ange within t he」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「Step 4: Multiple Characteristics Method」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
+  - 「estimating methods, and reflect changes in industry classifications as」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「respect to concepts and methods of measurement.」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「Where the deflation method is used by FRB, the shortcomings of the」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「6SeeGNP by Major Industry, Methods and Concepts, p. 3.」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「For further explanation and procedures which vary with the method of in-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「Statistical Framework for Analysis」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「methods used to measure output for the component manufacturing」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「The statistical framework for analyzing the relationship between」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「To measure differences between the two methods, the detailed FRB」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「reflected by the FRB methodology. Changes in technology have also」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「methodology and data sources.」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「been based on less detailed methods than employed for the preceding」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「a gross product price index calculated by the double deflation method.5」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「unpublished document, "GNP by Major Industry; Concepts and Methods," and」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「Methods,"current-dollar figures are compiled by summing the appro-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
 - 突き合わせ・推定：
-  - 「likely h ave ov erestimated s hipments f or th ese」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「Estimates of data for these small establishments were developed using industry averages in conjunction with the administrative information. The value of shipments and cost of materials were not distributed among specific products and materials for these establishments but were included in the products and materials "not specified by kind" (nsk) categories.」（https://www2.census.gov/econ2007/Reference_materials/htm%20files/ec31mdesc.htm）
-  - 「We then evaluate our estimates by comparing them to estimates of R&D expenditures obtained」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「Innovation Survey (BRDIS) data. Our estimates are comparable to the BRDIS tabulation for computer and」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「electronic product manufacturing. Relative to BRDIS for 2008, we somewhat underestimate R&D」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「expenditures for chemical manufacturing and overestimate R&D expenditures for other manufacturing」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「the estimates in the service‐and‐trade‐adjusted series are slightly higher than the corresponding」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「estimates in the payroll‐method series. However, from 1992 to 2001 the differences between the two」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「the difference between the estimates of company and other funds for R&D performance is about 26」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「significantly higher than the payroll‐method series. For instance, in 2002, the estimate in the service‐」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「and‐trade‐adjusted series is about 7 billion dollars higher than the estimate in the payroll‐method series,」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「estimates again become moderately higher than the payroll‐method series. The service‐and‐trade‐」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「pharmaceutical and medicine manufacturing. As shown, the estimates in the service‐and‐trade‐adjusted」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「series are nearly identical to the estimates in the payroll‐method series prior to 1992. However, from」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「years 1996 to 2008. For instance, in 1999, the adjusted estimate was 20 billion dollars higher than the」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
+  - 「The Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「Annual estimates of gross product originating in manufacturing in-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「226Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「228Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「(or, in a few cases, material inputs) are used to estimate output,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「industries, a man-hour or employment series adjusted for estimated」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「estimates used with man-hour or employment figures are derived from」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「230Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「234Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「or employment series adjusted for estimated changes in productivity」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「236Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「240Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「242BasicIndustry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「244Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「246Basic industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+- 一次情報の探し方：
+  - 「This PDF is a selection from a published volume from the National」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+- 失敗・落とし穴：
+  - 「placements by demographic group have the potential to lead to bias in coeﬃcient estimates ( Bond et al. ,」（https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf）
+  - 「Card et al. (2024) provide biased-corrected estimates of industry pay premiums purged of」（https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf）
 - 実例：
-  - 「industries. Table 1 shows an example of the type of」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「another. There are a few “special cases,” that is,」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「(“Statistical Matching”) In this case, 70 percen t of t he plan t’s s hipments i n」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「this method. For all cases where we cannot assign」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「of special cases is negligible.」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「Step 5: Special Cases」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「this example we set the weights (/g1081 to /g1085) equal, but」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「example, in 1992, 17.9 percent of all manufacturing」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「extent that, for example, statistical assignment」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「for the statistical matching cases, it is still fairly」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「in predictable ways. For example, the SIC industry」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「consistency of these cases is reassuring to us that」（https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf）
-  - 「2 For example, the Bureau of Economic Analysis (BEA) incorporated R&D expenditures as investment in the National Income」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「process. In this case, sales receipts are used (BEA, 2013).」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-  - 「series become gradually larger. The largest differences are observed from 2002 forward. For example,」（https://bea.gov/sites/default/files/papers/WP2014-12.pdf）
-- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+  - 「of output vary over time. Such variations may occur, for example,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「may not, because of imperfections, for example, in the data for price」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「(or, in a few cases, material inputs) are used to estimate output,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「data inconsistencies. For example, comparisons between columns 3」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「caused shifts in the unit cost of materials. For example, the value added」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「example, the 1947—64 average annual rates for the FRB indexes re-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「from the FRB measures. For example, the higher OBE growth rate」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「movements occur, such as during 1949—51. For example, the year-to-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「annual variations. For example, during the Korean conflict substantial」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「because they contain examples of the major causes of differences be-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「example, larger changes in quantity of value added than in total output」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「totals. For example, the 1955 figure for IVA raised the GPO total for」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「also been a significant shift of product mix. For example, metal house-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「production and may include, as in the case of ferrous castings, the」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「current-dollar series. For example, the 1963 gap between the two in-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
 
 ## 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）（firmographic data conflicting sources do not average red flag headcount discrepancy threshold expected missing data）
 - 文脈：検証
@@ -15818,11 +15836,11 @@
 
 ## 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）（CJR The Audit reporting estimates private company numbers attribution）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ28頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
+- 実例：記載なし（読んだ28頁・検索12回）
 
 ## 毎月勤労統計の標本交替・ベンチマーク更新の断層の読み方（1月分の段差・ギャップの要因の分け方・統計委員会の評価・4-120）（Monthly Labour Survey Japan sample rotation benchmark revision gap）
 - 文脈：統計の版

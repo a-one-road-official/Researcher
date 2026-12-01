@@ -1,0 +1,553 @@
+{
+ "name": "株式会社フジプロテック",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T11:36:05.946816+00:00",
+ "official_url": "http://www.fujiprotec.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社工場】 〒224-0023 神奈川県横浜市都筑区東山田 4-40-28 TEL.045-591-3102 / FAX.045-591-3103 Google Map",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役 会長",
+    "value": "赤井　弘文",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役 社長",
+    "value": "赤井　智則",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "産業用機械設備用部品製造、医療・食品等の部品製造、板金加工、架台等の製缶加工、レーザー賃加工、機械加工自動車、オートバイ等の金属アフターパーツやホビー品等、なんでも製作します。",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名　（2021年4月現在）",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "三機工業、住友重機械モダン、葵精機、福井製作所 鶴見精機、テックエージェント 他120社（順不同）",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主な仕入先",
+    "value": "井上金属、土井鋼材、岡本正太郎商店、海老名鋼材 阪和工材、大谷加工、ヨシダ高圧、中尾商店、駒岡商店（順不同）",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "最新製品事例、フジプロテックの日常等、",
+    "url": "https://www.fujiprotec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最新製品事例については随時SNSから発信しています",
+    "url": "https://www.fujiprotec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、過去実績の製品画像を",
+    "url": "https://www.fujiprotec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "紙図面からの製作や、大型製品・支給材からの加工、設計段階からのアドバイスも対応可能です",
+    "url": "https://www.fujiprotec.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "■ 様々な業界の製品を作り上げてきたプログラマーの豊富な経験、実績が、お客様のお求めになられる製品を形にします",
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "R曲げ加工やパイプ形状等、様々な製品を作っています",
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは50年間、金属製品をつくる製造業として、ゆっくりですが確りと歩んで参りました",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培った熟練の技術に、最新技術を沢山取り入れ、高品質の製品をつくるのは勿論の事",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "スタッフが費やしてくれた人生の時間を1秒も無駄にせず、更には仲間の企業と今まで以上に手を取り合って、製品を必要とする皆様にお届け致します",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プログラム作成からレーザー加工、曲げ、組み立て、機械加工までの一貫生産ができる会社なので、自分の車やバイクの部品など、紙の図面からこの世にまだ存在しないオリジナルの製品をつくる事ができます",
+    "url": "https://www.fujiprotec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様より頂いた図面をいかに効率よく高品質につくりあげるかを考え、それに必要な工程、人員、方法を選出し、それをチームが一体となり実行し、納期内に製品を完成させた時にチームがまた一つ強く成長したことを実感できます",
+    "url": "https://www.fujiprotec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "またその製品を受け取ったお客様より新たな注文を頂くことで、お客様と従業員が双方WinWinの関係を築けたと実感できることです",
+    "url": "https://www.fujiprotec.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "森精機製作所製マシニングセンタ（NCフライス）3台を主力とし、その他保有するさまざまな機械加工設備で鉄・ステンレス・アルミ・真鍮などの材質の加工を行っています",
+    "url": "https://www.fujiprotec.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、ステンレス、アルミニウム、チタン、銅、真鍮etc、極薄板0.01ミリから様々な材質の加工をします",
+    "url": "https://www.fujiprotec.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "■ その他の材質、加工はご相談ください",
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "量産品～少量多品種や芯出しが困難な製缶品の加工にも対応します",
+    "url": "https://www.fujiprotec.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は毎日同じものをつくる生産とは違い、多品種少量生産を主に行う会社です",
+    "url": "https://www.fujiprotec.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "各種機械部品、食品関係、医療分野、一般向け装飾等、多方面に実績があります",
+    "url": "https://www.fujiprotec.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用機械設備用部品製造、医療・食品等の部品製造、板金加工、架台等の製缶加工、レーザー賃加工、機械加工自動車、オートバイ等の金属アフターパーツやホビー品等、なんでも製作します",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "■ 高いオペレーターの技術、CADCAMシステムと連携して、難易度の高い曲げ加工や、大きな品物も得意としております",
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "AMASPACE 748",
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "AMASPACE 1148",
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "AMASPACE 1251",
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "めまぐるしく世の中は変わり、とても便利になりましたので、その様な悩みを、当社は今の時代スタンダードになったyoutubeやInstagramを通じて皆様にお届け致します",
+    "url": "https://www.fujiprotec.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社フジプロテック — 株式会社フジプロテックのホームページです。 「世界のパーツを作る」という企業理念の下、確かな技術力で精密板金、製缶加工、機械加工、レーザー加工のあらゆるニーズに対応します。",
+    "url": "https://www.fujiprotec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜株式会社フジプロテック株式会社フジプロテック事業内容 | フジプロについて | 株式会社フジプロ会社概要 | 株式会社フジテックス会社概要 - fujitec会社概要 - フジテック株式会社会社案内｜横浜市で創業50年の製缶加工・機械加工・板金加工｜フジプ... — 株式会社 富士金属工業を設立 1990年4月 横浜市営地下鉄工事により現在地に移転。 社名を 株式会社フジプロテック に変更 1996年8月 業務拡張のため川崎工場を開設 2004年4月 本社隣接地取得 2004年11月 大型レーザー工場 稼動開始 2012年12月 機械加工工場 稼動開始 株式会社フジプロテックのホームページです。 「世界のパーツを作る」という企業理念の下、確かな技術力で精密板金、製缶加工、機械加工、レーザー加工のあらゆるニーズに対応します。 LPガス販売やガス機器販売を始め、太陽光発電やリフォーム",
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社フジテックス会社概要 - fujitec会社概要 - フジテック株式会社会社案内｜横浜市で創業50年の製缶加工・機械加工・板金加工｜フジプ... — 株式会社フジテックスの会社概要ページです。事業内容の紹介やグループ会社関連リンクなどの基本的な情報を掲載してい ... フジテックの会社概要をご紹介いたします。 社名：フジテック株式会社 (FUJITEC CO., LTD.)、設立：1948年2月9日、事業内容：エレベータ、エスカレータ、動く歩道、新交通システムなどの研究開発 Nov 5, 2019 · 「顧客満足」・「社員満足」の達成のため、協調性を持って職務に取り組むと同時に、会社の発展と安定に全力を尽くす 【貢献】 利益を生み出し、社会に貢献し、企業の役割・社会人としての役割を果たす ビジョン 曲げ加工の総合メーカーになる（2027年） 会社案内｜神奈川県横浜市と",
+    "url": "https://fjtex.co.jp/company/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - fujitec会社概要 - フジテック株式会社会社案内｜横浜市で創業50年の製缶加工・機械加工・板金加工｜フジプ... — フジテックの会社概要をご紹介いたします。 社名：フジテック株式会社 (FUJITEC CO., LTD.)、設立：1948年2月9日、事業内容：エレベータ、エスカレータ、動く歩道、新交通システムなどの研究開発 Nov 5, 2019 · 「顧客満足」・「社員満足」の達成のため、協調性を持って職務に取り組むと同時に、会社の発展と安定に全力を尽くす 【貢献】 利益を生み出し、社会に貢献し、企業の役割・社会人としての役割を果たす ビジョン 曲げ加工の総合メーカーになる（2027年） 会社案内｜神奈川県横浜市と綾瀬市に工場を持つ株式会社フジプロテックです。 プログラミング技術と設備力により、さまざまな加工条件による製缶加工、板金加工、機械加工に対応しています。",
+    "url": "https://www.fujitec.co.jp/corporate/outline",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜横浜市で創業50年の製缶加工・機械加工・板金加工｜フ... — お問い合わせ｜神奈川県横浜市と綾瀬市に工場を持つ株式会社フジプロテックです。 プログラミング技術と設備力により、さまざまな加工条件による製缶加工、板金加工、機械加工に対応しています。",
+    "url": "https://fujiprotec.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜横浜市で創業50年の製缶加工・機械加工・板金加工｜フジプロテック",
+    "url": "https://fujiprotec.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせの場合、ご返信に数日かかることもありますので、",
+    "url": "https://fujiprotec.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※メールアドレスの入力間違いでご返信できない場合がございます",
+    "url": "https://fujiprotec.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "フジテック株式会社 - Facebookフジプロテック - Facebook株式会社 フジプロテック - Facebookフジテック株式会社 | Kawaguchi-shi Saitama - Facebook投稿者 綾瀬工場 浅井 レーザー加工で寸法バッチリ クロスも簡単に入...株式会社フジプロ - FacebookProtec - Facebook Sep 30, 2026 · 👷 エレベータは、ゴールド色のステンレスを基調とした 上品なデザインで、 医療施設にふさわしい清潔感と落ち着きのある空間を 演出しているよ フジテックは、世界のさまざまな地域に “安全・安心”な移動空間を今後も提供してまいります ！ フジプロテック 株式会社 フジプロテック Oct 20, 2022 · フジテック株式会社, Kawaguchi-shi. 288 likes · 3 talking about",
+    "url": "https://www.facebook.com/fujitec.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "フジプロテック - Facebook フジプロテック",
+    "url": "https://www.facebook.com/pages/フジプロテック/286226998477704/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 フジプロテック - Facebook 株式会社 フジプロテック",
+    "url": "https://www.facebook.com/pages/株式会社-フジプロテック/503209366361624/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fujiprotec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/illumination.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts9.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/parts10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fujiprotec.co.jp/assets/img/product/bracket1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protech-japan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protech-japan.jp/products/casting/mould.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fjtex.co.jp/company/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujiprotec.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujitec.co.jp/help",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fj-tec.co.jp/contact/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/fujitec.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/フジプロテック/286226998477704/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/株式会社-フジプロテック/503209366361624/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フジプロテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ftcj.co.jp/products/film-prototype/",
+    "https://www.protech-japan.jp/",
+    "https://www.protech-japan.jp/products/casting/mould.html",
+    "https://www.fujiprotec.co.jp/",
+    "https://mono.ipros.com/product/detail/2001518418/",
+    "https://fujiup.com/",
+    "https://www.ftcj.co.jp/products/processing_prototype_service/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジプロテック 会社概要 事業内容",
+   "results": [
+    "https://www.fujiprotec.co.jp/company/",
+    "https://www.fujiprotec.co.jp/",
+    "https://fjtex.co.jp/company/aboutus/",
+    "https://www.fujitec.co.jp/corporate/outline",
+    "https://fujipuro.co.jp/about/business/",
+    "https://mage-ftc.co.jp/company/",
+    "https://fujiprotec.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジプロテック お問い合わせ メール",
+   "results": [
+    "https://fujiprotec.com/contact/",
+    "https://www.fujitec.co.jp/help",
+    "https://fj-tec.co.jp/contact/contact.html",
+    "https://www.fujitec-inc.com/contact/",
+    "https://www.fuji-techno.co.jp/contact/",
+    "https://www.fujitec-net.co.jp/contact/",
+    "https://www.ftech.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フジプロテック",
+   "results": [
+    "https://money.note.com/companies/6406",
+    "https://money.note.com/rankings/AI/dividend_yield_desc",
+    "https://note.com/sankituushin/n/n27d65dd444d0",
+    "https://note.com/kontoro/n/na1f10b95924f",
+    "https://biz.note.com/n/nddc4b8c8e9ae",
+    "https://tales.note.com/crisp_pony6313",
+    "https://note.com/kabude/n/nfd93d54eaa4d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フジプロテック",
+   "results": [
+    "https://x.com/MYPROTEC_F",
+    "https://x.com/fujipro",
+    "https://x.com/fujifilmjp_PR",
+    "https://x.com/fujirepro",
+    "https://x.com/protechmagazine",
+    "https://x.com/fuji3da0609/status/2127600701685760254",
+    "https://x.com/yoshifujidesign"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フジプロテック",
+   "results": [
+    "https://in.linkedin.com/in/brijesh-shah-597a931b4",
+    "https://za.linkedin.com/company/mibfa",
+    "https://ph.linkedin.com/in/fuji-pro-ab89aa370",
+    "https://www.linkedin.com/company/fuji-silvertech1",
+    "https://jp.linkedin.com/company/フジテック（株）",
+    "https://www.linkedin.com/company/fujicorporation",
+    "https://jp.linkedin.com/posts/akikookm_fuji-hack-feat-オーシャンテックコンソーシアム-今日はday1-activity-7533070577666793472-o2jN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フジプロテック",
+   "results": [
+    "https://www.facebook.com/fujitec.jp/",
+    "https://www.facebook.com/pages/フジプロテック/286226998477704/",
+    "https://www.facebook.com/pages/株式会社-フジプロテック/503209366361624/",
+    "https://www.facebook.com/MAGE.FTC/",
+    "https://www.facebook.com/fujiproobihiro/",
+    "https://www.facebook.com/protecproducts/",
+    "https://www.facebook.com/フジプロテック　過去作品集/videos/802115341723530/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジプロテック note 社長",
+   "results": [
+    "https://www.fujiprotec.co.jp/company/",
+    "https://www.fujiprotec.co.jp/",
+    "https://fujiprotec.com/company/",
+    "https://www.youtube.com/watch?v=15OI3K15VSw",
+    "https://www.fujitec.co.jp/corporate/officer",
+    "https://fujipuro.co.jp/about/message/",
+    "https://www.fujitec.co.jp/uploads/2026/06/代表取締役社長の異動に関するお知らせ.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジプロテック X 投稿",
+   "results": [
+    "https://www.fujiprotec.co.jp/",
+    "https://fujiprotec.com/",
+    "https://www.instagram.com/p/CoEq_wruP6-/",
+    "https://www.instagram.com/p/C4jgqJSPNg_/",
+    "https://x.com/FUJI_tex/reposts",
+    "https://x.com/2fuji3taka4nasu/status/2127323870755713437",
+    "https://www.fujifilm.com/jp/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部10頁・検索9回）"
+ }
+}

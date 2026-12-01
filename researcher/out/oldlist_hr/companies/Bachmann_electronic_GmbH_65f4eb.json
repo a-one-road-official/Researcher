@@ -1,0 +1,808 @@
+{
+ "name": "Bachmann electronic GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T11:17:46.689843+00:00",
+ "official_url": "https://bachmann.info",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "規模・親会社": [
+   {
+    "quote": "Karriere bei Bachmann",
+    "url": "https://www.bachmann.info/de",
+    "pass": 1
+   },
+   {
+    "quote": "Become Part of Bachmann",
+    "url": "https://www.bachmann.info/en/company/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Become a part of Bachmann",
+    "url": "https://www.bachmann.info/en/company/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann electronic GmbH: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Grid Measurement, Protection and Control",
+    "url": "https://www.bachmann.info/en",
+    "pass": 3
+   },
+   {
+    "quote": "Planning. Detecting. Preventing.",
+    "url": "https://www.bachmann.info/en",
+    "pass": 3
+   },
+   {
+    "quote": "Targeted attacks on industrial control systems are increasing worldwide and can have serious consequences: standstill or even destruction of a machine or plant – resulting in production downtime, reputational damage, and financial loss. Protection against cyberattacks has therefore become a key factor for the safe and continuous operation of industrial facilities.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Securing data and communications, as well as audit logs, are essential measures to prevent unauthorized interventions and to detect security-relevant irregularities at an early stage.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "As modern machines and production systems are increasingly integrated into IT and communication networks, for example for remote maintenance, new requirements for information security arise, posing challenges for both plant manufacturers and operators.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "The Defense-in-Depth principle combines multiple interlocking protection mechanisms to ensure that systems remain secure even if one line of defense fails. Bachmann consistently applies this concept to comprehensively safeguard industrial control systems and enhance their resilience against cyber threats.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Protection against Denial-of-Service attacks ensures the availability of critical functions even under heavy load, network device failures, or targeted attacks.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Access Control and role-based authorization ensure that only authorized users can access critical functions, data, and process variables.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Regular integrity checks using hash values for critical system components protect system integrity and prevent unauthorized modifications.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Security logging provides traceability of all security-relevant events and enables early detection of attack patterns or anomalies.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "For this reason, the M200 control system supports the LDAP protocol for central user management, SCEP for the centralized rollout of SSL certificates, and syslog for the logging of system messages. This ensures that administration, security, and traceability remain efficient and transparent at all times.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "BPR1nn",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "PROFIBUS Configurator",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "OPC Enterprise Server",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Grid Measurement, Protection and Control",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Grid Measurement and Protection Systems",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "M1 webMI pro",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "CPC1200 Premium",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "PPC1200 Premium",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "WebLog Import for Prüftechnik",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Planning. Detecting. Preventing.",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "Grid Measurement, Protection and Control",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "Modular structured training concept.",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "Respect. Responsibility. Progress.",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "With direct access to our technical support, we strive to provide you with the best possible customer service. Please fill out the form below and describe your request. Our team will get in touch with you as soon as possible.",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "Feel free to contact us with any questions regarding our products or services. We’re happy to help!",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "I am aware that the personal data collected will be used without my consent only for processing and handling my requests.",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "We look forward to your inquiry and will take care of your request personally, quickly, and precisely.",
+    "url": "https://www.bachmann.info/en/company/contact",
+    "pass": 3
+   },
+   {
+    "quote": "CSR Wind Power: Profitable Condition Monitoring",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "eno energy GmbH: Advanced Concept - Greater Production",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Sany Heavy Industry Co., Ltd: Intelligence without Compromise",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Vestas Wind Systems A/S: Shared Passion, Shared Progress",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Prokon: State-of-the-Art in the Wind",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Omicron Electronics GmbH: How to Securely Protect Infrastructure?",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Dorst Technologies GmbH & Co. KG: With safe pressure",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Thermo Fisher: Precise Data at High Temperatures",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Kurtz Ersa: Proven Technology for high complexity Tasks",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "iba AG: Direct Exchange increases Productivity",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Soplar sa: A Precise Look",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Schumag AG: Bachmann Controller Increases Flexibility and Protects Know-How",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "KUKA: Ready for Future Production",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Bakker Sliedrecht Electro Industrie B.V: Revolutionary Process in Shipbuilding",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "DIMAR-TEC Pte. Ltd: Precise Consumption Data in the Shipping Industry",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Controllab Products B.V: Straight to the Target",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Pliant: Precise, Challenging and Exciting",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "MacGregor: AI for Air Compressors",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Schottel: The Ship Propulsion of Tomorrow",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Schottel: Proven Condition Monitoring for Rudder Propellers",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "GVH mbH: Impressive Integration",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The International WorkBoat Show is a trade-only conference and exposition designed specifically for commercial vessel owners, operators, builders, and the vendors and suppliers who support them.",
+    "url": "https://www.bachmann.info/en",
+    "pass": 3
+   },
+   {
+    "quote": "Targeted attacks on industrial control systems are increasing worldwide and can have serious consequences: standstill or even destruction of a machine or plant – resulting in production downtime, reputational damage, and financial loss. Protection against cyberattacks has therefore become a key factor for the safe and continuous operation of industrial facilities.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "As modern machines and production systems are increasingly integrated into IT and communication networks, for example for remote maintenance, new requirements for information security arise, posing challenges for both plant manufacturers and operators.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "The Defense-in-Depth principle combines multiple interlocking protection mechanisms to ensure that systems remain secure even if one line of defense fails. Bachmann consistently applies this concept to comprehensively safeguard industrial control systems and enhance their resilience against cyber threats.",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Power Plant and Grid Control",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Power Plant Controller (SPPC)",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical Engineering. Plant Engineering . Customized Solutions.",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "The power to control - Bachmann electronic GmbH — Automation, Grid Measurement and Protection, Visualization and Condition Monitoring for plants and machines: This is the Bachmann world.",
+    "url": "https://www.bachmann.info/en",
+    "pass": 3
+   },
+   {
+    "quote": "Security - Bachmann electronic GmbHBachmann Industries - Wikipedia国内拠点 | Schneider Electric 日本会社概要 | エーオン - AonBachmann Europe plc - home — Exposed machines and plants are not subject to the same perimeter protection as enclosed industrial plants. Hence, wind power plants or biogas plants are relatively easy to access and the response times in the event of a detected break-in are high. High risk i",
+    "url": "https://www.bachmann.info/en/products/security",
+    "pass": 3
+   },
+   {
+    "quote": "Technical Support - Bachmann electronic GmbH — Your direct line to us. With direct access to our technical support, we strive to provide you with the best possible customer service. Please fill out the form below and describe your request. Our team will get in touch with you as soon as possible. You already have a support login and are in contact with us? Then you can click here directly to the po",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "Contact - Bachmann electronic GmbH — We look forward to your inquiry and will take care of your request personally, quickly, and precisely. Please note that spare part requests are handled by the respective OEM of your system. If you need assistance in contacting them, send us a message. You can reach us by phone from 8:00 a.m. to 5:00 p.m.! E-Mail: info@bachmann.info.",
+    "url": "https://www.bachmann.info/en/company/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Cases - Bachmann electronic GmbH — Cases from Bachmann electronic from the fields of wind, renewables, maritime applications, mechanical engineering and plant engineering.",
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "pass": 3
+   },
+   {
+    "quote": "The power to control - Bachmann electronic GmbH — We look forward to talking to you. Automation, Grid Measurement and Protection, Visualization and Condition Monitoring for plants and machines: This is the Bachmann world.",
+    "url": "https://www.bachmann.info/en",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann USA - Bachmann electronic GmbH — Our latest publications and case studies in the United States market. Grid Intelligence at 30 MW Battery Energy Storage System. M200 control system now UL6200 certified. The SPPC meets all US grid codes and standards.",
+    "url": "https://www.bachmann.info/en/company/usa",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann electronic GmbH – Overview – Funding, Revenue & Growt… — Discover Bachmann electronic GmbH's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/bachmann-electronic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann electronic GmbH Information - RocketReachBachmann electronic GmbH: Revenue, Competitors, AlternativesBACHMANN Group – Revenue, Valuation & Top Competitors – 2026bachmann electronic gmbh - Crunchbase Company Profile & FundingBachmann - Overview, News & Similar companies | ZoomInfo.comBACHMANN ELECTRONIC GMBH NUF - 933434060 - Finance Info — Bachmann electronic GmbH is an Industrial Automat",
+    "url": "https://rocketreach.co/bachmann-electronic-gmbh-profile_b5c7ac46f42e0d51",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann electronic GmbH: Revenue, Competitors, Alternatives — Bachmann electronic GmbH top competitors are InduSoft Web Studio, Secomea A/S and B-Scada and they have annual revenue of $293.9M and 666 employees.",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "bachmann electronic gmbh - Crunchbase Company Profile & Funding — Bachmann electronic develops automation and system solutions for plants and machines. Its offerings include industrial control systems, programmable logic controllers, real-time control, industrial and energy automation, and telecontrol systems.",
+    "url": "https://www.crunchbase.com/organization/bachmann-electronic-gmbh",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Feel free to contact us with any questions regarding our products or services. We’re happy to help!",
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Please note that spare part requests are handled by the respective OEM of your system.",
+    "url": "https://www.bachmann.info/en/company/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bachmann electronic GmbH - LinkedIn When it comes to automation in the energy, industry and maritime sectors, Bachmann is truly an expert. We excel at unique, tailor-made system and solutions, perfectly adapted for the operating ...",
+    "url": "https://www.linkedin.com/company/bachmann-electronic-gmbh/?originalSubdomain=at",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann electronic GmbH | LinkedIn When it comes to automation in the energy, industry and maritime sectors, Bachmann is truly an expert. We excel at unique, tailor-made system and solutions, perfectly adapted for the operating...",
+    "url": "https://in.linkedin.com/company/bachmann-electronic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann electronic GmbH | LinkedIn Automatisierung, Netzmessung und -Schutz, Visualisierung und Zustandsüberwachung von Maschinen und Anlagen: Das ist die Welt von Bachmann, unsere Kompetenz und Zukunft.",
+    "url": "https://at.linkedin.com/company/bachmann-electronic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Bachmann electronic GmbH - LinkedIn When it comes to automation in the energy, industry and maritime sectors, Bachmann is truly an expert. We excel at unique, tailor-made system and solutions, perfectly adapted for the operating...",
+    "url": "https://nl.linkedin.com/company/bachmann-electronic-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bachmann electronic GmbH | Feldkirch - FacebookBachmann Gmbh | Frauenfeld - FacebookBachmann GmbH - Der Tiefkühl-Spezialist | Bruck an der ...Lehre bei Bachmann | Feldkirch - FacebookLars und Grigory in... - Bachmann electronic GmbH - FacebookBachmann electronic GmbH added... - Bachmann electronic GmbHUnser Leiter des... - Bachmann electronic GmbH | Facebook Jul 23, 2026 · Bachmann electronic GmbH",
+    "url": "https://www.facebook.com/Bachmann.electronic/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bachmann.info/de",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.bachmann.info/images/bachmann/logos/logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.bachmann.info/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.findic.com/manufacturer/bachmann-bnAd4PJpL.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yusaki.jp/Bachmann_electronic_GmbH-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-0",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/bachmann",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bachmann_Industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.info/en/products/security",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.info/en/service/technical-support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.info/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.com/en/consultation-purchase/our-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.info/en/company/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bachmann.info/en/references/app-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.analog.com/media/en/customer-case-studies/Bachmann_Customer_Success_Story.pdf",
+    "status": "network_error:ReadTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bachmann.info/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.analog.com/cn/resources/case-studies/customer-success-stories-bachmann.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/bachmann-electronic-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/bachmann-electronic-gmbh-profile_b5c7ac46f42e0d51",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/bachmann-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bachmann-electronic-gmbh/?originalSubdomain=at",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/bachmann-electronic-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/company/bachmann-electronic-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/bachmann-electronic-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Bachmann.electronic/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bachmann electronic GmbH 日本 導入",
+   "results": [
+    "https://www.bachmann.info/en",
+    "https://jp.findic.com/manufacturer/bachmann-bnAd4PJpL.html",
+    "https://www.yusaki.jp/Bachmann_electronic_GmbH-製品販売_日本-0",
+    "https://www.yusaki-japan.com/bachmann",
+    "https://www.bachmann.com/en/",
+    "https://www.bachmann.com/en/consultation-purchase/our-locations/",
+    "https://www.analog.com/jp/resources/case-studies/customer-success-stories-bachmann.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bachmann electronic GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bachmann_Industries",
+    "https://www.bachmann.com/en/",
+    "https://www.bachmann.info/en/products/security",
+    "https://www.bachmann.info/en/service/technical-support",
+    "https://www.bachmann.co.uk/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bachmann electronic GmbH Japan",
+   "results": [
+    "https://www.bachmann.info/en",
+    "https://www.bachmann.com/en/consultation-purchase/our-locations/",
+    "https://www.bachmann.com/en/",
+    "https://www.bachmann.info/en/company/contact",
+    "https://www.yusaki.jp/Bachmann_electronic_GmbH-製品販売_日本-0",
+    "https://www.yusaki-japan.com/bachmann",
+    "https://jp.linkedin.com/company/bachmann-electronic-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bachmann electronic GmbH manufacturing customer case study",
+   "results": [
+    "https://www.bachmann.info/en/references/app-cases",
+    "https://www.analog.com/media/en/customer-case-studies/Bachmann_Customer_Success_Story.pdf",
+    "https://www.bachmann.info/en",
+    "https://www.analog.com/cn/resources/case-studies/customer-success-stories-bachmann.html",
+    "https://www.bachmann.info/en/company/usa",
+    "https://www.bachmann.com/en/solutions/",
+    "https://www.analog.com/en/resources/case-studies/customer-success-stories-bachmann.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bachmann electronic GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://learn.g2.com/what-is-a-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bachmann electronic GmbH founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/bachmann-electronic-gmbh",
+    "https://rocketreach.co/bachmann-electronic-gmbh-profile_b5c7ac46f42e0d51",
+    "https://growjo.com/company/Bachmann_electronic_GmbH",
+    "https://compworth.com/company/bachmann-group",
+    "https://www.crunchbase.com/organization/bachmann-electronic-gmbh",
+    "https://www.zoominfo.com/c/bachmann-gmbh/352390738",
+    "https://yra.no/en/company/933434060/finances"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Bachmann electronic GmbH",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/seigo77",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Bachmann electronic GmbH",
+   "results": [
+    "https://x.com/bachmanntrains",
+    "https://x.com/TeamBachmann",
+    "https://x.com/",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/humilliatedTina",
+    "https://x.com/popbase/status/2115027390334386543"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Bachmann electronic GmbH",
+   "results": [
+    "https://www.linkedin.com/company/bachmann-electronic-gmbh/?originalSubdomain=at",
+    "https://in.linkedin.com/company/bachmann-electronic-gmbh",
+    "https://at.linkedin.com/company/bachmann-electronic-gmbh",
+    "https://nl.linkedin.com/company/bachmann-electronic-gmbh",
+    "https://www.linkedin.com/company/bachmann-group/",
+    "https://cn.linkedin.com/company/bachmann-electronic-gmbh",
+    "https://at.linkedin.com/jobs/view/mitarbeiterin-empfang-teamassistenz-w-m-d-at-bachmann-electronic-gmbh-4475978787"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Bachmann electronic GmbH",
+   "results": [
+    "https://www.facebook.com/Bachmann.electronic/",
+    "https://www.facebook.com/p/Bachmann-Gmbh-61574146924095/",
+    "https://www.facebook.com/p/Bachmann-GmbH-Der-Tiefkühl-Spezialist-100064585215929/",
+    "https://www.facebook.com/lehre.bei.bachmann/",
+    "https://www.facebook.com/Bachmann.electronic/posts/lars-und-grigory-in-schwindelerregenden-höhen-unser-hardware-entwickler-und-glei/783574560236992/",
+    "https://www.facebook.com/Bachmann.electronic/photos/d41d8cd9/1924421320912882/",
+    "https://www.facebook.com/Bachmann.electronic/posts/unser-leiter-des-produktmanagements-matthias-schagginger-spricht-im-interview-au/10153884080060156/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bachmann electronic GmbH note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Bachmann electronic GmbH X 投稿",
+   "results": [
+    "https://www.bachmann.info/en",
+    "https://www.bachmann.info/zh",
+    "https://www.bachmann.com/global/",
+    "https://www.bachmann.com/en/",
+    "https://www.bachmann-group.cn/",
+    "https://bewerbungen.bachmann.info/eng",
+    "https://www.youtube.com/channel/UCE5LllKmEA5ZtBnsIpvVqxg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）"
+ }
+}

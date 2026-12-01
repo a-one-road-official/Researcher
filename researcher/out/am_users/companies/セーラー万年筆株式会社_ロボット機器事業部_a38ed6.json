@@ -1,0 +1,1051 @@
+{
+ "name": "セーラー万年筆株式会社 ロボット機器事業部",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:11:51.263621+00:00",
+ "official_url": "https://robotics.sailor.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒198-0024 東京都青梅市新町6-15-27 セーラー万年筆株式会社 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒981-3133 宮城県仙台市泉区泉中央2丁目21-1 ツインプラザ幸 201号室",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒536-0021 大阪市城東区諏訪1丁目2-20 JM59/A棟",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒444-2121 愛知県岡崎市鴨田町字向山82 アーバン鴨田703号室",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒737-0883 広島県呉市天応西条2-1-63 (天応工場敷地内)",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "89/1 Moo 5 Romklow Rd.,Klong Sampraves Lardkrabang Bangkok 10520 THAILAND",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒252-0131 神奈川県相模原市緑区西橋本1-24-2-507",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒108-0074 東京都港区高輪3-4-1 高輪偕成ビル4Ｆ",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒165-0031 東京都中野区上鷺宮1-3-16",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒358-0055 埼玉県入間市新光306-343",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒271-0092 千葉県松戸市松戸2305-14",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒550-0012 大阪市西区立売堀1-5-9",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒861-0102 熊本県熊本市北区植木町内805-2",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "187 W Orangethorpe Ave Suite R, Placentia, CA 92870",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Robotics Division Philippine Satellite Office",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "No. 19, Alley 59/43, Me Tri Street,MeTri Ward ,Nam Tu Liem District , Hanoi City, Vietnam",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "9F.-8,No.386,Shizheng Rd. ,Xitun Dist. ,Taichung City 407,Taiwan.",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Room 2308, Buliding C, Longqi Lijing, NO.757 Qianjin East Road, Kunshan City, 215300, Jiangsu Province, China.",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Room 1806-1807, Building 8, Vanke plaza, NO.1 Changqingnan Road, Chang'an Town, Dongguan City, 523845, Guangdong Province, China.",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Room 1413, Building 1, NO.1988, Yingbin Avenue, Tianjin Pilot Free Trade Zone (Central Business District), Tianjin City, 300452, China.",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Eastern house, Coggeshall Industrial Park,Coggeshall Essex CO6 1TW,ENGLAND",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "RM 3603, 102 B/D, Worldmark haeundae,137, Marine City 1-Ro,haeundae-Gu, Busan, KOREA 612-708",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "さらに、国内工場での製造により品質管理を徹底し、顧客の多様なニーズに応じた高品質な製品を提供しています",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "過去に発売した製品情報についてご覧いただけます",
+    "url": "https://robotics.sailor.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "軍港都市・呉にあり、将来は自らの製品を船によって輸出し、海外に覇を唱えたいという念願と、ひとりの提督より多くの「水兵（セーラー）」が大切だという考えから商標を「セーラー」と命名されました",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "機械分野の中で、優れた機能美と性能を併せ持った製品に贈られる賞を受賞しました",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の製造方法の一つに、『射出成形法』があります",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形法は金属製の型『金型』に加熱して溶けた材料を流し込み、冷やし固めて製品を作る製法です",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "一つの型から同じ形の製品を効率よく多く作ることができるため、プラスチック製品を作る方法として広く普及しています",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "この自動で生産する装置を『射出成形機』または『成形機』、できあがった製品を『射出成型品』または『成形品』といい、様々な形状や用途でわたしたちの生活の中で見ることができます",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サポート情報｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サポート情報 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   },
+   {
+    "quote": "製品やサービスに関するご質問は、",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   },
+   {
+    "quote": "製品アーカイブ｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/archive/",
+    "pass": 1
+   },
+   {
+    "quote": "製品アーカイブ – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/archive/",
+    "pass": 1
+   },
+   {
+    "quote": "製品やサービスに関するご質問は、",
+    "url": "https://robotics.sailor.co.jp/product/archive/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品に係り、みなさんの生活を支えます",
+    "url": "https://robotics.sailor.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "取出機（Sigma5・SigmaA・SR）｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックの製品・部品の製造方法に、材料を加熱して溶かし金属製の型に流し込んだあと、冷やし固める「射出成形法」があります",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "この「射出成形法」は、一つの型から同じ形の製品を多く作ることが可能なため、プラスチック製品・部品を安く大量に作る方法として広く普及しています",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "この作業を自動で連続生産する装置が射出成形機、そしてできあがった製品やランナー（材料樹脂の通り道が固まったもので、プラモデルの部品がついたプラスチックの枠のような状態）を自動で取り出すロボットが射出成形品自動取出機です",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "コストを下げるため、プラスチック製品の成形作業は24時間稼働で行われることが一般的です",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "昔は、作業員ができあがった製品やランナーを1日3交代で取り出していました",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "ピペットやシャーレといった医療関係の製品や、デザートの容器やアイスのフタなど食品関係の製品は短期間に大量生産が必要とされ、かつ衛生面や仕上がりに非常に注意が必要とされる成形品です",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "成形機の操作側と反操作側に製品を排出できます",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "自動機｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "箱に応じた個数に良品が揃ったら、吸着などで製品をつかんで箱の中に並べていきます",
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "・製造業での製造業での勤務経験がある方（業界・製品不問）",
+    "url": "https://robotics.sailor.co.jp/recruit/career/",
+    "pass": 1
+   },
+   {
+    "quote": "フリーワード検索（型式、製品名など）",
+    "url": "https://robotics.sailor.co.jp/parts-catalog/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品、さらには消耗品からアフターパーツまでのデジタルカタログをご覧いただけます",
+    "url": "https://robotics.sailor.co.jp/parts-catalog/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "同事業部は、射出成形機で製造された樹脂部品を取り出すロボットや、顧客の要望に合わせた各種自動機・専用機の設計・製造を行っています",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "この作業を自動で連続生産する装置が射出成形機、そしてできあがった製品やランナー（材料樹脂の通り道が固まったもので、プラモデルの部品がついたプラスチックの枠のような状態）を自動で取り出すロボットが射出成形品自動取出機です",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "特に、医療機器や食品容器製造用の特注装置に強みを持ち、高度な技術が求められる分野での実績があります",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック射出成形品用自動取出ロボットの設計、製造及び販売、プラスチック射出成形の前後工程の自動機、ストック装置、プラスチック射出成形工場のFA化システム、オーダーメイド装置の設計、製造及び販売",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "【2022年1月】マイコン使用の取出機(RZ-Σ,ΣⅡ,E,EⅡ,EⅢ)及び特注取出機改造対応につい...",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   },
+   {
+    "quote": "【2019年4月】特注機の改造等対応につきまして",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "セーラー万年筆株式会社のロボット機器事業部は、1969年より射出成形機用取出ロボットの製造販売を開始し、50年以上の実績を持つ産業用ロボットメーカーです",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "同事業部は、射出成形機で製造された樹脂部品を取り出すロボットや、顧客の要望に合わせた各種自動機・専用機の設計・製造を行っています",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、医療機器や食品容器製造用の特注装置に強みを持ち、高度な技術が求められる分野での実績があります",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "必要なロボット部品を簡単検索で、最適なパーツを素早く見つけられます",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東京を拠点とするロボット機器事業部は、国内外にも展開し、",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セーラー万年筆のロボット機器事業部が生み出す革新技術",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "未来を切り拓くロボットたちの魅力をご覧ください",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "取出機は産業用ロボットか？該当する理由と特別教育の要否",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動機とは？産業用ロボットとの違いや種類、導入するメリットを解説",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "事業部紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "事業部紹介 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "セーラー万年筆のロボット機器事業部は、精密機械技術を活かし、自動化ソリューションの開発・提供を行っています",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットや自動化機器の設計から製造、導入までを一貫してサポートし、多様な業界の生産性向上に貢献しています",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "セーラー万年筆株式会社 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック射出成形品用自動取出ロボットの設計、製造及び販売、プラスチック射出成形の前後工程の自動機、ストック装置、プラスチック射出成形工場のFA化システム、オーダーメイド装置の設計、製造及び販売",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "万年筆・ボールペン軸などのプラスチック成形部品生産自動化のため、取出ロボットの開発に着手",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械部として取出ロボットの製造販売開始",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "写真は取出ロボット(直交タイプ)の組立作業の様子です",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "第3回日本プラスチック見本市で取出ロボットRX型を展示発表",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "青梅工場が開工し、ロボット機器事業部がスタートしました",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット機器事業部を東京都青梅市新町に移転",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "RZ-ΣⅢシリーズが機械工業デザイン賞、日本ロボット工業会賞を受賞",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ぺんてる株式会社とロボット事業において業務提携を開始",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形法は金属製の型『金型』に加熱して溶けた材料を流し込み、冷やし固めて製品を作る製法です",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ほとんどの成形機は成形品を金型から押し出して下に落とす落下式を採用しています",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型内に残った成形品を取り除くために作業者が金型内に手を入れるなどした場合、やけどや機械に挟まれるなど非常に危険を伴います",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで、成形品をロボットで取り出すことで、安全かつ高速に高品質な状態で成形品を取出すことができるようになります",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "このようなロボットを『射出成形品自動取出ロボット』または『取出機』と呼びます",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット1台のご購入につき",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が弊社ロボットをご購入されますと、1台につき森林面積1000㎡に相当する「CO２吸収量クレジット」を弊社が",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "東京を拠点とするロボット機器事業部は、国内外にも展開し、",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サポート情報｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サポート情報 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   },
+   {
+    "quote": "必要なロボット部品を簡単検索で、",
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "pass": 1
+   },
+   {
+    "quote": "製品アーカイブ｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/archive/",
+    "pass": 1
+   },
+   {
+    "quote": "製品アーカイブ – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/archive/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "セーラー万年筆ロボット機器事業部では、創造力と技術力を兼ね備えた人物を求めています",
+    "url": "https://robotics.sailor.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また、ロボット技術を通じてその価値を広める意欲を持つ方を求めています",
+    "url": "https://robotics.sailor.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自分が設計したロボットが動く姿に感動しました！",
+    "url": "https://robotics.sailor.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "取出機（Sigma5・SigmaA・SR）｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "取出機（sigma5・sigmaA） – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "この作業を自動で連続生産する装置が射出成形機、そしてできあがった製品やランナー（材料樹脂の通り道が固まったもので、プラモデルの部品がついたプラスチックの枠のような状態）を自動で取り出すロボットが射出成形品自動取出機です",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、この作業は単調・退屈な上、うっかり金型に手をはさむと大けがをしてしまいます",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "医療・食品分野で数多くご使用いただいております",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "ピペットやシャーレといった医療関係の製品や、デザートの容器やアイスのフタなど食品関係の製品は短期間に大量生産が必要とされ、かつ衛生面や仕上がりに非常に注意が必要とされる成形品です",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "トラバース型と異なり、旋回運動により最短距離で金型から取出します",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 1
+   },
+   {
+    "quote": "自動機｜製品紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "自動機 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "セーラーロボットは、これまでに前工程・後工程を担う自動機も製作してきました",
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "パーツフィーダなどで切り出したメタルパーツを金型内に設置したり、組み立て部品に埋め込みます",
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "セーラーロボットでは小型のスイング型取出機も取り扱っております",
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "拠点紹介｜事業部紹介｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "quote": "拠点紹介 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "quote": "東京を拠点とするロボット機器事業部は、国内外にも展開し",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "quote": "新卒採用｜採用情報｜セーラー万年筆 ロボット機器事業部",
+    "url": "https://robotics.sailor.co.jp/recruit/newgrad/",
+    "pass": 1
+   },
+   {
+    "quote": "新卒採用 – セーラー万年筆_ロボット事業部",
+    "url": "https://robotics.sailor.co.jp/recruit/newgrad/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "89/1 Moo 5 Romklow Rd.,Klong Sampraves Lardkrabang Bangkok 10520 THAILAND",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "quote": "ASG Technology Vietnam Co., Ltd.",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   },
+   {
+    "quote": "No. 19, Alley 59/43, Me Tri Street,MeTri Ward ,Nam Tu Liem District , Hanoi City, Vietnam",
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "セーラー万年筆 ロボット機器事業部 — セーラー万年筆 ロボット機器事業部 セーラー万年筆 ロボット機器事業部 https://robotics.sailor.co.jp",
+    "url": "https://robotics.sailor.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "取出機（Sigma5・SigmaA・SR）｜ 製品 紹介 — 取出機（Sigma5・SigmaA・SR）｜ 製品 紹介 セーラー万年筆 ロボット機器事業部 https://robotics.sailor.co.jp > 製品紹介",
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "pass": 3
+   },
+   {
+    "quote": "資料カタログ - セーラー万年筆 ロボット機器事業部 — 資料カタログ - セーラー万年筆 ロボット機器事業部 セーラー万年筆 ロボット機器事業部 https://robotics.sailor.co.jp > お問い合わせ",
+    "url": "https://robotics.sailor.co.jp/contact/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "事業 部紹介 - セーラー万年筆 ロボット機器事業部 — 事業 部紹介 - セーラー万年筆 ロボット機器事業部 セーラー万年筆 ロボット機器事業部 https://robotics.sailor.co.jp > about",
+    "url": "https://robotics.sailor.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "キャリア採用｜採用 情報 - セーラー万年筆 ロボット機器事業部 — キャリア採用｜採用 情報 - セーラー万年筆 ロボット機器事業部 セーラー万年筆 ロボット機器事業部 https://robotics.sailor.co.jp > 採用情報",
+    "url": "https://robotics.sailor.co.jp/recruit/career/",
+    "pass": 3
+   },
+   {
+    "quote": "セーラー万年筆 ロボット機器事業部 紹介 - YouTube — セーラー万年筆 ロボット機器事業部 紹介 - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=zMNTIrs_MCQ",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - セーラー万年筆 ロボット機器事業部 — お問い合わせ - セーラー万年筆 ロボット機器事業部 セーラー万年筆 ロボット機器事業部 https://robotics.sailor.co.jp > contact",
+    "url": "https://robotics.sailor.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ フォーム - セーラー万年筆 ロボット機器事業部 — お問い合わせ フォーム - セーラー万年筆 ロボット機器事業部 セーラー万年筆 ロボット機器事業部 https://robotics.sailor.co.jp > お問い合わせ",
+    "url": "https://robotics.sailor.co.jp/contact/form/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "セーラー万年筆ロボット機器事業部 は 、 JAPAN PACK 2025 ... セーラー万年筆ロボット機器事業部 は 、 JAPAN PACK 2025 ... Facebook https://www.facebook.com > posts > japanpack2025-出品...",
+    "url": "https://www.facebook.com/61550270350601/posts/japanpack2025-%E5%87%BA%E5%93%81%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E2%9E%80-%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E4%B8%87%E5%B9%B4%E7%AD%86%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E6%A9%9F%E5%99%A8%E4%BA%8B%E6%A5%AD%E9%83%A8%E3%81%AF-japan-pack-2025-%E6%97%A5%E6%9C%AC%E5%8C%85%E8%A3%85%E7%94%A3%E6%A5%AD%E5%B1%95-%E3%81%AB%E5%87%BA%E5%93%81%E3%81%97%E3%81%BE%E3%81%99-%E5%87%BA%E5%B1%95%E6%A9%9F%E3%81%AF%E6%9C%80%E5%A4%A73/122289767552009011/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://robotics.sailor.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/product/support/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/product/archive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/product/takeout/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/product/automation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/about/base/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/recruit/newgrad/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/recruit/career/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/parts-catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/pdf/catalog_sigma-5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/pdf/catalog_sigma-a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_thum01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_thum01-sp02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon1.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon2.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon3.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon5.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon6.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon7.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon8.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_icon9.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_thum02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://robotics.sailor.co.jp/wp-content/themes/sailor/assets/images/product_thum02-sp02.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://metoree.com/companies/40445/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/40445/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sailor.co.jp/contact-form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/61550270350601/posts/japanpack2025-%E5%87%BA%E5%93%81%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E2%9E%80-%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E4%B8%87%E5%B9%B4%E7%AD%86%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E6%A9%9F%E5%99%A8%E4%BA%8B%E6%A5%AD%E9%83%A8%E3%81%AF-japan-pack-2025-%E6%97%A5%E6%9C%AC%E5%8C%85%E8%A3%85%E7%94%A3%E6%A5%AD%E5%B1%95-%E3%81%AB%E5%87%BA%E5%93%81%E3%81%97%E3%81%BE%E3%81%99-%E5%87%BA%E5%B1%95%E6%A9%9F%E3%81%AF%E6%9C%80%E5%A4%A73/122289767552009011/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "セーラー万年筆 ロボット機器事業部 取扱製品 試作 小ロット",
+   "results": [
+    "https://robotics.sailor.co.jp/",
+    "https://robotics.sailor.co.jp/product/takeout/",
+    "https://metoree.com/companies/40445/",
+    "https://robotics.sailor.co.jp/contact/catalog/",
+    "https://x.com/sailor_robots",
+    "https://robotics.sailor.co.jp/product/automation/",
+    "https://www.youtube.com/watch?v=zMNTIrs_MCQ",
+    "https://robotics.sailor.co.jp/about/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "セーラー万年筆 ロボット機器事業部 会社概要 事業内容",
+   "results": [
+    "https://robotics.sailor.co.jp/about/",
+    "https://metoree.com/companies/40445/",
+    "https://robotics.sailor.co.jp/",
+    "https://robotics.sailor.co.jp/recruit/career/",
+    "https://www.youtube.com/watch?v=zMNTIrs_MCQ",
+    "https://robotics.sailor.co.jp/recruit/",
+    "https://kitaishihon.com/company/7992/business",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=7992",
+    "https://robotics.sailor.co.jp/about/base/",
+    "https://sailor.co.jp/company/company-outline/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "セーラー万年筆 ロボット機器事業部 お問い合わせ メール",
+   "results": [
+    "https://robotics.sailor.co.jp/contact/",
+    "https://robotics.sailor.co.jp/contact/form/",
+    "https://sailor.co.jp/contact-form/",
+    "https://metoree.com/companies/40445/",
+    "https://robotics.sailor.co.jp/",
+    "https://sailorshop.jp/pages/contact?srsltid=AY6E960RTyGOAcSkbXb3vabj-t1UgDQTWy-gvNVMzGB93gvdshFbjzTF",
+    "https://robotics.sailor.co.jp/parts-catalog/orderform/",
+    "https://robotics.sailor.co.jp/recruit/career/",
+    "https://sailor.co.jp/contact-complete/",
+    "https://sailor.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com セーラー万年筆 ロボット機器事業部",
+   "results": [
+    "https://note.com/novel_badger1327/n/n4bb673a1ff4e",
+    "https://note.com/msnokata2027/n/n9ed32c887014",
+    "https://note.com/kyokolisianthus/n/n737afa629c0e",
+    "https://note.com/careercompass_c/n/n0aad0f500ade",
+    "https://note.com/ruype/n/nbb59841e5a3d",
+    "https://note.com/rosy_shark4097/n/nf50a1469c7cf",
+    "https://note.com/good_auklet5419/n/n860c4da4bb8b",
+    "https://note.com/enma_kotei/n/n9da2271a77ef",
+    "https://note.com/vast_minnow279/n/n8e556819e82d",
+    "https://note.com/kobachou/n/n324e1818f73b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com セーラー万年筆 ロボット機器事業部",
+   "results": [
+    "https://x.com/sailor_robots",
+    "https://x.com/sailor_robots/status/2112456261501591772",
+    "https://x.com/sailor_robots/status/2112456371128164705",
+    "https://x.com/sailor_robots/status/2120686089375727860",
+    "https://x.com/sailor_1911/status/1365097482380746753?ref_src=twsrc%5Etfw",
+    "https://x.com/sailor_robots/status/2127581306485866815",
+    "https://x.com/ai_analyst_ir/status/2126196049580642563",
+    "https://x.com/sailor_robots/status/2127329360285983096",
+    "https://x.com/sailor_robots/status/2126217036426883572",
+    "https://x.com/sailor_1911/status/2074674838677913804"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com セーラー万年筆 ロボット機器事業部",
+   "results": [
+    "https://jp.linkedin.com/company/the-sailor-pen-co.-ltd.",
+    "https://jp.linkedin.com/in/%E6%B5%A9%E4%BA%8C-%E7%99%BD%E5%B4%8E-a1991719a",
+    "https://jp.linkedin.com/company/%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E4%B8%87%E5%B9%B4%E7%AD%86%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://pr.linkedin.com/company/the-sailor-pen-co.-ltd.",
+    "https://jp.linkedin.com/in/yosuke-kumashrio-513650292",
+    "https://jp.linkedin.com/pub/dir/+/Shirasaki",
+    "https://jp.linkedin.com/pub/dir/%E6%B5%A9%E4%BA%8C/+/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/%E6%B5%A9%E4%BA%8C/+/jp-7687-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2",
+    "https://jp.linkedin.com/pub/dir/+/Shirasaki/jp-7687-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2",
+    "https://jp.linkedin.com/in/浩二-白崎-a1991719a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com セーラー万年筆 ロボット機器事業部",
+   "results": [
+    "https://www.facebook.com/p/Sailor_robots-61550270350601/",
+    "https://www.facebook.com/61550270350601/posts/japanpack2025-%E5%87%BA%E5%93%81%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E2%9E%80-%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E4%B8%87%E5%B9%B4%E7%AD%86%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E6%A9%9F%E5%99%A8%E4%BA%8B%E6%A5%AD%E9%83%A8%E3%81%AF-japan-pack-2025-%E6%97%A5%E6%9C%AC%E5%8C%85%E8%A3%85%E7%94%A3%E6%A5%AD%E5%B1%95-%E3%81%AB%E5%87%BA%E5%93%81%E3%81%97%E3%81%BE%E3%81%99-%E5%87%BA%E5%B1%95%E6%A9%9F%E3%81%AF%E6%9C%80%E5%A4%A73/122289767552009011/",
+    "https://www.facebook.com/61550270350601/posts/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB%E3%83%9A%E3%83%B3-%E3%81%8C%E3%82%A8%E3%83%A2%E3%81%84%E3%81%A7%E3%81%99%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%AE%E6%99%82%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%9F%E3%81%AA%E3%81%81%E6%87%90%E3%81%8B%E3%81%97%E3%81%84%E5%B9%B3%E6%88%90%E3%83%AC%E3%83%88%E3%83%AD-%E5%B9%B3%E6%88%905%E5%B9%B4%E7%94%9F%E3%81%BE%E3%82%8Cchuchu-%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E4%B8%87%E5%B9%B4%E7%AD%86-sailor%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E3%83%9A%E3%83%B3%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-%E3%82%B0%E3%83%A9%E3%83%87%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/122191922312009011/",
+    "https://www.facebook.com/KAJIWARAKIKAI/",
+    "https://www.facebook.com/sailor.co.jp/posts/文具を作っている弊社のもう一つの事業ロボット機器事業部のアカウントが新設されましたよろしくお願いいたしますロボット機器事業部についてはこちらから️httpsro/1058186988903089/",
+    "https://www.facebook.com/61550270350601/posts/japanpack2025-出品のお知らせ➀セーラー万年筆ロボット機器事業部は-japan-pack-2025-日本包装産業展-に出品します出展機は最大310m/122289767552009011/",
+    "https://www.facebook.com/61550270350601/page_completion_meter/",
+    "https://www.facebook.com/61550270350601/posts/今日はjapanpack2025-3日目ですブースでは随時実演を行っております実際の動きを間近でご覧いただけるチャンスですぜひお気軽にお立ち寄りください️理想科/122295242528009011/",
+    "https://www.facebook.com/61550270350601/",
+    "https://www.facebook.com/61550270350601/videos/1602532077323403/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "セーラー万年筆 ロボット機器事業部 note 社長",
+   "results": [
+    "https://robotics.sailor.co.jp/about/",
+    "https://sailor.co.jp/wp-content/uploads/ir/%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E3%81%8A%E3%82%88%E3%81%B3%E5%BD%B9%E5%93%A1%E3%81%AE%E7%95%B0%E5%8B%95%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B202112132.pdf",
+    "https://www.nichima.co.jp/news-5038/",
+    "https://the-shashi.com/tse/7992/ceo/",
+    "https://www.nikkei.com/article/DGXZQODZ00016_W4A211C2000000/",
+    "https://sailor.co.jp/company/company-outline/",
+    "https://kigyo-scope.jp/company/7992/ceo/",
+    "https://donburi.accountant/history/?ds=94119&do=1&cname=%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E4%B8%87%E5%B9%B4%E7%AD%86%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://ja.wikipedia.org/wiki/セーラー万年筆",
+    "https://robotics.sailor.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "セーラー万年筆 ロボット機器事業部 X 投稿",
+   "results": [
+    "https://x.com/sailor_robots",
+    "https://robotics.sailor.co.jp/",
+    "https://metoree.com/companies/40445/",
+    "https://www.youtube.com/watch?v=zMNTIrs_MCQ",
+    "https://www.instagram.com/sailor_robots/",
+    "https://twitter.com/sailor_1911/status/1365097482380746753?ref_src=twsrc%5Etfw",
+    "https://robotics.sailor.co.jp/recruit/",
+    "https://www.facebook.com/p/Sailor_robots-61550270350601/",
+    "https://www.ipfjapan.jp/search/?exh=66767db41b340f35ee8e620e79e2f9b3",
+    "https://robotics.sailor.co.jp/topic/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部4頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部4頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部4頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,1111 @@
+{
+ "name": "Movu Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜倉庫／物流最適化｜AI送信済み",
+ "researched_at": "2026-12-01T11:30:24.472560+00:00",
+ "official_url": "https://www.movu-robotics.com/en",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters:",
+    "value": "Lokeren, Belgium",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Brandstraat 30, Lokeren, Flemish Region 9160, BE",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Automation drives profitable growth.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "KDL Future-Proofs Logistics Operations with Movu Robotics Automation in Second Atlas Shuttle-Equipped Warehouse",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "KDL, one of Belgium’s leading logistics service providers, is equipping its brand-new 18,000 m² warehouse in the Lokeren logistics corridor near Antwerp with a high-performance automated storage and retrieval system (ASRS) from Movu Robotics.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Read the complete press release",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Cold storage environments present unique challenges due to extreme temperatures, which can impact both operations and worker safety. Fortunately, advancements in automation and robotics technology are increasingly capable of addressing these challenges effectively.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "If storage space is at a premium, atlas is your best choice. Its convenient deep lane access",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Coldo built one of the world’s highest automated deep-freeze warehouses in Belgium, combining 60,000 pallet positions, 46 metres of height and reliable operation at –25°C. Discover how Movu atlas and Ceratec helped power this landmark cold chain automation project.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Movu provides KDL with automation that is better, bigger and easier.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "By using Movu shuttle systems and autonomous mobile robots, you gain flexibility, precision and productivity in order picking and have the right answer to a shrinking labour market.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "It’s easier than you think to automate your staging areas with Movu autonomous mobile robots. You gain more flexibility and productivity, while optimising space utilisation. From goods receipt to loading.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With Movu, it's easy to gain additional storage space in your existing warehouse, without any structural changes. At the same time, you increase your productivity with our high-density warehouse solutions.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Innovation isn’t just about technology. It’s about finding new and better ways to reduce our environmental footprint. Seeking out the brightest talent. And developing the skills of our people.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The stow Group is a globally recognised leader in the design, manufacturing, and implementation of advanced storage solutions and automated warehouse systems. Stow is headquartered in Belgium and employs more than 2,000 people worldwide. in Europe and the USA. The Group has an extensive pan-European manufacturing presence with ten production sites and a global distribution network.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Optimise production flow",
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Designcenter X Premium, Teamcenter X",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "“Movu is a brand-new company,” says Thomas Pauwels, mechanical designer and Teamcenter X and Designcenter implementation lead, Movu Robotics. “There was no set goal. There was no set process. It wasn’t just translating it. It was building the processes up from scratch.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics knew digitalization and data management were critical success factors. Additionally, since there were no legacy software or practices, the data ecosystem was a clean slate.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "This allowed the team to try unique solutions when it came to their product lifecycle management (PLM) and data management. Their choice was Teamcenter® software and Teamcenter X software, along with PLM for Machine Builders – a preconfigured industry solution built on Teamcenter X.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Anticipating rapid growth, Movu knew they needed scalable PLM and to avoid IT infrastructure overhead like maintaining on-site servers, back-up systems and administrative processes that can be expensive and budget overruns were possible.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "“Teamcenter X was the only product on the market that could deliver us a solution that we trusted would work for us from the get-go,” says Smet. “The financial benefit for us with this setup is that we know what we’re spending. With the SaaS solution, Teamcenter X, it allows us to scale up, if necessary, then hold off for a while, and then keep scaling from there.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "The shuttle systems and autonomous mobile robots that Movu creates are complex products that require precision design and engineering tools. What the Designcenter and Simcenter users do not want is misinformation during design iterations. With an integrated Digital Twin and all the information in Teamcenter X, engineers ensure quality and correctness during every step.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "“Once we finish our design, it has to be handed over to our colleagues in production engineering that need to take our engineering BOM and transform it into a manufacturing BOM that can actually be made,” says Smet. “So, to make sure everyone gets all the right information and the right tools at the right time, that’s why we need a good PLM solution.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Currently, Pauwels and his team are working further on setting up the processes and methodology of communicating between Teamcenter X and other mission-critical company systems like their enterprise resource planning (ERP) and documentation systems.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "For a fast-moving engineering organization like Movu Robotics, using Teamcenter X and PLM for Machine Builders offers a solid, scalable and cost-effective PLM foundation with built-in domain knowledge that makes decisions easy and guarantees data accuracy and quality. All this results in less time wasted, fewer production errors and lowers the risk of costly production mistakes.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft Advertising",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics has approximately",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Provider of logistics robotics equipment intended to serve different sectors.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Provider of logistics robotics equipment intended to serve different sectors. The company specializes in offering warehouse automation with state-of-the-art logistics and robotics systems, enabling organizations to solve complex logistics and storage problems.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "This information is available in the PitchBook Platform. To explore Movu Robotics‘s full profile, request access.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics’s primary industry is Electronic Equipment and Instruments.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Is Movu Robotics a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Hamburg—Jungheinrich and Movu Robotics have agreed to a strategic partnership. Moving forward, Jungheinrich will become the preferred integrator for Movu Robotics' shuttle systems, and Movu Robotics will become a preferred supplier for Jungheinrich. The goal is to realize highly automated pallet warehouse solutions for customers more quickly and efficiently.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Coordinated processes from inbound to outbound",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Customers can achieve a seamless automated material flow from inbound through the shuttle warehouse to outbound. Shuttle systems, conveyor technology, and mobile robots are controlled by Jungheinrich's integrated software stack, providing overall visibility, reduced complexity, and scalability to support future growth.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The two companies will further align their solution design, interfaces, and service processes. This strengthens Jungheinrich's position as a global system integrator that grows with customer requirements, offering a total system that integrates warehouse automation, software, and services.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Homepage - Movu. No warehouse left behind. | Movu Robotics",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Homepage - Movu. No warehouse left behind.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We’re here to make warehouse automation easier.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "KDL Future-Proofs Logistics Operations with Movu Robotics Automation in Second Atlas Shuttle-Equipped Warehouse",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "KDL, one of Belgium’s leading logistics service providers, is equipping its brand-new 18,000 m² warehouse in the Lokeren logistics corridor near Antwerp with a high-performance automated storage and retrieval system (ASRS) from Movu Robotics.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "3PLs need to closely collaborate with leading robotics manufacturers to scale and flex. This means establishing a partnership with a supplier of automated and robotics systems to integrate the best technologies tailored for 3PL and end-customer needs.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how Movu can transform your warehouse operations.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Why Coldo chose Movu atlas to power one of the world's highest automated deep-freeze warehouses",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Coldo built one of the world’s highest automated deep-freeze warehouses in Belgium, combining 60,000 pallet positions, 46 metres of height and reliable operation at –25°C. Discover how Movu atlas and Ceratec helped power this landmark cold chain automation project.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With Movu atlas a warehouse can achieve the most optimal space optimization and density, read how we did it at Dematra's state of the art automated facility.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With Movu, it's easy to gain additional storage space in your existing warehouse, without any structural changes. At the same time, you increase your productivity with our high-density warehouse solutions.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We believe easier solutions are the most effective. That’s what makes our warehouse automation systems so accessible.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Globally recognised leader for advanced storage solutions and automated warehouse systems",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The stow Group is a globally recognised leader in the design, manufacturing, and implementation of advanced storage solutions and automated warehouse systems. Stow is headquartered in Belgium and employs more than 2,000 people worldwide. in Europe and the USA. The Group has an extensive pan-European manufacturing presence with ten production sites and a global distribution network.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Working at Movu is more than just a job – it’s an opportunity to be part of a fast-growing and innovative company. Through our hard work, perseverance and commitment we create cutting-edge automated solutions that will change the warehouse industry forever. Join us. Want to find out more?",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Movu. No warehouse left behind.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We’re here to make warehouse automation easier. Find out how we can do it for you.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Automated Warehouse Solutions",
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics is a global leader in the design, manufacturing and implementation of advanced storage solutions and automated warehouse systems.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Designing and building automated warehouse solutions",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Today, the Movu rollout of Teamcenter X covers essentially every department that needs access to engineering data, from R&D to manufacturing and purchasing, leveraging a unified bill-of-materials (BOM) that includes Designcenter and Simcenter data.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "“Once we finish our design, it has to be handed over to our colleagues in production engineering that need to take our engineering BOM and transform it into a manufacturing BOM that can actually be made,” says Smet. “So, to make sure everyone gets all the right information and the right tools at the right time, that’s why we need a good PLM solution.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "“Everyone can see all the data,” says Pauwels. “The manufacturing and purchasing teams can see all the drawings and technical data about the sensors and systems, down to every bearing, bolt and screw that R&D has decided on. We have also added all data sheets and reference things to Teamcenter X.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics, a member of stow Group, is a new warehouse automation brand that stands out by bringing easier logistics automation solutions to the world’s warehouses. No warehouse left behind.",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Provider of logistics robotics equipment intended to serve different sectors. The company specializes in offering warehouse automation with state-of-the-art logistics and robotics systems, enabling organizations to solve complex logistics and storage problems.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Vacuum end-effector for industrial use",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Jungheinrich and Movu Robotics have entered into a strategic partnership. The collaboration combines Movu Robotics' four-way shuttle system with Jungheinrich's expertise in consulting, system integration, software, and services. This allows customers to implement high-density pallet warehouses and seamless material flows as a one-stop solution.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hamburg—Jungheinrich and Movu Robotics have agreed to a strategic partnership. Moving forward, Jungheinrich will become the preferred integrator for Movu Robotics' shuttle systems, and Movu Robotics will become a preferred supplier for Jungheinrich. The goal is to realize highly automated pallet warehouse solutions for customers more quickly and efficiently.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Rising space costs, complex brownfield environments, and the need for further storage density are driving demand for automated pallet warehouses. Four-way shuttle systems, such as the Movu Atlas, can store and retrieve pallets at multiple depths, making them one of the most sought-after technologies for high-density warehouses.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Customers can achieve a seamless automated material flow from inbound through the shuttle warehouse to outbound. Shuttle systems, conveyor technology, and mobile robots are controlled by Jungheinrich's integrated software stack, providing overall visibility, reduced complexity, and scalability to support future growth.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The two companies will further align their solution design, interfaces, and service processes. This strengthens Jungheinrich's position as a global system integrator that grows with customer requirements, offering a total system that integrates warehouse automation, software, and services.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With excellent low temperature performance and durability, Movu systems are ideal for cold storage and cold chain logistics. You gain storage capacity, save energy costs and relieve your employees.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Working at Movu is more than just a job – it’s an opportunity to be part of a fast-growing and innovative company. Through our hard work, perseverance and commitment we create cutting-edge automated solutions that will change the warehouse industry forever. Join us. Want to find out more?",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Movu Robotics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics Revenue",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Movu Robotics",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Movu Robotics?",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Movu Robotics have?",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics has 450 total employees.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "What is Movu Robotics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Movu Robotics is",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Who acquired Movu Robotics?",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics was acquired by",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Movu Robotics導入事例：物流フローを止めない安全を実現 | Axelent Japan",
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics導入事例：物流フローを止めない安全を実現",
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Movu Robotics導入事例：物流フローを止めない安全を実現 | Axelent J... — Movu Roboticsにとっての最大の課題は、安全な作業環境と高いシステム可用性の両立でした。 人が安全に作業でき、リスクを未然に防ぎながら、倉庫全体のフローを維持できるソリューションを構築することを目標としています。",
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage - Movu. No warehouse left behind. | Movu Robotics — By using Movu shuttle systems and autonomous mobile robots, you gain flexibility, precision and productivity in order picking and have the right answer to a shrinking labour market.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics と MHS Lift が北米を拡大 — Oct 25, 2026 · Movu Roboticsは、倉庫自動化をさらに推進するため、北米の倉庫および流通ソリューションプロバイダーであるMHS Lift Inc.との戦略的パートナーシップを拡大しています。",
+    "url": "https://japanese.asrs-systems.com/blog/movu-robotics-mhs-lift-north-america-expansion",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse automation solutions by movu robotics — Movu escala offers an easy and simple entry point into automation. Providing both racking and robots, it’s quick to install and can be scaled to your business. It also has the flexibility to handle a greater mix of SKUs offered by other automated storage systems.",
+    "url": "https://www.movu-robotics.com/en-US/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage - Movu. No warehouse left behind. | Movu Robotics — We are Movu and our mission is to bring easier automation to the world’s warehouses through intelligent automation and robotic solutions.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "atlas | Movu Robotics — Movu atlas The Movu efficient, fast and reliable way to automate your pallet store.",
+    "url": "https://www.movu-robotics.com/en-US/atlas",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage - Movu. No warehouse left behind. | Movu Robotics — Working at Movu is more than just a job – it’s an opportunity to be part of a fast-growing and innovative company. Through our hard work, perseverance and commitment we create cutting-edge automated solutions that will change the warehouse industry forever.",
+    "url": "https://www.movu-robotics.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics導入事例：物流フローを止めない安全を実現 | Axelent J... — Movu Roboticsは設計初期段階からモジュール式安全ソリューションとリスク予防を統合し、安全性と高いシステム可用性を両立しました。",
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse robots for easier automation | Movu Robotics — Software for the management of shuttles and autonomous mobile robots (AMRs) in warehouses facilitates the efficient management, coordination and monitoring of shuttles and robots, ensuring a smooth flow of materials.",
+    "url": "https://www.movu-robotics.com/en/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Success stories | Movu Robotics — Discover our client success stories to see how they are achieving impactful results with Movu’s solutions.",
+    "url": "https://www.movu-robotics.com/en/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics | RAJA relies on Movu atlas — See what Movu atlas has done for Raja. Download the complete case study, meticulously clarified from A to Z, for an in-depth understanding of the project's journey and outcomes.",
+    "url": "https://www.movu-robotics.com/en-US/movu-raja-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics uses Teamcenter X and PLM for Machine Builders ... — For a fast-moving engineering organization like Movu Robotics, using Teamcenter X and PLM for Machine Builders offers a solid, scalable and cost-effective PLM foundation with built-in domain knowledge that makes decisions easy and guarantees data accuracy and quality.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics Revenue, Funding & Valuation - prospeo.io — Movu Robotics, a member of stow Group, is a new warehouse automation brand that stands out by bringing easier logistics automation solutions to the world’s warehouses.",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics 2026 Company Profile: Valuation, Investors ...Movu Robotics – Valuation, Revenue & Market Scope – 2026Movu Robotics - 2026 Company Profile & Team - TracxnMovu Robotics Information - RocketReachMovu Robotics: Revenue, Competitors, Alternatives - GrowjoMovu Revenue, Funding & Valuation — Information on acquisition, funding, investors, and executives for Movu Robotics. Use the PitchBook",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics – Valuation, Revenue & Market Scope – 2026 — Discover Movu Robotics's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/movu-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics - 2026 Company Profile & Team - Tracxn — Sep 21, 2026 · Movu Robotics is an unfunded company based in Lokeren (Belgium), founded in 2023 by Jos de Vuyst. It operates as a Warehouse automation and robotic solutions. Movu Robotics has not raised any funding yet. The company has 806 active competitors, including 162 funded and 76 that have exited.",
+    "url": "https://tracxn.com/d/companies/movu-robotics/__3KZEr3r3oEQmIy6RrxJKAS4crY5K7FSTqXPvcRmIsuE",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics Information - RocketReach — 318 people are employed at Movu Robotics. Movu Robotics is a Warehousing and Storage company located in BE with $5 million in revenue and 413 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/movu-robotics-profile_b719f9e1c4861560",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Jungheinrich and Movu Robotics enter into strategic ... Aug 27, 2026 · Jungheinrich and Movu Robotics have entered into a strategic partnership. The collaboration combines Movu Robotics' four-way shuttle system with Jungheinrich's expertise in consulting, system integration, software, and services.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Jungheinrich and Movu Robotics enter into strategic partnership for shuttle technology and system integration｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Jungheinrich and Movu Robotics enter into strategic partnership for shuttle technology and system integration",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Jungheinrich: August 13, 2026",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Jungheinrich and Movu Robotics have entered into a strategic partnership. The collaboration combines Movu Robotics' four-way shuttle system with Jungheinrich's expertise in consulting, system integration, software, and services. This allows customers to implement high-density pallet warehouses and seamless material flows as a one-stop solution.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The two companies are combining proven shuttle system technology with integration expertise. This partnership is designed to accelerate the planning of pallet shuttle warehouses, simplify implementation, and increase operational efficiency. They have established a mutual priority relationship, with Jungheinrich serving as the preferred integrator and Movu Robotics as the preferred supplier. Custom",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hamburg—Jungheinrich and Movu Robotics have agreed to a strategic partnership. Moving forward, Jungheinrich will become the preferred integrator for Movu Robotics' shuttle systems, and Movu Robotics will become a preferred supplier for Jungheinrich. The goal is to realize highly automated pallet warehouse solutions for customers more quickly and efficiently.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Rising space costs, complex brownfield environments, and the need for further storage density are driving demand for automated pallet warehouses. Four-way shuttle systems, such as the Movu Atlas, can store and retrieve pallets at multiple depths, making them one of the most sought-after technologies for high-density warehouses.",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ From shuttle technology to integrated complete solutions",
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Movu Robotics - LinkedIn Movu Robotics, a member of stow Group, is a new warehouse automation brand that stands out by bringing easier logistics automation solutions to the world’s warehouses.",
+    "url": "https://www.linkedin.com/company/movu-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics: Jobs | LinkedIn Movu Robotics | 34,541 followers on LinkedIn. Global leader in 4-way pallet shuttle automation. Based in Belgium & USA. Part of stow Group.",
+    "url": "https://www.linkedin.com/company/movu-robotics/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics: Jobs | LinkedIn No warehouse left behind🟩 | Movu Robotics, a member of stow Group, is a new warehouse automation brand that stands out by bringing easier logistics automation solutions to the world’s...",
+    "url": "https://be.linkedin.com/company/movu-robotics/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Charron Ridley - Movu Robotics | LinkedInFrederik Schlotmann – Movu Robotics | LinkedInRobotics Service Engineer UK at Movu Robotics — Bromsgrove ...Movu Robotics Jobs in Worldwide (25,000+ Open Roles) | LinkedIn An electrical and mechanical Commissioning Engineer with over 20 years experience of… · Experience: Movu Robotics · Education: Southgate College · Location: Tamworth · 282 connections on.",
+    "url": "https://uk.linkedin.com/in/charron-ridley-10a486141",
+    "pass": 3
+   },
+   {
+    "quote": "Mathieu Theureau - Movu Robotics | LinkedInMovu Robotics | Technology Company Driven by Software InnovationMovu Robotics - 2026 Company Profile & Team - TracxnStefan Pieters - Movu Robotics | LinkedInKAZU (エンジニア社長)｜note Experience: Movu Robotics · Education: Rutgers, The State University of New Jersey - Rutgers Business School · Location: Greater Chicago Area · 500+ connections on LinkedIn. Movu R",
+    "url": "https://www.linkedin.com/in/mathieu-theureau",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Movu Robotics | Lokeren - Facebook Mar 17, 2026 · Movu Robotics, Lokeren. 3 followers. Movu Robotics, member of stow Group, stands out by bringing easier logistics automation solutions to the world’s...",
+    "url": "https://www.facebook.com/Movu.Robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Robotics - Facebook Nov 10, 2023 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/Movu+Robotics/119450637928541/",
+    "pass": 3
+   },
+   {
+    "quote": "Movu Inc. a santec company | Santa Clara CA - FacebookTransform your warehouse operations with MOVU Robotics — a ...Explore the innovative world of Movu Robotics—designed to ...Movu Robotics launches Movu eligo - a gripping innovation to ...Movu Mobility - Facebook Jun 23, 2025 · At MOVU, we’re empowering eye care professionals to detect and evaluate cataracts with confidence. Our ARGOS® SS-OCT bi",
+    "url": "https://www.facebook.com/movu.inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Transform your warehouse operations with MOVU Robotics — a ... May 25, 2026 · Transform your warehouse operations with MOVU Robotics — a new generation of warehouse automation designed to optimize every type of space. From compact storage areas to complex warehouse environments, MOVU brings smarter, easier, and more efficient automation solutions. 🚀 No warehouse left behind. Discover innovative so",
+    "url": "https://www.facebook.com/completeintralogistics/videos/transform-your-warehouse-operations-with-movu-robotics-a-new-generation-of-wareh/972187222383897/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.movu-robotics.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese.asrs-systems.com/blog/movu-robotics-mhs-lift-north-america-expansion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rozum.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mujin-corp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://movu-inc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://movu-inc.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doodlelabs.com/case-studies/movu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/movu-robotics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/540740-35",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/movu-robotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/movu-robotics/__3KZEr3r3oEQmIy6RrxJKAS4crY5K7FSTqXPvcRmIsuE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/movu-robotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/movu-robotics/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/company/movu-robotics/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/charron-ridley-10a486141",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Movu.Robotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Movu+Robotics/119450637928541/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/movu.inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/completeintralogistics/videos/transform-your-warehouse-operations-with-movu-robotics-a-new-generation-of-wareh/972187222383897/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/mathieu-theureau",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Movu Robotics 日本 導入",
+   "results": [
+    "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "https://www.movu-robotics.com/en",
+    "https://japanese.asrs-systems.com/blog/movu-robotics-mhs-lift-north-america-expansion",
+    "https://www.movu-robotics.com/en-US/overview",
+    "https://movu-inc.com/",
+    "https://hacobu.jp/case-study/",
+    "https://response.jp/article/2026/10/07/417471.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Movu Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.movu-robotics.com/en",
+    "https://www.movu-robotics.com/en-US/atlas",
+    "https://rozum.com/",
+    "https://mujin-corp.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.motionlib.com/",
+    "https://hacobu.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Movu Robotics Japan",
+   "results": [
+    "https://www.movu-robotics.com/en",
+    "https://movu-inc.com/",
+    "https://movu-inc.com/company/",
+    "https://www.axelent.com/jp/safety-hub/automated-warehouse-solutions/safety-that-keeps-the-flow-running-with-movu-robotics",
+    "https://www.movu-robotics.com/en/overview",
+    "https://www.mujin.co.jp/",
+    "https://jp.mova.tech/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Movu Robotics manufacturing customer case study",
+   "results": [
+    "https://www.movu-robotics.com/en/success-stories",
+    "https://www.movu-robotics.com/en-US/movu-raja-case-study",
+    "https://resources.sw.siemens.com/en-US/case-study-movu-robotics/",
+    "https://doodlelabs.com/case-studies/movu",
+    "https://www.chriscurran.me/case-studies/movu",
+    "https://www.captureplatform.com/en/cases/connecting-the-largest-autonomous-shuttle-warehouses-of-the-world",
+    "https://syncore.com/case-study-category/movu-robotics/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Movu Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Movu Robotics founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/movu-robotics-revenue",
+    "https://pitchbook.com/profiles/company/540740-35",
+    "https://compworth.com/company/movu-robotics",
+    "https://tracxn.com/d/companies/movu-robotics/__3KZEr3r3oEQmIy6RrxJKAS4crY5K7FSTqXPvcRmIsuE",
+    "https://rocketreach.co/movu-robotics-profile_b719f9e1c4861560",
+    "https://growjo.com/company/Movu_Robotics",
+    "https://prospeo.io/c/movu-revenue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Movu Robotics",
+   "results": [
+    "https://note.com/sankituushin/n/nad68f318f6f2?hl=en",
+    "https://note.com/nifty_falcon7367/n/n5dce14760f56?hl=en",
+    "https://note.com/",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/deft_canna1019/n/nf526e0016736?hl=en",
+    "https://note.com/fit_marten9721/n/nfcbdd00bea11?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Movu Robotics",
+   "results": [
+    "https://x.com/movusol",
+    "https://x.com/0xMovez/status/2112940162103615783",
+    "https://x.com/MOVU_",
+    "https://x.com/mondorobotics",
+    "https://x.com/Movu_CH",
+    "https://x.com/movu53",
+    "https://x.com/robodaily"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Movu Robotics",
+   "results": [
+    "https://www.linkedin.com/company/movu-robotics/",
+    "https://www.linkedin.com/company/movu-robotics/jobs",
+    "https://be.linkedin.com/company/movu-robotics/jobs",
+    "https://uk.linkedin.com/in/charron-ridley-10a486141",
+    "https://de.linkedin.com/in/frederik-schlotmann-802593200",
+    "https://uk.linkedin.com/jobs/view/robotics-service-engineer-uk-at-movu-robotics-4479332370",
+    "https://www.linkedin.com/jobs/movu-robotics-jobs-worldwide"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Movu Robotics",
+   "results": [
+    "https://www.facebook.com/Movu.Robotics/",
+    "https://www.facebook.com/pages/Movu+Robotics/119450637928541/",
+    "https://www.facebook.com/movu.inc/",
+    "https://www.facebook.com/completeintralogistics/videos/transform-your-warehouse-operations-with-movu-robotics-a-new-generation-of-wareh/972187222383897/",
+    "https://www.facebook.com/completeintralogistics/videos/explore-the-innovative-world-of-movu-roboticsdesigned-to-deliver-scalable-flexib/2706552343036404/",
+    "https://www.facebook.com/DCVelocity/videos/movu-robotics-launches-movu-eligo-a-gripping-innovation-to-transform-robotic-pie/322437127327989/",
+    "https://www.facebook.com/MyMovu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Movu Robotics note 社長",
+   "results": [
+    "https://www.movu-robotics.com/en/movu-team",
+    "https://www.movu-robotics.com/en",
+    "https://www.linkedin.com/in/mathieu-theureau",
+    "https://www.stow-group.com/en/news/movu-this-is-a-technology-company-that-needs-software/",
+    "https://tracxn.com/d/companies/movu-robotics/__3KZEr3r3oEQmIy6RrxJKAS4crY5K7FSTqXPvcRmIsuE",
+    "https://be.linkedin.com/in/stefanpieters",
+    "https://note.com/move_create_fun"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Movu Robotics X 投稿",
+   "results": [
+    "https://www.movu-robotics.com/en",
+    "https://www.movu-robotics.com/en-US/overview",
+    "https://www.youtube.com/watch?v=4DyMlC-f-9Y",
+    "https://www.youtube.com/watch?v=LFEyfo1NZOE",
+    "https://blogs.sw.siemens.com/teamcenter/movu-robotics-selects-cloud-plm/",
+    "https://www.linkedin.com/posts/movu-robotics_last-week-we-were-honoured-to-join-newcold-activity-7532059992363835392-9fjO",
+    "https://x.com/Caroyan_moon/status/2127550018286678369"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

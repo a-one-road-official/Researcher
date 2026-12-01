@@ -1,0 +1,489 @@
+{
+ "name": "株式会社東和合成製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:25:01.018229+00:00",
+ "official_url": "https://towagosei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "神井　在哲",
+    "url": "https://towagosei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "5 名",
+    "url": "https://towagosei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒211-0051 神奈川県川崎市中原区宮内2-27-10",
+    "url": "https://towagosei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密プラスチック成形加工 精密プラスチック金型設計製作",
+    "url": "https://towagosei.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "​1950年の創業以来、技術の向上・品質管理に重点を置き、さまざまな精密プラスチック製品の成形を行ってまいりました",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、多くの金型の設計制作および樹脂製品の成形を手掛けてまいりました",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "必要に応じて、製品設計の段階からお客様や協力会社様と密に連絡を取り、量産に適した製品形状や要求事項に応じた成形材料などをご提案いたします",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業以来、技術の向上・品質管理に重点を置き、お客様へ高品質な製品を安定的に供給することに取り組んでまいりました",
+    "url": "https://towagosei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1950年の創業以来、 電子部品や産業機械部品、航空機内装部品、アンテナ部品など、さまざまな精密プラスチック製品の成形を行ってまいりました",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や成形材料ごとに適した金型構造をご提案いたします",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "○製品に適した樹脂素材や金型設計などのご提案",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "さまざまな精密プラスチック製品の成形を行ってまいりました",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "必要に応じて製品設計の段階から、お客様のご要望に応じた成形材料や",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (2)",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "スーパーエンプラやエラストマーなどの成形にお困りの際はお気軽にご相談ください",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用樹脂からスーパーエンプラやエラストマーの成形まで多くの実績があり、各取引先から高い評価を得ております",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、多くの金型の設計制作および樹脂製品の成形を手掛けてまいりました",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラやエラストマー等、成形難易度が高い樹脂においても多くの実績がございます",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラやエラストマーなどの精密射出成形",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では、長年にわたりスーパーエンプラやエラストマーなどの成形を手掛けてまいりました",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "○製品に適した樹脂素材や金型設計などのご提案",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "スーパーエンプラやエラストマーなどの成形に実績があり、",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "【光学機器モジュール向け】熱硬化性樹脂の精密プラスチック成形加工",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "創業以来、多くの金型の設計制作および樹脂製品の成形を手掛けてまいりました",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品や産業機械部品、航空機内装部品など様々な分野で実績があり、各取引先から高い評価を得ております",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "常日頃から金型・成形・材料などの知識を深めることを心がけており、これまでに多くの経験やノウハウなどを積んでまいりました",
+    "url": "https://towagosei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1950年の創業以来、 電子部品や産業機械部品、航空機内装部品、アンテナ部品など、さまざまな精密プラスチック製品の成形を行ってまいりました",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望に可能な限り対応できるよう、常日頃から金型・成形・材料などの知識を深めることを心がけております",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "長年にわたり精密プラスチック金型を設計・製作してまいりました",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに培われたノウハウや経験を基に、複雑かつ精密な金型の設計・製作が可能です",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や成形材料ごとに適した金型構造をご提案いたします",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "日頃の金型管理にも注意を払い、長期間金型を使用できるよう努めております",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "成形トラブルや事業撤退、廃業などによる金型・生産の移管にも対応しております",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器アンテナや電子部品、産業機械部品、航空機内装部品などの精密成形において、多くの実績がございます",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "○製品に適した樹脂素材や金型設計などのご提案",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プラスチック金型設計製作を行っている企業です",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "アンテナ部品や航空機内装部品、電子部品、産業機械部品など、",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密プラスチック成形加工 東和合成製作所 | イプロスものづくり — 必要に応じて製品設計の段階から、お客様のご要望に応じた成形材料や 製品設計などのご提案も可能です。 試作や小ロットのご注文にも対応いたします。 プラスチック成形にお困りの際は、お気軽にお問い合わせください。 製品・サービス一覧 (2)",
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 株式会社 東和合成製作所 神奈川県 川崎市中原区 — Jun 2, 2023 · 長年にわたりスーパーエンプラやエラストマー等、さまざまな精密プラスチック製品の成形を行ってまいりました。 その経験から培われた技術やノウハウを基に、さまざまなご要望に対応可能です。 試作や小ロットから",
+    "url": "https://ja.nc-net.or.jp/company/100348/product/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社東和合成製作所 — 株式会社東和合成製作所のホームページです。 神奈川県川崎市に本社を置き、精密プラスチック成形加工及び精密プラスチック金型設計製作を主な事業としております。 スーパーエンプラやエラストマーなどの成形に多くの実績がございます。",
+    "url": "https://towagosei.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業案内 - 株式会社東和合成製作所 — 製品形状や成形材料ごとに適した金型構造をご提案いたします。 日頃の金型管理にも注意を払い、長期間金型を使用できるよう努めております。 成形トラブルや事業撤退、廃業などによる金型・生産の移管にも対応しております。",
+    "url": "https://towagosei.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社東和合成製作所 — [お問い合わせについて] お問い合わせの内容によっては、回答できない場合がございます。 [自動返信メールについて] 現在セキュリティー強化のため、自動返信メールは送信しておりません。 あらかじめご了承下さい。",
+    "url": "https://towagosei.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 東和合成製作所 神奈川県 川崎市中原区 — 当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること その他、必要に応じて当社の定める入会に関する規約・規則に従うこと 第6条 (契約申込の承諾)",
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 東和合成製作所 神奈川県 川崎市中原区 — Jul 22, 2024 · サービスについて 会員サービスについて ホームページ制作 動画制作 広告掲載 EMIDAS magazine メールマガジンの配信停止 NCネットワークについて 企業サイト 会社案内 NCネットワークが目指すもの 採用情報 会社案内 特定商取引に基づく表記 広告掲載 個人情報 ...",
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社 東和合成製作所 神奈川県 川崎市中原区",
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://towagosei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://towagosei.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://towagosei.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://towagosei.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://towagosei.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://towagosei.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://towagosei.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2001674656/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000873014/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.towa-ss.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://towafactory.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.towass.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東和合成製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/2001674656/",
+    "https://mono.ipros.com/product/detail/2000873014/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://ja.nc-net.or.jp/company/100348/product/",
+    "https://tomoyukinakao.github.io/SampleHP_Manufacturing/",
+    "https://www.towa-jushi.co.jp/",
+    "http://towa-jushi.co.jp/seihinn.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東和合成製作所 会社概要 事業内容",
+   "results": [
+    "https://towagosei.co.jp/",
+    "https://www.towa-ss.co.jp/会社概要",
+    "https://towafactory.co.jp/company/",
+    "https://towagosei.co.jp/business/",
+    "https://www.atengineer.com/pr/towagose/company",
+    "https://www.towa-gr.com/company/outline/",
+    "http://towagousei.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東和合成製作所 お問い合わせ メール",
+   "results": [
+    "https://towagosei.co.jp/contact/",
+    "https://www.towass.com/お問い合わせ/",
+    "https://ja.nc-net.or.jp/company/100348/inquiry/input/",
+    "https://www.towa-company.com/お問い合わせ/",
+    "https://ja.nc-net.or.jp/company/100348/inquiry/",
+    "https://towafactory.co.jp/contact/",
+    "https://www.towa-ss.com/?page_id=152"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 東和合成製作所",
+   "results": [
+    "https://note.com/towariken",
+    "https://note.com/thirdwin/n/n1bc7e52b256a",
+    "https://tales.note.com/",
+    "https://note.com/ginga/n/nee7ee99567d3",
+    "https://note.com/lovely_toushi/n/n558eb5c691f9",
+    "https://note.com/careercompass_c/n/nad6909380b6f",
+    "https://note.com/goriochem/n/n0d45574406e4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 東和合成製作所",
+   "results": [
+    "https://x.com/towakasei",
+    "https://x.com/VIPi_towa",
+    "https://x.com/towa_akqj10",
+    "https://x.com/towa_yakuhin",
+    "https://x.com/towa_yakuhin/status/1922819254853759473",
+    "https://x.com/gifushimbun/status/2054398463677538570",
+    "https://x.com/towaarks178120"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 東和合成製作所",
+   "results": [
+    "https://jp.linkedin.com/company/株式会社-東和製作所-towa-mfg-co-ltd",
+    "https://jp.linkedin.com/in/takehiro-sugaya-a3b644148",
+    "https://www.linkedin.com/login/",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://za.linkedin.com/company/mibfa",
+    "https://www.linkedin.com/company/株式会社東和製作所",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 東和合成製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "東和合成製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "東和合成製作所 X 投稿",
+   "results": [
+    "https://towagosei.co.jp/",
+    "https://x.com/towakasei",
+    "https://x.com/TowaVirtual_jk/status/2105588230175559840",
+    "https://x.com/hashtag/東和藥品",
+    "https://x.com/towa_akqj10/status/2100304504776519701",
+    "http://towagousei.co.jp/",
+    "https://x.com/sendaizaka2018/status/2083501526543454216"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

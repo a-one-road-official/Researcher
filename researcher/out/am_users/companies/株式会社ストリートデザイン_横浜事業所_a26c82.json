@@ -1,0 +1,363 @@
+{
+ "name": "株式会社ストリートデザイン 横浜事業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:34:18.904842+00:00",
+ "official_url": "http://www.street-design.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "坂本佳次郎",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "【バイオマスガス化発電システム事業】 ・小型、中型設備の設計、製造販売 ・F/S（フィジビリティスタディ）及びビジネスプロセスの組み立て、事業化 【素材系用途開発　・工法開発事業】 独自技術の展開・原料素材から商品化までの企画・試作・試験・研究開発及びビジネスプロセス組み立て・事業化 【建設事業】 コンクリート構造物、補修、補強／防水・土木・建築・各調査設計・施工管理請負、アスベスト処理（対策工事～低温溶融無害化・再資源化）事業",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒230-0045 神奈川県横浜市鶴見区末広町1-1-40　横浜市産学共同研究センター　研究棟101号室",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "6名",
+    "url": "https://mono.ipros.com/company/detail/1153132/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "株式会社ストリートデザイン お問い合わせフォーム",
+    "url": "https://www.street-design.co.jp/mailfoam/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご記入いただいた個人情報は、お問い合わせへの対応および確認のためのみに利用します",
+    "url": "https://www.street-design.co.jp/mailfoam/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、この目的のためにお問い合わせの記録を残すことがあります",
+    "url": "https://www.street-design.co.jp/mailfoam/index.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "次世代対応電気自動車用カーボンファイバー製ホイール及び天然繊維を利用した自社製品の研究・開発に着手",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ストリートデザインの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/1153132/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/1153132/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/1153132/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://www.ipros.com/company/detail/1153132/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/1153132/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/1153132/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "炭素繊維（カーボンファイバー）、ガラス繊維の用途開発として企画からデザイン、設計、試作を開発",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維補修・補強中心に建設業許可を所得し、補修・補強の設計・施工営業展開を図る",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "独自技術の展開・原料素材から商品化までの企画・試作・試験・研究開発及びビジネスプロセス組み立て・事業化",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維（カーボンファイバー）、ガラス繊維の用途開発として企画からデザイン、設計、試作を開発",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "少量販売（5kg～）も承っております",
+    "url": "https://www.street-design.co.jp/service2.html",
+    "pass": 1
+   },
+   {
+    "quote": "原料素材から商品化までの企画・試作・試験・研究及びビジネスプロセス組み立て",
+    "url": "https://mono.ipros.com/company/detail/1153132/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "次世代対応電気自動車用カーボンファイバー製ホイール及び天然繊維を利用した自社製品の研究・開発に着手",
+    "url": "https://www.street-design.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "将来的に、製造される水素を用いる水素自動車等によって原料の収集運搬を行うことで、エネルギーを地産地消し、CO2排出をさらに削減することも可能になります",
+    "url": "https://www.street-design.co.jp/service1.html",
+    "pass": 1
+   },
+   {
+    "quote": "健康、医療、教育、安全、これキーワードに我々の技術、そして必要な技術を合わせてその時々で最適なビジネスの道を創造してまいります",
+    "url": "https://mono.ipros.com/company/detail/1153132/",
+    "pass": 3
+   },
+   {
+    "quote": "独自デシタルデータコンテンツマネージメントエンジン及びカード決済・照合・認証システムを利用したビジネスシステム開発／歯科医療ネットワークシステム事業",
+    "url": "https://mono.ipros.com/company/detail/1153132/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.street-design.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.street-design.co.jp/mailfoam/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.street-design.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.street-design.co.jp/service1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.street-design.co.jp/service3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.street-design.co.jp/service2.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/1153132/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/1153132/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/1153132/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/1153132/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innovations-i.com/is/228.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://storart-design.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ストリートデザイン 横浜事業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/1153132/category/",
+    "https://mono.ipros.com/company/detail/1153132/catalog/",
+    "https://www.ipros.com/company/detail/1153132/catalog/",
+    "https://www.ipros.com/en/company/detail/1153132/catalog/",
+    "https://kyoeidesign.co.jp/",
+    "https://metoree.com/companies/31844/",
+    "http://www.street-design.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ストリートデザイン 横浜事業所 会社概要 事業内容",
+   "results": [
+    "https://www.street-design.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/1153132/",
+    "https://www.innovations-i.com/is/228.html",
+    "https://www.kenkocho.co.jp/asp/data/kd_cotoda/519973",
+    "https://metoree.com/companies/31844/",
+    "http://www.street-design.co.jp/",
+    "https://www.atengineer.com/pr/street-design/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ストリートデザイン 横浜事業所 お問い合わせ メール",
+   "results": [
+    "https://www.street-design.co.jp/mailform/",
+    "https://storart-design.com/contact/",
+    "http://www.street-design.co.jp/contact.html",
+    "https://standarddesign.jp/contact/",
+    "https://www.street-inc.com/contact/",
+    "https://www.atengineer.com/pr/street-design/inquiry",
+    "https://santora-d.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ストリートデザイン 横浜事業所",
+   "results": [
+    "https://note.com/harmonism/n/nea66cdbcf792",
+    "https://note.com/konsawako/n/n775423082858",
+    "https://note.com/areadrive_lab/n/n939a072e274e",
+    "https://note.com/alphatechno/n/nd791c11ad5ce",
+    "https://note.com/ssdc/n/nca3c150fab63",
+    "https://note.com/gihyokohama/n/n9e9866219619",
+    "https://note.com/streetmedical/n/nede921ab78c4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ストリートデザイン 横浜事業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ストリートデザイン 横浜事業所",
+   "results": [
+    "https://jp.linkedin.com/in/kajiro-sakamoto-569018b8",
+    "https://jp.linkedin.com/in/有生-桂-a723aa68",
+    "https://www.linkedin.com/company/cell-interactive",
+    "https://ar.linkedin.com/in/danielsasia",
+    "https://www.linkedin.com/company/jermyn-street-design",
+    "https://uk.linkedin.com/in/paola-han-58b02760",
+    "https://at.linkedin.com/in/philipp-smole-a3932b18"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ストリートデザイン 横浜事業所",
+   "results": [
+    "https://www.facebook.com/sfdc.yokohama/",
+    "https://www.facebook.com/3ddesign.jp/",
+    "https://www.facebook.com/3DDesignShowroom/",
+    "https://www.facebook.com/STORYDESIGN0718/",
+    "https://www.facebook.com/045design/",
+    "https://www.facebook.com/kikushima/posts/第7回ストリートファニチャーデザインコンペgreen-flower-in-yokohamaを開催します今回は2027年国際園芸博覧会へ繋がるコンペを行います作品/1389693746499097/",
+    "https://www.facebook.com/kikushima/photos/2545936695481095/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ストリートデザイン 横浜事業所 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/4020001035816",
+    "https://jp.linkedin.com/in/kajiro-sakamoto-569018b8",
+    "https://mono.ipros.com/company/detail/1153132/",
+    "https://www.ipros.com/en/company/detail/1153132/",
+    "https://houjin.goo.to/corporations/4020001035816",
+    "https://www.atengineer.com/pr/street-design/company",
+    "http://www.street-design.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ストリートデザイン 横浜事業所 X 投稿",
+   "results": [
+    "https://www.ipros.com/en/company/detail/1153132/",
+    "https://mono.ipros.com/en/company/detail/1153132/",
+    "http://www.street-design.co.jp/",
+    "https://x.com/spb_artspace/status/2101976383115444433",
+    "https://x.com/yokohama_ud",
+    "https://www.instagram.com/p/DWDr9VMkfBR/",
+    "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/design/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

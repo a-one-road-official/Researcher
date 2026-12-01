@@ -1,0 +1,1259 @@
+{
+ "name": "Ubudu",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T11:23:55.054691+00:00",
+ "official_url": "https://ubudu.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$37,000",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Paris",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2011",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precision where it matters",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "UWB TDoA locates a tag to under 50 cm in industrial or complex environments, under 20 cm in controlled ones. BLE adds zone-level presence in the areas between. Every tagged asset and person appears on the live map.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The location engine computes positions ten times a second, and every alert, map and report reads from that stream.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Positions and alerts reach your systems over REST, WebSocket, MQTT and webhooks, on your own servers or in our GDPR-compliant European cloud, with Ubudu or compatible third-party devices.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every model (Mini, Slim or Round) runs BLE, UWB and Precision Finding. Choose the mode per use case, not the device.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Always-on presence, room & zone level",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How the 3-in-1 hybrid tag's BLE, UWB and Precision Finding modes compare.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous presence across large areas",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise positioning where a process needs it",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Start with always-on BLE presence, use UWB where a process needs precision, and Precision Finding to reach one asset on foot. Update rate is tuned per site. Need presence only? Choose BLE tags from a large catalogue, including compatible third-party devices. Under high ceilings, BLE AoA anchors locate them to 0.5-2 m.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve visitor experiences.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get precise direction and distance to your assets.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Work orders tracked live through production, so account managers give clients reliable delivery information.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ubudu has enabled us to secure pedestrian movements in our sorting centres in a simple, quick and large-scale way. This solution is more easily adopted by our employees, unlike the more expensive and limited solutions we had previously deployed.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ubudu hybrid RTLS platform provides us the necessary flexibility to go-to-market and address different customers’ needs with competitive offerings. With its out-of-the-box applications and tools, the solution is easy to deploy and customer onboarding is smooth.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A single-technology RTLS offers either UWB precision or BLE coverage. Ubudu's hybrid real-time location system puts both radios in the same anchors and tags: UWB for precision in the zones that need it, BLE for presence everywhere else, one platform for both. Extending the site later means adding zones, not a second system.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your data stays where you choose: on your own servers (on-premise) or in Ubudu's GDPR-compliant cloud in Europe, with data-centre hosting in Asia-Pacific and North America as options. The architecture is the same wherever it runs. The RTLS API requires an API key or a Keycloak token, and an access control server sets role-based permissions and acts as the OAuth2 provider.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It depends on the technology and the site. With UWB TDoA, expect under 50 cm in industrial or complex environments and under 20 cm in controlled ones. BLE gives a zone-level position, 2 to 5 m, and BLE angle of arrival locates a tag to 0.5 to 2 m. To find one specific item, Precision Finding on the Hybrid Tag 4.0 guides you to within about 10 cm through an iOS app.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pick-to-Light, yes: select an asset in the RTLS software and its tag lights up (on tags with an LED), with the command sent over BLE through the same installation. Electronic shelf labels are driven by your RTLS too, but through partner hardware: Ubudu supports two label providers, Minew and PDI, behind one interface, and each uses its own label gateway. One PDI gateway serves up to 10,000 labels.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Passive RFID records that an asset passed a reader, at a gate or a dock door. An RTLS also follows it between checkpoints: UWB for precise positions, BLE for zone-level presence. Choose RFID for checkpoint counts. Choose an RTLS to know where an asset is now, and to make its tag light up.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ubudu RTLS for Manufacturing & Logistics: Boost Productivity",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "one Hybrid Tag 4.0: BLE, UWB & Precision Finding",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Less time searching, more time producing",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the technology per zone: UWB TDoA locates to under 50 cm in industrial environments, and BLE gives zone-level presence across the rest of the site. For outdoor yards, compatible LoRaWAN and GPS trackers from our partners cover the long range.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid production interruptions and delays",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Account managers filter orders in production by client, see where each one is, and warn the client before a delay.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Find any tool on the live map, then let Precision Finding guide you to it, to within about 10 cm with the iOS app.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Get precise direction and distance to your assets.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The same hybrid platform, set up for each sector's own problem: work orders, medical equipment, site safety or table service.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Make your operations more efficient by optimising operational flows and increasing visibility on production.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Make it easy for your staff to find equipment they need, reduce yearly expenditure on new equipment and improve patient satisfaction.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Customers have cut the time operators spend searching for work orders, tools and equipment by 60 to 80%, time that goes back to production.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Public & private organisations",
+    "url": "https://ubudu.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Public & private organization · France",
+    "url": "https://ubudu.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Public & private organization · Singapore",
+    "url": "https://ubudu.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Public & private organization · World",
+    "url": "https://ubudu.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Improve visitor experiences.",
+    "url": "https://ubudu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "Get precise direction and distance to your assets.",
+    "url": "https://ubudu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "On-premise or European cloud",
+    "url": "https://ubudu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "On your own servers or in Ubudu's GDPR-compliant European cloud, with APAC and North America hosting as options.",
+    "url": "https://ubudu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "UWB where precision matters, BLE zones elsewhere, BLE AoA anchors under high ceilings, all on one site.",
+    "url": "https://ubudu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "one Hybrid Tag 4.0: BLE, UWB & Precision Finding",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "of services provided to patients by reducing waiting times",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "on patients that need special attention for improved safety",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Ubudu anchors combine UWB, where a position must be precise, with BLE for zone-level presence everywhere else. The Location Engine merges both into one live map of people and equipment.",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Start with equipment tracking and add patient safety or wayfinding later, without re-cabling or a second system. Positions feed alerts, dashboards and your hospital systems, on your own servers or in our GDPR-compliant European cloud.",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "See how equipment is spread and used across services, and give each department the right number instead of buying more.",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid losing equipment, improve asset management",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Protect against wandering & elopement",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Improve visitor experiences",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Get precise direction and distance to your assets",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, if your Wi-Fi access points have Bluetooth built in: they can locate BLE tags and cut cabling. Add UWB anchors only where precision is needed.",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "one Hybrid Tag 4.0: BLE, UWB & Precision Finding",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "See how much each machine is used before you hire or buy another.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "A real-time location system (RTLS) shows where people, machines and materials are on site. Ubudu locates cranes, bulldozers, excavators and tools, the workers and supervisors around them, and hazardous materials as they move. The site office sees progress and delays as they happen and keeps people away from what can harm them.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "Make operations more efficient by optimising flows and increasing visibility on production.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "Help staff find the equipment they need, cut yearly spend on new kit and improve patient satisfaction.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "Zone entry and exit, time spent in a zone and the number of assets in a zone, with filters by asset or zone type. Safety Zone adds a proximity rule between tags.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "one Hybrid Tag 4.0: BLE, UWB & Precision Finding",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Improve visitor experiences",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ask. Find. Act. An illustrative factory scenario.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by manufacturers, logistics operators, hospitals, builders and retailers · 35+ countries · building RTLS since 2011",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "UWB TDoA locates a tag to under 50 cm in industrial or complex environments, under 20 cm in controlled ones. BLE adds zone-level presence in the areas between. Every tagged asset and person appears on the live map.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "< 50 cm industrial · < 20 cm controlled",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "RTLS for factories, warehouses, hospitals and construction sites.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Logistics",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators in Singapore save over two-thirds of their work-order search time.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It depends on the technology and the site. With UWB TDoA, expect under 50 cm in industrial or complex environments and under 20 cm in controlled ones. BLE gives a zone-level position, 2 to 5 m, and BLE angle of arrival locates a tag to 0.5 to 2 m. To find one specific item, Precision Finding on the Hybrid Tag 4.0 guides you to within about 10 cm through an iOS app.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ubudu RTLS for Manufacturing & Logistics: Boost Productivity",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "RTLS for Manufacturing & Logistics",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "real-time UWB accuracy in industrial sites",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How RTLS optimises manufacturing operations",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the technology per zone: UWB TDoA locates to under 50 cm in industrial environments, and BLE gives zone-level presence across the rest of the site. For outdoor yards, compatible LoRaWAN and GPS trackers from our partners cover the long range.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Tag each work order and see where it is and how long it has waited, without a walk or a phone call across the shop floor.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Every work order on a live map. Select one and its tag lights up (Pick-to-Light, on tags with an LED), so operators go straight to it.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Optimise the usage of expensive machinery on-site and reduce the risk of accidents caused by collisions or hazardous zones.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing RTLS questions, answered.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What is the typical ROI of RTLS in a manufacturing plant?",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How much time can operators save searching for work orders and tools?",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Customers have cut the time operators spend searching for work orders, tools and equipment by 60 to 80%, time that goes back to production.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted across manufacturing and logistics",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "real-time UWB accuracy in industrial sites",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Biomedical technicians find the devices due for service straight from the map, so maintenance stays on schedule.",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare teams",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Warn workers and machine operators before a collision or a hazardous zone, and find every machine and tool on a site that keeps changing.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "real-time UWB accuracy in industrial sites",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "Safety Zone alerts workers and machine operators when they come too close, with tags and a phone or tablet and nothing to install. Hybrid RTLS shows where every machine and tool is and how much it is used. Start with one and connect the other later.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "One hybrid RTLS platform for factories, warehouses, hospitals, restaurants and building sites.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "RTLS for Manufacturing & Logistics",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "real-time UWB accuracy in industrial sites",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "One hybrid RTLS platform, from factory floors to restaurant tables.",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "RTLS for Manufacturing & Logistics",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Optimise the usage of expensive machinery on-site and reduce the risk of accidents caused by collisions or hazardous zones.",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Usually one day in a typical quick-service restaurant. The approach is industrialised and runs in thousands of venues; it can run fully on premise and is managed and upgraded remotely.",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by manufacturers, logistics operators, hospitals, builders and retailers",
+    "url": "https://ubudu.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Hospitals and factories that turned the location of stretchers, equipment and work orders into faster care and steadier production.",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by hospitals, manufacturers, builders and retailers · building RTLS since 2011",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Bus and coach manufacturer",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Heating & refrigeration manufacturer",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Supply-train routes redrawn from location data, ending line stoppages caused by missing parts.",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Operators in Singapore save over two-thirds of their work-order search time.",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "less search time per bus built · bus manufacturer",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "An international team whose systems run in factories, warehouses, hospitals and on construction sites. Looking for a change of career? Let's talk.",
+    "url": "https://ubudu.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Work orders tracking in a factory",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Logistics",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Reducing manufacturing operators' tedious and low-added value tasks thanks to RTLS",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce the time spent by operators searching for work orders for a leading provider of semiconductor packaging and electronic assembly solutions in Singapore.",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Ubudu RTLS is used by a leading provider of semiconductor packaging and electronic assembly solutions in Singapore to track the precise and real-time location of all machines being produced in order to increase worker productivity.",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Work order search: A major time killer in manufacturing production",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "was a major waste of time, with operators spending up to 15 minutes at the beginning of each shift looking for",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Qonda implements Ubudu RTLS solution for real-time location tracking of machines in manufacturing",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": ", Ubudu local partner based in Singapore, successfully implemented Ubudu RTLS solution in the client factory in a record time. The company opted for",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Ubudu RTLS solution: remarkable results and fast ROI for the manufacturing plant",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "The system enables the company to save over two-thirds of the time previously spent by operators looking for",
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "across 20 modules, 20+ query operators",
+    "url": "https://ai.ubudu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Frontier & Industrial Tech",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Frontier & Industrial Tech, Enterprise Software",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "IoT Hardware, Supply Chain Tracking, Smart Manufacturing, Smart Buildings, Warehouse Automation",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Ubudu has enabled us to secure pedestrian movements in our sorting centres in a simple, quick and large-scale way. This solution is more easily adopted by our employees, unlike the more expensive and limited solutions we had previously deployed.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It depends on the technology and the site. With UWB TDoA, expect under 50 cm in industrial or complex environments and under 20 cm in controlled ones. BLE gives a zone-level position, 2 to 5 m, and BLE angle of arrival locates a tag to 0.5 to 2 m. To find one specific item, Precision Finding on the Hybrid Tag 4.0 guides you to within about 10 cm through an iOS app.",
+    "url": "https://ubudu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Indoor navigation guides patients and visitors through the hospital, so fewer arrive late or get lost.",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce late arrivals to consultations",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Each part of the site gets the technology it needs: battery-powered BLE anchors where there is no cabling, UWB where you need a position to under 50 cm, and compatible partner LoRaWAN and GPS trackers under open sky. Everything feeds one Location Engine, and as the site grows you extend coverage without re-cabling.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500",
+    "url": "https://ai.ubudu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Lower barrier to adoption",
+    "url": "https://ai.ubudu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu has enabled us to secure pedestrian movements in our sorting centres in a simple, quick and large-scale way. This solution is more easily adopted by our employees, unlike the …",
+    "url": "https://www.featuredcustomers.com/vendor/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Ubudu.",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/ubudu",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Get an alert by email or webhook when a work order stays too long at a workstation, and act before it runs late.",
+    "url": "https://ubudu.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Get an alert by email or webhook when equipment leaves the hospital or stays in one place too long.",
+    "url": "https://ubudu.com/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Get an email or webhook alert when a tool sits idle too long or leaves the site boundary, and act before it is lost or stolen.",
+    "url": "https://ubudu.com/industries/construction",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "The DriveID box and our mobile SDKs identify the guest through your brand's app, so the kiosk applies their coupons and rewards.",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Two directional antennas detect when a guest with your brand's app (built with our SDK) is at the ordering kiosk and open a secure BLE link to identify them and redeem coupons. Your back end receives the data over HTTPS callbacks to personalise the order.",
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Hybrid Real-Time Location System (RTLS): UWB + BLE | Ubudu — Ubudu has enabled us to secure pedestrian movements in our sorting centres in a simple, quick and large-scale way. This solution is more easily adopted by our employees, unlike the more expensive and limited solutions we had previously deployed.",
+    "url": "https://ubudu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ubuntu 24.04のインストールと初期設定ガイド｜金子邦彦研究室Ubuntuを入手する | Ubuntu | UbuntuUbudu | Experts in Hybrid RTLS services since 2011Lubuntu 26.04 LTS のインストール｜金子邦彦研究室【2025年版】初心者でもできるUbuntuの導入手順【画像つきで解説】 - ...初心者向け！Ubuntu Desktop 24.04 LTSをパソコンにインストールする... — システム設定項目（事前に決めておく事項／調べておく事項） ※ 1)ネットワークアドレスは固定 IP アドレスか DHCP か 1. 固定 IP アドレス: サーバマシンとして使用する場合など，外部ネットワークに接続し，IP アドレスを固定的に割り当てる． 2. DHCP: DHCP クライアントとして設定する． See ",
+    "url": "https://www.kkaneko.jp/tools/ubuntu/ubuntudesktop.html",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu | Experts in Hybrid RTLS services since 2011 — Since 2011, Ubudu has built location and proximity technology: a hybrid UWB and BLE RTLS that turns real-time location into action. Our story, team and offices.",
+    "url": "https://ubudu.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Hybrid Real-Time Location System (RTLS): UWB + BLE | Ubudu — Ubudu's hybrid real-time location system puts both radios in the same anchors and tags: UWB for precision in the zones that need it, BLE for presence everywhere else, one platform for both.",
+    "url": "https://ubudu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu | Experts in Hybrid RTLS services since 2011 — The Ubudu team brings together experts in electronics, hardware, software, RF signal processing and mathematics. From the design of PCBs and IoT sensors to the positioning algorithms of the Location Engine and the applications people use every day, we cover location tracking and proximity detection end to end.",
+    "url": "https://ubudu.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "RTLS That Acts: Spatial AI Agents on Any LLM | Ubudu — Most RTLS platforms see the floor — Ubudu acts on it. A model-agnostic agentic harness that perceives via BLE/UWB/GNSS and triggers ESL, pick-to-light, locks.",
+    "url": "https://ai.ubudu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu RTLS — Ubudu RTLS ... Ubudu RTLS",
+    "url": "https://rtls.ubudu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu - LinkedIn — Ubudu helps teams improve operational performance across manufacturing plants, logistics facilities, smart buildings, hospitals and construction sites by turning real-time location data into...",
+    "url": "https://www.linkedin.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu success stories of our international customers — Ubudu success stories: hospitals and factories that locate stretchers, equipment and work orders in real time with Ubudu RTLS, and what changed on the floor.",
+    "url": "https://ubudu.com/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu client industries — Ubudu hybrid RTLS for manufacturing and logistics, healthcare, construction and quick-service restaurants: locate people and assets, then act.",
+    "url": "https://ubudu.com/industries/",
+    "pass": 3
+   },
+   {
+    "quote": "4 Ubudu Customer Reviews & References | FeaturedCustomers — Read 4 Ubudu reviews and testimonials from customers, explore case studies and customer success stories, and watch customer videos to see why companies chose Ubudu as their Geofencing Software",
+    "url": "https://www.featuredcustomers.com/vendor/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu 2026 Company Profile: Valuation, Funding & Investors ...Ubudu — Company Profile | The Company CheckUbudu Valuation & Funding History | CaplightUbudu - Products, Competitors, Financials, Employees ...Ubudu - 2025 Company Profile, Team, Funding & Competitors ...Ubudu: Contact Details and Business Profile - RocketReachUbudu - Overview, News & Similar companies | ZoomInfo.com — Information on va",
+    "url": "https://pitchbook.com/profiles/company/91247-32",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu — Company Profile | The Company Check — Ubudu was founded in 2011 in Paris, France, and operates in the micro-location technology sector. Hardware, software platforms, and end-to-end management solutions are supplied to businesses for near-store and in-store customer interactions.",
+    "url": "https://www.thecompanycheck.com/company/b/ubudu/mxaspd6ki6t6gowd2",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu Valuation & Funding History | Caplight — Ubudu operates in Frontier & Industrial Tech and is based in Paris. Its latest recorded funding round was an Accelerator round in July 2020. Ubudu is an IoT company that develops and markets real-time location systems (RTLS) to improve operational performance and safety for companies.",
+    "url": "https://www.caplight.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu - Products, Competitors, Financials, Employees ... — Ubudu's RTLS solutions are designed to be adaptable to operational needs. It was founded in 2011 and is based in Paris, France.",
+    "url": "https://www.cbinsights.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu - 2025 Company Profile, Team, Funding & Competitors ... — Ubudu is a funded company based in Paris (France), founded in 2011 by Francois Kruta and Thomas Saphir. It operates as a Micro-Location Marketing Platform using Mesh Beacons.",
+    "url": "https://tracxn.com/d/companies/ubudu/__6BmoiMTo-8tJsPavgzF5iM_YnCJnzwxWMVIiTjvvTjo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ubudu (@ubudu) / X Say hello to Ubudu new website! With a cleaner interface and availability in 5 languages, it is also enriched in content: hardware, software, solutions, use cases, case studies, partners, articles, etc. You will find all the answers to your questions. 👉 ubudu.com",
+    "url": "https://x.com/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "ubudu (@ubudiutomo) / X body art @ubudiutomo hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/ubudiutomo",
+    "pass": 3
+   },
+   {
+    "quote": "しなちゃん (@_UbudU_) / Posts / X 高校2年のパパ活初心者です😢お金が無くて困ってるのでパパさん募集してます。都内でお会いしてくれる方、DMだけでもお待ちしてます (p_q)料金等もそちらでお話させていただきます😰💜 #ぱぱさん募集 #パパ活募集 #パパ活 💬3 🔄0 🤍1 0 📎",
+    "url": "https://x.com/_UbudU_",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu (@ubudu) / X Ubudu était heureux de vous retrouver au salon @ SIDOevent Lyon 🤝 En tant que startup spécialisée dans les technologies de #géolocalisation, c’était une occasion pour Ubudu d’expliquer comment ses solutions #RTLS et Anti-Collision peuvent apporter un ROI de 6 à 12 mois. 💥",
+    "url": "https://x.com/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Aimee on X: \"ubudu aba nibo bantu dukeneye pe\" / X ubudu aba nibo bantu dukeneye pe 15 Nov 2026 05:37:26",
+    "url": "https://x.com/aime_mwizaa/status/2121839976107348057",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ubudu - LinkedIn Ubudu helps teams improve operational performance across manufacturing plants, logistics facilities, smart buildings, hospitals and construction sites by turning real-time location data into...",
+    "url": "https://www.linkedin.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu | LinkedIn Ubudu has manufactured more than 800,000 location IoT devices, and our Location Tracking & Analytics software processes millions of position updates every day. Headquartered in Paris, France, we...",
+    "url": "https://pl.linkedin.com/company/ubudu",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu AI Agents: Transform Operations with Real ... - LinkedIn 🚀 Proud to unveil Ubudu’s AI-augmented Hybrid RTLS — live from VivaTech 2025 at Stand B40005!",
+    "url": "https://www.linkedin.com/posts/ubudu_ubudu-ai-agents-transform-operations-with-activity-7338595649740861441-cIWQ",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudu Mithun - Project Manager at Vodafone | LinkedInFrancois Kruta - Ubudu | LinkedInMichał G. – ubudu | LinkedInLinkedIn: Log In or Sign Up Project Manager at Vodafone · Experience: Vodafone · Location: Bengaluru. View Ubudu Mithun’s profile on LinkedIn, a professional community of 1 billion members. · Expérience : Ubudu · Lieu : Paris · 500 relations ou plus sur LinkedIn. Consultez le profil de",
+    "url": "https://in.linkedin.com/in/ubudu-mithun-bb7072318",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ubuntu - FacebookFacebook - log in or sign upLog Into FacebookUbudumichael Ubudu (@ubudumichael.ubudu) - FacebookUBUDU - FacebookUbudu SAS - Facebook Ubuntu 26.04 LTS, codenamed #ResoluteRaccoon, is now available to download. 🦝 Resolute Raccoon builds on the resilience-focused improvements introduced in interim releases, with TPM- backed full-disk encryption, improved support for application permi",
+    "url": "https://www.facebook.com/ubuntulinux/",
+    "pass": 3
+   },
+   {
+    "quote": "Ubudumichael Ubudu (@ubudumichael.ubudu) - Facebook Ubudumichael Ubudu is on Facebook. Join Facebook to connect with Ubudumichael Ubudu and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/ubudumichael.ubudu/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ubudu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/industries/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/solution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/industries/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/industries/construction",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/industries/quick-service-restaurant",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ubudu.com/client-projects/electronic-assembly-solutions-work-order-tracking",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kkaneko.jp/tools/ubuntu/ubuntudesktop.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.ubuntu.com/download",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/OPPO",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ucbjapan.com/about-ucb/summary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ucbjapan.com/about-ucb/locations/hq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai.ubudu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtls.ubudu.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.studocu.com/en-za/document/university-of-south-africa/university-of-south-africa/aom4801-jan-feb-2026-advanced-operations-management-case-study-imbokodo/153636082",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/ubudu",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/91247-32",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/ubudu/mxaspd6ki6t6gowd2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/ubudu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/ubudu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ubudu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ubudiutomo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_UbudU_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ubudu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/company/ubudu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ubudu_ubudu-ai-agents-transform-operations-with-activity-7338595649740861441-cIWQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/ubudu-mithun-bb7072318",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ubuntulinux/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ubudumichael.ubudu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ubudu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aime_mwizaa/status/2121839976107348057",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ubudu 日本 導入",
+   "results": [
+    "https://ubudu.com/",
+    "https://www.kkaneko.jp/tools/ubuntu/ubuntudesktop.html",
+    "https://ubudu.com/about-us",
+    "https://jp.ubuntu.com/download",
+    "https://www.kkaneko.jp/tools/linux/lubuntu.html",
+    "https://kapizou.hatenablog.com/entry/2025/05/04/155913",
+    "https://tanoike.com/install-ubuntu-desktop"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ubudu 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/OPPO",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.ucbjapan.com/about-ucb/summary",
+    "https://www.ucbjapan.com/about-ucb/locations/hq",
+    "https://unfudge.jp/",
+    "https://www.netapp.com/ja/company/",
+    "https://www.yupiteru.co.jp/dealer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ubudu Japan",
+   "results": [
+    "https://ubudu.com/",
+    "https://ubudu.com/about-us",
+    "https://ai.ubudu.com/",
+    "https://rtls.ubudu.com/",
+    "https://www.linkedin.com/company/ubudu",
+    "https://budojapan.com/",
+    "https://acs.ubudu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ubudu manufacturing customer case study",
+   "results": [
+    "https://ubudu.com/success-stories",
+    "https://ubudu.com/industries/",
+    "https://www.studocu.com/en-za/document/university-of-south-africa/university-of-south-africa/aom4801-jan-feb-2026-advanced-operations-management-case-study-imbokodo/153636082",
+    "https://www.featuredcustomers.com/vendor/ubudu",
+    "https://www.scribd.com/document/997442209/AOM4801-Jan-Feb-2026-examinatinon-Case-study-1",
+    "https://www.studocu.com/en-za/messages/question/11405346/case-study-ubuntu-manufacturing-ltd-ubuntu-manufacturing-ltd-a-leading-manufacturing-company",
+    "https://www.mckinsey.com/about-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ubudu white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ubudu founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/91247-32",
+    "https://www.thecompanycheck.com/company/b/ubudu/mxaspd6ki6t6gowd2",
+    "https://www.caplight.com/company/ubudu",
+    "https://www.cbinsights.com/company/ubudu",
+    "https://tracxn.com/d/companies/ubudu/__6BmoiMTo-8tJsPavgzF5iM_YnCJnzwxWMVIiTjvvTjo",
+    "https://rocketreach.co/ubudu-profile_b5e1f4e7f42e74a3",
+    "https://www.zoominfo.com/c/ubudu/408869266"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ubudu",
+   "results": [
+    "https://note.com/flat9_yuki",
+    "https://note.com/ittemile_074/n/n79d6ce67c2bc",
+    "https://note.com/kokoroinn/n/n217432347041",
+    "https://note.com/hayaco33/n/n85fe65bee13a",
+    "https://note.com/tamachamo/n/n8d1ba5b6c84f",
+    "https://note.com/loveuko/n/ne296f94c6882",
+    "https://note.com/local_ai/n/n5f83eb23b0c9?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ubudu",
+   "results": [
+    "https://x.com/ubudu",
+    "https://x.com/ubudiutomo",
+    "https://x.com/_UbudU_",
+    "https://x.com/ubuntu_mate",
+    "https://x.com/ubuntubudgie",
+    "https://x.com/ubuntu",
+    "https://x.com/omgubuntu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ubudu",
+   "results": [
+    "https://www.linkedin.com/company/ubudu",
+    "https://pl.linkedin.com/company/ubudu",
+    "https://www.linkedin.com/posts/ubudu_ubudu-ai-agents-transform-operations-with-activity-7338595649740861441-cIWQ",
+    "https://in.linkedin.com/in/ubudu-mithun-bb7072318",
+    "https://fr.linkedin.com/in/francoiskruta",
+    "https://pl.linkedin.com/in/mgasztold",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ubudu",
+   "results": [
+    "https://www.facebook.com/ubuntulinux/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/ubudumichael.ubudu/",
+    "https://www.facebook.com/ubudu.lt/",
+    "https://www.facebook.com/Ubudu-SAS-109938028279233/",
+    "https://www.facebook.com/ubudu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ubudu note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ubudu.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ubudu.com/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ubudu X 投稿",
+   "results": [
+    "https://x.com/ubudu",
+    "https://ubudu.com/",
+    "https://x.com/aime_mwizaa/status/2121839976107348057",
+    "https://www.youtube.com/channel/UC5JYyxxAkwl5wzOqPeaZaoQ",
+    "https://x.com/ubudiutomo",
+    "https://x.com/_UbudU_",
+    "https://www.youtube.com/@Ubudu2",
+    "https://rtls.ubudu.com/",
+    "https://acs.ubudu.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

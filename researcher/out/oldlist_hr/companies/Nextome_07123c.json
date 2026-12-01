@@ -1,0 +1,918 @@
+{
+ "name": "Nextome",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T11:24:48.737736+00:00",
+ "official_url": "https://nextome.com/asset-tracking",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Anti-theft protection",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of continuous automatic inventory of your asset, real-time location visibility, and comprehensive information about their usage and service status.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Our powerful proprietary software collects data and provides accurate position through machine learning.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "A network node that acts as the anchor of the infrastructure: it receives BLE signals, processes them with the localization engine, and sends position data to application services and dashboards.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "These small devices can be attached to objects and assets to provide their real-time location by sending data to the gateway.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "A powerful tool to easily manage both the hardware infrastructure and the map details (anchors, beacons, navigation paths, point of Interests), enable location-based services (fencing areas, proximity notifications) and visualize real time and historical data thanks to Nextostats.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Nextome Hub Web allows an easy management of any map detail leaving users with different users profiles free to add, modify and delete paths for Navigation, Points of Interest, fencing areas, rooms and activate location based events, like proximity notifications.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Nextome stores data and provides visibility with several degrees of accuracy that comply with privacy and labor control laws, like GDPR, and union agreements.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Enable an interoperable data ecosystem: through REST APIs and MQTT, data can be integrated with third-party tools (applications, enterprise systems, BI platforms) to extend analytics and reporting capabilities.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "See our Nextome Hub Web video guide",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Sistema di tracciabilità dei prodotti negli impianti di produzione.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Nextome's solution is on Azure infrastructure, and in addition to our software component we will provide our prospects with advice on how to configure a new Azure instance to host our service. The architecture of our services uses Azure virtual machines and it is essential that this is done for the activation of the Nextome SDK and Web Hub.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/nextomesrl1682500970542.nextome_sas",
+    "pass": 3
+   },
+   {
+    "quote": "Improvements on map's contents.",
+    "url": "https://apps.apple.com/jp/app/nextome-indoor-positioning/id1165089003",
+    "pass": 3
+   },
+   {
+    "quote": "Improved position calculation",
+    "url": "https://apps.apple.com/jp/app/nextome-indoor-positioning/id1165089003",
+    "pass": 3
+   },
+   {
+    "quote": "Improved positioning and bugfix",
+    "url": "https://apps.apple.com/jp/app/nextome-indoor-positioning/id1165089003",
+    "pass": 3
+   },
+   {
+    "quote": "Fincons and Nextome: Practical Use Cases in Manufacturing",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary Solutions",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Fincons & Nextome: Practical Use Cases in Manufacturing",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "The partnership between Fincons Group and Nextome, an Italian company that provides advanced RTLS and indoor positioning solutions, was based on open innovation, reducing time to market and providing clients with new tools and opportunities.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "In this blog, we’ll briefly cover some practical use cases to give you an idea of some of Nextome’s possible applications in the manufacturing sector.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": ", now discover some practical uses of Nextome’s innovative solution!",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome’s simple but effective solution has since evolved and is proving extremely popular in the manufacturing sector where it helps deliver reliable end-to-end tracking from production to supply chain, right to the final customer by combining Radio Frequency Identification (RFID), Bluetooth Low-Energy (BLE), Near Field Communication (NFC) and Global Positioning System (GPS) technologies.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturing sector need to keep track of multiple variables from each single step in the production process through to events during transportation and delivery.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Every country has different needs, requirements and regulations, and that’s why some products are manufactured in a specific way as they are destined to a specific market.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "However, some products destined to one geographical area sometimes end up being sold on a different one, causing problems for everyone: there will be less product available where originally planned, while companies might end up having issues if their product don’t comply with local regulations.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome’s solution allows manufacturers to provide every item with an internal RFID, and to track them from production plant to final destination",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "to set up check points to verify compliance with mandatory personal protective equipment in building sites for example, but it also allows companies to monitor dangerous or sensitive areas, by restricting or allowing access to specific workers at any given time",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "While Nextome’s solution has many applications in accident prevention and helping to comply with occupational safety regulations, it can also shed light on the conditions during which an accident or malfunction happened, thus avoiding long investigations and costly lawsuits.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Personal Data and GDPR compliance",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "As for any solution involving data collection, Nextome needs to comply with national and international data protection regulations.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "is completely anonymized to guarantee privacy and regulatory compliance no matter where or when your products are destined.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "One product, multiple uses",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "that can be easily adapted to current and future needs making it the ideal tool for companies that need to track production, transportation, safety measures, and much more, no matter their sector.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond the Pilot: Scaling AI in Procurement",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a location intelligence system designed to enable indoor positioning, navigation, and tracking. The company's system offers advanced internal wayfinding, asset tracking, and people monitoring features, enabling businesses in healthcare, manufacturing, and retail to improve operational efficiency and spatial intelligence.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "01-Apr-2014",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Prato Industrial Smart Accelerator",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Is Nextome a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Apple, Beaconinside, Ericsson, Gipstech, Google, HERE, HPE, Mazemap, Micello, Microsoft, Nextome, Pinmicro, Pointr, Spreo, Zebra.",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Forklifts, industrial trucks, robots, pallets, containers and other work equipment",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting one of the most advanced plants in the world to reach a new degree of efficiency.",
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Fincons and Nextome: Practical Use Cases in Manufacturing",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Fincons & Nextome: Practical Use Cases in Manufacturing",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "In this blog, we’ll briefly cover some practical use cases to give you an idea of some of Nextome’s possible applications in the manufacturing sector.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome’s simple but effective solution has since evolved and is proving extremely popular in the manufacturing sector where it helps deliver reliable end-to-end tracking from production to supply chain, right to the final customer by combining Radio Frequency Identification (RFID), Bluetooth Low-Energy (BLE), Near Field Communication (NFC) and Global Positioning System (GPS) technologies.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturing sector need to keep track of multiple variables from each single step in the production process through to events during transportation and delivery.",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome’s solution allows manufacturers to provide every item with an internal RFID, and to track them from production plant to final destination",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Global BU Manufacturing General Manager, Director of Competence Center SAP",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Agentic AI: The Evolution of Autonomous Manufacturing",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a location intelligence system designed to enable indoor positioning, navigation, and tracking. The company's system offers advanced internal wayfinding, asset tracking, and people monitoring features, enabling businesses in healthcare, manufacturing, and retail to improve operational efficiency and spatial intelligence.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Prato Industrial Smart Accelerator",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Mail: info@nextome.com",
+    "url": "https://omlox.com/nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us to discover more",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "nextome | Microsoft Marketplace — Nextome's solution is on Azure infrastructure, and in addition to our software component we will provide our prospects with advice on how to configure a new Azure instance to host our service.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/nextomesrl1682500970542.nextome_sas",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome | Sistema di localizzazione indoor in tempo reale — La tecnologia Nextome si adatta a molteplici scenari, offrendo flessibilità e controllo per soddisfare esigenze diverse di visibilità sugli spazi. Esplora le nostre soluzioni di indoor positioning, people tracking e asset tracking.",
+    "url": "https://nextome.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome Indoor Positioning」をApp Storeで日本語特化LLM完全比較ガイド2026：源内・ELYZA・SWALLOWからGPT-5.5/...Nextome - Simple and Powerful: omloxNextome - LinkedIn 日本【独占】累計407億円調達のnewmo青柳 ... - CNET Japan — Nextome Indoor Positioning is a free application for testing with Nextome's technology. The goal of the app is to show an example of the features offered by the Nextome SDK. May 29, 2026 · 源内・ELYZA・SWALLOW等の国産日本語特化L",
+    "url": "https://apps.apple.com/jp/app/nextome-indoor-positioning/id1165089003",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome - Simple and Powerful: omlox — That’s why we designed Nextome, a simple and powerful solution allowing you to create indoor and outdoor GPS and relying on off-the-shelf hardware like iBeacons, Eddystone Beacons and iOS and Android smartphones (supporting Bluetooth 4.0 BLE technology and AoA).",
+    "url": "https://omlox.com/nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome - LinkedIn 日本 — In Nextome, we strive to create a seamless integration between inner and outer space. And we do it by creating cutting-edge indoor navigation and positioning systems that make spaces smarter and...",
+    "url": "https://jp.linkedin.com/company/nextome",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | Nextome – Indoor Positioning and RTLS Solution — Nextome is a leader in indoor positioning and RTLS solutions for companies and smart spaces: innovation, safety, and process optimization in a single partner.",
+    "url": "https://nextome.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "R&D and Innovation | Nextome – Indoor Positioning and RTLS ... — Nextome innovates indoor positioning and RTLS every day, collaborating with companies, universities, and research centers worldwide.",
+    "url": "https://nextome.com/innovation",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Nextome – Indoor Positioning and RTLS in Action — Discover Nextome’s case studies: real-world examples of indoor positioning and RTLS improving safety, efficiency, and user experience in companies and public spaces.",
+    "url": "https://nextome.com/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Fincons - Nextome — Nextome in partnership with Fincons Group (award-winning IT business consultancy with 40 years of experience in IT Business Consulting and System Integration) have been involved in the design and implementation of a product traceability system in a manufacturing plant.",
+    "url": "https://nextome.com/en/case-studies/fincons/",
+    "pass": 3
+   },
+   {
+    "quote": "Fincons & Nextome: Practical Use Cases in Manufacturing10 Manufacturing Case Studies [Detailed Review] [2026]Fincons and Nextome: Practical Use Cases in ManufacturingInfor Customer Reviews & Success StoriesSuccess stories | Siemens — Sep 7, 2022 · The partnership between Fincons Group and Nextome, an Italian company that provides advanced RTLS and indoor positioning solutions, was based on open in",
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "pass": 3
+   },
+   {
+    "quote": "Fincons and Nextome: Practical Use Cases in Manufacturing — 11mo Nextome & Fincons Group practical use case in #manufacturing Antonio De Girolamo University and Institutional Relations Group Director at Fincons Group 11mo",
+    "url": "https://www.linkedin.com/posts/coluccidomenico_fincons-and-nextome-practical-use-cases-activity-7053680103293075457-6vfn",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome 2026 Company Profile: Valuation, Funding & Investors ...Nextome – Competitor List & Expansion Signals – 2026Nextome: Revenue, Competitors, Alternatives - GrowjoNextome - Crunchbase Company Profile & FundingNextome: 19 Tools Behind $6M Revenue [2026] | TechList.aiNextome — Funding, Investors & Team | SeedtableNextome - 2025 Company Profile, Funding & Competitors - Tracxn — Information on va",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome – Competitor List & Expansion Signals – 2026 — Discover Nextome's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome: Revenue, Competitors, Alternatives - Growjo — Nextome was born to solve the problems of the people, replacing the paper maps, it eliminates the hassle of checking signs, it allows targeted couponing and advertising everything with their own smartphones.",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome - Crunchbase Company Profile & Funding — Nextome is the most advanced RTLS and indoor positioning solution that makes your venues smarter than ever. Thanks to our state-of-the-art indoor maps and positioning system, you can now make warehouses, malls, airports, stations, hospitals and all kinds of indoor spaces more accessible than before.",
+    "url": "https://www.crunchbase.com/organization/nextome-srls",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome: 19 Tools Behind $6M Revenue [2026] | TechList.ai — With a lean team of 26 generating $5.7M in revenue, Nextome operates at a massive efficiency ratio of ~$219k per employee. This isn't a startup burning cash on user acquisition; it's a precision B2B machine targeting high-value industrial contracts.",
+    "url": "https://techlist.ai/nextome.net",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Nextome has 17 total employees.",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "What is Nextome’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Nextome is",
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Nextome",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Nextome (@nextome) / Posts / X The new version of our website is online, an increasingly international platform where you can discover the features of @nextome 's technology and its use cases, get to know the team and consult all the updates on our products",
+    "url": "https://x.com/nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome App (@nextomeapp) / Posts / X Nextome App (@nextomeapp) - Posts - Official Nextome Twitter page. Indoor Navigation System | X (formerly Twitter)",
+    "url": "https://x.com/nextomeapp",
+    "pass": 3
+   },
+   {
+    "quote": "#nextome - Search / X See posts about #nextome on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/nextome",
+    "pass": 3
+   },
+   {
+    "quote": "amy spedding on X: \"#nextome ily @99_goonsquad\" / X Conversation amy spedding @SpeddingAmy #nextome ily @99_goonsquad 7:56 PM · Jul 15, 2018 · 1",
+    "url": "https://x.com/SpeddingAmy/status/1018585156771368960",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome (@nextome) / Posts / X The whole team of @nextome gives you his sincere wishes for a #Merry #Christmas and happy new year. We hope that 2022 will be a year of great challenges that we will try to meet with the same enthusiasm and the same passion as always.",
+    "url": "https://x.com/nextome",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nextome - LinkedIn Nextome | 1,888 followers on LinkedIn. Location-intelligence made easy | Nextome is the most advanced RTLS and indoor positioning solution that makes your venues smarter than ever.",
+    "url": "https://www.linkedin.com/company/nextome",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome | LinkedIn Nextome: Ispirazione e orientamento per il tuo futuro. | Next2me è un collettivo di giovani appassionati che ha come obiettivo principale la lotta alla dispersione scolastica in Italia, con una...",
+    "url": "https://it.linkedin.com/company/nextome1",
+    "pass": 3
+   },
+   {
+    "quote": "Fabio Ostuni - Nextome | LinkedInA new era of airport efficiency: discover Nextome's real ...Nextome Man Jobs in United States (11,000+ Open Roles) | LinkedIn#omloxhub #nextome #omlox #rtls #industry40 # ... - LinkedIn · Esperienza: Nextome · Formazione: Università LUM · Località: Bari · Più di 500 collegamenti su LinkedIn. Vedi il profilo di Fabio Ostuni su LinkedIn, una community professionale d",
+    "url": "https://it.linkedin.com/in/fabio-ostuni",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nextome | Conversano - FacebookNextome - FacebookNextome - NEW WEBSITE ONLINE NOW! The new version of...Nextome Carpet - FacebookManifest Nextome (@manifest.nextome) - FacebookNextome | Lima - FacebookNextome Carpet - Facebook Sep 22, 2026 · Nextome, Conversano. 3,679 followers · 19 were here. Location-intelligence made easy. Jul 3, 2014 · Nextome. 372 likes. Sharing community visita www.nextome.i",
+    "url": "https://www.facebook.com/nextomeapp/",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome - Facebook Jul 3, 2014 · Nextome. 372 likes. Sharing community visita www.nextome.it e iscriviti alla mailing list! NEXTOME PLATFORM'S COMING SOON!",
+    "url": "https://www.facebook.com/nextome.it/",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome - NEW WEBSITE ONLINE NOW! The new version of... Nextome is the most advanced RTLS and indoor positioning solution that makes your venues smarter than ever.",
+    "url": "https://www.facebook.com/nextomeapp/posts/1983726398481920/",
+    "pass": 3
+   },
+   {
+    "quote": "Nextome Carpet - Facebook Aug 6, 2026 · Nextome Carpet. 768 likes · 329 talking about this. Nextome Carpet Custom Carpets and Area Rugs For Homes, Offices, and Hotels We turn your ideas into...",
+    "url": "https://www.facebook.com/profile.php/?id=61560472531349",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nextome.com/en/solutions/asset-tracking/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/nextomesrl1682500970542.nextome_sas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/nextome-indoor-positioning/id1165089003",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omlox.com/nextome",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/NexTone",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://nextime-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/277874-83",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/nextome",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Nextome",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/nextome-srls",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nextome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nextomeapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/nextome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SpeddingAmy/status/1018585156771368960",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nextome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/nextome1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/fabio-ostuni",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nextomeapp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nextome.it/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nextomeapp/posts/1983726398481920/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61560472531349",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nextome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nextomeapp",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nextome 日本 導入",
+   "results": [
+    "https://marketplace.microsoft.com/ja-jp/product/nextomesrl1682500970542.nextome_sas",
+    "https://nextome.com/",
+    "https://apps.apple.com/jp/app/nextome-indoor-positioning/id1165089003",
+    "https://omlox.com/nextome",
+    "https://jp.linkedin.com/company/nextome",
+    "https://labmemo.com/llm-elyza-swallow-gpt-55-claude-comparison-guide-2026/",
+    "https://japan.cnet.com/article/35254593/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nextome 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://techno-controls.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nextome Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/NexTone",
+    "https://nextome.com/about",
+    "https://nextome.com/innovation",
+    "https://nextime-jp.com/",
+    "https://www.nex-tone.co.jp/en/",
+    "https://nx1.co.jp/",
+    "https://www.nex-tone.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nextome manufacturing customer case study",
+   "results": [
+    "https://nextome.com/en/case-studies/",
+    "https://nextome.com/en/case-studies/fincons/",
+    "https://www.finconsgroup.com/blog/business-insights/manufacturing/fincons-nextome-practical-use-cases-in-manufacturing.kl",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.linkedin.com/posts/coluccidomenico_fincons-and-nextome-practical-use-cases-activity-7053680103293075457-6vfn",
+    "https://www.infor.com/customer-stories",
+    "https://www.siemens.com/en-us/company/insights/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nextome white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.nutanix.com/partners/resellers",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nextome founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/277874-83",
+    "https://compworth.com/company/nextome",
+    "https://growjo.com/company/Nextome",
+    "https://www.crunchbase.com/organization/nextome-srls",
+    "https://techlist.ai/nextome.net",
+    "https://seedtable.com/companies/nextome",
+    "https://tracxn.com/d/companies/nextome/__aCJR1Se2pKJ5Sn324c8oWl1YLgfZQA2JFa217mqxpbg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nextome",
+   "results": [
+    "https://note.com/nextone_corp",
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/winracingclub",
+    "https://note.com/powerpoint_jp/n/nef4eb14dc50f",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nextome",
+   "results": [
+    "https://x.com/nextome",
+    "https://x.com/nextomeapp",
+    "https://x.com/hashtag/nextome",
+    "https://x.com/SpeddingAmy/status/1018585156771368960",
+    "https://x.com/",
+    "https://x.com/vincenzoden",
+    "https://x.com/Fla_Esposito/status/1580521757416427520"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nextome",
+   "results": [
+    "https://www.linkedin.com/company/nextome",
+    "https://www.linkedin.com/company/nexthome",
+    "https://it.linkedin.com/company/nextome1",
+    "https://it.linkedin.com/in/fabio-ostuni",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7072527040540815361/",
+    "https://www.linkedin.com/jobs/nextome-man-jobs",
+    "https://www.linkedin.com/posts/nextome_omloxhub-nextome-omlox-activity-7325806680963788801-PkVI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nextome",
+   "results": [
+    "https://www.facebook.com/nextomeapp/",
+    "https://www.facebook.com/nextome.it/",
+    "https://www.facebook.com/nextomeapp/posts/1983726398481920/",
+    "https://www.facebook.com/profile.php/?id=61560472531349",
+    "https://www.facebook.com/manifest.nextome/",
+    "https://www.facebook.com/nextomepe/",
+    "https://www.facebook.com/p/Nextome-Carpet-61560472531349/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nextome note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/nextone_corp",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.nex-tone.co.jp/company/about.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nextome X 投稿",
+   "results": [
+    "https://x.com/nextome",
+    "https://x.com/nextomeapp",
+    "https://nextome.com/",
+    "https://labomipost.com/",
+    "https://aiuomisns.moo.jp/2026/08/08/codex-x-post-workflow/",
+    "https://www.music-hearts.com/post/x-jasrac-copyright",
+    "https://www.xvideos.com/tags/素人-投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

@@ -1,0 +1,1594 @@
+{
+ "name": "Traxmate",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T11:29:22.560000+00:00",
+ "official_url": "https://traxmate.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Traxmate for Milestone XProtect Demo Signup",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Guard Management with Traxmate for Milestone XProtect",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "inside Milestone XProtect",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate indoor blind spots. Pinpoint officer duress alarms, click cameras to view video feeds, track and view live body-worn camera feeds, and verify patrol routes directly on 3D floor plans in the Milestone Smart Client.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated Video and Tracking for full Situational Awareness",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Video Surveillance Shows What Happened.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Tamper-proof 3D route playback, zone heatmaps, and automated patrol verification logs.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-configured operational workflows built for corrections, healthcare, campuses, and critical infrastructure.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "When a panic button is pressed, every second matters. Traxmate identifies the floor and room in real time, triggering Milestone alarm rules to automatically focus nearby cameras.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Synchronized Bodycam Video & Movement Trails",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Pair live body-worn video streams with real-time positioning. Monitor guard patrol paths across outdoor perimeters and indoor corridors without expensive sensor grids.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Low Hardware Footprint:",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our cloud or on-premises. We have multiple options adaptable to your needs.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our comprehensive features, APIs, and SDKs include AI-enhanced indoor and outdoor positioning, fusion location, 3D visualizations, geofencing, alerts, and more.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Be the first to know about new products and features",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "I agree to terms and conditions ( GDPR ) *",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate for Milestone XProtect",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Milestone XProtect Integration for Live Tracking | Traxmate",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate for Milestone XProtect Demo Signup",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Guard Management with Traxmate for Milestone XProtect",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Milestone XProtect Integration",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "See compatible tracker positions and open configured camera feeds in Milestone XProtect Smart Client. Check deployment requirements and plan a Traxmate pilot.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "See positions from compatible trackers beside live video in Milestone XProtect Smart Client. Open a configured camera feed from the map with Click&View.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "What does Traxmate do inside XProtect?",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate displays configured tracker positions on a map in XProtect Smart Client. Operators can open a configured live camera feed directly from the map with Click&View.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Map detail and update frequency depend on your positioning setup, device and network. Confirm building, floor or room context on representative routes.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Can we review trails and video together?",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask which history views are available in your Traxmate and XProtect setup. Searchable cross-system timelines, synchronised playback and combined evidence exports require separate release confirmation.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "How does it connect to XProtect in practice?",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "A compatible tracker supplies observations to Traxmate. Traxmate calculates the estimated position and the integration brings it into the XProtect Smart Client map view. Your installer maps the cameras and tests operator access.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "What should our XProtect integrator check?",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Share your XProtect edition and build, Smart Client version, operator permissions, map and camera configuration, and the devices and feeds you plan to connect. Confirm requirements before installing.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "if you already have a site and XProtect environment in mind.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Live tracker positions inside XProtect Smart Client",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate shows compatible tracked devices on the map alongside live video in XProtect Smart Client. For a security team’s day-to-day workflow, see",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "About Milestone XProtect",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Milestone XProtect is a video management system. Traxmate adds location context to supported workflows in XProtect Smart Client.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Check your XProtect setup",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Share your XProtect edition and build, Smart Client version and installation model.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Read More about Milestone XProtect",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": ", a compatible BLE-scanning tracker supplies indoor observations alongside the camera video.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "and validate the position updates from representative areas.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate for Milestone XProtect Demo Signup | Traxmate",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate for Milestone XProtect Demo Signup",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Guard Management with Traxmate for Milestone XProtect",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Test drive the Traxmate for Milestone XProtect demo. Request a download and login to the demo account.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate for Milestone XProtect DEMO account",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re interested in the live Traxmate for Milestone XProtect integration service, you can learn more and sign up",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Taiwan, Province of China",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "I agree to terms and conditions ( GDPR ) *",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Our cloud or on-premises. We have multiple options adaptable to your needs.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Our comprehensive features, APIs, and SDKs include AI-enhanced indoor and outdoor positioning, fusion location, 3D visualizations, geofencing, alerts, and more.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Be the first to know about new products and features",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Extend tracking beyond Wi-Fi range. Connect long-range LoRaWAN panic tags, worker badges, and Semtech LoRa Edge™ devices across entire campuses, industrial yards, and remote sites.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate displays configured tracker positions on a map in XProtect Smart Client. Operators can open a configured live camera feed directly from the map with Click&View.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Start with one site, an operator role, a small group of compatible trackers and mapped cameras. Test how quickly positions refresh, which map detail is useful and whether operators can open the intended feed.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "What accuracy and data do operators see?",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Test the integration against the XProtect build, Smart Client version and user roles your operators use.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Agree what your operators need to see, then test access, location updates and the hand-off from map to video before expanding.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose a representative area and have operators run the workflow in their usual Smart Client roles.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Verify the mapped feeds your operators can open.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/30-day-security-poc-package/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Power your emergency response with real-time emergency mustering and zone-based visibility across complex sites like factories, construction sites, mines, and offshore environments. ...",
+    "url": "https://traxmate.io/solutions/security/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern enterprise facilities run on electronic access control. Facilities managers spend significant budgets outfitting interior and exterior doorways with smart locks, RFID readers, and electrified strikes from manufacturers like Salto, Nedap, LenelS2, and ASSA ABLOY.",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "In hospitals, industrial manufacturing plants, psychiatric units, and corporate campuses, emergencies rarely take place directly in front of a badge reader. Incidents happen inside patient rooms, back storage corridors, remote plant mezzanines, and stairwells.",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "A prolonged safety search halts plant operations, locks down wards, and pulls staff away from patient care or assembly lines",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "When nurses, guards, or field technicians feel that their distress calls go unanswered because the control room cannot find them, morale drops and turnover climbs",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "directly to operators",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": ". If a lock goes offline or reports low battery, Traxmate updates the door icon on the digital map to indicate stale data, preventing operators from relying on outdated lock telemetry during an evacuation",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": ". Traxmate ingests lock status updates, allowing operators to visualize lock states across expansive campuses on a single pane of glass",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of requiring operators to run Traxmate in an external web browser and the VMS in a separate workstation client, the Traxmate digital twin embeds directly inside the Milestone Smart Client or Genetec Security Desk",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Heavy industrial plants and critical infrastructure",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Chemical plants,",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing facilities",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": ". Operators track staff movements across building exits and outdoor walkways, linking outdoor GPS coordinates with indoor BLE and Wi-Fi tracking",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": ". Tracking high-value portable diagnostic tools, calibration devices, and industrial tools prevents loss, eliminates redundant replacement purchases, and cuts wasted search hours across shifts",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Staff turnover is a major expense for hospitals, correctional institutions, and industrial plants",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Electronic access control systems verify identity at fixed doors, but they leave security operators blind once someone moves through the entrance.",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "When an alarm triggers, Traxmate pins the user’s location on an interactive map, displays surrounding door states, and triggers the VMS to pop up the nearest camera feed automatically. Operators see the situation in seconds without switching software tools.",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Can operators control incidents inside our Video Management System (VMS)?",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "detention centers, psychiatric units, and industrial security operations,",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact Traxmate to review needs and plan deployment for your facility or other high-risk environments such as detention centers, psychiatric units, or industrial security operations.",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "See how security operators can locate guards, verify incidents through live video and coordinate the fastest response – all with a better understanding of what is happening across the facility.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Without indoor location information, security operators may have to spend valuable time identifying the correct floor, finding the nearest camera and working out which guard can provide assistance.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate provides indoor and outdoor positioning, helping operators follow guards as they move through buildings, corridors and surrounding areas.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of relying on the last known GPS position or radio communication, operators can use location information to understand where personnel are and how they are moving.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "provide a more intuitive view of buildings, floors and indoor spaces. Operators can understand where guards are located within the building and follow their movements across different levels.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Combined with indoor positioning, this gives security operators important context for coordinating an appropriate response.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Location information tells operators where an incident is happening. Video helps them understand what is happening.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators can check relevant camera footage, assess the situation and make more informed decisions about the assistance required.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of trying to describe a location over the radio, operators can help responding personnel navigate directly to the incident.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "With a building-wide view, operators can follow the response, coordinate additional assistance and maintain an overview of activity across different floors.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Give operators a better overview of available personnel and ongoing responses.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "It helps operators understand where personnel are inside and outside a facility. Combined with video, this provides context for investigating incidents and coordinating assistance.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "They show the relationship between floors and indoor spaces, helping operators understand a guard's location in a multi-storey building.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Location information shows where an incident is happening. Relevant video helps operators assess what is happening and decide what assistance is required.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Power your emergency response with real-time emergency mustering and zone-based visibility across complex sites like factories, construction sites, mines, and offshore environments.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Emergency situations in large and complex environments, such as factories, office complexes, mines, and other offshore facilities, demand speed, structure, and certainty. Yet many evacuation procedures still depend on outdated tools like paper checklists or static badge readers, which are too slow and unreliable when lives are on the line.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Manual headcounts are vulnerable to stress, miscommunication, and mistakes, especially in high-risk environments like factories, mines, or offshore facilities.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "to schedule a consultation. Discover how real-time mustering and zone-based tracking can help you improve emergency response, ensure compliance, and protect lives across factories, mines, offshore facilities, or any other high-risk environment.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "pass": 1
+   },
+   {
+    "quote": "– A proven platform used by government, emergency services, and critical infrastructure.",
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate IoT SIM Tracking for Network Operators",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   },
+   {
+    "quote": "Traxmate acts as the centralized platform for safeguarding remote and lone workers across industrial sites, offshore operations, and high-risk field environments. The platform connects to a range of",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   },
+   {
+    "quote": "—ideal for vessels, tunnels, or complex industrial facilities. Using Combain’s indoor positioning in another system resulted in an",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Are alerts and camera automation part of the current release?",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Share your use case, floor plans and users. Arrange wired Ethernet for the gateway and local help with physical installation.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/30-day-security-poc-package/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/30-day-security-poc-package/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/30-day-security-poc-package/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/",
+    "pass": 1
+   },
+   {
+    "quote": ". Responders arrive at the scene while an incident is small, preventing serious violence or damage",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "With Traxmate linked to smart access credentials, healthcare workers carry silent panic buttons on their wearable badges",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": ". Response teams arrive at the right door without shouting room numbers over overhead intercoms",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "During an active security alert, campus safety officers need to know which students or employees remain inside specific wings",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Officers carry wearable or portable devices, typically using LoRaWAN.",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "Knowing where help is needed is only part of the challenge. Responding personnel also need to find the location quickly.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": ", location intelligence can become part of the security operator's existing working environment.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "from staff-carried trackers, our platform automatically counts how many people remain in, or have exited, critical zones during an emergency. The result is",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Using location-enabled devices carried by personnel from any hardware supplier, the Traxmate platform determines whether individuals are inside or outside",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "By instantly visualizing whether employees are still within the zone—indoors or outdoors—and how many remain, Traxmate enables fast, efficient emergency mustering. This not only enhances personnel safety but also reduces costs and ensures compliance with safety regulations",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Staff carry location-enabled trackers that send continuous signals. Traxmate detects whether they are inside or outside geofenced zones and updates the dashboard in real time.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Staff carry location-enabled devices. Traxmate detects presence within or outside zones and updates headcounts continuously in a cloud dashboard.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "Morale suffers when employees feel unsupported in high-pressure situations.",
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Staff can calmly assess the situation, restrict access, initiate lockdown procedures if needed, and guide emergency responders directly to the scene, often before they arrive.",
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "pass": 1
+   },
+   {
+    "quote": "A Remote Worker Safety Solution is a real-time system that helps protect employees working alone or in high-risk, isolated environments—such as utility sites, offshore vessels, or remote field locations.",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   },
+   {
+    "quote": ", and a loss of trust among clients and employees.",
+    "url": "https://traxmate.io/solutions/security/service-level-compliance-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/security/service-level-compliance-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/security/service-level-compliance-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-in-logistics/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-in-logistics/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/asset-tracking/construction-asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/asset-tracking/construction-asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "In highly regulated industries, asset availability is no longer just a matter of efficiency—it’s a matter of compliance. Whether it’s a defibrillator that must be available at a moment’s notice in a hospital, or a wheelchair that must be returned intact to a passenger at the airport, the consequences of lost, misplaced, or overdue equipment now carry",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Air Carrier Access Act (ACAA)",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "mandates that airlines properly handle and track passenger mobility aids. Since 2019, large carriers have been required to submit",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "FAA and EASA require that safety equipment be present, functional, and up to date before takeoff. The U.S. Air Carrier Access Act mandates proper handling and tracking of mobility aids. Large carriers must report monthly wheelchair losses or damage to the U.S. Department of Transportation. More than 11,000 cases were reported in 2023.",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "30+ Employees",
+    "url": "https://traxmate.io/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://traxmate.io/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://traxmate.io/about/",
+    "pass": 1
+   },
+   {
+    "quote": "YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF YOUR COMPANY, EMPLOYER, OR OTHER LEGAL ENTITY (“CUSTOMER”), AND YOU REPRESENT AND WARRANT YOU HAVE THE AUTHORITY TO DO SO. IF YOU DO NOT HAVE THE AUTHORITY TO ENTER INTO THIS AGREEMENT, OR IF YOU DO NOT ACCEPT THE TERMS OF THIS AGREEMENT, YOU MUST NOT USE THE TRAXMATE OFFERING(S).",
+    "url": "https://traxmate.io/about/terms-of-service/",
+    "pass": 1
+   },
+   {
+    "quote": "ANY ACCESS AND USE FOR TRIAL PURPOSES IS PROVIDED “AS IS” AND TRAXMATE PROVIDES NO SERVICE LEVEL AVAILABILITIES (SLAs), WARRANTIES, OR INDEMNIFICATION FOR SUCH TRIALS. ANY CUSTOMER DATA ENTERED OR CONFIGURATIONS OF THE SAAS DURING THE TRIAL PERIOD WILL NOT BE STORED OR AVAILABLE AFTER THE TRIAL PERIOD.",
+    "url": "https://traxmate.io/about/terms-of-service/",
+    "pass": 1
+   },
+   {
+    "quote": "7.4 Surviving Provisions. The following provisions will survive and remain in effect after termination of the Agreement: Grant of Rights and Restrictions; Ownership and Confidentiality; Fees, Duration, and Payment; Term and Termination; Warranty Disclaimer; Limitation of Liability; General Provisions; and Definitions.",
+    "url": "https://traxmate.io/about/terms-of-service/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "We couldn’t send your request. Please try again or email Traxmate Support at support@traxmate.io.",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/30-day-security-poc-package/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/30-day-security-poc-package/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Alerts can be dispatched via SMS, email, alert beacons, sirens, facility control panels, or Traxmate’s web console, reducing response time.",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Alerts sent via app, email, SMS, or to integrated platforms (e.g. command center dashboards).",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/security/service-level-compliance-monitoring/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-in-logistics/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/asset-tracking/construction-asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/about/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/about/terms-of-service/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/securing-large-industrial-footprints/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to get your",
+    "url": "https://traxmate.io/solutions/tracking-integrations/3iot-sim-tracking-by-traxmate/",
+    "pass": 1
+   },
+   {
+    "quote": "By checking this box, I acknowledge that my email address will be stored by Traxmate per our",
+    "url": "https://traxmate.io/solutions/tracking-integrations/3iot-sim-tracking-by-traxmate/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "3.4 Partners. In the event Customer orders a TRAXMATE Offering through an authorized TRAXMATE partner or reseller, this Agreement, excluding this Section 3 and SLA credits, shall apply to Customer’s use of the TRAXMATE Offering.",
+    "url": "https://traxmate.io/about/terms-of-service/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Traxmate - we know where — We've gathered our extensive knowledge and experience into the Traxmate fusion location and tracking platform - the simplest and most powerful IoT tracking platform to implement and use.",
+    "url": "https://traxmate.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Indoor and outdoor positioning by Traxmate - Axis Communications — Traxmate integrates with Axis body worn cameras to provide their real-time location, both indoors and outdoors. Using AI-enhanced positioning and fusion location technologies, Traxmate determines the precise whereabouts of each camera wearer.",
+    "url": "https://www.axis.com/ja-jp/partner-finder/traxmate",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate」をApp StoreでJR東日本「タッチ不要の自動改札機」導入時期など明らかに まずモニタ...Traxmate - LinkedIn 日本Traxmate PlatformDeveloper Resources - Traxmate — With Traxmate’s new innovative positioning technology, seamless outdoor & indoor including floor! We are here to help you with a complete turnkey solution to keep track of your assets. JR東日本は11月10日、タッチしなくても通過できる自動改札システム「ウォークスルー改札」の導入スケジュールなどを発表した。首都圏の一部の駅で1年近く試行する「体験導入」を",
+    "url": "https://apps.apple.com/jp/app/traxmate/id1491014203",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - LinkedIn 日本 — Traxmate offers developers and organizations advanced geographical and situational awareness through innovative positioning tools, tracking capabilities, and data.",
+    "url": "https://jp.linkedin.com/company/traxmate/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate Platform — We've gathered our extensive knowledge and experience into the Traxmate fusion location and tracking platform - the simplest and most powerful IoT tracking platform to implement and use.",
+    "url": "https://traxmate.io/platform/",
+    "pass": 3
+   },
+   {
+    "quote": "Administrator - Traxmate — Manage users, devices & buildings – a complete IoT platform with fusion location and tracking all-inclusive",
+    "url": "https://traxmate.io/platform/administrator/",
+    "pass": 3
+   },
+   {
+    "quote": "Support and FAQ - Traxmate — Mar 11, 2026 · Need Help? Stuck with something? Get help by submitting a support ticket.",
+    "url": "https://traxmate.io/developer-resources/support/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - we know where — Traxmate remains the world’s most flexible hybrid RTLS and positioning platform. Access our developer APIs, LoRaWAN GNSS cloud resolvers, and SIM-based tracking capabilities for broader IoT solutions.",
+    "url": "https://traxmate.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - Onomondo — Traxmate is a cloud-based IoT tracking platform that delivers real-time indoor and outdoor location intelligence. With SIM-based tracking, seamless integration, and hardware-agnostic design, Traxmate offers the fastest path to accurate, scalable tracking—no GPS or firmware changes needed.",
+    "url": "https://onomondo.com/partner/traxmate/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate — Do not have an account? Contact Sales.",
+    "url": "https://online.traxmate.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - Crunchbase Company Profile & FundingTraxmate - Products, Competitors, Financials, Employees ...Traxmate - Overview, News & Similar companies | ZoomInfo.comAbout us - TraxmateTraxmate - we know whereTrax 2026 Company Profile: Valuation, Funding & Investors ...Trax – Industry Ranking & Company Valuation – 2026 — Traxmate provides a complete tracking solution for employee safety and effici",
+    "url": "https://www.crunchbase.com/organization/traxmate",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - Products, Competitors, Financials, Employees ... — Traxmate serves sectors that require tracking solutions, including safety and security services, network operators, and organizations looking to integrate location-aware capabilities into their products or services. It was founded in 2020 and is based in Lund, Sweden.",
+    "url": "https://www.cbinsights.com/company/traxmate",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - Overview, News & Similar companies | ZoomInfo.com — Jun 21, 2022 · View Traxmate (www.traxmate.io) location in Skane, Sweden , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/traxmate/557170720",
+    "pass": 3
+   },
+   {
+    "quote": "About us - Traxmate — Traxmate was spun out from Combain, which was established in 2009 and built one of the world’s largest positioning databases. Traxmate began as a project at Combain in 2017 and later became a separate company.",
+    "url": "https://traxmate.io/about/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Combain (@combain) / X Indoor Positioning For indoor positioning, Combain is now also offering a new product called Traxmate. A complete indoor tracking solution with apps and tools for making indoor surveys for accurate indoor positioning.",
+    "url": "https://x.com/combain",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Traxmate - LinkedIn Traxmate offers developers and organizations advanced geographical and situational awareness through innovative positioning tools, tracking capabilities, and data.",
+    "url": "https://www.linkedin.com/company/traxmate/",
+    "pass": 3
+   },
+   {
+    "quote": "#3dmapping #indoorpositioning #facilitysecurity # ... - LinkedIn Floor 2 and floor 5 can share the same position on a flat map. For a dispatcher coordinating a response, the vertical difference matters. Traxmate's 2D and 3D Live Maps give tracked positions a ...",
+    "url": "https://www.linkedin.com/posts/traxmate_3dmapping-indoorpositioning-facilitysecurity-activity-7533078183802277888-Kgha",
+    "pass": 3
+   },
+   {
+    "quote": "Rikard Windh – COO Combain / COO Traxmate | LinkedInTraxmate Cloud for LoRaWAN® | Traxmate - LinkedIn#livemaps #indoorpositioning #iot #digitaltwin #traxmate ...#locationintelligence #3dmaps #iot #facilitymanagement # ...#milestonesystems #physicalsecurity #videosurveillance # ... COO Combain / COO Traxmate · Entrepreneur with strong focus on mobile industry. Business Development. International Sa",
+    "url": "https://se.linkedin.com/in/rikardwindh",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate Cloud for LoRaWAN® | Traxmate - LinkedIn Using the Traxmate IoT tracking platform, operations teams can deploy cloud-side GNSS resolving for Semtech LoRaWAN devices.",
+    "url": "https://www.linkedin.com/posts/activity-7447629336964304896-Ufbb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Traxmate | Lund - Facebook May 15, 2025 · Traxmate, Lund. 131 likes. Traxmate offers developers and organizations advanced geographical and situational awareness through innovative positioning...",
+    "url": "https://www.facebook.com/traxmate/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - Traxmate is a complete enterprise asset... | Facebook Mar 12, 2021 · Traxmate is a complete enterprise asset tracking platform! With the newest 3D Indoor Positioning Technology Our solution lets you locate an asset...",
+    "url": "https://www.facebook.com/traxmate/posts/traxmate-is-a-complete-enterprise-asset-tracking-platformwith-the-newest-3d-indo/492091105500585/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - Traxmate is a powerful and convenient... - Facebook Jan 31, 2022 · Traxmate is a powerful and convenient cloud-based tracking system that allows you to track the location of assets in real-time via the web or a dedicated smartphone app.",
+    "url": "https://www.facebook.com/traxmate/posts/traxmate-is-a-powerful-and-convenient-cloud-based-tracking-system-that-allows-yo/700800071296353/",
+    "pass": 3
+   },
+   {
+    "quote": "Traxmate - Traxmate IoT Tracking solutions gives systems ... Jan 5, 2022 · Traxmate IoT Tracking solutions gives systems integrators, manufacturers and mobile network operators the edge they’re looking for. In each sector, our...",
+    "url": "https://www.facebook.com/traxmate/posts/traxmate-iot-tracking-solutions-gives-systems-integrators-manufacturers-and-mobi/684772312899129/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://traxmate.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/tracking-integration-signups/traxmate-for-milestone-xprotect-demo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/tracking-integrations/milestone-xprotect-integration/30-day-security-poc-package/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/rtls-integration-for-access-control-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/enhancing-officer-duress-systems-with-traxmate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/milestone-xprotect-guard-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/real-time-emergency-mustering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/panic-alarm-systems-for-school-safety-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/remote-worker-safety/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/security/service-level-compliance-monitoring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/asset-tracking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-in-logistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/asset-tracking/construction-asset-tracking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/asset-tracking/asset-tracking-regulatory-compliance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/about/terms-of-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/securing-large-industrial-footprints/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxmate.io/solutions/tracking-integrations/3iot-sim-tracking-by-traxmate/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.axis.com/ja-jp/partner-finder/traxmate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/traxmate/id1491014203",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/traxmate/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trakmate.co.in/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axis.com/ja-jp/partner-finder/traxmate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onomondo.com/partner/traxmate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://traxretail.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/traxmate",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/traxmate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/traxmate/557170720",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/combain",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/traxmate/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/traxmate_3dmapping-indoorpositioning-facilitysecurity-activity-7533078183802277888-Kgha",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/in/rikardwindh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/activity-7447629336964304896-Ufbb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/traxmate/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/traxmate/posts/traxmate-is-a-complete-enterprise-asset-tracking-platformwith-the-newest-3d-indo/492091105500585/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/traxmate/posts/traxmate-is-a-powerful-and-convenient-cloud-based-tracking-system-that-allows-yo/700800071296353/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/traxmate/posts/traxmate-iot-tracking-solutions-gives-systems-integrators-manufacturers-and-mobi/684772312899129/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Traxmate 日本 導入",
+   "results": [
+    "https://traxmate.io/",
+    "https://www.axis.com/ja-jp/partner-finder/traxmate",
+    "https://apps.apple.com/jp/app/traxmate/id1491014203",
+    "https://jp.linkedin.com/company/traxmate/",
+    "https://traxmate.io/platform/",
+    "https://traxmate.io/developer-resources/",
+    "https://news.railway-pressnet.com/archives/93760"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Traxmate 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://traxmate.io/platform/administrator/",
+    "https://traxmate.io/developer-resources/support/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.trakmate.co.in/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://metras.jp/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Traxmate Japan",
+   "results": [
+    "https://traxmate.io/",
+    "https://traxmate.io/platform/",
+    "https://www.axis.com/ja-jp/partner-finder/traxmate",
+    "https://onomondo.com/partner/traxmate/",
+    "https://online.traxmate.io/",
+    "https://www.linkedin.com/company/traxmate/",
+    "https://online.v3.traxmate.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Traxmate manufacturing customer case study",
+   "results": [
+    "https://traxmate.io/",
+    "https://traxretail.com/case-studies/",
+    "https://traxmate.io/platform/",
+    "https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/case-studies.html",
+    "https://www.accountmate.com/casestudies-manufacturing/",
+    "https://webmobtech.com/casestudy/iot-device-tracking-solution-traxmate/",
+    "https://www.zoondia.com/wp-content/uploads/2025/04/CaseStudy_TrackMate.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Traxmate white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Traxmate founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/traxmate",
+    "https://www.cbinsights.com/company/traxmate",
+    "https://www.zoominfo.com/c/traxmate/557170720",
+    "https://traxmate.io/about/",
+    "https://traxmate.io/",
+    "https://pitchbook.com/profiles/company/58309-21",
+    "https://compworth.com/company/trax"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Traxmate",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/____kunnn/n/n022361343c96",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/closedalpha/n/n88be599390ae",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Traxmate",
+   "results": [
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/combain",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/MikeTriplett/status/2123174220696068132",
+    "https://x.com/CBSNews/status/2120906926334562753"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Traxmate",
+   "results": [
+    "https://www.linkedin.com/company/traxmate/",
+    "https://www.linkedin.com/posts/traxmate_3dmapping-indoorpositioning-facilitysecurity-activity-7533078183802277888-Kgha",
+    "https://se.linkedin.com/in/rikardwindh",
+    "https://www.linkedin.com/posts/activity-7447629336964304896-Ufbb",
+    "https://www.linkedin.com/posts/traxmate_livemaps-indoorpositioning-iot-activity-7475450161088045057--FlU",
+    "https://www.linkedin.com/posts/traxmate_locationintelligence-3dmaps-iot-activity-7472629128400375808-LNqh",
+    "https://www.linkedin.com/posts/activity-7503075011679776768-6cMq"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Traxmate",
+   "results": [
+    "https://www.facebook.com/traxmate/",
+    "https://www.facebook.com/traxmate/posts/traxmate-is-a-complete-enterprise-asset-tracking-platformwith-the-newest-3d-indo/492091105500585/",
+    "https://www.facebook.com/traxmate/posts/traxmate-is-a-powerful-and-convenient-cloud-based-tracking-system-that-allows-yo/700800071296353/",
+    "https://www.facebook.com/traxmate/posts/traxmate-iot-tracking-solutions-gives-systems-integrators-manufacturers-and-mobi/684772312899129/",
+    "https://www.facebook.com/traxmate/posts/get-full-control-of-all-your-devices-in-one-place-traxmate-is-an-end-to-end-asse/612244996818528/",
+    "https://www.facebook.com/traxmate/posts/traxmate-is-a-complete-enterprise-asset-tracking-platformmaintain-a-safe-workpla/236321377744227/",
+    "https://www.facebook.com/traxmate/posts/-unlock-seamless-indoor-outdoor-tracking-with-sensecap-t-1000-fully-integrated-i/778120130985741/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Traxmate note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Traxmate X 投稿",
+   "results": [
+    "https://traxmate.io/",
+    "https://online.v3.traxmate.io/",
+    "https://online.traxmate.io/",
+    "https://x.com/trackmate_io",
+    "https://x.com/07th_official/status/2126986366311616909",
+    "https://x.com/i/trending/2120565956866908282",
+    "https://x.com/Cremate_Ship/status/2126973068556058929"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

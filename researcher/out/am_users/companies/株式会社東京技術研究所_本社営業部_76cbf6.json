@@ -1,0 +1,997 @@
+{
+ "name": "株式会社東京技術研究所 本社営業部",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T11:18:24.040040+00:00",
+ "official_url": "http://www.tt-labo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "野本 嗣博",
+    "url": "https://www.tt-labo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社営業部】〒215-0033 神奈川県川崎市麻生区栗木2-1-12 【栗平工場】〒215-0031 神奈川県川崎市麻生区栗平2-16-6 アクセスマップ",
+    "url": "https://www.tt-labo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒215-0033 神奈川県川崎市麻生区栗木2-1-12",
+    "url": "https://www.tt-labo.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒215-0031 神奈川県川崎市麻生区栗平2-16-6",
+    "url": "https://www.tt-labo.co.jp/company/access/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場",
+    "value": "東北工場　岩手県花巻市 栃木工場　栃木県大田原市 町田工場　東京都町田市 R&Dセンター　神奈川県川崎市",
+    "url": "https://www.tt-labo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "306名（2021年10月現在）",
+    "url": "https://www.tt-labo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "298名",
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "理科学器用電熱加熱器の開発設計 産業用電熱加熱器の開発設計 温度制御器の開発設計・製造販売 断熱材、保温材の販売",
+    "url": "https://www.tt-labo.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "一部製品価格改定のお知らせ（デジタル温度コントローラー monoOne-120シリーズ）",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一部製品価格改定のお知らせ（シリコンベルトヒーター CRY型）",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品におけるリフラクトリーセラミックファイバー（RCF）の使用状況は、早見表をご確認ください",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "化学的な分析や放射能測定などに使われる製品",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置に使われる産業用・工業用製品",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "削減に貢献している製品・技術を川崎市が認定する制度です",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "8分類・37製品を掲載しています",
+    "url": "https://www.tt-labo.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "クリーンルームでの使用を目的に開発した製品です",
+    "url": "https://www.tt-labo.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "マントルヒーターの製品一覧です（10製品）",
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "クリーンルームでの使用を目的に開発した製品です",
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "保温カバー・断熱材の製品一覧です（4製品）",
+    "url": "https://www.tt-labo.co.jp/products/insulation/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/insulation/",
+    "pass": 1
+   },
+   {
+    "quote": "リボンヒーターの製品一覧です（6製品）",
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンヒーターの製品一覧です（3製品）",
+    "url": "https://www.tt-labo.co.jp/products/silicon-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/silicon-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "フィルムヒーターの製品一覧です（2製品）",
+    "url": "https://www.tt-labo.co.jp/products/film-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/film-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "コントローラー・センサーの製品一覧です（10製品）",
+    "url": "https://www.tt-labo.co.jp/products/controller/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/controller/",
+    "pass": 1
+   },
+   {
+    "quote": "灰化炉・消臭脱煙装置の製品一覧です（2製品）",
+    "url": "https://www.tt-labo.co.jp/products/furnace/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/furnace/",
+    "pass": 1
+   },
+   {
+    "quote": "安全保護用品の製品一覧です（1製品）",
+    "url": "https://www.tt-labo.co.jp/products/safety/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名を選ぶと、仕様・型式・写真を掲載した詳細ページへ移動します",
+    "url": "https://www.tt-labo.co.jp/products/safety/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要求納期に対し、決められた期日までに製品の納品ができるように社内工程スケジュールを立案し、工程途中で問題が発生していないかのチェック及び全体的な管理をします",
+    "url": "https://www.tt-labo.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "一部製品価格改定のお知らせ（デジタル温度コントローラー monoOne-120シリーズ）｜株式会社東京技術研究所",
+    "url": "https://www.tt-labo.co.jp/news/20260718-price-revision/",
+    "pass": 1
+   },
+   {
+    "quote": "一部製品価格改定のお知らせ（デジタル温度コントローラー monoOne-120シリーズ）",
+    "url": "https://www.tt-labo.co.jp/news/20260718-price-revision/",
+    "pass": 1
+   },
+   {
+    "quote": "中東情勢の影響により、原油および石油化学製品を中心とした原材料ならびに関連資材価格が高騰しており、加えて主要サプライヤー各社より、納期の長期化ならびに段階的かつ継続的な価格改定の通達を受けております",
+    "url": "https://www.tt-labo.co.jp/news/20260718-price-revision/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、社内の合理化およびコスト削減により価格維持に努めてまいりましたが、企業努力のみで現行価格を維持することが困難な状況となったため、誠に不本意ながら、下記のとおり製品価格を改定させていただくこととなりました",
+    "url": "https://www.tt-labo.co.jp/news/20260718-price-revision/",
+    "pass": 1
+   },
+   {
+    "quote": "一部製品価格改定のお知らせ（シリコンベルトヒーター CRY型）｜株式会社東京技術研究所",
+    "url": "https://www.tt-labo.co.jp/news/20260401-price-revision/",
+    "pass": 1
+   },
+   {
+    "quote": "一部製品価格改定のお知らせ（シリコンベルトヒーター CRY型）",
+    "url": "https://www.tt-labo.co.jp/news/20260401-price-revision/",
+    "pass": 1
+   },
+   {
+    "quote": "米国向けの輸出製品で、ヒーターにUL規格の認定品を求められる場合に適しています",
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/ul/",
+    "pass": 1
+   },
+   {
+    "quote": "一部の製品に関してはサンプルをお出しすることが可能です（ガラスクロス、ガラスウール、ガラススリーブなど）",
+    "url": "https://www.tt-labo.co.jp/products/insulation/materials/tape/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名がわからない場合は、お使いになる用途から製品をお探しいただけます",
+    "url": "https://www.tt-labo.co.jp/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "化学的な分析や放射能測定などに使われる製品",
+    "url": "https://www.tt-labo.co.jp/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置に使われる産業用・工業用製品",
+    "url": "https://www.tt-labo.co.jp/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社東京技術研究所は、マントルヒーターの製造・販売に係わる全ての活動、製品及びサービスの環境影響を改善するために、次の方針に基づき環境マネジメント活動を推進して地球環境との調和を目指します",
+    "url": "https://www.tt-labo.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境影響を常に認識し、環境汚染の予防及び環境保護を推進するとともに環境マネジメント活動の継続的改善を図ります",
+    "url": "https://www.tt-labo.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境関連の法的及びその他の要求事項を順守します",
+    "url": "https://www.tt-labo.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境影響のうち、以下の項目を環境管理重点テーマとして取り組みます",
+    "url": "https://www.tt-labo.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "削減に貢献している製品・技術を川崎市が認定する制度です",
+    "url": "https://www.tt-labo.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "中東情勢の影響により、原油および⽯油化学製品を中⼼とした原材料ならびに関連資材",
+    "url": "https://www.tt-labo.co.jp/files/price-revision-2026-07.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "難な状況となったため、誠に不本意ながら、下記のとおり製品価格を改定させていただく",
+    "url": "https://www.tt-labo.co.jp/files/price-revision-2026-07.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "１． 対象製品および改定内容",
+    "url": "https://www.tt-labo.co.jp/files/price-revision-2026-07.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "【改定価格】対象製品リストよりご確認ください",
+    "url": "https://www.tt-labo.co.jp/files/price-revision-2026-07.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(35)",
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (35)",
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "pass": 3
+   },
+   {
+    "quote": "東京技術研究所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(35)",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■各種炉内サイズのラインナップをご用意しています",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "○処理容器に応じた製品ラインナップをご用意",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "◆◆只今動画にて、製品詳細をご覧いただけます",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社製品におけるリフラクトリーセラミックファイバー（RCF）の使用状況は、早見表をご確認ください",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維、石英繊維、セラミック繊維など各種取り揃えています",
+    "url": "https://www.tt-labo.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維、石英繊維、セラミック繊維など各種取り揃えています",
+    "url": "https://www.tt-labo.co.jp/products/insulation/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維、石英繊維、セラミック繊維など各種揃っています",
+    "url": "https://www.tt-labo.co.jp/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "何を何度に加熱・保温するのか、被加熱物の材質は何か",
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/cleanroom/",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ高温用 PH 1000℃ セラミック綿 - ○ GTC 550℃ ガラス ○ -",
+    "url": "https://www.tt-labo.co.jp/files/rcf-check-table.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "※ 特注品 PHH 1200℃ セラミック綿 - ○ GTE 400℃ ガラス ○ -",
+    "url": "https://www.tt-labo.co.jp/files/rcf-check-table.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（セラミック） SCBR 1260℃ セラミック - ○",
+    "url": "https://www.tt-labo.co.jp/files/rcf-check-table.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ボード SCBD 1260℃ セラミック - ○",
+    "url": "https://www.tt-labo.co.jp/files/rcf-check-table.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ペーパー SCPA 1260℃ セラミック - ○",
+    "url": "https://www.tt-labo.co.jp/files/rcf-check-table.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "形状・耐熱温度・電圧など、ご希望に合わせたオーダーメイドの製作も承ります",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "形状、耐熱温度、電圧などご希望に合わせたオーダーメイドで製作可能です",
+    "url": "https://www.tt-labo.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "配管のサイズに合わせて特注品対応も可能です",
+    "url": "https://www.tt-labo.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "形状・耐熱温度・電圧など、ご希望に合わせたオーダーメイドで製作いたします",
+    "url": "https://www.tt-labo.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "形状、耐熱温度、電圧などご希望に合わせたオーダーメイドで製作可能です",
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "配管のサイズに合わせて特注品対応も可能です",
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/",
+    "pass": 1
+   },
+   {
+    "quote": "特注品も短納期で製造しますので、ご相談ください",
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/high-temp/",
+    "pass": 1
+   },
+   {
+    "quote": "幅25・50・75・100mmの規格品があり、特注で他の幅も1mm単位で製作可能です",
+    "url": "https://www.tt-labo.co.jp/products/insulation/materials/tape/",
+    "pass": 1
+   },
+   {
+    "quote": "形状、耐熱温度、電圧などご希望に合わせたオーダーメイドで製作可能です",
+    "url": "https://www.tt-labo.co.jp/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "サイズも豊富で、特注品も短納期で製造しますので、ご相談ください",
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/cord/",
+    "pass": 1
+   },
+   {
+    "quote": "※ 特注品 PHH 1200℃ セラミック綿 - ○ GTE 400℃ ガラス ○ -",
+    "url": "https://www.tt-labo.co.jp/files/rcf-check-table.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "小ロット、試作承ります",
+    "url": "https://www.tt-labo.co.jp/files/order-cutting.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特にヒーターに関しては豊富な在庫があり、特注品も迅速な対応をお約束します",
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "pass": 3
+   },
+   {
+    "quote": "特注仕様も短納期で対応可能な、シリコンゴムを使用した柔軟性のあるヒーター",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "耐熱MAX1200℃！様々な形のマントルヒーターを単品からオーダーメイド",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種で在庫も豊富・特注品も短納期で製作可能！",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種で在庫も豊富・特注品も短納期で製作！",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造装置に使われる産業用・工業用製品",
+    "url": "https://www.tt-labo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "中央自動車道 調布ICより約10km",
+    "url": "https://www.tt-labo.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置に使われる産業用・工業用製品",
+    "url": "https://www.tt-labo.co.jp/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "実績としては、半導体製造装置、食品、理化学、医療、大学、射出成型など配管や容器の加熱、保温が必要な産業、工業の現場になります",
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "pass": 3
+   },
+   {
+    "quote": "■薬品・医療・食品・半導体業界や各研究所で実績多数",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体工場向けヒーターを作り続けてきたノウハウを生かし、",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、材料に半導体の害になるシロキサンは含まれておりません",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "クリーンルーム用ヒーター＆保温カバーは、ダストの発生を抑え、様々な形状に製造可能な事から薬品・医療・食品・半導体業界や各研究所において様々な実績がございます",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造装置の配管・各種真空装置の加熱に最適なジャケットタイプのマントルヒーター",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   },
+   {
+    "quote": "薄くて軽量なので、医療機器や分析機器など、小型軽量化が要求される部品として幅広く応用できます",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CONTROLLER &amp; SENSOR",
+    "url": "https://www.tt-labo.co.jp/products/controller/",
+    "pass": 1
+   },
+   {
+    "quote": "FURNACE &amp; DEODORIZER",
+    "url": "https://www.tt-labo.co.jp/products/furnace/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールの件名には「求人情報請求」を必ず入れてください",
+    "url": "https://www.tt-labo.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "メール本文には、次の3点を必ずご記入ください",
+    "url": "https://www.tt-labo.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "発信アドレス以外のメールアドレスで受信したい場合は、本文内に該当アドレスを明記してください",
+    "url": "https://www.tt-labo.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "http://www.tt-labo.co.jp/ E-mail：info@tt-labo.co.jp",
+    "url": "https://www.tt-labo.co.jp/files/order-cutting.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "東京技術研究所 | 企業情報 | イプロスものづくりアクセスマップ｜株式会社東京技術研究所株式会社東京技術研究所のカタログ・会社概要・製品情報 | Metoree株式会社東京技術研究所（東京都）の会社概要・役員 | Compalyze川崎市 : 40 株式会社東京技術研究所株式会社東京技術研究所 (東京都狛江市/未上場)の評判・口コミ・イン... — 東京技術研究所の企業情報や製品・サービス、関連カタログをご紹介。 東京技術研究所は、産業用・工業用ヒーター 及び熱処理機器（電気炉・消臭脱煙装置）の開発・製造・販売を行っております。 株式会社東京技術研究所 本社営業部（小田急多摩線 黒川駅より徒歩7分）と栗平工場（小田急多摩線 栗平駅より徒歩3分 ... 会社概要 株式会社東京技術研究所は、産業用ヒーターの開発から製造・販売を主な事業としている企業です。 創立は1978年で、神奈川県川崎市に",
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "pass": 3
+   },
+   {
+    "quote": "アクセスマップ｜株式会社東京技術研究所 — 株式会社東京技術研究所 本社営業部（小田急多摩線 黒川駅より徒歩7分）と栗平工場（小田急多摩線 栗平駅より徒歩3分 ...",
+    "url": "https://www.tt-labo.co.jp/company/access/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tt-labo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/insulation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/silicon-heater/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/film-heater/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/controller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/furnace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/safety/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/news/20260718-price-revision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/news/20260401-price-revision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/insulation/thermal-ribbon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/ul/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/controller/tcx-15f/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/stock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/high-temp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/tube-cover/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/insulation/materials/tape/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/controller/tg-11832/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/controller/tg-11833/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/controller/tg-11680/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/applications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/pipe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/mantle-heater/cleanroom/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/products/ribbon-heater/cord/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/company/environment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tt-labo.co.jp/files/rcf-check-table.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/files/order-cutting.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/files/price-revision-2026-07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/files/price-revision-2026-04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/ul-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/jacket-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/waterproof-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/pipe-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/cleanroom-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/ultra-high-temp-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/fitting-cloth-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/glassware-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/saving-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/extractor-mantle-heater-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/thermal-ribbon-01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tt-labo.co.jp/assets/img/products/insulation-cover-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tt-labo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/203913/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/203913/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyogiken.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tt-labo.jp/infomaker/otoiawase.php",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東京技術研究所 本社営業部 取扱製品 試作 小ロット",
+   "results": [
+    "http://tt-labo.co.jp/",
+    "https://mono.ipros.com/company/detail/203913/",
+    "https://mono.ipros.com/company/detail/203913/category/",
+    "https://metoree.com/companies/15464/",
+    "https://www.incom.co.jp/corporation/top.php?company_id=5041",
+    "https://jp.misumi-ec.com/vona2/maker/tokyo_technological_labo/",
+    "https://sia-tokyo.gr.jp/co-list/280"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京技術研究所 本社営業部 会社概要 事業内容",
+   "results": [
+    "https://www.tt-labo.co.jp/outline.html",
+    "https://mono.ipros.com/company/detail/203913/",
+    "https://www.tt-labo.co.jp/company/access/",
+    "https://metoree.com/companies/15464/",
+    "https://houjin.goo.to/corporations/8012401009223",
+    "https://compalyze.co.jp/company/8012401009223",
+    "https://www.city.kawasaki.jp/280/page/0000131970.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京技術研究所 本社営業部 お問い合わせ メール",
+   "results": [
+    "https://www.tt-labo.co.jp/contact/",
+    "https://www.tokyogiken.com/inquiry/",
+    "https://tt-labo.jp/infomaker/otoiawase.php",
+    "https://www.kougiken.co.jp/contact.html",
+    "https://tt-labo.jp/infomaker/otoiawase.php?phase=conf",
+    "https://www.tdk.com/ja/contact/index.html",
+    "https://www.jip-ts.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 東京技術研究所 本社営業部",
+   "results": [
+    "https://note.com/hgrx",
+    "https://note.com/",
+    "https://note.com/login",
+    "https://note.com/tokyo_tech",
+    "https://note.com/aruaruteitei/n/nddea6afa7136",
+    "https://note.com/takeshio/n/n92c27003ceac",
+    "https://note.com/marthay/n/n809900979e28"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 東京技術研究所 本社営業部",
+   "results": [
+    "https://x.com/tiri_koho",
+    "https://x.com/titechpi",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/tml_web",
+    "https://x.com/humilliatedTina",
+    "https://x.com/hashtag/apologies",
+    "https://x.com/UTokyo_IIS"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 東京技術研究所 本社営業部",
+   "results": [
+    "https://jp.linkedin.com/in/hayato-shinboh-0976a4141",
+    "https://jp.linkedin.com/in/賢治-大和田-b8812544",
+    "https://wv.linkedin.com/company/ベルフェイス株式会社",
+    "https://ca.linkedin.com/",
+    "https://aq.linkedin.com/jobs/view/【東京本社】グリーンカーボン事業の海外・国内向け新規営業／事業開発（新エネルギー課）-at-hanwa-co-ltd-4496284123",
+    "https://aq.linkedin.com/jobs/view/【東京-営業】マイナーメタル原料のグローバルサプライチェーン構築・トレーディング営業-at-hanwa-co-ltd-4486348848",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 東京技術研究所 本社営業部",
+   "results": [
+    "https://www.facebook.com/東京技術研究所-111933113616356/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/TOGI1919/",
+    "https://www.facebook.com/thornvilleumc/",
+    "https://www.facebook.com/TOGI1919/posts/本日6月20日より移転先事務所にて業務を開始いたしました当事務所でもお取引先様にはおなじみの看板にてお迎えいたします移転先東京都中央区銀座1-8-16-銀座アス/2700923216718438/",
+    "https://www.facebook.com/nittaxcorp/posts/この度弊社は本社ならびに営業部門を下記所在地に移転し業務を開始することになりましたなお東京営業部は東京営業所と名称変更になります-移転先-本社-103-0061/217278793534735/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京技術研究所 本社営業部 note 社長",
+   "results": [
+    "https://www.tt-labo.co.jp/outline.html",
+    "https://mono.ipros.com/company/detail/203913/",
+    "https://compalyze.co.jp/company/8012401009223",
+    "https://jobtalk.jp/companies/219878/answers?question_codes=president",
+    "https://www.ctie.co.jp/company/executive/",
+    "https://www.tokyogiken.com/corporate/",
+    "https://www.tokyogiken.com/corporate/profile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東京技術研究所 本社営業部 X 投稿",
+   "results": [
+    "https://www.tt-labo.co.jp/outline.html",
+    "https://www.tt-labo.co.jp/company/access/",
+    "https://mono.ipros.com/company/detail/203913/",
+    "https://arwrk.net/recruit/oksi6r5nkgaq80g/",
+    "https://works.aqsh.co.jp/jobs/midcareer/14140-06516461",
+    "https://jp.indeed.com/q-株式会社東京技術研究所-本社営業部-求人.html?vjk=c9c63d3e19b45f08",
+    "https://www.jti.co.jp/corporate/outline/office/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部6頁・検索9回）"
+ }
+}

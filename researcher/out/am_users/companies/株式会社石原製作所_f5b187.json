@@ -1,0 +1,1160 @@
+{
+ "name": "株式会社石原製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:14:39.978360+00:00",
+ "official_url": "http://ishihara-p.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "35名",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒176-0002 東京都練馬区桜台4-10-16 TEL：03-6914-6908（代表） FAX：03-6914-6909",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "川越第一工場 〒350-1159 埼玉県川越市中台2-19-1 TEL：049-238-0767 FAX：049-238-0768 川越第二工場（ドライクリーンルーム） 〒350-1151 埼玉県川越市今福1434-3 Sankyo Field 5号棟",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "機械加工及び次世代電池開発支援 自動車産業、航空宇宙産業、一般産業 等に関する切削加工 次世代電池開発支援及び部品加工",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主な業務内容",
+    "value": "アルミ・マグネシウム・ステンレスなどの金属をマシニングセンタで加工し、自動車試作部品・産業用ロボット部品・航空宇宙関連の精密部品などに仕上げます。 具体的には、機械の切削条件・工具のセッティング、基準出し・加工前の確認作業（機械では判断できない部分は手作業で対応）、加工後の簡易確認・測定を担当します。NCプログラムの作成は別の担当が行うため、加工に集中できます。 入社後は先輩社員が丁寧に指導。将来的には責任者として現場を担っていただくことを想定しています。",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "主な業務内容",
+    "value": "CAD/CAMソフトを使ってNCプログラムを作成し、工程を設計します。加工現場の担当者と密に連携しながら、精度を出すための段取りを机上で組み立てる役割です。 使用ソフト：Mastercam、hyperMILL、WorkNC、CATIA V5、VERICUT（2026年現在）",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "主な業務内容",
+    "value": "三次元測定機を使用し、完成品が要求精度を満たしているかを測定・判定します。 具体的には、三次元測定機の操作・測定プログラムの実行、測定結果の記録・合否判定、不合格品の記録とフィードバックを担当します。完全受注生産のため担当部品は毎回異なります。 将来的には測定プログラムの作成や、責任者としての役割もお任せする予定です。",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "主な業務内容",
+    "value": "既存のお客様を中心としたルート営業の他に、新規のお客様の開拓もお任せします。 具体的には、取引先への訪問・ヒアリング、お客様の課題に合わせた加工製品の提案・見積り、納期管理・窓口対応を担当します。 入社後はまずサポート業務・先輩との同行からスタートし、製品や設備について学ぶ期間を設けています。",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "お取引先（一例）",
+    "value": "株式会社本田技術研究所 本田技研工業株式会社 株式会社ホンダ・レーシング （HRC） 株式会社M-TEC Astemo株式会社 武蔵精密工業株式会社 株式会社山田製作所 本田金属技術株式会社 株式会社エスアイレーシング 株式会社IHI 東京航空計器株式会社 NEC株式会社 NECスペーステクノロジー株式会社 株式会社荏原製作所 新報国マテリアル株式会社 国立天文台 国立研究開発法人宇宙航空研究開発機構（JAXA） 防衛省 技術研究本部 第三研究所（現　防衛装備庁） 東京理科大学 東京工業大学 東京大学 先端技術研究所　ほか",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "川越第一工場",
+    "value": "埼玉県川越市中台2-19-1",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "輸送中の品質を守る、製品に最適化した梱包",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "測定箇所が2,000ヶ所を超える精密部品でありながら、お客様の要求品質を完全に満たした製品を期日通りに出荷いたしました",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "実際の使用環境下においても従来の課題をクリアし、製品の信頼性向上に大きく貢献しました",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "大越教授考案の金属表面粗さ試験機・摩耗試験機の試作・製品化に成功",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "F1部品のように外観品質が問われる製品の、シビアな見た目まで確実に仕上げます",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "具体的には、取引先への訪問・ヒアリング、お客様の課題に合わせた加工製品の提案・見積り、納期管理・窓口対応を担当します",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "入社後はまずサポート業務・先輩との同行からスタートし、製品や設備について学ぶ期間を設けています",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "F1部品のように外観品質が問われる製品の、シビアな見た目まで確実に仕上げます",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "測定箇所が2,000ヶ所を超える精密部品でありながら、お客様の要求品質を完全に満たした製品を期日通りに出荷いたしました",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "実際の使用環境下においても従来の課題をクリアし、製品の信頼性向上に大きく貢献しました",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "製品の軽量化・高精度化への技術的アプローチ",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発や試作にこんなお悩みはありませんか？",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミや鉄はもちろん、インコネルなどの難削材、高機能樹脂も含む、約60種類以上の材料に対応",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の「CFRP製」では成形金型製作→素材製作→仕上げ加工→バランス調整という工程で計6週間を要しており、開発スピードのボトルネック化が課題",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP成形から「アルミニウム合金の総切削」に切り替えをご提案し、金型レスによる抜本的なリードタイム短縮を計画",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "インコネル・CFRP・チタン合金など、豊富な加工実績あり",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "純チタン・Ti-6Al-4V・Ti-3Alほか",
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP製作では金型から納品まで6週間かかる",
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・マグネシウム・ステンレスなどの金属をマシニングセンタで加工し、自動車試作部品・産業用ロボット部品・航空宇宙関連の精密部品などに仕上げます",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "インコネル・CFRP・チタン合金など、豊富な加工実績あり",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "従来の「CFRP製」では成形金型製作→素材製作→仕上げ加工→バランス調整という工程で計6週間を要しており、開発スピードのボトルネック化が課題",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP成形から「アルミニウム合金の総切削」に切り替えをご提案し、金型レスによる抜本的なリードタイム短縮を計画",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "自社の低露点ドライルーム環境のもと、電極加工からセル試作・性能評価まで一貫して対応し、開発を加速させます",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産へのスムーズな品質データ引き継ぎ",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1点物からの極少量試作にも",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代電池の安全な試作を支える、",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製ステアリングギアケースの総切削試作",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で遅れる試作の開発期間を短縮したい",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミブロック材（Φ300×L500mm）からのステアリングギアケース総切削の試作ご依頼（2台）",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "試作テストで最低限必要とされる形状や寸法公差を確認し、弊社からの技術提案により、納期に間に合う形状への調整を行いました",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "極薄部品の加工は切削条件のわずかなズレが即座に不良に直結するため、石原製作所の精密試作の経験を注ぎ込み、全工程を丁寧に設計しました",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "eVTOL（電動垂直離着陸機）の推進力検証用プロペラの試作ご依頼",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "大越教授考案の金属表面粗さ試験機・摩耗試験機の試作・製品化に成功",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産、高精度な測定まで対応する主要設備を紹介します",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "eVTOLのプロペラ（φ450mm、アルミニウム）のような高難度試作品にも対応してきた設備です",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や一点ものの特注品、",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産から安定した部品供給まで対応",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "段取り替えがしやすく、仕様変更が頻繁に発生する試作段階の案件に心強い設備です",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のエンジン部品、次世代電池部品など、当社が手掛けた試作品は、多様な産業分野で重要な機能を担う形で活用されています",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のエンジン部品、レース用部品、航空機の搭載部品など、私たちが手掛けてきたものは、世に出る前の「初期の試作部品」が中心です",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作部品が世に出たとき、格別の喜び",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金属をマシニングセンタで削り、試作部品や精密部品に仕上げます",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・マグネシウム・ステンレスなどの金属をマシニングセンタで加工し、自動車試作部品・産業用ロボット部品・航空宇宙関連の精密部品などに仕上げます",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "完全受注生産のため担当部品は毎回異なります",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で遅れる試作の開発期間を短縮したい",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "アルミブロック材（Φ300×L500mm）からのステアリングギアケース総切削の試作ご依頼（2台）",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "試作テストで最低限必要とされる形状や寸法公差を確認し、弊社からの技術提案により、納期に間に合う形状への調整を行いました",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "極薄部品の加工は切削条件のわずかなズレが即座に不良に直結するため、石原製作所の精密試作の経験を注ぎ込み、全工程を丁寧に設計しました",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "eVTOL（電動垂直離着陸機）の推進力検証用プロペラの試作ご依頼",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "開発のご相談｜図面なしからの試作・切削加工｜石原製作所",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "プロセス設計・試作、量産まで伴走",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発や試作にこんなお悩みはありませんか？",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "試作と量産で加工先が分かれており、立ち上げ時に品質や条件が引き継がれない…",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "設計変更や試作のやり直しが多く、開発にかかる時間が大きく膨らんでいる…",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "eVTOL（空飛ぶクルマ）推進用試作プロペラ",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "技術のプロが試作から量産まで、最適な実現方法を一緒に考えます",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "石原製作所の品質を支えるのは、F1エンジンやロケットエンジンといった、わずかな誤差すら許されない極限の現場で磨き上げられた「動かぬ事実」です",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "F1や航空宇宙、",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車メーカー、航空宇宙産業、",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛産業などと60年以上、直接取引",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で遅れる試作の開発期間を短縮したい",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の「CFRP製」では成形金型製作→素材製作→仕上げ加工→バランス調整という工程で計6週間を要しており、開発スピードのボトルネック化が課題",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP成形から「アルミニウム合金の総切削」に切り替えをご提案し、金型レスによる抜本的なリードタイム短縮を計画",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社石原製作所は、創業から90年にわたり、自動車や宇宙航空分野など、各業界の研究開発を支援してまいりました",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車エンジンの新規開発が減少するなど、産業構造が大きく変化する逆風の時代であっても決して諦めず、次世代電池の新規開発へ参画するなど、世の中のお役に立てる新たな道を切り拓いてまいります",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "F1のエンジン部品や宇宙航空分野で培った難削材・複雑形状の加工技術と、長年のパートナー企業と連携した一貫生産体制、そして確かな品質保証により、大手自動車メーカーの工場と同等レベルの信頼を実現しています",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業、航空宇宙産業、一般産業 等に関する切削加工",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "国立研究開発法人宇宙航空研究開発機構（JAXA）",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛省 技術研究本部 第三研究所（現 防衛装備庁）",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東大・防衛庁・三菱重工の依頼により、ピトー管・ヨーメーター・マノメーター・風洞装置の製造開始",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機ジェットエンジン部品・研究開発用エンジン部品・F1用エンジン部品の加工開始",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙とレースの極限で鍛えた品質保証力を、次世代電池という新しい産業の進化に注ぎ込み、社会のエネルギー転換を足元から支えています",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "関越自動車道 川越ICより10分",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "数値として計算するだけでなく、素材と工具と治具の関係を体感として積み上げてきた90年分の技術が、石原製作所の鋳物加工を支えています",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や、いびつな鋳物素材を正確・安全にセッティングするための固定治具を社内で設計",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の選定、加工の組み方、温度変化の影響まで緻密に計算し、ときには1台で20時間以上かけて削り出すことも",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "感覚ではなく測定データで管理しているのは、エンジンの低フリクション化や高圧油圧制御など、自動車業界の高度な品質要求に応え続けてきたからです",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP製作では金型から納品まで6週間かかる",
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "pass": 1
+   },
+   {
+    "quote": "機種変更のたびにプレス金型の修正が必要、急な交換にも対応できない",
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "pass": 1
+   },
+   {
+    "quote": "金型コストをゼロに、短納期対応が可能に",
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "pass": 1
+   },
+   {
+    "quote": "工具と治具の干渉を机上で確かめてから機械へ展開します",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のエンジン部品、次世代電池部品など、当社が手掛けた試作品は、多様な産業分野で重要な機能を担う形で活用されています",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のエンジン部品、レース用部品、航空機の搭載部品など、私たちが手掛けてきたものは、世に出る前の「初期の試作部品」が中心です",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "機械を使いこなし、自動車やレース・航空機関連部品を削り出す仕事です",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・マグネシウム・ステンレスなどの金属をマシニングセンタで加工し、自動車試作部品・産業用ロボット部品・航空宇宙関連の精密部品などに仕上げます",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンタの操作経験者（特に優遇）、金属加工・自動車業界での実務経験者",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元測定機の操作・プログラム作成経験者（特に優遇）、精密部品加工の図面が読める方、マシニングセンタ精密加工経験者、金属加工・自動車業界での実務経験者",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連メーカーをはじめ、様々な業種のお客様を訪問し、加工部品の提案から受注・納期管理まで担当します",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "JR川越線「川越駅」よりバス 新所沢駅東口行「八雲神社」下車 徒歩7分 ／ 関越自動車道 川越ICより車10分",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "数値として計算するだけでなく、素材と工具と治具の関係を体感として積み上げてきた90年分の技術が、石原製作所の鋳物加工を支えています",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や、いびつな鋳物素材を正確・安全にセッティングするための固定治具を社内で設計",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "治具の選定、加工の組み方、温度変化の影響まで緻密に計算し、ときには1台で20時間以上かけて削り出すことも",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "感覚ではなく測定データで管理しているのは、エンジンの低フリクション化や高圧油圧制御など、自動車業界の高度な品質要求に応え続けてきたからです",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で遅れる試作の開発期間を短縮したい",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "従来の「CFRP製」では成形金型製作→素材製作→仕上げ加工→バランス調整という工程で計6週間を要しており、開発スピードのボトルネック化が課題",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP成形から「アルミニウム合金の総切削」に切り替えをご提案し、金型レスによる抜本的なリードタイム短縮を計画",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "1. 自動車",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "サスペンションブラケット、ロアアーム、フロント／リアナックル、シャフトサポートリアカバー ほか",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "4. 航空・次世代モビリティ",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機用ピトー管ベース、計器カバー",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石原製作所 自動車用エンジン部品(パイプ類)を主とするメーカー",
+    "url": "https://www.ishihara-mfg.co.jp/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームからはもちろん、技術的な質問やお急ぎのご相談なら、お電話でも直接受け付けています",
+    "url": "https://www.ishihara-p.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜切削加工と次世代電池開発のご相談｜石原製作所",
+    "url": "https://www.ishihara-p.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは以下のフォームよりお願いいたします",
+    "url": "https://www.atengineer.com/pr/ishihara-p/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせ以外の目的（営業、勧誘、斡旋等）の利用は固くお断りいたします",
+    "url": "https://www.atengineer.com/pr/ishihara-p/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの企業より各種ご案内のメールをお送りしてもよろしいですか？",
+    "url": "https://www.atengineer.com/pr/ishihara-p/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "＠engineerにログインしておくと、あなた様のご連絡先は自動的に表示され、お問い合わせ時に便利です",
+    "url": "https://www.atengineer.com/pr/ishihara-p/inquiry",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "5軸マシニングセンタをはじめとする各種加工機に加え、品質を担保する検査測定機や、加工前のトラブルを未然に防ぐCAD/CAM・シミュレーターを整えています",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "CATIA・Mastercam・VERICUT",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "Mastercam（MILL Lv-1 ／ Lv-3）、WorkNC、hyperMILL",
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMソフトでNCプログラムを作り、工程を設計する仕事です",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "使用ソフトはMastercam・hyperMILL・WorkNC・CATIA V5・VERICUTです",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMソフトの操作経験がある方（Mastercam・hyperMILL・CATIA V5など）",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMソフトを使ってNCプログラムを作成し、工程を設計します",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "使用ソフト：Mastercam、hyperMILL、WorkNC、CATIA V5、VERICUT（2026年現在）",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "Mastercam・hyperMILL・CATIA V5等のCAMソフトを使いこなせる方、加工図面が読める方、マシニングセンタによる精密加工経験者",
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "開発のご相談｜図面なしからの試作・切削加工｜石原製作所 — 図面がなくても、石原製作所は切削加工をスケッチや口頭から受けます。素材選定から熱処理・表面処理まで窓口は一つ。寸法精度±2μmと検査成績書で、試作条件を量産へ渡せます。ポンチ絵の段階でもご相談ください。",
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度切削加工・電池開発のパートナー｜株式会社石原製作所 — 株式会社石原製作所（本社：東京都練馬区）は創業約90年、高精度切削加工技術と次世代電池開発支援で、開発現場の壁をともに越えてきた共創型モノづくりのパートナーです。製品開発や試作の課題を、図面のない段階から一緒に解きます。",
+    "url": "https://www.ishihara-p.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石原製作所 – 切削可能の異形物・難削物解決致します。 — Jul 21, 2020 · 石原製作所 製品 Products Quietly 弊社は 単品、小ロット部品をも得意とし、熟練工の技術と最新の機械設備によって、あらゆる難加工にも対応致します。 既設の製品の改善についても是非ご相談ください。 品質、納期、コストで最良の方法をご案内致します。",
+    "url": "https://www.ishiharafactory.com/",
+    "pass": 3
+   },
+   {
+    "quote": "事例・品質管理 – 株式会社 石原製作所 — Production examples 弊社は 単品、小ロット部品を得意とし、熟練工の技術と最新の機械設備によって、あらゆる難加工にも対応致します。既設の製品の改善についても是非ご相談ください。品質、納期、コストで最良の方法をご案内致します。",
+    "url": "https://www.ishiharafactory.com/製作事例/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石原製作所 《会社概要》 — 会社概要 69323173920",
+    "url": "http://www.ishihara-mfg.co.jp/gaiyou1.shtml",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石原製作所 自動車用エンジン部品 (パイプ類)を主とするメー... — 私たち株式会社石原製作所は1953年の創業以来、 パイプ加工、板金加工で 自動車部品の製造を主に携わってまいりました。 人を乗せて走る自動車は安全が第一で、 サプライヤーとして品質第一を掲げ、 事業活動に取り組んでいます。",
+    "url": "http://www.ishihara-mfg.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石原製作所 - 会社概要 — 株式会社 石原製作所の事業概要 石原製作所は、初代社長石原巌が東京大学の研究室で得た理論と技術を基に、航空機部品や各種測定聞きなどの精密機器を目的として昭和12年に創業され、今日に至っております。 その間諸官公庁・大学研究施設のお手伝いを致し、微力ながら日本の工業技術の ...",
+    "url": "https://www.atengineer.com/pr/ishihara-p/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 株式会社石原製作所 — 主要お取引先 本田技研工業株式会社 株式会社本田技術研究所 株式会社M-TEC 株式会社山田製作所 昭和電工株式会社 ジャノメダイカスト株式会社 ヴィテスコ・テクノロジーズ・ジャパン株式会社 株式会社IHI 株式会社日立ハイテクファインシステムズ 日本航空電子工業株式会社 国立天文台 宇宙 ...",
+    "url": "https://www.ishihara-p.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社石原製作所 — 株式会社石原製作所 〒176-0002 東京都練馬区桜台 4-10-16 TEL.03-6914-6908（代表） FAX.03-6914-6909 私たちの特長 事業紹介 加工事例 共創型ものづくり 品質と安全 工場と設備 工場 設備",
+    "url": "https://www.ishihara-p.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石原製作所 - お問い合わせ — 株式会社石原製作所 ＠engineerへのメンバー登録はお済みですか？ ＠engineerは、\"ものづくり\"に特化したポータル＆メンバー交流サイトです。 メンバー同士の意見交換や情報共有を可能にし、未来を担うソリューションサービスを提供しております。",
+    "url": "https://www.atengineer.com/pr/ishihara-p/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ – 株式会社 石原製作所 — お問合せは24時間お受けしておりますが、 回答は当社営業時間内での返信とさせていただきます。 お問合せの内容により、回答までにお時間をいただく場合がございますので、予めご了承下さい TEL 086-201-0160 FAX 086-201-0161 お電話の際には、電話番号をお確かめの上、お間違えのない様お願い致し ...",
+    "url": "https://www.ishiharafactory.com/お問い合わせ/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "noteを始める理由｜石原製作所｜note Feb 7, 2021 · 石原製作所 2021年2月7日 22:36 フォローしました",
+    "url": "https://note.com/ishihara_seisaku/n/nbaadb7700ece",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "石原製作所 on X: \"#ものづくりワールド #機械要素技術展 に行ってき... 石原製作所 on X: \"#ものづくりワールド #機械要素技術展 に行ってきました。様々なメーカー様のブースへお邪魔させて頂きましたが、一言でいうと 疲れた ですね。ビッグサイトデカすぎで東から西まで遠すぎです。ちょっと休んでから本日の内容を整理したいと思います。 #パイプ加工 #パイプ ...",
+    "url": "https://x.com/Ishihara_Mfg/status/2072584485577826593",
+    "pass": 3
+   },
+   {
+    "quote": "石原製作所 on X: \"#SUPERGT #オートポリス では 予選 #山内英輝 が18... 石原製作所 on X: \"#SUPERGT #オートポリス では 予選 #山内英輝 が18回目のポール！ 期待が高まりましたがまたしてもタイヤの影響で最終的には16位チェッカー。 すべてをもてぎにぶつけていきましょう。",
+    "url": "https://x.com/Ishihara_Mfg/status/2112033752516079926",
+    "pass": 3
+   },
+   {
+    "quote": "石原製作所 on X: \"#SUPERGT もてぎ で11/7が3戦目、11/8が8戦目の2日... 石原製作所 on X: \"#SUPERGT もてぎ で11/7が3戦目、11/8が8戦目の2日連続決勝となりました。 両日とも予選は4位と序盤は見せ場を作りましたが表彰台には届きませんでした。 来年こそはEG33での表彰台トップを期待しています！",
+    "url": "https://x.com/Ishihara_Mfg/status/2119603193286213733",
+    "pass": 3
+   },
+   {
+    "quote": "石原製作所 on X: \"#ｽｰﾊﾟｰGT 第4戦 #富士スピードウェイ 我らが ... 石原製作所 on X: \"#ｽｰﾊﾟｰGT 第4戦 #富士スピードウェイ 我らが #SUBARU は予選12番手スタート、結果はレインタイヤ選択のロスもありましたがまたまたパンク。 次回に切り替えていきましょう。 GT500の牧野選手インタビューに感動しました。",
+    "url": "https://x.com/Ishihara_Mfg/status/2084073960959070566",
+    "pass": 3
+   },
+   {
+    "quote": "石原製作所 on X: \"#SUPERGT #オートポリス では 予選 #山内英輝 が18... Oct 19, 2026 · 石原製作所 on X: \"#SUPERGT #オートポリス では 予選 #山内英輝 が18回目のポール！ 期待が高まりましたがまたしてもタイヤの影響で最終的には16位チェッカー。 すべてをもてぎにぶつけていきましょう。",
+    "url": "https://x.com/Ishihara_Mfg/status/2112033752516079926",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社石原製作所 | Hamada-shi Shimane - Facebook石原製作所株式会社 石原製作所石原製作所石原製作所 浜田市 Profiles - Facebook石原誠 - FacebookIshihara-mokkoujyo | Aizuwakamatsu-shi Fukushima - Facebook Mar 31, 2021 · 工場塗装なぅw 防水、防油塗装 株式会社石原製作所 and 2 others 先日もここで紹介したと思いますが我が社の従業員が 転落した車から女性を救出したことで浜田警察者から 感謝状が送られました😄 勇気ある行動に拍手👏👏です Keisuke Kuriyama and 21 others 石原製作所 ... 石原製作所 株式会社 石原製作所 石原製作所 is on Facebook. Join Facebook to connect w",
+    "url": "https://www.facebook.com/ishi0855/",
+    "pass": 3
+   },
+   {
+    "quote": "石原製作所 石原製作所 ... 石原製作所",
+    "url": "https://www.facebook.com/石原製作所-189596437866421/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石原製作所 株式会社 石原製作所",
+    "url": "https://www.facebook.com/株式会社-石原製作所-333391046677059/",
+    "pass": 3
+   },
+   {
+    "quote": "石原製作所 石原製作所 is on Facebook. Join Facebook to connect with 石原製作所 and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/people/石原製作所/100028393011618/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ishihara-p.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/processing/spec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/processing/equip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/processing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/case",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ishihara-p.co.jp/wp/wp-content/uploads/2026/11/389805014ed8af83baf1b7fffd4a9761.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-mfg.co.jp/gaiyou1.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishihara-mfg.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ishihara-p.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iskweb.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/ishihara-p/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ishihara_seisaku/n/nbaadb7700ece",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Ishihara_Mfg/status/2072584485577826593",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Ishihara_Mfg/status/2112033752516079926",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Ishihara_Mfg/status/2119603193286213733",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Ishihara_Mfg/status/2084073960959070566",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ishi0855/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/石原製作所-189596437866421/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-石原製作所-333391046677059/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/石原製作所/100028393011618/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Ishihara_Mfg/status/2112033752516079926",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "石原製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.ishihara-p.co.jp/trial/",
+    "https://www.ishihara-p.co.jp/",
+    "https://www.ishiharafactory.com/",
+    "https://www.ishiharafactory.com/製作事例/",
+    "https://takiguchi-seisakusyo.co.jp/prototype-small-lot/",
+    "https://www.ishihara-mfg.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原製作所 会社概要 事業内容",
+   "results": [
+    "https://www.ishihara-p.co.jp/",
+    "http://www.ishihara-mfg.co.jp/gaiyou1.shtml",
+    "http://www.ishihara-mfg.co.jp/",
+    "https://www.atengineer.com/pr/ishihara-p/company",
+    "https://www.ishihara-p.co.jp/company/index.html",
+    "http://ishihara-ss.co.jp/ja/company/",
+    "https://www.ishiharafactory.com/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原製作所 お問い合わせ メール",
+   "results": [
+    "https://www.ishihara-p.co.jp/contact.html",
+    "https://www.iskweb.co.jp/contact/",
+    "https://www.atengineer.com/pr/ishihara-p/inquiry",
+    "https://ishiharaseiki.jp/contact_us/",
+    "https://www.ishiharafactory.com/お問い合わせ/",
+    "https://www.ishiharaseisakusyo.com/contact.html?usedcar_id=595486",
+    "https://www.iskweb.co.jp/contact/form/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 石原製作所",
+   "results": [
+    "https://note.com/ishihara_seisaku/n/nbaadb7700ece",
+    "https://note.com/tag/vm/investment_money/company-4028",
+    "https://note.com/hisashi_is",
+    "https://note.com/bumi_y/n/n0a8285432a5a",
+    "https://note.com/bumi_y/n/n56b0fbd98223",
+    "https://note.com/bumi_y/n/n6f9d8a783dd3",
+    "https://note.com/value_keizai_lab/n/n19d35dfe96d5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 石原製作所",
+   "results": [
+    "https://x.com/Ishihara_Mfg/status/2072584485577826593",
+    "https://x.com/Ishihara_Mfg/status/2112033752516079926",
+    "https://x.com/Ishihara_Mfg/status/2119603193286213733",
+    "https://x.com/Ishihara_Mfg/status/2084073960959070566",
+    "https://x.com/Ishihara_Mfg",
+    "https://x.com/CoIshihara",
+    "https://x.com/Ishihara_Mfg/status/2043494395081838879"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 石原製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 石原製作所",
+   "results": [
+    "https://www.facebook.com/ishi0855/",
+    "https://www.facebook.com/石原製作所-189596437866421/",
+    "https://www.facebook.com/株式会社-石原製作所-333391046677059/",
+    "https://www.facebook.com/people/石原製作所/100028393011618/",
+    "https://www.facebook.com/public/石原製作所-浜田市/",
+    "https://www.facebook.com/people/石原誠/100022627205084/",
+    "https://www.facebook.com/p/Ishihara-mokkoujyo-100063829590965/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原製作所 note 社長",
+   "results": [
+    "https://www.ishihara-p.co.jp/company/index.html",
+    "https://note.com/hisashi_is",
+    "https://www.ishihara-p.co.jp/company/",
+    "https://catr.jp/companies/945f4/182283",
+    "https://www.atengineer.com/pr/ishihara-p/company",
+    "https://note.com/hisashi_is/n/n87c2b5ae7a77",
+    "https://chugoku-meti-gov.note.jp/n/n9385890121b9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石原製作所 X 投稿",
+   "results": [
+    "https://x.com/Ishihara_Mfg/status/2112033752516079926",
+    "https://www.ishihara-p.co.jp/company/index.html",
+    "https://www.ishihara-p.co.jp/",
+    "https://www.ishihara-mfg.co.jp/",
+    "https://www.instagram.com/p/DZ2RCwoTpe3/",
+    "https://x.com/Ishihara_Mfg",
+    "https://search.yahoo.co.jp/realtime/search/石原さとみ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部19頁・検索9回）"
+ }
+}

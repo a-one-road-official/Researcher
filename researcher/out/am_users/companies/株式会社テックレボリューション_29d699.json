@@ -1,0 +1,350 @@
+{
+ "name": "株式会社テックレボリューション",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:08:34.366040+00:00",
+ "official_url": "https://www.ecokaku-tech.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2099075/",
+    "pass": 3
+   },
+   {
+    "quote": "災害、ウィルス、製品の開発から生産、その後の運用、",
+    "url": "https://mono.ipros.com/company/detail/2099075/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2099075/",
+    "pass": 3
+   },
+   {
+    "quote": "また当社は、設計データや地形データから設計、加工、シミュレーション、 AI分析、提案をトータルで提供する技術集団 の会社であり、災害、ウィルス、製品の開発 から生産、その後の運用、また都市のデジタルツインによって、各インフラを整備する計 画の立案や、太陽光発電パネルの設置場所の検討、アクセシビリティの改善、渋滞の解消や公共交通機関の改善すべてを把握し、全体最適を図っていきます",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "■ロボット開発／ドローン安全飛行などに関するR＆D等",
+    "url": "https://mono.ipros.com/company/detail/2099075/",
+    "pass": 3
+   },
+   {
+    "quote": "近い将来にはドローンに人が乗車し上空を飛び交う時代に突入することになりつつあります",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ドローンや空飛ぶ車は、地上数百メートルと比較的低い高度を飛行するため、地表の建物や電線や鉄塔などの障害物の影響を受けやすくなります",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "突風や暴風はドローンの安定した飛行に大きな影響を及ぼすこととなります",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の流体解析技術、3D地形マッピング技術により、都市空間の時々刻々の風の状況を把握し共有することで、ドローンや空飛ぶ車の安全飛行のために必要な情報を社会に提供することが、安心安全な街づくりのためにも必要であると考えています",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社独自のロボット技術および高効率化技術で太陽光および風力発電に関する技術開発に携わることで、脱炭素時代におけるエネルギーシフトの加速による持続可能な地球環境の維持へ大きく貢献したいと考えています",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット開発／ドローン安全飛行などに関するR＆D等",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "シャープ株式会社、株式会社ソフトウェアクレイドル、パナソニック株式会社、株式会社NTTファシリティーズ、株式会社ビーング、株式会社トゥーコネクト、株式会社JTB商事、指定自動車教習所700社",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "都市空間からの膨大な情報と、仮想空間での強力なコンピューティング能力／設計試作／実験などの実証技術とを結びつけ、データ収集／蓄積／解析によって生み出されたシミュレーション結果を都市空間へフィードバックし、発電効率や安全性を追求する",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "⚪︎機械設計・試作 風況シミュレーションなどの技術サービス",
+    "url": "http://www.qjj-tech.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "テックレボリューション | 企業 情報 | イプロスものづくり — テックレボリューション | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > その他",
+    "url": "https://mono.ipros.com/company/detail/2099075/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 テックレボリューション のプレスリリース - PR TIMES — 株式 会社 テックレボリューション のプレスリリース - PR TIMES PR TIMES https://prtimes.jp > main > html > searchrlp > company_id",
+    "url": "https://prtimes.jp/main/html/searchrlp/company_id/61502",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ecokaku-tech.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://revolution.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2099075/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.qjj-tech.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techplay.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qtdig.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tekwind.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "テックレボリューション 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.techno-labo.com/",
+    "https://www.xeffect.com/small/",
+    "https://www.zen.co.jp/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.protech-japan.jp/products/resin/small-lot-resin.html",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "テックレボリューション 会社概要 事業内容",
+   "results": [
+    "https://revolution.co.jp/",
+    "https://mono.ipros.com/company/detail/2099075/",
+    "http://www.qjj-tech.jp/company.html",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=8894",
+    "https://prtimes.jp/main/html/searchrlp/company_id/61502",
+    "https://kitaishihon.com/company/8894/business",
+    "https://www.moomoo.com/ja/stock/8894-JP/company",
+    "https://ja.wikipedia.org/wiki/REVOLUTION_(%E4%B8%8D%E5%8B%95%E7%94%A3%E6%A5%AD)",
+    "https://revolution.co.jp/about/",
+    "https://ja.wikipedia.org/wiki/テックレボリューション"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "テックレボリューション お問い合わせ メール",
+   "results": [
+    "https://techplay.jp/contact",
+    "https://qtdig.com/contact/",
+    "https://www.tekwind.co.jp/contact/",
+    "https://www.techsoupjapan.org/contact",
+    "https://serial-tec.com/support/",
+    "http://qjj-tech.jp/recruit.html",
+    "https://www.tesla.com/ja_jp/contact",
+    "https://thermotec.jp.messefrankfurt.com/tokyo/ja/contact.html",
+    "https://www.jp.lambda.tdk.com/ja/contact/index.html",
+    "https://revolution.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com テックレボリューション",
+   "results": [
+    "https://note.com/learntech_lab/n/n64c5a7a7e15e?hl=en",
+    "https://note.com/crosslinkpacific/n/n07b9949093a9",
+    "https://note.com/startup_now0708/n/n330627c8268d",
+    "https://note.com/floorarchive/n/n1b6967fcaad0?hl=en",
+    "https://note.com/yayota/n/n3d782bac1655",
+    "https://note.com/anri_vc/n/n53758923c40e",
+    "https://note.com/startup_now0708/n/nf6a152f00c3a?hl=en",
+    "https://note.com/techocean_corp/n/nf4400613a2ab?hl=en",
+    "https://note.com/startup_now0708/n/n865ad2728c68?hl=en",
+    "https://note.com/atsupapa/n/n0fd55ba8a592"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com テックレボリューション",
+   "results": [
+    "https://x.com/TechRevAfrica_",
+    "https://x.com/DivesTech/status/2118110783410249897",
+    "https://x.com/revolution",
+    "https://x.com/UNDPAfrica/status/1913244993159876889",
+    "https://x.com/ComputerSociety/status/2119945136318623993",
+    "https://x.com/DivesTech/status/1993277564409045185",
+    "https://x.com/DivesTech/status/2118008096169570347",
+    "https://x.com/DivesTech/status/2082976104202047510",
+    "https://x.com/DivesTech/status/2088299005994229901",
+    "https://x.com/TechRevolution_"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com テックレボリューション",
+   "results": [
+    "https://www.linkedin.com/company/techrevolution-africa",
+    "https://au.linkedin.com/company/revolutiontech",
+    "https://www.linkedin.com/pulse/tech-elites-quiet-revolution-power-klaus-schwab-blfqe",
+    "https://uk.linkedin.com/company/tech-revolution-dev",
+    "https://www.linkedin.com/company/evolution-tech",
+    "https://www.linkedin.com/pulse/welcome-big-tech-healthcare-revolution-jonathan-bush",
+    "https://www.linkedin.com/pulse/tech-revolution-what-means-your-health-bill-peine-ph-d--x5dxc",
+    "https://www.linkedin.com/posts/stephentreacy1_who-is-funding-the-tech-revolution-activity-7515328117071192064-IpeL",
+    "https://www.linkedin.com/pulse/something-changed-why-generative-ai-first-true-tech-revolution-lewis-qjbqe",
+    "https://www.linkedin.com/company/tech-revolution1/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com テックレボリューション",
+   "results": [
+    "https://www.facebook.com/Maher/posts/we-didnt-fight-a-revolution-to-be-ruled-by-tech-billionaires-rep-ro-khanna/1573537124139818/",
+    "https://www.facebook.com/ECRgroupEU/videos/-putting-europe-at-the-center-of-the-ai-revolution-starts-todayour-mep-diego-sol/2119981625256305/",
+    "https://research.facebook.com/publications/rocksdb-evolution-of-development-priorities-in-a-key-value-store-serving-large-scale-applications/",
+    "https://www.facebook.com/business/news/business-messaging-report-APAC-BCG-Meta",
+    "https://www.facebook.com/Maher/videos/we-didnt-fight-a-revolution-to-be-ruled-by-tech-billionaires-rep-ro-khanna/27933095186274518/",
+    "https://www.facebook.com/TNTechUniversity/posts/tennessee-tech-traditions-throughout-techs-history-our-beloved-mascot-has-gone-t/10157976478692103/",
+    "https://www.facebook.com/ExchangeProgramsAtState/photos/america-sets-the-benchmark-in-aiand-tech-leaders-worldwide-are-coming-here-to-se/1607928218035257/",
+    "https://www.facebook.com/inbministry/videos/indias-tech-revolution-is-unfolding-from-the-launch-of-the-76000-crore-indiasemi/1810578792884348/",
+    "https://www.facebook.com/orangebusiness/videos/orange-business-evolution-platform-orange-open-tech/1517591826168438/",
+    "https://www.facebook.com/IndiaDST/posts/revolution-in-energy-techjncasr-researchers-pioneer-a-material-that-transforms-h/1073659618123447/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "テックレボリューション note 社長",
+   "results": [
+    "https://note.com/jtechjapan/n/na01857a4c505",
+    "https://note.com/techtouch_imuta/n/n29d3171b3b07",
+    "https://note.com/techfirm_recruit/n/ne159520c8acd",
+    "https://note.com/techocean_corp/n/nb03eb33df83b",
+    "https://note.ishida-tec.co.jp/m/m00d0d515c471",
+    "http://www.qjj-tech.jp/company.html",
+    "https://www.youtube.com/watch?v=LMaTfGsl7Dg",
+    "https://ember-energy.org/app/uploads/2025/09/Slidedeck-The-Electrotech-Revolution-PDF.pdf",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/テックレボリューション"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "テックレボリューション X 投稿",
+   "results": [
+    "https://x.com/",
+    "https://www.reddit.com/r/Controller/comments/1k76kha/nacon_revolution_x_unlimited/",
+    "https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+    "https://x.com/DivesTech/status/2117949785218977936",
+    "https://note.com/anliang/n/ne1c1768416e1",
+    "https://www.reddit.com/r/Controller/comments/1kivf2u/nacon_revolution_x_unlimited_xbox_or_turtle_beach/",
+    "https://www.asahi.com/articles/ASR943CXVR91ULLI003.html",
+    "https://game.watch.impress.co.jp/docs/news/2015532.html",
+    "https://ja.wikipedia.org/wiki/テックレボリューション",
+    "https://x.com/techlib2025"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

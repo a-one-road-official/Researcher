@@ -1,0 +1,218 @@
+{
+ "name": "有限会社原田精工所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:21:07.443958+00:00",
+ "official_url": "https://www.s-harada007.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "また試作から量産まで短納期で対応しています",
+    "url": "https://www.s-harada007.com/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介 豊富な加工サンプル (有)原田精工所 - (有)原田精工所 薄物溶接加工、抜き加工・曲げ加工・溶接・後処理まで一貫加工",
+    "url": "https://www.s-harada007.com/products/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.s-harada007.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.s-harada007.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.s-harada007.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.s-harada007.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.s-harada007.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.s-harada007.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.s-harada007.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-harada007.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-harada007.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-harada007.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-harada007.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=798x10000:format=jpg/path/s091280129e1e72aa/image/i8113c9868a2c4d8f/version/1693879339/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-0.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/i117d1c8b129ce43a/version/1693879355/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/i4d196db181ee98c8/version/1693879366/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/i7766b375fde4e655/version/1693881821/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/i4c9c87e303b1b1b6/version/1693881828/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/if946ae37defa3fde/version/1693881879/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/ib3730963e58337c0/version/1693881885/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/ibfe5c83641a7a84b/version/1693881893/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/ib516f4cfed012e05/version/1693881899/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/i7e745fd650c248d7/version/1693881913/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-9.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/i4e64d1f8fcf98c9a/version/1693881933/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=376x10000:format=jpg/path/s091280129e1e72aa/image/i2911903a799b4b59/version/1693881939/%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F-11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "原田精工所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "原田精工所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "原田精工所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 原田精工所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 原田精工所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 原田精工所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 原田精工所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "原田精工所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "原田精工所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部0頁・検索9回）"
+ }
+}

@@ -1,0 +1,740 @@
+{
+ "name": "藤田化工株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T11:26:28.333108+00:00",
+ "official_url": "http://www.fujita-kako.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒259-0124 神奈川県中郡二宮町山西945番地",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "13名（2022年4月1日現在）",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "弊社の製品をご利用いただいているお客様の事例をご紹介します",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 - 神奈川県でめっき・アルマイト・表面処理なら- 藤田化工（株）",
+    "url": "https://fujita-kako.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品の処理内容・材質・めっき膜厚・納期から、取扱の",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お送り頂きました対象製品の傷・打痕等の外観チェックや",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "技術集団が高品質な製品をご提供すべく、入念に作業を",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "処理が終わった製品は、検査工程にて、傷・打痕・処理不具",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "対象製品は入念に梱包作業を行い、事前に協議させて頂",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "いた内容にて、製品を発送致します",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "この際、製品に納品",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "藤田化工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "藤田化工では、ビニールカーテンの製造と発泡スチロールの加工を主に行っていますがそれ以外でも手加工品、単品オーダーの物、弊社で取り扱ってない製品も中小企業の連携で加工することが出来ます",
+    "url": "https://www.fujita-k.com/company/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種少量の防衛用途品まで長年培ってきたノウハウと",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・航空機部品・医療部品・EVや航空機部品、多品種小ロット医療用測定部品の",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、めっきの処理能力は1日あたり約２トンを保有しており、自動車部品をはじめとする大量生産品から、防衛用途のような多品種少量のめっきにも対応致します",
+    "url": "https://fujita-kako.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はそれぞれのお客様に寄り添い、最適なサービスをオーダーメイドでご提案致します",
+    "url": "https://fujita-kako.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品をはじめとする大量生産品から、防衛用途のような多品種少量のめっきに",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社はそれぞれのお客様に寄り添い、最適なサービスをオーダーメイドでご提案",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車部品・航空機部品・医療部品・光学部品・EVから多品種少量の防衛用途品まで、",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "多品種の電気めっきを1個から",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容は金属・樹脂の表面処理で、自動車部品、航空機部品、医療部品、EV部品、多品種小ロットの医療用測定部品の表面処理を行っていると書いています",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "FAQでは、試作は形状やめっき種類によって対応し、小ロットは1個から対応すると答えています",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットは1個から対応",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで1個からの注文に対応（FAQ）",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "試作依頼は形状やめっき種類により対応（FAQ）",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品・航空機部品・医療部品・EV部品、多品種小ロット医療用測定部品の表面処理",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "色調サンプルと試作の進め方、断られやすい依頼、外観品の受け入れ基準の決め方まで公式情報からまとめました",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "めっきの試作を1個から頼む｜無料試作・最短納期・量産への移り方【2026年版】",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "· めっきを1個から試作できる会社を、公式サイトの記載から整理します",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "無料試作の条件、小ロットの費用の考え方、試作で確かめる項目、治具や最小ロットなど量産へ移るときの注意点、図面がない段階で相談できる会社までまとめました",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "無電解ニッケルを、まず1個だけ試作したいなら",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "無料試作は1点まで費用なし",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "純金・硬質金・部分金を試作1個から1日8万個規模まで",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック成形加工業／金型製作（委託）／試作（切削品）／その他（シルク印刷・塗装等…委託）",
+    "url": "https://fujitakakou.com/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "藤田化工では、ビニールカーテンの製造と発泡スチロールの加工を主に行っていますがそれ以外でも手加工品、単品オーダーの物、弊社で取り扱ってない製品も中小企業の連携で加工することが出来ます",
+    "url": "https://www.fujita-k.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "藤田化工では完全オーダーメイド・受注生産を確立できるようにお客様からの要望やアイディアを\"カタチ\"にできるようにしたいと考えております",
+    "url": "https://www.fujita-k.com/company/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品・航空機部品・医療部品・EVから",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量の防衛用途品まで長年培ってきたノウハウと",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・航空機部品・医療部品・EVや航空機部品、多品種小ロット医療用測定部品の",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "計測器部品の表面処理で培った技術を活かし、他分野（自動車・航空・宇宙・医療）へすそ野を広げ活動しています",
+    "url": "https://fujita-kako.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、めっきの処理能力は1日あたり約２トンを保有しており、自動車部品をはじめとする大量生産品から、防衛用途のような多品種少量のめっきにも対応致します",
+    "url": "https://fujita-kako.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のお客様の業界は自動車・防衛・航空・医療業界と多岐に渡ります",
+    "url": "https://fujita-kako.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、めっき治具の作成実績は多岐に渡り、こういったノウハウの積み重ねは当社の強みとなっております",
+    "url": "https://fujita-kako.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品をはじめとする大量生産品から、防衛用途のような多品種少量のめっきに",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社のお客様の業界は自動車・防衛・航空・医療業界と多岐に渡ります",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "めっき治具の作成実績は多岐に渡り、こういったノウハウの積み重ねは当社の強",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車部品・航空機部品・医療部品・光学部品・EVから多品種少量の防衛用途品まで、",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "医療機器や航空機の部品で、金・銀・すずなどを1個から、ISO9001の工場に頼みたい場合に向きます",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容は金属・樹脂の表面処理で、自動車部品、航空機部品、医療部品、EV部品、多品種小ロットの医療用測定部品の表面処理を行っていると書いています",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品・航空機部品・医療部品・EV部品、多品種小ロット医療用測定部品の表面処理",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "対象: 自動車部品、航空機部品、医療部品、EV部品",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "· コネクタ端子、接点、リードフレーム、プリント基板、チップ部品、半導体ウエハなど、電子部品に金・銀・すず・パラジウムをめっきするときの依頼先を、部品の形（個片・バレル・フープ・基板・ウエハ）ごとに整理します",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "無料試作の条件、小ロットの費用の考え方、試作で確かめる項目、治具や最小ロットなど量産へ移るときの注意点、図面がない段階で相談できる会社までまとめました",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、自動車部品向けの亜鉛めっき、すずめっきやニッケルめっき、",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機部品向けの化成皮膜処理や銀めっき、医療用測定部品では、",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック成形加工業／金型製作（委託）／試作（切削品）／その他（シルク印刷・塗装等…委託）",
+    "url": "https://fujitakakou.com/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "大分自動車道 玖珠ICより15分、天ヶ瀬・高塚ICより10分",
+    "url": "https://fujitakakou.com/pages/2/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "TECHNOLOGY AND TEAMWORK",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "TECHNOLOGY AND TEAMWORK",
+    "url": "https://fujita-kako.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "OM/recnotocy AND TEAMWORK",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属・樹脂のめっき・表面処理のスペシャリスト藤田化工",
+    "url": "https://fujita-kako.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品の処理内容・材質・めっき膜厚・納期から、取扱の",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事業内容は金属・樹脂の表面処理で、自動車部品、航空機部品、医療部品、EV部品、多品種小ロットの医療用測定部品の表面処理を行っていると書いています",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "FAQ: 見積金額は①めっきの種類・材質・膜厚②要求品質③数量④梱包・輸送条件で算出",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂・外観部品の装飾めっき｜プラスチックめっきと三価クロム・金色仕上げの選び方【2026年版】",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "· 樹脂成形品に金属の外観や電磁波シールドを付けるプラスチックめっきと、金属部品の装飾三価クロム・金色・古美・カラーアルマイトの依頼先を整理します",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "ISO9001認証取得！金属・樹脂の表面処理はお任せください",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄系、銅系そしてアルミ系の素材の他、一部樹脂系の表面処理も可能",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■樹脂系(ポリエチレン、ジュラコン)",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "e-mail : hpinfo-no-reply@fujita-kako.co.jp",
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせ｜藤田化工株式会社（公式ホームページ）",
+    "url": "https://fujitakakou.com/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえご記入ください",
+    "url": "https://fujitakakou.com/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://fujitakakou.com/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 藤田化工：工場・倉庫のビニールカーテン、発泡スチロールを使って貴方のアイデアをカタチに",
+    "url": "https://www.fujita-k.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ頂く場合は、お手数ですが、下記のフォームよりご送信ください",
+    "url": "https://www.fujita-k.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、お客様の個人情報を、お客様の同意なしに第三者に開示することはありません",
+    "url": "https://r.goope.jp/sr-44-4446210029/contact/sendmail/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "神奈川県でめっき・アルマイト・表面処理なら- 藤田化工（株） - — 藤田化工株式会社は神奈川二宮町を拠点をして、自動車部品・航空機部品・医療部品・EVなど様々なめっき・アルマイト等の表面処理を行っており、量産品から多品種小ロット生産にも対応しています。",
+    "url": "https://fujita-kako.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "藤田化工株式会社のめっき加工 会社の特徴と加工事例・取引先｜比較ハ... — Oct 1, 2026 · 藤田化工株式会社の特徴 小ロットは1個から対応。試作から量産まで1個からの注文に対応（FAQ） 試作依頼は形状やめっき種類により対応（FAQ） 自動車部品・航空機部品・医療部品・EV部品、多品種小ロット医療用測定部品の表面処理 引掛けめっき・バレルめっき。金・銀・すず・ニッケル・銅 ...",
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "藤田化工の製品・サービス一覧｜イプロスものづくり — Oct 20, 2023 · 藤田化工 の製品・サービス一覧です。 精密技術と信頼をもって貢献する藤田グループ 藤田化工株式会社は、自動車部品や航空機部品、 多品種小ロットの医療用測定部品の表面処理を行っています。 鉄系、銅系そしてアルミ系に対応。 一部樹脂系の表面処理にも対応しています。ご要望の際は ...",
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "取引先・仕入れ先｜藤田化工株式会社（公式ホームページ）藤田化工のカタログ一覧 | イプロスものづくり製品一覧 - 神奈川県でめっき・アルマイト・表面処理なら- 藤田化工（... — パナソニック株式会社 AP社 テクノデザイン株式会社 栄光デザイン＆クリエーション株式会社 Oct 20, 2023 · 藤田化工のカタログ一覧です。無料でダウンロードできます。藤田化工は、精密技術と信頼をもって貢献する藤田グループ藤田化工株式会社は、自動車部品や航空機部品、 多品種小ロットの医療用測定部品の表面処理を行っています。 鉄系、銅系そしてアルミ系に対応。 一部樹脂系の表面処理 ... ホーム お知らせ 選ばれる理由 製品一覧 会社概要 グループ企業 よくある質問 お役立ち情報 お問い合わせ プライバシーポリシー 〒259-0124 神奈川県中郡二宮町山西945番地 TEL： 0463-70-1133",
+    "url": "https://fujitakakou.com/pages/27/",
+    "pass": 3
+   },
+   {
+    "quote": "藤田化工のカタログ一覧 | イプロスものづくり — Oct 20, 2023 · 藤田化工のカタログ一覧です。無料でダウンロードできます。藤田化工は、精密技術と信頼をもって貢献する藤田グループ藤田化工株式会社は、自動車部品や航空機部品、 多品種小ロットの医療用測定部品の表面処理を行っています。 鉄系、銅系そしてアルミ系に対応。 一部樹脂系の表面処理 ...",
+    "url": "https://mono.ipros.com/company/detail/2066145/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜藤田化工株式会社（公式ホームページ）会社概要, - 藤田化工：工場・倉庫のビニールカーテン、発泡スチロー...金属・樹脂のめっき・表面処理のスペシャリスト藤田化工神奈川県でめっき・アルマイト・表面処理なら- 藤田化工（株） -藤田化工 | 企業情報 | イプロスものづくり藤田化工：工場・倉庫のビニールカーテン、発泡スチロールを使って貴... — 藤田化工株式会社の会社案内です ISO基準品質管理経験者の募集を行っています。品質向上の担い手として働いて頂けない ... 藤田化工では、ビニールカーテンの製造と発泡スチロールの加工を主に行っていますが それ以外でも手加工品、単品オーダーの物、 弊社で取り扱ってない製品、材料も中小企業の連携で加工することが出来ます。 いろんな材料の組み合わせや加工でお客様のご要望・アイデアにお答えします。 神奈川県二宮町で計測器部品の表面処理に始まり昭和",
+    "url": "https://fujitakakou.com/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要, - 藤田化工：工場・倉庫のビニールカーテン、発泡スチロー...金属・樹脂のめっき・表面処理のスペシャリスト藤田化工神奈川県でめっき・アルマイト・表面処理なら- 藤田化工（株） -藤田化工 | 企業情報 | イプロスものづくり藤田化工：工場・倉庫のビニールカーテン、発泡スチロールを使って貴... — 藤田化工では、ビニールカーテンの製造と発泡スチロールの加工を主に行っていますが それ以外でも手加工品、単品オーダーの物、 弊社で取り扱ってない製品、材料も中小企業の連携で加工することが出来ます。 いろんな材料の組み合わせや加工でお客様のご要望・アイデアにお答えします。 神奈川県二宮町で計測器部品の表面処理に始まり昭和49年から藤田化工として、今日まで営業してまいりました。計測器部品の表面処理で培った技術を活かし、他分野（自動車・航空・宇宙・医療）へすそ野を広げ活動しています。ISO9",
+    "url": "https://www.fujita-k.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "金属・樹脂のめっき・表面処理のスペシャリスト藤田化工 — 神奈川県二宮町で計測器部品の表面処理に始まり昭和49年から藤田化工として、今日まで営業してまいりました。計測器部品の表面処理で培った技術を活かし、他分野（自動車・航空・宇宙・医療）へすそ野を広げ活動しています。ISO9001認証取得。",
+    "url": "https://fujita-kako.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "藤田化工 | 企業情報 | イプロスものづくり — Oct 20, 2023 · 藤田化工の会社概要 精密技術と信頼をもって貢献する藤田グループ 藤田化工株式会社は、自動車部品や航空機部品、 多品種小ロットの医療用測定部品の表面処理を行っています。 鉄系、銅系そしてアルミ系に対応。 一部樹脂系の表面処理にも対応してい ...",
+    "url": "https://mono.ipros.com/company/detail/2066145/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜藤田化工株式会社（公式ホームページ）お問い合わせ - 藤田化工：工場・倉庫のビニールカーテン、発泡スチロ...藤田化工株式会社（公式ホームページ）お問い合わせ - 藤田化工㈱ - グーペお問い合わせ - 藤田化工㈱ - グーペお問い合わせ - 神奈川県でめっき・アルマイト・表面処理なら- 藤田化...お問い合わせ | 富士化工株式会社 — 藤田化工株式会社 〒879-4331 大分県玖珠郡玖珠町戸畑6509‐4 TEL.0973-73-8211 お名前 * 電話番号 E-mail * 確認のため、もう一度ご入力ください お問い合わせ内容 * May 14, 2025 · 創業から50年以上続くプラスチック成型品の製造会社 当社は家電、自動車、医療機器、情報機器、精密工業製品などのプラスチック成型品を製造する会社です。 プラスチック原料に含まれる有害化学物質の不使用を徹底するた",
+    "url": "https://fujitakakou.com/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 藤田化工：工場・倉庫のビニールカーテン、発泡スチロ... — お名前 * 電話番号 E-mail * 確認のため、もう一度ご入力ください お問い合わせ内容 *",
+    "url": "https://www.fujita-k.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 藤田化工㈱ - グーペ — お問い合わせ | Welcome to our homepage お問い合わせ お名前* メールアドレス* 電話番号 本文 個人情報の保護について",
+    "url": "https://r.goope.jp/sr-44-4446210029/contact/sendmail/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 藤田化工㈱ - グーペ — お問い合わせ | Welcome to our homepage 個人情報の保護について インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、お客様の個人情報を、お客様の同意なしに第三者に開示することはありません。",
+    "url": "https://r.goope.jp/sr-44-4446210029/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "二ノ宮 麻由美 - -- | LinkedIn -- · 職歴: 藤田化工（株） · 場所: 8700021。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで二ノ宮 麻由美さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/麻由美-二ノ宮-95a48337b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://fujita-kako.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujita-kako.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujita-kako.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujita-kako.co.jp/feature/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/files/fujitakako.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/images/products/pagetitle_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://fujita-kako.co.jp/wp-content/themes/fujitakakou/assets/images/about/pagetitle_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://fujita-kako.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066145/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujitakakou.com/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujita-k.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujita-kako.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujitakakou.com/pages/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujita-k.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://r.goope.jp/sr-44-4446210029/contact/sendmail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/麻由美-二ノ宮-95a48337b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "藤田化工 取扱製品 試作 小ロット",
+   "results": [
+    "https://fujita-kako.co.jp/",
+    "https://hikaku-hub.com/plating-service/list/fujita-kako/",
+    "https://mono.ipros.com/company/detail/2066145/category/",
+    "https://fujitakakou.com/pages/27/",
+    "https://mono.ipros.com/company/detail/2066145/catalog/",
+    "https://fujitakakou.com/",
+    "https://fujita-kako.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "藤田化工 会社概要 事業内容",
+   "results": [
+    "https://fujitakakou.com/pages/2/",
+    "https://www.fujita-k.com/company/",
+    "https://fujita-kako.co.jp/about/",
+    "https://fujita-kako.co.jp/",
+    "https://mono.ipros.com/company/detail/2066145/",
+    "https://www.fujita-k.com/",
+    "https://fujitakakou.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "藤田化工 お問い合わせ メール",
+   "results": [
+    "https://fujitakakou.com/pages/4/",
+    "https://www.fujita-k.com/contact/",
+    "https://r.goope.jp/sr-44-4446210029/contact/sendmail/",
+    "https://r.goope.jp/sr-44-4446210029/contact",
+    "https://fujita-kako.co.jp/contact/",
+    "https://fujitakakou.com/",
+    "https://www.fujikako.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 藤田化工",
+   "results": [
+    "https://note.com/fujita_hikaru",
+    "https://note.com/emucatfish",
+    "https://note.com/fujitasoma",
+    "https://note.com/makes_and_things/n/n5e2bd73436b2",
+    "https://tales.note.com/",
+    "https://note.com/katatsumurirepo/n/n3bb1f82e3e74",
+    "https://note.com/cognitive_01/n/n6ec7ace26b53"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 藤田化工",
+   "results": [
+    "https://about.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/soundfujita",
+    "https://x.com/feed_fujita_eng",
+    "https://x.com/kozue__fujita",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/fujitaroku"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 藤田化工",
+   "results": [
+    "https://jp.linkedin.com/in/麻由美-二ノ宮-95a48337b",
+    "https://www.linkedin.com/check/en",
+    "https://jp.linkedin.com/in/hirofumi-oyanagi-63b3b628b",
+    "https://www.linkedin.com/",
+    "https://tw.linkedin.com/in/deluca-liao-55875a185",
+    "https://cn.linkedin.com/in/tsurugi-kazemoto",
+    "https://cn.linkedin.com/in/つるぎ-風元-1259a9112"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 藤田化工",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/public/藤田祐子/",
+    "https://www.facebook.com/kazuhide.fujita.71/",
+    "https://www.facebook.com/fujitakikaku/",
+    "https://www.facebook.com/hideaki.fujita/",
+    "https://www.facebook.com/akirafujita.official/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "藤田化工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://fujitakakou.com/pages/2/",
+    "https://note.com/sadaaki",
+    "https://gomuhouchi.com/business/48548/",
+    "https://gomuhouchi.com/business/40304/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "藤田化工 X 投稿",
+   "results": [
+    "https://fujita-kako.co.jp/",
+    "https://www.fujita-k.com/",
+    "https://fujitakakou.com/pages/2/",
+    "https://fujitakakou.com/",
+    "https://x.com/fujitax_x",
+    "https://x.com/shion0_25mg",
+    "https://search.yahoo.co.jp/realtime/search/藤田保健衛生/?fr=rts_ogp&rkf=1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部10頁・検索9回）"
+ }
+}

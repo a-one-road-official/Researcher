@@ -1,0 +1,720 @@
+{
+ "name": "LA PROTEC",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T11:05:48.189649+00:00",
+ "official_url": "https://laprotec.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "La Protec - Soluzioni innovative per la protezione di procedure e attrezzature industriali",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Impianti di filtrazione industriale ad alte prestazioni",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guarda i nostri prodotti",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", sviluppato internamente per garantire compatibilità, affidabilità e prestazioni costanti nel tempo.",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "design dei prodotti La Protec",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "traduce la complessità tecnica in soluzioni ordinate, funzionali e pronte per l’integrazione industriale.",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "c’è un team di professionisti che unisce esperienza sul campo e sviluppo tecnologico. La nostra ricerca nasce dal dialogo quotidiano con i clienti e prende forma in",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "prodotti progettati, testati e realizzati internamente",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Siamo un sistema produttivo integrato: dal 1995 progettiamo e realizziamo soluzioni per macchine utensili con un approccio tecnico, collaborativo e orientato al valore.",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La ricerca La Protec nasce dall’esperienza sul campo. Nel nostro LaProtecLab testiamo, perfezioniamo e sviluppiamo soluzioni attraverso logiche proprietarie e tecnologie all’avanguardia.",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Digitalizzazione di La Protec srl",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "23 Aprile 2026",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LA PROTEC si espande: nuova tecnologia e raddoppio della capacità produttiva",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BIMU24: siamo protagonisti innovativi per un’industria più efficiente",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "L’Importanza della filtrazione nei processi di lavorazione: un approccio innovativo da La Protec",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "12 Aprile 2024",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accetta il trattamento dei dati personali secondo il Regolamento europeo (UE) 2016/679 (c.d. GDPR)",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "©2024 LA PROTEC S.R.L. – P.IVA/COD.FISC. 01095020192 – REA CR 134508 – Cap.Soc. 27.328,00€ – Communication by Naxa",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accept the processing of personal data according to the European regulation (UE) 2016/679 (c.d. GDPR)",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La Protec - Innovative solutions for the protection of industrial procedures and equipment",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial solutions with high innovative content",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Check out our products",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Protect workers’ health, ensure regulatory compliance, and extend equipment life with the depurator that goes beyond the essentials.",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "La Protec offers its customers highly innovative solutions that effectively protect industrial procedures and equipment. Founded in 1995, it produces 30,000 products a year and has extensive knowledge and experience in the sector.",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Research and development: cutting-edge production technologies",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Since its inception, La Protec S.r.l. has set its business on research to develop appropriate solutions to face the rapid changes in the industrial sector. The R&D (research & development) Division, with its dedicated manager, studies new processing methodologies and materials together with new technical solutions until, after several tests, prototyping and obtaining the Patent.",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "LA PROTEC expands: innovation and increased production capacity",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Why Filtration Matters in Manufacturing: La Protec’s Innovative Solution",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Accept the processing of personal data according to the European regulation (UE) 2016/679 (c.d. GDPR)",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "©2024 LA PROTEC S.R.L. – P.IVA/COD.FISC. 01095020192 – Communication by Naxa",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Specializing in machine tool components: history | La protec",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "La Protec: specialising in components for machine tools",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "Protec S.r.l. was founded in 1995 by Giuseppe Viola who, after twenty years of experience in the sector, understood the possibility of setting up the design, production, sale and assistance of",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "La Protec grows each year, structuring itself and creating employment for about 70 employees. After starting to operate throughout Northern Italy up to Emilia Romagna, the company has become a",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": ", in particular German, Spanish and Swiss, offering itself to a high-level clientele not only for the manufacture and production of components for machine tools but also to improve, where necessary, processes and mechanical components.",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "Knowing the technological needs of the market, La Protec aims to offer highly innovative solutions that increasingly attract the attention of various stakeholders, thus setting a new starting point. Our 8,000 square metre production area houses an enhanced Technical Office capable of designing customised solutions, making all our expertise available to the customer.",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "La Protec is a constantly evolving company that knows how to anticipate customer needs and boasts important partnerships in the industrial world. We innovate, produce, design, listen and propose solutions: La Protec it Rocks!",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "Accept the processing of personal data according to the European regulation (UE) 2016/679 (c.d. GDPR)",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "©2024 LA PROTEC S.R.L. – P.IVA/COD.FISC. 01095020192 – Communication by Naxa",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial solutions with high innovative content",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "La Protec - Soluzioni innovative per la protezione di procedure e attrezzature industriali",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Impianti di filtrazione industriale ad alte prestazioni",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "traduce la complessità tecnica in soluzioni ordinate, funzionali e pronte per l’integrazione industriale.",
+    "url": "https://www.laprotec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La Protec - Innovative solutions for the protection of industrial procedures and equipment",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial solutions with high innovative content",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "La Protec offers its customers highly innovative solutions that effectively protect industrial procedures and equipment. Founded in 1995, it produces 30,000 products a year and has extensive knowledge and experience in the sector.",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Since its inception, La Protec S.r.l. has set its business on research to develop appropriate solutions to face the rapid changes in the industrial sector. The R&D (research & development) Division, with its dedicated manager, studies new processing methodologies and materials together with new technical solutions until, after several tests, prototyping and obtaining the Patent.",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Why Filtration Matters in Manufacturing: La Protec’s Innovative Solution",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "La Protec is a constantly evolving company that knows how to anticipate customer needs and boasts important partnerships in the industrial world. We innovate, produce, design, listen and propose solutions: La Protec it Rocks!",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial solutions with high innovative content",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Innovative solutions for the protection of industrial ... - La protec — Innovative solutions for the protection of industrial ... - La protec La protec https://www.laprotec.com > ...",
+    "url": "https://www.laprotec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Specializing in machine tool components: history - La protec — Specializing in machine tool components: history - La protec La protec https://www.laprotec.com > company",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   },
+   {
+    "quote": "LA Protec Srl - Company Profile and News - Bloomberg Markets — LA Protec Srl - Company Profile and News - Bloomberg Markets Bloomberg.com https://www.bloomberg.com > profile",
+    "url": "https://www.bloomberg.com/profile/company/2510451D:IM",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "La Protec grows each year, structuring itself and creating employment for about 70 employees. After starting to operate throughout Northern Italy up to Emilia Romagna, the company has become a",
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Harry Boone on X: \"Éclectique la protec ' d'un procureur ... Harry Boone on X: \"Éclectique la protec ' d'un procureur ... X https://x.com > @Harry_Boone",
+    "url": "https://x.com/Harry_Boone/status/2125549035121467658",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "La Protec - LinkedIn La Protec - LinkedIn LinkedIn Italia https://it.linkedin.com > laprotec",
+    "url": "https://it.linkedin.com/company/laprotec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Un grand merci à LA Protec , Une entreprise artisanale d ... Un grand merci à LA Protec , Une entreprise artisanale d ... Facebook https://www.facebook.com > posts > un-grand-merci-à-la-...",
+    "url": "https://www.facebook.com/61555611110313/posts/un-grand-merci-%C3%A0-la-protec-une-entreprise-artisanale-d%C3%A9lectricit%C3%A9-situ%C3%A9-34-rue-d/122288537834187037/",
+    "pass": 3
+   },
+   {
+    "quote": "Protec Films and Ceramic Coatings | Bossier City LA - Facebook Protec Films and Ceramic Coatings | Bossier City LA - Facebook Facebook https://www.facebook.com > ... > Automotive Service",
+    "url": "https://www.facebook.com/Protecfilmsllc/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.laprotec.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.yamatoprotec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protecbrand-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/protecjapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://protechweb.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamano-music.co.jp/instrument/brand/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://protechweb.jp/company-profile/main-store/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.proteceng.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axon.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.laprotec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jissoprotec.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.la.us.emb-japan.go.jp/itpr_en/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4241/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://protechdesign.com/customercasestudy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.laprotec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E960s6VJf8lyDmzClEZUbtA8Y52K-HFrwPkZfili2q65Rs83ZDR7u",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2510451D:IM",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://labusinessjournal.com/technology/insurance-tech-firm-raises-50-million/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dol.gov/general/topic/retirement/erisa",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Harry_Boone/status/2125549035121467658",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/laprotec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61555611110313/posts/un-grand-merci-%C3%A0-la-protec-une-entreprise-artisanale-d%C3%A9lectricit%C3%A9-situ%C3%A9-34-rue-d/122288537834187037/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Protecfilmsllc/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LA PROTEC 日本 導入",
+   "results": [
+    "https://www.yamatoprotec.co.jp/",
+    "https://www.protecbrand-jp.com/",
+    "https://www.instagram.com/protecjapan/",
+    "https://protechweb.jp/",
+    "https://www.protech-japan.jp/",
+    "https://uac.co.jp/industry/protech/",
+    "https://www.nahtag.co.jp/seattle_info/%E6%96%B0%E7%9D%80%E6%83%85%E5%A0%B1%E3%80%802024%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%93%E3%83%AB%E3%83%80%E3%83%BC%E3%82%BA%E3%83%BB/",
+    "https://www.protec-md.com/protec-md/",
+    "https://mono.ipros.com/company/detail/2049958/",
+    "https://www.laprotec.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "LA PROTEC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.yamano-music.co.jp/instrument/brand/",
+    "https://protechweb.jp/company-profile/main-store/",
+    "https://en.proteceng.jp/company/",
+    "https://www.axon.com/",
+    "https://mahaloukuleles.com/ja/distributors-2/",
+    "https://www.nonaka.com/company/",
+    "https://www.prima-gakki.co.jp/profile/",
+    "https://www.biobest.com/",
+    "https://www.facebook.com/yuko.protec/",
+    "https://protechweb.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "LA PROTEC Japan",
+   "results": [
+    "https://www.laprotec.com/en/",
+    "https://www.jissoprotec.jp/",
+    "https://www.la.us.emb-japan.go.jp/itpr_en/index.html",
+    "https://www.japaneselawtranslation.go.jp/en/laws/view/4241/en",
+    "https://jaccc.org/",
+    "https://www.protec.com/",
+    "https://jdm-car-parts.com/collections/protec-works-performance?srsltid=AY6E961Pils0qmjmM3cy7JxoEuM5hy7eDq1PainrjcfNK335bjboUEKZ",
+    "https://www.industrialtechmag.com/2020/06/16/la-protec/",
+    "https://en.proteceng.jp/",
+    "https://www.proteca.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "LA PROTEC manufacturing customer case study",
+   "results": [
+    "https://protechdesign.com/customercasestudy/",
+    "https://www.laprotec.com/en/",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E960s6VJf8lyDmzClEZUbtA8Y52K-HFrwPkZfili2q65Rs83ZDR7u",
+    "https://www.loctiteam.com/case-studies/",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.epectec.com/case-studies/",
+    "https://www.dell.com/en-us/learn/lp/customer-stories",
+    "https://www.hubs.com/case-studies/",
+    "https://www.casestudies.com/company/fp-design/case-study/protec-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "LA PROTEC white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://shieldapps.com/white-label-software-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.preferredpatron.com/reseller-loyalty-programs",
+    "https://natlawreview.com/press-releases/accesspro-launches-white-label-reseller-program-999-month",
+    "https://www.globaltechpartners.com.au/white-label-program",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "LA PROTEC founded funding employees revenue",
+   "results": [
+    "https://www.laprotec.com/en/company/history-of-la-protec/",
+    "https://www.bloomberg.com/profile/company/2510451D:IM",
+    "https://labusinessjournal.com/technology/insurance-tech-firm-raises-50-million/",
+    "https://www.dol.gov/general/topic/retirement/erisa",
+    "https://www.reveliolabs.com/companies/protect/employees",
+    "https://pitchbook.com/profiles/company/626844-43",
+    "https://www.consumerfinance.gov/",
+    "https://www.zoominfo.com/c/protec-inc/228410759",
+    "https://www.sba.gov/loans/",
+    "https://prospeo.io/c/protec-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com LA PROTEC",
+   "results": [
+    "https://note.com/hideyukishibata/n/n90bd76cfcefb",
+    "https://note.com/eighth_teasr1025/n/nedfa37e97c3f?hl=en",
+    "https://note.com/blueprism/n/nbd083cd96cf1?hl=en",
+    "https://note.com/roncele/n/n2c103b32b37a",
+    "https://note.com/able_art_movment/n/n5a0f383c78e4",
+    "https://note.com/nice_deer931/n/n47315e6f111c?hl=en",
+    "https://note.com/orangeman_x/n/n23b15086f811?sub_rt=share_pb",
+    "https://note.com/nishimyster/n/n2378efc916ab",
+    "https://note.com/something_wrong_/n/n99ea958fbbaf",
+    "https://note.com/opensky59/n/nc31f7a49684e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com LA PROTEC",
+   "results": [
+    "https://x.com/SecRollins/status/2102094505113424080",
+    "https://x.com/Harry_Boone/status/2125549035121467658",
+    "https://x.com/laprovincia_es/status/2124146315768504363",
+    "https://x.com/ProtectionInt",
+    "https://x.com/protec85/status/1434912660844331011/photo/1",
+    "https://x.com/ConsulMexHou/status/2125609559331127592",
+    "https://x.com/Cemefi/status/2125722199705186447",
+    "https://x.com/_infoLibre/status/2125194069462663281",
+    "https://x.com/UNEMIEcuador/status/1965779837739729292",
+    "https://x.com/Protec"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com LA PROTEC",
+   "results": [
+    "https://it.linkedin.com/company/laprotec",
+    "https://it.linkedin.com/in/tommaso-viola-27768a31",
+    "https://it.linkedin.com/company/protec-surface-technologies-s-r-l",
+    "https://www.linkedin.com/company/protec-inc",
+    "https://it.linkedin.com/company/protec-s-r-l",
+    "https://uy.linkedin.com/company/protecnutra",
+    "https://pr.linkedin.com/company/protec-srl-sorting-equipment",
+    "https://www.linkedin.com/company/protec-x-ray",
+    "https://it.linkedin.com/in/davide-brunoni-670642227",
+    "https://www.linkedin.com/company/laprotec"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com LA PROTEC",
+   "results": [
+    "https://www.facebook.com/61555611110313/posts/un-grand-merci-%C3%A0-la-protec-une-entreprise-artisanale-d%C3%A9lectricit%C3%A9-situ%C3%A9-34-rue-d/122288537834187037/",
+    "https://www.facebook.com/GroupeProtecinc/",
+    "https://www.facebook.com/Protecfilmsllc/",
+    "https://www.facebook.com/protecbol/?locale=es_LA",
+    "https://m.facebook.com/nlproinsu/photos/proteces-un-producto-dise%C3%B1ado-exclusivamente-para-eventos-acu%C3%ADcolas-de-camarones/1335102423260349/",
+    "https://www.facebook.com/ColegioFranciscoLinares/posts/-tu-futuro-empieza-aqu%C3%AD-ya-conoc%C3%A9s-la-nueva-protecte-damos-5-razones-para-elegir/1444367727894000/",
+    "https://www.facebook.com/protecdegasa/",
+    "https://www.facebook.com/p/PROTEC-Lerma-Soluciones-Integrales-100084335163155/",
+    "https://www.facebook.com/protecbol/",
+    "https://www.facebook.com/LAPROTECsrl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "LA PROTEC note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://support.apple.com/en-us/102537",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/sadaaki",
+    "https://www.fda.gov/food/food-allergensgluten-free-guidance-documents-regulatory-information/food-allergen-labeling-and-consumer-protection-act-2004-falcpa",
+    "https://www.sba.gov/loans/covid-era-programs/",
+    "https://www.icrc.org/en/data-protection-humanitarian-action-handbook",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.laprotec.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "LA PROTEC X 投稿",
+   "results": [
+    "https://www.hpca.gov/718/7471/Twitter",
+    "https://lalalausa.com/archives/74853",
+    "https://x.com/spencerpratt/status/2065480031275544812",
+    "https://x.com/LAPublicPress",
+    "https://legalrequests.twitter.com/forms/landing_disclaimer",
+    "https://www.lapost.com/",
+    "https://www.instagram.com/reel/DaKL4HTjZqH/?hl=ja",
+    "https://www.instagram.com/xxposure_la/?hl=ja",
+    "https://www.reddit.com/r/patreon/comments/1ser0cr/x_twitter_accounts_getting_banned_in_mass/?tl=ja",
+    "https://x.com/S_PROTEC/with_replies"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

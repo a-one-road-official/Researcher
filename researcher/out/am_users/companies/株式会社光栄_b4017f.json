@@ -1,0 +1,922 @@
+{
+ "name": "株式会社光栄",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:09:11.672078+00:00",
+ "official_url": "http://www.kabkouei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "98名（役員含む）",
+    "url": "https://www.kabkouei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "2022年度 103億3千万円",
+    "url": "https://www.kabkouei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ニッケル、ニッケル合金、クラッド、 バイメタル材料販売及び加工品販売、 プラント機器の設計・製造、 帯加工（圧延/スリット/熱処理/貴金属クラッド）、 金属スクラップ売買 【取扱鋼種】 純ニッケル・ 磁性材・ 低膨張材・ 抵抗材・ 耐熱材・ 耐食材・ クラッド・ バイメタル　他",
+    "url": "https://www.kabkouei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業拡大支援",
+    "value": "ものづくり中小企業検索 イノベーションセンター ものづくりイノベーション支援 産学連携の支援（相談実績/技術相談） 大阪ものづくり優良企業賞 大阪の伝統工芸品 大阪製ブランド認定制度 オープンファクトリー 大阪ものづくり企業 海外拠点リスト 街パビOSAKA リボーンチャレンジ・ショーケース（万博場外展示事業）",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 （五十音順・敬称略）",
+    "value": "アズビル（株） / （株）オーディオテクニカ / 川崎重工業（株） / 京セラ（株）/ （株）クレハ / 坂口電熱（株） / 大成建設（株） / 大同特殊鋼（株） / 多摩川精機（株） / （株）タンガロイ / （株）TOTOKU / 日本重化学工業（株） / （株）プロテリアル / 三菱電機（株） / ミネベアミツミ（株） / 横河電機（株） 他約 500 社",
+    "url": "https://www.kabkouei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "大阪府大阪市北区西天満2-2-3 ユニシオ西天満二丁目10階F10号株式会社光栄 関西支店",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "山口 修弘",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様のニーズに合わせた最適な製品をご提案いたします",
+    "url": "https://www.kabkouei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事例｜クラッド及び特殊圧延製品｜株式会社光栄",
+    "url": "https://www.kabkouei.co.jp/clad/example/",
+    "pass": 1
+   },
+   {
+    "quote": "海外からの材料・製品調達や輸出業務も行っております",
+    "url": "https://www.kabkouei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "パーマロイ製品の磁気焼鈍後の取り扱いについて",
+    "url": "https://www.kabkouei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "「クラッド材」製品の特長とメリット、主な用途とは？",
+    "url": "https://www.kabkouei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "切断、機械加工、メッキ、熱処理などの工程を組み合わせてお客様のご要望に合った製品を作り上げます",
+    "url": "https://www.kabkouei.co.jp/metalworking/",
+    "pass": 1
+   },
+   {
+    "quote": "少量でも製造可能なため、試作品を製造し新規製品製造のサポートも可能です",
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "pass": 1
+   },
+   {
+    "quote": "ニッケルやニッケル合金に限らず、伸銅製品全般、アルミ、鉄などの圧延加工も可能です",
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "pass": 1
+   },
+   {
+    "quote": "メッキ、メッキ圧延製品",
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "pass": 1
+   },
+   {
+    "quote": "また伸銅製品に銀メッキを行った素材を更に圧延したメッキ圧延製品も製造しております",
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "pass": 1
+   },
+   {
+    "quote": "伸銅製品全般、ニッケル、ニッケル合金・アルミ・鉄など幅広い鋼種の圧延（リロール）を行っています",
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "pass": 1
+   },
+   {
+    "quote": "光栄では、海外からの材料・製品調達や",
+    "url": "https://www.kabkouei.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "輸出先の国・製品形状にもよりますが、お客様の住所まで輸送費を含めて御見積、輸出することが可能です",
+    "url": "https://www.kabkouei.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "輸出先の国・製品形状にもよりますが、三カ国間貿易も可能です",
+    "url": "https://www.kabkouei.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはより一層お客様の製品開発や生産活動に貢献できるよう",
+    "url": "https://www.kabkouei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1. 製品の生産・販売活動が環境に与える影響を調査・評価し、汚染の予防と資源の有効活用",
+    "url": "https://www.kabkouei.co.jp/common/pdf/management.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "純ニッケル・磁性材・低膨張材・抵抗材は、電池・エネルギー・半導体分野において、様々な形で使用されており、製品開発や生産活動に貢献しております",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   },
+   {
+    "quote": "伸銅製品に貴金属を貼り合わせたクラッド材を製造しています",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   },
+   {
+    "quote": "複雑な形状の製品であっても、３Dデータを自社で作成して、お客様に形状をご検討頂ける体制を備えております",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "光栄はニッケル合金の総合メーカーとして、様々なニッケル系合金の材料の販売だけでなく、長年培ってきた確かな技術とノウハウにより、少量のオーダーメイド、試作が必要な開発段階から量産段階まであらゆるご要望にお応えします",
+    "url": "https://www.kabkouei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、外径10mm×内径6mm×長さ20mmなどの小さいパイプを1個など、少量だけ作る際はその形状をビレットなどの鋼材から作ることを行っています",
+    "url": "https://www.kabkouei.co.jp/metalworking/example/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な形状での試作が必要な開発段階から量産段階まで対応します",
+    "url": "https://www.kabkouei.co.jp/metalworking/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドで箔材・クラッド材を設計から製造まで",
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "pass": 1
+   },
+   {
+    "quote": "少量でも製造可能なため、試作品を製造し新規製品製造のサポートも可能です",
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "純ニッケル・磁性材・低膨張材・抵抗材・耐熱材・耐食材等、特殊金属材料を電池・エネルギー・半導体・航空宇宙・医療など多くの分野に提供しております",
+    "url": "https://www.kabkouei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "近年発展が目覚ましい電池・エネルギー・半導体の分野において、",
+    "url": "https://www.kabkouei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "純ニッケル・磁性材・低膨張材・抵抗材は、電池・エネルギー・半導体分野において、様々な形で使用されており、製品開発や生産活動に貢献しております",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   },
+   {
+    "quote": "昔、航空会社を経営していました",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "合金、チタン、",
+    "url": "https://www.kabkouei.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Alloy C276",
+    "url": "https://www.kabkouei.co.jp/plant/example/",
+    "pass": 1
+   },
+   {
+    "quote": "クラッドされている面は、熱処理により強固な合金層を形成し、密着性に優れた複合材で、主に電気接点部材として使用されております",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   },
+   {
+    "quote": "ニッケル系・チタン系といった耐熱材料/耐食材料を主としたプラント機器を多数設計・製作してきた実績があります",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 - 株式会社光栄 — 会社情報 - 株式会社光栄 株式会社光栄 https://www.kabkouei.co.jp > company",
+    "url": "https://www.kabkouei.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社光栄 ｜出展企業紹介 — 株式 会社光栄 ｜出展企業紹介 m-osaka.com https://www.m-osaka.com > 常設展示場各企業",
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社光栄 | 加工 会社 ナビ - 営業製作所 — 株式 会社光栄 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 東京都の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/oqMZfb5jSegC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 光栄 （東京都）の 会社概要 ・役員 - Compalyze — 株式会社 光栄 （東京都）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/8011701002755",
+    "pass": 3
+   },
+   {
+    "quote": "光栄 について - 株式会社光栄 — 光栄 について - 株式会社光栄 株式会社光栄 https://www.kabkouei.co.jp > business",
+    "url": "https://www.kabkouei.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社光栄 — お問い合わせ - 株式会社光栄 株式会社光栄 https://www.kabkouei.co.jp > contact",
+    "url": "https://www.kabkouei.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社光栄｜福岡の店舗・施設の電気工事 — お問い合わせ - 株式会社光栄｜福岡の店舗・施設の電気工事 koei-japan.com https://koei-japan.com > contact",
+    "url": "https://koei-japan.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 大阪市の噴水の専門メーカー 株式会社 光栄 ... — お問い合わせ | 大阪市の噴水の専門メーカー 株式会社 光栄 ... koeiaquatec.co.jp https://www.koeiaquatec.co.jp > contact",
+    "url": "https://www.koeiaquatec.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "光栄 の人気・新着記事まとめ - note 光栄 の人気・新着記事まとめ - note note https://note.com > tag > 光栄",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "私と 光栄 ゲームパラダイス③｜ドン・ガ馬超 - note 私と 光栄 ゲームパラダイス③｜ドン・ガ馬超 - note note https://note.com > ゲーム > ゲーム",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "光栄 ゲームパラダイスの思い出  ｜ゲームスキー - note 光栄 ゲームパラダイスの思い出  ｜ゲームスキー - note note https://note.com > レビュー > 本レビュー",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "私と 光栄 ゲームパラダイス②｜ドン・ガ馬超 - note 私と 光栄 ゲームパラダイス②｜ドン・ガ馬超 - note note https://note.com > ゲーム > ゲーム文化・歴史",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "masaru sakamoto（坂本 勝）",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "光栄（現コーエーテクモ）が築いた歴史シミュレーションゲームの歩みや、その作品への深い愛が綴られています。",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "他者から記事を紹介された喜びや、特別な存在への感謝を伝える投稿も多く集まっています。",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "光栄（現コーエーテクモ）が築いた歴史シミュレーションゲームの歩みや、その作品…",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "【2027年度版】コーエーテクモホールディングス 企業研究＆転職戦略ガイド｜業界分析・HDとKTゲームスの応募口の違い・年収と報奨金から選考対策まで徹底解説",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "1万円握りしめて光栄のSLGを買っていた自分が、PS5『コンソールアーカイブス』とハムスターに熱い期待を寄せる理由",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "「盲信する人々」メロディ＆ウクレレコード譜.pdf",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "• モンゴル軍の戦術から始まった歴史雑談が、最終的に「徳川家康と『薬屋のひとりごと』の猫猫は絶対気が合う」に着地した話• 【歴史対談】モンゴル軍・三英傑・『武将風雲録』を語り尽くしたら、家康は「財務省兼薬草おじさん」だった件• 地球儀を回す信長、財務省な家康、そして猫猫（マオマオ）。AIと深夜テンションで語る「戦国の美学とリアリズム」",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "masaru sakamoto（坂本 勝）",
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "pass": 3
+   },
+   {
+    "quote": "1993年にゲーム会社光栄（現コーエーテクモ）から創刊された『光栄ゲームパラダイス』は、読者の応募作品を主にしたいわゆる「投稿本」であった。",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "当時『三國志』や『信長の野望』シリーズの大ヒットを経て、歴史ゲームの雄へと躍り出ていた光栄だけに、投稿本のテーマも当然「歴史」と「ゲーム」という縛りがあったものの、それ以外は恐ろしく自由だった。",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "そのためあらゆる層からのバラエティあふれる作品が集い、そのカオスな熱量に当てられた私は、思わず人生初の作品投稿にチャレンジ。イラストと文章合わせて10作品程送った中、ただひとつ文章投稿が採用された。",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "味を占め、翌号のVol.3以降も、次々と作品の投稿を刊行。前回適当に付けたペンネームも、編集部への覚えてもらいやすさを重視して、三国志の登場人物「馬休」と名著「オバケのQ太郎」を合体させたスーパー名前「お馬休」とした。",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "準備は万端。あとは世界が私の才能に気付くだけだ。",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "Vol.4 掲載なし（この号から隔月刊化）",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "毎号十数通の作品を光栄編集部に送り付けるが、載らない。とにかく載らない。創作は好きだから苦にはならず、楽しく続けていたものの、ふと一抹の不安が頭をよぎる。",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "「もしかして自分のセンスや実力は、世間の欲するところとはかなり乖離があるのでは！」",
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "pass": 3
+   },
+   {
+    "quote": "光栄ゲームパラダイスの思い出♪｜ゲームスキー",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "その昔、コエテクがまだ光栄だった時代に「光栄ゲームパラダイス」という読者投稿メインの雑誌（？）があったんだよね。",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "その後「光栄歴史パラダイス」とか、ちょっとずつ名前が変わりつつ、結構続いてたんだけど、これが今思うとめっちゃゴージャス！",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "「鋼の錬金術師」や「銀の匙」などで有名な荒川弘さんが、別名で三国志のギャグマンガを投稿してたり、皇なつきさんの美麗イラストが拝めたり。",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "ちきんぢょーぢ名義の四コマ 光栄出版 英雄終結より引用",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "他にも面白漫画や愉快なネタを投稿してる常連さんがいっぱいいて、めちゃめちゃ笑わせてもらった記憶。",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "当時勢いのあった光栄出版は他にも「爆笑三国志」や、ゲーパラ・歴パラの投稿をまとめた「英雄終結」「大三國志倶楽部」など色々出版してて、今でもしっかり持っていたりする♪",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "もうね……この顔が脳裏に焼き付いて、未だに「馬謖」とか「泣いて馬謖を～」を見かけると、真っ先にこの映像が浮かんでしまい、笑いをこらえるのが大変だったりｗ",
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "pass": 3
+   },
+   {
+    "quote": "1993年、光栄（現コーエーテクモ）から出版された歴史＆光栄ゲームの本『光栄ゲームパラダイス（仮）』。",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   },
+   {
+    "quote": "偶然書店で見つけ購入したその書籍（創刊号）は、大部分が読者の投稿で形成されるいわゆる「投稿本」だった。プロ級のものから、たどたどしくも情念あふれる作品まで、イラスト、漫画、エッセイ、レポート、一発ネタなどバラエティあふれる投稿作品が、所狭しと誌面を飾っていた。",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   },
+   {
+    "quote": "元より、光栄のゲームは大好きだし、歴史についてもそれをテーマにした漫画や小説は日頃から愛読していたし、何よりも、誌面から発せられるあまりにも自由でカオスなエネルギーに当てられた私は、思わず自分も何かしら作品を投稿したい衝動に駆られた。",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、何もかもが未知の世界。1番に創作意欲が沸いたイラストにしても、小学生の頃に学級新聞に4コマなどを描いた事があるくらいで、基本的には門外漢。",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   },
+   {
+    "quote": "ならばと、まずは巻末に記載されていた、投稿についての決まり事をチェック。",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   },
+   {
+    "quote": "（決まり事は少なく、逆に素人には悩みどころ）",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   },
+   {
+    "quote": "イラストについては「紙はケント紙、上質紙、ハガキのいずれか」と「筆記具は鉛筆とシャープペンシル以外ならなんでもOK」とあった。",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   },
+   {
+    "quote": "ケント紙？よくわからない。上質紙？読んで字の如く上質な紙のことだろう。とりあえず、白無地の自由帳を破ったのと、ボールペンとマジックペンでトライする事にした。ああ。",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "NULL=RUN on X: \" 光栄 マイコンシステム(現 コーエーテクモ ... NULL=RUN on X: \" 光栄 マイコンシステム(現 コーエーテクモ ... X https://x.com > @GOROman",
+    "url": "https://x.com/GOROman/status/2125480196010897804",
+    "pass": 3
+   },
+   {
+    "quote": "カンタ（水溜りボンド） on X: \"@SeikiBansei 光栄 \" / X カンタ（水溜りボンド） on X: \"@SeikiBansei 光栄 \" / X X https://x.com > @kantamizutamari",
+    "url": "https://x.com/kantamizutamari/status/2111665878421127335",
+    "pass": 3
+   },
+   {
+    "quote": "Hyde on X: \"身に余る 光栄 です。またぜひオーストリアを訪れ ... Hyde on X: \"身に余る 光栄 です。またぜひオーストリアを訪れ ... X https://x.com > @HydeOfficial_",
+    "url": "https://x.com/HydeOfficial_/status/2121458343558672788",
+    "pass": 3
+   },
+   {
+    "quote": "滝沢晴 on X : \" 光栄 すぎる - @HareTakizawa 滝沢晴 on X : \" 光栄 すぎる - @HareTakizawa X https://x.com > @HareTakizawa",
+    "url": "https://x.com/HareTakizawa/status/2116077233110691877",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ちょっと待って。お会いできて 光栄 です。 - LinkedIn ちょっと待って。お会いできて 光栄 です。 - LinkedIn LinkedIn https://jp.linkedin.com > pulse > pause-what-pleasure-jenn...",
+    "url": "https://jp.linkedin.com/pulse/pause-what-pleasure-jennifer-k-hill-rwvje?tl=ja",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "光栄 堂楽器 (@koeido.rakuten) - Facebook 光栄 堂楽器 (@koeido.rakuten) - Facebook Facebook https://www.facebook.com > ... > Brand > Product/service",
+    "url": "https://www.facebook.com/koeido.rakuten/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 光栄 産業 (@koeisangyou) - Facebook 株式会社 光栄 産業 (@koeisangyou) - Facebook Facebook https://www.facebook.com > ... > Laundromat",
+    "url": "https://www.facebook.com/koeisangyou/",
+    "pass": 3
+   },
+   {
+    "quote": "光栄 電気通信工業株式会社 | Koriyama-shi Fukushima 光栄 電気通信工業株式会社 | Koriyama-shi Fukushima Facebook https://www.facebook.com > kouei",
+    "url": "https://www.facebook.com/kouei.dtk/",
+    "pass": 3
+   },
+   {
+    "quote": "Koei Tanaka / 田中 光栄 - fan site - Facebook Koei Tanaka / 田中 光栄 - fan site - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/p/Koei-Tanaka-%E7%94%B0%E4%B8%AD%E5%85%89%E6%A0%84-fan-site-100062974673007/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "SNSやメールなどが存在しない時代ゆえ、公共の媒体で自分の作品を目にする機会など、そうそうあるわけがなく、耐性のなかった頭の中はアドレナリンでびしょびしょになり、動悸の高鳴りは止まず、嬉しさと恥ずかしさで感情がぐちゃぐちゃになった",
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kabkouei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/metalworking/example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/metalworking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/plant/example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/international/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/factory_facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/metalworking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/factory_facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/metalworking/example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/plant/example/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kabkouei.co.jp/common/pdf/management.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/img/img_00.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/img/rolling_01.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/img/rolling_02.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kabkouei.co.jp/clad/img/rolling_03.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.m-osaka.com/exhibitors/1127/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/oqMZfb5jSegC",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gamecity.ne.jp/support/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koeitecmo.co.jp/inquiry/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/play_time/n/n7c3ef3049dfb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/GOROman/status/2125480196010897804",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantamizutamari/status/2111665878421127335",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HydeOfficial_/status/2121458343558672788",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/pause-what-pleasure-jennifer-k-hill-rwvje?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/koeido.rakuten/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/koeisangyou/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kouei.dtk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Koei-Tanaka-%E7%94%B0%E4%B8%AD%E5%85%89%E6%A0%84-fan-site-100062974673007/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HareTakizawa/status/2116077233110691877",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "光栄 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.xeffect.com/small/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kakounosusume.com/product/epomold/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "光栄 会社概要 事業内容",
+   "results": [
+    "https://www.kabkouei.co.jp/company/",
+    "https://www.m-osaka.com/exhibitors/1127/",
+    "https://eigyo-mfg.com/service/navi/company/oqMZfb5jSegC",
+    "https://compalyze.co.jp/company/8011701002755",
+    "https://www.kabkouei.co.jp/business/",
+    "http://www.kabu-koei.co.jp/company.html",
+    "https://www.buffett-code.com/company/54cih7onvj/",
+    "https://koeicorp.co.jp/archives/6",
+    "https://www.kouei2010.co.jp/services/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "光栄 お問い合わせ メール",
+   "results": [
+    "https://www.gamecity.ne.jp/support/inquiry/",
+    "https://www.koeitecmo.co.jp/inquiry/inquiry.html",
+    "https://www.kabkouei.co.jp/contact/",
+    "https://koei-japan.com/contact",
+    "https://www.koeiaquatec.co.jp/contact/",
+    "https://www.koei-ts.co.jp/contact.html",
+    "https://koeip.co.jp/contact",
+    "https://www.koeitecmo.co.jp/inquiry/",
+    "http://www.koei.co.jp/html/support/usersupport.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 光栄",
+   "results": [
+    "https://note.com/tag/%E5%85%89%E6%A0%84",
+    "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "https://note.com/officeark/n/n27d8937ba312",
+    "https://note.com/play_time/n/n7c3ef3049dfb",
+    "https://note.com/100syousetuka/n/n481e417eef04",
+    "https://note.com/gabachop_3594/n/ned07f5a577b6",
+    "https://note.com/bookread_write/n/n7a1ea550a91a",
+    "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "https://note.com/n10y_ranch_log/n/n4f78af29d5ff"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 光栄",
+   "results": [
+    "https://x.com/GOROman/status/2125480196010897804",
+    "https://x.com/kantamizutamari/status/2111665878421127335",
+    "https://x.com/HydeOfficial_/status/2121458343558672788",
+    "https://x.com/koeitecmogames/status/1278292275832008710",
+    "https://x.com/Kanae_2434/status/1134229850556735488",
+    "https://x.com/hikakin/status/970269747857141760",
+    "https://x.com/Aimer_and_staff/status/1946786350470221913",
+    "https://x.com/fc_satoko/status/2126335280613634221",
+    "https://x.com/udon0401/status/1965805051563450838"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 光栄",
+   "results": [
+    "https://www.linkedin.com/posts/poonpearl_wilson-softgoods%E6%88%A6%E7%95%A5%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%8A%E8%A9%B1%E3%81%97%E3%81%99%E3%82%8B%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E5%A4%A7%E5%A4%89%E5%85%89%E6%A0%84%E3%81%AB%E6%80%9D-activity-7471171895099568128-2UbN",
+    "https://jp.linkedin.com/posts/huw-thomas-1b829a2_%E5%85%89%E6%A0%84%E3%81%AA%E3%81%93%E3%81%A8%E3%81%AB%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E3%82%88%E3%82%8A%E6%9D%B1%E4%BA%AC%E7%99%BA%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%AE%E6%AC%A7%E5%B7%9E%E4%BA%8B%E6%A5%AD%E9%96%8B%E7%99%BA%E3%82%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%99%E3%82%8B%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-activity-7526160537693663232-ETSM",
+    "https://jp.linkedin.com/pulse/pause-what-pleasure-jennifer-k-hill-rwvje?tl=ja",
+    "https://jp.linkedin.com/posts/nishida-akiko-a0899721_%E3%81%AA%E3%82%93%E3%81%A8%E3%82%82%E5%85%89%E6%A0%84%E3%81%AA%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-cro%E3%81%AE-alexa-vignone-%E3%81%A8-activity-7528831410850160640-hQU1",
+    "https://jp.linkedin.com/posts/tomohiko-adachi-9960b9112_%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%84%E8%A9%95%E4%BE%A1%E3%82%92%E5%8F%97%E3%81%91%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AD-%E4%B8%80%E7%B7%92%E3%81%AB%E4%BB%95%E4%BA%8B%E5%87%BA%E6%9D%A5%E3%82%8B%E3%81%93%E3%81%A8%E5%85%89%E6%A0%84%E3%81%A7%E3%81%99-%E4%BB%8A%E5%BE%8C%E6%A7%98%E3%80%85%E3%81%AA%E6%A5%AD%E7%95%8C%E3%81%A7%E3%81%AE-activity-7525688805354455040-9BuH",
+    "https://jp.linkedin.com/in/yuto-sakamoto-2260003b6",
+    "https://jp.linkedin.com/posts/norikohattori_%E6%9C%AC%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%83%A2%E3%83%87%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%92%E5%8B%99%E3%82%81%E3%82%8B%E6%A9%9F%E4%BC%9A%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E5%A4%A7%E5%A4%89%E5%85%89%E6%A0%84%E3%81%A7%E3%81%97%E3%81%9F-%E6%97%A5%E6%9C%AC%E3%81%AE%E8%A3%BD%E8%96%AC%E6%A5%AD%E7%95%8C-activity-7483352342810009600-V5TE",
+    "https://jp.linkedin.com/in/%E5%85%89%E6%A0%84-%E6%96%B0%E4%BF%9D-a33b901bb",
+    "https://www.linkedin.com/posts/yuichiro-tani_%E5%A4%A7%E8%87%A3%E3%81%B8%E3%81%AE%E8%A1%A8%E6%95%AC%E8%A8%AA%E5%95%8F%E3%81%AB%E5%85%89%E6%A0%84%E3%81%AB%E3%82%82%E5%90%8C%E5%B8%AD%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A%E5%BE%8C%E3%82%82%E5%AE%98%E5%85%AC%E5%BA%81%E8%87%AA%E6%B2%BB%E4%BD%93%E3%82%92%E3%81%AF%E3%81%98%E3%82%81-activity-7513905434198556672--Afj"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 光栄",
+   "results": [
+    "https://www.facebook.com/koeido.rakuten/",
+    "https://www.facebook.com/koeisangyou/",
+    "https://www.facebook.com/kouei.dtk/",
+    "https://www.facebook.com/p/Koei-Tanaka-%E7%94%B0%E4%B8%AD%E5%85%89%E6%A0%84-fan-site-100062974673007/",
+    "https://www.facebook.com/koeiaquatec/",
+    "https://www.facebook.com/p/%E6%A3%9F%E6%96%B9%E5%85%89%E6%A0%84-100010938348496/",
+    "https://www.facebook.com/hironori.miki.75/",
+    "https://www.facebook.com/koueiseikotsuin/",
+    "https://www.facebook.com/koeishishu/?locale=ja_JP"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "光栄 note 社長",
+   "results": [
+    "https://note.com/gabachop_3594/n/n13aadb91071b",
+    "https://www.facebook.com/musashinoacademy/posts/note%E3%81%AE%E4%BA%BA%E6%B0%97%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A7%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-note%E3%81%A7%E3%83%95%E3%82%A9%E3%83%AD%E3%83%AF%E3%83%BC35%E4%B8%87%E4%BA%BA%E3%82%92%E8%B6%85%E3%81%88%E3%82%8B%E4%BA%BA%E6%B0%97%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%8D%E3%81%97%E3%82%83%E3%81%93%E3%81%8F%E5%85%88%E7%94%9F%E3%81%AEnote%E3%81%AB%E3%81%A6%E5%BC%8A%E7%A4%BE%E7%A4%BE%E9%95%B7%E5%B0%8F%E5%B1%B1%E3%81%AE%E8%91%97%E6%9B%B8%E6%9C%80%E5%BC%B7%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF%E6%95%B4/1573304354835261/",
+    "https://note.com/gabachop_3594/n/n6d1f57564c75",
+    "https://note.com/officeark/n/n27d8937ba312",
+    "https://note.jp/n/n7408566db9e5",
+    "https://www.office-cue.com/diary/contents_view.php?id=3234",
+    "https://www.nikkei.com/article/DGXKZO25806370X10C18A1XXA000/",
+    "https://note.com/gree_ent_blog/n/n92b2e109e602"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "光栄 X 投稿",
+   "results": [
+    "https://x.com/koeitecmogames",
+    "https://www.gamecity.ne.jp/info/videopolicy.html",
+    "https://japan.cnet.com/article/35254815/",
+    "https://x.com/HareTakizawa/status/2116077233110691877",
+    "https://www.reddit.com/r/KUWTK/comments/1udhul6/kims_new_post_im_honored_to_be_a_part_of_louis/?tl=ja",
+    "https://www.instagram.com/p/DgOgLbin4-I/",
+    "https://www.gamecity.ne.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "拠点": "記載なし（3回確認済み：公式19頁／PDF・画像5件／外部21頁・検索9回）"
+ }
+}

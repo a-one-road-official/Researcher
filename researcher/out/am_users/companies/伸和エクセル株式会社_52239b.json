@@ -1,0 +1,214 @@
+{
+ "name": "伸和エクセル株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:34:56.613543+00:00",
+ "official_url": "http://www.shinwa-excell.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒215-0031 神奈川県川崎市麻生区栗平1-4-26　イーグル1ビル2F",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "神奈川県川崎市麻生区栗平1丁目4-26",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　保科 純一郎 取締役　　　笹沼 知之",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "医療、自動車、産業機器用等の樹脂成形品、板金、金属加工部品の製造販売を主に行う総合商社です。",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "株式会社エスケイ",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "東レ・メディカル㈱、東洋電機㈱ 日機装㈱、ニデックアドバンスドモータ㈱ 日本フェンオール㈱、富士フイルム㈱ 富士フイルムヘルスケアマニュファクチャリング㈱ ベックマンコールター三島㈱、㈱メテク（50音順）",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社は、国内外のネットワークを通じて「大型・小型を問わないプラスチックス製品」「あらゆる板金製品」「あらゆる金属加工品」を中心として幅広い事業領域に於いて商品の取り扱いお客様の要望を最重視したサービスの提供を目指す会社です",
+    "url": "http://www.shinwa-excell.com/",
+    "pass": 1
+   },
+   {
+    "quote": "写真現像機の各種プラスチックス製品の生産に取り組み（タンク、ノズル、ローラ、カバー等）",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、海外量産開始（プラスチックス製品、鈑金製品）納入開始",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "国内外のネットワークを通じて、医療、自動車、産業機器用等の「小型精密樹脂成形品」や「大型樹脂成形品」また「精密板金加工」や各種「金属加工部品」を中心とした幅広い事業領域での商品サービスを提供出来る総合商社です",
+    "url": "http://www.shinwa-excell.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療、自動車、産業機器用等の樹脂成形品、板金、金属加工部品の製造販売を主に行う総合商社です",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "国内外のネットワークを通じて、医療、自動車、産業機器用等の「小型精密樹脂成形品」や「大型樹脂成形品」また「精密板金加工」や各種「金属加工部品」を中心とした幅広い事業領域での商品サービスを提供出来る総合商社です",
+    "url": "http://www.shinwa-excell.com/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療、自動車、産業機器用等の樹脂成形品、板金、金属加工部品の製造販売を主に行う総合商社です",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、透析機メーカー試作・投入",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、透析機メーカー量産化へ移行",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、海外量産開始（プラスチックス製品、鈑金製品）納入開始",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "Fﾌｲﾙﾑ社大型現像機タンク金型開発台湾にて実施",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "医療機器、透析機メーカー試作・投入",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "LEDパネル照明、メディア向け試作販売開始、恒温槽向け照明試作開始",
+    "url": "http://www.shinwa-excell.com/office.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.shinwa-excell.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinwa-excell.com/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinwa-excell.com/office.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "伸和エクセル 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "伸和エクセル 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "伸和エクセル お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 伸和エクセル",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 伸和エクセル",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 伸和エクセル",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 伸和エクセル",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "伸和エクセル note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "伸和エクセル X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索9回）"
+ }
+}

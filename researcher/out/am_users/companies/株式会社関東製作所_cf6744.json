@@ -1,0 +1,2011 @@
+{
+ "name": "株式会社関東製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:19:25.007629+00:00",
+ "official_url": "http://kanto-seisakusyo.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒135-0004 東京都江東区森下5-18-13",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒135-0004 東京都江東区森下5丁目18番13号",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   },
+   {
+    "label": "01. 東京本社工場（森下工場）",
+    "value": "〒135-0004 東京都江東区森下5-18-13 TEL.03-3631-6034  /  FAX.03-3632-7440 GOOGLE MAP 取扱業務：ブロー金型製作／自動機製作",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　渡邉 章",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "渡邉 章",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "225名（2025年1月）",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "43億円（2025年1月決算）",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 ※順不同・敬称略",
+    "value": "キョーラク株式会社 豊田合成株式会社 株式会社FTS 和興フィルタテクノロジー株式会社 株式会社ファルテック 本田技研工業株式会社 小島プレス工業株式会社 株式会社アイシン ヤンフェンオートモーティブインテリア 九州テイ・エス株式会社 日本ビニロン株式会社 イオインダストリー株式会社 株式会社アツミテック テクノハマ株式会社 積水テクノ成型株式会社 岳南有機株式会社 日本プラスト株式会社 株式会社千代田製作所 ムロオカ産業株式会社 羽立化工株式会社 サカエ理研工業株式会社 株式会社ミトヨ 倉敷紡績株式会社 河西工業株式会社 日本電信電話株式会社 フジデノロモールド株式会社 パナソニック株式会社 オルガノ株式会社 鍋屋バイテック株式会社 株式会社エフ・シーシー 菊水電子工業株式会社 精電舎電子工業株式会社 古河電工パワーシステムズ株式会社 株式会社コムデギャルソン 株式会社アトライズヨドガワ 株式会社良品計画 東京大学 株式会社東宝映像美術",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "02. 東京菊川工場",
+    "value": "〒130-0024 東京都墨田区菊川3-2-4 TEL.03-3631-2526  /  FAX.03-3631-2526 GOOGLE MAP 取扱業務：ブロー金型製作／自動機製作／管理業務の拠点",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "label": "03. 東京猿江工場",
+    "value": "〒135-0003 東京都江東区猿江1-18-7 GOOGLE MAP 取扱業務：ブロー金型製作",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "label": "04. 浜松工場",
+    "value": "〒435-0002 静岡県浜松市中央区白鳥町765-5 TEL.053-424-7200  /  FAX.053-424-7201 GOOGLE MAP 取扱業務：射出金型製作／射出成形",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "label": "05. 名古屋支店",
+    "value": "〒452-0821 愛知県名古屋市西区上小田井2-116 TEL.052-325-6380  /  FAX.052-325-6390 GOOGLE MAP 取扱業務：東海地区の営業拠点",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "label": "06. 木曽川工場",
+    "value": "〒491-0131 愛知県一宮市笹野字宮北田63 TEL.0586-52-6774  /  FAX.0586-52-6731 GOOGLE MAP 取扱業務：自動機製作",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "label": "07. 岐阜工場",
+    "value": "〒501-6112 岐阜県岐阜市柳津町北塚4-41-3 TEL.058-388-3551  /  FAX.058-388-3584 GOOGLE MAP 取扱業務：射出金型製作／自動機製作",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "label": "08. 関工場",
+    "value": "〒501-3936 岐阜県関市倉知字四反田2499-1 TEL.0575-29-6708  /  FAX.0575-29-6709 GOOGLE MAP 取扱業務：ブロー金型製作／金属部品加工",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "label": "09. 福岡工場",
+    "value": "〒820-0001 福岡県飯塚市鯰田149-4 TEL.0948-52-6584  /  FAX.0948-52-6684 GOOGLE MAP 取扱業務：射出成形／金型メンテナンス",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社関東製作所｜モノづくりの“未来”を創る｜プラスチック製品開発のベストパートナー",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "グループ全体で年間金型製造230型、年間製品立ち上げは20シリーズを誇ります",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特にプラスチック製品に関する多種多様な自動機を製作しています",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "インドネシアを起点に樹脂製品開発の一貫体制",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今後はASEAN各国、ひいては世界各国での更なる発展を目指し、国外でも日本品質の樹脂製品開発を拡大させます",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品開発における幅広いニーズに対応が可能です",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計段階から製品の生産まで一貫で担える、当社だからこそのトータルサポートをお約束いたします",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所では、1,800ton・850ton・450ton・350tonと幅広いラインナップの射出成形機を保有しています",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "多様化する顧客ニーズに先進的なサービスでサポートし、製品開発現場に最適な環境を提供します",
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所は発足以来、プラスチック製品市場にて幅広い事業を展開して参りました",
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "永続的な会社経営を遂行するためにも、ISO9001を取得し、経営の可視化を行い、品質の高い製品やサービスを提供するための仕組みを構築しております",
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品開発すべてにかかわる生産技術サービスを、東京・静岡・愛知・岐阜・福岡の国内拠点に加え、国外ではインドネシアから提供致します",
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な経験と潤沢な設備リソースにより、プラスチック製品開発における幅広いニーズに対応が可能です",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "設計段階から製品の生産まで一貫で担える、弊社だからこそのトータルサポートをお約束いたします",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発を希望するお客様の中には、「作りたい製品はあるけれど、イメージだけで具体的な図面が決まっていない…」といった場合も多々あります",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "品質の向上を目指し、精度の高い製品を供給します",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品開発のベストパートナーとなり、",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "法令・規則を遵守し、要求事項に適した製品を提供します",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な製品造りを目指した改善活動を実施します",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "このように顧客の要望を聞き出し、最適な形で製品化を提案することが、関東製作所最大の強みの一つです",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所は、金型を使用した樹脂製品の量産から、バイオ・廃棄プラスチックを活用した新しい価値創造まで、さまざまな産業の開発支援をしてまいりました",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "その経験を活かし、クライアントの製品開発をモノづくりの視点から支援いたします",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所の「開発支援」は単にデザインの製品化、具現化をお手伝いするだけに留まりません",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "クライアントである製品メーカー様が理想通りの製品を生み出せる環境、その土壌を積極的に創造します",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計時は、金型の成立性から製品の形状検討まで丁寧に行います",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "流動解析ソフトを活用し、最適な製品形状をご提案",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "大手自動車部品メーカーのフロントグリルやメーターパネルなどの実績も多く手がけ、特に高い精度が求められる樹脂メッキやピアノブラック塗装などの加飾製品に対応した金型も得意です",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "基本的なブロー金型設計の技術はもちろんのこと、図面のない製品でもリバースエンジニアリング等を活かして設計、再現化します",
+    "url": "https://kanto-seisakusyo.jp/service/blow-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要望に合わせて、製品を生み出すため最適な工法の提案をするのが弊社のモットーです",
+    "url": "https://kanto-seisakusyo.jp/service/blow-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型製造サービスでは、製品メーカー様の開発スケジュールに合わせた迅速な対応を実現しています",
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "この方式により、発注後、製品データの確定から最短2週間で金型を完成させ、",
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、弊社の豊富な経験を活かし、製品形状の分析を行い、最適な金型設計を提案いたします",
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連の内外装部品に多くの実績があり、そのノウハウを駆使してお客様の製品開発をサポートいたします",
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "超音波溶着とは、プラスチック同士など2つ以上の部品同士をくっつけて1個体の製品に仕上げること",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-assembly-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の部品、特にエアコンダクトや内装部品の欠品検査・タンクやホース類のエアリークテスター（漏れ検査）・製品意匠面の傷や色むらの検査・透明容器の異物混入検査など、実績多数",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-inspection-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "解析結果を基に、お客様の製品に最適な金型設計を提案し、ウェルドラインやエアトラップの位置など、成形不良の発生を予防するための対策を講じます",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、反り解析を組み合わせることで、製品の変形量を数値化し、最適なリブ形状やデザイン変更の提案も可能です",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社のサービスは、1製品あたり5万円（税抜）からという低価格で提供しており、スポット解析からフルパッケージまで、ニーズに応じた柔軟な対応が可能です",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所の流動解析サービスを活用することで、コスト削減や納期短縮に貢献し、製品の品質を向上させる最適な金型設計をサポートいたします",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "教育により身に付く「日本人的思考」と突出した技術力を武器に、海外拠点においてもプラスチック製品開発のベストパートナーとなって参ります",
+    "url": "https://kanto-seisakusyo.jp/service/overseas-correspondence.html",
+    "pass": 1
+   },
+   {
+    "quote": "顧客の困りごとに対応し、新製品開発を手伝い、優れた商品が世の中に出回ることをほう助します",
+    "url": "https://kanto-seisakusyo.jp/about/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連製品に従事してきた経験で培った、厳格な品質管理体制でサポート致します",
+    "url": "https://kanto-seisakusyo.jp/about/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりを行う企業として、実現可能な製品になるよう徹底的にサポート致します",
+    "url": "https://kanto-seisakusyo.jp/about/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "実現不可能な製品については、どこが悪いのか真摯にご意見を申し上げます",
+    "url": "https://kanto-seisakusyo.jp/about/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "2023年1月に当社の子会社であった中村精工と経営統合すると共に、デザイン設計から製品設計、試作品の製造、販売、成形品の流動解析、成形品の要件出し、金型設計、金型製造、量産、量産用2次設備までを一気通貫で提案する次世代価値創造部を立ち上げます",
+    "url": "https://kanto-seisakusyo.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "整理整頓が出来ていない工場からは、良い製品は生み出せません",
+    "url": "https://kanto-seisakusyo.jp/about/guideline/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の検圧・穴あけ・切断加工機／カメラセンサーによる欠品検査機／超音波溶着機など、これら以外にも多種多様な自動機を製作しています",
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "pass": 1
+   },
+   {
+    "quote": "この実績をもとに、『工場の自動化・省人化』『ヒューマンエラー削減』『製品の精度向上』など、時代に求められる製造現場のあるべき姿を、弊社メカトロ二クス事業部がクリエイトしていきます",
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所は、金型の設計から製作、そして製品トライから量産まで社内一貫で樹脂製品開発に携わります",
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に、中小企業の製品開発担当者にとって、ロボット導入は資金面やティーチングの難しさから「ハードルが高い」イメージではないでしょうか？しかし実際は、工場ラインの中で『この工程だけ無人化したい』など局所的にロボットを組み込むことで、初歩的な自動化は案外容易です",
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、都度製品が変わるラインには最適な選択肢といえるでしょう",
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の製造・加工並びに販売の事業を展開するキョーラク株式会社様",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし今や年間製品立ち上げ20シリーズをも誇る生産力を持ちえたのは、お互いの環境を想いやって取り組んできた結果",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "さすがにその点は長いおつきあいを経ての信頼関係あってのことですが、お客様側でも製品仕様変更や金型への設変要求は頻繁にあります",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "信頼できるメンバーが樹脂製品業界のプロとして、責任をもって対応します",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "時には設変内容と要求納期次第では、社内でパニックになりそうな事案もありますが（笑）、『製品に対する要求形状』と『実現可能な金型設計案』から、最大公約数的な『金型設計案』『製品形状案』を出し、提案することに徹しています",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "各々が樹脂製品業界のプロとして対応してくれます",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所さんは、時には金型目線での実現可能な製品形状を、3Dデータで作って提案として出してくれます",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "特に近年、プラスチック製品の形状が複雑化している事もあり、難しい案件が増えております",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "チャック盤に関してのパーツ設計から、金型、製品チャック盤の位置関係のシミュレーション",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "インドネシアを起点に樹脂製品開発の一貫体制",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今後はASEAN各国、ひいては世界各国での更なる発展を目指し、国外でも日本品質の樹脂製品開発を拡大させます",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、協力メーカーにより、スーパーエンプラの取り扱いも可能です",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質と精度の求められる金型業界で培った技術・ノウハウを活かし、ものづくりに携わる技術者や設計者の方々が必要とする金属・樹脂加工品の製作と調達支援サービスを行います",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "特にスーパーエンプラやバイオ材など、業界内においても新しく特殊な材料等も対応します",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所は、金型を使用した樹脂製品の量産から、バイオ・廃棄プラスチックを活用した新しい価値創造まで、さまざまな産業の開発支援をしてまいりました",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "大手自動車部品メーカーのフロントグリルやメーターパネルなどの実績も多く手がけ、特に高い精度が求められる樹脂メッキやピアノブラック塗装などの加飾製品に対応した金型も得意です",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/blow-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型においては、樹脂ヤニ除去などの簡単な物から、金型破損など大掛かりな改修も問題ありません",
+    "url": "https://kanto-seisakusyo.jp/service/mold-maintenance.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/mold-maintenance.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-assembly-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-inspection-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、東レエンジニアリングの高精度シミュレーションソフト「3D TIMON」を使用し、樹脂の充填解析や反り解析を行っています",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "流動解析は、金型内での樹脂の流れや圧力、温度の変化を解析することで、設計段階での不具合を事前に防止する重要なプロセスです",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、ガラス繊維や炭素繊維を含む材料を使用した場合には、繊維方向の解析も行い、変形や強度の不均一化を未然に防ぎます",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の流れを最適化！高精度な流動解析で成形不良を未然に防止",
+    "url": "https://kanto-seisakusyo.jp/service/overseas-correspondence.html",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所は、金型の設計から製作、そして製品トライから量産まで社内一貫で樹脂製品開発に携わります",
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の樹脂成形後の『切断機』などは、直線的な動きしか再現できませんでした",
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "pass": 1
+   },
+   {
+    "quote": "信頼できるメンバーが樹脂製品業界のプロとして、責任をもって対応します",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "各々が樹脂製品業界のプロとして対応してくれます",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "近年感じるのは、現状お付き合いいただいているお客様に対しても、樹脂製品以外の分野での開発も担っていいかなければならないということです",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "すべてのクライアントへ、最適な樹脂開発提案を",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所は、特に自動車業界の樹脂用金型に注力することで、厳しい品質管理体制を根付かせてきました",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "常にクライアントの要望と時代のニーズに合わせるように、樹脂成形や検査機製造への事業も積極的に展開しています",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "始めから図面が無い場合も、デザインやサイズ感・数量・使用目的が決まってさえいれば、こうしたすり合わせの中で的確な工法・樹脂素材などの提案が可能となり、確実にゴールまでプロジェクトを導くことができます",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "素材に関しても何十種類もある樹脂素材から色や燃えやすさ、用途・目的に合わせて素材を選ばなければなりません",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "いつものように参考になるBtoBサイト（樹脂製品の製造・販売）を見ていたら、品質方針に下記の一文があってびっくりしました",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東製作所という樹脂製品開発の企業様です",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "加熱して液体状にした樹脂を金型へ押し込み、冷やして取り出す",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "肉眼では見えない歯車を成形する世界、金属と樹脂を接着剤なしで一体化する世界、成形と同時に絵柄やタッチセンサーを埋め込む世界",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形(injection molding)とは、合成樹脂(プラスチック)などの材料を加熱して溶かし、金型のなかへ高い圧力で送り込み、冷やして固めることで目的の形を作る成形法です",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、粒(ペレット)状の樹脂をホッパーから投入し、シリンダー内で200℃前後に加熱して溶かし、スクリューの力で金型のなかへ射出します",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "金型のなかで冷やされた樹脂は設計どおりの形に固まり、金型を開いて製品を取り出します",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "ここで、ほかの樹脂成形法と比べておくと、射出成形の立ち位置がはっきりします",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "射出ユニットは、樹脂を加熱して溶かし、スクリューの押し出す力で金型へ射出する部分です",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "型締めユニットは、金型をしっかり閉じて樹脂が漏れないように保持し、冷却後に金型を開いて成形品を取り出す部分です(",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "製品が大きく、射出する樹脂の量や圧力が大きいほど、金型を強く閉じておく力(型締め力)が必要になります",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "金型のなかには、製品の形を写し取る空間である「キャビティ」、溶けた樹脂が流れる通り道である「ランナー」、そして樹脂がキャビティへ入る入口である「ゲート」が設けられています",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "溶けた樹脂は、冷えて固まるときに収縮します",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "ヒケを防ぐために、樹脂を充填したあと、固まりきるまで圧力をかけ続けて材料を補給し続けます",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "材料の話——汎用樹脂からスーパーエンプラまで",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形で使われる材料の主役は、熱を加えると軟らかくなり、冷やすと固まる「熱可塑性樹脂」です",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂は、性能とコストのバランスで、おおまかに階層化してとらえると理解しやすくなります",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "Googleの検索窓に「〇〇樹脂 成形 トラブル」「微細加工 試作 短納期」といった具体的なキーワードを打ち込んで発注先を探します",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応 関東製作所",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業75年を超える弊社は、金型製作を中心に、プラスチック成形から自動機の製造まで幅広い事業を展開して参りました",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "グループ全体で年間金型製造230型、年間製品立ち上げは20シリーズを誇ります",
+    "url": "http://kanto-seisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、九州地区・東海地区それぞれで、金型設計・製作からトライ・量産まで一貫した製造ラインが完成しています",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "各工場内に金型メンテナンス環境が整っているので、即時に設変や改修ができ、輸送に対するコストや時間を削減できます",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形現場に隣接し、CAE解析を駆使した修正の少ない金型製作環境",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "1,000Lクラスの大型金型も対応",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型製作60年以上の実績",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "最短2週間！開発スケジュールに応じた簡易金型製作サービス",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も積極的な投資を中心に日本経済の成長に貢献し、自動車開発等で必要不可欠な金型技術を磨き続けます",
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "設立時より、金型・自動機製作、成形事業など、常に時代のニーズに合致する事業にチャレンジして参りました",
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "成形現場に隣接し、CAE解析を駆使した修正の少ない金型製作環境",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "1,000Lクラスの大型金型も対応",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型製作60年以上の実績",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "最短2週間！開発スケジュールに応じた簡易金型製作サービス",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動加工機とは、金型では形成が難しい形状を後加工で実現する設備です",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形現場に隣接し、CAE解析を駆使した修正の少ない金型製作環境",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "1,000Lクラスの大型金型も対応",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型製作60年以上の実績",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "最短2週間！開発スケジュールに応じた簡易金型製作サービス",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、数多くの産業機械･FA装置･設備機器向けの、精密部品加工品・金型部品・治工具・組込品などを製作し、お届けしてきました",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質と精度の求められる金型業界で培った技術・ノウハウを活かし、ものづくりに携わる技術者や設計者の方々が必要とする金属・樹脂加工品の製作と調達支援サービスを行います",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形現場に隣接し、CAE解析を駆使した修正の少ない金型製作環境",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "1,000Lクラスの大型金型も対応",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型製作60年以上の実績",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "最短2週間！開発スケジュールに応じた簡易金型製作サービス",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "初代社長 木間正三郎 双菱製作所としてガラス用金型の製作事業開始",
+    "url": "https://kanto-seisakusyo.jp/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック用金型、並びにその付属部品の事業に専念する",
+    "url": "https://kanto-seisakusyo.jp/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "浜松工場 新設（静岡県浜松市） 射出金型製作事業を開始",
+    "url": "https://kanto-seisakusyo.jp/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/about/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用した試作・小ロット成形については、小物から上は射出成形機サイズで2,000ton以上まで、ほとんどのサイズで成形対応が可能です",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "工場内では、成形機械の隣に金型製造",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用しない試作・小ロット成形では、3Dプリンター・切削加工・真空注型・FRPなど、ほぼすべての試作・小ロット工法を取り扱っています",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形現場に隣接し、CAE解析を駆使した修正の少ない金型製作環境",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "1,000Lクラスの大型金型も対応",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型製作60年以上の実績",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "最短2週間！開発スケジュールに応じた簡易金型製作サービス",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "関東製作所は、金型を使用した樹脂製品の量産から、バイオ・廃棄プラスチックを活用した新しい価値創造まで、さまざまな産業の開発支援をしてまいりました",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形現場に隣接し、CAE解析を駆使した修正の少ない金型製作環境",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "1,000Lクラスの大型金型も対応",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型製作60年以上の実績",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "最短2週間！開発スケジュールに応じた簡易金型製作サービス",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、成形品の生産、後加工まで一貫対応",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形現場に隣接し、CAE解析を駆使した修正の少ない金型製作環境",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用した試作・小ロット成形については、小物から上は射出成形機サイズで2,000ton以上まで、ほとんどのサイズで成形対応が可能です",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用しない試作・小ロット成形では、3Dプリンター・切削加工・真空注型・FRPなど、ほぼすべての試作・小ロット工法を取り扱っています",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "トライ品・試作品から3次元測定まで徹底して請け負い、仕上がり精度を数値化し提供いたします",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "『リバースエンジニアリング』を活用し、現物しかない試作・小ロット依頼や補給品対応などにも対応いたします",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/blow-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/blow-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/mold-maintenance.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/mold-maintenance.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-assembly-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-assembly-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-inspection-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/automatic-inspection-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用・不使用問わず多様な試作・小ロット成形に対応",
+    "url": "https://kanto-seisakusyo.jp/service/overseas-correspondence.html",
+    "pass": 1
+   },
+   {
+    "quote": "高精細加工、小ロットなどあらゆるご要望に対応可能",
+    "url": "https://kanto-seisakusyo.jp/service/overseas-correspondence.html",
+    "pass": 1
+   },
+   {
+    "quote": "2023年1月に当社の子会社であった中村精工と経営統合すると共に、デザイン設計から製品設計、試作品の製造、販売、成形品の流動解析、成形品の要件出し、金型設計、金型製造、量産、量産用2次設備までを一気通貫で提案する次世代価値創造部を立ち上げます",
+    "url": "https://kanto-seisakusyo.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "当時は関東さんには小ロット用の成形機はありましたが、成形が分かる人がいない、設計が出来る人もいない状態だったので、プロジェクト一つこなすのも非常に難儀でしたね（笑）",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "技術レベルもそうですが、小ロットだけでなく量産をこなすことができるようになってくれたのは非常に大きいと思います",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "参入したての小ロット中心だった当初と比較すると、現在は品種、生産数も圧倒的に多いのにも関わらず、不良は本当に出ていないですね",
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は金型製作の前段階でCAEソフト“3D-TIMON”による流動解析、反り解析等を行い、お客様のフロントローディング、試作レスに積極的に取り組んでおります",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "現物しかない試作・小ロット依頼も問題ありません",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社関東製作所が教える「プラスチック製品の小ロット工法」 - 射出成形ラボ",
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東製作所が教える「プラスチック製品の小ロット工法」",
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作・小ロット工法のノウハウが満載！適切な工法選定のポイントとは？",
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "本誌では、プラスチック製品の試作・小ロット工法として「切削加工」「3Dプリンター」「真空注型」「簡易金型」を取り上げ、各工法の特徴や選定ポイント、コスト比較について詳しく解説しています",
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、金型を作るのに相応の費用と時間がかかるため、ごく少量だけ作りたい用途には向きにくいという面もあります",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、試作や金型修正の回数を減らし、開発期間とコストの両方を抑えられます",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "Googleの検索窓に「〇〇樹脂 成形 トラブル」「微細加工 試作 短納期」といった具体的なキーワードを打ち込んで発注先を探します",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、SNSで繋がっておくことで、「あ、あの会社の担当者さん、また新しい試作について発信してるな」と、顧客の視界に定期的に入り続けることができます（忘却防止）",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://kanto-seisakusyo.jp/about/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用しない試作・小ロット成形では、3Dプリンター・切削加工・真空注型・FRPなど、ほぼすべての試作・小ロット工法を取り扱っています",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 1
+   },
+   {
+    "quote": "GREENLAND INTERNATIONAL INDUSTRIALCENTER(GIIC) in KOTA DELTA MAS AA/12Sukamahi,Cikarang Pusat,Bekasi Jawa Barat,INDONESIA",
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "pass": 1
+   },
+   {
+    "quote": "切削や3Dプリンター、真空注型や金型（射出成形・押出成形・ブロー成形）等、様々な手法で作ることができます",
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "本誌では、プラスチック製品の試作・小ロット工法として「切削加工」「3Dプリンター」「真空注型」「簡易金型」を取り上げ、各工法の特徴や選定ポイント、コスト比較について詳しく解説しています",
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "Here is their owned media. The purpose is probably \"attracting customers / lead acquisition / consultation acquisition.\" The content is also super substantial and amazing. Their seriousness comes through clearly. This company probably thinks, \"Web utilization is 100% work. And it is important work.\"",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "まずは無料で手軽に始められるX（旧Twitter）やInstagramの運用から始めませんか？",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "XやInstagramのタイムラインをダラダラと眺めていて、「あ、この工場の加工技術凄そうだから、今度1,000万円の量産金型を発注しよう」となるでしょうか？",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "XやYouTube、Instagramで、先輩社員が楽しそうに機械を動かしている姿や、工場の裏舞台を発信することは、ミスマッチのない若手人材を採用する上で強力なツールになります",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "問題が生じたらメールだけで済ませず、電話や面会を通じて、できる限りの誠意ある対応を示します",
+    "url": "https://kanto-seisakusyo.jp/about/guideline/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 関東製作所 東京都 江東区",
+    "url": "https://ja.nc-net.or.jp/company/94594/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/94594/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/94594/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/94594/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作・小ロット・補給品 - kanto-seisakusyo.jp — このように顧客の要望を聞き出し、最適な形で製品化を提案することが、関東製作所最大の強みの一つです。 『リバースエンジニアリング』を活用し、現物しかない試作・小ロット依頼や補給品対応などにも対応いたします。",
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東製作所が教える「プラスチック製品の小ロット工法」 — 適切な工法選定のポイントとは？ 本誌では、プラスチック製品の試作・小ロット工法として「切削加工」「3Dプリンター」「真空注型」「簡易金型」を取り上げ、各工法の特徴や選定ポイント、コスト比較について詳しく解説しています。",
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "成形品の生産 - 株式会社 関東製作所 — Jul 17, 2024 · 試作・小ロットの生産にも対応 金型を使用した小ロットだけではなく、3Dプリンタや切削、注型品など、様々な工法で対応致します。 様々な要望に対応 社内保有の180、450、650、850、1,300、1,800tクラスの射出成形機でのトライや量産の対応。",
+    "url": "https://ja.nc-net.or.jp/company/94594/product/detail/92130/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・小ロットに最適化された射出成形環境。金型を使用しない低コス... — 関東製作所グループは、プラスチック製品の試作・小ロット生産まで、幅広いご要望にお応えできる体制を整えております。 射出成形においては、成形工場内に金型設備も設けており、『金型調整～成形トライ』を迅速に対応できます。",
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - kanto-seisakusyo.jp株式会社関東製作所｜モノづくりの“未来”を創る｜プラスチック製品開...会社概要｜企業情報会社概要｜加藤製作所会社情報 - 関東物産株式会社企業情報 | 株式会社関東製作所 採用サイト関東製作所 | 企業情報 | イプロスものづくり — 株式会社関東製作所の会社概要を紹介します。 弊社は、永続的な会社経営を遂行するためにも、ISO9001を取得し、経営の可視化を行い、品質の高い製品やサービスを提供するための仕組みを構築しております。 株式会社関東製作所について About KANTO.MFG 私たちの仕事はモノづくり。 モノづくり未来の土壌づくり。 創業75年を超える弊社は、金型製作を中心に、プラスチック成形から自動機の製造まで幅広い事業を展開して参りました。 会社概要（組織） 経営理念 企業行動規範 事業分野紹介 沿革 事業所一覧（国内",
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東製作所｜モノづくりの“未来”を創る｜プラスチック製品開... — 株式会社関東製作所について About KANTO.MFG 私たちの仕事はモノづくり。 モノづくり未来の土壌づくり。 創業75年を超える弊社は、金型製作を中心に、プラスチック成形から自動機の製造まで幅広い事業を展開して参りました。",
+    "url": "https://kanto-seisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜企業情報会社概要｜加藤製作所会社情報 - 関東物産株式会社企業情報 | 株式会社関東製作所 採用サイト関東製作所 | 企業情報 | イプロスものづくり — 会社概要（組織） 経営理念 企業行動規範 事業分野紹介 沿革 事業所一覧（国内事業所、工場・研究所） 海外関連会社・国内関連会社 製品情報 試薬 ライフサイエンス 微生物検査 ファインケミカル・医薬・食添 電子材料 臨床検査薬 システム・機材・装置 ... 会社概要 TOP MESSAGE 当社は、これまで「優秀な製品による社会への貢献」を経営理念に掲げ、主に荷役機械、建設機械、各種産業機械の開発・製造・販売を一貫して行い、今日まで成長を遂げてまいりました。 事業内容 民間企業のお客様へ 教育機関のお客様へ ODA (政府開発援助)のお客様へ 工作機械の輸出入について 製品情報 Pick up 製品一覧 取扱メーカー 会社情報",
+    "url": "https://www.kanto.co.jp/corp/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "関東製作所 | 企業情報 | イプロスものづくり — Mar 10, 2023 · 関東製作所は1948年の発足以来、長年金型の製作を行ってきました。 金型製作のプロフェッショナルとしての技術や知識を活かし、現在は金型の製作、成形品の生産、加工機の製作、部品の加工・調達を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2071607/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - kanto-seisakusyo.jp — 株式会社関東製作所へのメールフォームでのお問い合わせページになります。 技術相談のある方、製品開発で課題のある方など、お気軽にお問い合わせください。 なお、営業を目的としたお問合せはご遠慮ください。",
+    "url": "https://kanto-seisakusyo.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 関東製作所 東京都 江東区 — 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/94594/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "技術相談・お問い合わせフォーム - 射出成形ラボ — 技術相談・お問い合わせフォーム ご不明点・ご質問がある方、技術相談のある方、製品開発で課題のある方など、お気軽にお問い合わせください。 株式会社関東製作所 マーケティング課（名古屋支店） 〒452-0821 愛知県名古屋市西区上小田井2-116",
+    "url": "https://injection-lab.com/cassette/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜樹脂製品のベストなソリューションを提案｜射出成形ラ... — 射出成型ラボ運営会社の関東製作所は、金型の設計製作から試作・小ロット～量産の成形品の生産、専用加工機の設計製作、部品の調達まで、生産技術代行サービスを致します。",
+    "url": "https://injection-lab.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "395 関東製作所の品質方針にびっくり。（稲田）2023/9/14 #今日のBtoB... Sep 14, 2023 · 株式会社関東製作所 株式会社関東製作所という樹脂製品開発の企業様です。 製造業の企業の品質方針にこんな一文が入っているのは見たことがありません。 サイトの方針ではなく、企業の品質方針にこの一文が入るのはかなりレアなはず。",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "395 Surprised by Kanto Seisakusho's Quality Policy. (Inada ... ポップアップ機能をフル活用！ マーケティング未経験の「1人マーケター」が、年間の新規問い合わせ件数約100件を350件超に増加させるまで - マーケティングオートメーションツール SATORI 株式会社関東製作所様の「SATORI」導入事例。",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形のいま：基礎から最前線まで。原理・種類・用途と、その射程... Jun 20, 2026 · 設計・解析と一体のものづくりへ——関東製作所 関東製作所は、金型の設計・製作から、樹脂成形、成形後の加工、さらには省人化のための装置製作まで、プラスチック製造に関わる工程を幅広く手がける企業です。",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "「とりあえずSNSから始めよう」の罠。中小製造業のWebマーケティング... Jun 22, 2026 · こんにちは。 関東製作所でデジタルマーケティングを担当している吉井です。 社内で「そろそろ我が社もWebマーケティングに力を入れよう！ 」となったとき、決まって最初に上がるのがこんな意見です。",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "395 関東製作所の品質方針にびっくり。（稲田）2023/9/14 #今日のBtoBサイト｜jbn_director",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "395 関東製作所の品質方針にびっくり。（稲田）2023/9/14 #今日のBtoBサイト",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "いつものように参考になるBtoBサイト（樹脂製品の製造・販売）を見ていたら、品質方針に下記の一文があってびっくりしました。",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "「コンテンツマーケティングを開始し、Webサイトのセッション数、ファンを増やし、新規引合件数を増加させます」",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "https://kanto-seisakusyo.jp/about/outline/",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東製作所という樹脂製品開発の企業様です。",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の企業の品質方針にこんな一文が入っているのは見たことがありません。サイトの方針ではなく、企業の品質方針にこの一文が入るのはかなりレアなはず。Web活用にかなり意欲のある製造業なのだと思いますが、それにしてもびっくりしました。Web制作会社でも見たことがないです。",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "pass": 3
+   },
+   {
+    "quote": "395 Surprised by Kanto Seisakusho's Quality Policy. (Inada) 2023/9/14 #BtoBsiteOfTheDay｜jbn_director",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "395 Surprised by Kanto Seisakusho's Quality Policy. (Inada) 2023/9/14 #BtoBsiteOfTheDay",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While looking at a BtoB site (manufacturing and sales of resin products) that I usually refer to, I was surprised to find the following sentence in their quality policy.",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"We will start content marketing, increase the number of sessions and fans on our website, and increase the number of new inquiries.\"",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://kanto-seisakusyo.jp/about/outline/",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kanto Seisakusho Co., Ltd.",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is a company called Kanto Seisakusho Co., Ltd. that develops resin products.",
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形のいま：基礎から最前線まで。原理・種類・用途と、その射程を広げる注目企業5社｜みんなの技術広報",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形のいま：基礎から最前線まで。原理・種類・用途と、その射程を広げる注目企業5社",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "スマートフォンの筐体、自動車のバンパーやコネクタ、家電のボタン、ペットボトルのキャップ、医療現場で使う使い捨ての器具。私たちの身の回りにあるプラスチック製品の多くは、「射出成形」というひとつの加工法から生まれています。それほど広く使われている技術でありながら、その中身がきちんと語られる機会は意外なほど多くありません。",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形の原理は、ひとことで言えば「溶かして、流して、固める」だけです。加熱して液体状にした樹脂を金型へ押し込み、冷やして取り出す。この単純さこそが、複雑な形を、速く、安く、大量に作れる強さの源になっています。",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、この記事でお伝えしたいのは、その単純な原理の「先」です。射出成形はしばしば「枯れた技術」と見なされますが、実際にはいまも射程を広げ続けています。肉眼では見えない歯車を成形する世界、金属と樹脂を接着剤なしで一体化する世界、成形と同時に絵柄やタッチセンサーを埋め込む世界。どれも、あの「溶かして流して固める」の延長線上で起きていることです。",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、まず射出成形の原理・仕組み・材料・工法・用途を一通り整理します。そのうえで、射出成形がいまどの方向へ進化しているのかを、それぞれの最前線を走る5社を例に見ていきます。技術に携わる方が、明日の仕事のヒントとして、あるいは純粋な知的好奇心の対象として読めるよう、なるべくていねいに書きました。",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形(injection molding)とは、合成樹脂(プラスチック)などの材料を加熱して溶かし、金型のなかへ高い圧力で送り込み、冷やして固めることで目的の形を作る成形法です。溶けた材料をノズルから金型へ「注入する」様子が注射器に似ていることから、射出成形と呼ばれるようになりました(",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "加工の流れは、材料を「溶かす」ことから始まり、「流す」「固める」「取り出す」「仕上げる」と続きます。具体的には、粒(ペレット)状の樹脂をホッパーから投入し、シリンダー内で200℃前後に加熱して溶かし、スクリューの力で金型のなかへ射出します。金型のなかで冷やされた樹脂は設計どおりの形に固まり、金型を開いて製品を取り出します。",
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "pass": 3
+   },
+   {
+    "quote": "「とりあえずSNSから始めよう」の罠。中小製造業のWebマーケティングで絶対にやってはいけない初手｜yossy",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "「とりあえずSNSから始めよう」の罠。中小製造業のWebマーケティングで絶対にやってはいけない初手",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。関東製作所でデジタルマーケティングを担当している吉井です。",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "社内で「そろそろ我が社もWebマーケティングに力を入れよう！」となったとき、決まって最初に上がるのがこんな意見です。",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "まずは無料で手軽に始められるX（旧Twitter）やInstagramの運用から始めませんか？",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "これからは動画の時代だから、YouTubeチャンネルを作って工場の様子を発信しましょう！",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "確かに、SNSは無料でアカウントが作れますし、スマホ一台で始められる手軽さがあります。ですが、ハッキリ言います。",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   },
+   {
+    "quote": "リソースの限られた中小製造業が、マーケティングの「初手」としてSNS運用を選ぶのは、明確な悪手（罠）です。",
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【公式】株式会社関東製作所 (@kantoseisakusho) / X (株)関東製作所の公式アカウントです！ 創業75年以上の弊社は、プラスチック製品の金型製作や成形、自動機の製作を行っています🙌🏻 事業や取り組み、各拠点の様子を発信していきます📢 #企業公式相互フォロー",
+    "url": "https://x.com/kantoseisakusho",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社関東製作所 on X: \"先週の金曜日に開催した対面セミ... 先週の金曜日に開催した対面セミナーでは、多くの方にご参加いただきました👏🏻 なんと遠方からは、秋田からお越しくださったお客様も！🥹 セミナーの準備は色々と大変ですが、お客様からの満足のお声を聞くと、頑張ってよかったなぁと思います💫 #企業公式相互フォロー",
+    "url": "https://x.com/kantoseisakusho/status/2119579119612842227",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社関東製作所 on X: \"ついにバーガーキングのマッシュ... ついにバーガーキングのマッシュルームワッパーが始まります🍄 去年、同期に勧められて食べたら衝撃の美味しさで、1年間待ってました😢 ️ シルバーウィークに食べる予定があるので楽しみです👭🏻 皆さんも絶対食べてください🍔 ちなみにサイドはｵﾆｵﾝﾘﾝｸﾞがおすすめ🧅 #企業 ...",
+    "url": "https://x.com/kantoseisakusho/status/2100726621170999451",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社関東製作所 on X: \"実は最近、メロジョイがひそかに... 実は最近、メロジョイがひそかに欲しくなっています🥹💖 そもそも買うのが難しいみたいで挑戦はしていないですが、、持っている方いますか？？🥞 クオリティも高いし、なにより触り心地がすごそう😻 🤌🏻 いつかゲットしたいと思いつつ、ずっと触っていそうで怖いです笑🫠 #企業 ...",
+    "url": "https://x.com/kantoseisakusho/status/2113048624729092383",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社関東製作所 on X: \"@sankyo_gr おはようございます☀️... 5 days ago · 【公式】株式会社関東製作所 on X: \"@sankyo_gr おはようございます☀️ 違う方も投稿してたのですが、みんな何とも言えない表情してますよね😂 コラボ楽しんでください💙\"",
+    "url": "https://x.com/kantoseisakusho/status/2125802261423227391",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社関東製作所 on X: \"社長から送られてきた埼玉の肉う... Nov 4, 2026 · 関東製作所さま はじめまして😊 株式会社つなぐ X担当アン💫と申します！ 極太うどんですね!!🍜一度食べてみたいです🎵 地域によっていろんなご当地うどんがあるのも面白いですね😊 アン💫",
+    "url": "https://x.com/kantoseisakusho/status/2117759085353554419",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社関東製作所 on X: \"@OnmtType おはぬまです☀️ ロール... Nov 18, 2026 · 【公式】株式会社関東製作所 on X: \"@OnmtType おはぬまです☀️ ロールケーキを3人で分けてちょうどいいなんて、ボリュームのすごさが伝わってきます笑😂 盛りすぎチャレンジ買ってみたいと思いつつ、全て刈り取られてて出会えたことがありません😇\"",
+    "url": "https://x.com/kantoseisakusho/status/2122852247340229070",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社関東製作所 on X: \"@HOSIDEN_PR ご覧いただきありが... Nov 2, 2026 · 4000人突破おめでとうございます！ 動画拝見させていただきましたが、クオリティ凄いですね☺️ 本日もよろしくお願いします！ 1 16 【公式】株式会社関東製作所 @kantoseisakusho Show translation",
+    "url": "https://x.com/kantoseisakusho/status/2117108406884642904",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "鈴木 富之 - （株）関東製作所 - 製造業 工場長 | LinkedIn （株）関東製作所 - 製造業 工場長 · 職歴: （株）関東製作所 · 場所: 静岡県。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで鈴木 富之さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/富之-鈴木-60088639b",
+    "pass": 3
+   },
+   {
+    "quote": "1（株）関東製作所 Jobs in Worldwide - LinkedIn Today’s top 1 （株）関東製作所 jobs. Leverage your professional network, and get hired. New （株）関東製作所 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/（株）関東製作所-jobs-worldwide?f_C=64434577",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 関東製作所 May 7, 2025 · 関東製作所のオリジナルキャラクターが完成しました ！ (※非公認) 2匹のモデルとなったヤギ達は関東製作所の福岡工場 にいます。 除草ヤギとして敷地内の草食べて、頑張って働いてく れています。 白いヤギは『ゆき』です。 少し怖がりな男の子です。",
+    "url": "https://www.facebook.com/kanto.mfg.corp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東製作所 | Koto-ku Tokyo - Facebook Aug 17, 2023 · Posts 株式会社関東製作所 Aug 17, 2023 【アカウント移行のお知らせ】 諸事情により、 (株)関東製作所のFacebookアカウント を移行することになりました。 お手数ですが、新しいアカウントのフォローもお願い 致します。 https://www.facebook.com/kanto.mfg.corp/",
+    "url": "https://www.facebook.com/kanto.mfg9/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 関東製作所 株式会社 関東製作所. Industrial Company",
+    "url": "https://www.facebook.com/people/株式会社-関東製作所/61550017296594/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 関東製作所 - 関東製作所のオリジナルキャラクターが完成し... Aug 21, 2023 · 関東製作所のオリジナルキャラクターが完成しました！ (※非公認) 2匹のモデルとなったヤギ達は関東製作所の福岡工場にいます。 除草ヤギとして敷地内の草食べて、頑張って働いてくれています。 白いヤギは『ゆき』です。 少し怖がりな男の子です。",
+    "url": "https://www.facebook.com/kanto.mfg.corp/posts/関東製作所のオリジナルキャラクターが完成しました非公認-2匹のモデルとなったヤギ達は関東製作所の福岡工場にいます除草ヤギとして敷地内の草食べて頑張って働いてくれ/122098468766020491/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kanto-seisakusyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/mass-production-molding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/automatic-processing-machine.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/metal-processing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/manufacturing-development-support.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/injection-molding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/blow-molding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/751-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/mold-maintenance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/automatic-assembly-machine.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/automatic-inspection-machine.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/757-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/overseas-correspondence.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/guideline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/about/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/concept/automatic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/story/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/concept/plastic/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kanto-seisakusyo.jp/wp/wp-content/themes/kanto-seisakusyo/img/about/outline/visual.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanto.co.jp/corp/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/94594/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanto.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kantoseisakusho",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantoseisakusho/status/2119579119612842227",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantoseisakusho/status/2100726621170999451",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantoseisakusho/status/2113048624729092383",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/富之-鈴木-60088639b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/（株）関東製作所-jobs-worldwide?f_C=64434577",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kanto.mfg.corp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kanto.mfg9/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社-関東製作所/61550017296594/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kanto.mfg.corp/posts/関東製作所のオリジナルキャラクターが完成しました非公認-2匹のモデルとなったヤギ達は関東製作所の福岡工場にいます除草ヤギとして敷地内の草食べて頑張って働いてくれ/122098468766020491/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantoseisakusho/status/2125802261423227391",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantoseisakusho/status/2117759085353554419",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantoseisakusho/status/2122852247340229070",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kantoseisakusho/status/2117108406884642904",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "関東製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kanto-seisakusyo.jp/information/【youtube更新】「総集編：射出成形の成形不良」.html",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://ja.nc-net.or.jp/company/94594/product/detail/92130/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.frp-fibergood.com/list/kanto-seisakusyo.html",
+    "https://kouno-ss.com/small-lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東製作所 会社概要 事業内容",
+   "results": [
+    "https://kanto-seisakusyo.jp/about/outline/",
+    "https://kanto-seisakusyo.jp/",
+    "https://www.kanto.co.jp/corp/outline.html",
+    "https://www.kato-works.co.jp/profile/index.html",
+    "https://mono.ipros.com/company/detail/2071607/",
+    "https://recruit.kanto-seisakusyo.jp/about/",
+    "https://www.kanbutsu.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東製作所 お問い合わせ メール",
+   "results": [
+    "https://kanto-seisakusyo.jp/contact/",
+    "https://ja.nc-net.or.jp/company/94594/inquiry/input/",
+    "https://www.kanto.co.jp/contact.html",
+    "https://injection-lab.com/cassette/contact/",
+    "https://injection-lab.com/contact/",
+    "https://kanto-gomu.co.jp/toiawase2.html",
+    "https://www.kanto-gomu.co.jp/toiawase.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 関東製作所",
+   "results": [
+    "https://note.com/jbn_director/n/n1adc8ae687ca",
+    "https://note.com/jbn_director/n/n1adc8ae687ca?hl=en",
+    "https://note.com/3n7no_tech_pr/n/n97578fd0789e",
+    "https://note.com/deep_holly688/n/n4fe3d8e8d904",
+    "https://note.com/deep_holly688/n/ndea17b7f83e3",
+    "https://note.com/clipcorporation/n/n747945acc4d3",
+    "https://note.com/clipcorporation/n/n720d48de60e5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 関東製作所",
+   "results": [
+    "https://x.com/kantoseisakusho",
+    "https://x.com/kantoseisakusho/status/2119579119612842227",
+    "https://x.com/kantoseisakusho/status/2100726621170999451",
+    "https://x.com/kantoseisakusho/status/2113048624729092383",
+    "https://x.com/kantoseisakusho/status/2099999959705936133",
+    "https://x.com/kantoseisakusho/status/2105077392134066647",
+    "https://x.com/kantoseisakusho/status/2109786853494911265"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 関東製作所",
+   "results": [
+    "https://jp.linkedin.com/in/富之-鈴木-60088639b",
+    "https://www.linkedin.com/company/komatsu",
+    "https://www.linkedin.com/jobs/（株）関東製作所-jobs-worldwide?f_C=64434577",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://jp.linkedin.com/in/bara-putra-gunawan-8b0223357",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 関東製作所",
+   "results": [
+    "https://www.facebook.com/kanto.mfg.corp/",
+    "https://www.facebook.com/kanto.mfg9/",
+    "https://www.facebook.com/people/株式会社-関東製作所/61550017296594/",
+    "https://www.facebook.com/kanto.mfg.corp/posts/関東製作所のオリジナルキャラクターが完成しました非公認-2匹のモデルとなったヤギ達は関東製作所の福岡工場にいます除草ヤギとして敷地内の草食べて頑張って働いてくれ/122098468766020491/",
+    "https://www.facebook.com/kanto.mfg/about/",
+    "https://www.facebook.com/kanto.mfg9/posts/アカウント移行のお知らせ諸事情により株関東製作所のfacebookアカウントを移行することになりましたお手数ですが新しいアカウントのフォローもお願い致します/672685461625489/",
+    "https://www.facebook.com/kanto.mfg.corp/posts/関東製作所の公式instagramを開設しました今後は弊社の理解を深めていただけるような投稿をしていきますので皆様宜しくお願い致しますhttpswwwinsta/122094288836020491/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://x.com/kantoseisakusho/status/2105077392134066647",
+    "https://x.com/kantoseisakusho/status/2117759085353554419"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関東製作所 X 投稿",
+   "results": [
+    "https://x.com/kantoseisakusho/status/2125802261423227391",
+    "https://x.com/kantoseisakusho/status/2117759085353554419",
+    "https://x.com/kantoseisakusho/status/2122852247340229070",
+    "https://x.com/kantoseisakusho/status/2117108406884642904",
+    "https://x.com/kantoseisakusho/status/1978599858383749174",
+    "https://x.com/kantoseisakusho/status/2099999959705936133",
+    "https://x.com/kantoseisakusho/status/2127578682223165473"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式26頁／PDF・画像1件／外部22頁・検索9回）"
+ }
+}

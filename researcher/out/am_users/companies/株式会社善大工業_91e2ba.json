@@ -1,0 +1,1175 @@
+{
+ "name": "株式会社善大工業",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T11:11:51.951643+00:00",
+ "official_url": "https://www.zendai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "博士(医学)　福富  善大（ふくとみ　よしひろ）",
+    "url": "https://www.zendai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　福富　善大",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒144-0043　東京都大田区羽田4-18-5コーポ大草1階南側 〒059-0464　北海道登別市事務所（準備中）",
+    "url": "https://www.zendai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒144-0043 東京都大田区羽田４－１８－５コーポ大草１階南側",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "○工作機械器具の設計・開発 ○精密機器の設計・開発 ○各種金属、プラスチック(樹脂)等の加工 ○医療機器等の設計・開発 ○委託事業による設計・開発 ○商品開発",
+    "url": "https://www.zendai.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "1名",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "図面がなくても形にする｜試作・開発の善大工業",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発に必要な設計、加工、組立・調整まで「ワンストップ化」させることで、",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属やプラスチックを使用した装置や治具などの試作品づくりをご検討中の場合、",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "善大工業は金属・プラスチック等を用いた試作・開発品の製作に特化した会社です",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で試作・開発に関わる、一般的に使用する材料は下記のようになります",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率を上げる治具、特殊カメラ専用架台、実験部品加工、展示用機械、医療部品の製作・改良、機構確認装置、特注車椅子、自動車用実験装置、UVLEDライト装置など",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "医療ロボット、医療機器試作品、実験部品、試験機用取付治具、動物実験用器具、",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関係部品の製作・改良、センサー取付用ホルダー、スタンド加工、特注ピンセット、",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "特注器械台、腕置台、手術ベッドレール用ホルダーなど",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "善大工業は金属・プラスチック等を用いた試作・開発品の製作に特化した会社です",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発の設計が得意な善大工業では、「ものづくりの経験がない」、「困っているが、解決方法が分からない」など、今までの経験を活かして的確なアドバイスを行います",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率を上げる治具、特殊カメラ専用架台、実験部品加工、展示用機械、医療部品の製作・改良、機構確認装置、特注車椅子、自動車用実験装置、UVLEDライト装置など",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "医療ロボット、医療機器試作品、実験部品、試験機用取付治具、動物実験用器具、",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関係部品の製作・改良、センサー取付用ホルダー、スタンド加工、特注ピンセット、",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "特注器械台、腕置台、手術ベッドレール用ホルダーなど",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの試験機器・ラック開発｜軽量・高強度なアルミフレームを活用",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型を製作し、シリコーンでの試作品製作が可能です",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "善大工業は金属・プラスチック等を用いた試作・開発品の製作に特化した会社です",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率を上げる治具、特殊カメラ専用架台、実験部品加工、展示用機械、医療部品の製作・改良、機構確認装置、特注車椅子、自動車用実験装置、UVLEDライト装置など",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "医療ロボット、医療機器試作品、実験部品、試験機用取付治具、動物実験用器具、",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関係部品の製作・改良、センサー取付用ホルダー、スタンド加工、特注ピンセット、",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "特注器械台、腕置台、手術ベッドレール用ホルダーなど",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "視覚障がい者向け用のウェアラブル点字リーダーデバイスを試作開発しました",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜ ► 株式会社善大工業",
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "pass": 1
+   },
+   {
+    "quote": "特に今回は「短納期での試作」が求められており、",
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "pass": 1
+   },
+   {
+    "quote": "イメージ段階からでも、試作・設計・製作まで一貫してサポートいたします",
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談いただいた内容をもとに、設計・試作・製作まで一貫対応",
+    "url": "https://www.zendai.co.jp/daikou/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の開発、オリジナル製品の製作、小ロット対応など、幅広く対応しています",
+    "url": "https://www.zendai.co.jp/daikou/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/daikou/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応",
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "pass": 1
+   },
+   {
+    "quote": "【オフィス家具メーカー様向け】廃盤部品・試作パーツの製作事例｜図面なしでも再現可能！",
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの試験機器・ラック開発｜軽量・高強度なアルミフレームを活用",
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "pass": 1
+   },
+   {
+    "quote": "展示会出展を成功に導く ― 技術試作・製作のプロがサポートします",
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型を製作し、シリコーンでの試作品製作が可能です",
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの試験機器・ラック開発｜軽量・高強度なアルミフレームを活用",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型を製作し、シリコーンでの試作品製作が可能です",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "市販のプロジェクターとセンサーを固定する特注治具を製作しました",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/category/service-b/mate1/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応 ► 株式会社善大工業",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "・1個からの試作、小ロット生産に柔軟対応",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "・短納期・多品種対応の実績多数（特注品も可）",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "「メーカーでは対応してくれない」「既存部品が生産終了」「短納期で試作品を作りたい」",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "【オフィス家具メーカー様向け】廃盤部品・試作パーツの製作事例｜図面なしでも再現可能！",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "【オフィス家具メーカー様向け】廃盤部品・試作パーツの製作事例｜図面なしでも再現可能！ ► 株式会社善大工業",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "【オフィス家具メーカー様向け】廃盤部品・試作パーツの製作事例｜図面なしでも再現可能！",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発に向けた金属・樹脂パーツの試作製作",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "・1個〜10個などの小ロット製作に対応する加工先が見つからない",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "・1個からの試作・小ロット生産対応",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "「メーカーに相談しても断られた」「古い部品を再現したい」「小ロット対応の加工先を探している」",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "善大工業は、“困った”に応える試作・加工のプロフェッショナルです",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "大学病院ICU向けモニタリングシステムを短納期試作｜PC・Webカメラ・マイク搭載の開発事例】｜",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの試験機器・ラック開発｜軽量・高強度なアルミフレームを活用",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "企業の研究開発部門や大学などの実験装置や治具等の開発を行います",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属やプラスチックを使用した装置や治具などの試作品づくりをご検討中の場合、",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業の研究開発部門や大学などの実験装置や治具等の開発を行います",
+    "url": "https://www.zendai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "試しに社内で装置や治具を作ってみたが意見を欲しい場合など、顧問契約も可能です",
+    "url": "https://www.zendai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "歯科用双眼ルーペ・LEDヘッドライト接続キットや機構工作キットなど販売しております",
+    "url": "https://www.zendai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率を上げる治具、特殊カメラ専用架台、実験部品加工、展示用機械、医療部品の製作・改良、機構確認装置、特注車椅子、自動車用実験装置、UVLEDライト装置など",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "視覚障がい者用点字リーダーデバイス、ロボット用架台、人形型ロボットなど",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "医療ロボット、医療機器試作品、実験部品、試験機用取付治具、動物実験用器具、",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関係部品の製作・改良、センサー取付用ホルダー、スタンド加工、特注ピンセット、",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発、医療系などのお悩みを解決",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率を上げる治具、特殊カメラ専用架台、実験部品加工、展示用機械、医療部品の製作・改良、機構確認装置、特注車椅子、自動車用実験装置、UVLEDライト装置など",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "視覚障がい者用点字リーダーデバイス、ロボット用架台、人形型ロボットなど",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "医療ロボット、医療機器試作品、実験部品、試験機用取付治具、動物実験用器具、",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関係部品の製作・改良、センサー取付用ホルダー、スタンド加工、特注ピンセット、",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "高価な金型を製作し造形してみたら「思っ ...",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率を上げる治具、特殊カメラ専用架台、実験部品加工、展示用機械、医療部品の製作・改良、機構確認装置、特注車椅子、自動車用実験装置、UVLEDライト装置など",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "視覚障がい者用点字リーダーデバイス、ロボット用架台、人形型ロボットなど",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "医療ロボット、医療機器試作品、実験部品、試験機用取付治具、動物実験用器具、",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関係部品の製作・改良、センサー取付用ホルダー、スタンド加工、特注ピンセット、",
+    "url": "https://www.zendai.co.jp/service/project/",
+    "pass": 1
+   },
+   {
+    "quote": "本プロジェクトでは、PC・Webカメラ・マイクを一体化したシステム構成とし、医療現場での運用を想定した使いやすさと実用性を重視しています",
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、医療分野に限らず、",
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "pass": 1
+   },
+   {
+    "quote": "部品を固定し、製品の品質を上げる治具を新規設計・製作しました",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "市販のプロジェクターとセンサーを固定する特注治具を製作しました",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "音声入力で腕や羽などが動く『ぬいぐるみロボット』を製作しました",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "エレクトロニクス（半導体、センサー、IoT機器など）",
+    "url": "https://www.zendai.co.jp/support202505/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・モビリティ（EV、パーツ開発、自動運転関連など）",
+    "url": "https://www.zendai.co.jp/support202505/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙・航空関連技術（人工衛星部品、試験機構など）",
+    "url": "https://www.zendai.co.jp/support202505/",
+    "pass": 1
+   },
+   {
+    "quote": "部品を固定し、製品の品質を上げる治具を新規設計・製作しました ► 株式会社善大工業",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "部品を固定し、製品の品質を上げる治具を新規設計・製作しました",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご依頼により、加工を補助し製品の品質を向上させる治具を製作しました",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "市販のプロジェクターとセンサーを固定する特注治具を製作しました ► 株式会社善大工業",
+    "url": "https://www.zendai.co.jp/sensorkotei/",
+    "pass": 1
+   },
+   {
+    "quote": "市販のプロジェクターとセンサーを固定する特注治具を製作しました",
+    "url": "https://www.zendai.co.jp/sensorkotei/",
+    "pass": 1
+   },
+   {
+    "quote": "音声入力で腕や羽などが動く『ぬいぐるみロボット』を製作しました",
+    "url": "https://www.zendai.co.jp/sensorkotei/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や試験機器、特殊装置の試作開発",
+    "url": "https://www.zendai.co.jp/kakouten2025/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド品(実験装置、治具、医療関係部品等)の設計開発を",
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "○各種金属、プラスチック(樹脂)等の加工",
+    "url": "https://www.zendai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応",
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応 ► 株式会社善大工業",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "フィットネスマシン（レッグプレス、ラットプルダウン等）の可動パーツ、器具の連結ジョイント、樹脂製安全カバーなどの",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発に向けた金属・樹脂パーツの試作製作",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "・金属と樹脂(プラスチック)の両方に対応できる町工場",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "【スポーツ器具・用品メーカー様向け】部品試作・廃盤部品の再現事例｜金属・樹脂加工に対応",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "もし熱の影響がなく軽量化を重視した内容であれば、ABS樹脂やジュランコン(POM)などのプラスチックをメインにした構造でも製作可能です",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "「ポンチ絵」レベルのアイデアからでも、金属加工・樹脂加工を含めた",
+    "url": "https://www.zendai.co.jp/kakouten2025/",
+    "pass": 1
+   },
+   {
+    "quote": "また、その他に金属や樹脂などの様々な加工も対応致します",
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "善大工業では、自社製品開発も行っております",
+    "url": "https://www.zendai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "「こういった製品を検討しているが、どの材料を使用したら良いか分からない」など、お気軽にご相談下さい",
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "pass": 1
+   },
+   {
+    "quote": "しながら、市販製品をベースに最適な構成を検討・設計しました",
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の開発、オリジナル製品の製作、小ロット対応など、幅広く対応しています",
+    "url": "https://www.zendai.co.jp/daikou/",
+    "pass": 1
+   },
+   {
+    "quote": "部品を固定し、製品の品質を上げる治具を新規設計・製作しました",
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "pass": 1
+   },
+   {
+    "quote": "善大工業では、図面が無い部品やすでに廃盤となった製品の再製作をはじめ、",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "■ 製品用途：トレーニングマシン、運動補助器具、可動部金具、保護用カバーなど",
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "■ 製品用途：椅子・デスク・什器の可動部、金具、ジョイント、連結パーツなど",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "・現行製品との互換性を保ちながら強度や外観を維持したい",
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "pass": 1
+   },
+   {
+    "quote": "『御社の展示会、製品展示に「技術力」でインパクトを』",
+    "url": "https://www.zendai.co.jp/support202505/",
+    "pass": 1
+   },
+   {
+    "quote": "スタートアップ・ベンチャー（新製品や技術PRの支援）",
+    "url": "https://www.zendai.co.jp/support202505/",
+    "pass": 1
+   },
+   {
+    "quote": "・展示会用に自社製品をモーター等で動かしたいけど、機構が分からない",
+    "url": "https://www.zendai.co.jp/pr20250128/",
+    "pass": 1
+   },
+   {
+    "quote": "部品を固定し、製品の品質を上げる治具を新規設計・製作しました ► 株式会社善大工業",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "部品を固定し、製品の品質を上げる治具を新規設計・製作しました",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご依頼により、加工を補助し製品の品質を向上させる治具を製作しました",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "２．製品を固定する",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "４．ハンドルを回し、製品を外す",
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "pass": 1
+   },
+   {
+    "quote": "主要事業、および得意技術や自社製品のご紹介",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、各業界の背景を理解していることで、的確なアドバイスを行い、お客様と一緒に理想の製品や部品を製作することができます",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "【製品＆設計・製作】機械要素、部品",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "【製品＆設計・製作】一般機械、産業機械",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "【製品＆設計・製作】電気、電子機器関連機器・要素部品",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "高価な金型を製作し造形してみたら「思っ ...",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 1
+   },
+   {
+    "quote": "時間短縮のため3Dプリンターなどの機械を保有しており、お客様の不安を可能な限り取り除き「ものづくり」を進めております",
+    "url": "https://www.zendai.co.jp/pr20250128/",
+    "pass": 1
+   },
+   {
+    "quote": "■3Dプリンター(FDM法：2台、SLA法：1台)",
+    "url": "https://www.zendai.co.jp/pr20250128/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター(FDM法：2台、SLA法：1台)",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「株式会社善大工業」へのお問い合わせはこちら",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社善大工業 お問い合わせ｜大田区研究開発型企業ガイド",
+    "url": "https://mirai-ota.net/inquiry/?id=292",
+    "pass": 3
+   },
+   {
+    "quote": "(公財)大田区産業振興協会へのお問い合わせ",
+    "url": "https://mirai-ota.net/inquiry/?id=292",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "図面がなくても形にする｜ 試作 ・開発の 善大工業 — 図面がなくても形にする｜ 試作 ・開発の 善大工業 株式会社善大工業 https://www.zendai.co.jp",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作 ・開発 株式会社 善大工業 — 試作 ・開発 株式会社 善大工業 株式会社善大工業 https://www.zendai.co.jp > サービス全体",
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 善大工業 - 大田区研究開発型企業ガイド — 株式会社 善大工業 - 大田区研究開発型企業ガイド 大田区研究開発型企業ガイド https://www.mirai-ota.net > company > detail",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "簡易型を製作し、シリコーンでの試作品製作が可能です — 簡易型を製作し、シリコーンでの試作品製作が可能です 株式会社善大工業 https://www.zendai.co.jp > ... > サービス > 試作・開発",
+    "url": "https://www.zendai.co.jp/gijutu20240404/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 株式会社 善大工業 — 会社概要 株式会社 善大工業 株式会社善大工業 https://www.zendai.co.jp > company",
+    "url": "https://www.zendai.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "善大工業 | 企業 情報 | イプロスものづくり — 善大工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社善大工業 - 大田区研究開発型企業ガイド — 株式 会社善大工業 - 大田区研究開発型企業ガイド 大田区研究開発型企業ガイド https://www.mirai-ota.net > company > detail",
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "pass": 3
+   },
+   {
+    "quote": "善大工業 福富社長特別講義 【大田ものづくり学2018】 - 東京 ... — 善大工業 福富社長特別講義 【大田ものづくり学2018】 - 東京 ... 日本工学院 https://www.neec.ac.jp > News＆Topics",
+    "url": "https://www.neec.ac.jp/news/201905/2019-05-16-60.html",
+    "pass": 3
+   },
+   {
+    "quote": "ちょっと訪問／ 善大工業 −「あったらいいな」を形に — ちょっと訪問／ 善大工業 −「あったらいいな」を形に 日刊工業新聞 https://www.nikkan.co.jp > articles > view",
+    "url": "https://www.nikkan.co.jp/articles/view/394658",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 善大工業 お問い合わせ - 大田区研究開発型企業ガイド — 株式会社 善大工業 お問い合わせ - 大田区研究開発型企業ガイド 大田区研究開発型企業ガイド https://mirai-ota.net > inquiry",
+    "url": "https://mirai-ota.net/inquiry/?id=292",
+    "pass": 3
+   },
+   {
+    "quote": "図面がなくても形にする｜試作・開発の 善大工業 — 図面がなくても形にする｜試作・開発の 善大工業 株式会社善大工業 https://www.zendai.co.jp",
+    "url": "https://www.zendai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "善大工業 | 企業情報 | イプロスものづくり — 善大工業 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 善大工業 | Ota-ku Tokyo - Facebook 株式会社 善大工業 | Ota-ku Tokyo - Facebook Facebook https://www.facebook.com > zendai.co.jp",
+    "url": "https://www.facebook.com/zendai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "No.1「四角歯車」 機構工作キットを開発しました。 現在11 ... No.1「四角歯車」 機構工作キットを開発しました。 現在11 ... Facebook https://www.facebook.com > 株式会社善大工業 > Videos",
+    "url": "https://www.facebook.com/zendai.co.jp/videos/no1%E5%9B%9B%E8%A7%92%E6%AD%AF%E8%BB%8A%E6%A9%9F%E6%A7%8B%E5%B7%A5%E4%BD%9C%E3%82%AD%E3%83%83%E3%83%88%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E7%8F%BE%E5%9C%A811%E7%A8%AE%E9%A1%9E%E3%81%A7%E4%BB%8A%E5%BE%8C%E3%82%82%E5%A2%97%E3%81%88%E3%81%A6%E3%81%84%E3%81%8F%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99%E9%9A%8F%E6%99%82%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99/5079707125409741/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zendai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/mate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/project/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/proto/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/service/project/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/system-icu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/daikou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/category/service-b/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/category/service-b/proto1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/category/service-b/mate1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/sports202506-01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/office202506-01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/support202505/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/pr20250128/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/jigu20231214/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/sensorkotei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/kakouten2025/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zendai.co.jp/kakou202409/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mirai-ota.net/company/detail/292",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mirai-ota.net/inquiry/?id=292",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2070722/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/zendai.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zendai.co.jp/videos/no1%E5%9B%9B%E8%A7%92%E6%AD%AF%E8%BB%8A%E6%A9%9F%E6%A7%8B%E5%B7%A5%E4%BD%9C%E3%82%AD%E3%83%83%E3%83%88%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E7%8F%BE%E5%9C%A811%E7%A8%AE%E9%A1%9E%E3%81%A7%E4%BB%8A%E5%BE%8C%E3%82%82%E5%A2%97%E3%81%88%E3%81%A6%E3%81%84%E3%81%8F%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99%E9%9A%8F%E6%99%82%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99/5079707125409741/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "善大工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.zendai.co.jp/",
+    "https://www.zendai.co.jp/service/proto/",
+    "https://www.mirai-ota.net/company/detail/292",
+    "https://www.zen.co.jp/",
+    "https://www.zendai.co.jp/gijutu20240404/",
+    "https://www.instagram.com/zendaikogyo/",
+    "https://ota-tech.com/2026/exhibitor/",
+    "https://www.facebook.com/zendai.co.jp/?locale=ja_JP",
+    "http://www.zendai.co.jp/",
+    "https://mono.ipros.com/company/detail/2070722/category/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "善大工業 会社概要 事業内容",
+   "results": [
+    "https://www.zendai.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2070722/",
+    "https://www.mirai-ota.net/company/detail/292",
+    "https://www.neec.ac.jp/news/201905/2019-05-16-60.html",
+    "https://www.nikkan.co.jp/articles/view/394658",
+    "https://www.instagram.com/zendaikogyo/",
+    "https://www.zendai.co.jp/",
+    "https://www.facebook.com/zendai.co.jp/?locale=ja_JP",
+    "https://works.aqsh.co.jp/companies/7010801025080",
+    "http://www.zendai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "善大工業 お問い合わせ メール",
+   "results": [
+    "https://mirai-ota.net/inquiry/?id=292",
+    "https://www.zendai.co.jp/",
+    "https://mono.ipros.com/company/detail/2070722/",
+    "https://www.zendai.co.jp/company/",
+    "https://www.neec.ac.jp/news/201905/2019-05-16-60.html",
+    "https://www.instagram.com/zendaikogyo/",
+    "https://www.facebook.com/zendai.co.jp/?locale=ja_JP",
+    "https://www.kuzumi-denshi.co.jp/estimate.html",
+    "https://www.zen.co.jp/contact/",
+    "https://www.zendai.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 善大工業",
+   "results": [
+    "https://note.com/koiyal/n/ne012b485a55d",
+    "https://note.com/lett_2026/n/nf18b602dd0fb",
+    "https://note.com/medielite/n/n0883e23d83e2",
+    "https://note.com/ryoji_ito_office/n/n22981a88d1ce",
+    "https://note.com/moriyama_yeg/n/n1111157e834a",
+    "https://note.com/dnx_vc/n/nf5ecf8de033b",
+    "https://note.com/tonarimachicafe/n/n6118e298a567",
+    "https://note.com/top_tools/n/naec95eab731d",
+    "https://note.com/chuo_boxingclub/n/n9f763c440df0",
+    "https://note.com/sunday_kayoho/n/n1036d1910d5f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 善大工業",
+   "results": [
+    "https://x.com/neec_ID",
+    "https://x.com/hashtag/%E3%83%A0%E3%82%BD%E3%83%BC%E5%B7%A5%E6%A5%AD?src=hashtag_click",
+    "https://x.com/hamonoyaFukuzen",
+    "https://x.com/Seiyakukyou/status/2125920438027251995",
+    "https://x.com/2026Lett0123/status/2042234185319158132",
+    "https://x.com/Ishikawa_KOSEN/status/2125030925348241734",
+    "https://x.com/kyutech/status/2038888727796384109",
+    "https://x.com/i/web/status/2035883090116288788",
+    "https://x.com/ownersdatabase/status/1992548897361887353",
+    "https://x.com/X1F5EjQ3nzj1TbV"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 善大工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Yoshihiro/Katayama",
+    "https://jp.linkedin.com/in/%E5%96%84-%E5%A4%A7%E8%BE%BB-1a374b382",
+    "https://www.linkedin.com/in/keiji-hattori-a46b8b132",
+    "https://jp.linkedin.com/in/%E5%96%84%E6%AC%A1-%E9%BD%8B%E8%97%A4-617000b3",
+    "https://www.linkedin.com/pub/dir/+/%E4%B8%B9%E7%BE%BD",
+    "https://www.linkedin.com/pub/dir/+/%E7%8A%AC%E5%A1%9A",
+    "https://www.linkedin.com/pub/dir/+/%E4%B9%85%E5%B1%B1",
+    "https://at.linkedin.com/pub/dir/+/%E6%9C%AC/jp-7687-Innerhalb-der-23-Stadtbezirke-Tokyos,-Japan",
+    "https://www.linkedin.com/pub/dir/Yoshitami/+",
+    "https://jp.linkedin.com/in/%E5%96%84%E8%87%B3-%E9%AB%98%E9%A0%88-71577a1bb"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 善大工業",
+   "results": [
+    "https://www.facebook.com/zendai.co.jp/",
+    "https://www.facebook.com/zendai.co.jp/videos/no1%E5%9B%9B%E8%A7%92%E6%AD%AF%E8%BB%8A%E6%A9%9F%E6%A7%8B%E5%B7%A5%E4%BD%9C%E3%82%AD%E3%83%83%E3%83%88%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E7%8F%BE%E5%9C%A811%E7%A8%AE%E9%A1%9E%E3%81%A7%E4%BB%8A%E5%BE%8C%E3%82%82%E5%A2%97%E3%81%88%E3%81%A6%E3%81%84%E3%81%8F%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99%E9%9A%8F%E6%99%82%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99/5079707125409741/",
+    "https://www.facebook.com/nakamamawashi/posts/%E8%A6%8B%E5%AD%A6%E4%BC%9A%E3%81%AE%E6%A7%98%E5%AD%90%E3%82%92%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%81%A0%E3%81%91%E5%85%AC%E9%96%8B-%E3%81%94%E5%8D%94%E5%8A%9B%E9%A0%82%E3%81%84%E3%81%9F%E5%B7%A5%E5%A0%B4%E6%A7%98%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F/3187612844605457/",
+    "https://www.facebook.com/rokugobase/posts/%E5%A5%B3%E5%AD%90%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6%E3%81%A8%E5%A4%A7%E7%94%B0%E5%8C%BA%E3%81%AE%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%8C%E3%82%B3%E3%83%A9%E3%83%9C%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A4%A7%E7%94%B0%E5%8C%BA%E3%81%AF%E7%B4%843500%E3%82%82%E3%81%AE%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%8C%E3%81%82%E3%82%8A%E4%BD%9C%E3%82%89%E3%82%8C%E3%82%8B%E9%83%A8%E5%93%81%E3%81%9F%E3%81%A1%E3%81%AF%E7%94%9F%E6%B4%BB%E3%82%92%E6%94%AF%E3%81%88%E3%82%8B%E9%87%8D%E8%A6%81%E3%81%AA%E3%83%91%E3%83%BC%E3%83%84%E3%81%A8%E3%81%97%E3%81%A6%E8%BA%AB%E8%BF%91%E3%81%AA%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%8B%E3%82%89%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88%E9%96%8B%E7%99%BA/122221489652178582/",
+    "https://www.facebook.com/zendai.co.jp/posts/%E6%98%A8%E6%97%A5%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6%E3%81%A7%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%AB%E3%83%AC%E3%83%83%E3%82%B8%E3%81%AE%E8%AC%9B%E5%BA%A7%E8%AC%9B%E5%B8%AB%E3%82%92%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%9F%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%AF%E5%B7%A5%E4%BD%9C%E3%82%AD%E3%83%83%E3%83%88%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E7%B5%84%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E3%81%9D%E3%81%AE%E6%A9%9F%E6%A7%8B%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%81%AE%E7%8E%A9%E5%85%B7%E3%82%92%E8%A3%BD%E4%BD%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%AD%90%E4%BE%9B%E9%81%94%E3%81%AE%E5%80%8B/681725667073284/",
+    "https://www.facebook.com/kishimotokogyo/posts/%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E5%8C%97%E6%B4%8B%E9%8A%80%E8%A1%8C-%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%95%E3%82%A7%E3%82%A22026%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E7%94%A8%E9%80%94%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%9F%E6%B2%BB%E5%85%B7%E3%81%A5%E3%81%8F%E3%82%8A%E5%8F%AF%E8%A6%96%E5%8C%96%E6%B2%BB%E5%85%B7%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E7%B2%BE%E5%AF%86%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A3%BD%E4%BD%9C%E4%BA%8B%E4%BE%8B%E3%82%92/1685188053616052/",
+    "https://www.facebook.com/iota.japan/photos/1373161657944509/",
+    "https://www.facebook.com/kitajimashibori/posts/%E5%85%88%E6%97%A5%E5%A4%A7%E7%94%B0%E5%8C%BA%E3%81%AE%E5%9B%BD%E9%9A%9B%E5%8F%8B%E5%A5%BD%E5%A7%89%E5%A6%B9%E9%83%BD%E5%B8%82%E3%81%A7%E3%81%82%E3%82%8B%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E5%90%88%E8%A1%86%E5%9B%BD%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%A0%E5%B8%82%E3%82%88%E3%82%8A%E5%B8%82%E6%B0%91%E5%9B%A3%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%8C%E8%A6%8B%E5%AD%A6%E3%81%AB%E3%81%BF%E3%81%88%E3%81%B8%E3%82%89%E7%B5%9E%E3%82%8A%E3%81%AE%E4%BD%93%E9%A8%93%E3%82%82%E3%82%84%E3%81%A3%E3%81%A6%E3%81%84%E3%81%8B%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/1771462286231193/",
+    "https://www.facebook.com/tamagawapipe/posts/%E5%B1%95%E7%A4%BA%E4%BC%9A2%E6%97%A5%E7%9B%AE%E6%9C%AC%E6%97%A5%E3%82%82%E7%9B%9B%E6%B3%81%E3%81%A7%E3%81%99%E3%83%86%E3%82%AF%E3%83%8E%E3%83%95%E3%83%AD%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A22024%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E3%81%A6%E6%98%8E%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%A7%E3%81%99%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88-%E3%83%86%E3%82%AF%E3%83%8E%E3%83%95%E3%83%AD%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A22024-%E5%A4%A7%E7%94%B0%E5%8C%BA-%E5%BC%95%E6%8A%9C%E9%8B%BC%E7%AE%A1-%E3%82%AF%E3%83%A9%E3%83%83%E3%83%89%E3%83%91%E3%82%A4/985099460077157/",
+    "https://www.facebook.com/watch/zendai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "善大工業 note 社長",
+   "results": [
+    "https://www.neec.ac.jp/news/201905/2019-05-16-60.html",
+    "https://www.nikkei.com/article/DGXMZO21977780W7A001C1000000/",
+    "https://www.nikkan.co.jp/articles/view/394658",
+    "https://note.com/mirai_genba715/n/ne5fc0e9137be",
+    "https://united.jp/ir/note/note_ai.html",
+    "https://note.com/nichemaker007",
+    "https://note.com/mobio_osaka/n/n3ab4f1a724e6",
+    "https://note.com/mobio_osaka/n/n81a7e683ffe2",
+    "https://www.zendai.co.jp/company/",
+    "http://www.zendai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "善大工業 X 投稿",
+   "results": [
+    "https://www.instagram.com/p/DZ-NzzFzRd0/",
+    "https://x.com/dh_osakaumeda/media",
+    "https://www.jpma.or.jp/index.html",
+    "https://www.facebook.com/otacreativetowncenter/posts/%E4%B8%8B%E4%B8%B8%E5%AD%90%E9%A7%85%E5%91%A8%E8%BE%BA%E5%9C%B0%E5%8C%BA%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%81%8C%E5%85%AC%E9%96%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%98%A8%E5%B9%B4%E5%BA%A6%E5%AE%9F%E6%96%BD%E6%94%AF%E6%8F%B4%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E4%B8%8B%E4%B8%B8%E5%AD%90%E9%A7%85%E5%91%A8%E8%BE%BA%E5%9C%B0%E5%8C%BA%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E7%AD%96%E5%AE%9A%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A-%E6%A4%9C%E8%A8%8E%E4%BC%9A%E3%82%92%E7%B5%8C%E3%81%A6%E4%B8%8B%E4%B8%B8%E5%AD%90%E5%91%A8%E8%BE%BA%E5%9C%B0%E5%8C%BA%E3%82%B0%E3%83%A9/1903757653831036/?locale=ja_JP",
+    "https://kaisenzenya.com/",
+    "https://monoist.itmedia.co.jp/mn/series/43723/",
+    "https://www.nikkei.com/article/DGXZQOFD157HP0V11C25A0000000/",
+    "https://x.com/Seiyakukyou",
+    "https://x.com/X1F5EjQ3nzj1TbV",
+    "http://www.zendai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式24頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式24頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式24頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

@@ -1,0 +1,1558 @@
+{
+ "name": "Dockflow",
+ "aliases": [],
+ "context": "旧営業リスト｜倉庫／物流最適化｜未接触",
+ "researched_at": "2026-12-01T11:34:57.089520+00:00",
+ "official_url": "https://dockflow.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "2. Seed Round",
+    "value": "27-Jan-2020 $445K $501K  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/459388-90",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Dockflow’s Container Visibility offers real-time updates across 200+ ocean carriers, including long-tail lines, and dozens of terminals, providing complete transparency on container status. Stay informed, prevent delays, and ensure smooth operations without manual tracking.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Customer Portal provides real-time shipment tracking, cutting down on “Where’s my shipment?” calls. This branded, self-service tool frees your team for bigger stuff, and empowers customers with direct access, boosting satisfaction and trust.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow’s Demurrage Tracking tool allows you to closely monitor container free time, preventing costly delays and demurrage fees. It ensures efficient operations and helps maintain smooth, uninterrupted workflows.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow in Copilot, ChatGPT, Claude and Gemini Enterprise",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow is listed in the ChatGPT app store and the Claude connector directory, and in the Microsoft store as a connection for Microsoft 365 Copilot. It also connects to Gemini Enterprise. One MCP server serves all four, so teams connect Dockflow and ask about their shipments from the assistant they already use.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In Rotterdam, Dockflow is an official Portbase software supplier and reads Portbase Cargo Controller Import and ECT MyTerminal, on your own Portbase and ECT subscriptions. In Antwerp, it reads NxtPort Certified Pickup, T-Mining Secure Container Release, PSA Antwerp and MPET. The Dockflow API feeds your TMS.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow’s IoT Integration for Cargo Monitoring uses smart sensors to track critical data like temperature and location in real-time. This ensures your sensitive cargo stays safe throughout its journey, preventing spoilage or damage in advance.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow’s already helping dozens of logistics companies automate mundane tasks and focus on creative, critical processes.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve developed and continuously improve the world’s top supply chain visibility software, turning complex logistics into efficient, automated systems.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LogOps stands for Logistics Operations: tracking, automating and predicting freight, and working with supply chain partners, in one platform. Dockflow started as a container visibility platform and grew into LogOps. Container tracking is the base layer. On top of it sit no-code automations, AI predictions for arrival, berthing and unloading, and a white-label customer portal. Read how",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Dockflow is an official Portbase software supplier. In Rotterdam it reads arrival, customs and gate-out status per bill of lading through Portbase Cargo Controller Import, plus discharge and gate-out from ECT MyTerminal. It runs on your own Portbase and ECT subscriptions. See",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow runs on Google Cloud, in the EU region, so customer shipment data is hosted in the EU, in line with GDPR and the EU AI Act. Hosting, encryption, access controls and sub-processors are documented in the",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Security reviews and data-processing questions can be raised with the Dockflow team during the demo, before any agreement is signed.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow customers can be live in under 24 hours. Dockflow also offers guided training and implementation, but you get value from the platform within that first day. After the demo, the next step is a paid proof of concept, then an agreement with an account executive, who connects your containers, TMS and Portbase or ECT data.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow alerts your team when a container is discharged and keeps every incoming container’s status always up to date, with AI predictions for arrival, berthing and unloading. Warehouse and trucking teams know what arrives and when, and plan ahead.",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your precious cold chain cargo",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. TrakAssure and LoRaWAN IoT sensors report the temperature of your reefer containers, and you get an alert when a reading crosses your threshold. Where the shipping line shares reefer data or a tracker is fitted, humidity shows next to temperature. Each container also shows its location and status, AI predictions for arrival, berthing and unloading, and free-time alerts. More on",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Dockflow improve collaboration between supply chain partners across industries?",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "A client calls about a container. Your team opens the control tower, a map of every tracked shipment, and reads one status per container from carrier, AIS and terminal data, always up to date.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "A client asks which of their containers are waiting for pickup. Type the question in ChatGPT, Claude, Gemini Enterprise or through the connection for Microsoft 365 Copilot, and the Dockflow MCP server answers from your own Dockflow account.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "The latest Dockflow product updates for your company",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Logistics teams set up and customize workflows with no-code automations, without custom development. Dockflow customers can be live in under 24 hours. Dockflow also offers guided training and implementation, but you get value from the platform within that first day. Help articles for every feature are in the",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Can freight software provide online tracking to my client?",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, freight forwarding software like Dockflow provides online tracking for your clients. With container statuses and shipment progress that are always up to date, clients can access accurate information through a",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow improve shipment visibility for freight forwarders?",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow improves shipment visibility by consolidating data from multiple sources: carrier data is combined with AIS vessel positions, terminal data and Portbase. That removes the need for manual updates, so forwarders have accurate information that is always up to date. This improves transparency and supports proactive decision-making throughout the shipment journey. More on",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow provides customizable alerts tailored to the needs of freight forwarders. Alerts can include ETA changes, container discharge updates, or an alert when a container’s free time is exceeded. Get a notification for every flag, or one daily summary email. You set the alerts up yourself with no-code automations, without custom development.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow alerts your team when a container is discharged and keeps every incoming container’s status always up to date, with AI predictions for arrival, berthing and unloading. Warehouse and trucking teams know what arrives and when, and plan ahead.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "A late vessel wrecks a dock plan built on yesterday’s ETA. AI predictions for arrival, berthing and unloading move with every change, and you rebook the dock slot and the truck while the day still has room.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Containers discharged on the same day will not all fit through your doors. With free days counted per container, you spread the pickups over the days your dock can take. One alert fires when free time is exceeded.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare intake for goods that ran warm",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "How can technologies like Dockflow improve warehouse operations?",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow gives you visibility into incoming shipments that is always up to date, so nobody checks carrier websites by hand. Notifications on discharge and other milestones let warehouse teams plan docks, trucks and staff in time. Knowing what arrives and when means fewer surprises at the door. More on",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Keeping track of incoming containers by hand is time-consuming and prone to errors, and that hurts efficiency. Dockflow addresses this with shipment visibility that is always up to date, so nobody has to check carrier websites one by one. That supports smooth operations, better resource planning and improved overall efficiency for warehouse management.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Temperature-sensitive goods have to stay within set limits on their way to the warehouse, or quality suffers. In Dockflow, TrakAssure and LoRaWAN IoT sensors report the temperature of each reefer container you track, whenever the sensor has a connection. You set a threshold and get an alert when a reading crosses it, so your team can prepare how to receive the goods. More on",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses and transportation teams get the updates and notifications they need from one place, always up to date. When a container is discharged, the transportation team is told to pick it up and the warehouse can prepare for it. The truck and the dock plan from the same status.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "What types of data insights does Dockflow provide for inventory and storage planning?",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Your supplier’s vessel slips by a few days and the inbound plan slips with it. AI predictions for arrival, berthing and unloading keep up with each change. Trucks and warehouse slots get rebooked before they stand idle.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow’s platform improve shipment visibility for import/export operations?",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "How do AI predictions improve shipment planning for import/export operations?",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow adds AI predictions for arrival, berthing and unloading to the containers you track. With those predictions next to container statuses and free-time monitoring, you can anticipate delays and plan trucks, warehouse slots and staff around the moment cargo becomes available. Tailored alerts flag key milestones, so your team acts on the exceptions instead of checking every shipment.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "How can Dockflow’s alerts help reduce delays in import/export processes?",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow uses RealCalc, which calculates CO2 on the GLEC framework, using the actual routes sailed. You get emissions data for the containers you track in Dockflow, so your import/export team can follow the carbon footprint of its shipments and work towards its sustainability goals, without a separate calculation per voyage.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your precious",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "How can IoT devices improve cold chain visibility and tracking?",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "What types of alerts can Dockflow provide for cold chain disruptions?",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "Does Dockflow integrate with IoT sensors for precise reefer tracking?",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "A customer’s production line waits for your product, and they want a date they can plan around. One status per container, from carrier, vessel and terminal data, gives your team the ETA and the latest event in one view.",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Know when a temperature-controlled product left its range",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "A temperature-controlled product leaves its range and the receiver may refuse the load. When the reading reaches Dockflow, you get an alert. You contact the carrier and the receiver and agree on inspection or acceptance with the readings in hand.",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "How can Dockflow improve the safety and efficiency of chemical transportation?",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "How do Dockflow’s AI predictions help prepare for chemical arrivals?",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "What types of alerts does Dockflow provide for chemical logistics?",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow enhance collaboration between chemical manufacturers and logistics providers?",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow creates a centralized platform for shared shipment data that is always up to date. Both manufacturers and logistics providers stay updated on shipment statuses and container conditions. Tailored alerts ensure clear communication and faster decision-making, which reduces delays and prevents miscommunication. Forwarders can share the same view with their clients through a white-label",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Pauline Van Ostaeyen and Michiel Valee met as students at the University of Antwerp. Michiel’s thesis research on data sharing in maritime logistics kept running into the same problem: freight forwarders were managing container visibility by hand, in spreadsheets, carrier portals and phone calls.",
+    "url": "https://dockflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "They started with consulting projects for maritime companies and turned what they saw into software. Today Dockflow is a LogOps platform: it tracks containers, automates the follow-up and lets every partner on a shipment work from the same data, built by a team at The Beacon in Antwerp.",
+    "url": "https://dockflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Strategy, sales, marketing and people.",
+    "url": "https://dockflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering, AI architecture, integrations and product.",
+    "url": "https://dockflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline document uploads and partner coordination",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "LogOps stands for Logistics Operations: tracking, automating and predicting freight, and working with supply chain partners, in one platform. Dockflow started as a container visibility platform and grew into LogOps. Container tracking is the base layer. On top of it sit no-code automations, AI predictions for arrival, berthing and unloading, and a white-label customer portal. Read how",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow is freight forwarder software first. Forwarders are its main users; shippers, consignees and terminals use it too. Most customers work around Antwerp and Rotterdam, with a growing base in India and the Middle East. Forwarders give their own clients shipment visibility through a white-label customer portal, under the forwarder's brand. More on",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated ETA checks, container status that stays up to date, and free-time alerts before charges hit. Fewer manual errors, and your clients follow their shipments in a white-label customer portal, under your brand.",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated ETA checks, container status that stays up to date, and free time on every container. Your clients follow their shipments in a white-label customer portal, under your brand.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Notifications under your brand, and a tracking widget for your website",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "gives your clients tracking that is always up to date for their own shipments, under your brand. They check their cargo themselves and get an answer without asking, so your team spends less time on status emails and calls.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow gives consignees, agents and shippers one place to follow shipment data that is always up to date and to share documents. Tailored notifications and shared visibility keep all parties informed and aligned, which reduces delays and miscommunication. Forwarders can offer this through a white-label",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Your client wants to know when the reefer lands, to book coldstore space. They follow arrival and milestones in a portal under your brand and plan intake without mailing your team.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "For perishable shipments, Dockflow combines container tracking across 200+ ocean carriers, including long-tail lines, with temperature data from TrakAssure and LoRaWAN IoT sensors. You set thresholds and get tailored alerts when a reading crosses them, plus alerts on milestones such as container discharge. Your clients can follow the same shipments in a white-label",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": ", under your brand.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow creates a centralized platform for shared shipment data that is always up to date. Both manufacturers and logistics providers stay updated on shipment statuses and container conditions. Tailored alerts ensure clear communication and faster decision-making, which reduces delays and prevents miscommunication. Forwarders can share the same view with their clients through a white-label",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Forwarders give their clients a white-label customer portal, under their own brand. Dockflow sits beside your TMS or FMS, where bookings, rates and dossiers stay.",
+    "url": "https://dockflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Give your clients a white-label customer portal, under your brand. They follow their shipments, always up to date, and your team answers fewer emails and calls.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Invite partners to log in to Dockflow’s platform, or give them a fully branded portal under your own logo and colors. Your clients get notification emails under your brand, and you can embed a Dockflow tracking widget on your own website.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Upload, share, and manage documents effortlessly through Dockflow’s centralized platform. Coordinate with partners like consignees, customs agents, and warehouses, ensuring smooth collaboration and access to essential shipment information that is always up to date, all while boosting your brand’s professional image.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate the need for back-and-forth manual emails and phone calls. With Dockflow’s customer portal, shipment updates are centralized, allowing access to shipment details and updates that are always up to date, enhancing interactions, and giving your brand a modern, responsive edge.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "on customers, not carrier websites",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "#LogOps AI: container status from 200+ ocean carriers, including long-tail lines, always up to date. Automations flag what needs action, so your team only handles exceptions.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arriving in the next 7 days",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Before Dockflow, we needed 2 full-time employees to continuously monitor our shipments in transit. Now, we are automatically alerted of all important events and temperature issues.”",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow’s Container Visibility offers real-time updates across 200+ ocean carriers, including long-tail lines, and dozens of terminals, providing complete transparency on container status. Stay informed, prevent delays, and ensure smooth operations without manual tracking.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dwell time survival by carrier",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All port-level lanes — click a lane to break it down by carrier.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CN Shanghai → NL Rotterdam · all carriers — click a carrier to isolate it.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow is listed in the ChatGPT app store and the Claude connector directory, and in the Microsoft store as a connection for Microsoft 365 Copilot. It also connects to Gemini Enterprise. One MCP server serves all four, so teams connect Dockflow and ask about their shipments from the assistant they already use.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arrival notice · Antwerp",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow’s automatic carrier and terminal milestones track your containers and serve fresh data, eliminating manual checks and reducing costly delays.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transit time by carrier",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LogOps stands for Logistics Operations: tracking, automating and predicting freight, and working with supply chain partners, in one platform. Dockflow started as a container visibility platform and grew into LogOps. Container tracking is the base layer. On top of it sit no-code automations, AI predictions for arrival, berthing and unloading, and a white-label customer portal. Read how",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How many ocean carriers does Dockflow track?",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow tracks containers across 200+ ocean carriers, including long-tail lines. Carrier data is combined with AIS vessel positions, terminal data and Portbase, so each container's status stays up to date without logging in to every carrier's website. Tracking starts from a container number or bill of lading. Carrier-specific pages are on the",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Dockflow is an official Portbase software supplier. In Rotterdam it reads arrival, customs and gate-out status per bill of lading through Portbase Cargo Controller Import, plus discharge and gate-out from ECT MyTerminal. It runs on your own Portbase and ECT subscriptions. See",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Dockflow has been a listed app in the ChatGPT marketplace since June 2026: connect Dockflow and ask about your shipments. It sits next to the other ways into the platform: the web app, the mobile app, the control tower map and the customer portal. Search for Dockflow in the ChatGPT marketplace to connect it with your Dockflow account.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you forward freight, run a warehouse, import and export, ship reefers or move chemicals, Dockflow tracks your containers across 200+ ocean carriers, keeps every status always up to date and monitors free time with alerts before charges hit.",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow alerts your team when a container is discharged and keeps every incoming container’s status always up to date, with AI predictions for arrival, berthing and unloading. Warehouse and trucking teams know what arrives and when, and plan ahead.",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. TrakAssure and LoRaWAN IoT sensors report the temperature of your reefer containers, and you get an alert when a reading crosses your threshold. Where the shipping line shares reefer data or a tracker is fitted, humidity shows next to temperature. Each container also shows its location and status, AI predictions for arrival, berthing and unloading, and free-time alerts. More on",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow tracks chemical shipments container by container across 200+ ocean carriers and keeps each status always up to date. Alerts tell your team about delays and milestones, so you can act before a disruption escalates. For temperature-sensitive",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "containers across 200+ ocean carriers, including long-tail lines. In Rotterdam it shows arrival, customs and gate-out status per bill of lading through Portbase; in Antwerp, release status through NxtPort Certified Pickup and T-Mining. You can upload documents such as bills of lading to a shipment and share them with the partners on it. More on import and export.",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "“Before Dockflow, we needed 2 full-time employees to continuously monitor our shipments in transit. Now, we are automatically alerted of all important events and temperature issues.”",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "A client calls about a container. Your team opens the control tower, a map of every tracked shipment, and reads one status per container from carrier, AIS and terminal data, always up to date.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "200+ ocean carriers, including long-tail lines, from a container number, booking or bill of lading",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": ", with airline milestones such as departures and arrivals",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Official Portbase software supplier: arrival, customs and gate-out status per bill of lading in Rotterdam",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Free-time rules per carrier, port and partner",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dwell Center: free days by carrier, port or client, and a free-time import",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Book with every carrier without retyping",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Your team types the same booking into a different carrier website per carrier, then the SI and the VGM. Send it once from your own system, or drop in the booking request mail, and the carrier’s answer comes back to you. The booking is tracked from that moment.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Shipments by status, such as arriving this week or waiting for pickup",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow improves shipment visibility by consolidating data from multiple sources: carrier data is combined with AIS vessel positions, terminal data and Portbase. That removes the need for manual updates, so forwarders have accurate information that is always up to date. This improves transparency and supports proactive decision-making throughout the shipment journey. More on",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow alerts your team when a container is discharged and keeps every incoming container’s status always up to date, with AI predictions for arrival, berthing and unloading. Warehouse and trucking teams know what arrives and when, and plan ahead.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "A late vessel wrecks a dock plan built on yesterday’s ETA. AI predictions for arrival, berthing and unloading move with every change, and you rebook the dock slot and the truck while the day still has room.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Import forecast: what arrives and discharges each day, up to 30 days ahead",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Your intake planner still copies arrivals from a tracking screen into the WMS. The Dockflow API feeds arrivals, status and free time into it, and dock planning starts from the same data as transport.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Next week’s dock roster depends on what lands. Ask your AI assistant which of your shipments arrive this week, and the Dockflow MCP server answers from your own Dockflow account. The roster follows the arrivals.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Shipments by status, such as arriving this week or waiting for pickup",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow gives you visibility into incoming shipments that is always up to date, so nobody checks carrier websites by hand. Notifications on discharge and other milestones let warehouse teams plan docks, trucks and staff in time. Knowing what arrives and when means fewer surprises at the door. More on",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Keeping track of incoming containers by hand is time-consuming and prone to errors, and that hurts efficiency. Dockflow addresses this with shipment visibility that is always up to date, so nobody has to check carrier websites one by one. That supports smooth operations, better resource planning and improved overall efficiency for warehouse management.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Data integration puts container status, arrival times and shipment updates into the systems your warehouse already uses, instead of retyping them. Dockflow works next to your TMS or FMS, and its API, including free-time calculation, sends that data across. The result is better planning, fewer manual tasks and fewer errors, so teams can allocate resources where they are needed.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Through the Dockflow API. Dockflow runs next to the systems you already use, such as a WMS or TMS, and feeds them container status, arrival updates and free-time calculation. Free time shows per container, with an alert when it is exceeded, so your team can plan pick-ups in time. The",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow is an official Portbase software supplier. You see arrival, customs and gate-out per bill of lading, next to the tracking.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Plan trucks and warehouse slots around the real arrival",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Your supplier’s vessel slips by a few days and the inbound plan slips with it. AI predictions for arrival, berthing and unloading keep up with each change. Trucks and warehouse slots get rebooked before they stand idle.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Import forecast: what arrives each day, up to 30 days ahead",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Free days by carrier, port or client in one overview",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Shipments by status, such as arriving this week or waiting for pickup",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow gives you tracking that is always up to date and one place for your shipment data. Carrier data is combined with AIS vessel positions, terminal data and Portbase, so you see locations, statuses and key milestones together. That visibility lets you anticipate delays, coordinate with partners and keep cross-border logistics running smoothly. More on",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow adds AI predictions for arrival, berthing and unloading to the containers you track. With those predictions next to container statuses and free-time monitoring, you can anticipate delays and plan trucks, warehouse slots and staff around the moment cargo becomes available. Tailored alerts flag key milestones, so your team acts on the exceptions instead of checking every shipment.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "TrakAssure and LoRaWAN IoT sensors report the temperature of your reefer containers into Dockflow, whenever the sensor has a connection. Where the shipping line shares reefer data or a tracker is fitted, humidity shows next to temperature. You set a threshold and get an alert when a reading crosses it, so your team can follow up on a deviation with the carrier. More on",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "The alert lets your team follow up with the carrier or the coldstore. The readings are on the shipment when you build the claim.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "A reefer runs warm on its way to you. The moment that reading reaches Dockflow you get an alert. Call the carrier or the coldstore, warn your client and open the claim file.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "Your client wants to know when the reefer lands, to book coldstore space. They follow arrival and milestones in a portal under your brand and plan intake without mailing your team.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "Coldstore slots and reefer trucks are booked in your TMS or ERP, and every ETA retyped from another screen can go wrong. The Dockflow API sends container status, milestones and free time into that system. Slot bookings then follow the latest arrival.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "200+ ocean carriers, including long-tail lines",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "Shipments by status, such as waiting for pickup or arriving this week",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "Temperature monitoring shows whether sensitive goods stayed within their required range during the shipment. With Dockflow, you set custom thresholds, and the platform notifies you when a reading crosses them and reaches Dockflow. Your team can then follow up with the carrier or the receiving warehouse and document the deviation.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow brings two views together for each reefer container. Tracking shows where the container is and which milestones it has passed, always up to date across 200+ ocean carriers, including long-tail lines. IoT sensor data shows the temperature of the cargo inside. You see both in one place, with an alert when a reading crosses your threshold. More on",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Login with email link",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "• If you are using the app on iPhone / iPad or your spam filter is blocking the login email, login with your password.",
+    "url": "https://dockflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A notification per flag, or one daily summary email",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Dockflow gives forwarders and their clients one place for shipment updates that are always up to date, document sharing and alerts. Clients check their shipment status themselves, so fewer questions reach your team by email and phone.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "gives your clients tracking that is always up to date for their own shipments, under your brand. They check their cargo themselves and get an answer without asking, so your team spends less time on status emails and calls.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow provides customizable alerts tailored to the needs of freight forwarders. Alerts can include ETA changes, container discharge updates, or an alert when a container’s free time is exceeded. Get a notification for every flag, or one daily summary email. You set the alerts up yourself with no-code automations, without custom development.",
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "pass": 1
+   },
+   {
+    "quote": "Give your clients a white-label customer portal, under your brand. They follow their shipments, always up to date, and your team answers fewer emails and calls.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Login with email link",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "• If you are using the app on iPhone / iPad or your spam filter is blocking the login email, login with your password.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Invite partners to log in to Dockflow’s platform, or give them a fully branded portal under your own logo and colors. Your clients get notification emails under your brand, and you can embed a Dockflow tracking widget on your own website.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce manual emails and calls with centralized communication",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate the need for back-and-forth manual emails and phone calls. With Dockflow’s customer portal, shipment updates are centralized, allowing access to shipment details and updates that are always up to date, enhancing interactions, and giving your brand a modern, responsive edge.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow’s portal help reduce manual emails and calls?",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow’s portal reduces manual emails and calls by centralizing shipment updates and keeping them always up to date. Customers can independently access shipment statuses, upload and download documents, and receive tailored, customizable alerts, minimizing back-and-forth inquiries and email follow-ups. That lets your team focus on higher-value tasks while enhancing customer satisfaction.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "The agent shows the currently available status of a container only. It does not support creating or importing shipments, or viewing full historical milestone timelines, yet. To request additional functionality such as imports or shipment history, email",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/wa200011274",
+    "pass": 3
+   },
+   {
+    "quote": "• If you are using the app on iPhone / iPad or your spam filter is blocking the login email, login with your password.",
+    "url": "https://app.dockflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "• Is this your first time logging in? Choose \"Log in with email link\" to set your password. If your company is using Dockflow and you do not have an account yet, contact your team’s admin for Dockflow or reach out to us through the chat button below.",
+    "url": "https://app.dockflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/459388-90",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Whether you forward freight, run a warehouse, import and export, ship reefers or move chemicals, Dockflow tracks your containers across 200+ ocean carriers, keeps every status always up to date and monitors free time with alerts before charges hit.",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow alerts your team when a container is discharged and keeps every incoming container’s status always up to date, with AI predictions for arrival, berthing and unloading. Warehouse and trucking teams know what arrives and when, and plan ahead.",
+    "url": "https://dockflow.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow alerts your team when a container is discharged and keeps every incoming container’s status always up to date, with AI predictions for arrival, berthing and unloading. Warehouse and trucking teams know what arrives and when, and plan ahead.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "What warehouse teams do with Dockflow",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell the truck and the warehouse at once",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "How can technologies like Dockflow improve warehouse operations?",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow gives you visibility into incoming shipments that is always up to date, so nobody checks carrier websites by hand. Notifications on discharge and other milestones let warehouse teams plan docks, trucks and staff in time. Knowing what arrives and when means fewer surprises at the door. More on",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "What are the key challenges in managing inventory in warehouses?",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Keeping track of incoming containers by hand is time-consuming and prone to errors, and that hurts efficiency. Dockflow addresses this with shipment visibility that is always up to date, so nobody has to check carrier websites one by one. That supports smooth operations, better resource planning and improved overall efficiency for warehouse management.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "How does data integration enhance warehouse efficiency?",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Data integration puts container status, arrival times and shipment updates into the systems your warehouse already uses, instead of retyping them. Dockflow works next to your TMS or FMS, and its API, including free-time calculation, sends that data across. The result is better planning, fewer manual tasks and fewer errors, so teams can allocate resources where they are needed.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow connect with existing warehouse management systems (WMS)?",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Temperature-sensitive goods have to stay within set limits on their way to the warehouse, or quality suffers. In Dockflow, TrakAssure and LoRaWAN IoT sensors report the temperature of each reefer container you track, whenever the sensor has a connection. You set a threshold and get an alert when a reading crosses it, so your team can prepare how to receive the goods. More on",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow simplify communication between warehouses and transportation teams?",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses and transportation teams get the updates and notifications they need from one place, always up to date. When a container is discharged, the transportation team is told to pick it up and the warehouse can prepare for it. The truck and the dock plan from the same status.",
+    "url": "https://dockflow.com/industries/warehousing/",
+    "pass": 1
+   },
+   {
+    "quote": "Plan trucks and warehouse slots around the real arrival",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Your supplier’s vessel slips by a few days and the inbound plan slips with it. AI predictions for arrival, berthing and unloading keep up with each change. Trucks and warehouse slots get rebooked before they stand idle.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow adds AI predictions for arrival, berthing and unloading to the containers you track. With those predictions next to container statuses and free-time monitoring, you can anticipate delays and plan trucks, warehouse slots and staff around the moment cargo becomes available. Tailored alerts flag key milestones, so your team acts on the exceptions instead of checking every shipment.",
+    "url": "https://dockflow.com/industries/import-export/",
+    "pass": 1
+   },
+   {
+    "quote": "Temperature monitoring shows whether sensitive goods stayed within their required range during the shipment. With Dockflow, you set custom thresholds, and the platform notifies you when a reading crosses them and reaches Dockflow. Your team can then follow up with the carrier or the receiving warehouse and document the deviation.",
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "pass": 1
+   },
+   {
+    "quote": "A customer’s production line waits for your product, and they want a date they can plan around. One status per container, from carrier, vessel and terminal data, gives your team the ETA and the latest event in one view.",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "A vessel ETA moves on a container a plant is waiting for. An automation flags it to the person who owns that delivery, and your team calls the plant with the new date.",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow enhance collaboration between chemical manufacturers and logistics providers?",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Dockflow creates a centralized platform for shared shipment data that is always up to date. Both manufacturers and logistics providers stay updated on shipment statuses and container conditions. Tailored alerts ensure clear communication and faster decision-making, which reduces delays and prevents miscommunication. Forwarders can share the same view with their clients through a white-label",
+    "url": "https://dockflow.com/industries/chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Upload, share, and manage documents effortlessly through Dockflow’s centralized platform. Coordinate with partners like consignees, customs agents, and warehouses, ensuring smooth collaboration and access to essential shipment information that is always up to date, all while boosting your brand’s professional image.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep shippers, consignees, agents, and warehouses in sync with shipment updates that are always up to date. Dockflow ensures everyone is informed, reducing delays and driving efficiency at every turn.",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Dockflow’s portal improve collaboration with consignees, agents, and warehouses?",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Dockflow sits beside your TMS or FMS, where bookings, rates and dossiers stay, and next to other logistics tools such as your warehouse management system. The Dockflow API, including free-time calculation, feeds that data into your TMS. Through the API, Dockflow can provide the data stream your company needs. Details are in the",
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for experience operators",
+    "url": "https://getdockflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "StartProto Manufacturing Cloud",
+    "url": "https://getlatka.com/companies/dockflow",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "The world's first LogOps platform | Dockflow — A LogOps platform for maritime supply chains: Dockflow tracks containers across 200+ ocean carriers, including long-tail lines, automates follow-up work and predicts what happens next.",
+    "url": "https://dockflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflowの最良の代替2026年：追跡特化 | Tracktainer Blog — Oct 7, 2026 · Dockflowの代替を検索したなら、最初に答えるべき問いは、そのプラットフォームの中にどれだけ身を置きたいのかということです。 この記事では、Dockflowとは何か、何が得意か、そしてコンテナ特化の追跡ツールのほうが合う形はどこかを説明します。",
+    "url": "https://blog.tracktainer.com/ja/dockflow-alternative/",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - wexx8/DockFlow: 納入管理dx17 — DockFlowは、造船部材の発注状況、納入予定、納入済み情報、保管場所、移動履歴、添付資料を管理するWebアプリケーションです。 このリポジトリでは、実装本体は dockflow/ 配下にあります。",
+    "url": "https://github.com/wexx8/DockFlow",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow | Microsoft Marketplace — Track ocean containers and shipments across carriers in Dockflow. Dockflow brings live ocean container and shipment visibility to agents for Microsoft Copilot. Ask for any container number and get its current status, latest location, key milestones and ETA — right inside the chat.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/wa200011274",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow Community — Questions and answers about Dockflow, and a public log of fixed data issues.",
+    "url": "https://community.dockflow.com/?tl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow - Logistics Enablement Platform — Logistics Enablement Platform for collaboration with logistics partners: easy to use, secure and flexible. Get started today!",
+    "url": "https://app.dockflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The world's first LogOps platform | Dockflow — Dockflow is a LogOps platform for maritime supply chains. It tracks containers across 200+ ocean carriers, including long-tail lines, automates the follow-up work and predicts what happens next, from one source of truth.",
+    "url": "https://dockflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tour Operator Software for Bookings & Operations | DockFlow — Scan guests in seconds. No asset required. DockFlow also works for activities, attractions and events. Scan mobile QR passes at the entrance, confirm attendance instantly and keep the line moving from first check-in to final headcount.",
+    "url": "https://getdockflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow Go mobile app | Dockflow — See what needs you today, check any shipment, and scan a container number to look it up. Sign in with your Dockflow account and the app shows the same tradeflows your team works on. Five tabs, all reading the data your team already has in Dockflow Operations.",
+    "url": "https://dockflow.com/platform/dockflow-go/",
+    "pass": 3
+   },
+   {
+    "quote": "dockflow — Find your next dream role — or hire top-tier crew to elevate your team. Whatever you’re looking for, it’s one click away. I'm looking for Daywork! I'm looking for Crew! Got a question? © 2025 Next Generation Job Site in Yachting by dockflow. All Right Reserved.",
+    "url": "https://www.dockflow.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow - Container Visibility | Microsoft Marketplace — Dockflow gives logistics teams one live view of every container, from booking to delivery. It tracks across 120+ carriers, terminals and AIS satellite data, with ETA predictions that combine all three. Free time monitoring alerts you before demurrage costs hit.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/dockflow1781880085645.dockflow",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow Case Study — All this information is captured in the Dockflow platform which allows shippers & freight forwarders to analyze the performance of shipping companies, the average deviation of ETAs on routes, and have peace of mind!",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Spire-DockFlow_Case_Study_FA.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Customer testimonials | Dockflow — Dockflow users in their own words: video stories from TransHeroes, Luik Natie and Organi, and quotes from freight forwarders and shippers who track their containers with Dockflow.",
+    "url": "https://dockflow.com/testimonials/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Dockflow achieves 80% more location coverage and ... — Dockflow (Logistics and Supply Chain) partnered with Spire (Information Services) to solve key challenges. \"Dockflow combines real-time temperature data with accurate location tracking through AIS data to provide the perishable goods industry greater transparency\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/spire/case-study/dockflow-combines-real-time-temperature-data-with-accurate-location-tracking-through-ais-data-to-provide-the-perishable-goods-industry-greater-transparency",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow: Powered by mintBlue - BSV Association — While initially applied in maritime logistics, the platform’s principles – transparent, verifiable data and automated reporting – can support retail, manufacturing, and other sectors seeking efficiency, sustainability, and trust.",
+    "url": "https://bsvassociation.org/publication/case-study/dockflow-powered-by-mintblue/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow 2026 Company Profile: Valuation, Funding & Investors ...Dockflow Revenue 2024: $1.9M Est. ARR - getlatka.comDockflow - 2025 Company Profile, Team, Funding, Competitors ...Dockflow Stock Price, Funding, Valuation, Revenue & Financial ...Dockflow - Crunchbase Company Profile & FundingDockflow - Products, Competitors, Financials, Employees ...DockFlow revenue: $880 in the last 30 days | Trus",
+    "url": "https://pitchbook.com/profiles/company/459388-90",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow Revenue 2024: $1.9M Est. ARR - getlatka.com — Oct 17, 2024 · In 2024, Dockflow's revenue reached $1.9M. The company previously reported $1.2M in 2023. Since its launch in 2018, Dockflow has shown consistent revenue growth. Explore the complete funding history and valuation milestones for this company.",
+    "url": "https://getlatka.com/companies/dockflow",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow - 2025 Company Profile, Team, Funding, Competitors ... — Jun 27, 2025 · Dockflow is a seed company based in Antwerp (Belgium), founded in 2018 by Michiel Valee, Troy Muyshondt and Pauline Van Ostaeyen. It operates as a Provider of AI-powered logistics enablement platform.",
+    "url": "https://tracxn.com/d/companies/dockflow/__QoCfundyWR4J76k2Eh55K4ktz3MfWFjjmL7RMo8lGzM",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow Stock Price, Funding, Valuation, Revenue & Financial ... — Jan 26, 2020 · See Dockflow funding rounds, investors, investments, exits and more. Evaluate their financials based on Dockflow's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/dockflow/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow - Crunchbase Company Profile & Funding — Dockflow is an AI-powered platform that automates container tracking and maritime logistics operations. It helps freight forwarders, shippers, and logistics teams track containers in real time, automate workflows, and improve operational efficiency.",
+    "url": "https://www.crunchbase.com/organization/dockflow",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dockflow (@dockflow) / X Dockflow now integrates directly with Portbase. Cargo Controller events flow into Dockflow next to carrier data. Customs holds, terminal switches, discharge confirmations - visible when they happen, not three hours later because nobody checked.",
+    "url": "https://x.com/dockflow",
+    "pass": 3
+   },
+   {
+    "quote": "Michiel Valee (@michielvalee) / X 🎉 Dockflow is selected as finalist for the Supply Chain Start-up of the Year 2022 awards! We'll need your 💙 and *YOUR VOTE* to make it happen. Cast yours now at dockflow.com/vote 😁",
+    "url": "https://x.com/MichielValee",
+    "pass": 3
+   },
+   {
+    "quote": "Pauline Van Ostaeyen (@pvanostaeyen) / X What an honor for Dockflow to receive the Supply Chain Award for Startup of the Year by Belgium’s logistics and supply chain professionals 🤩 Very exciting to see so many voters in the audience and jury embrace #LogisticsEnablement 💪",
+    "url": "https://x.com/pvanostaeyen",
+    "pass": 3
+   },
+   {
+    "quote": "Asaf Mazuz on X: \"My Dock now has a work outfit, and Focus ... My Dock now has a work outfit, and Focus puts it on for me 😁 DockFlow · https://t.co/Bx3Zho5rGp 29 Nov 2026 10:01:46",
+    "url": "https://x.com/MazuzAsaf/status/2126979926171496552",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow (@dockflow) / X 🚀 We’re excited to announce that Dockflow has been recognized as a Top Innovator by @ wef Uplink for the Traceability for Circularity Challenge! 🌍🔄 This recognition fuels our mission to drive sustainable & transparent supply chains.",
+    "url": "https://x.com/dockflow",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dockflow - LinkedIn Dockflow’s container tracking solution provides end-to-end visibility by consolidating AIS, GPS, satellite, terminal, and carrier data into one centralized platform.",
+    "url": "https://www.linkedin.com/company/dockflow",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow - LinkedIn About Dockflow’s container tracking solution provides end-to-end visibility by consolidating AIS, GPS, satellite, terminal, and carrier data into one centralized platform.",
+    "url": "https://www.linkedin.com/products/dockflow",
+    "pass": 3
+   },
+   {
+    "quote": "Pauline Van Ostaeyen - Dockflow | LinkedInMichiel Valee - Dockflow | LinkedInDockflow AS - LinkedInDockflow - The World's First Logistics Enablement PlatformDock - LinkedIn Experience: Dockflow · Education: KU Leuven · Location: Antwerp · 500+ connections on LinkedIn. View Pauline Van Ostaeyen’s profile on LinkedIn, a professional community of 1 billion members. Experience: Dockflow · Education: U",
+    "url": "https://be.linkedin.com/in/paulinevanostaeyen",
+    "pass": 3
+   },
+   {
+    "quote": "Michiel Valee - Dockflow | LinkedInDockflow AS - LinkedInDockflow - The World's First Logistics Enablement PlatformDock - LinkedIn Experience: Dockflow · Education: Universiteit Antwerpen · Location: Antwerp Metropolitan Area · 500+ connections on LinkedIn. View Michiel Valee’s profile on LinkedIn, a professional... Dockflow provides independent dry docking assurance, technical support and operati",
+    "url": "https://be.linkedin.com/in/michielvalee",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dockflow | Antwerp - FacebookDockflow - A New Look, The Same Mission We ... - FacebookThe freight TMS you're paying for was architected in 2005 ...Where to meet @dockflow next? This ... - FacebookDockflow - The freight TMS you're paying for was... | FacebookDockflow - Dockflow tracks millions of containers across ...Dockflow - Dockflow is thrilled to welcome IG... | Facebook Dockflow 34w · Public ",
+    "url": "https://www.facebook.com/dockflow/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow - A New Look, The Same Mission We ... - Facebook Apr 14, 2025 · 🔵 A New Look, The Same Mission We’re excited to unveil Dockflow’s refreshed brand identity, including a new logo that reflects our evolution and vision...",
+    "url": "https://www.facebook.com/dockflow/posts/-a-new-look-the-same-missionwere-excited-to-unveil-dockflows-refreshed-brand-ide/1544143253306491/",
+    "pass": 3
+   },
+   {
+    "quote": "Where to meet @dockflow next? This ... - Facebook 📅 Where to meet @dockflow next? 👀 This season, we’re heading across continents to share how Dockflow is enabling smarter, faster, and more transparent supply chains, powered by data, automation, and AI.",
+    "url": "https://www.facebook.com/dockflow/posts/-where-to-meet-dockflow-next-this-season-were-heading-across-continents-to-share/1551818192538997/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockflow - The freight TMS you're paying for was... | Facebook May 27, 2026 · Dockflow makes life easier for forwarders importing and exporting from Rotterdam through our connections with Portbase, ECT Rotterdam (Europe Container Terminals) and 100+ other data sources. Come see it yourself on our demo, then throw a dart at Pin the Port and play for AirPods Pro 🎧. Open until 18:00 today, 10:00 to 1",
+    "url": "https://www.facebook.com/dockflow/posts/the-freight-tms-youre-paying-for-was-architected-in-2005-the-platform-replacing-/1920425069011639/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://dockflow.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/industries/freight-forwarding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/industries/warehousing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/industries/import-export/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/industries/reefer-cold-chain/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/industries/chemicals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dockflow.com/platform/customer-portal/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://dockflow.com/assets/pages/customer-portal/illustrations/generated/customer-portal/po-partner-sync.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dockflow.com/assets/pages/home/partners/intra.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dockflow.com/assets/pages/home/partners/next-port.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dockflow.com/assets/pages/home/partners/sensitech.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://blog.tracktainer.com/ja/dockflow-alternative/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://github.com/wexx8/DockFlow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/wa200011274",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dockflow.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.donaldson.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uniflow.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getdockflow.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dockflow.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Spire-DockFlow_Case_Study_FA.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/spire/case-study/dockflow-combines-real-time-temperature-data-with-accurate-location-tracking-through-ais-data-to-provide-the-perishable-goods-industry-greater-transparency",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/459388-90",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/dockflow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dockflow/__QoCfundyWR4J76k2Eh55K4ktz3MfWFjjmL7RMo8lGzM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/dockflow/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dockflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MichielValee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pvanostaeyen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MazuzAsaf/status/2126979926171496552",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dockflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/dockflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/paulinevanostaeyen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/michielvalee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dockflow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dockflow/posts/-a-new-look-the-same-missionwere-excited-to-unveil-dockflows-refreshed-brand-ide/1544143253306491/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dockflow/posts/-where-to-meet-dockflow-next-this-season-were-heading-across-continents-to-share/1551818192538997/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dockflow/posts/the-freight-tms-youre-paying-for-was-architected-in-2005-the-platform-replacing-/1920425069011639/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dockflow",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dockflow 日本 導入",
+   "results": [
+    "https://dockflow.com/",
+    "https://blog.tracktainer.com/ja/dockflow-alternative/",
+    "https://github.com/wexx8/DockFlow",
+    "https://marketplace.microsoft.com/ja-jp/product/wa200011274",
+    "https://community.dockflow.com/?tl=ja",
+    "https://marketplace.microsoft.com/ja-jp/product/dockflow1781880085645.dockflow",
+    "https://saasbrowser.com/ja/saas/97486/dockflow"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dockflow 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://app.dockflow.com/",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://www.donaldson.com/ja/",
+    "https://www.uniflow.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.sanwadock.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dockflow Japan",
+   "results": [
+    "https://dockflow.com/",
+    "https://getdockflow.com/",
+    "https://dockflow.com/platform/dockflow-go/",
+    "https://www.dockflow.co/",
+    "https://marketplace.microsoft.com/ja-jp/product/dockflow1781880085645.dockflow",
+    "https://www2.dockflow.com/category/en/",
+    "https://dockflow.no/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dockflow manufacturing customer case study",
+   "results": [
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Spire-DockFlow_Case_Study_FA.pdf",
+    "https://dockflow.com/testimonials/",
+    "https://dockflow.com/",
+    "https://www.casestudies.com/company/spire/case-study/dockflow-combines-real-time-temperature-data-with-accurate-location-tracking-through-ais-data-to-provide-the-perishable-goods-industry-greater-transparency",
+    "https://bsvassociation.org/publication/case-study/dockflow-powered-by-mintblue/",
+    "https://hub.bsvblockchain.org/case-study-library/supply-chain/dockflow-solution-by-mintblue-supply-chain",
+    "https://hub.bsvblockchain.org/case-study-library/esg/dockflow-solution-by-mintblue-esg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dockflow white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dockflow founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/459388-90",
+    "https://getlatka.com/companies/dockflow",
+    "https://tracxn.com/d/companies/dockflow/__QoCfundyWR4J76k2Eh55K4ktz3MfWFjjmL7RMo8lGzM",
+    "https://www.cbinsights.com/company/dockflow/financials",
+    "https://www.crunchbase.com/organization/dockflow",
+    "https://www.cbinsights.com/company/dockflow",
+    "https://trustmrr.com/startup/dockflow"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dockflow",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/winracingclub",
+    "https://tales.note.com/",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tbola/n/nfb0cb0948651"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dockflow",
+   "results": [
+    "https://x.com/dockflow",
+    "https://x.com/MichielValee",
+    "https://x.com/pvanostaeyen",
+    "https://x.com/MazuzAsaf/status/2126979926171496552",
+    "https://x.com/MazuzAsaf/status/2126776577778192679",
+    "https://x.com/pwnmansh1p",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dockflow",
+   "results": [
+    "https://www.linkedin.com/company/dockflow",
+    "https://www.linkedin.com/products/dockflow",
+    "https://be.linkedin.com/in/paulinevanostaeyen",
+    "https://be.linkedin.com/in/michielvalee",
+    "https://www.linkedin.com/company/dockflow-as",
+    "https://www.linkedin.com/posts/dockflow_dockflow-the-worlds-first-logistics-enablement-activity-7302621334218424320-bGM-",
+    "https://www.linkedin.com/company/dock-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Dockflow",
+   "results": [
+    "https://www.facebook.com/dockflow/",
+    "https://www.facebook.com/dockflow/posts/-a-new-look-the-same-missionwere-excited-to-unveil-dockflows-refreshed-brand-ide/1544143253306491/",
+    "https://www.facebook.com/dockflow/posts/-where-to-meet-dockflow-next-this-season-were-heading-across-continents-to-share/1551818192538997/",
+    "https://www.facebook.com/dockflow/posts/the-freight-tms-youre-paying-for-was-architected-in-2005-the-platform-replacing-/1920425069011639/",
+    "https://www.facebook.com/dockflow/posts/dockflow-tracks-millions-of-containers-across-the-worlds-oceansbut-those-oceans-/1805227680531379/",
+    "https://www.facebook.com/dockflow/posts/dockflow-is-thrilled-to-welcome-ig-international-to-join-the-community-together-/988009098919912/",
+    "https://www.facebook.com/dockflow/videos/the-freight-tms-youre-paying-for-was-architected-in-2005-the-platform-replacing-/848103465031974/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dockflow note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://dockflow.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.linkedin.com/company/dockflow"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dockflow X 投稿",
+   "results": [
+    "https://x.com/dockflow",
+    "https://dockflow.com/",
+    "https://dockflow.org/",
+    "https://www.instagram.com/dockflow/",
+    "https://support.dockflow.com/",
+    "https://www.dockflow.co/",
+    "https://app.dockflow.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

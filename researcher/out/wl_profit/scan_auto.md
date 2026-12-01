@@ -467,7 +467,7 @@
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：7件／数字のある品目 17件（41%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - www.tctmagazine.com と s23.q4cdn.com：品目の重なり 1/1（100%）
   - www.tctmagazine.com と investor.3dsystems.com：品目の重なり 1/1（100%）
-  - investor.3dsystems.com と s23.q4cdn.com：品目の重なり 1/1（100%）
+  - s23.q4cdn.com と investor.3dsystems.com：品目の重なり 1/1（100%）
   - www.cleantechlithuania.lt と www.tctmagazine.com：品目の重なり 0/2（0%）
   - www.cleantechlithuania.lt と s23.q4cdn.com：品目の重なり 0/2（0%）
 

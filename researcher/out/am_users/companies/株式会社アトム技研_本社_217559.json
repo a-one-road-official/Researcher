@@ -1,0 +1,376 @@
+{
+ "name": "株式会社アトム技研 本社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T11:17:46.570794+00:00",
+ "official_url": "http://www.atom-gkn.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒251-0032　神奈川県藤沢市片瀬92-2 TEL.0466-23-5790（代） FAX.0466-23-7393",
+    "url": "https://www.atom-gkn.co.jp/about_us/outline.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "西村俊史",
+    "url": "https://www.atom-gkn.co.jp/about_us/outline.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "48名",
+    "url": "https://www.atom-gkn.co.jp/about_us/outline.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "藤栄電機工業株式会社 株式会社アドバンスクリエート 株式会社亜通",
+    "url": "https://www.atom-gkn.co.jp/about_us/outline.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "アトム技研は、確かな技術力を基盤に、お客様のアイデアや構想を具体的な“形”へと落とし込み、価値を生み続ける製品として社会に届ける会社です",
+    "url": "https://www.atom-gkn.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アトム技研では、電子機器・各種装置に関する企画・構想段階でのご相談から、既存製品の改修、トラブル対応まで、幅広いフェーズに対応しています",
+    "url": "https://www.atom-gkn.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "●開発製品の構造設計/プラスチック成形品および精密板金",
+    "url": "https://www.atom-gkn.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品構想はあるものの、社内の開発リソースや専門技術不足により具体化に課題を抱える企業様",
+    "url": "https://www.atom-gkn.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "冬季国道の路肩識別用「一体型新矢羽根」の製造販売開始（OEM製品）",
+    "url": "https://www.atom-gkn.co.jp/about_us/%e6%b2%bf%e9%9d%a9/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発品で初のOEM量産製品「コールインー1」開発",
+    "url": "https://www.atom-gkn.co.jp/about_us/%e6%b2%bf%e9%9d%a9/",
+    "pass": 1
+   },
+   {
+    "quote": "多くの開発事例のうちの一部の製品をご紹介いたします",
+    "url": "https://www.atom-gkn.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "冬季国道の路肩識別用「一体型新矢羽根」の製造販売開始（OEM製品）",
+    "url": "https://www.atom-gkn.co.jp/about_us/沿革/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発品で初のOEM量産製品「コールインー1」開発",
+    "url": "https://www.atom-gkn.co.jp/about_us/沿革/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から量産を見据えた設計・製造まで一貫対応できる体制を求めるお客様",
+    "url": "https://www.atom-gkn.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "アトム技研は、特注品の開発を主業務としております",
+    "url": "https://www.atom-gkn.co.jp/works/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "●大深度地下開発用計測 /施工ロボット制御技術",
+    "url": "https://www.atom-gkn.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "●３Dプリンターによる、成形品モックアップ製作、金型設計確認、小物パーツ作成、実験部品の作成",
+    "url": "https://www.atom-gkn.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙航空研究開発機構（JAXA調布）他（順不同・敬称略）",
+    "url": "https://www.atom-gkn.co.jp/about_us/outline.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.atom-gkn.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/%e6%b2%bf%e9%9d%a9/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/topics/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/%e4%bc%81%e6%a5%ad%e7%90%86%e5%bf%b5/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/concept.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/%e3%83%9e%e3%83%bc%e3%82%b8%e3%83%b3%e7%8e%87/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/沿革/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/about_us/アクセス/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/topics/00022-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atom-gkn.co.jp/topics/00015-2.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.atomgiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atomgiken.co.jp/corporateinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atomgiken.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atam.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アトム技研 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.atom-gkn.co.jp/",
+    "https://www.atom-gkn.co.jp/works/",
+    "https://www.atomgiken.co.jp/",
+    "https://a-giken.jp/prototype-page-up/",
+    "https://a-giken.jp/prototype/",
+    "https://www.asanuma-g.jp/company/index.html",
+    "https://www.atam.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アトム技研 本社 会社概要 事業内容",
+   "results": [
+    "https://www.atom-gkn.co.jp/about_us/outline.html",
+    "https://www.atomgiken.co.jp/corporateinfo",
+    "https://www.atom-gkn.co.jp/about_us/",
+    "https://www.atomgiken.co.jp/",
+    "https://www.atam.co.jp/company/",
+    "https://www.iceenergy.jp/company",
+    "https://www.atam.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アトム技研 本社 お問い合わせ メール",
+   "results": [
+    "https://www.atomgiken.co.jp/contact",
+    "https://www.atom-gkn.co.jp/contact/",
+    "https://www.atam.co.jp/contact/",
+    "https://www.atomgiken.co.jp/entry",
+    "https://atom-55.co.jp/contact",
+    "https://info.atomtech.co.jp/contact/",
+    "https://atom-tec.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アトム技研 本社",
+   "results": [
+    "https://note.com/atomica_official",
+    "https://note.com/0210atomu",
+    "https://note.com/kigyo_navi/n/na88e28fb9cfc",
+    "https://note.com/fond_ferret685/n/n5cdf89d9549b",
+    "https://note.com/rita_robotics/n/n938ccf309b70",
+    "https://note.com/kmoriyama/n/n096d0bc70520",
+    "https://note.com/scra/n/n0df37ecfb0dd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アトム技研 本社",
+   "results": [
+    "https://x.com/noribeach0235/status/2121070740678340701",
+    "https://x.com/noribeach0235/status/2124080390956630358",
+    "https://x.com/ATOMcorp___",
+    "https://x.com/AtomEngineering",
+    "https://about.x.com/ja",
+    "https://x.com/atomtech_style",
+    "https://x.com/tokyosyuppan/status/2127229840709607738"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アトム技研 本社",
+   "results": [
+    "https://www.linkedin.com/company/atom-humanoid",
+    "https://www.linkedin.com/company/atomhq",
+    "https://in.linkedin.com/company/atom-mep-engineers-private-limited",
+    "https://it.linkedin.com/company/atom-s-p-a",
+    "https://jp.linkedin.com/company/株式会社アトム",
+    "https://jp.linkedin.com/company/アンテナ技研（株）",
+    "https://uk.linkedin.com/company/atomhub"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アトム技研 本社",
+   "results": [
+    "https://www.facebook.com/p/株式会社アトム技研-100039441410539/",
+    "https://www.facebook.com/100039441410539/",
+    "https://www.facebook.com/株式会社アトム技研-295341524333881/",
+    "https://www.facebook.com/アトム技研-264021800334143/",
+    "https://www.facebook.com/p/アトム-技研-100084922921851/",
+    "https://www.facebook.com/アトム技研株式会社-265821340221616/",
+    "https://www.facebook.com/株式会社-アトム本社-104148545497865/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アトム技研 本社 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アトム技研 本社 X 投稿",
+   "results": [
+    "https://www.atom-gkn.co.jp/",
+    "https://www.atomgiken.co.jp/",
+    "https://www.atomgiken.co.jp/corporateinfo",
+    "https://www.atom-gkn.co.jp/about_us/",
+    "https://www.iceenergy.jp/company",
+    "https://x.com/gammabot/status/2127321988058472812",
+    "https://info.atomtech.co.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部4頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部4頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

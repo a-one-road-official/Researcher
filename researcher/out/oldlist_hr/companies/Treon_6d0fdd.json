@@ -1,0 +1,1350 @@
+{
+ "name": "Treon",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T11:08:50.787134+00:00",
+ "official_url": "https://treon.fi/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Treon Gateway 2 in Protective Enclosure",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon’s AI-Native Prescriptive Maintenance unites Physical Intelligence, Contextual Analytics, and Agentic Orchestration to help companies improve operational efficiency today, while building a pathway to the future of smarter, automated, and autonomous industrial operations",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Fully integrated prescriptive maintenance solutions",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven and mobile-first, Treon Flow empowers you to extend asset lifetime and prevent failures in material handling conveyors, balance of plant machines, and other industrial processes and assets.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Make provides advanced AI analytics and high-precision sensing combined with ease-of-use. It enables prescriptive maintenance and allows you to act fast, minimize risks, and keep production lines running.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Move delivers complete visibility into the health and performance of heavy vehicles across mixed asset fleets. The solution uses AI to improve efficiency, safety, and vehicle reliability, regardless of manufacturer.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Global production continues to rise. Asset fleets are growing. Overwhelming complexity reduces productivity. Workforce of skilled specialists is shrinking. How do you organize maintenance in the future?",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon helps companies build AI-Native Operational Intelligence that filters complexities, improves productivity, and increases autonomy. We unite Physical Intelligence, Contextual Analytics, and Agentic Orchestration to transform today’s operations into automated, autonomous, and guided workflows, where everyone knows what’s the next step.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "“We partnered with Treon to expedite time to market and overcome our limited expertise in wireless communication and battery-operated devices. It was a perfect match, combining Treon hardware expertise with our innovative approach.\"",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "“The biggest advantage, to me, is the adaptive mesh capability. This has proven to be quite valuable in extending the reach of the sensors and lowering the requirements of gateways.”",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Director, Product Management - Fluke",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "“Combining Vaisala’s expertise in weather measurements with Treon’s expertise in IoT cellular connectivity and power efficiency resulted in products we are truly proud of.”",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X wins the Red Dot Product Design award 2026",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognized for its outstanding design and quality, the Industrial Node X vibration sensor enables physical AI on industrial assets operating in the most demanding conditions – in manufacturing, cement production, energy generation, oil & gas, petrochemicals, and more.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon solutions are built on the Treon Connect platform. From industry-grade wireless sensor data to full-scale, AI-driven prescriptive maintenance, the platform enables you to operate based on insights, and prove ROI while building for the future of AI-Native Industrial Intelligence.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive your prescriptive maintenance strategy with the Industrial AI leader, Treon!",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our range of products",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Flow Offers Seamless Continuation for Amazon Monitron while Optimizing Predictive Maintenance for Large Asset Fleets",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X Vibration Sensor Wins Prestigious Red Dot Product Design Award",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "New Treon Make Solution Accelerates AI-driven Prescriptive Maintenance Workflows on AWS",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Unleashes AI-Powered Predictive Maintenance for Material Handling — Now on AWS Marketplace",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Strengthens Leadership Team with New SVP of Sales & Marketing and CFO",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for prescriptive maintenance insights and more!",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Gateway 2 in Protective Enclosure",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate your prescriptive maintenance journey",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive your predictive maintenance strategy with advanced AI analytics and in-depth asset diagnostics.",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Adopt end-to-end condition monitoring to extend asset lifetime and prevent failures in material handling conveyors, balance of plant machines, and other industrial processes and assets.",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for prescriptive maintenance insights and more!",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Gateway 2 in Protective Enclosure",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon is a global leader in AI-driven Smart Industry solutions, enabling businesses to boost productivity, enhance operational visibility, and strengthen long-term sustainability.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, we support more than 200 customers worldwide across the manufacturing, material handling, and logistics sectors, helping them transition from reactive maintenance to intelligent, predictive, and automated performance.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our fully integrated Predictive and Prescriptive Maintenance cloud solutions bring together advanced self-learning AI analytics, a mobile-first user experience, automated workflows, and industry-grade wireless vibration sensors—delivered through a fully managed service and scalable subscription pricing.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X is awarded the Red Dot product design 2026",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X received the internationally recognized Red Dot Award for Product Design, celebrating its innovative design, usability, and industrial durability.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon announces new partnership with Amazon Web Services (AWS) to integrate Amazon Monitron’s AI-powered wireless sensor technology into Treon’s predictive maintenance solutions portfolio, expanding equipment coverage and enhancing fault detection capabilities.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Establishing US presence",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon expands globally by opening Treon Inc. in USA, with strategic locations in New York and Palo Alto—strengthening its presence and accelerating growth in the North American market.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon releases its first product",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Releasing Treon Node – a smart sensor for digital buildings that measures air quality, temperature, humidity, ambient light, and barometric pressure, delivering critical environmental insights for healthier, more efficient spaces.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon is founded in October 2016 by seven seasoned experts who previously held key roles at Nokia and Microsoft, bringing deep expertise in connectivity and innovation to shape the future of industrial IoT.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon serves customers worldwide from four offices in Europe and North America. Our offices share one platform, one product roadmap, and one standard of service, while each one brings local",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Vantaa office, in the Helsinki capital region, leads Treon's global sales and partner network. It works with customers and our 20+ global technology partners to bring Treon solutions to industrial sites around the world.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon SAS opened in 2023 and serves customers and partners across Southern Europe. The local team understands the region's industries, languages, and business practices, so customers get support from people who know their market.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon’s local presence in the US gives our customers:",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Dallas is centrally located, and the team works closely with headquarters in Finland. US customers get local responsiveness backed by Treon’s global R&D and product development.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "smart products installed across the globe",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Flow Offers Seamless Continuation for Amazon Monitron while Optimizing Predictive Maintenance for Large Asset Fleets",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X Vibration Sensor Wins Prestigious Red Dot Product Design Award",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "New Treon Make Solution Accelerates AI-driven Prescriptive Maintenance Workflows on AWS",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Unleashes AI-Powered Predictive Maintenance for Material Handling — Now on AWS Marketplace",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Strengthens Leadership Team with New SVP of Sales & Marketing and CFO",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for prescriptive maintenance insights and more!",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Gateway 2 in Protective Enclosure",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon, a leading IoT technology company, has announced a long-term strategic partnership with Forbes Marshall, a pioneer in steam engineering and process automation based in India. With a legacy spanning nearly eight decades, Forbes Marshall is known for its leadership in intelligent monitoring and energy efficiency.",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "The alliance aims to accelerate the deployment of advanced monitoring infrastructure across India and key international markets, driving digital transformation and sustainable operational improvements.",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Flow Offers Seamless Continuation for Amazon Monitron while Optimizing Predictive Maintenance for Large Asset Fleets",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X Vibration Sensor Wins Prestigious Red Dot Product Design Award",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "New Treon Make Solution Accelerates AI-driven Prescriptive Maintenance Workflows on AWS",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Unleashes AI-Powered Predictive Maintenance for Material Handling — Now on AWS Marketplace",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Strengthens Leadership Team with New SVP of Sales & Marketing and CFO",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Treon Industrial Node C",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node 6 Ex",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon’s AI-Native Prescriptive Maintenance unites Physical Intelligence, Contextual Analytics, and Agentic Orchestration to help companies improve operational efficiency today, while building a pathway to the future of smarter, automated, and autonomous industrial operations",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted and supported by global industrial leaders",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven and mobile-first, Treon Flow empowers you to extend asset lifetime and prevent failures in material handling conveyors, balance of plant machines, and other industrial processes and assets.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Make provides advanced AI analytics and high-precision sensing combined with ease-of-use. It enables prescriptive maintenance and allows you to act fast, minimize risks, and keep production lines running.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Move delivers complete visibility into the health and performance of heavy vehicles across mixed asset fleets. The solution uses AI to improve efficiency, safety, and vehicle reliability, regardless of manufacturer.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Enter the future OF INDUSTRIAL AI",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X wins the Red Dot Product Design award 2026",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognized for its outstanding design and quality, the Industrial Node X vibration sensor enables physical AI on industrial assets operating in the most demanding conditions – in manufacturing, cement production, energy generation, oil & gas, petrochemicals, and more.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon solutions are built on the Treon Connect platform. From industry-grade wireless sensor data to full-scale, AI-driven prescriptive maintenance, the platform enables you to operate based on insights, and prove ROI while building for the future of AI-Native Industrial Intelligence.",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive your prescriptive maintenance strategy with the Industrial AI leader, Treon!",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node 6 EX",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon IQ: The New Industrial AI That Automates Operational Understanding and Recommends Actions",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X Vibration Sensor Wins Prestigious Red Dot Product Design Award",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Launches AI-native Maintenance to Automate Industrial Uptime at Scale",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Secures €6.8 Million Investment Led by ACME Capital to Accelerate Industrial AI Innovation",
+    "url": "https://treon.fi/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node C",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node 6 Ex",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by organizations across industries",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Adopt end-to-end condition monitoring to extend asset lifetime and prevent failures in material handling conveyors, balance of plant machines, and other industrial processes and assets.",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node C",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node 6 Ex",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, we support more than 200 customers worldwide across the manufacturing, material handling, and logistics sectors, helping them transition from reactive maintenance to intelligent, predictive, and automated performance.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "In the future, AI-native industrial environments can sense, understand, and respond to changing situations, enabling companies to turn ambient intelligence into autonomous operational execution.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X is awarded the Red Dot product design 2026",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X received the internationally recognized Red Dot Award for Product Design, celebrating its innovative design, usability, and industrial durability.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Through our expanding partner ecosystem, Treon technology is now integrated in 10% of the world’s factories.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon releases Treon Industrial Node",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon is founded in October 2016 by seven seasoned experts who previously held key roles at Nokia and Microsoft, bringing deep expertise in connectivity and innovation to shape the future of industrial IoT.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "built here, drawing on Tampere's long history in industrial technology and wireless innovation.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Vantaa office, in the Helsinki capital region, leads Treon's global sales and partner network. It works with customers and our 20+ global technology partners to bring Treon solutions to industrial sites around the world.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "A team that understands the industrial maintenance requirements in the US distribution, manufacturing, food and beverage, pharma, and airport operations.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon IQ: The New Industrial AI That Automates Operational Understanding and Recommends Actions",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X Vibration Sensor Wins Prestigious Red Dot Product Design Award",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Launches AI-native Maintenance to Automate Industrial Uptime at Scale",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Secures €6.8 Million Investment Led by ACME Capital to Accelerate Industrial AI Innovation",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node C",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node 6 Ex",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "The initial rollout will take place in India, leveraging Forbes Marshall’s extensive market knowledge and installed base. This will be followed by expansion into high growth regions such as the Middle East, Southeast Asia and South Asia. The focus will be on the sectors requiring ATEX certified Zone 0 and Zone 1 solutions, particularly in hazardous industrial environments.",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "The solution is built on Treon Connect, a platform designed to scale seamlessly across industrial environments. It enables data collection from thousands of devices and allows integration into customer ecosystems with minimal disruption. By combining Forbes Marshall’s domain",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Through Treon Connect, Forbes Marshall can now deliver a scalable solution with faster deployment, reduced downtime and greater operational visibility,” said Juhani Kallio, Head of Global Sales at Treon. “This is how the future of industrial systems looks, platforms working together to bring intelligence and resilience to complex environments.”",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon IQ: The New Industrial AI That Automates Operational Understanding and Recommends Actions",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X Vibration Sensor Wins Prestigious Red Dot Product Design Award",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Launches AI-native Maintenance to Automate Industrial Uptime at Scale",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Secures €6.8 Million Investment Led by ACME Capital to Accelerate Industrial AI Innovation",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Connect and Treon Industrial Node X Power Fluke Reliability’s AI-powered Condition Monitoring Platform Through a Strategic Partnership",
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node C",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node X",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Industrial Node 6 Ex",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon Flow is a cloud-based, end-to-end solution which enables prescriptive maintenance for industrial assets. Driven by self-learning AI algorithms and featuring an integrated Workflow Manager it empowers your technicians to take action through a mobile-first user experience.",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "The Treon Industrial Node C",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "By supporting a wide range of wired and wireless connectivity options, the gateway ensures uninterrupted data flow in complex industrial environments and enables predictive maintenance analytics and insights.",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade Sensor",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet the Industrial AI Behind Smarter Maintenance",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "The solution is optimized for material handling conveyors, balance of plant machines, and other industrial processes and assets, including motors, gears, pumps, and fans.",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Become part of our team, leverage cutting-edge technology and work on something meaningful.",
+    "url": "https://treon.fi/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "When you’re ready to scale, your sensors, data and trained AI carry straight over.",
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of something global",
+    "url": "https://treon.fi/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon's standard working hours are 7.5 hours per day from Monday to Friday. We also offer flexible working arrangements that help employees balance their professional and personal commitments.",
+    "url": "https://treon.fi/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. We have core hours between 10:00 and 14:00 when employees are expected to be available for meetings and collaboration. Outside these hours, you have flexibility to organize your workday in a way that suits your schedule while meeting team and business needs.",
+    "url": "https://treon.fi/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Treon has offices in Tampere and Vantaa in Finland, as well as international operations in Meylan, France, and Southlake, Texas, USA. Employees often collaborate across these locations as part of Treon's global industrial IoT and AI business.",
+    "url": "https://treon.fi/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Few sectors carry higher stakes than food and beverage manufacturing. Margins are tight, regulatory scrutiny is constant, and a single quality failure can pull product from shelves across an entire region. Yet the same plants must also run faster and waste less. The way forward runs through",
+    "url": "https://treon.fi/resources/blog/smart-sensors-ai-agents-and-higher-oee-in-food-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cision Ltd.の子会社として、Cisionクラウドベースコミュニケーション製品、世界最大のマルチチャネル、多文化コンテンツ普及ネットワークと包括的なワークフローツールおよびプラットフォームを組み合わせることで、様々な組織のストーリーを支えています",
+    "url": "https://kyodonewsprwire.jp/release/202608204458",
+    "pass": 3
+   },
+   {
+    "quote": "– Treon makes mostly wireless devices and software, and then take our IoT network to global market as a part of partner’s solution, says CEO Joni Korppi.",
+    "url": "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "pass": 3
+   },
+   {
+    "quote": "For example, Treon’s condition monitoring sensors, related software and devices are part of the Valmet DNA automation system, which Valmet sells globally. KONE and Vaisala are Treon’s long-term partners, as are such German companies as Schaeffler and ifm. New partnership agreements are in the making.",
+    "url": "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "pass": 3
+   },
+   {
+    "quote": "Treon has grown strongly in recent years. In 2022, the company’s revenue increased by more than 80%, and the growth is projected to continue. When all operations are expanding strongly, the company also needs to strengthen its internal organisation in Tampere.",
+    "url": "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "pass": 3
+   },
+   {
+    "quote": "Treon invests part of the funding in new products, i.e. in certain key projects, which are expected to bring faster revenue growth in the future.",
+    "url": "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "pass": 3
+   },
+   {
+    "quote": "– Business Tampere is building its own contact network in the United States. It has also been sparred with Treon so that when the next company from our region aspires to the US market, we’ll be better prepared to offer help and contacts. Thanks to NATO membership and fighter jet deals, interest in Finland is well on the rise in the United States.",
+    "url": "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Receive email notifications and act without delays",
+    "url": "https://treon.fi/solutions/treon-move/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Treon Flow、Amazon Monitronからのシームレスな移行と継続 ... — Treon Flow、Amazon Monitronからのシームレスな移行と継続 ... PR Newswire https://www.prnewswire.com > news-releases > treon-flow...",
+    "url": "https://www.prnewswire.com/jp/news-releases/treon-flowamazon-monitron-302856291.html",
+    "pass": 3
+   },
+   {
+    "quote": "Treon がアマゾンのMonitron技術を継承、AI予知保全 ... — Treon がアマゾンのMonitron技術を継承、AI予知保全 ... BigGo ファイナンス https://finance.biggo.jp > news",
+    "url": "https://finance.biggo.jp/news/c6f8cab9-23c8-4bae-8a2c-db14350b2f01",
+    "pass": 3
+   },
+   {
+    "quote": "新 Treon Makeソリューション、AWS上でのAI駆動型予兆保全 ... — 新 Treon Makeソリューション、AWS上でのAI駆動型予兆保全 ... Moomoo https://www.moomoo.com > news > post > new-treon-ma...",
+    "url": "https://www.moomoo.com/ja/news/post/68586841/new-treon-make-solution-accelerates-ai-driven-prescriptive-maintenance-workflows",
+    "pass": 3
+   },
+   {
+    "quote": "Treon Flow Offers Seamless Continuation for Amazon ... — Treon Flow Offers Seamless Continuation for Amazon ... 共同通信PRワイヤー https://kyodonewsprwire.jp > 広告・広報 > Cision",
+    "url": "https://kyodonewsprwire.jp/release/202608204458",
+    "pass": 3
+   },
+   {
+    "quote": "Treon : Leading Smart Industry Intelligence — Treon : Leading Smart Industry Intelligence Treon https://treon.fi",
+    "url": "https://treon.fi/",
+    "pass": 3
+   },
+   {
+    "quote": "Professor Treon Invited to Speak at the JSH Meeting in Tokyo ... — Professor Treon Invited to Speak at the JSH Meeting in Tokyo ... Bing Center for Waldenström's Macroglobulinemia https://waldenstroms.bingcenterforwm.org > ...",
+    "url": "https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia",
+    "pass": 3
+   },
+   {
+    "quote": "Treon Inc - International Manufacturing Technology Show 2026 — Treon Inc - International Manufacturing Technology Show 2026 IMTS 2026 https://directory.imts.com > Treon-Inc",
+    "url": "https://directory.imts.com/8_0/exhibitor/1004966/Treon-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Treon - LinkedIn — Treon - LinkedIn LinkedIn Suomi https://fi.linkedin.com > treon-oy",
+    "url": "https://fi.linkedin.com/company/treon-oy",
+    "pass": 3
+   },
+   {
+    "quote": "Treon Seller Profile | AWS Marketplace — Treon Seller Profile | AWS Marketplace Amazon Web Services https://aws.amazon.com > seller-profile",
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=seller-wvxrx7bxvwg5u",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories - Treon — Customer Success Stories - Treon Treon https://treon.fi > resources > customers",
+    "url": "https://treon.fi/resources/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "Treon Closes its €5.5 Million Series A with Ventech as it ... — Treon Closes its €5.5 Million Series A with Ventech as it ... Treon https://treon.fi > resources > news > tr...",
+    "url": "https://treon.fi/resources/news/treon-closes-its-e5-5-million-series-a-with-ventech-as-it-expands-to-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Treon - Crunchbase Company Profile & Funding — Treon - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > treon",
+    "url": "https://www.crunchbase.com/organization/treon",
+    "pass": 3
+   },
+   {
+    "quote": "Treon - 2026 Company Profile, Team, Funding & Competitors — Treon - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/treon/__R9vhvjraPaC3Wr-WGbK-bxUf9r44ybXuV4znqKgaEIU",
+    "pass": 3
+   },
+   {
+    "quote": "Treon builds a strong and large company in Tampere, Finland ... — Treon builds a strong and large company in Tampere, Finland ... Business Tampere https://businesstampere.com > blog",
+    "url": "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "pass": 3
+   },
+   {
+    "quote": "Ventech Backs Treon Through Its €16 million+ Journey — Ventech Backs Treon Through Its €16 million+ Journey Ventech https://www.ventechvc.com > stories",
+    "url": "https://www.ventechvc.com/stories/ventech-backs-treon-through-its-eu16-million-journey-from-pre-revenue-seed-to-industrial-ai-leader",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "「書道」がユネスコ無形文化遺産に登録決定 日本の無形文化遺産は24件に",
+    "url": "https://kyodonewsprwire.jp/release/202608204458",
+    "pass": 3
+   },
+   {
+    "quote": "Bing Center for Waldenstrom's Macroglobulinemia - Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia",
+    "url": "https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia",
+    "pass": 3
+   },
+   {
+    "quote": "Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia",
+    "url": "https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia",
+    "pass": 3
+   },
+   {
+    "quote": "Professor Treon speaking to delegates of the 79th Annual Meeting of the Japanese Society of Hematology.",
+    "url": "https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Society of Hematology",
+    "url": "https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Anneka Treon (@AnnekaTreon) / X Anneka Treon (@AnnekaTreon) / X X https://x.com > AnnekaTreon",
+    "url": "https://x.com/AnnekaTreon",
+    "pass": 3
+   },
+   {
+    "quote": "Blueroses on P@ treon ! (@Bluerose_Art) / X Blueroses on P@ treon ! (@Bluerose_Art) / X X https://x.com > Bluerose_Art",
+    "url": "https://x.com/Bluerose_Art",
+    "pass": 3
+   },
+   {
+    "quote": "giisip | on P/a/ treon ! - X giisip | on P/a/ treon ! - X X https://x.com > giisip",
+    "url": "https://x.com/giisip",
+    "pass": 3
+   },
+   {
+    "quote": "EmilioDekure on X: \"   NSFW artworks exclusively on P@ treon ... EmilioDekure on X: \"   NSFW artworks exclusively on P@ treon ... X https://x.com > @UDekure",
+    "url": "https://x.com/UDekure/status/2077825779699003413",
+    "pass": 3
+   },
+   {
+    "quote": "るな on X : \"P@ treon に後ろからの視点バージョンも 投稿 してる ... るな on X : \"P@ treon に後ろからの視点バージョンも 投稿 してる ... X https://x.com > @LunaLunano",
+    "url": "https://x.com/LunaLunano/status/2105641323709812819",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Treon - LinkedIn Treon - LinkedIn LinkedIn https://www.linkedin.com > treon-oy",
+    "url": "https://www.linkedin.com/company/treon-oy",
+    "pass": 3
+   },
+   {
+    "quote": "Mark Cooper - Regional Sales Leader at Treon - LinkedIn Mark Cooper - Regional Sales Leader at Treon - LinkedIn LinkedIn https://www.linkedin.com > medward...",
+    "url": "https://www.linkedin.com/in/medwardcooper",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Treon - PMG - LinkedIn Michael Treon - PMG - LinkedIn LinkedIn https://www.linkedin.com > miketreon",
+    "url": "https://www.linkedin.com/in/miketreon",
+    "pass": 3
+   },
+   {
+    "quote": "Treon | LinkedIn Treon | LinkedIn LinkedIn https://jp.linkedin.com > company > treon-oy",
+    "url": "https://jp.linkedin.com/company/treon-oy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Rick Treon (@RickTreonOfficial) - Facebook Rick Treon (@RickTreonOfficial) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Author",
+    "url": "https://www.facebook.com/RickTreonOfficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Ricky Treon (@rtreon) - Facebook Ricky Treon (@rtreon) - Facebook Facebook https://www.facebook.com > ... > Digital creator",
+    "url": "https://www.facebook.com/rtreon/",
+    "pass": 3
+   },
+   {
+    "quote": "Ashton Hope Treon - Facebook Ashton Hope Treon - Facebook Facebook https://www.facebook.com > ... > Digital creator",
+    "url": "https://www.facebook.com/ashton.treon/",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Treon - Facebook Orion Treon - Facebook Facebook https://www.facebook.com > orion",
+    "url": "https://www.facebook.com/orion.treon/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://treon.fi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/resources/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/about-us/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/resources/news/treon-and-forbes-marshall-announce-long-term-strategic-partnership-for-global-expansion/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/solutions/treon-flow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/solutions/treon-make/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/solutions/treon-move/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/about-us/leadership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/about-us/reach-out/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://treon.fi/resources/blog/smart-sensors-ai-agents-and-higher-oee-in-food-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://treon.fi/wp-content/uploads/2025/07/Treon-Blog-images-2026-1328x747.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://treon.fi/wp-content/uploads/2026/10/prescriptive-maintenance-featured-image-treon-iq_1-1328x747.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://treon.fi/wp-content/uploads/2026/03/Untitled-design-62.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://treon.fi/wp-content/uploads/2026/09/Infor_blog-1328x747.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.prnewswire.com/jp/news-releases/treon-flowamazon-monitron-302856291.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.jp/news/c6f8cab9-23c8-4bae-8a2c-db14350b2f01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moomoo.com/ja/news/post/68586841/new-treon-make-solution-accelerates-ai-driven-prescriptive-maintenance-workflows",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trex.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prnewswire.com/jp/news-releases/treon-flowamazon-monitron-302856291.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kyodonewsprwire.jp/release/202608204458",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://directory.imts.com/8_0/exhibitor/1004966/Treon-Inc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fi.linkedin.com/company/treon-oy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960AxssuAUh7iLBsMsDfLINPJafknW5jkKhQHZLAgWQyr9lWpOcB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E963jg9Ee4ALFcA9qKA-Za1ucYfriipGX42WQYTV7x-SVUQ28WVCE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/treon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/treon/__R9vhvjraPaC3Wr-WGbK-bxUf9r44ybXuV4znqKgaEIU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AnnekaTreon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Bluerose_Art",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/giisip",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/UDekure/status/2077825779699003413",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/treon-oy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/medwardcooper",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/miketreon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/treon-oy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RickTreonOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rtreon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ashton.treon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/orion.treon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/treon-oy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LunaLunano/status/2105641323709812819",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Treon 日本 導入",
+   "results": [
+    "https://www.prnewswire.com/jp/news-releases/treon-flowamazon-monitron-302856291.html",
+    "https://finance.biggo.jp/news/c6f8cab9-23c8-4bae-8a2c-db14350b2f01",
+    "https://www.moomoo.com/ja/news/post/68586841/new-treon-make-solution-accelerates-ai-driven-prescriptive-maintenance-workflows",
+    "https://www.trex.co.jp/",
+    "https://bestcarweb.jp/feature/column/1423838",
+    "https://www.ntl.co.jp/blog/2025/11/10/news001-3/",
+    "https://x.com/trocco_jp/status/1990705243819282622",
+    "https://www.toray.co.jp/news/article.html?contentId=vrj0o1ew"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Treon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.prnewswire.com/jp/news-releases/treon-flowamazon-monitron-302856291.html",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://kyodonewsprwire.jp/release/202608204458",
+    "https://b-seeds.com/",
+    "https://tht-japan.com/import",
+    "https://dairitenboshu.com/",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://www.trad.co.jp/connect/topics/20250902/",
+    "https://growth-dx.com/column/partner_sales_comparison/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Treon Japan",
+   "results": [
+    "https://treon.fi/",
+    "https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia",
+    "https://directory.imts.com/8_0/exhibitor/1004966/Treon-Inc",
+    "https://fi.linkedin.com/company/treon-oy",
+    "https://aws.amazon.com/marketplace/seller-profile?id=seller-wvxrx7bxvwg5u",
+    "https://waldenstroms.com/about-us/bing-center-staff/steven-treon",
+    "https://www.treonstore.com/",
+    "https://www.prnewswire.com/jp/news-releases/treon-flowamazon-monitron-302856291.html",
+    "https://ja.wikipedia.org/wiki/Teyon_Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Treon manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960AxssuAUh7iLBsMsDfLINPJafknW5jkKhQHZLAgWQyr9lWpOcB",
+    "https://treon.fi/resources/customers/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E963jg9Ee4ALFcA9qKA-Za1ucYfriipGX42WQYTV7x-SVUQ28WVCE",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.tranetechnologies.com/en/index/blog/customer-stories.html",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://www.talanproducts.com/articles/category/case-studies/",
+    "https://fourjaw.com/tell-your-manufacturing-story"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Treon white label OR reseller OR partner program",
+   "results": [
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://wayfront.com/features/resellers",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://suitedash.com/white-label-software-to-resell/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Treon founded funding employees revenue",
+   "results": [
+    "https://treon.fi/resources/news/treon-closes-its-e5-5-million-series-a-with-ventech-as-it-expands-to-us/",
+    "https://www.crunchbase.com/organization/treon",
+    "https://tracxn.com/d/companies/treon/__R9vhvjraPaC3Wr-WGbK-bxUf9r44ybXuV4znqKgaEIU",
+    "https://businesstampere.com/en/blog/2023/10/11/treon-builds-a-strong-and-large-company-in-tampere-finland-and-aims-for-global-impact/",
+    "https://www.ventechvc.com/stories/ventech-backs-treon-through-its-eu16-million-journey-from-pre-revenue-seed-to-industrial-ai-leader",
+    "https://pitchbook.com/profiles/company/268556-41",
+    "https://www.zoominfo.com/c/treon-oy/467242082",
+    "https://bullfincher.io/",
+    "https://treon.global/en/international-business-development/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Treon",
+   "results": [
+    "https://note.com/fa_8hi_/n/n853653da912e?hl=en",
+    "https://note.com/yoh160/n/n3c1c9803a424?hl=en",
+    "https://note.com/ai_banana/n/nb18354f2b9f7",
+    "https://note.com/hidenorikimura/n/na1fc4f307bc8",
+    "https://note.com/micoworks/n/nb6cda586697a",
+    "https://note.com/annotakahiro24/n/n122f8cee49fa",
+    "https://note.com/clock_2468/n/nb512f1bfc40b",
+    "https://note.com/clever_zephyr534/n/n1593fd295bce",
+    "https://note.com/hcanadli12345/n/n72ae1e435e72",
+    "https://note.com/calm_cosmos29/n/nfbe0fe8117ab?hl=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Treon",
+   "results": [
+    "https://x.com/AnnekaTreon",
+    "https://x.com/Bluerose_Art",
+    "https://x.com/giisip",
+    "https://x.com/UDekure/status/2077825779699003413",
+    "https://x.com/2jroro",
+    "https://x.com/giisip/status/1994399251577610505",
+    "https://x.com/tsuky02/status/2113350109953966304",
+    "https://x.com/sammy___jam/status/2110093449240228338",
+    "https://x.com/MattoonVArtist/status/2100697500273287368",
+    "https://x.com/wittle_moew/status/2094450255228215424"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Treon",
+   "results": [
+    "https://www.linkedin.com/company/treon-oy",
+    "https://www.linkedin.com/in/medwardcooper",
+    "https://www.linkedin.com/in/miketreon",
+    "https://jp.linkedin.com/company/treon-oy",
+    "https://www.linkedin.com/in/chandler-treon-8701bb188",
+    "https://fi.linkedin.com/in/tomnordman",
+    "https://www.linkedin.com/posts/brillian_for-treon-a-leading-smart-industry-solutions-activity-7519316124451282944-mDsM",
+    "https://www.linkedin.com/in/markrockytreon",
+    "https://www.linkedin.com/in/embeddedspecialist"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Treon",
+   "results": [
+    "https://www.facebook.com/RickTreonOfficial/",
+    "https://www.facebook.com/rtreon/",
+    "https://www.facebook.com/ashton.treon/",
+    "https://www.facebook.com/orion.treon/",
+    "https://www.facebook.com/tysonmediaoutlet/posts/breaking-news-former-marion-police-officer-erika-treon-charged-in-grant-county-c/1572653044862402/",
+    "https://www.facebook.com/BlueRidgeMedicalCenter/posts/dr-treon-recently-appeared-in-a-news-interview-discussing-the-impact-of-the-rece/1823644179548886/",
+    "https://www.facebook.com/treon.m.jackson/",
+    "https://www.facebook.com/shana.treon/",
+    "https://www.facebook.com/treon.sibley/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Treon note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/trex_ai",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Treon X 投稿",
+   "results": [
+    "https://jp.linkedin.com/company/treon-oy",
+    "https://x.com/LunaLunano/status/2116872277078003918",
+    "https://x.com/LunaLunano/status/2105641323709812819",
+    "https://hackernoon.com/lang/ja/leron-x-unveils-platform-for-auto-posting-and-promotion-on-twitterx-instagram-and-more",
+    "https://www.youtube.com/watch?v=wYxfGPXVQpg",
+    "https://www.nbcnews.com/nbc-out/out-news/lgbtq-youth-suicide-prevention-group-leaves-x-uptick-hate-vitriol-rcna124501",
+    "https://www.cnn.com/2023/11/09/tech/trevor-project-quitting-x-safety-concerns",
+    "https://www.patreon.com/ja-JP"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）"
+ }
+}

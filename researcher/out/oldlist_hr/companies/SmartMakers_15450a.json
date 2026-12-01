@@ -1,0 +1,622 @@
+{
+ "name": "SmartMakers",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T11:20:35.289009+00:00",
+ "official_url": "https://smartmakers.io/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "SmartMakers – Realtime Operations for Logistics & Production",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Four Track & Trace product lines for all areas of your logistics and production. Control supplier cycles, intralogistics, and manufacturing processes with real-time data and AI support.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Complete transparency over order progress and material flow in your production and intralogistics. Order boxes, load carriers, and tools report their location themselves. You can see in real-time where each order stands without anyone having to scan or inquire.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Control of container cycles and full overview of all operating resources in external use. Containers, swap bodies, and load carriers report their location themselves, even outside your plant premises. You always know where each operating resource is without anyone having to call or investigate.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "One platform, one app, all data in one place. The SmartMakers platform consolidates the data of all four products and delivers it where you work: in your ERP, your WMS, or directly to your team's smartphone.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time location of small operating resources at a fraction of the cost of classic RFID systems. Tools, small load carriers, and order boxes send their position themselves, even in dense production environments. You can find every operating resource in seconds without anyone having to search or manually check inventories.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Proven solution. Ready for deployment quickly.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Solution in productive use",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "90% less search time in production at Ruthmann thanks to RTLS Tracking",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "The special vehicle manufacturing industry faces ever-new challenges, and efficient logistical processes play a central role in solving them. Jannik Wörn, Operations Excellence Engineer, shares practical insights on how Putzmeister has overcome these challenges.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Through RTLS Tracking, Ruthmann precisely locates its carrier vehicles on the extensive factory premises in real-time. This allows the world market leader to reduce search times by 90% and eliminate process bottlenecks in assembly.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor load carriers more efficiently ✓ Optimize supply chain management ✓ industrial tracking technology ✓ our approach!",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "All resources in the Content Hub",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Leading industrial companies already rely on SmartMakers",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Four Track & Trace product lines for all areas of your logistics and production. Control supplier cycles, intralogistics, and manufacturing processes with real-time data and AI support.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Control of container cycles and full overview of all operating resources in external use. Containers, swap bodies, and load carriers report their location themselves, even outside your plant premises. You always know where each operating resource is without anyone having to call or investigate.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "GPS-based tracking in warehouse logistics - Schaeffler expands Smart-Box system",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "The special vehicle manufacturing industry faces ever-new challenges, and efficient logistical processes play a central role in solving them. Jannik Wörn, Operations Excellence Engineer, shares practical insights on how Putzmeister has overcome these challenges.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Through RTLS Tracking, Ruthmann precisely locates its carrier vehicles on the extensive factory premises in real-time. This allows the world market leader to reduce search times by 90% and eliminate process bottlenecks in assembly.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor load carriers more efficiently ✓ Optimize supply chain management ✓ industrial tracking technology ✓ our approach!",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Complete transparency over order progress and material flow in your production and intralogistics. Order boxes, load carriers, and tools report their location themselves. You can see in real-time where each order stands without anyone having to scan or inquire.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Control of container cycles and full overview of all operating resources in external use. Containers, swap bodies, and load carriers report their location themselves, even outside your plant premises. You always know where each operating resource is without anyone having to call or investigate.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time location of small operating resources at a fraction of the cost of classic RFID systems. Tools, small load carriers, and order boxes send their position themselves, even in dense production environments. You can find every operating resource in seconds without anyone having to search or manually check inventories.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Through RTLS Tracking, Ruthmann precisely locates its carrier vehicles on the extensive factory premises in real-time. This allows the world market leader to reduce search times by 90% and eliminate process bottlenecks in assembly.",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionize Your Supply Chain with Load Carrier Tracking: How It's Done Today",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor load carriers more efficiently ✓ Optimize supply chain management ✓ industrial tracking technology ✓ our approach!",
+    "url": "https://smartmakers.io/en",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SmartMakers – Realtime Operations für Logistik & Produktion — Die SmartMakers Plattform führt die Daten aller vier Produkte zusammen und liefert sie dorthin, wo Sie arbeiten: in Ihr ERP, Ihr WMS oder direkt aufs Smartphone Ihres Teams. Echtzeit-Standort kleinteiliger Betriebsmittel zu einem Bruchteil der Kosten klassischer RFID-Systeme.",
+    "url": "https://smartmakers.io/",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers – Realtime Operations for Logistics & Production — Four Track & Trace product lines for all areas of your logistics and production. Control supplier cycles, intralogistics, and manufacturing processes with real-time data and AI support. Complete transparency over order progress and material flow in your production and intralogistics.",
+    "url": "https://smartmakers.io/en",
+    "pass": 3
+   },
+   {
+    "quote": "스마트메이커스 (SmartMakers) | 기업 AX 파트너십·AI 업무 자동화 — 엑셀 취합, 자료 검색, 보고서 작성처럼 손이 많이 가는 업무 하나에서 시작합니다. 직원과 실제 자료로 시제품을 검증하고, 다음 주기에도 쓸 수 있도록 운영 방법과 후속 과제를 함께 정합니다. 메일과 엑셀을 오가며 복사하던 정보를 한곳에 모읍니다. 우리 회사의 항목과 양식에 맞춰 데이터를 추출하고 정리하는 서비스를 만듭니다. 사내 문서에서 근거를 찾아 답하고, 보고서 초안을 작성하는 서비스를 만듭니다. 담당자는 출처와 내용을 확인하며 활용합니다. 담당자에게 일일이 묻고 정리하던 현황을 모아 보여 줍니다. 우리 팀의 업무 단계에 맞춰 보고와 알림을 연결하는 서비스를 만듭니다.",
+    "url": "https://smartmakers.net/",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers’ References, Clients & Success Stories — In 30 minutes, we will show you how a solution approach for your situation could look like. See how companies from vehicle manufacturing, logistics and industry reduce search times and stabilize processes with asset tracking. View success stories.",
+    "url": "https://smartmakers.io/en/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - cm.smartmakers.io — Case Studies See how the most innovative organizations are driving value with our products.",
+    "url": "https://cm.smartmakers.io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Resources: Whitepapers, Case Studies and Webinars — Whitepapers, case studies and webinars by SmartMakers – practical IoT knowledge for industry and logistics. Explore for free now.",
+    "url": "https://smartmakers.io/en/resources",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers 2026 Company Profile: Valuation, Funding ...SmartMakers — Company Profile, Funding & InvestorsSmartMakers Information - RocketReachSmartMakers - Crunchbase Company Profile & FundingSmartMakers - Overview, News & Similar companies | ZoomInfo.comSmartMakers — Company Profile | The Company CheckSmart Makers 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, ",
+    "url": "https://pitchbook.com/profiles/company/170626-33",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers — Company Profile, Funding & Investors — SmartMakers company profile with HQ in Ettlingen, Germany, founded 2016. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/smartmakers",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers Information - RocketReach — SmartMakers is a Telecommunications, Electronics, and Manufacturing company located in Karlsruhe, Baden-Württemberg with $3 million in revenue and 22 employees.",
+    "url": "https://rocketreach.co/smartmakers-profile_b458047dfc5d2cf2",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers - Crunchbase Company Profile & FundingSmartMakers - Overview, News & Similar companies | ZoomInfo.comSmartMakers — Company Profile | The Company CheckSmart Makers 2026 Company Profile: Valuation, Funding ... — SmartMakers enables IoT integrators to bring any Internet of Things application to market in six to ten times less time and effort. SmartMakers was founded in 2016. The Karlsruhe",
+    "url": "https://www.crunchbase.com/organization/smartmakers",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers - Overview, News & Similar companies | ZoomInfo.com — SmartMakers was founded in 2016. The Karlsruhe-based company builds individual IoT networks for public utilities, cities and energy suppliers and offers the software platform for professional data management as well as suitable applications.",
+    "url": "https://www.zoominfo.com/c/smartmakers-gmbh/425773832",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SmartMakers (@SmartMakersIoT) / X SmartMakers solves tough industrial business challenges with easy to install IoT solutions.",
+    "url": "https://x.com/smartmakersiot",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Makers (@smartmakers) / Posts / X smartmakers Joined: May 19, 2014 4 0 0 Smart Makerssmartmakers 0 0 May 19 Chip implant no bigger than a grain of rice is powered by wireless breakthrough kickerstart.com/?p=156 💬0 🔄0 🤍0 0 📎 Smart Makerssmartmakers 0 0 May 19 Google’s New Fashion-Savvy Exec Can’t Fix Glass’ Biggest Flaw kickerstart.com/?p=122 💬0 🔄0 🤍0 ...",
+    "url": "https://x.com/smartmakers",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakersAcademy/Education (@SmartMakersEdu) / Posts / X SmartMakersAcademy/Education (@SmartMakersEdu) - Posts - Stap aan boord van de Smart Makers Academy Metrolijn en we zorgen er samen voor dat jouw kennis en s... | X (formerly Twitter)",
+    "url": "https://x.com/SmartMakersEdu",
+    "pass": 3
+   },
+   {
+    "quote": "Do not miss the opportunity to meet our partner @smartmakers ... Do not miss the opportunity to meet our partner @smartmakers at the Logistics Summit event and explore the latest innovations in tracking technology!Discover @ABEEWAY 's cutting-edge #ATEXcertified trackers. lnkd.in/ePQAj3p3",
+    "url": "https://x.com/Actility/status/1711359201455301012",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SmartMakers - LinkedIn SmartMakers | 1,163 followers on LinkedIn. Measure and accelerate your business operations with easy-to-use IoT tracking and remote monitoring solutions | Businesses rely on billions of non ...",
+    "url": "https://www.linkedin.com/company/smartmakers",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Makers - LinkedIn Creative Design, Printing, Digital Marketing & Web Development Solutions for Growing Brands About us Website https://www.smartmakers.in/ Industry Marketing Services Company size 2-10 employees ...",
+    "url": "https://www.linkedin.com/company/smart-makers",
+    "pass": 3
+   },
+   {
+    "quote": "Smartmakers-Delft - LinkedIn Smartmakers Delft zorgt ervoor dat ieder kind, jongere en student in aanraking komt met Science, Technology, Engineering, Arts & Mathematics (STEAM onderwijs). STEAM onderwijs ontwikkelt een...",
+    "url": "https://nl.linkedin.com/company/smartmakers-delft",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Makers Network - LinkedIn Smart Makers Network | 133 volgers op LinkedIn. Innoveren is experimenteren en leren. Samen stimuleren we arbeidsmobiliteit, verduurzaming en innovatie in Noord-Holland | Deze tijd kent grote maatschappelijke uitdagingen op het gebied van scholings-, arbeidsmarkt- en innovatievraagstukken. Bedrijfsleven, overheid en onderwijs hebben elkaar dan ook nodig om een aanpa",
+    "url": "https://nl.linkedin.com/company/smart-makers-network",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Smart Makers - Facebook Smart Makers is on Facebook. Join Facebook to connect with Smart Makers and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/smart.makers/",
+    "pass": 3
+   },
+   {
+    "quote": "SmartMakers - Facebook SmartMakers - Facebook ... SmartMakers",
+    "url": "https://www.facebook.com/SmartMakers-116233524822940/",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Makerz | Gurugram - FacebookDe Smartmakers | Vught - FacebookSmart Maker - FacebookSmart Makers | León - Facebook Feb 14, 2024 · Smart Makerz, Gurugram. 5,461 followers. Turnkey solutions provider for Home Automation , Networking , Audio Video and Security solutions Aug 3, 2026 · De Smartmakers, Vught. 686 likes · 35 were here. You break it, we make it! Van scherm tot waterschade, wij maken ",
+    "url": "https://www.facebook.com/smartmakerz/",
+    "pass": 3
+   },
+   {
+    "quote": "De Smartmakers | Vught - FacebookSmart Maker - FacebookSmart Makers | León - Facebook Aug 3, 2026 · De Smartmakers, Vught. 686 likes · 35 were here. You break it, we make it! Van scherm tot waterschade, wij maken al uw moderne electronica zoals... Apr 5, 2022 · Smart Maker. 50 likes. SmartMaker is code free app maker that anyone familiar with common office programs can use to create app for Androi",
+    "url": "https://www.facebook.com/desmartmakers/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://smartmakers.io/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/SMC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smartmore.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smartpartners.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smartmakers.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cm.smartmakers.io/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smartmfgindia.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/170626-33",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/smartmakers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/smartmakers-profile_b458047dfc5d2cf2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/smartmakers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/smartmakersiot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/smartmakers",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SmartMakersEdu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Actility/status/1711359201455301012",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/smartmakers",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/smart-makers",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/smartmakers-delft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/smart-makers-network",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/smart.makers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SmartMakers-116233524822940/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/smartmakerz/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/desmartmakers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/smartmakersiot",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SmartMakers 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SmartMakers 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/SMC",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.smartmore.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://www.smart-group.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SmartMakers Japan",
+   "results": [
+    "https://smartmakers.io/",
+    "https://smartpartners.co.jp/",
+    "https://smartmakers.io/en",
+    "https://smartmakers.net/",
+    "https://smartmakers.io/en/customers",
+    "https://smartmakers.us/",
+    "https://www.smartmakers.in/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SmartMakers manufacturing customer case study",
+   "results": [
+    "https://smartmakers.io/en/customers",
+    "https://cm.smartmakers.io/case-studies",
+    "https://smartmakers.io/en/resources",
+    "https://www.smartmfgindia.com/case-studies",
+    "https://www.sciencedirect.com/science/article/pii/S2212827124013945",
+    "https://www.digitalmatter.com/case-studies/smartmakers-asset-tracking-for-logistics",
+    "https://smartmakers.us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SmartMakers white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SmartMakers founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/170626-33",
+    "https://acquirezy.com/organization/smartmakers",
+    "https://rocketreach.co/smartmakers-profile_b458047dfc5d2cf2",
+    "https://www.crunchbase.com/organization/smartmakers",
+    "https://www.zoominfo.com/c/smartmakers-gmbh/425773832",
+    "https://www.thecompanycheck.com/company/b/smartmakers/e951e9560cf44ab69",
+    "https://pitchbook.com/profiles/company/595990-36"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SmartMakers",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/qol_lab_japan",
+    "https://note.com/winracingclub",
+    "https://note.com/smart_info/n/nd841994d5528?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/harizury/n/nf98f7ac15418?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SmartMakers",
+   "results": [
+    "https://x.com/smartmakersiot",
+    "https://x.com/smartmakers",
+    "https://x.com/SmartMakersEdu",
+    "https://x.com/Actility/status/1711359201455301012",
+    "https://x.com/visionmakersio",
+    "https://x.com/SmartHomeMaker2",
+    "https://x.com/sbdealmakers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SmartMakers",
+   "results": [
+    "https://www.linkedin.com/company/smartmakers",
+    "https://www.linkedin.com/company/smart-makers",
+    "https://nl.linkedin.com/company/smartmakers-delft",
+    "https://nl.linkedin.com/company/smart-makers-network",
+    "https://np.linkedin.com/in/nischal-p",
+    "https://np.linkedin.com/in/sairash",
+    "https://in.linkedin.com/company/smartmakerz"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SmartMakers",
+   "results": [
+    "https://www.facebook.com/smart.makers/",
+    "https://www.facebook.com/SmartMakers-116233524822940/",
+    "https://www.facebook.com/smartmakerz/",
+    "https://www.facebook.com/desmartmakers/",
+    "https://www.facebook.com/smartmakerglobal/",
+    "https://www.facebook.com/hola.smartmakers/",
+    "https://www.facebook.com/p/Smart-Makers-61552371315310/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SmartMakers note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/simple_ceo",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SmartMakers X 投稿",
+   "results": [
+    "https://x.com/smartmakersiot",
+    "https://smartmakers.io/en",
+    "https://smartmakers.net/",
+    "https://www.instagram.com/smartmakershq/",
+    "https://smartmakers.io/",
+    "https://x.com/smart_twjp/status/2059454851244027994",
+    "https://www.smartmaker.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

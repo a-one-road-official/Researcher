@@ -1,0 +1,273 @@
+{
+ "name": "株式会社竹内製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T11:14:38.778742+00:00",
+ "official_url": "http://www.ttt-takeuchi.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都調布市多摩川1丁目33番地1",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "43名",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "機械加工及び組立、実装 試作機設計、製作 自社製品製造、販売 医療用機器、放送用光学機器 半導体製造設備関係部品、ユニット製作、実装",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "label": "事業許可",
+    "value": "医療機器製造業　【13BZ006059】 第二種医療機器製造販売業　【13B2X10154】",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "キヤノン株式会社 キヤノンマーケティングジャパン株式会社 キヤノンコンポーネンツ株式会社",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "圧着機新製品(TM-5H/T-5S)をリリースしました",
+    "url": "https://www.ttt-takeuchi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品カタログダウンロード(PDF:2MB)",
+    "url": "https://www.ttt-takeuchi.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品製造、販売",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品［圧着機］を企画開発、販売開始",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "圧着機新製品(TM-5H/T-5S)をリリースしました",
+    "url": "https://www.ttt-takeuchi.com/archives/626",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様の「想いを形に」実現できるように設計・試作・量産等をサポートします",
+    "url": "https://www.ttt-takeuchi.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "80年の歴史に裏打ちされた技術・設備で、試作・商品化のお手伝いをします",
+    "url": "https://www.ttt-takeuchi.com/manufacture",
+    "pass": 1
+   },
+   {
+    "quote": "T-5/T-5L（特注品）",
+    "url": "https://www.ttt-takeuchi.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "試作機設計、製作",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "■3D CAD/CAM",
+    "url": "https://www.ttt-takeuchi.com/manufacture",
+    "pass": 1
+   },
+   {
+    "quote": "形式：TopSolid’ CAM7",
+    "url": "https://www.ttt-takeuchi.com/manufacture",
+    "pass": 1
+   },
+   {
+    "quote": "形式：AM20",
+    "url": "https://www.ttt-takeuchi.com/manufacture",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMシステム、横形マシニングセンタ(オークマ製)導入し、生産工程の近代化を図る",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療用機器、放送用光学機器",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造設備関係部品、ユニット製作、実装",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業 【13BZ006059】",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "第二種医療機器製造販売業 【13B2X10154】",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "医療用具製造業として東京都認可を取得(許可番号 13BZ006059)",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "第三種医療機器製造販売業許可を取得(許可番号 13B3X00304)",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "第二種医療機器販売業許可を取得(許可番号 13B2X10154)",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   },
+   {
+    "quote": "第二種医療機器販売業許可を更新(許可番号 13B2X10154)",
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ttt-takeuchi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ttt-takeuchi.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ttt-takeuchi.com/manufacture",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ttt-takeuchi.com/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ttt-takeuchi.com/outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ttt-takeuchi.com/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ttt-takeuchi.com/archives/626",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ttt-takeuchi.com/wp/wp-content/uploads/2024/02/202310.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "竹内製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "竹内製作所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "竹内製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 竹内製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 竹内製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 竹内製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 竹内製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "竹内製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "竹内製作所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部0頁・検索9回）"
+ }
+}

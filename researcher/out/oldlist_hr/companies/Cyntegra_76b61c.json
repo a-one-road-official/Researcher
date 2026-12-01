@@ -1,0 +1,814 @@
+{
+ "name": "Cyntegra",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜状態なし",
+ "researched_at": "2026-12-01T11:18:18.193810+00:00",
+ "official_url": "https://www.cyntegra.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Threat to Productivity",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When production lines, process control systems, building management systems, or critical national infrastructure are hit, your organisation grinds to a halt.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Products don't get made. Facilities are unusable. Civil society is impacted.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vadim Hiekin is a seasoned technology leader and co-founder of Cyntegra with over 30 years of experience in enterprise software, infrastructure, and cybersecurity. He has led large-scale modernization initiatives for Fortune 500 companies and government agencies, bringing a hands-on, pragmatic approach to building resilient and reliable solutions that drive measurable impact.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cyntegra is led by a multidisciplinary team of proven innovators in cybersecurity, trusted computing, and business leadership. With decades of collective experience across technology, enterprise, and public sector domains, our team combines deep technical expertise with a pragmatic approach to solving today’s most critical cyber resilience challenges.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cyntegra was one of twelve startups selected globally for the prestigious Lloyd’s Lab Accelerator, recognized for its ability to reduce the impact and cost of ransomware and cyberattacks. Our solution is seen as a major innovation for the insurance sector’s response to cyber risk.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cyntegra joined the Tampa Bay Wave Cyber | X program as one of a select group of leading cybersecurity startups from the Americas. The Wave program has supported 600+ startups and over $1 billion in funding, and will be the base for Cyntegra’s US headquarters.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cyntegra presented to Israeli government and military officials on its patented cyber-recovery technology, participated in CyberTech, and joined the UK/Israel Space Breakfast at the British Embassy.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cyntegra was selected for a targeted UK technology trade mission to Oman, presenting to key government ministries and at OmanTel’s technology accelerator, furthering partnerships in finance, telecom, transport, and defense.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maria Vachino is an accomplished cybersecurity leader with nearly two decades of experience advancing digital identity, privacy, and ransomware recovery solutions. She has led major initiatives at Johns Hopkins Applied Physics Laboratory and the Department of Homeland Security, and holds a B.S. in Computer Science from UMBC and an M.S. in Cybersecurity from Johns Hopkins University.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to dramatically reduce the cost and disruption caused by the most serious cyber threats—protecting organizations, governments, and civil society from criminal and nation-state ransomware and malware attacks.",
+    "url": "https://www.cyntegra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "A proven track record of success in aerospace and defense R&D.",
+    "url": "https://www.cyntegra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "This is the space to tell people about an open position. Describe the role, its requirements and the qualities the business wants to see in candidates. List the benefits that come with the job and tell interested readers what to include in their applications.",
+    "url": "https://www.cyntegra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Cyntegra enables fast, local and complete recovery from ransomware and other cyber attacks. Restore business operations and staff productivity in hours and minutes instead of days, weeks, or months without the need to ever make a potentially ineffective ransom payment.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Clayden Law advise global businesses that buy and sell technology products and services. We are experts in information technology, data privacy and cybersecurity law.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Get Advice From The Experts: * Training * Penetration Testing * Data Governance * GDPR Compliance. Connecting you to the best in the business.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Jooble is a job search aggregator operating in 71 countries worldwide. We simplify the job search process by displaying active job ads from major job boards and career sites across the internet.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "As the IT management division of Zoho Corporation, ManageEngine prioritizes flexible solutions that work for all businesses, regardless of size or budget.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aurec provides specialist recruitment and contracting services including ICT professionals.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "ICS² is the first cyber security company focusing on protecting the control system of power, oil, gas, and petrochemicals plants.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "United Security Providers",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "United Security Providers is a leading specialist in information security, protecting IT infrastructures and applications for companies with high demands on security.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Sandia National Laboratories is a premier science and engineering lab for national security and technology innovation.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "HAVELSAN is a leading technology company in Turkey developing indigenous systems for domestic and foreign military, public and private sector clients.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Intrinsyc provides product development services and Edge Computing modules that are helping to take the Internet of Things products to the next level.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "SBT is a team of Enterprise IT Security Professionals weaving security and Blockchain Technology into our customer’s operational fabric.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "AMLGS delivers Financial Crime prevention training programmes and consultancy services encompassing Anti-Money Laundering (AML), Counter Terrorism Financing (CTF), Bribery & Corruption and Fraud.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Primus Institute of Technology",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "At Primus Institute of Technology our mission is to inspire, support, and empower current and aspiring IT professionals through training and career development workshops.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "SecurEyes is a leading cybersecurity firm that provides specialised services, including cybersecurity assessments, managed services, and governance risk and compliance services.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "SecureTeam are a UK-based information security practice, specialising in all areas of cybersecurity.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "One Step provide Managed IT Services, Cybersecurity Protections, and Compliance to businesses in the USA nationwide.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Comp AI helps you automate compliance, collect evidence, and prove trust continuously - all from a single, AI-powered platform.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a cyber resilience and infrastructure recovery platform designed to mitigate the operational and financial impact of ransomware, destructive malware, and software failures. The company offers an immutable hardware-rooted recovery platform for critical IT and OT endpoints, enabling enterprises and industrial operators to restore systems securely and maintain operational continuity.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "01-Apr-2022",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra’s primary industry is Network Management Software.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Is Cyntegra a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Actifio provides enterprise cloud data management software. It uses Virtual Data Pipeline technology to manage, access, and protect data independently of physical storage. It primarily serves businesses requiring data management in cloud and hybrid environments. It was founded in 2009 and is based in Waltham, Massachusetts.",
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "When production lines, process control systems, building management systems, or critical national infrastructure are hit, your organisation grinds to a halt.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to dramatically reduce the cost and disruption caused by the most serious cyber threats—protecting organizations, governments, and civil society from criminal and nation-state ransomware and malware attacks.",
+    "url": "https://www.cyntegra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "A proven track record of success in aerospace and defense R&D.",
+    "url": "https://www.cyntegra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "ICS² is the first cyber security company focusing on protecting the control system of power, oil, gas, and petrochemicals plants.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a cyber resilience and infrastructure recovery platform designed to mitigate the operational and financial impact of ransomware, destructive malware, and software failures. The company offers an immutable hardware-rooted recovery platform for critical IT and OT endpoints, enabling enterprises and industrial operators to restore systems securely and maintain operational continuity.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Vadim Hiekin is a seasoned technology leader and co-founder of Cyntegra with over 30 years of experience in enterprise software, infrastructure, and cybersecurity. He has led large-scale modernization initiatives for Fortune 500 companies and government agencies, bringing a hands-on, pragmatic approach to building resilient and reliable solutions that drive measurable impact.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "When business and administrative systems are hit, your employees are left unable to perform their roles.​ Work doesn't get done. Customers don't get serviced. Finances are not managed.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vadim Hiekin is a seasoned technology leader and co-founder of Cyntegra with over 30 years of experience in enterprise software, infrastructure, and cybersecurity. He has led large-scale modernization initiatives for Fortune 500 companies and government agencies, bringing a hands-on, pragmatic approach to building resilient and reliable solutions that drive measurable impact.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cyntegra has 5 total employees.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "What is Cyntegra’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Cyntegra is",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us to learn more here!",
+    "url": "https://www.cyntegra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cyntegra | Cyber Resilience — Cyntegra was selected by the Taiwanese Government to join a cybersecurity-focused trade mission, collaborating with leaders in finance, semiconductors, government, and the military as Taiwan strengthens its cyber defense capabilities.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra | Cyber Resilience — Cyntegra enables organizations to recover business operations, at scale, in minutes, from ransomware, advanced cyber attacks, and software failures.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "cyntegra | LinkedIn — Making it our mission to eliminate ransomware payments, business disruption, and threats to critical infrastructure. Cyntegra enables fast, local and complete recovery from ransomware and other...",
+    "url": "https://jp.linkedin.com/company/cyntegra",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra - cybersecurityintelligence.com — Cyntegra enables fast, local and complete recovery from ransomware and other cyber attacks. Restore business operations and staff productivity in hours and minutes instead of days, weeks, or months without the need to ever make a potentially ineffective ransom payment.",
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra - Lloyd's — Cyntegra’s patented Recovery Operating System (CyntOS®) enables organizations to avoid the potentially catastrophic disruption and associated costs of ransomware and disruptive malware attacks by enabling end users to fully restore a compromised system to its familiar and functional pre-attack state in minutes.",
+    "url": "https://www.lloyds.com/insights/lloyds-lab/programmes-and-initiatives/lloyds-lab-accelerator/alumni/cyntegra",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra | Cyber Resilience — At InsurTech Insights New York, Cyntegra will demonstrate its patented Cydecar Integrated Recovery Environment, showing how organizations can recover at scale in minutes—not days or weeks. Modeling with Lloyd’s Lab highlights up to 80% reduction in cyber insurance claims for catastrophic attacks.",
+    "url": "https://www.cyntegra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Case Studies | Cyntegra.com — Optimizing aircraft and spacecraft design for superior performance and efficiency. Developing advanced avionics and flight control systems for enhanced safety and maneuverability. Researching and implementing cutting-edge materials to create lightweight, durable structures for aerospace applications.",
+    "url": "https://www.cyntegra.com/research-and-technology",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra 2026 Company Profile: Valuation, Funding & Investors ...Cyntegra Stock Price, Funding, Valuation, Revenue & Financial ...Syntegra Revenue 2025: $770K Est. - getlatka.comCyntegra — Company Profile, Funding & InvestorsCyntegra - Crunchbase Company Profile & FundingSyntegra – Revenue, Valuation & Top Competitors – 2026Cyntegra - Products, Competitors, Financials, Employees ... — Information ",
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra Stock Price, Funding, Valuation, Revenue & Financial ... — See Cyntegra funding rounds, investors, investments, exits and more. Evaluate their financials based on Cyntegra's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra — Company Profile, Funding & Investors — Cyntegra company profile with HQ in London, United Kingdom. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/cyntegra",
+    "pass": 3
+   },
+   {
+    "quote": "Cyntegra - Crunchbase Company Profile & Funding — Cyntegra ensures cyber resilience with its systems for fast recovery from ransomware and malware attacks.",
+    "url": "https://www.crunchbase.com/organization/cyntegra",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "cyntegra (@cyntegra) / Posts / X cyntegra (@cyntegra) - Posts - Making it our mission to eliminate ransom payments, business loss and disruption and the threat to c... | X (formerly Twitter)",
+    "url": "https://x.com/cyntegra",
+    "pass": 3
+   },
+   {
+    "quote": "cyntegra (@cyntegra) / Posts / X Apr 18, 2022 · cyntegra (@cyntegra) - Posts - Making it our mission to eliminate ransom payments, business loss and disruption and the threat to c... | X (formerly Twitter)",
+    "url": "https://x.com/cyntegra",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "cyntegra - LinkedIn About us Cyntegra enables fast, local and complete recovery from ransomware and other cyber attacks.",
+    "url": "https://www.linkedin.com/company/cyntegra",
+    "pass": 3
+   },
+   {
+    "quote": "Giles Watkins - Board Member, Advisor, Entrepreneur | LinkedInsaral G - Cyntegra | LinkedInStartup Battlefield | TechCrunch | cyntegra - LinkedInMaria Vachino - Cybersecurity | Risk | Emerging Technologies ...Shortlisted +cybersecurity+startup+event+cyntegra Jobs in ...低門檻、高效率的資安解方！英國領航創新企業 守護台灣資安防護自主權... Cyntegra's patented solution enables fast, local and complete recovery from ransomware, natio",
+    "url": "https://uk.linkedin.com/in/giles-watkins",
+    "pass": 3
+   },
+   {
+    "quote": "saral G - Cyntegra | LinkedIn Experience: Cyntegra · Location: Tiruvallur. View saral G’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://in.linkedin.com/in/saral-g-89619b31",
+    "pass": 3
+   },
+   {
+    "quote": "Maria Vachino - Cybersecurity | Risk | Emerging Technologies ...Shortlisted +cybersecurity+startup+event+cyntegra Jobs in ...低門檻、高效率的資安解方！英國領航創新企業 守護台灣資安防護自主權... Co-Founder cyntegra Apr 2021 - Present 5 years 8 months Greater London, England, United Kingdom Today's top 8,000+ Shortlisted +cybersecurity+startup+event+cyntegra jobs in India. Leverage your professional network, and get hired. New Sho",
+    "url": "https://www.linkedin.com/in/mariavachino",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CyberAg - Join us as chief executive officer at Cyntegra ... Nov 19, 2021 · Join us as chief executive officer at Cyntegra, Maria Vachino, kicks off CyberAg's pre-conference session of the 2021 Maryland Farm Bureau that will...",
+    "url": "https://www.facebook.com/CyberAgOrg/photos/join-us-as-chief-executive-officer-at-cyntegra-maria-vachino-kicks-off-cyberags-/153237577027630/",
+    "pass": 3
+   },
+   {
+    "quote": "CyberAg - Join us as chief executive officer at Cyntegra ... Nov 19, 2021 · Join us as chief executive officer at Cyntegra, Maria Vachino, kicks off CyberAg's pre-conference session of the 2021 Maryland Farm Bureau that will...",
+    "url": "https://www.facebook.com/CyberAgOrg/posts/join-us-as-chief-executive-officer-at-cyntegra-maria-vachino-kicks-off-cyberags-/153237603694294/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cyntegra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cyntegra.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.webcartop.jp/2026/09/1873659/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.yahoo.co.jp/articles/d864662b7028d07831ff2b1e7a8355d3c4f7ae06",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integralife.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.cyntec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/cyntegra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.integralife.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmc-usa.com/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyndryl.com/us/en/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/510398-65",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/cyntegra/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/syntegra.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/cyntegra",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cyntegra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cyntegra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/giles-watkins",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/saral-g-89619b31",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/mariavachino",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CyberAgOrg/photos/join-us-as-chief-executive-officer-at-cyntegra-maria-vachino-kicks-off-cyberags-/153237577027630/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CyberAgOrg/posts/join-us-as-chief-executive-officer-at-cyntegra-maria-vachino-kicks-off-cyberags-/153237603694294/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cyntegra",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cyntegra 日本 導入",
+   "results": [
+    "https://www.cyntegra.com/",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://www.webcartop.jp/2026/09/1873659/",
+    "https://news.yahoo.co.jp/articles/d864662b7028d07831ff2b1e7a8355d3c4f7ae06",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://response.jp/article/2026/03/08/408351.html",
+    "https://www.autopostjp.com/japan-car/article/56367/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cyntegra 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.integralife.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "http://www.cyntec.com/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cyntegra Japan",
+   "results": [
+    "https://www.cyntegra.com/",
+    "https://jp.linkedin.com/company/cyntegra",
+    "https://www.integralife.jp/",
+    "https://www.cybersecurityintelligence.com/cyntegra-12283.html",
+    "https://www.lloyds.com/insights/lloyds-lab/programmes-and-initiatives/lloyds-lab-accelerator/alumni/cyntegra",
+    "https://www.cyntegra.com/about",
+    "https://syntegrausa.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cyntegra manufacturing customer case study",
+   "results": [
+    "https://www.cyntegra.com/",
+    "https://www.cmc-usa.com/case-studies.html",
+    "https://www.kyndryl.com/us/en/customer-stories",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.cyntegra.com/research-and-technology",
+    "https://www.cyngn.com/resources/case-studies",
+    "https://www.prnewswire.com/news-releases/new-case-study-video-cyngn-manufacturing-customer-us-continental-definitely-recommends-cyngns-drivemod-tugger-302592481.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cyntegra white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cyntegra founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/510398-65",
+    "https://www.cbinsights.com/company/cyntegra/financials",
+    "https://getlatka.com/companies/syntegra.io",
+    "https://acquirezy.com/organization/cyntegra",
+    "https://www.crunchbase.com/organization/cyntegra",
+    "https://compworth.com/company/syntegra",
+    "https://www.cbinsights.com/company/cyntegra"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cyntegra",
+   "results": [
+    "https://note.com/ikedanob",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/winracingclub",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cyntegra",
+   "results": [
+    "https://x.com/cyntegra",
+    "https://x.com/",
+    "https://x.com/jnbarrot/status/2124491108008833414",
+    "https://x.com/AureaLibe/status/2112468461586952296",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://x.com/PunishedLuddite/status/2118301636518977878",
+    "https://x.com/YkCY1oi3fz39147/status/2126500342691217911"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cyntegra",
+   "results": [
+    "https://www.linkedin.com/company/cyntegra",
+    "https://uk.linkedin.com/in/giles-watkins",
+    "https://in.linkedin.com/in/saral-g-89619b31",
+    "https://www.linkedin.com/in/mariavachino",
+    "https://in.linkedin.com/jobs/shortlisted-+cybersecurity+startup+event+cyntegra-jobs",
+    "https://www.linkedin.com/posts/cyntegra_startup-battlefield-techcrunch-activity-7373106955218821120-BLgP",
+    "https://cn.linkedin.com/posts/uk-in-taiwan-英國在台辦事處_低門檻高效率的資安解方英國領航創新企業-守護台灣資安防護自主權-英國在台辦事處看見台英在資安防護上的互補性-activity-7351494706167447573-dmUq"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cyntegra",
+   "results": [
+    "https://www.facebook.com/CyberAgOrg/photos/join-us-as-chief-executive-officer-at-cyntegra-maria-vachino-kicks-off-cyberags-/153237577027630/",
+    "https://www.facebook.com/CyberAgOrg/posts/join-us-as-chief-executive-officer-at-cyntegra-maria-vachino-kicks-off-cyberags-/153237603694294/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/CyberAgOrg/",
+    "https://www.facebook.com/nevadacinderella/",
+    "https://www.facebook.com/randr95/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cyntegra note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.cyntegra.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.cyntegra.com/about"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cyntegra X 投稿",
+   "results": [
+    "https://x.com/cyntegra",
+    "https://www.cyntegra.com/",
+    "https://www.instagram.com/cyntegra/",
+    "https://www.youtube.com/@cyntegra",
+    "https://www.cyntegra.com/landing",
+    "https://www.cyntegra.com/about",
+    "https://x.com/inaba_shin_/article/2071883073160147029"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

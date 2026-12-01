@@ -1,0 +1,789 @@
+{
+ "name": "株式会社ホリコー 瑞穂工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T11:08:14.980835+00:00",
+ "official_url": "http://www.horiko.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "登録事業者",
+    "value": "株式会社ホリコー　瑞穂工場",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "label": "関連事業所",
+    "value": "株式会社ホリコー　瑞穂工場 株式会社ホリコー　青森工場",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "label": "業 務 内 容／",
+    "value": "１、自動車部品の試作板金加工 ２、プレス金型・治工具の設計・製作 ３、航空機部品のプレス、板金加工 ４、商用車部品のプレス、板金加工",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在 地／",
+    "value": "本社：東京都武蔵村山市本町2-103-5 TEL：042-560-3563 瑞穂工場：東京都西多摩郡瑞穂町二本木543 TEL：042-556-2221 青森工場：青森県青森市大字野木字山口245-13 TEL:017-739-7070",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "東京都武蔵村山市本町2-103-5",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従 業 員 数／",
+    "value": "瑞穂工場　　　　　　　　　57名 青森工場　　　　　　　　　18名 ―――――――――――――――― 合計　　　　　　　　　　 75名",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "瑞穂工場",
+    "value": "東京都西多摩郡瑞穂町二本木543",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "label": "青森工場",
+    "value": "青森県青森市大字野木字山口245-13",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "各工程を内製化することで製品に合わせた生産設備を独自開発し、材料の搬入、取り出し自動化等の生産効率改善を実施し、コスト削減に貢献しています",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品をお客様に安心してお使い頂くため、平成29年にISO9001（2015年度版）の認証を取得いたしました",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "品質、コスト、納期に対する要求に合わせて製品をただ作るだけでなく、積極的に付加価値を生み出す意識を持ち、最適提案を通じてお客様や社会に貢献する企業となるべく日々努力を重ねてまいります",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "自分の手がけた製品が世の中で役立つ実感を持てることが、ホリコーのものづくりの魅力です",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "大きな設備の能力を引き出し、金属を求められる製品に形づくるスケールあるホリコーのものづくりは、人を喜ばせる経験にあふれています",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ホリコーでは、ただ作業をこなすだけではなく、製品や工程をより良くするための改善にも取り組んでいます",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "私の主な仕事は、3次元（3D）レーザー加工機を使用した金属製品のトリム加工です",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、エネルギー設備、新幹線関連部品、航空機内装部品など、多様な分野の製品を支えています",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "品質に関する情報の展開、製品保証規格の設定、測定治具作成、",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介|金属加工・板金加工・プレス加工メーカー 株式会社 ホリコー",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "金型技術、 プレス深絞り技術、溶接技術の三位一体で製品を実現",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "商用車メーカーと共同で試作から量産まで立ち上げた製品",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "pass": 3
+   },
+   {
+    "quote": "募集要項 【雇用形態】 正社員 【給与】 月給 353,520円～600,000円 【勤務地】 岐阜県揖斐郡大野町下磯２３７−１ 募集情報 ・日払いあり・社宅あり ・未経験スタート多数！安心の研修制度あり ・シンプル作業で覚えやすい ・コツコツ作業が好きな方に最適 ・安定した収入＆長期勤務可能 【仕事内容】 日払い・社宅あり 工場内にて製品の製造・加工・検品・梱包などをお任せします",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質(鉄・非鉄材）、形状に合わせ、長年の経験とノウハウを駆使し、難易度の高い絞り加工を行っています",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "自動車部品の試作板金加工、プレス金型・治具の設計・製作、航空機・商用車部品の",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "乗用車向け試作部品の量産性評価に必要な精度を実現するため、",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "その技術に対するこだわりで航空機、自動車、商用車業界へ事業フィールドを広げ、さらには開発、試作、量産までの一貫した対応で日本の基幹産業を下支えしております",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、航空機分野ではステンレス、アルミ等の難成形材の絞り加工や溶接加工で民間機の内装部品等を手掛け、自動車試作分野では金型・プレス加工の短納期対応と",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "量産までを見据えた部品のアッセンブリに強みを発揮し、さらに商用車分野では航空機や自動車試作で磨いた品質と納期対応力をベースに量産品を安定生産しています",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "１、自動車部品の試作板金加工",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "仕事内容は、トラック等で使用する部品の試作、量産品の2次元レーザー加工機での加工の他に、元となる3Dデータ等からレーザー加工機で使用するために加工用データの作成とチェック、加工の効率向上を図るための技術検討とその試行等を行っています",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "商用車メーカーと共同で試作から量産まで立ち上げた製品",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、自動車、商用車業界へ事業フィールドを広げ、さらには開発、試作、量産までの一貫した対応をしております",
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品の試作板金加工、プレス金型・治具の設計・製作、航空機・商用車部品の",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品に求められる高い品質要求と長期に渡る継続生産に対応するため、",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "社内で金型・治工具を内製することにより、必要最低限の投資で生産ラインを構築し、",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス工程でのハンドリングロボットの活用や",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、自動車向けの複合的な曲面を持つ部品や溶接構造品の歪取りなど、高精度のモノづくり技術をご提供します",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "社内一貫生産を支える金型・生産設備・生産を内製化しています",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、航空宇宙関連、防衛及び",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "その他産業（医療、鉄道）向け金属加工部品の製造",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は昭和39年に設立以来、板金加工をコア技術としつつ、金型製作からプレス、溶接、組立までをカバーし、お客様の困りごとに正面から取り組み、信頼を築いてまいりました",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "その技術に対するこだわりで航空機、自動車、商用車業界へ事業フィールドを広げ、さらには開発、試作、量産までの一貫した対応で日本の基幹産業を下支えしております",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、航空機分野ではステンレス、アルミ等の難成形材の絞り加工や溶接加工で民間機の内装部品等を手掛け、自動車試作分野では金型・プレス加工の短納期対応と",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "量産までを見据えた部品のアッセンブリに強みを発揮し、さらに商用車分野では航空機や自動車試作で磨いた品質と納期対応力をベースに量産品を安定生産しています",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "１、自動車部品の試作板金加工",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "２、プレス金型・治工具の設計・製作",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "３、航空機部品のプレス、板金加工",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金300万円に増資、金型自社製作開始",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機向け内装部品（ラバトリー用シンク等）を受注",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "ホリコーが手がける部品は、商用車、航空機、鉄道、医療機器、エネルギー設備など、さまざまな分野で使われています",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "プログラム通りに切り出し（トリム加工）、その後「曲げ」「溶接」などの工程を経て最終的には生活で欠かせない自動車や航空機の部品になっていきます",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要求に応える工程設計（プレス・板金）と最適な型治具の製作",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TIG溶接やロボット溶接などにより、金属部品を高品質に接合",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "800t油圧プレスをはじめとする大型設備や、レーザー加工機、マシニングセンタ、3次元測定機などを活用し、商用車や航空機部品などの加工を行っています",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、エネルギー設備、新幹線関連部品、航空機内装部品など、多様な分野の製品を支えています",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "商用車、航空機、鉄道、医療機器、エネルギー設備、電気設備など、",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "瑞穂工場は大型設備やプレス加工、金型・治工具、商用車・航空機部品などの加工を担う中核拠点です",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "技術スタッフ(金型・治具、設備保全)",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型や生産設備の工法・工程計画・製作・工場への設置を実施するのが主な仕事です",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "他にも溶接設備や治具の設計・製作、3DCAD・CAE解析、型治具のメンテナンスなどを行います",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接はTIG、MIG等の手溶接およびロボット溶接機を使った生産を行います",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接設備や治具の設計・製作、3DCAD・CAE解析、型治具のメンテナンスなどを行います",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "品質に関する情報の展開、製品保証規格の設定、測定治具作成、",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自分の手で関わった部品が、商用車、航空機、鉄道、医療、エネルギーなど、社会のさまざまな場所で役に立つ",
+    "url": "https://www.horiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型技術、 プレス深絞り技術、溶接技術の三位一体で製品を実現",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "新たに採用された特殊構造品を金型技術+プレス絞り技術+溶接技術の三位一体で造り込んだ",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作からプレス加工まで内製で一貫対応し、平面度1mmの要求値を安定して生産している",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "商用車用フレーム部品 スプリングブラケット",
+    "url": "https://www.horiko.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ホリコーは、板金加工をコア技術としつつ、金型製作からプレス、溶接、組立までをカバーし、お客様の困りごとに正面から取り組んできた会社です",
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機、自動車、商用車業界へ事業フィールドを広げ、さらには開発、試作、量産までの一貫した対応をしております",
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空機部品のプレス、板金加工",
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "pass": 3
+   },
+   {
+    "quote": "板金加工のご案内【自動車・商用車部品向け】",
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車健康保険組合 健康保険組合の【事務系総合職】年休120日以上/賞与実績7.6ヶ月 ※応募に当たっては、マイナビ転職の会員登録が必須となっております",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   },
+   {
+    "quote": "＜ 私たちトヨタ自動車健康保険組合は…… ＞ トヨタ自動車(株)を含む40社の『 加入事業主 』と共同して、 組合員のみなさまの安心と健康づくりを支援しています",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "CATIA（V4,V5）,IGES,JAMA-IS,DXF,STEP,PARASOLID",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "CATIA（V4,V5）,IGES,JAMA-IS,DXF,CFIO",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAM",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "CATIA（V5）,IGES,JAMA-IS,DXF,STEP,PARASOLID",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "2次元CAM",
+    "url": "https://www.horiko.co.jp/lines/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイエンド3次元CADCAM導入",
+    "url": "https://www.horiko.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メッセージ対応業務／チャット・メールでの問い合わせサポート業務",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アドバンス メッセージ対応事務*新規メンバー募集/完全在宅可◎電話応対無し/⼟⽇祝休 チャットやメールでの対応がメイン！電話応対不要◎充実のマニュアルで未経験 でも安⼼♪在宅勤務OK！ ＼未経験スタートの先輩が9割以上！／ 異業種から転職したメンバーも多数在籍♪ ★朝10時始業で早朝・深夜勤務なし ★残業少なめ！無理のない業務配分 ★⼟⽇祝休み＆年間休⽇120⽇以上 ★Wワーク・副業も可能 ★服装・髪型⾃由♪ ⼊社後は簡単な作業から取り組み、徐々に仕事の幅を広げていけます",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   },
+   {
+    "quote": "・メールマガジンの配信、ファンの方からのお問い合わせに対するメール返信もファンクラブの業務に含まれますので、文章作成力、文字校正のスキル方、相手が何を求めているかを読み取る力、ニュアンスを正確に相手に伝える力、お客様の立場に立った言い回しができる力など言葉に関するスキルが高い方を求めます",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   },
+   {
+    "quote": "【仕事内容】 【過去3年間で2名の無期雇用転換実績あり】学生や教職員への対応をはじめ、大学内で事務業務全般を担当いただきます◆大学の発展や変革を担う存在に！・学生や教職員への対応 ・各種申請や資料の作成、データ管理 ・学内イベントや行事の運営サポート ・電話やメールでの問い合わせ対応 など ＜「課長相当職」として裁量大きく活躍＞ 教務・学生支援業務の調整、関係部署との連",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   },
+   {
+    "quote": "新着求人をまとめて、LINEまたはメールでお知らせします",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ホリコー 瑞穂工場 会社概要 事業内容 の求人情報をすべて見る （1,827,943件） — ホリコー 瑞穂工場 会社概要 事業内容 の求人情報をすべて見る （1,827,943件） スタンバイ",
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ホリコー 瑞穂工場 の求人・転職情報 - はたらいく — 株式会社 ホリコー 瑞穂工場 の求人・転職情報 - はたらいく はたらいく https://www.hatalike.jp > ... > 羽村市/奥多摩エリア",
+    "url": "https://www.hatalike.jp/viewjob/c16547bfa454cbe1/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ホリコー - FacebookFacebook堀瑞穂 (@mizuho.hori.58) • Facebook, Connect with friends株式会社 ホリコー - 株式会社 ホリコー added a new photo.株式会社 フジコー - Facebook堀 瑞穂 Profiles - Facebookブラザー工業瑞穂工場 - Facebook Mar 12, 2024 · 株式会社ホリコー 代表取締役社長 堀邊宏之 今シーズンよりB1リーグの川崎ブレイブサンダース のスポンサー企業となり地元川崎とチームに微力なが ら貢献してまいります。 Connect and share with friends, family, and the world on Facebook. 堀瑞穂 is on Facebook. Join Facebook to connect w",
+    "url": "https://www.facebook.com/horiko.ltd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.horiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horiko.co.jp/lines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horiko.co.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horiko.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horiko.co.jp/introduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horiko.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.horiko.co.jp/common/img/g_navi03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/lines/h2_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/h2_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img06.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img07.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img08.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horiko.co.jp/common/img/introduction/product_img09.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2057990/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmsa.or.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/horiko.ltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ホリコー 瑞穂工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.horiko.co.jp/lines/",
+    "https://mono.ipros.com/company/detail/2057990/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.horie-g.co.jp/custom-fabrication/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://www.sheemetaly.com/list/horiko.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.h-k-k.co.jp/prototype/",
+    "https://www.horiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ホリコー 瑞穂工場 会社概要 事業内容",
+   "results": [
+    "https://jp.stanby.com/search?q=%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC+%E7%91%9E%E7%A9%82%E5%B7%A5%E5%A0%B4+%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81+%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "https://www.horiko.co.jp/lines/",
+    "https://www.horiko.co.jp/corporate/",
+    "https://mono.ipros.com/company/detail/2057990/",
+    "https://www.tmsa.or.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC",
+    "https://press-tmsa.jp/company/5518",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016288110/",
+    "https://jimo-navi.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC/",
+    "https://baseconnect.in/companies/3a92ed1d-0ede-4dc4-acfd-931288e2344a",
+    "https://www.horiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ホリコー 瑞穂工場 お問い合わせ メール",
+   "results": [
+    "https://www.horiko.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2057990/",
+    "https://www.tmsa.or.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC",
+    "https://www.hatalike.jp/viewjob/c16547bfa454cbe1/",
+    "https://www.horiko.co.jp/",
+    "https://www.r-agent.com/company/b7647/",
+    "https://www.kaisyahakken.metro.tokyo.lg.jp/old/company/horiko/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10010619961/",
+    "https://press-tmsa.jp/company/5518",
+    "https://horiko.jp/contact"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ホリコー 瑞穂工場",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/horipu",
+    "https://note.com/sankituushin/n/n7aebf4df133a",
+    "https://note.com/ueda_group/n/ne1623e8fe0b7",
+    "https://note.com/mobio_osaka/n/n9332dc6a99c7",
+    "https://note.com/koichi_hori2953/n/n24af2674624f",
+    "https://note.com/gentle_kalmia4/n/n295deda3fb0c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ホリコー 瑞穂工場",
+   "results": [
+    "https://x.com/hiro_panketing/status/2037046672371462266",
+    "https://x.com/horimateyo/status/1813203542007771504",
+    "https://x.com/mutsurepo/status/1887069186117218763",
+    "https://x.com/wingnews/status/276894707991339008",
+    "https://x.com/mizuho_bsr/status/2117620163717841366",
+    "https://x.com/reychel0424/status/2115052840129626350",
+    "https://x.com/hori_mango/status/2118251172666777999"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ホリコー 瑞穂工場",
+   "results": [
+    "https://jp.linkedin.com/in/%E6%85%B6%E5%BA%83-%E6%98%9F-910b01185"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:facebook.com ホリコー 瑞穂工場",
+   "results": [
+    "https://www.facebook.com/groups/1902545183192803/posts/25848470341506952/",
+    "https://www.facebook.com/horiko.ltd/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/mizuho.hori.58/",
+    "https://www.facebook.com/photo/?fbid=904321058054269",
+    "https://www.facebook.com/fujico1994/",
+    "https://www.facebook.com/public/堀-瑞穂/",
+    "https://www.facebook.com/brother-industries-ltd/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ホリコー 瑞穂工場 note 社長",
+   "results": [
+    "https://www.horiko.co.jp/corporate/",
+    "https://next.rikunabi.com/viewjob/jk3404d5ba3b1c92df/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10010619961/",
+    "https://ja.nc-net.or.jp/company/5518/history/",
+    "https://note.com/mobio_osaka/n/n3ab4f1a724e6",
+    "https://jimo-navi.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E3%83%9B%E3%83%AA%E3%82%B3%E3%83%BC/",
+    "https://note.com/hunter_5160/n/n51d672b27942",
+    "https://syukatsu-kaigi.jp/companies/73251/word_mouths",
+    "https://note.com/horieconsul/n/n74d27801448b",
+    "https://www.horiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ホリコー 瑞穂工場 X 投稿",
+   "results": [
+    "https://www.horiko.co.jp/",
+    "https://mono.ipros.com/company/detail/2057990/",
+    "https://syukatsu-kaigi.jp/companies/73251/word_mouths",
+    "https://en-hyouban.com/company/10200072854/",
+    "https://press-tmsa.jp/company/5518",
+    "https://www.facebook.com/horiko.ltd/?locale=ja_JP",
+    "https://www.horiko.co.jp/recruit/",
+    "https://www.oricon.co.jp/news/2396146/photo/1/",
+    "https://horitech-lim.com/news/detail/20250512110517/",
+    "https://www.horiko.co.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

@@ -1,0 +1,1276 @@
+{
+ "name": "InUse",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜未接触",
+ "researched_at": "2026-12-01T11:11:48.898878+00:00",
+ "official_url": "https://inuse.eu/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A secure user portal, personalized to your profiles",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "An adaptive and scalable approach, perfectly aligned with your needs",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Predict failures, reduce",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": ", and optimize operational maintenance costs by improving preventive and predictive maintenance strategies.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": ", speed up cycles, maximize efficiency, and reduce waste through data intelligence and a digital approach to",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "continuous improvement",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Encourage collaboration, accelerate problem resolution, simplify workflows for your teams and clients, and modernize your brand image.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce costs and your environmental footprint.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Tracks production in real time to maximize OEE and eliminate bottlenecks.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyzes your energy data to optimize resource use and reduce your carbon footprint (ISO 50001).",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize production processes, minimize unexpected downtime, and enhance efficiency with predictive maintenance and intelligent equipment management.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "AI and data are at the heart of every operation, ensuring maximum machine performance and proactive resource management.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform buildings into smart and sustainable spaces by optimizing energy management, predictive maintenance, and operational efficiency.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "With AI, create a connected and high-performing environment while reducing your ecological footprint.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how our solution boosts your performance and profitability.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://inuse.eu/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://inuse.eu/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://inuse.eu/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "IU Predict for motors",
+    "url": "https://inuse.eu/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://inuse.eu/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://inuse.eu/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://inuse.eu/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "creation of proactive after-sales services",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "reduce the environmental footprint",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, more than 33,000 machines declared in our solution help our clients improve their operational efficiency while reducing their environmental impact.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our solution facilitates the exploitation and transformation of production data, by informing, alerting, and guiding operators, technicians, and managers toward the best actions to take on a daily basis.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", it effectively addresses the performance, maintenance, and process optimization challenges faced by industrial players.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We have the utmost confidence in our teams and actively encourage each individual to express themselves, bring new ideas, and challenge the established rules.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We firmly believe that curiosity and self-improvement contribute to building the collective intelligence needed to provide optimal solutions for our clients.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We never compromise on integrity. Data is an integral part of what we do, and it always tells the truth.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "That is why we integrate this concept into all areas of our organization, our relationships, and our processes. It requires us to be completely honest with ourselves and others.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a comprehensive user experience that fosters collective intelligence and collaboration to solve complex problems in the simplest possible way on the field.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "President & Co-founder",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "is a major distributor of industrial solutions in the fields of design (CAD, simulation, PDM, documentation), production management, and manufacturing. A subsidiary of the Prodways Group, AvenAo has become one of the largest distributors of SOLIDWORKS | 3D EXPERIENCE, Dassault Systèmes’ design software, over the years.",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive maintenance",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimization of cleaning processes",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Oxelar captures field data from industrial equipment, converts it into augmented decision-making through AI, and orchestrates business processes via automated workflows. From strategic consulting to software publishing and turnkey integration, Oxelar covers the entire value chain. All solutions are backed by a sovereign infrastructure, hosted in Europe and fully",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "is a Japanese technology provider specializing in PLM solutions as well as HPC servers, with a strong presence in China and Southeast Asian countries (Philippines, Indonesia, Vietnam, Thailand).",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "IU Predict for motors",
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "IU Predict for motors",
+    "url": "https://inuse.eu/jp/inuse%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing & Communication Manager",
+    "url": "https://inuse.eu/jp/inuse%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://inuse.eu/jp/inuse%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://inuse.eu/jp/inuse%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://inuse.eu/jp/inuse%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 1
+   },
+   {
+    "quote": "IU Predict for motors",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "Prodwaysグループの子会社である、AvenAoはダッソー・システムズの設計ソフトウェアである、SOLIDWORKS | 3D EXPERIENCE の最大手の販売代理店の1社でもあります",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://inuse.eu/it/partner-di-collaborazione/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://inuse.eu/it/partner-di-collaborazione/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://inuse.eu/it/partner-di-collaborazione/",
+    "pass": 1
+   },
+   {
+    "quote": "IU PREDICT for motors",
+    "url": "https://inuse.eu/de/unsere-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://inuse.eu/de/unsere-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire pour créer des profils d’internautes afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://inuse.eu/de/unsere-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://inuse.eu/de/unsere-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Cambridge University Press",
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Your industrial AI agents",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Diagnoses failures in seconds and guides your technicians using your certified documentation.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and deploy your own AI agents for your industrial scenarios, without writing a single line of code.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Conversational HMI: eliminating search time to accelerate industrial execution",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "of industrial companies while",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our solution facilitates the exploitation and transformation of production data, by informing, alerting, and guiding operators, technicians, and managers toward the best actions to take on a daily basis.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", it effectively addresses the performance, maintenance, and process optimization challenges faced by industrial players.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We build advanced technology that will make the connected factory a reality shared by all.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "is a major distributor of industrial solutions in the fields of design (CAD, simulation, PDM, documentation), production management, and manufacturing. A subsidiary of the Prodways Group, AvenAo has become one of the largest distributors of SOLIDWORKS | 3D EXPERIENCE, Dassault Systèmes’ design software, over the years.",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Oxelar captures field data from industrial equipment, converts it into augmented decision-making through AI, and orchestrates business processes via automated workflows. From strategic consulting to software publishing and turnkey integration, Oxelar covers the entire value chain. All solutions are backed by a sovereign infrastructure, hosted in Europe and fully",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Convergence 5.0: the shortest path to industrial excellence",
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "LeanCureは、自動生産管理、生産監視、品質管理のためのツールであるMES（Manufacturing Execution System）です",
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "Ecosistema industriale",
+    "url": "https://inuse.eu/it/partner-di-collaborazione/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Encourage collaboration, accelerate problem resolution, simplify workflows for your teams and clients, and modernize your brand image.",
+    "url": "https://inuse.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "InUse | Our resellers",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "InUse | Our resellers",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "Would you like to be contacted by one of our resellers?",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "InUse today has a dynamic team of employees based in various countries, working daily to impact the eco-efficiency of the industry and",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We never compromise on integrity. Data is an integral part of what we do, and it always tells the truth.",
+    "url": "https://inuse.eu/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "is a major distributor of industrial solutions in the fields of design (CAD, simulation, PDM, documentation), production management, and manufacturing. A subsidiary of the Prodways Group, AvenAo has become one of the largest distributors of SOLIDWORKS | 3D EXPERIENCE, Dassault Systèmes’ design software, over the years.",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "レックスロスは、ボッシュ・グループで産業用オートメーション・ソリューションの開発を担う子会社です",
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "Prodwaysグループの子会社である、AvenAoはダッソー・システムズの設計ソフトウェアである、SOLIDWORKS | 3D EXPERIENCE の最大手の販売代理店の1社でもあります",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "is a Japanese technology provider specializing in PLM solutions as well as HPC servers, with a strong presence in China and Southeast Asian countries (Philippines, Indonesia, Vietnam, Thailand).",
+    "url": "https://inuse.eu/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計のグローバルスタンダードである3DCAD「CATIA」の販売では世界トップクラス、日本No.1の実績となっております",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "〒103-0015 東京都 中央区 日本橋 箱崎町 5-14 アルゴ日本橋ビル",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "AvenAoは設計 (CAD、シミュレーション、PDM、ドキュメンテーション)、生産管理、製造分野における産業ソリューションの大手販売代理店です",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "Prodwaysグループの子会社である、AvenAoはダッソー・システムズの設計ソフトウェアである、SOLIDWORKS | 3D EXPERIENCE の最大手の販売代理店の1社でもあります",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 1
+   },
+   {
+    "quote": "この最新版には、「日本限定版」もありますが「学習メモ帳」なるものが付いているだけです",
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "pass": 3
+   },
+   {
+    "quote": "学習手帳付 日本限定版 English Grammar in Use 5th edition Book with answers and interactive ebook Japan Special edition",
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "pass": 3
+   },
+   {
+    "quote": "難しいと感じる人は、初級や日本語版を選んでもよいでしょう（詳細後述）",
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "pass": 3
+   },
+   {
+    "quote": "個人的には選択肢の多いイギリス英語版がおすすめですが、日本の英語学習者はアメリカ英語を好む傾向にあるので、この点にこだわるなら、アメリカ英語版でも全然いいと思います",
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語版では「マーフィーのケンブリッジ英文法」というタイトルです",
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "pass": 3
+   },
+   {
+    "quote": "【閲覧注意】日本人にEnglish grammar in useが一切オススメできない本当の理由 【英検1級&TOEIC満点講師が暴露】vol.380 - YouTube",
+    "url": "https://www.youtube.com/watch?v=olxQmA9OihA",
+    "pass": 3
+   },
+   {
+    "quote": "【閲覧注意】日本人にEnglish grammar in useが一切オススメできない本当の理由 【英検1級&TOEIC満点講師が暴露】vol.380",
+    "url": "https://www.youtube.com/watch?v=olxQmA9OihA",
+    "pass": 3
+   },
+   {
+    "quote": "本家のGrammar in Useと全く同じ内容ですが、日本限定版には学習手帳が付録として付いてきますので圧倒的にお得です",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "日本と世界では英文法に対する考え方や指導法が全く異なり、自分自身の英文法学習経験と指導経験について詳しく書きましたので是非ご覧ください",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではマーフィーのケンブリッジ英文法（日本語訳版）として知られていますが、2019年1月に改訂版第5版として発売されたのがこちらのGrammar in Useが最新版となります",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "④日本語訳付きがあるのはアメリカ英語版だけ",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "一番最初に出版された Grammar in Use がこの「English Grammar in Use」でそこから派生する形で、初級編や上級編、そしてアメリカ英語版、日本語版が誕生しました",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、日本でも最もよく知られたテキストが、こちらの English Grammar in Use となります",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "Grammar in Useシリーズのアメリカ英語版には、日本語訳付きのテキストがあります",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "Grammar in Useイギリス英語版には日本語訳付きのものはありませんのでご注意ください",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "Basic Grammar in Use の日本語訳付きのバージョンです",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "Grammar in Use Intermediate の日本語訳付きのバージョンです",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "いきなり全てを英語で読むことに抵抗がある場合は、日本語訳つきの Grammar in Use を購入するのもありです",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、通常の文法のテキストであれば日本語でひたすら文法の解説をするところを、Grammar in Use は例文を通して感覚的に理解できるようにデザインされています",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "もしかしたら、みなさんが学校で習ってきた英語は、例えば「現在完了形」は「have ＋ 過去分詞」だと教わり、１つか２つの例文を分析して、正しい日本語訳を考えるようなスタイルだったかもしれません",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で一般的に販売されている文法の問題集は、シンプルな穴埋め問題だったり、選択式の問題だったりすることが多いように思います",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で出版されている多くのテキストは、日本語の解説が充実しているため、英語の勉強をしているはずなのに、ほとんど英語を読めていないことが多いです",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "日本人の暮らしと足を見つめ、",
+    "url": "https://products.inuse.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "〒152-0035 東京都目黒区自由が丘2-16-27-1F",
+    "url": "https://products.inuse.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都目黒区自由が丘にある、ムーンスターの旗艦店",
+    "url": "https://inuse.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "MADE IN JAPANを中心に、子どもから大人向けまで、厳選したアイテムを取り揃えています",
+    "url": "https://inuse.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "創業から150年を迎えるムーンスターは、子どもから大人まで、日本人の暮らしと足を見つめ、「履きよい靴」について考えてきました",
+    "url": "https://inuse.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "MOONSTAR - 株式会社ムーンスター MoonStar Company",
+    "url": "https://www.moonstar.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "英語で英文法が解説され、長年愛用されている文法書の日本語解説です",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   },
+   {
+    "quote": "このマガジンを購読すると、Grammar in Useの使い方、各章の日本語での解説文、解説Youtube動画（一部）を…",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "2026最新【どれがいいの？】図解！English Grammar in Use ... — 2026最新【どれがいいの？】図解！English Grammar in Use ... english-grammar-in-use.infonzplus.net https://english-grammar-in-use.infonzplus.net > 選び方",
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "pass": 3
+   },
+   {
+    "quote": "【閲覧注意】 日本 人にEnglish grammar in use が一切オススメ ... — 【閲覧注意】 日本 人にEnglish grammar in use が一切オススメ ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=olxQmA9OihA",
+    "pass": 3
+   },
+   {
+    "quote": "【完全解説】世界的ベストセラーGrammar in Use ｜嶋津幸樹 ... — 【完全解説】世界的ベストセラーGrammar in Use ｜嶋津幸樹 ... note https://note.com > 教育・学び > 資格・キャリア",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "【最新版】Grammar in Use の種類と使い方・勉強法を徹底解説 — 【最新版】Grammar in Use の種類と使い方・勉強法を徹底解説 english06.com http://english06.com > 英語の勉強法 > 文法",
+    "url": "http://english06.com/115/",
+    "pass": 3
+   },
+   {
+    "quote": "【至高の英語教材】English Grammar in Use の使い方&活用法 — 【至高の英語教材】English Grammar in Use の使い方&活用法 YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=KCO-fv7g8Zo",
+    "pass": 3
+   },
+   {
+    "quote": "販売 代理店 - InUse — 販売 代理店 - InUse InUse https://inuse.eu > 販売代理店",
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "pass": 3
+   },
+   {
+    "quote": "インユース MOONSTAR - In Use 使うことを考える — インユース MOONSTAR - In Use 使うことを考える インユース MOONSTAR https://products.inuse.jp",
+    "url": "https://products.inuse.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "In Use 使うことを考える — In Use 使うことを考える inuse.jp https://inuse.jp",
+    "url": "https://inuse.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "In Use インユース (@moonstar_inuse) - Instagram — In Use インユース (@moonstar_inuse) - Instagram Instagram https://www.instagram.com > moonstar_inuse",
+    "url": "https://www.instagram.com/moonstar_inuse/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【完全解説】世界的ベストセラーGrammar in Use ｜嶋津幸樹 ... 【完全解説】世界的ベストセラーGrammar in Use ｜嶋津幸樹 ... note https://note.com > 教育・学び > 資格・キャリア",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "Grammar in Use 解説〈英文法〉の2026年5月の記事 - note Grammar in Use 解説〈英文法〉の2026年5月の記事 - note note https://note.com > eruko_littlepie > archive",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【完全解説】世界的ベストセラーGrammar in Use｜嶋津幸樹/ Koki Shimazu",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "【完全解説】世界的ベストセラーGrammar in Use",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "世界3500万部の売り上げを誇るケンブリッジ大学出版のGrammar in Use（GiU）の紹介をします。まず要注意点としてAmazon含むネット販売では偽物が出回っていますので、必ずこちらの",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "をお買い求めください。本家のGrammar in Useと全く同じ内容ですが、日本限定版には学習手帳が付録として付いてきますので圧倒的にお得です。",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "なんと最新版である第5版の発売時にはケンブリッジ大学出版に英文法に関するインタビューをして頂き、英文法指導に関する連載の機会も頂きました。日本と世界では英文法に対する考え方や指導法が全く異なり、自分自身の英文法学習経験と指導経験について詳しく書きましたので是非ご覧ください。",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.cambridge.org/elt/blog/author/koki-shimazu/",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "そして著者のRaymond Murphyが来日した際に２ショット撮って頂きました。まさにイギリスのジェントルマンで一言一言に重みがあり圧巻されました。3500万部の印税って…想像するだけでヨダレ出そうです。",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "さてこの世界的ベストセラーGrammar in Useの何が素晴らしいのか？1985年に初版が発売されてから世界中で爆発的に売れていて、世界のどこ語学学校にも1冊は置いてある英文法のバイブルとなっています。日本ではマーフィーのケンブリッジ英文法（日本語訳版）として知られていますが、2019年1月に改訂版第5版として発売されたのがこちらのGrammar in Useが最新版となります。",
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "pass": 3
+   },
+   {
+    "quote": "Grammar in Use 解説〈英文法〉",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   },
+   {
+    "quote": "Grammar in use （イギリス版）の解説ブログです。",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   },
+   {
+    "quote": "英語で英文法が解説され、長年愛用されている文法書の日本語解説です。",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   },
+   {
+    "quote": "1000人以上の生徒さんに英語を教えて、私自身もアメリカに住みアメリ…",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   },
+   {
+    "quote": "このマガジンを購読すると、Grammar in Useの使い方、各章の日本語での解説文、解説Youtube動画（一部）を…",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   },
+   {
+    "quote": "【GIU94】英文法を本質的に理解する! | 意外に知らない関係代名詞の応用「whose」「whom」「where」「the day」「the time」「the reason」の使い分けできますか？ / 「なんとなく英語が読めない・話せない」から卒業",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   },
+   {
+    "quote": "【GIU93】英文法を本質的に理解する! | 意外に知らないwho / that / which を「省略できる時」と「できない時」の使い分けできますか？ / 「なんとなく英語が読めない・話せない」から卒業",
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ムーンスター on X: \" In Use UKI ブラック ラバーのやわらかさ ... ムーンスター on X: \" In Use UKI ブラック ラバーのやわらかさ ... X https://x.com > @Moonstar_1873",
+    "url": "https://x.com/Moonstar_1873/status/2062442173946343512",
+    "pass": 3
+   },
+   {
+    "quote": "ムーンスター on X: \" In Use TABI FLAP ベージュ 使う人のため ... ムーンスター on X: \" In Use TABI FLAP ベージュ 使う人のため ... X https://x.com > @Moonstar_1873",
+    "url": "https://x.com/Moonstar_1873/status/2077321034186014985",
+    "pass": 3
+   },
+   {
+    "quote": "ムーンスター on X: \"# InUse ルー ブラック 現代のライフ ... ムーンスター on X: \"# InUse ルー ブラック 現代のライフ ... X https://x.com > @Moonstar_1873",
+    "url": "https://x.com/Moonstar_1873/status/1820723743779693018",
+    "pass": 3
+   },
+   {
+    "quote": "ムーンスター on X: \" IN USE ジャガー2 ブラック 1970年代に ... ムーンスター on X: \" IN USE ジャガー2 ブラック 1970年代に ... X https://x.com > @Moonstar_1873",
+    "url": "https://x.com/Moonstar_1873/status/2018961729678712989",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "InUse - LinkedIn InUse - LinkedIn LinkedIn https://fr.linkedin.com > inuse",
+    "url": "https://fr.linkedin.com/company/inuse",
+    "pass": 3
+   },
+   {
+    "quote": "InUse -ReUse Material Store - LinkedIn InUse -ReUse Material Store - LinkedIn LinkedIn https://uk.linkedin.com > inuse-reuse",
+    "url": "https://uk.linkedin.com/company/inuse-reuse",
+    "pass": 3
+   },
+   {
+    "quote": "InUse's Post - LinkedIn InUse's Post - LinkedIn LinkedIn https://www.linkedin.com > posts > in...",
+    "url": "https://www.linkedin.com/posts/inuse_industrialai-sovereignty-innovation-activity-7424912142807609344-918u",
+    "pass": 3
+   },
+   {
+    "quote": "jakub inuse - Attended school - LinkedIn Ghana jakub inuse - Attended school - LinkedIn Ghana LinkedIn Ghana https://gh.linkedin.com > jakub-inuse...",
+    "url": "https://gh.linkedin.com/in/jakub-inuse-583949120",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "I whip this together. Doesnt seem like anyone makes an inuse ... I whip this together. Doesnt seem like anyone makes an inuse ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/861051338251586/posts/1839947510361959/",
+    "pass": 3
+   },
+   {
+    "quote": "Hi ! Which build should inuse fort those please ? - Facebook Hi ! Which build should inuse fort those please ? - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/781993746824949/posts/1741328687558112/",
+    "pass": 3
+   },
+   {
+    "quote": "Can inuse a.pound of venison in place.of.hamburger - Facebook Can inuse a.pound of venison in place.of.hamburger - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/3811403639186117/posts/4435798420079966/",
+    "pass": 3
+   },
+   {
+    "quote": "What can Inuse to insulate out pool room ceiling? We are ... What can Inuse to insulate out pool room ceiling? We are ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/237150664770784/posts/1299356735216833/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://inuse.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/jp/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E4%BC%81%E6%A5%AD/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/jp/inuse%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/it/partner-di-collaborazione/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.eu/de/unsere-partner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=olxQmA9OihA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://english06.com/115/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ecnomikata.com/blog/51120/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://products.inuse.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inuse.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moonstar.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/moonstar_inuse/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961_6Qtx2OhB26ETQMsud0w5upirZSlxtJFequcbE3IejKsDc6rH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infor.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techdocs.akamai.com/cloud-computing/docs/resell-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexventures.com/rewarding-talent/founders-investors-and-employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ca.finance.yahoo.com/news/ai-native-firms-lead-revenue-123243205.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/chasedimond_here-are-5-high-revenue-one-person-companies-activity-7441945463362052096-gPSo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.inc.com/inc5000",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kokishimazu/n/n96a1815759a3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Moonstar_1873/status/2062442173946343512",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Moonstar_1873/status/2077321034186014985",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Moonstar_1873/status/1820723743779693018",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Moonstar_1873/status/2018961729678712989",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/inuse",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/inuse-reuse",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/inuse_industrialai-sovereignty-innovation-activity-7424912142807609344-918u",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gh.linkedin.com/in/jakub-inuse-583949120",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/861051338251586/posts/1839947510361959/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/781993746824949/posts/1741328687558112/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/3811403639186117/posts/4435798420079966/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/237150664770784/posts/1299356735216833/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "InUse 日本 導入",
+   "results": [
+    "https://english-grammar-in-use.infonzplus.net/editions-and-selection/",
+    "https://www.youtube.com/watch?v=olxQmA9OihA",
+    "https://note.com/kokishimazu/n/n96a1815759a3",
+    "http://english06.com/115/",
+    "https://www.youtube.com/watch?v=KCO-fv7g8Zo",
+    "https://english-club.jp/blog/grammar-in-use/",
+    "https://toeic-stepup.com/basic-grammar-in-use",
+    "https://www.path-to-success.net/english-grammar-in-use"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "InUse 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://inuse.eu/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://ecnomikata.com/blog/51120/",
+    "https://www.bgent.net/",
+    "https://prtimes.jp/topics/keywords/%E6%97%A5%E6%9C%AC%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://bizresearch.net/",
+    "https://solxia.co.jp/import-agency"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "InUse Japan",
+   "results": [
+    "https://products.inuse.jp/",
+    "https://inuse.jp/",
+    "https://www.moonstar.co.jp/",
+    "https://www.instagram.com/moonstar_inuse/",
+    "https://and-flow.jp/?p=3398",
+    "https://bononkyoto.jp/info/6309843",
+    "https://gomukagaku.com/article/221025_10/",
+    "https://www.facebook.com/100063571479343/posts/-in-use%E3%83%A0%E3%83%BC%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%8C%E9%95%B7%E3%81%84%E5%B9%B4%E6%9C%88%E3%82%92%E3%81%8B%E3%81%91%E3%81%A6%E5%9F%B9%E3%81%A3%E3%81%9F%E4%BD%BF%E3%81%86%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E5%B7%A5%E5%A4%AB%E3%82%92%E3%81%8B%E3%81%9F%E3%81%A1%E3%81%AB%E3%81%97%E3%81%9F%E3%82%A4%E3%83%B3%E3%83%A6%E3%83%BC%E3%82%B9%E3%81%8A%E6%89%8B%E5%85%A5%E3%82%8C%E3%81%8C%E3%81%97%E3%82%84%E3%81%99%E3%81%84%E5%90%88%E7%9A%AE%E4%BB%95%E6%A7%98%E3%81%A7%E8%B6%B3%E3%81%B8%E3%81%AE%E8%B2%A0%E6%8B%85%E3%82%92%E3%82%84%E3%82%8F%E3%82%89%E3%81%92%E5%BF%AB%E9%81%A9%E3%81%AB%E5%B1%A5%E3%81%91%E3%82%8B%E6%A9%9F%E8%83%BD%E3%81%8C%E5%82%99/1747561827372850/",
+    "https://en.moonstar-manufacturing.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "InUse manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961_6Qtx2OhB26ETQMsud0w5upirZSlxtJFequcbE3IejKsDc6rH",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.infor.com/customer-stories",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.usengineering.com/a-case-study-in-design-for-manufacturing-and-assembly/",
+    "https://www.linkedin.com/top-content/innovation/innovation-in-manufacturing-processes/case-studies-on-successful-manufacturing-innovations/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "InUse white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://webinone.com/reseller-program",
+    "https://techdocs.akamai.com/cloud-computing/docs/resell-services",
+    "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://www.goodbarber.com/blog/7-best-app-builders-for-resellers-and-agencies-a1590/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wayfront.com/blog/white-label-reseller-programs"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "InUse founded funding employees revenue",
+   "results": [
+    "https://www.indexventures.com/rewarding-talent/founders-investors-and-employees",
+    "https://ca.finance.yahoo.com/news/ai-native-firms-lead-revenue-123243205.html",
+    "https://www.linkedin.com/posts/chasedimond_here-are-5-high-revenue-one-person-companies-activity-7441945463362052096-gPSo",
+    "https://www.inc.com/inc5000",
+    "https://www.facebook.com/cnninternational/posts/silicon-valley-startups-regularly-pay-employees-in-equity-helping-young-companie/1516304060364640/",
+    "https://en.wikipedia.org/wiki/Venture_capital",
+    "https://www.linkedin.com/posts/nholmesacourt_how-much-revenue-does-the-average-startup-activity-7410518895192838144-vH7m",
+    "https://medium.com/dare-to-be-better/7-companies-that-generated-millions-in-revenue-with-0-employees-793e7c85f164",
+    "https://www.cfo.com/news/metric-of-the-month-finance-ftes-per-1b-in-revenue/658277/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com InUse",
+   "results": [
+    "https://note.com/kokishimazu/n/n96a1815759a3",
+    "https://note.com/sansakusha/n/n2925df194e1e",
+    "https://note.com/eruko_littlepie/m/mf2a81ea499fb/archive/2026-05",
+    "https://note.com/junkawashima/n/n3fd8faefeac6",
+    "https://note.com/3355sasame/n/n0dea4bd6c28e",
+    "https://note.com/general_things/n/nbd6980a16f14",
+    "https://note.com/ssiss/n/n03c183200e19",
+    "https://note.com/joyous_phlox125/n/ne1e57681101f",
+    "https://note.com/yuki_7/n/nc46f0b2ff5b1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com InUse",
+   "results": [
+    "https://x.com/Moonstar_1873/status/2062442173946343512",
+    "https://x.com/Moonstar_1873/status/2077321034186014985",
+    "https://x.com/Moonstar_1873/status/1820723743779693018",
+    "https://x.com/Moonstar_1873/status/2018961729678712989",
+    "https://x.com/Moonstar_1873/status/1937780299192238223",
+    "https://x.com/FontsInUse",
+    "https://help.x.com/en/managing-your-account/when-email-phone-number-or-usernname-is-already-in-use",
+    "https://x.com/Moonstar_1873/status/1757349942681915560?lang=ar-x-fm",
+    "https://x.com/Moonstar_1873/status/1800092794377445458"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com InUse",
+   "results": [
+    "https://fr.linkedin.com/company/inuse",
+    "https://uk.linkedin.com/company/inuse-reuse",
+    "https://www.linkedin.com/posts/inuse_industrialai-sovereignty-innovation-activity-7424912142807609344-918u",
+    "https://gh.linkedin.com/in/jakub-inuse-583949120",
+    "https://ht.linkedin.com/in/inuse-pierre-02413545",
+    "https://fr.linkedin.com/in/diane-elzaabi-17a02213a",
+    "https://www.linkedin.com/posts/surealexperts_breeam-inuse-sureal-activity-7450056578751369216-ebNt",
+    "https://www.linkedin.com/posts/emanueledellavalle_inuse-semanticaware-streaming-activity-7391194227944079360-RKpL",
+    "https://www.linkedin.com/in/profilenot-inuse-70b2b82a9"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com InUse",
+   "results": [
+    "https://www.facebook.com/groups/861051338251586/posts/1839947510361959/",
+    "https://www.facebook.com/groups/781993746824949/posts/1741328687558112/",
+    "https://www.facebook.com/groups/3811403639186117/posts/4435798420079966/",
+    "https://www.facebook.com/groups/237150664770784/posts/1299356735216833/",
+    "https://www.facebook.com/groups/531169213741456/posts/3459574020900946/",
+    "https://www.facebook.com/groups/roadtreking/posts/3306519202840369/",
+    "https://www.facebook.com/groups/hottubowners/posts/1844225176510834/",
+    "https://www.facebook.com/groups/552967315897465/posts/1720477115813140/",
+    "https://www.facebook.com/groups/425871465090480/posts/1526960544981561/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "InUse note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://diamond.jp/articles/-/388572",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://www.ch-files.net/note/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "InUse X 投稿",
+   "results": [
+    "https://publish.x.com/",
+    "https://inuse.jp/",
+    "https://ha-lu.jp/column/x-operation-getting-started",
+    "https://www.moonstar.co.jp/brand/inuse/",
+    "https://www.youtube.com/watch?v=gvbCoPOjdwA",
+    "https://note.com/csfive/n/n3f8e15d981de",
+    "https://www.instagram.com/moonstar_inuse/",
+    "https://www.youtube.com/watch?v=YfRt5N1I-rQ&vl=ja",
+    "https://www.ins-japan.com/xpost-generator/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部37頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

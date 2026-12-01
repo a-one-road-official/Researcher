@@ -1,4 +1,4 @@
-# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・74社）
+# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・75社）
 
 ## Ashirase
 - 公式URL：https://www.ashirase.com/（given）
@@ -4620,6 +4620,72 @@ NTTエレクトロニクステクノ株式会社
 - 株主：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部20頁・検索11回）
 - 主要取引先：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部20頁・検索11回）
 - 客は誰か：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部20頁・検索11回）
+
+## 台和
+- 公式URL：https://www.daiwa-grp.co.jp/（given）
+- 事業内容：プラスチック成形材料・日用品・業務用食器 産業資材・漆器・ＩＣトレイ・導光板など プラスチックに関する一連製品の製造販売（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 事業内容：樹脂原材料・環境配慮容器 ・（https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf・3回目）
+- 事業内容：熱硬化性成形材料（メラミン樹脂・ユリア樹脂）及び、業務用食器（社員食堂・病院・飲食店等）・食品容器（ヨーグルトカップ・デザートカップ等）・航空機内用品・ワンウエイカップ・漆器・卓上用品・産業資材・ICトレイ等のプラスチック製成形品の製造販売（自社ブランド・OEM)（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+- 資本金：１億円（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 資本金：1億円（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+- 創業年度：創業：1935年（昭和10年）　4月20日（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 創業年度：創業/設立：2009年8月（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+- 従業員数：男性：231名／女性：155名（合計386名）　2026年7月現在（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 従業員数：345名（https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf・3回目）
+- 従業員数：383名（2026年3月現在）（正社員・契約社員・派遣社員・パート・アルバイト含む）（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+- 売上高：75億円（https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf・3回目）
+- 売上高：75億円（2025年10月期）（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+- 所在地：東京都台東区上野5丁目6番10号（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 所在地：東京都台東区上野(本社)・茨城県古河市・大阪府大阪市 ・ 愛知県名古屋市・福島県会津若松市 ・ 石川県加賀市・千葉県八千代市（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 所在地：茨城県古河市・新潟県新潟市・和歌山県紀の川市 ・ 福島県棚倉町・福島県会津若松市・千葉県八千代市（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 代表者：代表取締役社長　　秋本 真二（https://www.daiwa-grp.co.jp/about/outline・1回目）
+- 代表者：代表取締役社長　秋本真二（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「ボタン、服飾雑貨の販売のため㈲台和商店、後に㈱台和総業を設立」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「プラスチックの将来性に着目、ユリア樹脂成形材料の製造を目的として台和工業㈱を設立」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「合成樹脂成形材料製造設備、」（https://www.daiwa-grp.co.jp/about/office・1回目）
+  - 「当工場は、新潟市にあり、水田や果樹畑、信濃川と中之口川に囲まれた自然環境の中で合成樹脂製食品容器を中心とした製造業務を通じて地球環境の保護に向け行動します」（https://www.daiwa-grp.co.jp/about/office・1回目）
+  - 「当工場は、会津若松市にあり、東には磐梯山と猪苗代 湖、西には只見川の豊かな 水資源と美しい自然に囲まれた環境の中で自然と共生し、合成樹脂製ＩＣデ バイス搬送用トレイの開発・製造を事業内容とする事を踏まえ、次の環境方針を基本として行動します」（https://www.daiwa-grp.co.jp/about/office・1回目）
+  - 「古河成形工場は、関東平野のほぼ中央に位置する古河市にあり、渡良瀬川をはじめとした良好な利根川水系河川に囲まれ、合成樹脂製ICデバイス搬送用トレイ及びその他の成形品の開発・製造を踏まえ、次の環境方針を基本として行動します」（https://www.daiwa-grp.co.jp/about/office・1回目）
+  - 「古河硬化性工場は関東平野のほぼ中央に位置する古河市にあり、渡良瀬川をはじめとした良好な利根川水系河川に囲まれ、熱硬化性成形材料の開発・製造を踏まえ、次の環境方針を基本とし行動します」（https://www.daiwa-grp.co.jp/about/office・1回目）
+  - 「「木の国」と表される豊かな自然環境の中で使い捨て飲料カップを中心とした合成樹脂製品の製造を事業内容とすること踏まえ、次の環境方針を基本として行動します」（https://www.daiwa-grp.co.jp/about/office・1回目）
+  - 「私たちは、製造プロセスの効率化や」（https://www.daiwa-grp.co.jp/about/environment・1回目）
+  - 「製造時に使う資源量や廃棄物の発生を少なくすること」（https://www.daiwa-grp.co.jp/about/environment・1回目）
+  - 「消費者が使用した後に回収された製品からなる材料や、製造工程における廃棄物の中から取り出された材料を使用しています」（https://www.daiwa-grp.co.jp/about/environment・1回目）
+  - 「製造時の端材等を再利用した材料を100％使用」（https://www.daiwa-grp.co.jp/about/environment・1回目）
+- 客は誰か：
+  - 「業界向けコンピューターソフト開発及びOA機器の販売」（https://www.daiwa-grp.co.jp/about/group・1回目）
+  - 「大手企業からベンチャーまで、掲載社数25,000社以上！」（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「Daiwa School Ware 学校・幼稚園・保育園向け食器」（https://www.daiwa-grp.co.jp/・1回目）
+  - 「漆器の産地、会津若松市に成形工場を建設」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「石川県加賀市に大聖寺営業所開設（工場併設）」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「食品、医薬品容器部門に進出のため、新潟工場に高速射出成形機及び印刷機を設置」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「会津若松工場 ISO9001 認証取得」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「会津若松工場 ISO14001 認証取得」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「新潟工場 ISO9001 認証取得」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「古河成形工場 ISO9001 認証取得」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「和歌山工場 ISO9001 認証取得」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「古河成形工場 ISO14001 認証取得」（https://www.daiwa-grp.co.jp/about/outline・1回目）
+  - 「株式会社台和新潟工場は、豊かな地球環境の恩恵を次世代に引き継いでいくことが我々に課せられた重要な責務と考え地球環境の保護に貢献します」（https://www.daiwa-grp.co.jp/about/office・1回目）
+  - 「当工場は、新潟市にあり、水田や果樹畑、信濃川と中之口川に囲まれた自然環境の中で合成樹脂製食品容器を中心とした製造業務を通じて地球環境の保護に向け行動します」（https://www.daiwa-grp.co.jp/about/office・1回目）
+- 検索結果の抜粋：
+  - 「会社概要 ・沿革 | 株式会社 台和 ～Daiwa～ — 会社概要 ・沿革 | 株式会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp > about > outline」（https://www.daiwa-grp.co.jp/about/outline・3回目）
+  - 「株式会社 台和 （東京都）の 会社概要 ・役員 - Compalyze — 株式会社 台和 （東京都）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材」（https://compalyze.co.jp/company/2010501029873・3回目）
+  - 「株式会社 台和 (製造業) - 100億企業成長ポータル — 株式会社 台和 (製造業) - 100億企業成長ポータル １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/02809-00.pdf・3回目）
+  - 「株式会社 台和 の企業情報 | インターンシップ・新卒採用情報 ... — 株式会社 台和 の企業情報 | インターンシップ・新卒採用情報 ... キャリタス就活 https://job.career-tasu.jp > corp > detail-uc」（https://job.career-tasu.jp/corp/00005039/detail-uc/・3回目）
+  - 「株式会社 台和 の企業情報 - バフェット・コード — 株式会社 台和 の企業情報 - バフェット・コード バフェット・コード https://www.buffett-code.com > company」（https://www.buffett-code.com/company/72x3v2alz4/・3回目）
+  - 「株式会社 台和 - 東京都・樹脂製品(プラスチック製品など)製造 ... — 株式会社 台和 - 東京都・樹脂製品(プラスチック製品など)製造 ... Baseconnect https://baseconnect.in > companies」（https://baseconnect.in/companies/b43ddaba-0022-4935-b3b6-33540f21786f・3回目）
+  - 「株式会社 台和 - BIZMAPS（ビズマップ） — 株式会社 台和 - BIZMAPS（ビズマップ） BIZMAPS（ビズマップ） https://biz-maps.com > item」（https://biz-maps.com/item/0W1w85zklB・3回目）
+  - 「株式 会社 台和 ～Daiwa～ — 株式 会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp」（https://www.daiwa-grp.co.jp/・3回目）
+  - 「株式会社 台和 ～Daiwa～ — 株式会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp」（https://www.daiwa-grp.co.jp/・3回目）
+  - 「会社概要・沿革 | 株式会社 台和 ～Daiwa～ — 会社概要・沿革 | 株式会社 台和 ～Daiwa～ 株式会社台和 https://www.daiwa-grp.co.jp > about > outline」（https://www.daiwa-grp.co.jp/about/outline・3回目）
+  - 「台和 商品企画室｜総合プラスチックメーカー (@daiwa.kikaku) — 台和 商品企画室｜総合プラスチックメーカー (@daiwa.kikaku) Instagram https://www.instagram.com > daiwa.kikaku」（https://www.instagram.com/daiwa.kikaku/・3回目）
+  - 「台和 （Daiwa） | 半導体材料メーカー - Semirai — 台和 （Daiwa） | 半導体材料メーカー - Semirai semirai.com https://semirai.com > 企業一覧」（https://semirai.com/companies/daiwa-grp・3回目）
+- 株主：記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）
+- 資本金・株主：記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）
+- 表彰・認定の記録：記載なし（3回確認済み：公式12頁／PDF・画像1件／外部18頁・検索11回）
 
 ## 国分
 - 公式URL：https://www.kokubu.co.jp/（given）

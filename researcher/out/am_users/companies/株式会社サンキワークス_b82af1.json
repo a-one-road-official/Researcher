@@ -1,0 +1,536 @@
+{
+ "name": "株式会社サンキワークス",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T11:29:42.430383+00:00",
+ "official_url": "http://www.sanki-works.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒215-0035　神奈川県川崎市麻生区黒川514",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "工場所在地",
+    "value": "本社工場：〒215-0035　神奈川県川崎市麻生区黒川514 相模原工場：〒252-0253　神奈川県相模原市中央区南橋本4-6-6",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒215-0035 神奈川県川崎市麻生区黒川514",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "（本社",
+    "value": "代表）",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "山本 一朗",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "13名",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "カーボン・ガラスFRP加工及び成形 プラスチック全般 精密加工及び組立 試作品加工及び成形 FRP成型用金型・樹脂型 設計及び製作 冶工具 設計及び製作",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "相模原工場",
+    "value": "〒252-0253 神奈川県相模原市中央区南橋本4-6-6",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "素材特性に合わせ、製品に適した加工方法をご提案いたします",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、小ロットから継続的なご依頼、支給材や製品への2次加工等、お客様の多様なニーズに柔軟に対応しています",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙航空分野やインフラ・エネルギー分野等、乾式加工が求められる製品に柔軟に対応いたします",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の製作はもちろん、お客様から支給いただいた製品への二次加工・追加工にも対応",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の用途やご予算、納期などを丁寧にお伺いし、お客様にとって最適な加工方法をご提案します",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに製作してきた加工製品や試作品の一部をご紹介いたします",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "素材ごとに異なる特性から、用途や製品に合わせた最適な加工方法をご提案いたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに製作してきた加工製品や試作品の一部をご紹介いたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工内容や製品の用途、数量、納期など、ご要望をお伺いいたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理を徹底し、一つひとつの製品を丁寧に加工いたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "完成した製品は、寸法や仕上がりを確認し、仕様・条件を満たしていることを十分に検査したうえで出荷いたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご指定の納期・納品方法に合わせて製品をお届けいたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "株式会社サンキワークス｜FRP・CFRP・GFRP・プラスチック加工・乾式加工",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP・GFRPをはじめ、スーパーエンプラ、エンプラ等の各種プラスチックの",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP・GFRPをはじめとする複合材や各種プラスチック材料の加工を専門としています",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP・GFRPをはじめとする複合材や各種プラスチック材料の特性を熟知した技術者が、一つひとつの素材に適した加工を行います",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンタや旋盤をはじめとする各種加工設備を備え、CFRP・GFRPなどの複合材や各種プラスチック材料の加工に対応しています",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "業務内容｜FRP・CFRP・GFRP・プラスチック加工・乾式加工｜株式会社サンキワークス",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "FRP・複合材加工の専門技術で、",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "サンキワークスでは、CFRP・GFRPをはじめとする複合材や",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "スーパーエンプラ、エンプラの他、各種プラスチック材料の加工を行っています",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜FRP・CFRP・プラスチック加工を支える設備｜株式会社サンキワークス",
+    "url": "https://www.sanki-works.co.jp/facilities.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "加工は全て乾式加工で行い、試作品から量産、追加工まで対応いたします",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、小ロットから継続的なご依頼、支給材や製品への2次加工等、お客様の多様なニーズに柔軟に対応しています",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の製作はもちろん、お客様から支給いただいた製品への二次加工・追加工にも対応",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットから継続案件まで、ご要望に合わせた柔軟なものづくりをご提供します",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに製作してきた加工製品や試作品の一部をご紹介いたします",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "素材や用途に応じて設備を使い分け、試作品から追加工まで幅広いご要望にお応えできる体制を整えています",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品から小ロット、量産、二次加工・追加工まで、お客様の幅広いご要望に柔軟に対応いたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに製作してきた加工製品や試作品の一部をご紹介いたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品から小ロット・量産まで、幅広いご要望に対応しています",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "宇宙航空分野やインフラ・エネルギー分野等、乾式加工が求められる製品に柔軟に対応いたします",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "中央自動車道「稲城IC」から約10〜15分",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "用途やご要望に応じて、より良い加工方法や材料・治具・組立についてもご提案いたします",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D CADCAM（EdgeCAM、ProE）",
+    "url": "https://www.sanki-works.co.jp/facilities.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社サンキワークス｜FRP・CFRP・GFRP・プラスチック加工・乾式加... — 株式会社サンキワークスは、CFRP・GFRPをはじめとする複合材や各種プラスチック材料の加工を行っています。乾式加工に対応し、試作品から二次加工・追加工まで、お客様のご要望に合わせたものづくりをご提供いたします。",
+    "url": "https://www.sanki-works.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "業務内容｜FRP・CFRP・GFRP・プラスチック加工・乾式加工｜株式会社サ... — 株式会社サンキワークスでは、CFRP・GFRPなどの複合材をはじめ、各種プラスチック材料の加工に対応しています。乾式加工や二次加工・追加工、試作品製作まで、お客様のご要望に合わせた加工サービスをご提供いたします。",
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社サンキワークス株式会社サンキワークス｜FRP・CFRP・GFRP・プラスチック加工・乾式加...会社概要 | 株式会社サンキ会社案内 | プラスチック精密加工｜株式会社サンキワークス 株式会社...会社概要・アクセス｜株式会社サンワーク株式会社サンキワークス | 加工会社ナビ会社概要 - サンワークス株式会社 — 事業規模の拡大と業務拡大のため、資本金1000万円として株式会社サンキワークスを設立。 NC加工機を導入する。 機械増設のため、神奈川県川崎市中原区より現事業所（川崎市麻生区）に移転。 長尺物の旋盤加工に特化した事業所を横浜に開設。 株式会社サンキワークスは、CFRP・GFRPをはじめとする複合材や各種プラスチック材料の加工を行っています。乾式加工に対応し、試作品から二次加工・追加工まで、お客様のご要望に合わせたものづくりをご提供いたします。 企業情報 商号 株",
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | プラスチック精密加工｜株式会社サンキワークス 株式会社...会社概要・アクセス｜株式会社サンワーク株式会社サンキワークス | 加工会社ナビ会社概要 - サンワークス株式会社 — 〒215-0035 神奈川県川崎市麻生区黒川514番地 株式会社サンワークの会社情報です。東京都東大和市に本社を置き、多摩・関東エリアを中心に食品製造補助・物流請負・運搬業務を展開。従業員400名超の組織体制と、主要取引先である森永乳業様との長年の信頼実績により、安定したサービスを提供します。各事業所へのアクセスや拠点情報 ... 株式会社サンキワークスの 概要 同社は、絶縁材としてのFRP加工を手がけ、成形加工やアセンブリまで対応しています。先端素材から汎用プラスチックまで、幅広い素材の加工が可能です。3次元・複雑・微細形状のプラスチック部品の精密樹脂加工を得意としています。半導体関連をはじめ ..",
+    "url": "https://www.big-advance.site/c/157/2099/profile",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・アクセス｜株式会社サンワーク株式会社サンキワークス | 加工会社ナビ会社概要 - サンワークス株式会社 — 株式会社サンワークの会社情報です。東京都東大和市に本社を置き、多摩・関東エリアを中心に食品製造補助・物流請負・運搬業務を展開。従業員400名超の組織体制と、主要取引先である森永乳業様との長年の信頼実績により、安定したサービスを提供します。各事業所へのアクセスや拠点情報 ... 株式会社サンキワークスの 概要 同社は、絶縁材としてのFRP加工を手がけ、成形加工やアセンブリまで対応しています。先端素材から汎用プラスチックまで、幅広い素材の加工が可能です。3次元・複雑・微細形状のプラスチック部品の精密樹脂加工を得意としています。半導体関連をはじめ ... 会社概要 company profile 商品の魅力を 引き出し、 創り手の思いを カタチにする。 当社は平成2年に設立以来、",
+    "url": "https://www.sunwork.jp/outline",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sanki-works.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/facilities.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sanki-works.co.jp/images/business/products01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/business/products02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/business/products03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/business/products04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/business/products05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/business/products06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/home/products01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/home/products02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanki-works.co.jp/images/home/products03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-w.co.jp/performance/118",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kksanki.co.jp/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kksanki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinka-works.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanki-t.com/contact/sendmail/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンキワークス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sanki-works.co.jp/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://sp-w.co.jp/performance/118",
+    "https://sunkicoltd.com/sunki-seihin/",
+    "https://www.sanki-works.co.jp/business.html",
+    "https://skcabin.co.jp/技術紹介【試作・開発】/",
+    "https://www.sunkey.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンキワークス 会社概要 事業内容",
+   "results": [
+    "https://www.sanki-works.co.jp/company.html",
+    "https://www.sanki-works.co.jp/",
+    "https://www.kksanki.co.jp/company-profile/",
+    "https://www.big-advance.site/c/157/2099/profile",
+    "https://www.sunwork.jp/outline",
+    "https://eigyo-mfg.com/service/navi/company/MuVxgWFWgtcP",
+    "http://www.sun-works.co.jp/about.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンキワークス お問い合わせ メール",
+   "results": [
+    "https://www.kksanki.co.jp/contact/",
+    "https://www.shinka-works.co.jp/contact",
+    "https://sanki-t.com/contact/sendmail/",
+    "https://skyworks-co.jp/contact/",
+    "https://sanki-pd.com/contact/",
+    "https://www.sanki-net.co.jp/contact/",
+    "http://sunworks-s.co.jp/お問合せ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サンキワークス",
+   "results": [
+    "https://note.com/syunki0910",
+    "https://note.com/",
+    "https://note.com/login",
+    "https://note.com/carlifejapan/n/n65e67b439fcd",
+    "https://note.com/cakemeetrice/n/n7482419bd922",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/1bangai/n/nd3aae1d3654c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サンキワークス",
+   "results": [
+    "https://x.com/sankyusanichi39",
+    "https://x.com/Sa_n_kiii",
+    "https://x.com/aunworks",
+    "https://x.com/mkrmaoio",
+    "https://x.com/sanki_smile3696",
+    "https://x.com/sankiworldseto",
+    "https://x.com/sanki_mimasaka"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サンキワークス",
+   "results": [
+    "https://www.linkedin.com/company/bureauworks",
+    "https://jp.linkedin.com/company/インターワークス",
+    "https://jp.linkedin.com/in/久和-加藤-450ab5117",
+    "https://in.linkedin.com/company/linkedin",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サンキワークス",
+   "results": [
+    "https://www.facebook.com/thankyouworks/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/goodsanki/",
+    "https://www.facebook.com/Sanki.19460902/",
+    "https://www.facebook.com/skcabin/",
+    "https://www.facebook.com/kksanki.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンキワークス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.sanki-works.co.jp/",
+    "https://note.com/micoworks",
+    "https://www.sanki-works.co.jp/company.html",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://compalyze.co.jp/company/5020001065218"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンキワークス X 投稿",
+   "results": [
+    "https://www.sanki-works.co.jp/",
+    "https://x.com/SM_gensan/status/2126265004504830389",
+    "https://x.com/snk_works",
+    "https://crowdworks.jp/public/jobs/13613938",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://www.san-x.co.jp/",
+    "https://help.x.com/ja/using-x/mentions-and-replies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）"
+ }
+}

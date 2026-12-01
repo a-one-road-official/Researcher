@@ -1,0 +1,1078 @@
+{
+ "name": "Worldsensing",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T11:41:02.395437+00:00",
+ "official_url": "https://www.worldsensing.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "construction projects.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldsensing's multi-net platform scales from single sites to global monitoring programs, all managed through one interface.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Network solutions that fit your project needs",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldsensing provides end-to-end, open, interoperable wireless networks that securely stream sensor data to data visualization platforms, replacing cable systems and reducing installation costs.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your sensors to our Edge Devices and stream data securely through long-range, private radio networks. All the collected data will be contained in the gateway for full operational independence.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-project, multi-tenant, multi-network platform to manage all your deployments",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage all your networks and devices across all your monitoring projects from a single platform, regardless of where they are deployed. Implement a powerful tool to control all your projects and networks under a unique interface.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All gateways receive messages from every edge device within their coverage area on the same network, providing connectivity redundancy. If one gateway fails, another within the network can capture the node data, preventing data loss.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the building blocks of our Single-net and Multi-net solutions. Our product portfolio provides the tools you need for efficient and accurate monitoring operations.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage your network, device and data operations using CMT (Connectivity Management Tool), Worldsensing’s monitoring software platform. From single private network to large-scale deployments, CMT offers the right management solution for your project.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With a global presence in asset-heavy industries, we help our customers leverage data to improve risk management, to create a safer environment.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldsensing supports compliance and asset monitoring for bridges, dams, retaining walls, and public works projects.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldsensing provides wireless structural and geotechnical monitoring for railways, bridges, tunnels, and transport infrastructure across global deployments.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldsensing provides wireless networks for structural monitoring across key civil infrastructure assets, including bridges and tunnels.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote process monitoring",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize information from all your remote and distributed processes. Remote monitoring of crucial process components in dispersed assets, such as water flows and pumps.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additional services we provide",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Project & installation support",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized product and application training",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Device pre-configuration",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Worldsensing has made a positive impact, providing reliable solutions and exceptional support.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By pioneering the first commercial deployment of Worldsensing GNSS Meters, we’ve effectively removed the ‘line-of-sight’ barrier that has historically hindered complex rail projects. This wasn’t just about monitoring; it was about proving that wireless, satellite-based precision is the future of structural health for restricted urban environments.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Market Lead, Principal Engineer, Rockfield Technologies Australia",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We believed remote monitoring and real-time data were the perfect choice. When it came to finding a partner to back this project, Worldsensing stood out as the only logical choice. I’m always 100% confident that their data collection is accurate. This option allowed us to swiftly take decisive action and implement safety measures.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We've had a good relationship with Worldsensing for a number of years and we are one of their early adopters. We've really seen the value in a wireless solution. The Modbus protocol implementation on the gateway allows for seamless integration to existing communication infrastructure. This also isolates access to the data and reduces the impact of network outage in the area.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program - Worldsensing",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldsensing Partner Program",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our exclusive Partner Program and unlock new growth opportunities with Worldsensing’s IoT connectivity for remote monitoring. Partner with us to enhance your offerings, expand your market reach, and drive success together.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock valuable partner opportunities that help you grow your business and enhance your market presence:",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Product availability and preordering",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Joint marketing efforts (webinars, events and product marketing)",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Stay ahead with early access to product developments and tailor-made solutions:",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Insight into our product roadmap",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Onsite professional services",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized training programs",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Select fast-track processes",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud to join forces with the key industry players from all over the world. Select your region below to see the partners who may help you.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Aimil has been at the forefront of instrumentation industry in India, providing the state-of-the-art instruments & related services, since 1932. Through their products, they bring in leading edge global technologies at the door steps of their clients. They are an ISO 9001:2015 certified company and have Pan India presence.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "ALLNAV Schweiz has been a recognized partner and innovator for surveying professionals in Switzerland for many years. The company focuses on innovative products, digital technologies, and pioneering solutions. A team of more than 30 specialists provides expert guidance and reliable service.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Clove Technologies delivers digital engineering, GeoBIM, SHM, and AI-driven solutions for infrastructure, utilities, and construction, enabling smarter project execution and asset management..",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "F&A Solutions is a specialized Peruvian engineering firm providing integrated solutions in geotechnics, geophysics, geology, and topography. The company serves diverse sectors (including mining, infrastructure, and energy) by offering a comprehensive range of services such as geotechnical instrumentation, groundwater studies, and the specialized repair and calibration of high-precision equipment.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "GE Monitoring Systems offers a comprehensive range of monitoring instrumentation and in-situ field testing services for the geotechnical, mining, and civil spheres worldwide. Our highly experienced team ensures that our clients receive the most advanced technologies, providing reliable and accurate results every time.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "GEO-Instruments (Formerly GKM Consultants) provides geotechnical and structural monitoring solutions. Our instrumentation expertise helps owners, infrastructure operators, and construction engineers mitigate risk, optimize designs, and document regulatory compliance.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "GEO-Instruments provides geotechnical and structural monitoring solutions. Our instrumentation expertise helps owners, infrastructure operators, and construction engineers mitigate risk, optimize designs, and document regulatory compliance.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Geomatika-Smolčak d.o.o. is a Croatian provider of professional surveying equipment, geospatial technologies, and monitoring solutions. As an authorized Trimble distributor, the company combines advanced technologies with local expertise, technical support, and hands-on experience in the installation and implementation of monitoring systems.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The Geomotion Group, with offices across the APAC, is a global leader in new technologies and innovative tailored solutions for large geotechnical and structural instrumentation projects around the world. Geomotion has worked with Worldsensing since 2013 to complement its installation services, quality instrumentation and real-time monitoring software to offer a complete solution.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Geosinergia specializes in Geotechnical and Structural Health Monitoring. Having over 18 years of experience in mining and civil works industries the company serves the world with offices in Chile, Peru, Brazil and Spain. Geosinergia integrates Worldsensing technology together with other cutting-edge digital monitoring solutions and a comprehensive turnkey services.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "GEOTEKNIK is the specialized Earth Science center of the Teknik group, leader in innovative solutions for meteorology, geotechnics, geophysics and mining. With more than 7 years of experience, it offers high quality products and consultancy, optimizing production, improving safety and reducing risks, always with a sustainable approach.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Intermetric specializes in precision geomonitoring and surveying for construction and industrial projects. They offer customized monitoring systems, 3D laser scanning, BIM modeling, and digital twins to optimize safety and efficiency. With expertise in large-scale projects, they help clients manage geotechnical challenges reliably and cost-effectively.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Mittausguru Oy provide online environmental monitoring data – with modern equipment, secure cloud service and complete customer support.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "At Worldsensing, we enhance the reliability, security, and scalability of monitoring systems worldwide through advanced IoT connectivity. With over a decade of experience and 3,000+ networks deployed, we drive safer industrial practices through data-driven risk management.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At Worldsensing, we're addressing these challenges directly. Our IoT networks provide critical data to monitor large-scale infrastructure and help prevent life-threatening failures. With a clear mission to drive positive change, we use our IoT expertise to build a safer, smarter, and more resilient world for generations to come.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched Loadsensing, a groundbreaking wireless solution designed for critical infrastructure monitoring, now a key product in the industry.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Expanded global presence, with Worldsensing solutions deployed in over 50 countries, transforming how infrastructure monitoring is managed worldwide.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired ThreadX3 to enhance its connectivity portfolio with broadband communications, expanding its technology offerings. Established an Industrial IoT Chair with the University of Barcelona, to promote research and collaboration in the IoT sector.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "PhD in Physics and has business training at Harvard and IESE Business School. He leads the company by focusing on growth, adapting strategy to meet evolving needs, and optimizing business operations. His key contributions include vision development, technological expertise, process improvements, operational strategies, IT integration, and implementing business systems.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless tilt and vibration monitoring protects Edinburgh railway tunnel during sewer repairs",
+    "url": "https://www.worldsensing.com/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering success: Achieving stability in a complex reconstruction project",
+    "url": "https://www.worldsensing.com/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "A rail industry first: GNSS monitoring helps protect the Barmouth viaduct",
+    "url": "https://www.worldsensing.com/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated auscultation for improved risk management in motorway construction",
+    "url": "https://www.worldsensing.com/success-stories/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Worldsensing supports narrowband (LoRa) and broadband connectivity, with compatibility across analog, digital, and vibrating wire sensors.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose between broadband and narrowband connectivity, and enable your communications with Worldsensing’s portfolio of gateways and repeaters.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By pioneering the first commercial deployment of Worldsensing GNSS Meters, we’ve effectively removed the ‘line-of-sight’ barrier that has historically hindered complex rail projects. This wasn’t just about monitoring; it was about proving that wireless, satellite-based precision is the future of structural health for restricted urban environments.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The adoption of Worldsensing technology eliminates the need for cabling, reduces manual monitoring and allows significant savings up to 50% on the acquisition of materials and infrastructure and up to 50% on installation as opposed to other monitoring platforms we have installed in the first excavation phase.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "UBY is first and foremost a team of over 80 employees working hand in hand to create innovative services for worksites and infrastructure by harnessing the power of digital, technology and data.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "By pioneering the first commercial deployment of Worldsensing GNSS Meters, we’ve effectively removed the ‘line-of-sight’ barrier that has historically hindered complex rail projects. This wasn’t just about monitoring; it was about proving that wireless, satellite-based precision is the future of structural health for restricted urban environments.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired ThreadX3 to enhance its connectivity portfolio with broadband communications, expanding its technology offerings. Established an Industrial IoT Chair with the University of Barcelona, to promote research and collaboration in the IoT sector.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/edge-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose between broadband and narrowband connectivity, and enable your communications with Worldsensing’s portfolio of Gateways and Repeaters.",
+    "url": "https://www.worldsensing.com/edge-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose your network and enable your communications with Worldsensing’s broadband and narrowband product connectivity portfolio. Extend your narrowband networks using Repeaters to gain extra coverage in low-visibility environments.",
+    "url": "https://www.worldsensing.com/core-communications/",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband and broadband Gateways available to address any of your IoT connectivity needs",
+    "url": "https://www.worldsensing.com/core-communications/",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband communications covering a range of up to 15 km",
+    "url": "https://www.worldsensing.com/core-communications/",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband communications",
+    "url": "https://www.worldsensing.com/core-communications/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose your network and enable your communications with Worldsensing’s broadband and narrowband connectivity portfolio of gateways and repeaters.",
+    "url": "https://www.worldsensing.com/management-software/",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/industry/mining/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/industry/mining/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/industry/transport/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/industry/transport/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/industry/infrastructure/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/industry/infrastructure/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/industry/construction/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/industry/construction/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/application-area/geotechnical-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/application-area/geotechnical-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/application-area/geospatial-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/application-area/geospatial-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/application-area/structural-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/application-area/structural-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless data acquisition",
+    "url": "https://www.worldsensing.com/application-area/enviromental-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Narrowband Communications",
+    "url": "https://www.worldsensing.com/application-area/enviromental-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "According to Giuseppe Marrone, People Operations Lead at Worldsensing,",
+    "url": "https://www.oysterhr.com/case-studies/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "that were crucial to expanding their business. This included converting their contractors into full-time employees to",
+    "url": "https://www.oysterhr.com/case-studies/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "Investments & Acquisitions (3)",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "To view Worldsensing’s complete investments and acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing has 126 total employees.",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "What is Worldsensing’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Worldsensing is",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/worldsensing",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "GEO-Instruments (Formerly GKM Consultants) provides geotechnical and structural monitoring solutions. Our instrumentation expertise helps owners, infrastructure operators, and construction engineers mitigate risk, optimize designs, and document regulatory compliance.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "GEO-Instruments provides geotechnical and structural monitoring solutions. Our instrumentation expertise helps owners, infrastructure operators, and construction engineers mitigate risk, optimize designs, and document regulatory compliance.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Intermetric specializes in precision geomonitoring and surveying for construction and industrial projects. They offer customized monitoring systems, 3D laser scanning, BIM modeling, and digital twins to optimize safety and efficiency. With expertise in large-scale projects, they help clients manage geotechnical challenges reliably and cost-effectively.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Committed to developing the constructions of tomorrow, UBY brings technological solutions to Construction and infrastructure operators: better measuring and managing environmental impacts, health and safety, productivity, operation logistics and build sustainability.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "At Worldsensing, we enhance the reliability, security, and scalability of monitoring systems worldwide through advanced IoT connectivity. With over a decade of experience and 3,000+ networks deployed, we drive safer industrial practices through data-driven risk management.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Won the IoT Global Award for \"Connected Infrastructure,\" cementing its role as an innovator in the industrial IoT space.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired ThreadX3 to enhance its connectivity portfolio with broadband communications, expanding its technology offerings. Established an Industrial IoT Chair with the University of Barcelona, to promote research and collaboration in the IoT sector.",
+    "url": "https://www.worldsensing.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Modernisation and geotechnical automation of the Ilha Solteira and Jupiá hydroelectric power plants",
+    "url": "https://www.worldsensing.com/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade hardware, with an IP68 rating ensuring exceptional durability and reliability",
+    "url": "https://www.worldsensing.com/edge-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "Opt for single-net, standalone network management with CMT Edge or a multi-network management via CMT Cloud. Engineered with network operators in mind, CMT provides a dedicated platform to monitor and manage network performance independently from your data visualization software.",
+    "url": "https://www.worldsensing.com/management-software/",
+    "pass": 1
+   },
+   {
+    "quote": "Modernisation and geotechnical automation of the Ilha Solteira and Jupiá hydroelectric power plants",
+    "url": "https://www.worldsensing.com/industry/infrastructure/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Modernisation and geotechnical automation of the Ilha Solteira and Jupiá hydroelectric power plants",
+    "url": "https://www.worldsensing.com/application-area/geotechnical-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Modernisation and geotechnical automation of the Ilha Solteira and Jupiá hydroelectric power plants",
+    "url": "https://www.worldsensing.com/application-area/structural-monitoring/?cpt=case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Industrials / Construction Tech",
+    "url": "https://www.cbinsights.com/company/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "COMUNICADO: Sarawak cierra MWC 2026 con una hoja de ruta abierta con Europa para cooperación industrial y tecnológica",
+    "url": "https://www.cbinsights.com/company/worldsensing",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner Program - Worldsensing",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldsensing Partner Program",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our exclusive Partner Program and unlock new growth opportunities with Worldsensing’s IoT connectivity for remote monitoring. Partner with us to enhance your offerings, expand your market reach, and drive success together.",
+    "url": "https://www.worldsensing.com/partners/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Worldsensing approved for operation in Japan — Worldsensing's technology is now approved for operation in Japan, opening new opportunities for advanced monitoring solutions. Learn more about this milestone achievement and its impact on infrastructure and safety monitoring.",
+    "url": "https://www.worldsensing.com/news/approved-for-operation-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing: Wireless Geotechnical & Structural Monitoring — With 15+ years of experience, Worldsensing supports civil engineering and geotechnical firms in 70+ countries with network setup, installation guidance, device configuration, and ongoing technical support.",
+    "url": "https://www.worldsensing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing — Explore Worldsensing's services catalog for advanced IoT connectivity solutions, enhancing monitoring systems with reliable, secure, and scalable technologies.",
+    "url": "https://info.worldsensing.com/worldsensing_services_catalog_web",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing SL - Company Profile and News - Bloomberg Markets — Jun 27, 2008 · Worldsensing SL provides industrial IoT solutions for remote monitoring of civil infrastructure. The Company develops and supplies wireless sensors, data loggers, and management software for...",
+    "url": "https://www.bloomberg.com/profile/company/1341568D:SM",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Worldsensing. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "Success Stories - Worldsensing — Worldsensing success stories from around the world and explore how businesses achieved their goals thanks to wireless connectivity.",
+    "url": "https://www.worldsensing.com/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Worldsensing as the Customer — Explore case studies featuring Worldsensing as the customer — learn how vendors and partners helped Worldsensing solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Study: Worldsensing - get.influxdata.com — For over 10 years, Worldsensing was a hardware-based company manufacturing parking, infrastructure, and tra c sensors. They realized that data was key to building the predictions needed to empower cities to work more e ciently and recently augmented their hardware products with a software suite.",
+    "url": "https://get.influxdata.com/rs/972-GDU-533/images/Customer_Case_Study_Worldsensing.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing | Global HR case studies | Oyster® — Worldsensing is an infrastructure monitoring solution that ensures the structural integrity of dams, bridges, tunnels, and mines. With Oyster, Worldsensing scaled their sales team to expand into new global markets and drive business growth.",
+    "url": "https://www.oysterhr.com/case-studies/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing Industrial IoT Case Study | Asia Growth Partners — AGP’s case study database provides clients with real-world examples of successful industrial and enterprise technology deployments.",
+    "url": "https://asiagrowthpartners.com/supplier/worldsensing/case-study/v165",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing – Overview – Funding, Revenue & Growth – 2026 — About This Data Revenue, valuation, and funding figures for Worldsensing are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: W",
+    "url": "https://compworth.com/company/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing 2026 Company Profile: Valuation, Funding ...Worldsensing - 2026 Company Profile, Team, Funding ... - TracxnWorldsensing - Products, Competitors, Financials, Employees ...Worldsensing Information - RocketReachWorldsensing: Funding, Team & Investors | Startup IntrosWorldsensing — Company Profile | The Company Check — Information on valuation, funding, cap tables, investors, and executiv",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing - 2026 Company Profile, Team, Funding ... - TracxnWorldsensing - Products, Competitors, Financials, Employees ...Worldsensing Information - RocketReachWorldsensing: Funding, Team & Investors | Startup IntrosWorldsensing — Company Profile | The Company Check — Jun 29, 2021 · Worldsensing is a series B company based in Barcelona (Spain), founded in 2008 by Jordi Llosa. It operates as a ",
+    "url": "https://tracxn.com/d/companies/worldsensing/__tNcGXhWjUDg_b1bSbCVdJ8nEADZw4RNnKmrty2K1tA8",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing - Products, Competitors, Financials, Employees ... — Worldsensing was founded in 2008. Where is Worldsensing's headquarters? Worldsensing's headquarters is located at Viriat 47, Barcelona. What is Worldsensing's latest funding round? Worldsensing's latest funding round is Series D. How much did Worldsensing raise? Worldsensing raised a total of $35.3M. Who are the investors of Worldse",
+    "url": "https://www.cbinsights.com/company/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing Information - RocketReachWorldsensing: Funding, Team & Investors | Startup IntrosWorldsensing — Company Profile | The Company Check — Worldsensing is a Business Services General, Industrial Internet, and Business Services company located in Barcelona, Catalonia with $13.5 million in revenue and 106 employees. Find top employees, contact details and business statistics at RocketReach. ",
+    "url": "https://rocketreach.co/worldsensing-profile_b5cda6bff42e0b40",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "“Oyster is super fast when you need any help from them. You can send an email and get an answer in a couple of minutes. If they can’t provide the answer immediately, they take the time to investigate and come back to you with the right solution based on the situation. When we’ve had critical problems, they were there to solve them and provide good solutions.”",
+    "url": "https://www.oysterhr.com/case-studies/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社グローバルインフォメーション：振動監視市場、2034年に28億4,000万米ドル規模到達見込み",
+    "url": "https://www.cbinsights.com/company/worldsensing",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Worldsensing (@Worldsensing) / Posts / X We’re happy to announce that Worldsensing is now a member of Quantum Valley Lower Saxony. Proud to become part of this strong German R&D hub and look forward to exploring how quantum technologies can drive the next generation of IoT.",
+    "url": "https://x.com/worldsensing",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing Worldsensing (@Worldsensing). 54 views. 🌍 #MotherEarthDay. As a #MonitoringSolution company, we build tools to measure, provide data and #insights that help understand and respond to environmental challenges.",
+    "url": "https://x.com/Worldsensing/status/1914575337423331421",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing Worldsensing (@Worldsensing). Our Sales Manager, Anton Rimbau, and our partners from Earth Products China, Wendy Ko and Fluncher Lin, are excited to meet you at #GeoShanghai 2018.",
+    "url": "https://x.com/Worldsensing/status/1001405715267948544",
+    "pass": 3
+   },
+   {
+    "quote": "our tech partner @Worldsensing presents its expertise in # ... our tech partner @Worldsensing presents its expertise in #tailingdam monitoring with #IoT sensors and its activities in the project to improve #security on-site, support site managers and the digital transformation of the #mining sector",
+    "url": "https://x.com/AmicosP/status/1597130674414157825",
+    "pass": 3
+   },
+   {
+    "quote": "Worldsensing (@Worldsensing) / Posts / X Jun 13, 2011 · We’re happy to announce that Worldsensing is now a member of Quantum Valley Lower Saxony. Proud to become part of this strong German R&D hub and look forward to exploring how quantum technologies can drive the next generation of IoT.",
+    "url": "https://x.com/worldsensing",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ignasi Vilajosana - Chief Executive Officer | Corporate ...Worldsensing Management Team | Org Chart - RocketReachWorldsensing CEO, Founder, Key Executive Team, Board of ...Ignasi Vilajosana Bio – Worldsensing CEO - The Official BoardWorldsensing - Profiles & Contacts - Crunchbase With more than 16 years driving Worldsensing growth and continuous transformation I have defined and implemented multip",
+    "url": "https://es.linkedin.com/in/vilajosana2009",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.worldsensing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/edge-devices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/core-communications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/management-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/industry/mining/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/industry/transport/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/industry/infrastructure/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/industry/construction/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/application-area/geotechnical-monitoring/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/application-area/geospatial-monitoring/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/application-area/structural-monitoring/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldsensing.com/application-area/enviromental-monitoring/?cpt=case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://info.worldsensing.com/worldsensing_services_catalog_web",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1341568D:SM",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/worldsensing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://get.influxdata.com/rs/972-GDU-533/images/Customer_Case_Study_Worldsensing.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.oysterhr.com/case-studies/worldsensing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/worldsensing",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/64454-50",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/worldsensing/__tNcGXhWjUDg_b1bSbCVdJ8nEADZw4RNnKmrty2K1tA8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/worldsensing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/worldsensing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Worldsensing/status/1914575337423331421",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Worldsensing/status/1001405715267948544",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AmicosP/status/1597130674414157825",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/vilajosana2009",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/worldsensing",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Worldsensing 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Worldsensing 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Worldsensing Japan",
+   "results": [
+    "https://www.worldsensing.com/news/approved-for-operation-in-japan/",
+    "https://www.worldsensing.com/",
+    "https://info.worldsensing.com/worldsensing_services_catalog_web",
+    "https://www.bloomberg.com/profile/company/1341568D:SM",
+    "https://pitchbook.com/profiles/company/64454-50",
+    "https://www.crunchbase.com/organization/worldsensing/profiles_and_contacts",
+    "https://profound.nl/partnership-world-sensing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Worldsensing manufacturing customer case study",
+   "results": [
+    "https://www.worldsensing.com/success-stories/",
+    "https://www.casestudies.com/customer/worldsensing",
+    "https://get.influxdata.com/rs/972-GDU-533/images/Customer_Case_Study_Worldsensing.pdf",
+    "https://www.oysterhr.com/case-studies/worldsensing",
+    "https://asiagrowthpartners.com/supplier/worldsensing/case-study/v165",
+    "https://www.worldsensing.com/",
+    "https://www.influxdata.com/customer/worldsensing/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Worldsensing white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://1min.ai/how-does-an-ai-reseller-program-work"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Worldsensing founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/worldsensing",
+    "https://pitchbook.com/profiles/company/64454-50",
+    "https://tracxn.com/d/companies/worldsensing/__tNcGXhWjUDg_b1bSbCVdJ8nEADZw4RNnKmrty2K1tA8",
+    "https://www.cbinsights.com/company/worldsensing",
+    "https://rocketreach.co/worldsensing-profile_b5cda6bff42e0b40",
+    "https://startupintros.com/orgs/worldsensing",
+    "https://www.thecompanycheck.com/company/b/worldsensing/qze715w4eqx3iw7q3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Worldsensing",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Worldsensing",
+   "results": [
+    "https://x.com/worldsensing",
+    "https://x.com/Worldsensing/status/1914575337423331421",
+    "https://x.com/Worldsensing/status/1001405715267948544",
+    "https://x.com/AmicosP/status/1597130674414157825",
+    "https://jf.x.com/images/media-preview/2116377226006692157",
+    "https://x.com/Worldsensing/status/1935274382235971637",
+    "https://x.com/Worldsensing/status/1201793108457017344"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Worldsensing",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Worldsensing",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Worldsensing note 社長",
+   "results": [
+    "https://www.worldsensing.com/",
+    "https://www.theofficialboard.com/org-chart/worldsensing",
+    "https://es.linkedin.com/in/vilajosana2009",
+    "https://rocketreach.co/worldsensing-management_b5cda6bff42e0b40",
+    "https://www.cbinsights.com/company/worldsensing/people",
+    "https://www.theofficialboard.com/biography/ignasi-vilajosana-2d8e1",
+    "https://www.crunchbase.com/organization/worldsensing/profiles_and_contacts"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Worldsensing X 投稿",
+   "results": [
+    "https://x.com/worldsensing",
+    "https://www.worldsensing.com/",
+    "https://www.worldsensing.com/product/threadx3/",
+    "https://www.worldsensing.com/events/",
+    "https://www.worldsensing.com/news/",
+    "https://www.worldsensing.com/catalog/",
+    "https://www.worldsensing.com/knowledge-center/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

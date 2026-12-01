@@ -1,0 +1,223 @@
+{
+ "name": "Modular Components & Automation",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T11:42:31.222741+00:00",
+ "official_url": "https://www.modularcomponents.com.au/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Requiring only one person and a hex key for assembly of most flat-pack projects",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "easy-to-assemble product range",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "components to satisfy practical,",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "solutions to protect and cover",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "High quality aluminium profiles, fasteners and components",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "A large range of products",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Modular Components & Automation are proud to be the sole distributors of the item (pronounced “ee-tem”) aluminium building kit system in both Australia and New Zealand.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "We are very enthusiastic about item, with a diverse and innovative range of products and outstanding business practices.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "German Engineered Products",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "Item Industrietechnik GmbH is based in Germany and has dedicated itself to the development and global distribution of high-grade components for the construction of production equipment, machines and other installations.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainably high product quality, high-grade materials, more-than-adequate functionality combined with ease-of-use and excellent value for money are features common to all item’s products.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "item’s customers develop, design and build a wide variety of production equipment to efficiently implement manufacturing, assembly and material flow processes. Worldwide, rapid availability of products, product and application advice and co-operative project engineering are the key services offered to customers.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuing to develop products in line with customer feedback and adapting to meet the needs of changing markets are crucial corporate objectives, which also supports customers’ competitive positions in their respective markets.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "The conscientious selection of raw materials for item’s products, the application of environmentally friendly, energy-efficient manufacturing and machining processes and a close focus on recyclability, along with many other activities, underline the guiding principle of making optimum use of resources.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "Constructive cooperation with local institutions and sponsoring cultural, sporting and community activities emphasise item’s community-aware approach to business.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "To ensure the satisfaction of our customers with our technical skills, our reliability and the quality of our products.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "frames and conveyors for Lean Manufacturing",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Huge warehouse of stock in Australia",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "item’s customers develop, design and build a wide variety of production equipment to efficiently implement manufacturing, assembly and material flow processes. Worldwide, rapid availability of products, product and application advice and co-operative project engineering are the key services offered to customers.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   },
+   {
+    "quote": "The conscientious selection of raw materials for item’s products, the application of environmentally friendly, energy-efficient manufacturing and machining processes and a close focus on recyclability, along with many other activities, underline the guiding principle of making optimum use of resources.",
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Smooth slides with high load carrying",
+    "url": "https://www.modularcomponents.com.au/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.modularcomponents.com.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.modularcomponents.com.au/knowledge-base/about-item/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Modular Components & Automation 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Modular Components & Automation 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Modular Components & Automation Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Modular Components & Automation manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Modular Components & Automation white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Modular Components & Automation founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Modular Components & Automation",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Modular Components & Automation",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Modular Components & Automation",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Modular Components & Automation",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Modular Components & Automation note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Modular Components & Automation X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}
